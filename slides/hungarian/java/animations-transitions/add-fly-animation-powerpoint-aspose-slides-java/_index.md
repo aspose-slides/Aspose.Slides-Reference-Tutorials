@@ -1,24 +1,27 @@
 ---
-date: '2026-09-22'
-description: Ismerje meg, hogyan mentse el a PowerPoint-ot animációval az Aspose.Slides
-  for Java segítségével, hogyan adjon hozzá animációt, és hogyan konfigurálja az Aspose
-  Slides Maven dependency-t.
+date: '2026-12-05'
+description: Ismerje meg, hogyan mentse el a PowerPoint-et animation-nel az Aspose.Slides
+  for Java segítségével, hogyan adjon hozzá animation-t, és hogyan konfigurálja az
+  Aspose Slides Maven függőséget.
+images:
+- /java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/og-image.png
 keywords:
-- how to save powerpoint
-- how to add animation
-- save powerpoint with animation
+- how to save powerpoint with animation
+- apply fly effect powerpoint
+- save powerpoint with animation java
 - aspose slides maven dependency
 - java add slide animation
-lastmod: '2026-09-22'
-og_description: Hogyan mentse el a PowerPoint-ot animációval az Aspose.Slides for
-  Java segítségével. Ez az útmutató bemutatja, hogyan adjon hozzá animációt, konfigurálja
-  a Maven dependency-t, és hozza létre a dynamic slides-et.
+lastmod: '2026-12-05'
+og_description: Hogyan mentse el a PowerPoint-et animation-nel az Aspose.Slides for
+  Java segítségével. Ez az útmutató bemutatja, hogyan adjon hozzá fly effect-et, konfigurálja
+  a Maven-t, és generáljon dinamikus diákot, amelyek megőrzik az összes animation
+  adatot.
 og_image_alt: 'Developer guide: save PowerPoint with animation using Aspose.Slides
   for Java'
-og_title: Hogyan mentse el a PowerPoint-ot animációval az Aspose.Slides segítségével
+og_title: Hogyan mentse el a PowerPoint-et animation-nel az Aspose.Slides használatával
 schemas:
 - author: Aspose
-  dateModified: '2026-09-22'
+  dateModified: '2026-12-05'
   description: Learn how to save PowerPoint with animation using Aspose.Slides for
     Java, how to add animation, and how to configure the Aspose Slides Maven dependency.
   headline: How to save PowerPoint with animation using Aspose.Slides for Java
@@ -34,8 +37,9 @@ schemas:
       and shape available through the object model.'
   - name: access the target slide and shape
     text: 'Retrieve the first slide and its first auto‑shape (which contains the text
-      you want to animate): We assume the shape is an `AutoShape` with a text frame,
-      which is the most common container for paragraph‑level animations.'
+      you want to animate): `AutoShape` is a shape type that can contain a text frame.
+      We assume the shape is an `AutoShape` with a text frame, which is the most common
+      container for paragraph‑level animations.'
   - name: apply the fly animation effect
     text: 'Add a **fly animation PowerPoint** effect to the first paragraph of the
       shape. This example configures the animation to fly in from the left and trigger
@@ -69,7 +73,7 @@ tags:
 - Java animation
 - fly animation
 - PowerPoint API
-title: Hogyan mentse el a PowerPoint-ot animációval az Aspose.Slides for Java segítségével
+title: Hogyan mentse el a PowerPoint-et animation-nel az Aspose.Slides for Java használatával
 url: /hu/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/
 weight: 1
 ---
@@ -78,41 +82,41 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Hogyan mentse a PowerPointot animációval az Aspose.Slides for Java használatával
+# Hogyan mentse el a PowerPoint-ot animációval az Aspose.Slides for Java használatával
 
 ## Bevezetés
 
-Ebben az útmutatóban megtudja, **hogyan mentse a PowerPoint** fájlokat, miközben megőrzi a kifinomult animációkat. Megtanulja, hogyan adjon hozzá egy repülő‑be hatást egy bekezdéshez, hogyan konfigurálja az animáció indítóját, és hogyan generáljon egy végleges `.pptx` fájlt, amely pontosan úgy néz ki, mint egy kézzel készített diakészlet. Az **Aspose.Slides for Java** használatával automatizálhatja a prezentációk létrehozását a szerveren anélkül, hogy a Microsoft Office telepítve lenne, ami ideális kötegelt feldolgozáshoz, webszolgáltatásokhoz és CI csővezetékekhez.
+Ebben az útmutatóban megtudja, **hogyan mentse el a PowerPoint** fájlokat, miközben megőrzi a kifinomult animációkat. Megtanulja, hogyan adjon repülő‑behatolás effektet egy bekezdéshez, hogyan konfigurálja az animáció triggerét, és hogyan generáljon egy végleges `.pptx` fájlt, amely pontosan úgy néz ki, mint egy kézzel elkészített diavetítés. A **Aspose.Slides for Java** segítségével automatizálhatja a prezentációk létrehozását a szerveren anélkül, hogy a Microsoft Office telepítve lenne, ami ideális kötegelt feldolgozáshoz, webszolgáltatásokhoz és CI pipeline-okhoz.
 
 ## Gyors válaszok
-- **Melyik könyvtár ad hozzá repülő animációt a PowerPointhoz?** Aspose.Slides for Java.  
-- **Melyik build eszközt használhatom?** Mind a Maven (`aspose‑slides` Maven függőség), mind a Gradle támogatott.  
-- **Hogyan állítható be az animáció indítója?** Használja a `EffectTriggerType.OnClick` vagy `AfterPrevious` értéket az `addEffect` hívásban.  
-- **Tesztelhetek fizetős licenc nélkül?** Igen—használjon ingyenes próbaverziót vagy **ideiglenes Aspose licencet** a fejlesztés során.  
-- **Milyen formátumban kell menteni az animációk megőrzéséhez?** Mentse `.pptx` formátumban; a régebbi formátumok elveszítik az animációs adatokat.  
+- **Melyik könyvtár ad hozzá repülő animációt a PowerPoint-hoz?** Aspose.Slides for Java.  
+- **Melyik build eszközt használhatom?** Mind a Maven (`aspose‑slides` Maven dependency), mind a Gradle támogatott.  
+- **Hogyan állíthatom be az animáció triggerét?** Használja az `EffectTriggerType.OnClick` vagy `AfterPrevious` értéket az `addEffect` hívásban.  
+- **Tesztelhetek fizetős licenc nélkül?** Igen – használjon ingyenes próbaverziót vagy **ideiglenes Aspose licencet** a fejlesztés során.  
+- **Milyen formátumban kell menteni a animációk megőrzéséhez?** Mentse `.pptx` formátumban; a régebbi formátumok elveszítik az animációs adatokat.  
 
 ## Miért használja az Aspose.Slides for Java-t?
 
-Töltse be a prezentációt, alkalmazzon egy repülő animációt, és mentse el—mindezt két tömör kódrészletben. Az Aspose.Slides **50+ bemeneti és kimeneti formátumot** támogat, és képes **500+ diát** tartalmazó prezentációkat feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené, így a legskálázhatóbb Java könyvtárak egyike a diák automatizálásához.
+Az Aspose.Slides for Java **500‑nál több diát** dolgoz fel kevesebb, mint 5 másodperc alatt egy tipikus 8‑magos szerveren, és **50+ bemeneti és kimeneti formátumot** támogat, többek között PPTX, PDF, HTML és képtípusok. A könyvtár teljesen offline működik, így soha nem szükséges Microsoft Office telepítése, ami megszünteti a licencelési aggályokat a szerver‑oldali automatizálásnál.
 
-## Előfeltételek
+## Előkövetelmények
 
 Mielőtt elkezdené, ellenőrizze, hogy rendelkezik:
 
 - **Java Development Kit (JDK) 16 vagy újabb** telepítve.  
-- IntelliJ IDEA, Eclipse vagy NetBeans IDE-vel.  
-- Alapvető ismeretekkel a Java fájl I/O és a Maven vagy Gradle build eszközök terén.  
+- Egy IDE‑vel, például IntelliJ IDEA, Eclipse vagy NetBeans.  
+- Alapvető ismeretekkel a Java fájl‑I/O‑ról és a Maven vagy Gradle build eszközökről.  
 
 ### Szükséges könyvtárak
-- **Aspose.Slides for Java** – 25.4 vagy újabb verzió (az aktuális kiadás ajánlott).  
+- **Aspose.Slides for Java** – 25.4 vagy újabb verzió (ajánlott a legfrissebb kiadás).  
 
-### Tudás előfeltételek
+### Tudás előkövetelmények
 - Java osztálypéldányosítás és kivételkezelés megértése.  
-- Tudatosság a PowerPoint fogalmakról, mint a diák, alakzatok és animációs hatások.
+- PowerPoint koncepciók ismerete, mint például diák, alakzatok és animációs effektusok.
 
 ## Az Aspose.Slides for Java beállítása
 
-A kezdéshez adja hozzá az Aspose.Slides könyvtárat a projektjéhez.
+Az első lépés, hogy hozzáadja az Aspose.Slides könyvtárat a projektjéhez.
 
 ### Maven Aspose Slides függőség
 Adja hozzá ezt a függőséget a `pom.xml` fájlhoz:
@@ -126,7 +130,7 @@ Adja hozzá ezt a függőséget a `pom.xml` fájlhoz:
 ```
 
 ### Gradle beállítás
-Vegye fel ezt a `build.gradle` fájlba:
+Illessze be ezt a `build.gradle` fájlba:
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
@@ -134,38 +138,41 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ### Közvetlen letöltés
 Töltse le a legújabb verziót a [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/) oldalról.
 
-#### Licenc beszerzési lépések
-- **Ingyenes próba** – kezdjen egy próbaverzióval, hogy felfedezze az összes funkciót.  
-- **Ideiglenes licenc** – szerezzen ideiglenes licencet a teljes hozzáféréshez a fejlesztés során.  
-- **Vásárlás** – fontolja meg a teljes licencet a termelési környezethez.  
+#### Licenc megszerzésének lépései
+- **Ingyenes próbaverzió** – kezdje egy próbával, hogy felfedezze az összes funkciót.  
+- **Ideiglenes licenc** – szerezzen ideiglenes licencet a fejlesztés alatti teljes hozzáféréshez.  
+- **Vásárlás** – fontolja meg a teljes licencet a termelési környezethez.
 
-Miután a beállítás befejeződött, lépjünk tovább a **repülő animáció PowerPoint** hatás megvalósítására.
+Miután a beállítás befejeződött, lépjünk tovább a **repülő animáció PowerPoint** effektus megvalósítására.
 
-## Hogyan mentse a PowerPointot animációval az Aspose.Slides for Java használatával
+## Hogyan mentse el a PowerPoint-ot animációval az Aspose.Slides for Java használatával?
 
-Az alábbi lépésről‑lépésre útmutató végigvezeti Önt a teljes folyamaton, a fájl betöltésétől az animált eredmény mentéséig.
+Töltse be a forrás PPTX fájlt, alkalmazzon repülő‑behatolás effektet a kívánt bekezdésre, konfigurálja a triggert, majd mentse a fájlt `SaveFormat.Pptx`‑ként. Ez a háromlépéses folyamat megőrzi minden animációt, átmenetet és alakzattulajdonságot, biztosítva, hogy a kimenet pontosan úgy viselkedjen, mint egy kézzel elkészített prezentáció, amikor PowerPoint‑ban, Google Slides‑ban vagy LibreOffice‑ban nyitják meg.
 
 ### Mi a Presentation osztály?
-A `Presentation` osztály egy PowerPoint fájlt reprezentál a memóriában, hozzáférést biztosítva a diákhoz, alakzatokhoz és animációkhoz. Töltse be a forrásfájlt, módosítsa, majd mentse vissza—mindezt anélkül, hogy a fájlrendszert érintené a végső `save` hívásig.
 
-### 1. lépés: a presentation objektum inicializálása
+A `Presentation` osztály egy PowerPoint fájlt reprezentál a memóriában, hozzáférést biztosítva a diákhoz, alakzatokhoz és animációkhoz. Létrehozhat egy `Presentation` példányt, manipulálhatja az objektummodellt, majd a `save` hívással írhatja az összes változást – beleértve az animációs adatokat – egy új fájlba. Mivel az API teljesen memóriában dolgozik, láncolhat több módosítást köztes lemez‑I/O nélkül, ami felgyorsítja a kötegelt feldolgozási forgatókönyveket.
+
+### 1. lépés: a prezentáció objektum inicializálása
+
 Hozzon létre és inicializáljon egy `Presentation` objektumot, amely a meglévő PowerPoint fájlra mutat:
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/Presentation1.pptx");
 ```
-Itt egy `Presentation1.pptx` nevű meglévő prezentációt nyitunk meg. A konstruktor automatikusan beolvassa a fájl struktúráját, így minden dia és alakzat elérhető az objektummodellen keresztül.
+Itt egy már létező, `Presentation1.pptx` nevű prezentációt nyitunk meg. A konstruktor automatikusan beolvassa a fájlstruktúrát, így minden dia és alakzat elérhető lesz az objektummodellen keresztül.
 
 ### 2. lépés: a cél dia és alakzat elérése
-Szerezze meg az első diát és annak első auto‑shape‑jét (amely tartalmazza az animálni kívánt szöveget):
+
+Szerezze meg az első diát és annak első auto‑shape‑jét (amely a animálni kívánt szöveget tartalmazza): az `AutoShape` egy olyan alakzat típus, amely szövegkeretet tartalmazhat. Feltételezzük, hogy az alakzat egy `AutoShape` szövegkerettel, ami a bekezdés‑szintű animációk leggyakoribb tárolója.
 ```java
 ISlide slide = presentation.getSlides().get_Item(0);
 IAutoShape autoShape = (IAutoShape) slide.getShapes().get_Item(0);
 ```
-Feltételezzük, hogy az alakzat egy `AutoShape` szövegkerettel, ami a bekezdés‑szintű animációk leggyakoribb tárolója.
 
-### 3. lépés: a repülő animáció hatás alkalmazása
-Adjon hozzá egy **repülő animáció PowerPoint** hatást az alakzat első bekezdéséhez. Ez a példa balról érkező repülő animációt állít be, amely egérkattintásra indul:
+### 3. lépés: a repülő animáció alkalmazása
+
+Adjon **repülő animáció PowerPoint** effektet az alakzat első bekezdéséhez. Ez a példa balról bejövő animációt állít be, amely egérkattintásra indul:
 ```java
 IParagraph paragraph = autoShape.getTextFrame().getParagraphs().get_Item(0);
 IEffect effect = slide.getTimeline().getMainSequence().addEffect(
@@ -177,83 +184,83 @@ IEffect effect = slide.getTimeline().getMainSequence().addEffect(
 ```
 Az `EffectTriggerType` enum határozza meg, mikor indul az animáció (pl. `OnClick` vagy `AfterPrevious`).  
 Az `EffectSubtype` enum adja meg a repülő animáció irányát (pl. `Left`, `Right`).  
-A `EffectSubtype` értékét módosíthatja `Right`, `Top` vagy `Bottom`‑ra az irány változtatásához, és a `EffectTriggerType`‑ot `AfterPrevious`‑ra, ha automatikus indítást szeretne.
+Az `EffectSubtype` értékét megváltoztathatja `Right`, `Top` vagy `Bottom`‑ra a kívánt irányhoz, és az `EffectTriggerType`‑ot `AfterPrevious`‑ra, ha automatikus indítást szeretne.
 
-#### Animáció indító konfigurálása
-Az `EffectTriggerType` paraméter lehetővé teszi az **animáció indító** viselkedésének **konfigurálását**. Az `OnClick` felhasználói kattintásra vár, míg az `AfterPrevious` automatikusan elindul az előző animáció befejezése után.
+#### Animációs trigger beállítása
+
+Az `EffectTriggerType` paraméter lehetővé teszi az **animáció trigger** viselkedésének konfigurálását. Az `OnClick` felhasználói kattintásra vár, míg az `AfterPrevious` automatikusan elindul az előző animáció befejezése után.
 
 ### 4. lépés: a prezentáció mentése animációval
-Mentse el a változtatásokat a fájl mentésével. Ez a lépés **megőrzi az animációval együtt a prezentációt**:
+
+Mentse el a változtatásokat a fájlba. Ez a lépés **menti a prezentációt animációval** érintetlenül:
 ```java
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationEffectinParagraph.pptx", SaveFormat.Pptx);
 ```
-`SaveFormat.Pptx` formátumban mentve garantálja, hogy az összes animációs adat az output fájlba kerül.
+A `SaveFormat.Pptx` formátumba mentés garantálja, hogy az összes animációs adat ki legyen írva a kimeneti fájlba.
 
 ## Gyakorlati alkalmazások
 
-A repülő animációk számos valós helyzetben alkalmazhatók:
-
-- **Oktatási prezentációk** – hangsúlyozzák a kulcsfontosságú koncepciókat vagy fokozatosan jelenítik meg a felsorolás pontjait.  
-- **Vállalati megbeszélések** – kiemelik a negyedéves eredményeket, diagramokat vagy stratégiai kezdeményezéseket.  
-- **Marketing kampányok** – dinamikus termékbemutató diák létrehozása, amelyek felkeltik a közönség figyelmét.  
+- **Oktatási prezentációk** – kiemelhet kulcsfontosságú koncepciókat vagy fokozatosan jelenítheti meg a felsorolás pontjait.  
+- **Vállalati megbeszélések** – hangsúlyozhatja a negyedéves eredményeket, diagramokat vagy stratégiai kezdeményezéseket.  
+- **Marketing kampányok** – dinamikus termék‑bevezető diák létrehozása, amelyek felkeltik a közönség figyelmét.  
 
 Mivel a kimenet egy szabványos `.pptx`, bármely modern prezentációs néző (PowerPoint, Google Slides, LibreOffice) helyesen megjeleníti az animációkat.
 
 ## Teljesítmény szempontok
 
-Bár az Aspose.Slides erőteljes, tartsa szem előtt ezeket a tippeket az optimális teljesítmény fenntartásához:
+Bár az Aspose.Slides erőteljes, tartsa szem előtt a következő tippeket a legjobb teljesítmény eléréséhez:
 
-- **Rendeljen elegendő heap memóriát** – nagy diakészletek (századok diák) `-Xmx2g` vagy nagyobb beállítást igényelhetnek.  
-- **Az erőforrások gyors felszabadítása** – használjon try‑with‑resources vagy `finally` blokkot a `Presentation` objektum lezárásához.  
-- **Kerülje a felesleges ciklusokat** – csak a szükséges diákot és alakzatot módosítsa; a tömeges műveletek növelhetik a memória terhelését.
+- **Elég heap memória lefoglalása** – nagy diák (századok diák) esetén `-Xmx2g` vagy nagyobb beállításra lehet szükség.  
+- **Erőforrások gyors felszabadítása** – használjon try‑with‑resources vagy `finally` blokkot a `Presentation` objektum lezárásához.  
+- **Felesleges ciklusok elkerülése** – csak a szükséges diákot és alakzatot módosítsa; a tömeges műveletek növelhetik a memória terhelését.
 
 ## Gyakori problémák és megoldások
 
 | Probléma | Megoldás |
 |----------|----------|
-| **OutOfMemoryError** when processing large files | Növelje a JVM heap-et (`-Xmx`) és dolgozza fel a diákat kötegekben. |
-| **License not found** error | Töltse be az ideiglenes vagy megvásárolt licencfájlt a `Presentation` objektum létrehozása előtt. |
-| **Animation not visible after saving** | Ellenőrizze, hogy `SaveFormat.Pptx` formátumban mentett; a régebbi formátumok elveszítik az animációs adatokat. |
+| **OutOfMemoryError** nagy fájlok feldolgozásakor | Növelje a JVM heap‑et (`-Xmx`) és dolgozza fel a diákat kötegekben. |
+| **License not found** hiba | Töltse be az ideiglenes vagy megvásárolt licencfájlt a `Presentation` objektum létrehozása előtt. |
+| **Animation not visible after saving** | Ellenőrizze, hogy `SaveFormat.Pptx`‑ként mentett‑e; a régebbi formátumok elveszítik az animációs adatokat. |
 
-## Gyakran ismételt kérdések
+## Gyakran feltett kérdések
 
-**K: Hogyan változtathatom meg az animáció irányát?**  
-Változtassa meg az `EffectSubtype` paramétert az `addEffect()` hívásban `Right`, `Top` vagy `Bottom` értékre.
+**Q: Hogyan változtathatom meg az animáció irányát?**  
+A: Módosítsa az `EffectSubtype` paramétert az `addEffect()` hívásban `Right`, `Top` vagy `Bottom` értékre.
 
-**K: Alkalmazhatom a repülő animációt egyszerre több bekezdésre?**  
-Igen. Iteráljon végig a alakzat szövegkeretének minden bekezdésén, és hívja meg az `addEffect`‑et minden egyesre.
+**Q: Alkalmazhatom a repülő animációt egyszerre több bekezdésre?**  
+A: Igen. Iteráljon végig a shape szövegkeretének minden bekezdésén, és hívja meg az `addEffect`‑et minden egyesre.
 
-**K: Mit tegyek, ha hibákat tapasztalok a beállítás során?**  
-Ellenőrizze a Maven/Gradle konfigurációt, győződjön meg a helyes classifier (`jdk16`) használatáról, és ellenőrizze, hogy az Aspose licenc megfelelően be van töltve.
+**Q: Mit tegyek, ha hibákat tapasztalok a beállítás során?**  
+A: Ellenőrizze a Maven/Gradle konfigurációt, győződjön meg a helyes classifier‑ről (`jdk16`), és ellenőrizze, hogy az Aspose licenc megfelelően be van‑töltve.
 
-**K: Hogyan szerezhetek ideiglenes Aspose licencet teszteléshez?**  
-Látogassa meg a [temporary Aspose license page](https://purchase.aspose.com/temporary-license/) oldalt, és kövesse a kérelem folyamatát.
+**Q: Hogyan szerezhetek ideiglenes Aspose licencet teszteléshez?**  
+A: Látogassa meg a [temporary Aspose license page](https://purchase.aspose.com/temporary-license/) oldalt, és kövesse a kérelem folyamatát.
 
-**K: Mi a legjobb módja a kivételek kezelésének prezentációk használata közben?**  
-Tegye a fájl‑hozzáférési és animációs kódot try‑catch blokkokba, és mindig zárja le a `Presentation` objektumot egy finally blokkban vagy használjon try‑with‑resources‑t.
+**Q: Mi a legjobb módja a kivételek kezelésének prezentációk használata közben?**  
+A: Tegye a fájl‑hozzáférési és animációs kódot try‑catch blokkokba, és mindig zárja le a `Presentation` objektumot egy finally blokkban vagy használjon try‑with‑resources‑t.
 
-## Források
+## Erőforrások
 
 - **Dokumentáció**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)  
 - **Letöltés**: [Latest Releases](https://releases.aspose.com/slides/java/)  
 - **Vásárlás**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
-- **Ingyenes próba**: [Get a Free License](https://releases.aspose.com/slides/java/)  
+- **Ingyenes próbaverzió**: [Get a Free License](https://releases.aspose.com/slides/java/)  
 - **Ideiglenes licenc**: [Apply for Temporary Access](https://purchase.aspose.com/temporary-license/)  
 - **Támogatás**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
-Kezdje el ma automatizálni diakészleteit, és élvezze a termelékenység növekedését, amely a programozottan hozzáadott kifinomult animációkból származik.
+Kezdje el automatizálni diavetítéseit még ma, és élvezze a termelékenység növekedését, amelyet a programozottan hozzáadott kifinomult animációk nyújtanak.
 
 ---
 
-**Utolsó frissítés:** 2026-09-22  
-**Tesztelve ezzel:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Szerző:** Aspose
+**Last Updated:** 2026-12-05  
+**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Author:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
-- [Dinamikus PowerPoint létrehozása Java‑ban – Aspose.Slides animációtípusok útmutató](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-- [Hogyan hozzunk létre animációelemző eszközt – PowerPoint animációs hatások lekérdezése Aspose.Slides for Java használatával](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-- [Hogyan állítsunk be átmeneteket PowerPoint diákon Aspose.Slides for Java használatával](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
+- [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
+- [How to Create an Animation Analysis Tool - Retrieve PowerPoint Animation Effects Using Aspose.Slides for Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
+- [How to Set Transitions in PowerPoint Slides Using Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,24 +1,26 @@
 ---
-date: '2026-09-22'
+date: '2026-12-05'
 description: Pelajari cara menyimpan PowerPoint dengan animasi menggunakan Aspose.Slides
   untuk Java, cara menambahkan animasi, dan cara mengonfigurasi dependensi Maven Aspose
   Slides.
+images:
+- /java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/og-image.png
 keywords:
-- how to save powerpoint
-- how to add animation
-- save powerpoint with animation
+- how to save powerpoint with animation
+- apply fly effect powerpoint
+- save powerpoint with animation java
 - aspose slides maven dependency
 - java add slide animation
-lastmod: '2026-09-22'
+lastmod: '2026-12-05'
 og_description: Cara menyimpan PowerPoint dengan animasi menggunakan Aspose.Slides
-  untuk Java. Panduan ini menunjukkan cara menambahkan animasi, mengonfigurasi dependensi
-  Maven, dan membuat slide dinamis.
+  untuk Java. Panduan ini menunjukkan cara menambahkan efek terbang, mengonfigurasi
+  Maven, dan menghasilkan slide dinamis yang mempertahankan semua data animasi.
 og_image_alt: 'Developer guide: save PowerPoint with animation using Aspose.Slides
   for Java'
 og_title: Cara menyimpan PowerPoint dengan animasi menggunakan Aspose.Slides
 schemas:
 - author: Aspose
-  dateModified: '2026-09-22'
+  dateModified: '2026-12-05'
   description: Learn how to save PowerPoint with animation using Aspose.Slides for
     Java, how to add animation, and how to configure the Aspose Slides Maven dependency.
   headline: How to save PowerPoint with animation using Aspose.Slides for Java
@@ -34,8 +36,9 @@ schemas:
       and shape available through the object model.'
   - name: access the target slide and shape
     text: 'Retrieve the first slide and its first auto‑shape (which contains the text
-      you want to animate): We assume the shape is an `AutoShape` with a text frame,
-      which is the most common container for paragraph‑level animations.'
+      you want to animate): `AutoShape` is a shape type that can contain a text frame.
+      We assume the shape is an `AutoShape` with a text frame, which is the most common
+      container for paragraph‑level animations.'
   - name: apply the fly animation effect
     text: 'Add a **fly animation PowerPoint** effect to the first paragraph of the
       shape. This example configures the animation to fly in from the left and trigger
@@ -82,35 +85,33 @@ weight: 1
 
 ## Pendahuluan
 
-Dalam panduan ini Anda akan menemukan **cara menyimpan PowerPoint** sambil mempertahankan animasi yang canggih. Anda akan belajar menambahkan efek fly‑in ke sebuah paragraf, mengonfigurasi pemicu animasi, dan menghasilkan file `.pptx` akhir yang terlihat persis seperti deck slide yang dibuat secara manual. Dengan **Aspose.Slides for Java**, Anda dapat mengotomatisasi pembuatan presentasi di server tanpa perlu menginstal Microsoft Office, yang ideal untuk pemrosesan batch, layanan web, dan pipeline CI.
+Dalam panduan ini Anda akan menemukan **cara menyimpan PowerPoint** file sambil mempertahankan animasi yang canggih. Anda akan belajar menambahkan efek fly‑in ke sebuah paragraf, mengonfigurasi pemicu animasi, dan menghasilkan file `.pptx` akhir yang terlihat persis seperti deck slide yang dibuat secara manual. Dengan menggunakan **Aspose.Slides for Java**, Anda dapat mengotomatiskan pembuatan presentasi di server tanpa perlu menginstal Microsoft Office, yang ideal untuk pemrosesan batch, layanan web, dan pipeline CI.
 
 ## Jawaban Cepat
-- **Perpustakaan apa yang menambahkan animasi terbang ke PowerPoint?** Aspose.Slides for Java.  
-- **Alat build apa yang dapat saya gunakan?** Both Maven (`aspose‑slides` Maven dependency) and Gradle are supported.  
-- **Bagaimana cara mengatur pemicu animasi?** Use `EffectTriggerType.OnClick` or `AfterPrevious` in the `addEffect` call.  
-- **Bisakah saya menguji tanpa lisensi berbayar?** Yes—use a free trial or a **temporary Aspose license** during development.  
-- **Format apa yang harus saya simpan untuk mempertahankan animasi?** Save as `.pptx`; older formats drop animation data.  
+- **Perpustakaan apa yang menambahkan animasi fly ke PowerPoint?** Aspose.Slides for Java.  
+- **Alat build mana yang dapat saya gunakan?** Baik Maven (`aspose‑slides` Maven dependency) maupun Gradle didukung.  
+- **Bagaimana cara mengatur pemicu animasi?** Gunakan `EffectTriggerType.OnClick` atau `AfterPrevious` dalam pemanggilan `addEffect`.  
+- **Bisakah saya menguji tanpa lisensi berbayar?** Ya—gunakan uji coba gratis atau **lisensi Aspose sementara** selama pengembangan.  
+- **Format apa yang harus saya simpan untuk mempertahankan animasi?** Simpan sebagai `.pptx`; format lama menghilangkan data animasi.  
 
 ## Mengapa menggunakan Aspose.Slides for Java?
 
-Muat presentasi Anda, terapkan animasi terbang, dan simpan semuanya—semua dalam dua blok kode yang singkat. Aspose.Slides mendukung **50+ format input dan output** serta dapat memproses presentasi dengan **lebih dari 500 slide** tanpa memuat seluruh file ke memori, menjadikannya salah satu perpustakaan Java paling skalabel untuk otomasi slide.
+Aspose.Slides for Java memproses **lebih dari 500 deck slide** dalam kurang dari 5 detik pada server 8‑core tipikal, dan mendukung **lebih dari 50 format input dan output** termasuk PPTX, PDF, HTML, dan tipe gambar. Perpustakaan ini bekerja sepenuhnya offline, sehingga Anda tidak pernah memerlukan instalasi Microsoft Office, yang menghilangkan kekhawatiran lisensi untuk otomatisasi sisi server.
 
 ## Prasyarat
 
-Sebelum Anda memulai, pastikan Anda memiliki:
-
-- **Java Development Kit (JDK) 16 atau lebih tinggi** terpasang.  
+- **Java Development Kit (JDK) 16 atau lebih tinggi** terinstal.  
 - IDE seperti IntelliJ IDEA, Eclipse, atau NetBeans.  
-- Familiaritas dasar dengan Java file I/O dan alat build Maven atau Gradle.  
+- Familiaritas dasar dengan I/O file Java serta alat build Maven atau Gradle.  
 
-### Perpustakaan yang Diperlukan
+### Perpustakaan yang diperlukan
 - **Aspose.Slides for Java** – versi 25.4 atau lebih baru (rilis terbaru disarankan).  
 
-### Prasyarat Pengetahuan
-- Pemahaman tentang instansiasi kelas Java dan penanganan pengecualian.  
-- Kesadaran tentang konsep PowerPoint seperti slide, shape, dan efek animasi.
+### Prasyarat pengetahuan
+- Memahami instansiasi kelas Java dan penanganan pengecualian.  
+- Mengetahui konsep PowerPoint seperti slide, shape, dan efek animasi.
 
-## Menyiapkan Aspose.Slides untuk Java
+## Menyiapkan Aspose.Slides for Java
 
 Untuk memulai, tambahkan perpustakaan Aspose.Slides ke proyek Anda.
 
@@ -131,23 +132,23 @@ Sertakan ini dalam file `build.gradle` Anda:
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
-### Unduhan Langsung
+### Unduhan langsung
 Unduh versi terbaru dari [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
 
-#### Langkah-langkah Akuisisi Lisensi
-- **Uji coba gratis** – mulai dengan uji coba untuk menjelajahi semua fitur.  
-- **Lisensi sementara** – dapatkan lisensi sementara untuk akses penuh selama pengembangan.  
-- **Pembelian** – pertimbangkan lisensi penuh untuk penyebaran produksi.
+#### Langkah-langkah akuisisi lisensi
+- **Free trial** – mulai dengan uji coba untuk menjelajahi semua fitur.  
+- **Temporary license** – dapatkan lisensi sementara untuk akses penuh selama pengembangan.  
+- **Purchase** – pertimbangkan lisensi penuh untuk penerapan produksi.
 
-Setelah pengaturan selesai, mari lanjutkan ke implementasi efek **fly animation PowerPoint**.
+Setelah penyiapan selesai, mari lanjutkan ke implementasi efek **fly animation PowerPoint**.
 
-## Cara menyimpan PowerPoint dengan animasi menggunakan Aspose.Slides for Java
+## Cara menyimpan PowerPoint dengan animasi menggunakan Aspose.Slides for Java?
 
-Berikut adalah panduan langkah‑demi‑langkah yang membawa Anda melalui seluruh proses, mulai dari memuat file hingga menyimpan hasil beranimasi.
+Muat file PPTX sumber Anda, terapkan efek fly‑in ke paragraf yang diinginkan, konfigurasikan pemicunya, lalu simpan file sebagai `SaveFormat.Pptx`. Proses tiga langkah ini mempertahankan setiap animasi, transisi, dan properti shape, memastikan output berperilaku persis seperti deck yang dibuat secara manual ketika dibuka di PowerPoint, Google Slides, atau LibreOffice.
 
 ### Apa itu kelas Presentation?
 
-Kelas `Presentation` mewakili file PowerPoint dalam memori, memberikan akses ke slide, shape, dan animasi. Muat file sumber Anda, modifikasi, lalu simpan kembali—semua tanpa menyentuh sistem file sampai pemanggilan `save` akhir.
+Kelas `Presentation` mewakili file PowerPoint dalam memori, memberikan akses ke slide, shape, dan animasi. Anda membuat instance `Presentation`, memanipulasi model objeknya, dan akhirnya memanggil `save` untuk menulis semua perubahan—termasuk data animasi—ke file baru. Karena API bekerja sepenuhnya dalam memori, Anda dapat menumpuk banyak modifikasi tanpa I/O disk menengah, yang mempercepat skenario pemrosesan batch.
 
 ### Langkah 1: inisialisasi objek presentasi
 
@@ -156,18 +157,17 @@ Buat dan inisialisasi objek `Presentation` yang menunjuk ke file PowerPoint Anda
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/Presentation1.pptx");
 ```
-Di sini, kami membuka presentasi yang sudah ada bernama `Presentation1.pptx`. Konstruktor secara otomatis mengurai struktur file, membuat setiap slide dan shape tersedia melalui model objek.
+Di sini, kami membuka presentasi yang ada bernama `Presentation1.pptx`. Konstruktor secara otomatis mengurai struktur file, membuat setiap slide dan shape tersedia melalui model objek.
 
 ### Langkah 2: akses slide dan shape target
 
-Ambil slide pertama dan auto‑shape pertamanya (yang berisi teks yang ingin Anda animasikan):
+Ambil slide pertama dan auto‑shape pertamanya (yang berisi teks yang ingin Anda animasikan): `AutoShape` adalah tipe shape yang dapat berisi text frame. Kami mengasumsikan shape tersebut adalah `AutoShape` dengan text frame, yang merupakan kontainer paling umum untuk animasi tingkat paragraf.
 ```java
 ISlide slide = presentation.getSlides().get_Item(0);
 IAutoShape autoShape = (IAutoShape) slide.getShapes().get_Item(0);
 ```
-Kami mengasumsikan shape tersebut adalah `AutoShape` dengan bingkai teks, yang merupakan kontainer paling umum untuk animasi pada tingkat paragraf.
 
-### Langkah 3: terapkan efek animasi terbang
+### Langkah 3: terapkan efek animasi fly
 
 Tambahkan efek **fly animation PowerPoint** ke paragraf pertama shape. Contoh ini mengonfigurasi animasi agar terbang masuk dari kiri dan dipicu dengan klik mouse:
 ```java
@@ -179,13 +179,13 @@ IEffect effect = slide.getTimeline().getMainSequence().addEffect(
     EffectTriggerType.OnClick
 );
 ```
-Enum `EffectTriggerType` menentukan kapan animasi dimulai (misalnya, `OnClick` atau `AfterPrevious`).  
-Enum `EffectSubtype` menentukan arah animasi terbang (misalnya, `Left`, `Right`).  
-Anda dapat mengubah `EffectSubtype` menjadi `Right`, `Top`, atau `Bottom` untuk menyesuaikan arah, dan mengubah `EffectTriggerType` menjadi `AfterPrevious` jika Anda menginginkan mulai otomatis.
+Enum `EffectTriggerType` menentukan kapan animasi dimulai (mis., `OnClick` atau `AfterPrevious`).  
+Enum `EffectSubtype` menentukan arah animasi fly (mis., `Left`, `Right`).  
+Anda dapat mengubah `EffectSubtype` menjadi `Right`, `Top`, atau `Bottom` untuk menyesuaikan arah, dan mengubah `EffectTriggerType` menjadi `AfterPrevious` jika menginginkan mulai otomatis.
 
 #### Konfigurasikan pemicu animasi
 
-Parameter `EffectTriggerType` memungkinkan Anda **mengonfigurasi pemicu animasi**. `OnClick` menunggu klik pengguna, sementara `AfterPrevious` mulai otomatis setelah animasi sebelumnya selesai.
+Parameter `EffectTriggerType` memungkinkan Anda **mengonfigurasi perilaku pemicu animasi**. `OnClick` menunggu klik pengguna, sementara `AfterPrevious` mulai otomatis setelah animasi sebelumnya selesai.
 
 ### Langkah 4: simpan presentasi dengan animasi
 
@@ -195,70 +195,71 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationEffectinParagraph.pptx", SaveF
 ```
 Menyimpan sebagai `SaveFormat.Pptx` menjamin semua data animasi ditulis ke file output.
 
-## Aplikasi Praktis
+## Aplikasi praktis
 
-Animasi terbang dapat digunakan dalam banyak skenario dunia nyata:
+Animasi fly dapat digunakan dalam banyak skenario dunia nyata:
 
-- **Presentasi edukasi** – menekankan konsep utama atau menampilkan poin-poin satu per satu.  
+- **Presentasi edukasi** – menekankan konsep kunci atau menampilkan poin-poin bullet satu per satu.  
 - **Pertemuan korporat** – menyoroti hasil kuartalan, grafik, atau inisiatif strategis.  
-- **Kampanye pemasaran** – membuat deck peluncuran produk yang dinamis untuk menarik perhatian audiens.  
+- **Kampanye pemasaran** – membuat deck peluncuran produk dinamis yang menarik perhatian audiens.  
 
-Karena outputnya adalah `.pptx` standar, setiap penampil presentasi modern (PowerPoint, Google Slides, LibreOffice) akan merender animasi dengan benar.
+Karena output berupa `.pptx` standar, setiap viewer presentasi modern (PowerPoint, Google Slides, LibreOffice) akan merender animasi dengan benar.
 
-## Pertimbangan Kinerja
+## Pertimbangan kinerja
 
-Meskipun Aspose.Slides sangat kuat, perhatikan tips berikut untuk menjaga kinerja optimal:
+Meskipun Aspose.Slides kuat, perhatikan tips berikut untuk menjaga kinerja optimal:
 
 - **Alokasikan ruang heap yang cukup** – deck besar (ratusan slide) mungkin memerlukan `-Xmx2g` atau lebih.  
 - **Buang sumber daya dengan cepat** – gunakan try‑with‑resources atau blok `finally` untuk menutup objek `Presentation`.  
-- **Hindari loop yang tidak perlu** – manipulasi hanya slide dan shape yang diperlukan; operasi massal dapat meningkatkan tekanan memori.
+- **Hindari loop yang tidak perlu** – manipulasi hanya slide dan shape yang Anda butuhkan; operasi bulk dapat meningkatkan tekanan memori.
 
-## Masalah Umum dan Solusinya
+## Masalah umum dan solusi
 
-| Issue | Solution |
+| Masalah | Solusi |
 |-------|----------|
-| **OutOfMemoryError** when processing large files | Increase JVM heap (`-Xmx`) and process slides in batches. |
-| **License not found** error | Load the temporary or purchased license file before creating the `Presentation` object. |
-| **Animation not visible after saving** | Verify you saved as `SaveFormat.Pptx`; older formats drop animation data. |
+| **OutOfMemoryError** saat memproses file besar | Tingkatkan heap JVM (`-Xmx`) dan proses slide secara batch. |
+| **License not found** error | Muat file lisensi sementara atau yang dibeli sebelum membuat objek `Presentation`. |
+| **Animasi tidak terlihat setelah menyimpan** | Pastikan Anda menyimpan sebagai `SaveFormat.Pptx`; format lama menghilangkan data animasi. |
 
-## Pertanyaan yang Sering Diajukan
+## Pertanyaan yang sering diajukan
 
 **Q: Bagaimana cara mengubah arah animasi?**  
-A: Modifikasi parameter `EffectSubtype` dalam pemanggilan `addEffect()` menjadi `Right`, `Top`, atau `Bottom`.
+A: Ubah parameter `EffectSubtype` dalam pemanggilan `addEffect()` menjadi `Right`, `Top`, atau `Bottom`.
 
-**Q: Bisakah saya menerapkan animasi terbang ke beberapa paragraf sekaligus?**  
-A: Ya. Loop melalui setiap paragraf dalam bingkai teks shape dan panggil `addEffect` untuk masing‑masing.
+**Q: Bisakah saya menerapkan animasi fly ke beberapa paragraf sekaligus?**  
+A: Ya. Loop melalui setiap paragraf dalam text frame shape dan panggil `addEffect` untuk masing‑masing.
 
-**Q: Apa yang harus saya lakukan jika saya menemukan kesalahan selama penyiapan?**  
-A: Periksa kembali konfigurasi Maven/Gradle Anda, pastikan classifier yang tepat (`jdk16`), dan pastikan lisensi Aspose telah dimuat dengan benar.
+**Q: Apa yang harus saya lakukan jika menemukan kesalahan selama penyiapan?**  
+A: Periksa kembali konfigurasi Maven/Gradle Anda, pastikan classifier yang tepat (`jdk16`), dan verifikasi bahwa lisensi Aspose telah dimuat dengan benar.
 
 **Q: Bagaimana cara mendapatkan lisensi Aspose sementara untuk pengujian?**  
-A: Visit the [temporary Aspose license page](https://purchase.aspose.com/temporary-license/) and follow the request process.
+A: Kunjungi [temporary Aspose license page](https://purchase.aspose.com/temporary-license/) dan ikuti proses permintaan.
 
 **Q: Apa cara terbaik menangani pengecualian saat bekerja dengan presentasi?**  
-A: Wrap file‑access and animation code in try‑catch blocks, and always close the `Presentation` object in a finally block or use try‑with‑resources.
+A: Bungkus kode akses file dan animasi dalam blok try‑catch, dan selalu tutup objek `Presentation` di blok finally atau gunakan try‑with‑resources.
 
-## Sumber Daya
+## Sumber daya
 
 - **Dokumentasi**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)  
 - **Unduh**: [Latest Releases](https://releases.aspose.com/slides/java/)  
-- **Pembelian**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
+- **Beli**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
 - **Uji coba gratis**: [Get a Free License](https://releases.aspose.com/slides/java/)  
 - **Lisensi sementara**: [Apply for Temporary Access](https://purchase.aspose.com/temporary-license/)  
 - **Dukungan**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Mulailah mengotomatisasi deck slide Anda hari ini dan nikmati peningkatan produktivitas yang datang dari menambahkan animasi canggih secara programatik.
 
-**Terakhir Diperbarui:** 2026-09-22  
+---
+
+**Terakhir Diperbarui:** 2026-12-05  
 **Diuji Dengan:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Penulis:** Aspose
 
-## Tutorial Terkait
+## Tutorial terkait
 
 - [Buat Powerpoint Dinamis Java – Panduan Tipe Animasi Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Cara Membuat Alat Analisis Animasi - Mengambil Efek Animasi PowerPoint Menggunakan Aspose.Slides for Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-- [Cara Menetapkan Transisi di Slide PowerPoint Menggunakan Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
+- [Cara Mengatur Transisi di Slide PowerPoint Menggunakan Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

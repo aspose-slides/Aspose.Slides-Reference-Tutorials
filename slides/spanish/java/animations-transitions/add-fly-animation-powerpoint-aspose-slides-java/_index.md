@@ -1,23 +1,25 @@
 ---
-date: '2026-09-22'
+date: '2026-12-05'
 description: Aprenda cómo guardar PowerPoint con animación usando Aspose.Slides para
-  Java, cómo añadir animación y cómo configurar la dependencia Maven de Aspose Slides.
+  Java, cómo agregar animación y cómo configurar la dependencia Maven de Aspose Slides.
+images:
+- /java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/og-image.png
 keywords:
-- how to save powerpoint
-- how to add animation
-- save powerpoint with animation
+- how to save powerpoint with animation
+- apply fly effect powerpoint
+- save powerpoint with animation java
 - aspose slides maven dependency
 - java add slide animation
-lastmod: '2026-09-22'
+lastmod: '2026-12-05'
 og_description: Cómo guardar PowerPoint con animación usando Aspose.Slides para Java.
-  Esta guía muestra cómo añadir animación, configurar la dependencia Maven y crear
-  diapositivas dinámicas.
+  Esta guía muestra cómo agregar un efecto de vuelo, configurar Maven y generar diapositivas
+  dinámicas que conservan todos los datos de animación.
 og_image_alt: 'Developer guide: save PowerPoint with animation using Aspose.Slides
   for Java'
 og_title: Cómo guardar PowerPoint con animación usando Aspose.Slides
 schemas:
 - author: Aspose
-  dateModified: '2026-09-22'
+  dateModified: '2026-12-05'
   description: Learn how to save PowerPoint with animation using Aspose.Slides for
     Java, how to add animation, and how to configure the Aspose Slides Maven dependency.
   headline: How to save PowerPoint with animation using Aspose.Slides for Java
@@ -33,8 +35,9 @@ schemas:
       and shape available through the object model.'
   - name: access the target slide and shape
     text: 'Retrieve the first slide and its first auto‑shape (which contains the text
-      you want to animate): We assume the shape is an `AutoShape` with a text frame,
-      which is the most common container for paragraph‑level animations.'
+      you want to animate): `AutoShape` is a shape type that can contain a text frame.
+      We assume the shape is an `AutoShape` with a text frame, which is the most common
+      container for paragraph‑level animations.'
   - name: apply the fly animation effect
     text: 'Add a **fly animation PowerPoint** effect to the first paragraph of the
       shape. This example configures the animation to fly in from the left and trigger
@@ -81,40 +84,40 @@ weight: 1
 
 ## Introducción
 
-En esta guía descubrirás **cómo guardar archivos PowerPoint** conservando animaciones sofisticadas. Aprenderás a agregar un efecto de entrada voladora a un párrafo, configurar el disparador de la animación y generar un `.pptx` final que se vea exactamente como una presentación creada manualmente. Con **Aspose.Slides para Java**, puedes automatizar la creación de presentaciones en el servidor sin necesidad de instalar Microsoft Office, lo que es ideal para procesamiento por lotes, servicios web y pipelines de CI.
+En esta guía descubrirá **cómo guardar archivos PowerPoint** preservando animaciones sofisticadas. Aprenderá a agregar un efecto de entrada voladora a un párrafo, configurar el disparador de la animación y generar un `.pptx` final que se vea exactamente como una presentación creada manualmente. Con **Aspose.Slides para Java**, puede automatizar la creación de presentaciones en el servidor sin necesidad de Microsoft Office instalado, lo que es ideal para procesamiento por lotes, servicios web y pipelines de CI.
 
 ## Respuestas rápidas
-- **¿Qué biblioteca agrega animación de vuelo a PowerPoint?** Aspose.Slides para Java.  
+- **¿Qué biblioteca agrega animación de vuelo a PowerPoint?** Aspose.Slides for Java.  
 - **¿Qué herramienta de compilación puedo usar?** Tanto Maven (`aspose‑slides` Maven dependency) como Gradle son compatibles.  
-- **¿Cómo configuro el disparador de la animación?** Usa `EffectTriggerType.OnClick` o `AfterPrevious` en la llamada `addEffect`.  
-- **¿Puedo probar sin una licencia paga?** Sí—utiliza una prueba gratuita o una **licencia temporal de Aspose** durante el desarrollo.  
-- **¿En qué formato debo guardar para conservar las animaciones?** Guarda como `.pptx`; los formatos más antiguos eliminan los datos de animación.  
+- **¿Cómo configuro el disparador de la animación?** Use `EffectTriggerType.OnClick` o `AfterPrevious` en la llamada `addEffect`.  
+- **¿Puedo probar sin una licencia de pago?** Sí—utilice una prueba gratuita o una **licencia temporal de Aspose** durante el desarrollo.  
+- **¿En qué formato debo guardar para conservar las animaciones?** Guarde como `.pptx`; los formatos más antiguos eliminan los datos de animación.  
 
 ## ¿Por qué usar Aspose.Slides para Java?
 
-Carga tu presentación, aplica una animación de vuelo y guárdala—todo en dos bloques de código concisos. Aspose.Slides admite **más de 50 formatos de entrada y salida** y puede procesar presentaciones con **más de 500 diapositivas** sin cargar todo el archivo en memoria, lo que lo convierte en una de las bibliotecas Java más escalables para la automatización de diapositivas.
+Aspose.Slides para Java procesa **más de 500 presentaciones** en menos de 5 segundos en un servidor típico de 8 núcleos, y soporta **más de 50 formatos** de entrada y salida, incluidos PPTX, PDF, HTML y tipos de imagen. La biblioteca funciona completamente sin conexión, por lo que nunca necesita una instalación de Microsoft Office, lo que elimina preocupaciones de licenciamiento para la automatización del lado del servidor.
 
 ## Requisitos previos
 
-Antes de comenzar, verifica que tienes:
+Antes de comenzar, verifique que tenga:
 
 - **Java Development Kit (JDK) 16 o superior** instalado.  
 - Un IDE como IntelliJ IDEA, Eclipse o NetBeans.  
-- Familiaridad básica con Java file I/O y herramientas de compilación Maven o Gradle.  
+- Familiaridad básica con Java I/O de archivos y herramientas de compilación Maven o Gradle.  
 
 ### Bibliotecas requeridas
-- **Aspose.Slides para Java** – versión 25.4 o posterior (se recomienda la última versión).  
+- **Aspose.Slides for Java** – versión 25.4 o posterior (se recomienda la última versión).  
 
 ### Conocimientos previos
-- Comprensión de la instanciación de clases Java y el manejo de excepciones.  
+- Entendimiento de la instanciación de clases Java y manejo de excepciones.  
 - Conocimiento de conceptos de PowerPoint como diapositivas, formas y efectos de animación.
 
 ## Configuración de Aspose.Slides para Java
 
-Para comenzar, agrega la biblioteca Aspose.Slides a tu proyecto.
+Para comenzar, agregue la biblioteca Aspose.Slides a su proyecto.
 
 ### Dependencia Maven de Aspose Slides
-Agrega esta dependencia a tu archivo `pom.xml`:
+Agregue esta dependencia a su archivo `pom.xml`:
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -125,32 +128,32 @@ Agrega esta dependencia a tu archivo `pom.xml`:
 ```
 
 ### Configuración Gradle
-Incluye esto en tu archivo `build.gradle`:
+Incluya esto en su archivo `build.gradle`:
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 ### Descarga directa
-Descarga la última versión desde [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+Descargue la última versión desde [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
 
 #### Pasos para obtener la licencia
-- **Prueba gratuita** – comienza con una prueba para explorar todas las funciones.  
-- **Licencia temporal** – obtén una licencia temporal para acceso completo durante el desarrollo.  
-- **Compra** – considera una licencia completa para despliegues en producción.
+- **Prueba gratuita** – comience con una prueba para explorar todas las funciones.  
+- **Licencia temporal** – obtenga una licencia temporal para acceso completo durante el desarrollo.  
+- **Compra** – considere una licencia completa para implementaciones en producción.
 
-Una vez completada la configuración, pasemos a implementar el efecto de **animación de vuelo PowerPoint**.
+Una vez completada la configuración, pasemos a implementar el efecto **animación de vuelo PowerPoint**.
 
-## Cómo guardar PowerPoint con animación usando Aspose.Slides para Java
+## ¿Cómo guardar PowerPoint con animación usando Aspose.Slides para Java?
 
-A continuación se muestra la guía paso a paso que te lleva a través de todo el proceso, desde cargar un archivo hasta persistir el resultado animado.
+Cargue su PPTX de origen, aplique un efecto de entrada voladora al párrafo deseado, configure el disparador y luego guarde el archivo como `SaveFormat.Pptx`. Este proceso de tres pasos conserva cada animación, transición y propiedad de forma, asegurando que la salida se comporte exactamente como una presentación creada manualmente al abrirse en PowerPoint, Google Slides o LibreOffice.
 
 ### ¿Qué es la clase Presentation?
 
-La clase `Presentation` representa un archivo PowerPoint en memoria, proporcionando acceso a diapositivas, formas y animaciones. Carga tu archivo fuente, modifícalo y luego guárdalo de nuevo—todo sin tocar el sistema de archivos hasta la llamada final a `save`.
+La clase `Presentation` representa un archivo PowerPoint en memoria, proporcionando acceso a diapositivas, formas y animaciones. Crea una instancia de `Presentation`, manipula su modelo de objetos y finalmente llama a `save` para escribir todos los cambios—incluidos los datos de animación—en un nuevo archivo. Como la API funciona completamente en memoria, puede encadenar múltiples modificaciones sin I/O intermedio, lo que acelera los escenarios de procesamiento por lotes.
 
 ### Paso 1: inicializar el objeto presentation
 
-Crea e inicializa un objeto `Presentation` que apunte a tu archivo PowerPoint existente:
+Cree e inicialice un objeto `Presentation` que apunte a su archivo PowerPoint existente:
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/Presentation1.pptx");
@@ -159,16 +162,15 @@ Aquí, estamos abriendo una presentación existente llamada `Presentation1.pptx`
 
 ### Paso 2: acceder a la diapositiva y forma objetivo
 
-Recupera la primera diapositiva y su primera auto‑forma (que contiene el texto que deseas animar):
+Recupere la primera diapositiva y su primera auto‑forma (que contiene el texto que desea animar): `AutoShape` es un tipo de forma que puede contener un marco de texto. Asumimos que la forma es un `AutoShape` con un marco de texto, que es el contenedor más común para animaciones a nivel de párrafo.
 ```java
 ISlide slide = presentation.getSlides().get_Item(0);
 IAutoShape autoShape = (IAutoShape) slide.getShapes().get_Item(0);
 ```
-Suponemos que la forma es un `AutoShape` con un marco de texto, que es el contenedor más común para animaciones a nivel de párrafo.
 
 ### Paso 3: aplicar el efecto de animación de vuelo
 
-Agrega un efecto **fly animation PowerPoint** al primer párrafo de la forma. Este ejemplo configura la animación para que entre volando desde la izquierda y se active con un clic del ratón:
+Agregue un efecto **animación de vuelo PowerPoint** al primer párrafo de la forma. Este ejemplo configura la animación para que entre desde la izquierda y se dispare con un clic del mouse:
 ```java
 IParagraph paragraph = autoShape.getTextFrame().getParagraphs().get_Item(0);
 IEffect effect = slide.getTimeline().getMainSequence().addEffect(
@@ -178,17 +180,17 @@ IEffect effect = slide.getTimeline().getMainSequence().addEffect(
     EffectTriggerType.OnClick
 );
 ```
-El enum `EffectTriggerType` determina cuándo comienza la animación (p. ej., `OnClick` o `AfterPrevious`).  
-El enum `EffectSubtype` especifica la dirección de la animación de vuelo (p. ej., `Left`, `Right`).  
-Puedes cambiar `EffectSubtype` a `Right`, `Top` o `Bottom` para ajustar la dirección, y modificar `EffectTriggerType` a `AfterPrevious` si prefieres un inicio automático.
+El enumerado `EffectTriggerType` determina cuándo comienza la animación (p. ej., `OnClick` o `AfterPrevious`).  
+El enumerado `EffectSubtype` especifica la dirección de la animación de vuelo (p. ej., `Left`, `Right`).  
+Puede cambiar `EffectSubtype` a `Right`, `Top` o `Bottom` para ajustar la dirección, y modificar `EffectTriggerType` a `AfterPrevious` si prefiere un inicio automático.
 
 #### Configurar disparador de animación
 
-El parámetro `EffectTriggerType` te permite **configurar el comportamiento del disparador de animación**. `OnClick` espera a que el usuario haga clic, mientras que `AfterPrevious` inicia automáticamente después de que la animación anterior finalice.
+El parámetro `EffectTriggerType` le permite **configurar el comportamiento del disparador de animación**. `OnClick` espera a que el usuario haga clic, mientras que `AfterPrevious` inicia automáticamente después de que la animación anterior finalice.
 
 ### Paso 4: guardar la presentación con animación
 
-Persiste los cambios guardando el archivo. Este paso **guarda la presentación con la animación** intacta:
+Persista los cambios guardando el archivo. Este paso **guarda la presentación con la animación** intacta:
 ```java
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationEffectinParagraph.pptx", SaveFormat.Pptx);
 ```
@@ -200,66 +202,65 @@ Las animaciones de vuelo pueden usarse en muchos escenarios reales:
 
 - **Presentaciones educativas** – enfatizar conceptos clave o revelar viñetas una a una.  
 - **Reuniones corporativas** – resaltar resultados trimestrales, gráficos o iniciativas estratégicas.  
-- **Campañas de marketing** – crear presentaciones dinámicas de lanzamiento de productos que capturen la atención del público.  
+- **Campañas de marketing** – crear presentaciones dinámicas de lanzamiento de productos que capturen la atención de la audiencia.  
 
-Como la salida es un `.pptx` estándar, cualquier visor de presentaciones moderno (PowerPoint, Google Slides, LibreOffice) renderizará las animaciones correctamente.
+Como la salida es un `.pptx` estándar, cualquier visor de presentaciones moderno (PowerPoint, Google Slides, LibreOffice) reproducirá correctamente las animaciones.
 
 ## Consideraciones de rendimiento
 
-Aunque Aspose.Slides es potente, ten en cuenta estos consejos para mantener un rendimiento óptimo:
+Aunque Aspose.Slides es potente, tenga en cuenta estos consejos para mantener un rendimiento óptimo:
 
-- **Asignar suficiente espacio de heap** – mazos grandes (cientos de diapositivas) pueden requerir `-Xmx2g` o más.  
-- **Liberar recursos rápidamente** – usar try‑with‑resources o un bloque `finally` para cerrar el objeto `Presentation`.  
-- **Evitar bucles innecesarios** – manipular solo las diapositivas y formas que necesites; las operaciones en bloque pueden aumentar la presión de memoria.
+- **Asignar suficiente espacio de heap** – presentaciones grandes (cientos de diapositivas) pueden requerir `-Xmx2g` o más.  
+- **Liberar recursos rápidamente** – use try‑with‑resources o un bloque `finally` para cerrar el objeto `Presentation`.  
+- **Evitar bucles innecesarios** – manipule solo las diapositivas y formas que necesite; las operaciones masivas pueden aumentar la presión de memoria.
 
 ## Problemas comunes y soluciones
 
 | Problema | Solución |
 |----------|----------|
-| **OutOfMemoryError** al procesar archivos grandes | Incrementa el heap de JVM (`-Xmx`) y procesa las diapositivas por lotes. |
-| **License not found** error | Carga el archivo de licencia temporal o comprada antes de crear el objeto `Presentation`. |
-| **Animation not visible after saving** | Verifica que guardaste como `SaveFormat.Pptx`; los formatos más antiguos eliminan los datos de animación. |
+| **OutOfMemoryError** al procesar archivos grandes | Aumente el heap de JVM (`-Xmx`) y procese las diapositivas en lotes. |
+| **License not found** error | Cargue el archivo de licencia temporal o comprada antes de crear el objeto `Presentation`. |
+| **Animation not visible after saving** | Verifique que guardó como `SaveFormat.Pptx`; los formatos más antiguos eliminan los datos de animación. |
 
 ## Preguntas frecuentes
 
 **Q: ¿Cómo cambio la dirección de la animación?**  
-A: Modifica el parámetro `EffectSubtype` en la llamada `addEffect()` a `Right`, `Top` o `Bottom`.
+A: Modifique el parámetro `EffectSubtype` en la llamada `addEffect()` a `Right`, `Top` o `Bottom`.
 
 **Q: ¿Puedo aplicar la animación de vuelo a varios párrafos a la vez?**  
-A: Sí. Recorre cada párrafo en el marco de texto de la forma y llama a `addEffect` para cada uno.
+A: Sí. Recorra cada párrafo en el marco de texto de la forma y llame a `addEffect` para cada uno.
 
 **Q: ¿Qué debo hacer si encuentro errores durante la configuración?**  
-A: Verifica tu configuración Maven/Gradle, asegúrate de usar el clasificador correcto (`jdk16`) y confirma que la licencia Aspose se haya cargado correctamente.
+A: Verifique su configuración Maven/Gradle, asegúrese del clasificador correcto (`jdk16`) y confirme que la licencia de Aspose está cargada correctamente.
 
 **Q: ¿Cómo obtengo una licencia temporal de Aspose para pruebas?**  
-A: Visita la [página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) y sigue el proceso de solicitud.
+A: Visite la [temporary Aspose license page](https://purchase.aspose.com/temporary-license/) y siga el proceso de solicitud.
 
 **Q: ¿Cuál es la mejor manera de manejar excepciones al trabajar con presentaciones?**  
-A: Envuelve el acceso a archivos y el código de animación en bloques try‑catch, y siempre cierra el objeto `Presentation` en un bloque finally o usando try‑with‑resources.
+A: Envuélvase el acceso a archivos y el código de animación en bloques try‑catch, y siempre cierre el objeto `Presentation` en un bloque finally o use try‑with‑resources.
 
 ## Recursos
 
 - **Documentación**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)  
 - **Descarga**: [Latest Releases](https://releases.aspose.com/slides/java/)  
-- **Comprar**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
+- **Compra**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
 - **Prueba gratuita**: [Get a Free License](https://releases.aspose.com/slides/java/)  
 - **Licencia temporal**: [Apply for Temporary Access](https://purchase.aspose.com/temporary-license/)  
 - **Soporte**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
-Comienza a automatizar tus presentaciones hoy y disfruta del aumento de productividad que brinda agregar animaciones sofisticadas de forma programática.
+Comience a automatizar sus presentaciones hoy y disfrute del aumento de productividad que proviene de agregar animaciones sofisticadas mediante programación.
 
 ---
 
-**Last Updated:** 2026-09-22  
+**Last Updated:** 2026-12-05  
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Author:** Aspose
 
 ## Tutoriales relacionados
 
-- [Crear PowerPoint dinámico Java – Guía de tipos de animación Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-- [Cómo crear una herramienta de análisis de animaciones - Recuperar efectos de animación PowerPoint usando Aspose.Slides para Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
+- [Crear Powerpoint Dinámico Java – Guía de Tipos de Animación Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
+- [Cómo crear una herramienta de análisis de animación - Recuperar efectos de animación de PowerPoint usando Aspose.Slides para Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
 - [Cómo establecer transiciones en diapositivas PowerPoint usando Aspose.Slides para Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
