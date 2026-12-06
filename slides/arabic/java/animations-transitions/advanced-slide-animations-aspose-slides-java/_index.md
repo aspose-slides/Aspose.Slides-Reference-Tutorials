@@ -1,25 +1,26 @@
 ---
-date: '2026-09-28'
-description: تعلم كيفية إضافة slide animation، تغيير animation color، إخفاء objects
-  عند النقر أو بعد animation، وحفظ PPTX باستخدام Aspose.Slides Maven. يغطي هذا الدليل
-  الرسوم المتحركة المتقدمة للشرائح لمطوري Java.
+date: '2026-12-06'
+description: كيفية إضافة animation إلى شرائح PowerPoint باستخدام Aspose Slides Maven
+  لـ Java – تغيير colors، إخفاء objects عند النقر أو بعد animation، وحفظ النتيجة كملف
+  PPTX.
+images:
+- /java/animations-transitions/advanced-slide-animations-aspose-slides-java/og-image.png
 keywords:
-- aspose slides maven
-- add slide animation
-- change animation color
-- generate powerpoint java
+- how to add animation
 - hide object after animation
 - hide object on click
-lastmod: '2026-09-28'
-og_description: aspose slides maven يتيح لمطوري Java إضافة slide animation، تغيير
-  animation color، إخفاء objects عند النقر أو بعد animation، وتصدير PPTX. اتبع هذا
-  الدليل خطوة بخطوة لإنشاء عروض تقديمية ديناميكية.
+- aspose slides maven
+- java slide animation
+lastmod: '2026-12-06'
+og_description: كيفية إضافة animation باستخدام Aspose Slides Maven في Java. يوضح هذا
+  الدليل كيفية تغيير animation colors، إخفاء objects عند النقر أو بعد animation، وتصدير
+  ملف PPTX fully animated.
 og_image_alt: Guide showing how to add advanced slide animations using Aspose.Slides
   Maven for Java
-og_title: إتقان الرسوم المتحركة المتقدمة للشرائح باستخدام aspose slides maven في Java
+og_title: كيفية إضافة animation باستخدام Aspose Slides Maven في Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-06'
   description: Learn how to add slide animation, change animation color, hide objects
     on click or after animation, and save PPTX using Aspose.Slides Maven. This guide
     covers advanced slide animations for Java developers.
@@ -46,8 +47,7 @@ tags:
 - java animations
 - powerpoint generation
 - maven integration
-title: كيفية إتقان الرسوم المتحركة المتقدمة للشرائح باستخدام aspose slides maven في
-  Java
+title: كيفية إضافة animation باستخدام Aspose Slides Maven في Java
 url: /ar/java/animations-transitions/advanced-slide-animations-aspose-slides-java/
 weight: 1
 ---
@@ -56,44 +56,49 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# aspose slides maven: إتقان الرسوم المتحركة المتقدمة للشرائح في Java
+# Aspose Slides Maven: إتقان الرسوم المتحركة المتقدمة للشرائح في Java
 
-في عالم العروض التقديمية السريع اليوم، **aspose slides maven** يمنحك القدرة على إنشاء رسوم متحركة جذابة دون الحاجة إلى التعامل مع واجهات برمجة التطبيقات منخفضة المستوى. سواءً كنت تُعد محاضرة تعليمية، أو عرضًا توضيحيًا للمنتج، أو عرضًا تقديميًا للمستثمرين عالي المخاطر، فإن الرسوم المتحركة المناسبة للشرائح يمكن أن تحافظ على تركيز الجمهور وتعزز حفظ الرسالة. يشرح هذا الدليل كيفية استخدام **Aspose.Slides** للغة Java مع **Maven** لإنشاء وتخصيص وحفظ الرسوم المتحركة المتقدمة للشرائح بسرعة وبشكل موثوق.
+في عالم العروض التقديمية سريع الحركة اليوم، تعلم **كيفية إضافة الرسوم المتحركة** باستخدام Aspose Slides Maven يمنحك القدرة على إنشاء تأثيرات شرائح جذابة دون التعامل مع واجهات برمجة التطبيقات منخفضة المستوى. سواء كنت تبني محاضرة تعليمية، أو عرضًا للمنتج، أو عرضًا تقديميًا عالي المخاطر للمستثمرين، فإن الرسوم المتحركة المناسبة تحافظ على تركيز الجمهور وتعزز استيعاب الرسالة. يشرح هذا الدليل كيفية استخدام **Aspose.Slides** للغة Java مع **Maven** لإنشاء وتخصيص وحفظ الرسوم المتحركة المتقدمة للشرائح بسرعة وموثوقية.
 
-## إجابات سريعة
-- **ما هي الطريقة الأساسية لإضافة Aspose.Slides إلى مشروع Java؟** استخدم تبعية Maven `com.aspose:aspose-slides`.
-- **كيف يمكنني إخفاء كائن بعد نقرة الفأرة؟** عيّن `AfterAnimationType.HideOnNextMouseClick` على التأثير.
-- **ما هي الطريقة التي تحفظ العرض التقديمي كملف PPTX؟** `presentation.save(path, SaveFormat.Pptx)`.
-- **هل أحتاج إلى ترخيص للتطوير؟** النسخة التجريبية المجانية تكفي للتقييم؛ الترخيص مطلوب للإنتاج.
-- **هل يمكنني تغيير لون ما بعد الرسوم المتحركة؟** نعم، عن طريق تعيين `AfterAnimationType.Color` وتحديد اللون.
+## الإجابات السريعة
+- **ما هي الطريقة الأساسية لإضافة Aspose.Slides إلى مشروع Java؟** Use the Maven dependency `com.aspose:aspose-slides`.
+- **كيف يمكنني إخفاء كائن بعد نقرة الفأرة؟** Set `AfterAnimationType.HideOnNextMouseClick` on the effect.
+- **أي طريقة تحفظ العرض التقديمي كملف PPTX؟** `presentation.save(path, SaveFormat.Pptx)`.
+- **هل أحتاج إلى ترخيص للتطوير؟** A free trial works for evaluation; a license is required for production.
+- **هل يمكنني تغيير لون ما بعد الرسوم المتحركة؟** Yes, by setting `AfterAnimationType.Color` and specifying the color.
 
-## ما هو aspose slides maven؟
-تكامل Aspose.Slides مع Maven هو مجموعة من مكتبات Java تُوزَّع عبر Maven وتتيح لك إنشاء وتحرير وعرض ملفات PowerPoint برمجياً. يقوم بتجريد تنسيق ملف PowerPoint بحيث يمكنك التعامل مع الشرائح والأشكال والرسوم المتحركة باستخدام كود Java بسيط.
+## ما هو Aspose Slides Maven؟
+تكامل Aspose Slides Maven هو مجموعة من مكتبات Java تُوزَّع عبر Maven وتتيح لك إنشاء وتحرير وعرض ملفات PowerPoint برمجيًا. فهو يُجرد تنسيق ملف PowerPoint بحيث يمكنك التعامل مع الشرائح والأشكال والرسوم المتحركة باستخدام كود Java بسيط.
 
-## لماذا تهم الرسوم المتحركة المتقدمة للشرائح
-تتيح لك الرسوم المتحركة المتقدمة التحكم في التدفق البصري للعرض، وتسليط الضوء على البيانات الرئيسية، وإخفاء المشتتات في اللحظة المناسبة. باستخدام aspose slides maven تحصل على وصول برمجي إلى كل خاصية من خصائص الرسوم المتحركة، مما يتيح إنشاء شرائح ديناميكية لا يمكن لواجهة PowerPoint تحقيقها. وهذا يؤدي إلى عروض تقديمية أكثر جاذبية وكفاءة.
+## لماذا تُعد الرسوم المتحركة المتقدمة للشرائح مهمة
+تتيح لك الرسوم المتحركة المتقدمة للشرائح التحكم في التدفق البصري للعرض، وتبرز البيانات الرئيسية، وتخفي المشتتات في اللحظة المناسبة. **Aspose.Slides يدعم أكثر من 50 تنسيقًا للإدخال والإخراج** ويمكنه معالجة عروض تقديمية مكونة من مئات الصفحات دون تحميل الملف بالكامل في الذاكرة، مما يوفر تشغيلًا سلسًا حتى على الأجهزة ذات الموارد المحدودة.
+
+## كيفية إضافة رسوم متحركة إلى شريحة
+IEffect يمثل تأثيرًا متحركًا يُطبق على شكل في شريحة.  
+AfterAnimationType يحدد ما يحدث للشكل بعد اكتمال الرسوم المتحركة.  
+قم بتحميل عرض تقديمي، حدد الشريحة المستهدفة، وأضف `IEffect` إلى التسلسل الرئيسي لها. ثم اضبط `AfterAnimationType` المطلوب — مثل `HideOnNextMouseClick` أو `Color` أو `HideAfterAnimation` — ويمكنك اختيارياً تكوين خصائص مثل لون التعبئة. أخيرًا، احفظ العرض باستخدام `SaveFormat.Pptx` للحفاظ على جميع التأثيرات.
 
 ## ما ستتعلمه
-- **Loading presentations** – تحميل الملفات الموجودة بسلاسة.  
-- **Manipulating slides** – استنساخ الشرائح وإضافتها كشرائح جديدة.  
-- **Customizing animations** – تغيير تأثيرات الرسوم المتحركة، الإخفاء عند النقر، تغيير الألوان، والإخفاء بعد الرسوم المتحركة.  
-- **Saving presentations** – تصدير العرض المعدل كملف PPTX.
+- **تحميل العروض التقديمية** – تحميل الملفات الموجودة بسلاسة.  
+- **معالجة الشرائح** – استنساخ الشرائح وإضافتها كجديدة.  
+- **تخصيص الرسوم المتحركة** – تغيير تأثيرات الرسوم المتحركة، الإخفاء عند النقر، تغيير الألوان، والإخفاء بعد الرسوم المتحركة.  
+- **حفظ العروض التقديمية** – تصدير المجموعة المعدلة كملف PPTX.
 
 ## المتطلبات المسبقة
 
-### المكتبات والتبعيات المطلوبة
-- Java Development Kit (JDK) 16 أو أعلى
-- مكتبة **Aspose.Slides for Java** (مضافة عبر Maven أو Gradle أو التحميل المباشر)
+### المكتبات والاعتمادات المطلوبة
+- Java Development Kit (JDK) 16 أو أعلى  
+- **Aspose.Slides for Java** المكتبة (مضافة عبر Maven أو Gradle أو التحميل المباشر)
 
 ### متطلبات إعداد البيئة
-قم بتهيئة Maven أو Gradle لإدارة تبعية Aspose.Slides.
+قم بتهيئة Maven أو Gradle لإدارة اعتماد Aspose.Slides.
 
 ### المتطلبات المعرفية
-معرفة أساسية ببرمجة Java ومفاهيم التعامل مع الملفات.
+مفاهيم برمجة Java الأساسية ومفاهيم التعامل مع الملفات.
 
 ## إعداد Aspose.Slides للغة Java
 
-فيما يلي ثلاث طرق مدعومة لإدخال Aspose.Slides إلى مشروعك.
+فيما يلي الطرق الثلاث المدعومة لإدخال Aspose.Slides إلى مشروعك.
 
 **Maven:**  
 ```xml
@@ -110,11 +115,11 @@ weight: 1
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
-**التنزيل المباشر:**  
-قم بتنزيل أحدث إصدار من [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+**التحميل المباشر:**  
+Download the latest release from [إصدارات Aspose.Slides للغة Java](https://releases.aspose.com/slides/java/).
 
 ### الترخيص
-ابدأ بنسخة تجريبية مجانية أو احصل على ترخيص مؤقت للوصول الكامل إلى الميزات. الترخيص المشتراة يزيل قيود التقييم.
+ابدأ بتجربة مجانية أو احصل على ترخيص مؤقت للوصول إلى جميع الميزات. الترخيص المشتري يزيل قيود التقييم.
 
 ### التهيئة الأساسية والإعداد
 ```java
@@ -125,15 +130,16 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-## كيفية استخدام aspose slides maven للرسوم المتحركة المتقدمة للشرائح
-لتطبيق الرسوم المتحركة المتقدمة، قم أولاً بتحميل كائن Presentation، حدد الشريحة المستهدفة، وأضف IEffect إلى التسلسل الرئيسي لها. ثم عيّن نوع AfterAnimationType المطلوب—مثل HideOnNextMouseClick أو Color أو HideAfterAnimation—واختياريًا اضبط خصائص مثل لون التعبئة. أخيرًا، احفظ العرض باستخدام SaveFormat.Pptx للحفاظ على جميع التأثيرات.
+## كيفية استخدام Aspose Slides Maven للرسوم المتحركة المتقدمة للشرائح
+قم بتحميل كائن `Presentation`، حدد الشريحة المستهدفة، وأضف `IEffect` إلى تسلسلها الرئيسي. ثم اضبط `AfterAnimationType` المطلوب — مثل `HideOnNextMouseClick` أو `Color` أو `HideAfterAnimation` — ويمكنك اختيارياً تكوين خصائص مثل لون التعبئة. أخيرًا، احفظ العرض باستخدام `SaveFormat.Pptx` للحفاظ على جميع التأثيرات.
 
 ### الميزة 1: تحميل عرض تقديمي
+
 #### نظرة عامة
 تحميل عرض تقديمي موجود هو الخطوة الأولى لأي تعديل.
 
-#### تعريف
-`Presentation` هي الفئة الأساسية في Aspose.Slides التي تمثل ملف PowerPoint في الذاكرة، وتوفر الوصول إلى الشرائح والأشكال وجداول الرسوم المتحركة.
+#### تعريف العنصر
+Presentation هي الفئة الأساسية التي تحتفظ بملف PowerPoint بالكامل في الذاكرة.
 
 #### تنفيذ خطوة بخطوة
 **تحميل العرض**  
@@ -156,14 +162,15 @@ try {
     cleanup(pres);
 }
 ```  
-*لماذا هذا مهم؟* إدارة الموارد بشكل صحيح تمنع تسرب الذاكرة، خاصةً عند التعامل مع عروض كبيرة.
+*لماذا هذا مهم؟* إدارة الموارد بشكل صحيح تمنع تسرب الذاكرة، خاصة عند التعامل مع عروض تقديمية كبيرة.
 
 ### الميزة 2: إضافة شريحة جديدة واستنساخ شريحة موجودة (create new slide java)
-#### نظرة عامة
-يسمح لك استنساخ الشرائح بإعادة استخدام المحتوى دون الحاجة إلى بنائه من الصفر، وهو أمر شائع عندما تريد **create new slide java** برمجيًا.
 
-#### تعريف
-`ISlide` تمثل شريحة واحدة داخل `Presentation`؛ استنساخها ينشئ نسخة مطابقة لجميع الأشكال والرسوم المتحركة وإعدادات التخطيط.
+#### نظرة عامة
+استنساخ الشرائح يتيح لك إعادة استخدام المحتوى دون إعادة بنائه من الصفر، وهو احتياج شائع عندما تريد **إنشاء شريحة جديدة java** برمجيًا.
+
+#### تعريف العنصر
+ISlide تمثل شريحة واحدة داخل `Presentation`.
 
 #### تنفيذ خطوة بخطوة
 **استنساخ الشريحة**  
@@ -179,11 +186,12 @@ try {
 ```
 
 ### الميزة 3: تغيير نوع ما بعد الرسوم المتحركة إلى “إخفاء عند النقر التالي للماوس” (hide on click java)
+
 #### نظرة عامة
 إخفاء كائن بعد النقر التالي للماوس للحفاظ على تركيز الجمهور على المحتوى الجديد.
 
-#### تعريف
-`AfterAnimationType.HideOnNextMouseClick` يوجه محرك الشريحة لجعل الشكل المستهدف غير مرئي في اللحظة التي ينقر فيها المستخدم مرة أخرى.
+#### تعريف العنصر
+AfterAnimationType.HideOnNextMouseClick يخفي الشكل عند حدوث النقر التالي للماوس.
 
 #### تنفيذ خطوة بخطوة
 **تغيير تأثير الرسوم المتحركة**  
@@ -204,11 +212,12 @@ try {
 ```
 
 ### الميزة 4: تغيير نوع ما بعد الرسوم المتحركة إلى “لون” وتعيين خاصية اللون (change animation color java)
+
 #### نظرة عامة
 تطبيق تغيير اللون بعد انتهاء الرسوم المتحركة لجذب الانتباه.
 
-#### تعريف
-`AfterAnimationType.Color` يتيح لك تحديد لون تعبئة نهائي لشكل ما بمجرد اكتمال الرسوم المتحركة.
+#### تعريف العنصر
+AfterAnimationType.Color يغيّر لون تعبئة الشكل بعد انتهاء الرسوم المتحركة.
 
 #### تنفيذ خطوة بخطوة
 **تعيين لون الرسوم المتحركة**  
@@ -231,11 +240,12 @@ try {
 ```
 
 ### الميزة 5: تغيير نوع ما بعد الرسوم المتحركة إلى “إخفاء بعد الرسوم المتحركة”
-#### نظرة عامة
-إخفاء كائن تلقائيًا بمجرد اكتمال الرسوم المتحركة للحصول على انتقال نظيف.
 
-#### تعريف
-`AfterAnimationType.HideAfterAnimation` يزيل الشكل من العرض فورًا بعد انتهاء التأثير المرتبط.
+#### نظرة عامة
+إخفاء الكائن تلقائيًا بمجرد اكتمال الرسوم المتحركة للحصول على انتقال نظيف.
+
+#### تعريف العنصر
+AfterAnimationType.HideAfterAnimation يجعل الشكل غير مرئي فور انتهاء الرسوم المتحركة.
 
 #### تنفيذ خطوة بخطوة
 **تنفيذ الإخفاء بعد الرسوم المتحركة**  
@@ -256,11 +266,12 @@ try {
 ```
 
 ### الميزة 6: حفظ العرض التقديمي
-#### نظرة عامة
-حفظ جميع التغييرات عن طريق حفظ الملف بصيغة PPTX.
 
-#### تعريف
-`presentation.save(path, SaveFormat.Pptx)` يكتب كائن `Presentation` الموجود في الذاكرة إلى ملف PowerPoint، باستخدام صيغة PPTX التي تحتفظ بجميع الرسوم المتحركة والوسائط.
+#### نظرة عامة
+حفظ جميع التغييرات عن طريق حفظ الملف كملف PPTX.
+
+#### تعريف العنصر
+SaveFormat.Pptx هو قيمة التعداد التي تكتب العرض التقديمي كملف PPTX.
 
 #### تنفيذ خطوة بخطوة
 **حفظ العرض**  
@@ -277,56 +288,56 @@ try {
 }
 ```
 
-## التطبيقات العملية
-- **Educational presentations** – إبراز المفاهيم الرئيسية باستخدام رسوم متحركة لتغيير اللون.  
-- **Business meetings** – إخفاء الرسومات الداعمة بعد النقر للحفاظ على تركيز المستمع.  
-- **Product launches** – كشف الميزات ديناميكيًا باستخدام تأثيرات الإخفاء بعد الرسوم المتحركة.
+## تطبيقات عملية
+- **العروض التعليمية** – إبراز المفاهيم الرئيسية باستخدام رسوم متحركة لتغيير اللون.  
+- **اجتماعات الأعمال** – إخفاء الرسومات الداعمة بعد النقر للحفاظ على التركيز على المتحدث.  
+- **إطلاق المنتجات** – كشف الميزات ديناميكيًا باستخدام تأثيرات الإخفاء بعد الرسوم المتحركة.
 
 ## اعتبارات الأداء
-- التخلص من كائنات `Presentation` بسرعة.  
-- استخدام أحدث نسخة من Aspose.Slides لتحسين الأداء.  
-- مراقبة استهلاك الذاكرة (heap) في Java عند معالجة عروض كبيرة؛ يمكن لـ Aspose.Slides بث ملفات مئات الصفحات دون استهلاك كامل الذاكرة.
+- تخلص من كائنات `Presentation` بسرعة.  
+- استخدم أحدث نسخة من Aspose.Slides لتحسين الأداء.  
+- راقب استخدام ذاكرة Java heap عند معالجة عروض تقديمية كبيرة؛ يمكن لـ Aspose.Slides بث ملفات مئات الصفحات دون استهلاك كامل للذاكرة.
 
 ## المشكلات الشائعة والحلول
+
 | المشكلة | الحل |
 |-------|----------|
-| **Memory leak after many slide operations** | دائمًا استدعِ `presentation.dispose()` داخل كتلة `finally` (كما هو موضح). |
-| **Animation type not applied** | تأكد من أنك تتعامل مع `ISequence` الصحيح (التسلسل الرئيسي) وأن التأثير موجود على الشريحة. |
-| **Saved file is corrupted** | تأكد من وجود دليل المسار الناتج وأن لديك أذونات كتابة. |
+| **تسرب الذاكرة بعد عمليات كثيرة على الشرائح** | دائمًا استدعِ `presentation.dispose()` داخل كتلة `finally` (كما هو موضح). |
+| **نوع الرسوم المتحركة غير مطبق** | تحقق من أنك تت iterates over الـ `ISequence` الصحيح (التسلسل الرئيسي) وأن التأثير موجود على الشريحة. |
+| **الملف المحفوظ تالف** | تأكد من وجود دليل مسار الإخراج ولديك أذونات كتابة. |
 
 ## الأسئلة المتكررة
 
-**س: كيف يمكنني إضافة رسوم متحركة إلى شكل تم إنشاؤه حديثًا؟**  
-ج: بعد إضافة الشكل إلى الشريحة، أنشئ `IEffect` عبر `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` ثم عيّن `AfterAnimationType` المطلوب.
+**Q: كيف أضيف رسومًا متحركة إلى شكل تم إنشاؤه حديثًا؟**  
+A: بعد إضافة الشكل إلى الشريحة، أنشئ `IEffect` عبر `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` ثم اضبط `AfterAnimationType` المطلوب.
 
-**س: هل يمكنني تغيير لون ما بعد الرسوم المتحركة إلى شيء غير الأخضر؟**  
-ج: بالتأكيد – استبدل `Color.GREEN` بأي قيمة `java.awt.Color`، مثل `Color.RED` أو `new Color(255, 165, 0)` للبرتقالي.
+**Q: هل يمكنني تغيير لون ما بعد الرسوم المتحركة إلى شيء غير الأخضر؟**  
+A: بالطبع – استبدل `Color.GREEN` بأي قيمة `java.awt.Color`، مثل `Color.RED` أو `new Color(255, 165, 0)` للبرتقالي.
 
-**س: هل يدعم “hide on click java” جميع كائنات الشرائح؟**  
-ج: نعم، أي `IShape` لديه `IEffect` مرتبط يمكنه استخدام `AfterAnimationType.HideOnNextMouseClick`.
+**Q: هل “hide on click java” مدعوم على جميع كائنات الشريحة؟**  
+A: نعم، أي `IShape` لديها `IEffect` مرتبط يمكنه استخدام `AfterAnimationType.HideOnNextMouseClick`.
 
-**س: هل أحتاج إلى ترخيص منفصل لكل بيئة نشر؟**  
-ج: ترخيص واحد يغطي جميع البيئات (التطوير، الاختبار، الإنتاج) طالما أنك تلتزم بشروط الترخيص.
+**Q: هل أحتاج إلى ترخيص منفصل لكل بيئة نشر؟**  
+A: ترخيص واحد يغطي جميع البيئات (التطوير، الاختبار، الإنتاج) طالما أنك تلتزم بشروط الترخيص.
 
-**س: ما هو إصدار Aspose.Slides المطلوب لهذه الميزات؟**  
-ج: الأمثلة تستهدف Aspose.Slides 25.4 (jdk16) لكن الإصدارات السابقة 24.x تدعم أيضًا واجهات برمجة التطبيقات المعروضة.
+**Q: ما إصدار Aspose.Slides المطلوب لهذه الميزات؟**  
+A: الأمثلة تستهدف Aspose.Slides 25.4 (jdk16) لكن الإصدارات السابقة 24.x تدعم أيضًا واجهات برمجة التطبيقات المعروضة.
 
 ---
 
-**آخر تحديث:** 2026-09-28  
+**آخر تحديث:** 2026-12-06  
 **تم الاختبار مع:** Aspose.Slides 25.4 (jdk16)  
 **المؤلف:** Aspose
 
 ## دروس ذات صلة
 
 - [إضافة رسوم متحركة إلى مخطط PowerPoint باستخدام Aspose.Slides للغة Java – دليل خطوة بخطوة](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-- [إضافة حركة طيران إلى PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
+- [إضافة حركة طيران إلى PowerPoint باستخدام Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [إنشاء PowerPoint ديناميكي Java – دليل أنواع الرسوم المتحركة في Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}

@@ -1,27 +1,26 @@
 ---
-date: '2026-09-28'
-description: Μάθετε πώς να προσθέτετε slide animation, να αλλάζετε animation color,
-  να κρύβετε objects on click ή after animation, και να αποθηκεύετε PPTX χρησιμοποιώντας
-  Aspose.Slides Maven. Αυτός ο οδηγός καλύπτει προχωρημένες slide animations για προγραμματιστές
-  Java.
+date: '2026-12-06'
+description: Πώς να προσθέσετε animation σε διαφάνειες PowerPoint χρησιμοποιώντας
+  Aspose Slides Maven για Java – αλλαγή χρωμάτων, απόκρυψη αντικειμένων on click ή
+  after animation, και αποθήκευση του αποτελέσματος ως PPTX.
+images:
+- /java/animations-transitions/advanced-slide-animations-aspose-slides-java/og-image.png
 keywords:
-- aspose slides maven
-- add slide animation
-- change animation color
-- generate powerpoint java
+- how to add animation
 - hide object after animation
 - hide object on click
-lastmod: '2026-09-28'
-og_description: aspose slides maven επιτρέπει στους προγραμματιστές Java να προσθέτουν
-  slide animation, να αλλάζουν animation color, να κρύβουν objects on click ή after
-  animation, και να εξάγουν PPTX. Ακολουθήστε αυτόν τον οδηγό βήμα‑βήμα για να δημιουργήσετε
-  δυναμικές παρουσιάσεις.
+- aspose slides maven
+- java slide animation
+lastmod: '2026-12-06'
+og_description: Πώς να προσθέσετε animation με Aspose Slides Maven σε Java. Αυτός
+  ο οδηγός σας δείχνει πώς να αλλάξετε χρώματα animation, να αποκρύψετε αντικείμενα
+  on click ή after animation, και να εξάγετε ένα πλήρως animated αρχείο PPTX.
 og_image_alt: Guide showing how to add advanced slide animations using Aspose.Slides
   Maven for Java
-og_title: Κατακτήστε τις προχωρημένες slide animations με aspose slides maven σε Java
+og_title: Πώς να προσθέσετε animation με Aspose Slides Maven σε Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-06'
   description: Learn how to add slide animation, change animation color, hide objects
     on click or after animation, and save PPTX using Aspose.Slides Maven. This guide
     covers advanced slide animations for Java developers.
@@ -48,8 +47,7 @@ tags:
 - java animations
 - powerpoint generation
 - maven integration
-title: Πώς να κατακτήσετε τις προχωρημένες slide animations με aspose slides maven
-  σε Java
+title: Πώς να προσθέσετε animation με Aspose Slides Maven σε Java
 url: /el/java/animations-transitions/advanced-slide-animations-aspose-slides-java/
 weight: 1
 ---
@@ -58,44 +56,49 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# aspose slides maven: κύριες προχωρημένες κινήσεις διαφανειών σε Java
+# Aspose Slides Maven: κυριαρχήστε στις προχωρημένες κινήσεις διαφανειών σε Java
 
-Στον σημερινό ταχύτατο κόσμο των παρουσιάσεων, **aspose slides maven** σας δίνει τη δυνατότητα να δημιουργείτε εντυπωσιακές κινήσεις χωρίς να παλεύετε με χαμηλού επιπέδου APIs. Είτε δημιουργείτε μια εκπαιδευτική διάλεξη, μια παρουσίαση προϊόντος ή μια υψηλού κινδύνου παρουσίαση σε επενδυτές, η σωστή κίνηση διαφάνειας μπορεί να κρατήσει το κοινό σας συγκεντρωμένο και να ενισχύσει τη διατήρηση του μηνύματος. Αυτός ο οδηγός σας καθοδηγεί στη χρήση του **Aspose.Slides** για Java με **Maven** για να δημιουργήσετε, προσαρμόσετε και αποθηκεύσετε προχωρημένες κινήσεις διαφανειών γρήγορα και αξιόπιστα.
+Στον σημερινό ταχύτατο κόσμο των παρουσιάσεων, η εκμάθηση **πώς να προσθέσετε κίνηση** με το Aspose Slides Maven σας δίνει τη δυνατότητα να δημιουργήσετε εντυπωσιακά εφέ διαφανειών χωρίς να ασχοληθείτε με χαμηλού επιπέδου API. Είτε δημιουργείτε εκπαιδευτικό μάθημα, μια παρουσίαση προϊόντος ή μια παρουσίαση υψηλού κινδύνου για επενδυτές, η σωστή κίνηση διατηρεί το κοινό συγκεντρωμένο και ενισχύει τη διατήρηση του μηνύματος. Αυτός ο οδηγός σας καθοδηγεί στη χρήση του **Aspose.Slides** για Java με **Maven** για τη γρήγορη και αξιόπιστη δημιουργία, προσαρμογή και αποθήκευση προχωρημένων κινήσεων διαφανειών.
 
 ## Γρήγορες απαντήσεις
-- **Ποιος είναι ο κύριος τρόπος για να προσθέσετε το Aspose.Slides σε ένα έργο Java;** Use the Maven dependency `com.aspose:aspose-slides`.
-- **Πώς μπορώ να κρύψω ένα αντικείμενο μετά από κλικ του ποντικιού;** Set `AfterAnimationType.HideOnNextMouseClick` on the effect.
+- **Ποιος είναι ο κύριος τρόπος προσθήκης του Aspose.Slides σε ένα έργο Java;** Χρησιμοποιήστε την εξάρτηση Maven `com.aspose:aspose-slides`.
+- **Πώς μπορώ να κρύψω ένα αντικείμενο μετά από κλικ του ποντικιού;** Ορίστε `AfterAnimationType.HideOnNextMouseClick` στο εφέ.
 - **Ποια μέθοδος αποθηκεύει μια παρουσίαση ως PPTX;** `presentation.save(path, SaveFormat.Pptx)`.
-- **Χρειάζομαι άδεια για ανάπτυξη;** A free trial works for evaluation; a license is required for production.
-- **Μπορώ να αλλάξω το χρώμα μετά την κίνηση;** Yes, by setting `AfterAnimationType.Color` and specifying the color.
+- **Χρειάζομαι άδεια για ανάπτυξη;** Μια δωρεάν δοκιμή λειτουργεί για αξιολόγηση· απαιτείται άδεια για παραγωγή.
+- **Μπορώ να αλλάξω το χρώμα μετά την κίνηση;** Ναι, ορίζοντας `AfterAnimationType.Color` και καθορίζοντας το χρώμα.
 
-## Τι είναι το aspose slides maven;
-Aspose.Slides Maven integration is a set of Java libraries delivered via Maven that lets you programmatically create, edit, and render PowerPoint files. It abstracts the PowerPoint file format so you can manipulate slides, shapes, and animations using plain Java code.
+## Τι είναι το Aspose Slides Maven;
+Η ενσωμάτωση Aspose Slides Maven είναι ένα σύνολο βιβλιοθηκών Java που διανέμεται μέσω Maven και σας επιτρέπει να δημιουργείτε, επεξεργάζεστε και αποδίδετε αρχεία PowerPoint προγραμματιστικά. Απομονώνει τη μορφή αρχείου PowerPoint ώστε να μπορείτε να χειρίζεστε διαφάνειες, σχήματα και κινήσεις με απλό κώδικα Java.
 
-## Γιατί οι προχωρημένες κινήσεις διαφανειών είναι σημαντικές
-Advanced animations let you control the visual flow of a deck, highlight key data, and hide distractions at the right moment. With aspose slides maven you gain programmatic access to every animation property, enabling dynamic slide generation that the PowerPoint UI cannot achieve. This results in more engaging and efficient presentations.
+## Γιατί είναι σημαντικές οι προχωρημένες κινήσεις διαφανειών
+Οι προχωρημένες κινήσεις διαφανειών σας επιτρέπουν να ελέγχετε τη οπτική ροή μιας παρουσίασης, να τονίζετε κρίσιμα δεδομένα και να κρύβετε περισπασμούς τη σωστή στιγμή. **Το Aspose.Slides υποστηρίζει 50+ μορφές εισόδου και εξόδου** και μπορεί να επεξεργαστεί παρουσιάσεις εκατοντάδων σελίδων χωρίς να φορτώνει ολόκληρο το αρχείο στη μνήμη, προσφέροντας ομαλή αναπαραγωγή ακόμη και σε μέτρια υλικό.
+
+## Πώς να προσθέσετε κίνηση σε μια διαφάνεια
+Το IEffect αντιπροσωπεύει ένα εφέ κίνησης που εφαρμόζεται σε ένα σχήμα σε μια διαφάνεια.  
+Το AfterAnimationType καθορίζει τι συμβαίνει με ένα σχήμα μετά την ολοκλήρωση της κίνησής του.  
+Φορτώστε μια παρουσίαση, εντοπίστε τη διαφάνεια-στόχο και προσθέστε ένα `IEffect` στην κύρια ακολουθία της. Στη συνέχεια ορίστε το επιθυμητό `AfterAnimationType`—όπως `HideOnNextMouseClick`, `Color` ή `HideAfterAnimation`—και προαιρετικά διαμορφώστε ιδιότητες όπως το χρώμα γεμίσματος. Τέλος, αποθηκεύστε την παρουσίαση με `SaveFormat.Pptx` για να διατηρηθούν όλα τα εφέ.
 
 ## Τι θα μάθετε
-- **Φόρτωση παρουσιάσεων** – Seamlessly load existing files.  
-- **Διαχείριση διαφανειών** – Clone slides and add them as new ones.  
-- **Προσαρμογή κινήσεων** – Change animation effects, hide on click, change colors, and hide after animation.  
-- **Αποθήκευση παρουσιάσεων** – Export the edited deck as PPTX.
+- **Φόρτωση παρουσιάσεων** – Φορτώστε άψογα υπάρχοντα αρχεία.  
+- **Διαχείριση διαφανειών** – Κλωνοποιήστε διαφάνειες και προσθέστε τις ως νέες.  
+- **Προσαρμογή κινήσεων** – Αλλάξτε εφέ κίνησης, κρύψτε με κλικ, αλλάξτε χρώματα και κρύψτε μετά την κίνηση.  
+- **Αποθήκευση παρουσιάσεων** – Εξαγάγετε το επεξεργασμένο deck ως PPTX.
 
 ## Προαπαιτούμενα
 
 ### Απαιτούμενες βιβλιοθήκες και εξαρτήσεις
 - Java Development Kit (JDK) 16 ή νεότερο  
-- **Aspose.Slides for Java** βιβλιοθήκη (προστέθηκε μέσω Maven, Gradle ή άμεσης λήψης)
+- **Βιβλιοθήκη Aspose.Slides for Java** (προστέθηκε μέσω Maven, Gradle ή άμεσης λήψης)
 
 ### Απαιτήσεις ρύθμισης περιβάλλοντος
-Configure Maven or Gradle to manage the Aspose.Slides dependency.
+Διαμορφώστε το Maven ή το Gradle για τη διαχείριση της εξάρτησης Aspose.Slides.
 
 ### Προαπαιτούμενες γνώσεις
-Basic Java programming and file‑handling concepts.
+Βασικές γνώσεις προγραμματισμού Java και έννοιες διαχείρισης αρχείων.
 
 ## Ρύθμιση Aspose.Slides για Java
 
-Below are the three supported ways to bring Aspose.Slides into your project.
+Παρακάτω παρουσιάζονται οι τρεις υποστηριζόμενοι τρόποι για να ενσωματώσετε το Aspose.Slides στο έργο σας.
 
 **Maven:**  
 ```xml
@@ -113,10 +116,10 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ```
 
 **Άμεση λήψη:**  
-Download the latest release from [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+Κατεβάστε την τελευταία έκδοση από [Απελευθερώσεις Aspose.Slides για Java](https://releases.aspose.com/slides/java/).
 
-### Άδεια χρήσης
-Start with a free trial or obtain a temporary license for full feature access. A purchased license removes evaluation limitations.
+### Άδεια
+Ξεκινήστε με μια δωρεάν δοκιμή ή αποκτήστε προσωρινή άδεια για πλήρη πρόσβαση σε όλες τις δυνατότητες. Μια αγορασμένη άδεια αφαιρεί τους περιορισμούς αξιολόγησης.
 
 ### Βασική αρχικοποίηση και ρύθμιση
 ```java
@@ -127,19 +130,19 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-## Πώς να χρησιμοποιήσετε το aspose slides maven για προχωρημένες κινήσεις διαφανειών
-To apply advanced animations, first load a Presentation object, locate the target slide, and add an IEffect to its main sequence. Then set the desired AfterAnimationType—such as HideOnNextMouseClick, Color, or HideAfterAnimation—and optionally configure properties like fill color. Finally, save the presentation with SaveFormat.Pptx to preserve all effects.
+## Πώς να χρησιμοποιήσετε το Aspose Slides Maven για προχωρημένες κινήσεις διαφανειών
+Φορτώστε ένα αντικείμενο `Presentation`, εντοπίστε τη διαφάνεια-στόχο και προσθέστε ένα `IEffect` στην κύρια ακολουθία της. Στη συνέχεια ορίστε το επιθυμητό `AfterAnimationType`—όπως `HideOnNextMouseClick`, `Color` ή `HideAfterAnimation`—και προαιρετικά διαμορφώστε ιδιότητες όπως το χρώμα γεμίσματος. Τέλος, αποθηκεύστε την παρουσίαση με `SaveFormat.Pptx` για να διατηρηθούν όλα τα εφέ.
 
 ### Χαρακτηριστικό 1: φόρτωση παρουσίασης
 
 #### Επισκόπηση
-Loading an existing presentation is the first step for any manipulation.
+Η φόρτωση μιας υπάρχουσας παρουσίασης είναι το πρώτο βήμα για οποιαδήποτε επεξεργασία.
 
-#### Ορισμός
-`Presentation` is Aspose.Slides' core class that represents a PowerPoint file in memory, providing access to slides, shapes, and animation timelines.
+#### Anchor ορισμού
+Το Presentation είναι η κύρια κλάση που κρατά όλο το αρχείο PowerPoint στη μνήμη.
 
 #### Υλοποίηση βήμα‑βήμα
-**Load presentation**  
+**Φόρτωση παρουσίασης**  
 ```java
 import com.aspose.slides.*;
 
@@ -147,7 +150,7 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-**Cleanup resources**  
+**Καθαρισμός πόρων**  
 ```java
 void cleanup(Presentation pres) {
     if (pres != null) pres.dispose();
@@ -159,18 +162,18 @@ try {
     cleanup(pres);
 }
 ```  
-*Γιατί είναι σημαντικό αυτό;* Proper resource management prevents memory leaks, especially when handling large decks.
+*Γιατί είναι σημαντικό αυτό;* Η σωστή διαχείριση πόρων αποτρέπει διαρροές μνήμης, ειδικά όταν επεξεργάζεστε μεγάλες παρουσιάσεις.
 
 ### Χαρακτηριστικό 2: προσθήκη νέας διαφάνειας και κλωνοποίηση υπάρχουσας (create new slide java)
 
 #### Επισκόπηση
-Cloning slides lets you reuse content without rebuilding it from scratch, a common need when you want to **create new slide java** programmatically.
+Η κλωνοποίηση διαφανειών σας επιτρέπει να επαναχρησιμοποιήσετε περιεχόμενο χωρίς να το ξαναχτίζετε από την αρχή, μια κοινή ανάγκη όταν θέλετε να **create new slide java** προγραμματιστικά.
 
-#### Ορισμός
-`ISlide` represents a single slide within a `Presentation`; cloning it creates an exact copy of all shapes, animations, and layout settings.
+#### Anchor ορισμού
+Το ISlide αντιπροσωπεύει μια μοναδική διαφάνεια μέσα σε ένα `Presentation`.
 
 #### Υλοποίηση βήμα‑βήμα
-**Clone slide**  
+**Κλωνοποίηση διαφάνειας**  
 ```java
 import com.aspose.slides.*;
 
@@ -182,16 +185,16 @@ try {
 }
 ```
 
-### Χαρακτηριστικό 3: αλλαγή τύπου μετά‑κίνησης σε «απόκρυψη με το επόμενο κλικ του ποντικιού» (hide on click java)
+### Χαρακτηριστικό 3: αλλαγή τύπου μετά‑κίνησης σε “hide on next mouse click” (hide on click java)
 
 #### Επισκόπηση
-Hide an object after the next mouse click to keep the audience’s focus on new content.
+Κρύψτε ένα αντικείμενο μετά το επόμενο κλικ του ποντικιού για να διατηρήσετε την προσοχή του κοινού στο νέο περιεχόμενο.
 
-#### Ορισμός
-`AfterAnimationType.HideOnNextMouseClick` instructs the slide engine to make the target shape invisible the moment the user clicks the next time.
+#### Anchor ορισμού
+Το AfterAnimationType.HideOnNextMouseClick κρύβει το σχήμα όταν πραγματοποιηθεί το επόμενο κλικ του ποντικιού.
 
 #### Υλοποίηση βήμα‑βήμα
-**Change animation effect**  
+**Αλλαγή εφέ κίνησης**  
 ```java
 import com.aspose.slides.*;
 
@@ -208,16 +211,16 @@ try {
 }
 ```
 
-### Χαρακτηριστικό 4: αλλαγή τύπου μετά‑κίνησης σε «χρώμα» και ορισμός ιδιότητας χρώματος (change animation color java)
+### Χαρακτηριστικό 4: αλλαγή τύπου μετά‑κίνησης σε “color” και ορισμός ιδιότητας χρώματος (change animation color java)
 
 #### Επισκόπηση
-Apply a color change after an animation finishes to draw attention.
+Εφαρμόστε αλλαγή χρώματος μετά το τέλος μιας κίνησης για να τραβήξετε την προσοχή.
 
-#### Ορισμός
-`AfterAnimationType.Color` lets you specify a final fill color for a shape once its animation completes.
+#### Anchor ορισμού
+Το AfterAnimationType.Color αλλάζει το χρώμα γεμίσματος του σχήματος μετά το τέλος της κίνησης.
 
 #### Υλοποίηση βήμα‑βήμα
-**Set animation color**  
+**Ορισμός χρώματος κίνησης**  
 ```java
 import com.aspose.slides.*;
 import java.awt.Color;
@@ -236,16 +239,16 @@ try {
 }
 ```
 
-### Χαρακτηριστικό 5: αλλαγή τύπου μετά‑κίνησης σε «απόκρυψη μετά την κίνηση»
+### Χαρακτηριστικό 5: αλλαγή τύπου μετά‑κίνησης σε “hide after animation”
 
 #### Επισκόπηση
-Automatically hide an object once its animation completes for a clean transition.
+Αυτόματα κρύψτε ένα αντικείμενο μόλις ολοκληρωθεί η κίνησή του για μια καθαρή μετάβαση.
 
-#### Ορισμός
-`AfterAnimationType.HideAfterAnimation` removes the shape from view immediately after the associated effect finishes playing.
+#### Anchor ορισμού
+Το AfterAnimationType.HideAfterAnimation κάνει το σχήμα αόρατο αμέσως μετά το τέλος της κίνησης.
 
 #### Υλοποίηση βήμα‑βήμα
-**Implement hide after animation**  
+**Υλοποίηση κρυψίματος μετά την κίνηση**  
 ```java
 import com.aspose.slides.*;
 
@@ -265,13 +268,13 @@ try {
 ### Χαρακτηριστικό 6: αποθήκευση της παρουσίασης
 
 #### Επισκόπηση
-Persist all changes by saving the file as a PPTX.
+Διατηρήστε όλες τις αλλαγές αποθηκεύοντας το αρχείο ως PPTX.
 
-#### Ορισμός
-`presentation.save(path, SaveFormat.Pptx)` writes the in‑memory `Presentation` object to a PowerPoint file, using the PPTX format that retains all animations and media.
+#### Anchor ορισμού
+Το SaveFormat.Pptx είναι η τιμή enum που γράφει την παρουσίαση ως αρχείο PPTX.
 
 #### Υλοποίηση βήμα‑βήμα
-**Save presentation**  
+**Αποθήκευση παρουσίασης**  
 ```java
 import com.aspose.slides.*;
 
@@ -286,56 +289,54 @@ try {
 ```
 
 ## Πρακτικές εφαρμογές
-- **Παρουσιάσεις εκπαίδευσης** – Τονίστε βασικές έννοιες με κινήσεις αλλαγής χρώματος.  
-- **Επιχειρησιακές συναντήσεις** – Κρύψτε τα υποστηρικτικά γραφικά μετά από κλικ για να διατηρήσετε την προσοχή στον ομιλητή.  
-- **Κυκλοφορίες προϊόντων** – Αποκαλύψτε δυναμικά χαρακτηριστικά χρησιμοποιώντας εφέ απόκρυψης μετά την κίνηση.
+- **Εκπαιδευτικές παρουσιάσεις** – Τονίστε βασικές έννοιες με κινήσεις αλλαγής χρώματος.  
+- **Επιχειρηματικές συναντήσεις** – Κρύψτε τα υποστηρικτικά γραφικά μετά από κλικ για να διατηρήσετε την προσοχή στον ομιλητή.  
+- **Εκκινήσεις προϊόντων** – Αποκαλύψτε δυναμικά χαρακτηριστικά χρησιμοποιώντας εφέ κρυψίματος μετά την κίνηση.
 
 ## Σκέψεις για την απόδοση
-- Dispose of `Presentation` objects promptly.  
-- Use the latest Aspose.Slides version for performance improvements.  
-- Monitor Java heap usage when processing large decks; Aspose.Slides can stream multi‑hundred‑page files without full memory consumption.
+- Αποδεσμεύστε άμεσα τα αντικείμενα `Presentation`.  
+- Χρησιμοποιήστε την πιο πρόσφατη έκδοση του Aspose.Slides για βελτιώσεις απόδοσης.  
+- Παρακολουθήστε τη χρήση του heap της Java όταν επεξεργάζεστε μεγάλες παρουσιάσεις· το Aspose.Slides μπορεί να μεταδίδει αρχεία εκατοντάδων σελίδων χωρίς πλήρη κατανάλωση μνήμης.
 
-## Συχνά προβλήματα και λύσεις
+## Συνηθισμένα προβλήματα και λύσεις
 | Πρόβλημα | Λύση |
 |----------|------|
-| **Διαρροή μνήμης μετά από πολλές λειτουργίες διαφανειών** | Always call `presentation.dispose()` in a `finally` block (as shown). |
-| **Ο τύπος κίνησης δεν εφαρμόζεται** | Verify you are iterating over the correct `ISequence` (main sequence) and that the effect exists on the slide. |
-| **Το αποθηκευμένο αρχείο είναι κατεστραμμένο** | Ensure the output path directory exists and you have write permissions. |
+| **Διαρροή μνήμης μετά από πολλές λειτουργίες διαφανειών** | Πάντα καλέστε `presentation.dispose()` σε ένα μπλοκ `finally` (όπως φαίνεται). |
+| **Ο τύπος κίνησης δεν εφαρμόστηκε** | Επαληθεύστε ότι διασχίζετε τη σωστή `ISequence` (κύρια ακολουθία) και ότι το εφέ υπάρχει στη διαφάνεια. |
+| **Το αποθηκευμένο αρχείο είναι κατεστραμμένο** | Βεβαιωθείτε ότι ο φάκελος προορισμού υπάρχει και έχετε δικαιώματα εγγραφής. |
 
 ## Συχνές ερωτήσεις
 
 **Q: Πώς προσθέτω κίνηση σε ένα νεοδημιουργημένο σχήμα;**  
-A: After adding the shape to the slide, create an `IEffect` via `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` and then set the desired `AfterAnimationType`.
+A: Μετά την προσθήκη του σχήματος στη διαφάνεια, δημιουργήστε ένα `IEffect` μέσω `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` και στη συνέχεια ορίστε το επιθυμητό `AfterAnimationType`.
 
 **Q: Μπορώ να αλλάξω το χρώμα μετά την κίνηση σε κάτι διαφορετικό από το πράσινο;**  
-A: Absolutely – replace `Color.GREEN` with any `java.awt.Color` value, such as `Color.RED` or `new Color(255, 165, 0)` for orange.
+A: Απόλυτα – αντικαταστήστε το `Color.GREEN` με οποιαδήποτε τιμή `java.awt.Color`, όπως `Color.RED` ή `new Color(255, 165, 0)` για πορτοκαλί.
 
-**Q: Υποστηρίζεται το «hide on click java» σε όλα τα αντικείμενα διαφάνειας;**  
-A: Yes, any `IShape` that has an associated `IEffect` can use `AfterAnimationType.HideOnNextMouseClick`.
+**Q: Υποστηρίζεται το “hide on click java” σε όλα τα αντικείμενα διαφάνειας;**  
+A: Ναι, οποιοδήποτε `IShape` που έχει συσχετισμένο `IEffect` μπορεί να χρησιμοποιήσει το `AfterAnimationType.HideOnNextMouseClick`.
 
 **Q: Χρειάζομαι ξεχωριστή άδεια για κάθε περιβάλλον ανάπτυξης;**  
-A: A single license covers all environments (development, testing, production) as long as you comply with the licensing terms.
+A: Μια μόνο άδεια καλύπτει όλα τα περιβάλλοντα (ανάπτυξη, δοκιμή, παραγωγή) εφόσον τηρείτε τους όρους άδειας.
 
-**Q: Ποια έκδοση του Aspose.Slides απαιτείται για αυτές τις λειτουργίες;**  
-A: The examples target Aspose.Slides 25.4 (jdk16) but earlier 24.x versions also support the shown APIs.
+**Q: Ποια έκδοση του Aspose.Slides απαιτείται για αυτές τις δυνατότητες;**  
+A: Τα παραδείγματα στοχεύουν στην Aspose.Slides 25.4 (jdk16), αλλά και οι παλαιότερες εκδόσεις 24.x υποστηρίζουν τα εμφανιζόμενα API.
 
 ---
 
-**Τελευταία ενημέρωση:** 2026-09-28  
-**Δοκιμή με:** Aspose.Slides 25.4 (jdk16)  
+**Τελευταία ενημέρωση:** 2026-12-06  
+**Δοκιμασμένο με:** Aspose.Slides 25.4 (jdk16)  
 **Συγγραφέας:** Aspose
 
-## Σχετικά Μαθήματα
+## Σχετικά tutorials
 
 - [Προσθήκη κίνησης σε γράφημα PowerPoint χρησιμοποιώντας Aspose.Slides for Java – Οδηγός βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-- [Προσθήκη κίνησης Fly στο PowerPoint με Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
+- [Προσθήκη κίνησης Fly Powerpoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Δημιουργία δυναμικού Powerpoint Java – Οδηγός τύπων κίνησης Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}

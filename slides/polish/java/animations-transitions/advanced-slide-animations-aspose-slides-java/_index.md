@@ -1,26 +1,26 @@
 ---
-date: '2026-09-28'
-description: Dowiedz się, jak dodać slide animation, zmienić animation color, ukryć
-  obiekty po kliknięciu lub po animacji oraz zapisać PPTX przy użyciu Aspose.Slides
-  Maven. Ten przewodnik obejmuje zaawansowane slide animations dla programistów Java.
+date: '2026-12-06'
+description: Jak dodać animację do slajdów PowerPoint przy użyciu Aspose Slides Maven
+  dla Java – zmień kolory, ukryj obiekty po kliknięciu lub po animacji oraz zapisz
+  wynik jako PPTX.
+images:
+- /java/animations-transitions/advanced-slide-animations-aspose-slides-java/og-image.png
 keywords:
-- aspose slides maven
-- add slide animation
-- change animation color
-- generate powerpoint java
+- how to add animation
 - hide object after animation
 - hide object on click
-lastmod: '2026-09-28'
-og_description: aspose slides maven umożliwia programistom Java dodawanie slide animation,
-  zmianę animation color, ukrywanie obiektów po kliknięciu lub po animacji oraz eksportowanie
-  PPTX. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby tworzyć dynamiczne
-  prezentacje.
+- aspose slides maven
+- java slide animation
+lastmod: '2026-12-06'
+og_description: Jak dodać animację przy użyciu Aspose Slides Maven w Java. Ten przewodnik
+  pokazuje, jak zmienić kolory animacji, ukryć obiekty po kliknięciu lub po animacji
+  oraz wyeksportować w pełni animowany plik PPTX.
 og_image_alt: Guide showing how to add advanced slide animations using Aspose.Slides
   Maven for Java
-og_title: Opanuj zaawansowane slide animations z aspose slides maven w Java
+og_title: Jak dodać animację przy użyciu Aspose Slides Maven w Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-06'
   description: Learn how to add slide animation, change animation color, hide objects
     on click or after animation, and save PPTX using Aspose.Slides Maven. This guide
     covers advanced slide animations for Java developers.
@@ -47,8 +47,7 @@ tags:
 - java animations
 - powerpoint generation
 - maven integration
-title: Jak opanować zaawansowane slide animations przy użyciu aspose slides maven
-  w Java
+title: Jak dodać animację przy użyciu Aspose Slides Maven w Java
 url: /pl/java/animations-transitions/advanced-slide-animations-aspose-slides-java/
 weight: 1
 ---
@@ -57,28 +56,33 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# aspose slides maven: zaawansowane animacje slajdów w Javie
+# Aspose Slides Maven: opanuj zaawansowane animacje slajdów w Javie
 
-W dzisiejszym szybkim świecie prezentacji **aspose slides maven** daje Ci moc tworzenia przyciągających wzrok animacji bez walki z niskopoziomowymi API. Niezależnie od tego, czy tworzysz wykład edukacyjny, demonstrację produktu, czy prezentację dla inwestorów, odpowiednia animacja slajdu może utrzymać uwagę publiczności i zwiększyć zapamiętywanie przekazu. Ten przewodnik prowadzi Cię przez użycie **Aspose.Slides** dla Javy z **Maven**, aby szybko i niezawodnie tworzyć, dostosowywać i zapisywać zaawansowane animacje slajdów.
+W dzisiejszym szybkim świecie prezentacji, nauka **jak dodać animację** z Aspose Slides Maven daje Ci moc tworzenia przyciągających uwagę efektów slajdów bez walki z niskopoziomowymi API. Niezależnie od tego, czy tworzysz wykład edukacyjny, demonstrację produktu, czy prezentację dla inwestorów o wysokim stopniu ryzyka, odpowiednia animacja utrzymuje uwagę publiczności i zwiększa zapamiętywanie przekazu. Ten przewodnik prowadzi Cię przez użycie **Aspose.Slides** dla Javy z **Maven**, aby szybko i niezawodnie tworzyć, dostosowywać i zapisywać zaawansowane animacje slajdów.
 
 ## Szybkie odpowiedzi
 - **Jaki jest podstawowy sposób dodania Aspose.Slides do projektu Java?** Use the Maven dependency `com.aspose:aspose-slides`.
 - **Jak mogę ukryć obiekt po kliknięciu myszy?** Set `AfterAnimationType.HideOnNextMouseClick` on the effect.
 - **Która metoda zapisuje prezentację jako PPTX?** `presentation.save(path, SaveFormat.Pptx)`.
 - **Czy potrzebuję licencji do rozwoju?** A free trial works for evaluation; a license is required for production.
-- **Czy mogę zmienić kolor po animacji?** Yes, by setting `AfterAnimationType.Color` and specifying the color.
+- **Czy mogę zmienić kolor po‑animacji?** Yes, by setting `AfterAnimationType.Color` and specifying the color.
 
-## Co to jest aspose slides maven?
-Aspose.Slides Maven integration is a set of Java libraries delivered via Maven that lets you programmatically create, edit, and render PowerPoint files. It abstracts the PowerPoint file format so you can manipulate slides, shapes, and animations using plain Java code.
+## Czym jest Aspose Slides Maven?
+Integracja Aspose Slides Maven to zestaw bibliotek Java dostarczanych przez Maven, które umożliwiają programistyczne tworzenie, edytowanie i renderowanie plików PowerPoint. Abstrahuje format pliku PowerPoint, dzięki czemu możesz manipulować slajdami, kształtami i animacjami przy użyciu czystego kodu Java.
 
-## Dlaczego zaawansowane animacje slajdów są ważne
-Advanced animations let you control the visual flow of a deck, highlight key data, and hide distractions at the right moment. With aspose slides maven you gain programmatic access to every animation property, enabling dynamic slide generation that the PowerPoint UI cannot achieve. This results in more engaging and efficient presentations.
+## Dlaczego zaawansowane animacje slajdów mają znaczenie
+Zaawansowane animacje slajdów pozwalają kontrolować wizualny przepływ prezentacji, podkreślać kluczowe dane i ukrywać rozpraszacze w odpowiednim momencie. **Aspose.Slides supports 50+ input and output formats** i może przetwarzać prezentacje liczące setki stron bez ładowania całego pliku do pamięci, zapewniając płynne odtwarzanie nawet na skromnym sprzęcie.
+
+## Jak dodać animację do slajdu
+IEffect reprezentuje efekt animacji zastosowany do kształtu na slajdzie.  
+AfterAnimationType określa, co dzieje się z kształtem po zakończeniu animacji.  
+Załaduj prezentację, znajdź docelowy slajd i dodaj `IEffect` do jego głównej sekwencji. Następnie ustaw żądany `AfterAnimationType` — na przykład `HideOnNextMouseClick`, `Color` lub `HideAfterAnimation` — i opcjonalnie skonfiguruj właściwości, takie jak kolor wypełnienia. Na koniec zapisz prezentację przy użyciu `SaveFormat.Pptx`, aby zachować wszystkie efekty.
 
 ## Czego się nauczysz
-- **Loading presentations** – Seamlessly load existing files.  
-- **Manipulating slides** – Clone slides and add them as new ones.  
-- **Customizing animations** – Change animation effects, hide on click, change colors, and hide after animation.  
-- **Saving presentations** – Export the edited deck as PPTX.
+- **Loading presentations** – Bezproblemowo ładować istniejące pliki.  
+- **Manipulating slides** – Klonować slajdy i dodawać je jako nowe.  
+- **Customizing animations** – Zmieniać efekty animacji, ukrywać po kliknięciu, zmieniać kolory i ukrywać po animacji.  
+- **Saving presentations** – Eksportować edytowaną prezentację jako PPTX.
 
 ## Wymagania wstępne
 
@@ -87,14 +91,14 @@ Advanced animations let you control the visual flow of a deck, highlight key dat
 - **Aspose.Slides for Java** library (added via Maven, Gradle, or direct download)
 
 ### Wymagania dotyczące konfiguracji środowiska
-Configure Maven or Gradle to manage the Aspose.Slides dependency.
+Skonfiguruj Maven lub Gradle, aby zarządzać zależnością Aspose.Slides.
 
-### Wymagania dotyczące wiedzy
-Basic Java programming and file‑handling concepts.
+### Wymagania wiedzy
+Podstawowa znajomość programowania w Javie i koncepcji obsługi plików.
 
-## Konfigurowanie Aspose.Slides dla Javy
+## Konfiguracja Aspose.Slides dla Java
 
-Below are the three supported ways to bring Aspose.Slides into your project.
+Poniżej znajdują się trzy obsługiwane sposoby wprowadzenia Aspose.Slides do Twojego projektu.
 
 **Maven:**  
 ```xml
@@ -111,11 +115,11 @@ Below are the three supported ways to bring Aspose.Slides into your project.
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
-**Direct download:**  
-Download the latest release from [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+**Bezpośrednie pobranie:**  
+Pobierz najnowszą wersję z [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
 
 ### Licencjonowanie
-Start with a free trial or obtain a temporary license for full feature access. A purchased license removes evaluation limitations.
+Rozpocznij od bezpłatnej wersji próbnej lub uzyskaj tymczasową licencję, aby uzyskać pełny dostęp do funkcji. Zakupiona licencja usuwa ograniczenia wersji próbnej.
 
 ### Podstawowa inicjalizacja i konfiguracja
 ```java
@@ -126,19 +130,19 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-## Jak używać aspose slides maven do zaawansowanych animacji slajdów
-To apply advanced animations, first load a Presentation object, locate the target slide, and add an IEffect to its main sequence. Then set the desired AfterAnimationType—such as HideOnNextMouseClick, Color, or HideAfterAnimation—and optionally configure properties like fill color. Finally, save the presentation with SaveFormat.Pptx to preserve all effects.
+## Jak używać Aspose Slides Maven do zaawansowanych animacji slajdów
+Załaduj obiekt `Presentation`, znajdź docelowy slajd i dodaj `IEffect` do jego głównej sekwencji. Następnie ustaw żądany `AfterAnimationType` — na przykład `HideOnNextMouseClick`, `Color` lub `HideAfterAnimation` — i opcjonalnie skonfiguruj właściwości, takie jak kolor wypełnienia. Na koniec zapisz prezentację przy użyciu `SaveFormat.Pptx`, aby zachować wszystkie efekty.
 
 ### Funkcja 1: ładowanie prezentacji
 
 #### Przegląd
-Loading an existing presentation is the first step for any manipulation.
+Ładowanie istniejącej prezentacji jest pierwszym krokiem do każdej manipulacji.
 
 #### Definicja
-`Presentation` is Aspose.Slides' core class that represents a PowerPoint file in memory, providing access to slides, shapes, and animation timelines.
+Presentation jest podstawową klasą, która przechowuje cały plik PowerPoint w pamięci.
 
 #### Implementacja krok po kroku
-**Load presentation**  
+**Załaduj prezentację**  
 ```java
 import com.aspose.slides.*;
 
@@ -146,7 +150,7 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-**Cleanup resources**  
+**Czyszczenie zasobów**  
 ```java
 void cleanup(Presentation pres) {
     if (pres != null) pres.dispose();
@@ -158,18 +162,18 @@ try {
     cleanup(pres);
 }
 ```  
-*Why is this important?* Proper resource management prevents memory leaks, especially when handling large decks.
+*Dlaczego to jest ważne?* Odpowiednie zarządzanie zasobami zapobiega wyciekom pamięci, szczególnie przy obsłudze dużych prezentacji.
 
 ### Funkcja 2: dodawanie nowego slajdu i klonowanie istniejącego (create new slide java)
 
 #### Przegląd
-Cloning slides lets you reuse content without rebuilding it from scratch, a common need when you want to **create new slide java** programmatically.
+Klonowanie slajdów pozwala ponownie wykorzystać zawartość bez konieczności budowania jej od podstaw, co jest częstą potrzebą, gdy chcesz **create new slide java** programowo.
 
 #### Definicja
-`ISlide` represents a single slide within a `Presentation`; cloning it creates an exact copy of all shapes, animations, and layout settings.
+ISlide reprezentuje pojedynczy slajd w obrębie `Presentation`.
 
 #### Implementacja krok po kroku
-**Clone slide**  
+**Klonuj slajd**  
 ```java
 import com.aspose.slides.*;
 
@@ -181,16 +185,16 @@ try {
 }
 ```
 
-### Funkcja 3: zmiana typu po animacji na „ukryj po następnym kliknięciu myszy” (hide on click java)
+### Funkcja 3: zmiana typu po‑animacji na „ukryj przy następnym kliknięciu myszy” (hide on click java)
 
 #### Przegląd
-Hide an object after the next mouse click to keep the audience’s focus on new content.
+Ukryj obiekt po następnym kliknięciu myszy, aby utrzymać uwagę publiczności na nowej treści.
 
 #### Definicja
-`AfterAnimationType.HideOnNextMouseClick` instructs the slide engine to make the target shape invisible the moment the user clicks the next time.
+AfterAnimationType.HideOnNextMouseClick ukrywa kształt, gdy nastąpi kolejne kliknięcie myszy.
 
 #### Implementacja krok po kroku
-**Change animation effect**  
+**Zmień efekt animacji**  
 ```java
 import com.aspose.slides.*;
 
@@ -207,16 +211,16 @@ try {
 }
 ```
 
-### Funkcja 4: zmiana typu po animacji na „kolor” i ustawienie właściwości koloru (change animation color java)
+### Funkcja 4: zmiana typu po‑animacji na „kolor” i ustawienie właściwości koloru (change animation color java)
 
 #### Przegląd
-Apply a color change after an animation finishes to draw attention.
+Zastosuj zmianę koloru po zakończeniu animacji, aby przyciągnąć uwagę.
 
 #### Definicja
-`AfterAnimationType.Color` lets you specify a final fill color for a shape once its animation completes.
+AfterAnimationType.Color zmienia kolor wypełnienia kształtu po zakończeniu animacji.
 
 #### Implementacja krok po kroku
-**Set animation color**  
+**Ustaw kolor animacji**  
 ```java
 import com.aspose.slides.*;
 import java.awt.Color;
@@ -235,16 +239,16 @@ try {
 }
 ```
 
-### Funkcja 5: zmiana typu po animacji na „ukryj po animacji”
+### Funkcja 5: zmiana typu po‑animacji na „ukryj po animacji”
 
 #### Przegląd
-Automatically hide an object once its animation completes for a clean transition.
+Automatycznie ukryj obiekt po zakończeniu jego animacji, aby uzyskać płynne przejście.
 
 #### Definicja
-`AfterAnimationType.HideAfterAnimation` removes the shape from view immediately after the associated effect finishes playing.
+AfterAnimationType.HideAfterAnimation sprawia, że kształt staje się niewidoczny natychmiast po zakończeniu animacji.
 
 #### Implementacja krok po kroku
-**Implement hide after animation**  
+**Zaimplementuj ukrycie po animacji**  
 ```java
 import com.aspose.slides.*;
 
@@ -264,13 +268,13 @@ try {
 ### Funkcja 6: zapisywanie prezentacji
 
 #### Przegląd
-Persist all changes by saving the file as a PPTX.
+Zachowaj wszystkie zmiany, zapisując plik jako PPTX.
 
 #### Definicja
-`presentation.save(path, SaveFormat.Pptx)` writes the in‑memory `Presentation` object to a PowerPoint file, using the PPTX format that retains all animations and media.
+SaveFormat.Pptx jest wartością wyliczeniową, która zapisuje prezentację jako plik PPTX.
 
 #### Implementacja krok po kroku
-**Save presentation**  
+**Zapisz prezentację**  
 ```java
 import com.aspose.slides.*;
 
@@ -285,57 +289,54 @@ try {
 ```
 
 ## Praktyczne zastosowania
-- **Prezentacje edukacyjne** – Podkreśl kluczowe koncepcje animacjami zmiany koloru.  
-- **Spotkania biznesowe** – Ukryj dodatkowe grafiki po kliknięciu, aby utrzymać uwagę na prelegencie.  
-- **Premiery produktów** – Dynamicznie odsłaniaj funkcje przy użyciu efektów ukrywania po animacji.
+- **Educational presentations** – Podkreśl kluczowe koncepcje animacjami zmiany koloru.  
+- **Business meetings** – Ukryj dodatkowe grafiki po kliknięciu, aby utrzymać uwagę na prelegencie.  
+- **Product launches** – Dynamicznie odsłaniaj funkcje przy użyciu efektów ukrycia po animacji.
 
 ## Rozważania dotyczące wydajności
-- Dispose of `Presentation` objects promptly. → Szybko zwalniaj obiekty `Presentation`.
-- Use the latest Aspose.Slides version for performance improvements. → Używaj najnowszej wersji Aspose.Slides dla poprawy wydajności.
-- Monitor Java heap usage when processing large decks; Aspose.Slides can stream multi‑hundred‑page files without full memory consumption. → Monitoruj zużycie pamięci heap Javy przy przetwarzaniu dużych prezentacji; Aspose.Slides może strumieniować pliki o setkach stron bez pełnego zużycia pamięci.
+- Niezwłocznie zwalniaj obiekty `Presentation`.  
+- Korzystaj z najnowszej wersji Aspose.Slides, aby uzyskać ulepszenia wydajności.  
+- Monitoruj zużycie sterty Java przy przetwarzaniu dużych prezentacji; Aspose.Slides może strumieniować pliki liczące setki stron bez pełnego zużycia pamięci.
 
 ## Typowe problemy i rozwiązania
-
 | Problem | Rozwiązanie |
-|-------|----------|
-| **Wycieki pamięci po wielu operacjach na slajdach** | Always call `presentation.dispose()` in a `finally` block (as shown). → Zawsze wywołuj `presentation.dispose()` w bloku `finally` (jak pokazano). |
-| **Typ animacji nie zastosowany** | Verify you are iterating over the correct `ISequence` (main sequence) and that the effect exists on the slide. → Sprawdź, czy iterujesz po właściwym `ISequence` (główna sekwencja) i czy efekt istnieje na slajdzie. |
-| **Zapisany plik jest uszkodzony** | Ensure the output path directory exists and you have write permissions. → Upewnij się, że katalog docelowy istnieje i masz uprawnienia do zapisu. |
+|---------|-------------|
+| **Wycieki pamięci po wielu operacjach na slajdach** | Zawsze wywołuj `presentation.dispose()` w bloku `finally` (jak pokazano). |
+| **Typ animacji nie zastosowany** | Sprawdź, czy iterujesz po właściwym `ISequence` (główna sekwencja) i czy efekt istnieje na slajdzie. |
+| **Zapisany plik jest uszkodzony** | Upewnij się, że katalog wyjściowy istnieje i masz uprawnienia do zapisu. |
 
 ## Najczęściej zadawane pytania
 
-**Q: How do I add animation to a newly created shape?**  
-A: After adding the shape to the slide, create an `IEffect` via `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` and then set the desired `AfterAnimationType`.
+**Q: Jak dodać animację do nowo utworzonego kształtu?**  
+A: Po dodaniu kształtu do slajdu, utwórz `IEffect` za pomocą `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` i następnie ustaw żądany `AfterAnimationType`.
 
-**Q: Can I change the after‑animation color to something other than green?**  
-A: Absolutely – replace `Color.GREEN` with any `java.awt.Color` value, such as `Color.RED` or `new Color(255, 165, 0)` for orange.
+**Q: Czy mogę zmienić kolor po‑animacji na inny niż zielony?**  
+A: Oczywiście – zamień `Color.GREEN` na dowolną wartość `java.awt.Color`, taką jak `Color.RED` lub `new Color(255, 165, 0)` dla pomarańczowego.
 
-**Q: Is “hide on click java” supported on all slide objects?**  
-A: Yes, any `IShape` that has an associated `IEffect` can use `AfterAnimationType.HideOnNextMouseClick`.
+**Q: Czy „hide on click java” jest obsługiwane na wszystkich obiektach slajdu?**  
+A: Tak, każdy `IShape`, który ma powiązany `IEffect`, może używać `AfterAnimationType.HideOnNextMouseClick`.
 
-**Q: Do I need a separate license for each deployment environment?**  
-A: A single license covers all environments (development, testing, production) as long as you comply with the licensing terms.
+**Q: Czy potrzebuję osobnej licencji dla każdego środowiska wdrożeniowego?**  
+A: Jedna licencja obejmuje wszystkie środowiska (development, testing, production), pod warunkiem przestrzegania warunków licencyjnych.
 
-**Q: What version of Aspose.Slides is required for these features?**  
-A: The examples target Aspose.Slides 25.4 (jdk16) but earlier 24.x versions also support the shown APIs.
+**Q: Jakiej wersji Aspose.Slides wymaga te funkcje?**  
+A: Przykłady dotyczą Aspose.Slides 25.4 (jdk16), ale wcześniejsze wersje 24.x również obsługują pokazane API.
 
 ---
 
-**Ostatnia aktualizacja:** 2026-09-28  
-**Testowane z:** Aspose.Slides 25.4 (jdk16)  
+**Ostatnia aktualizacja:** 2026-12-06  
+**Testowano z:** Aspose.Slides 25.4 (jdk16)  
 **Autor:** Aspose
 
 ## Powiązane samouczki
 
-- [Dodaj animację do wykresu PowerPoint przy użyciu Aspose.Slides dla Javy – przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
+- [Dodaj animację do wykresu PowerPoint przy użyciu Aspose.Slides dla Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Dodaj animację przelotu PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Utwórz dynamiczny PowerPoint Java – Przewodnik po typach animacji Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}

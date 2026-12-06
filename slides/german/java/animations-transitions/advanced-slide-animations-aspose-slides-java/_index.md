@@ -1,27 +1,26 @@
 ---
-date: '2026-09-28'
-description: Erfahren Sie, wie Sie slide animation hinzufügen, animation color ändern,
-  Objekte bei Klick oder nach animation ausblenden und PPTX mit Aspose.Slides Maven
-  speichern. Dieser Leitfaden behandelt fortgeschrittene slide animations für Java-Entwickler.
+date: '2026-12-06'
+description: So fügen Sie Animationen zu PowerPoint-Folien mit Aspose Slides Maven
+  für Java hinzu – ändern Sie colors, hide objects on click oder after animation,
+  und speichern Sie das Ergebnis als PPTX.
+images:
+- /java/animations-transitions/advanced-slide-animations-aspose-slides-java/og-image.png
 keywords:
-- aspose slides maven
-- add slide animation
-- change animation color
-- generate powerpoint java
+- how to add animation
 - hide object after animation
 - hide object on click
-lastmod: '2026-09-28'
-og_description: aspose slides maven ermöglicht Java-Entwicklern das Hinzufügen von
-  slide animation, das Ändern von animation color, das Ausblenden von Objekten bei
-  Klick oder nach animation sowie das Exportieren von PPTX. Folgen Sie dieser Schritt‑by‑step‑Anleitung,
-  um dynamic presentations zu erstellen.
+- aspose slides maven
+- java slide animation
+lastmod: '2026-12-06'
+og_description: So fügen Sie Animationen mit Aspose Slides Maven in Java hinzu. Dieser
+  Leitfaden zeigt Ihnen, wie Sie animation colors ändern, hide objects on click oder
+  after animation, und exportieren Sie eine fully animated PPTX file.
 og_image_alt: Guide showing how to add advanced slide animations using Aspose.Slides
   Maven for Java
-og_title: Meistern Sie fortgeschrittene slide animations mit aspose slides maven in
-  Java
+og_title: So fügen Sie Animationen mit Aspose Slides Maven in Java hinzu
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-06'
   description: Learn how to add slide animation, change animation color, hide objects
     on click or after animation, and save PPTX using Aspose.Slides Maven. This guide
     covers advanced slide animations for Java developers.
@@ -48,7 +47,7 @@ tags:
 - java animations
 - powerpoint generation
 - maven integration
-title: Wie man fortgeschrittene slide animations mit aspose slides maven in Java meistert
+title: So fügen Sie Animationen mit Aspose Slides Maven in Java hinzu
 url: /de/java/animations-transitions/advanced-slide-animations-aspose-slides-java/
 weight: 1
 ---
@@ -57,27 +56,32 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# aspose slides maven: fortgeschrittene Folienanimationen in Java meistern
+# Aspose Slides Maven: Fortgeschrittene Folienanimationen in Java meistern
 
-In der heutigen schnelllebigen Präsentationswelt gibt **aspose slides maven** Ihnen die Möglichkeit, auffällige Animationen zu erstellen, ohne sich mit Low‑Level‑APIs herumzuschlagen. Egal, ob Sie einen Lehrvortrag, eine Produktdemo oder eine hochkarätige Investorenpräsentation erstellen, die richtige Folienanimation kann das Publikum fokussieren und die Botschaftsentnahme steigern. Dieser Leitfaden führt Sie durch die Verwendung von **Aspose.Slides** für Java mit **Maven**, um fortgeschrittene Folienanimationen schnell und zuverlässig zu erstellen, anzupassen und zu speichern.
+In der heutigen schnelllebigen Präsentationswelt gibt Ihnen das Erlernen **wie man Animationen hinzufügt** mit Aspose Slides Maven die Möglichkeit, auffällige Folieneffekte zu erstellen, ohne sich mit Low‑Level‑APIs herumzuschlagen. Egal, ob Sie einen Lehrvortrag, eine Produktdemo oder einen hochkarätigen Investorenpitch erstellen, die richtige Animation hält Ihr Publikum fokussiert und erhöht die Erinnerungsrate der Botschaft. Dieser Leitfaden führt Sie durch die Verwendung von **Aspose.Slides** für Java mit **Maven**, um fortgeschrittene Folienanimationen schnell und zuverlässig zu erstellen, anzupassen und zu speichern.
 
-## Schnellantworten
-- **Wie fügt man Aspose.Slides am besten zu einem Java‑Projekt hinzu?** Verwenden Sie die Maven‑Abhängigkeit `com.aspose:aspose-slides`.
-- **Wie kann ich ein Objekt nach einem Mausklick ausblenden?** Setzen Sie `AfterAnimationType.HideOnNextMouseClick` für den Effekt.
+## Schnelle Antworten
+- **Was ist der primäre Weg, Aspose.Slides zu einem Java‑Projekt hinzuzufügen?** Verwenden Sie die Maven‑Abhängigkeit `com.aspose:aspose-slides`.
+- **Wie kann ich ein Objekt nach einem Mausklick ausblenden?** Set `AfterAnimationType.HideOnNextMouseClick` on the effect.
 - **Welche Methode speichert eine Präsentation als PPTX?** `presentation.save(path, SaveFormat.Pptx)`.
-- **Benötige ich eine Lizenz für die Entwicklung?** Eine kostenlose Testversion reicht für die Evaluierung; für die Produktion ist eine Lizenz erforderlich.
-- **Kann ich die Nach‑Animations‑Farbe ändern?** Ja, indem Sie `AfterAnimationType.Color` setzen und die gewünschte Farbe angeben.
+- **Benötige ich eine Lizenz für die Entwicklung?** A free trial works for evaluation; a license is required for production.
+- **Kann ich die Nach‑Animations‑Farbe ändern?** Yes, by setting `AfterAnimationType.Color` and specifying the color.
 
-## Was ist aspose slides maven?
-Aspose.Slides Maven‑Integration ist ein Satz von Java‑Bibliotheken, die über Maven bereitgestellt werden und Ihnen ermöglichen, PowerPoint‑Dateien programmgesteuert zu erstellen, zu bearbeiten und zu rendern. Sie abstrahieren das PowerPoint‑Dateiformat, sodass Sie Folien, Formen und Animationen mit einfachem Java‑Code manipulieren können.
+## Was ist Aspose Slides Maven?
+Aspose Slides Maven‑Integration ist ein Satz von Java‑Bibliotheken, die über Maven bereitgestellt werden und es Ihnen ermöglichen, PowerPoint‑Dateien programmgesteuert zu erstellen, zu bearbeiten und zu rendern. Sie abstrahiert das PowerPoint‑Dateiformat, sodass Sie Folien, Formen und Animationen mit einfachem Java‑Code manipulieren können.
 
 ## Warum fortgeschrittene Folienanimationen wichtig sind
-Fortgeschrittene Animationen erlauben es Ihnen, den visuellen Fluss einer Präsentation zu steuern, wichtige Daten hervorzuheben und Ablenkungen zum richtigen Zeitpunkt auszublenden. Mit aspose slides maven erhalten Sie programmgesteuerten Zugriff auf jede Animations‑Eigenschaft, was dynamische Foliengenerierung ermöglicht, die mit der PowerPoint‑Benutzeroberfläche nicht erreichbar ist. Das führt zu ansprechenderen und effizienteren Präsentationen.
+Fortgeschrittene Folienanimationen ermöglichen es Ihnen, den visuellen Fluss einer Präsentation zu steuern, wichtige Daten hervorzuheben und Ablenkungen zum richtigen Zeitpunkt auszublenden. **Aspose.Slides unterstützt mehr als 50 Eingabe‑ und Ausgabeformate** und kann mehrseitige Präsentationen verarbeiten, ohne die gesamte Datei in den Speicher zu laden, wodurch eine flüssige Wiedergabe selbst auf bescheidener Hardware gewährleistet wird.
+
+## Wie man einer Folie eine Animation hinzufügt
+IEffect repräsentiert einen Animations‑Effekt, der auf eine Form auf einer Folie angewendet wird.  
+AfterAnimationType gibt an, was mit einer Form geschieht, nachdem ihre Animation abgeschlossen ist.  
+Laden Sie eine Präsentation, finden Sie die Ziel‑Folie und fügen Sie ein `IEffect` zu ihrer Hauptsequenz hinzu. Setzen Sie dann den gewünschten `AfterAnimationType` – z. B. `HideOnNextMouseClick`, `Color` oder `HideAfterAnimation` – und konfigurieren Sie optional Eigenschaften wie die Füllfarbe. Abschließend speichern Sie die Präsentation mit `SaveFormat.Pptx`, um alle Effekte zu erhalten.
 
 ## Was Sie lernen werden
 - **Präsentationen laden** – Nahtlos vorhandene Dateien laden.  
-- **Folien manipulieren** – Folien duplizieren und als neue hinzufügen.  
-- **Animationen anpassen** – Animationseffekte ändern, bei Klick ausblenden, Farben ändern und nach der Animation ausblenden.  
+- **Folien manipulieren** – Folien klonen und als neue hinzufügen.  
+- **Animationen anpassen** – Animations‑Effekte ändern, bei Klick ausblenden, Farben ändern und nach der Animation ausblenden.  
 - **Präsentationen speichern** – Das bearbeitete Deck als PPTX exportieren.
 
 ## Voraussetzungen
@@ -86,13 +90,13 @@ Fortgeschrittene Animationen erlauben es Ihnen, den visuellen Fluss einer Präse
 - Java Development Kit (JDK) 16 oder höher  
 - **Aspose.Slides for Java**‑Bibliothek (über Maven, Gradle oder Direktdownload hinzugefügt)
 
-### Umgebungseinrichtung
+### Anforderungen an die Umgebungseinrichtung
 Konfigurieren Sie Maven oder Gradle, um die Aspose.Slides‑Abhängigkeit zu verwalten.
 
 ### Wissensvoraussetzungen
-Grundlegende Java‑Programmierung und Dateiverarbeitungskonzepte.
+Grundlegende Java‑Programmierung und Konzepte zur Dateiverarbeitung.
 
-## Aspose.Slides für Java einrichten
+## Einrichtung von Aspose.Slides für Java
 
 Im Folgenden finden Sie die drei unterstützten Methoden, um Aspose.Slides in Ihr Projekt zu integrieren.
 
@@ -111,11 +115,11 @@ Im Folgenden finden Sie die drei unterstützten Methoden, um Aspose.Slides in Ih
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
-**Direktdownload:**  
+**Direkter Download:**  
 Laden Sie das neueste Release von [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/) herunter.
 
 ### Lizenzierung
-Beginnen Sie mit einer kostenlosen Testversion oder erhalten Sie eine temporäre Lizenz für den vollen Funktionsumfang. Eine gekaufte Lizenz entfernt die Evaluierungsbeschränkungen.
+Beginnen Sie mit einer kostenlosen Testversion oder erhalten Sie eine temporäre Lizenz für den vollen Funktionsumfang. Eine gekaufte Lizenz entfernt die Evaluationsbeschränkungen.
 
 ### Grundlegende Initialisierung und Einrichtung
 ```java
@@ -126,16 +130,16 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-## Wie man aspose slides maven für fortgeschrittene Folienanimationen verwendet
-Um fortgeschrittene Animationen anzuwenden, laden Sie zunächst ein `Presentation`‑Objekt, finden die Ziel‑Folien und fügen ihr eine `IEffect` zur Hauptsequenz hinzu. Dann setzen Sie den gewünschten `AfterAnimationType` – z. B. `HideOnNextMouseClick`, `Color` oder `HideAfterAnimation` – und konfigurieren optional Eigenschaften wie die Füllfarbe. Abschließend speichern Sie die Präsentation mit `SaveFormat.Pptx`, um alle Effekte zu erhalten.
+## Wie man Aspose Slides Maven für fortgeschrittene Folienanimationen verwendet
+Laden Sie ein `Presentation`‑Objekt, finden Sie die Ziel‑Folie und fügen Sie ein `IEffect` zu ihrer Hauptsequenz hinzu. Setzen Sie dann den gewünschten `AfterAnimationType` – z. B. `HideOnNextMouseClick`, `Color` oder `HideAfterAnimation` – und konfigurieren Sie optional Eigenschaften wie die Füllfarbe. Abschließend speichern Sie die Präsentation mit `SaveFormat.Pptx`, um alle Effekte zu erhalten.
 
-### Feature 1: Eine Präsentation laden
+### Feature 1: Laden einer Präsentation
 
-#### Überblick
+#### Übersicht
 Das Laden einer bestehenden Präsentation ist der erste Schritt für jede Manipulation.
 
 #### Definition
-`Presentation` ist die Kernklasse von Aspose.Slides, die eine PowerPoint‑Datei im Speicher repräsentiert und Zugriff auf Folien, Formen und Animations‑Zeitlinien bietet.
+Presentation ist die Kernklasse, die die gesamte PowerPoint‑Datei im Speicher hält.
 
 #### Schritt‑für‑Schritt‑Implementierung
 **Präsentation laden**  
@@ -158,18 +162,19 @@ try {
     cleanup(pres);
 }
 ```  
-*Warum ist das wichtig?* Eine ordnungsgemäße Ressourcenverwaltung verhindert Speicherlecks, besonders bei großen Decks.
+*Warum ist das wichtig?*  
+Eine ordnungsgemäße Ressourcenverwaltung verhindert Speicherlecks, insbesondere beim Umgang mit großen Decks.
 
-### Feature 2: Eine neue Folie hinzufügen und eine vorhandene duplizieren (create new slide java)
+### Feature 2: Hinzufügen einer neuen Folie und Klonen einer bestehenden (create new slide java)
 
-#### Überblick
-Das Duplizieren von Folien ermöglicht die Wiederverwendung von Inhalten, ohne sie von Grund auf neu zu erstellen – ein häufiger Bedarf, wenn Sie **create new slide java** programmgesteuert erzeugen möchten.
+#### Übersicht
+Das Klonen von Folien ermöglicht es Ihnen, Inhalte wiederzuverwenden, ohne sie von Grund auf neu zu erstellen – ein häufiges Bedürfnis, wenn Sie **create new slide java** programmgesteuert erstellen möchten.
 
 #### Definition
-`ISlide` repräsentiert eine einzelne Folie innerhalb einer `Presentation`; das Duplizieren erzeugt eine exakte Kopie aller Formen, Animationen und Layout‑Einstellungen.
+ISlide repräsentiert eine einzelne Folie innerhalb einer `Presentation`.
 
 #### Schritt‑für‑Schritt‑Implementierung
-**Folie duplizieren**  
+**Folie klonen**  
 ```java
 import com.aspose.slides.*;
 
@@ -181,13 +186,13 @@ try {
 }
 ```
 
-### Feature 3: Nach‑Animations‑Typ auf „ausblenden beim nächsten Mausklick“ ändern (hide on click java)
+### Feature 3: Ändern des Nach‑Animations‑Typs zu „bei nächstem Mausklick ausblenden“ (hide on click java)
 
-#### Überblick
+#### Übersicht
 Blenden Sie ein Objekt nach dem nächsten Mausklick aus, um die Aufmerksamkeit des Publikums auf neue Inhalte zu lenken.
 
 #### Definition
-`AfterAnimationType.HideOnNextMouseClick` weist die Folien‑Engine an, die Ziel‑Form unsichtbar zu machen, sobald der Benutzer das nächste Mal klickt.
+AfterAnimationType.HideOnNextMouseClick blendet die Form aus, wenn der nächste Mausklick erfolgt.
 
 #### Schritt‑für‑Schritt‑Implementierung
 **Animations‑Effekt ändern**  
@@ -207,16 +212,16 @@ try {
 }
 ```
 
-### Feature 4: Nach‑Animations‑Typ auf „Farbe“ ändern und Farbe festlegen (change animation color java)
+### Feature 4: Ändern des Nach‑Animations‑Typs zu „Farbe“ und Festlegen der Farbeigenschaft (change animation color java)
 
-#### Überblick
-Ändern Sie die Farbe nach Abschluss einer Animation, um Aufmerksamkeit zu erzeugen.
+#### Übersicht
+Wenden Sie eine Farbänderung an, nachdem eine Animation beendet ist, um Aufmerksamkeit zu erzeugen.
 
 #### Definition
-`AfterAnimationType.Color` ermöglicht das Festlegen einer endgültigen Füllfarbe für eine Form, sobald deren Animation abgeschlossen ist.
+AfterAnimationType.Color ändert die Füllfarbe der Form, nachdem die Animation beendet ist.
 
 #### Schritt‑für‑Schritt‑Implementierung
-**Animations‑Farbe setzen**  
+**Animations‑Farbe festlegen**  
 ```java
 import com.aspose.slides.*;
 import java.awt.Color;
@@ -235,13 +240,13 @@ try {
 }
 ```
 
-### Feature 5: Nach‑Animations‑Typ auf „nach Animation ausblenden“ ändern
+### Feature 5: Ändern des Nach‑Animations‑Typs zu „nach Animation ausblenden“
 
-#### Überblick
+#### Übersicht
 Blenden Sie ein Objekt automatisch aus, sobald seine Animation abgeschlossen ist, für einen sauberen Übergang.
 
 #### Definition
-`AfterAnimationType.HideAfterAnimation` entfernt die Form sofort aus der Ansicht, nachdem der zugehörige Effekt beendet ist.
+AfterAnimationType.HideAfterAnimation macht die Form unmittelbar nach Abschluss ihrer Animation unsichtbar.
 
 #### Schritt‑für‑Schritt‑Implementierung
 **Ausblenden nach Animation implementieren**  
@@ -261,13 +266,13 @@ try {
 }
 ```
 
-### Feature 6: Die Präsentation speichern
+### Feature 6: Präsentation speichern
 
-#### Überblick
-Alle Änderungen durch das Speichern der Datei als PPTX dauerhaft festhalten.
+#### Übersicht
+Alle Änderungen dauerhaft speichern, indem die Datei als PPTX gespeichert wird.
 
 #### Definition
-`presentation.save(path, SaveFormat.Pptx)` schreibt das im Speicher befindliche `Presentation`‑Objekt in eine PowerPoint‑Datei im PPTX‑Format, das alle Animationen und Medien beibehält.
+SaveFormat.Pptx ist der Enum‑Wert, der die Präsentation als PPTX‑Datei schreibt.
 
 #### Schritt‑für‑Schritt‑Implementierung
 **Präsentation speichern**  
@@ -284,57 +289,55 @@ try {
 }
 ```
 
-## Praktische Anwendungsfälle
+## Praktische Anwendungen
 - **Bildungspräsentationen** – Schlüsselkonzepte mit Farbwechsel‑Animationen hervorheben.  
-- **Geschäftsmeetings** – Unterstützende Grafiken nach einem Klick ausblenden, um den Fokus auf den Sprecher zu lenken.  
-- **Produktlaunches** – Funktionen dynamisch enthüllen mit „nach Animation ausblenden“-Effekten.
+- **Geschäftsmeetings** – Unterstützende Grafiken nach einem Klick ausblenden, um den Fokus auf den Sprecher zu halten.  
+- **Produktlaunches** – Funktionen dynamisch enthüllen mit Hide‑After‑Animation‑Effekten.
 
 ## Leistungsüberlegungen
 - `Presentation`‑Objekte zeitnah freigeben.  
 - Die neueste Aspose.Slides‑Version für Leistungsverbesserungen verwenden.  
-- Java‑Heap‑Nutzung bei der Verarbeitung großer Decks überwachen; Aspose.Slides kann Dateien mit mehreren hundert Seiten streamen, ohne den gesamten Speicher zu belegen.
+- Den Java‑Heap‑Verbrauch überwachen, wenn große Decks verarbeitet werden; Aspose.Slides kann mehrseitige Dateien streamen, ohne den gesamten Speicher zu belegen.
 
 ## Häufige Probleme und Lösungen
 | Problem | Lösung |
-|-------|----------|
+|---------|--------|
 | **Speicherleck nach vielen Folienoperationen** | Rufen Sie stets `presentation.dispose()` in einem `finally`‑Block auf (wie gezeigt). |
-| **Animations‑Typ wird nicht angewendet** | Stellen Sie sicher, dass Sie die richtige `ISequence` (Hauptsequenz) durchlaufen und der Effekt auf der Folie existiert. |
-| **Gespeicherte Datei ist beschädigt** | Vergewissern Sie sich, dass das Ausgabeverzeichnis existiert und Sie Schreibrechte besitzen. |
+| **Animations‑Typ nicht angewendet** | Stellen Sie sicher, dass Sie über die korrekte `ISequence` (Hauptsequenz) iterieren und dass der Effekt auf der Folie vorhanden ist. |
+| **Gespeicherte Datei ist beschädigt** | Stellen Sie sicher, dass das Ausgabeverzeichnis existiert und Sie Schreibrechte haben. |
 
 ## Häufig gestellte Fragen
 
-**F: Wie füge ich einer neu erstellten Form eine Animation hinzu?**  
-A: Nachdem Sie die Form zur Folie hinzugefügt haben, erstellen Sie ein `IEffect` via `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` und setzen anschließend den gewünschten `AfterAnimationType`.
+**Q: Wie füge ich einer neu erstellten Form eine Animation hinzu?**  
+A: Nachdem Sie die Form zur Folie hinzugefügt haben, erstellen Sie ein `IEffect` über `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` und setzen dann den gewünschten `AfterAnimationType`.
 
-**F: Kann ich die Nach‑Animations‑Farbe zu etwas anderem als Grün ändern?**  
-A: Absolut – ersetzen Sie `Color.GREEN` durch jeden beliebigen `java.awt.Color`‑Wert, z. B. `Color.RED` oder `new Color(255, 165, 0)` für Orange.
+**Q: Kann ich die Nach‑Animations‑Farbe zu etwas anderem als Grün ändern?**  
+A: Natürlich – ersetzen Sie `Color.GREEN` durch einen beliebigen `java.awt.Color`‑Wert, z. B. `Color.RED` oder `new Color(255, 165, 0)` für Orange.
 
-**F: Wird „hide on click java“ für alle Folienobjekte unterstützt?**  
+**Q: Wird „hide on click java“ für alle Folienobjekte unterstützt?**  
 A: Ja, jede `IShape`, die einen zugehörigen `IEffect` hat, kann `AfterAnimationType.HideOnNextMouseClick` verwenden.
 
-**F: Benötige ich für jede Deploy‑Umgebung eine separate Lizenz?**  
+**Q: Benötige ich für jede Bereitstellungsumgebung eine separate Lizenz?**  
 A: Eine einzelne Lizenz deckt alle Umgebungen (Entwicklung, Test, Produktion) ab, solange Sie die Lizenzbedingungen einhalten.
 
-**F: Welche Aspose.Slides‑Version ist für diese Funktionen erforderlich?**  
-A: Die Beispiele zielen auf Aspose.Slides 25.4 (jdk16) ab, aber frühere Versionen 24.x unterstützen die gezeigten APIs ebenfalls.
+**Q: Welche Version von Aspose.Slides wird für diese Funktionen benötigt?**  
+A: Die Beispiele zielen auf Aspose.Slides 25.4 (jdk16) ab, aber frühere Versionen 24.x unterstützen ebenfalls die gezeigten APIs.
 
 ---
 
-**Zuletzt aktualisiert:** 2026-09-28  
+**Zuletzt aktualisiert:** 2026-12-06  
 **Getestet mit:** Aspose.Slides 25.4 (jdk16)  
 **Autor:** Aspose
 
 ## Verwandte Tutorials
 
-- [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-- [Add Fly Animation Powerpoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
-- [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
+- [Animation zu PowerPoint‑Diagramm mit Aspose.Slides für Java hinzufügen – Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
+- [Fly‑Animation zu PowerPoint mit Aspose Slides Java hinzufügen](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
+- [Dynamisches PowerPoint in Java erstellen – Aspose.Slides‑Animations‑Typen‑Leitfaden](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
