@@ -1,28 +1,27 @@
 ---
-date: '2026-09-28'
-description: Ismerje meg, hogyan adhat hozzá diák animációt, változtathatja meg az
-  animáció színét, rejtheti el az objektumokat kattintásra vagy az animáció után,
-  és mentheti a PPTX-et az Aspose.Slides Maven segítségével. Ez az útmutató a fejlett
-  diák animációkat tárgyalja Java fejlesztők számára.
+date: '2026-12-06'
+description: Hogyan adhatunk animációt a PowerPoint diákhoz az Aspose Slides Maven
+  for Java használatával – színek módosítása, objektumok elrejtése kattintásra vagy
+  az animáció után, és az eredmény mentése PPTX formátumban.
+images:
+- /java/animations-transitions/advanced-slide-animations-aspose-slides-java/og-image.png
 keywords:
-- aspose slides maven
-- add slide animation
-- change animation color
-- generate powerpoint java
+- how to add animation
 - hide object after animation
 - hide object on click
-lastmod: '2026-09-28'
-og_description: Az Aspose Slides Maven lehetővé teszi a Java fejlesztők számára, hogy
-  diák animációt adjanak hozzá, megváltoztassák az animáció színét, elrejtsék az objektumokat
-  kattintásra vagy az animáció után, és exportálják a PPTX-et. Kövesse ezt a lépésről‑lépésre
-  útmutatót a dinamikus prezentációk létrehozásához.
+- aspose slides maven
+- java slide animation
+lastmod: '2026-12-06'
+og_description: Hogyan adhatunk animációt az Aspose Slides Maven használatával Java-ban.
+  Ez az útmutató megmutatja, hogyan módosíthatja az animáció színeit, elrejtheti az
+  objektumokat kattintásra vagy az animáció után, és exportálhat egy teljesen animált
+  PPTX fájlt.
 og_image_alt: Guide showing how to add advanced slide animations using Aspose.Slides
   Maven for Java
-og_title: Mesterszintű fejlett diák animációk az Aspose Slides Maven segítségével
-  Java-ban
+og_title: Hogyan adhatunk animációt az Aspose Slides Maven használatával Java-ban
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-06'
   description: Learn how to add slide animation, change animation color, hide objects
     on click or after animation, and save PPTX using Aspose.Slides Maven. This guide
     covers advanced slide animations for Java developers.
@@ -49,8 +48,7 @@ tags:
 - java animations
 - powerpoint generation
 - maven integration
-title: Hogyan sajátíthatja el a fejlett diák animációkat az Aspose Slides Maven segítségével
-  Java-ban
+title: Hogyan adhatunk animációt az Aspose Slides Maven használatával Java-ban
 url: /hu/java/animations-transitions/advanced-slide-animations-aspose-slides-java/
 weight: 1
 ---
@@ -59,44 +57,49 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# aspose slides maven: mesteri fejlett diaanimációk Java-ban
+# Aspose Slides Maven: sajátítsd el a fejlett diaanimációkat Java-ban
 
-Ma a gyorsan változó prezentációs világban a **aspose slides maven** lehetővé teszi, hogy alacsony szintű API‑kkal való küzdelem nélkül készítsen figyelemfelkeltő animációkat. Akár oktatási előadást, termékbemutatót vagy nagy tételű befektetői pitch‑et épít, a megfelelő diaanimáció segíthet a közönség figyelmét fenntartani és növeli az üzenet megjegyzését. Ez az útmutató végigvezet a **Aspose.Slides** for Java **Maven** használatán, hogy gyorsan és megbízhatóan hozzon létre, testre szabjon és mentse a fejlett diaanimációkat.
+A mai gyorsan változó prezentációs világban a **animáció hozzáadásának** megtanulása az Aspose Slides Maven segítségével lehetővé teszi, hogy alacsony szintű API-kkal való küzdelem nélkül készítsünk figyelemfelkeltő diaeffekteket. Legyen szó oktatási előadásról, termékbemutatóról vagy nagy tételű befektetői pitch‑ről, a megfelelő animáció a közönséget fókuszban tartja és növeli az üzenet megjegyzését. Ez az útmutató végigvezeti a **Aspose.Slides** for Java **Maven** használatán a fejlett diaanimációk gyors és megbízható létrehozásában, testreszabásában és mentésében.
 
 ## Gyors válaszok
-- **Mi a fő módja az Aspose.Slides hozzáadásának egy Java projekthez?** Use the Maven dependency `com.aspose:aspose-slides`.
-- **Hogyan rejthetek el egy objektumot egy egérkattintás után?** Set `AfterAnimationType.HideOnNextMouseClick` on the effect.
-- **Melyik metódus ment egy prezentációt PPTX formátumban?** `presentation.save(path, SaveFormat.Pptx)`.
-- **Szükségem van licencre a fejlesztéshez?** A free trial works for evaluation; a license is required for production.
-- **Megváltoztathatom az animáció utáni színt?** Yes, by setting `AfterAnimationType.Color` and specifying the color.
+- **Mi a fő módja az Aspose.Slides hozzáadásának egy Java projekthez?** Használja a Maven függőséget `com.aspose:aspose-slides`.
+- **Hogyan rejthetek el egy objektumot egy egérkattintás után?** Állítsa be a `AfterAnimationType.HideOnNextMouseClick` értéket az effektuson.
+- **Melyik metódus ment PPTX‑ként egy prezentációt?** `presentation.save(path, SaveFormat.Pptx)`.
+- **Szükségem van licencre fejlesztéshez?** Egy ingyenes próba a kiértékeléshez működik; a termeléshez licenc szükséges.
+- **Módosíthatom az animáció utáni színt?** Igen, a `AfterAnimationType.Color` beállításával és a szín megadásával.
 
-## Mi az aspose slides maven?
-Az Aspose.Slides Maven integráció egy Maven-en keresztül szállított Java könyvtárak halmaza, amely lehetővé teszi, hogy programozottan hozzon létre, szerkesszen és rendereljen PowerPoint fájlokat. Absztrahálja a PowerPoint fájlformátumot, így a diák, alakzatok és animációk egyszerű Java kóddal manipulálhatók.
+## Mi az Aspose Slides Maven?
+Az Aspose Slides Maven integráció egy Maven‑en keresztül elérhető Java könyvtárkészlet, amely lehetővé teszi a PowerPoint fájlok programozott létrehozását, szerkesztését és renderelését. Absztrahálja a PowerPoint fájlformátumot, így a diák, alakzatok és animációk egyszerű Java kóddal manipulálhatók.
 
 ## Miért fontosak a fejlett diaanimációk
-Az advanced animációk lehetővé teszik a bemutató vizuális áramlásának irányítását, a kulcsadatok kiemelését és a zavaró elemek megfelelő időben való elrejtését. Az aspose slides maven segítségével programozott hozzáférést kap minden animációs tulajdonsághoz, ami dinamikus dia generálást tesz lehetővé, amit a PowerPoint UI nem tud elérni. Ennek eredményeként vonzóbb és hatékonyabb prezentációk jönnek létre.
+A fejlett diaanimációk lehetővé teszik a bemutató vizuális áramlásának irányítását, a kulcsadatok kiemelését és a zavaró elemek megfelelő időben való elrejtését. **Az Aspose.Slides több mint 50 be- és kimeneti formátumot támogat**, és több száz oldalas prezentációkat képes feldolgozni anélkül, hogy az egész fájlt a memóriába töltené, így sima lejátszást biztosít még közepes teljesítményű hardveren is.
 
-## Mit fog megtanulni
-- **Prezentációk betöltése** – Zökkenőmentesen betölti a meglévő fájlokat.  
+## Hogyan adjunk animációt egy diára
+Az IEffect egy animációs hatást jelöl, amely egy alakzatra van alkalmazva egy dián.  
+Az AfterAnimationType meghatározza, mi történik az alakzattal az animáció befejezése után.  
+Töltsön be egy prezentációt, keresse meg a cél diát, és adjon hozzá egy `IEffect`‑et a fő sorozatához. Ezután állítsa be a kívánt `AfterAnimationType`‑ot – például `HideOnNextMouseClick`, `Color` vagy `HideAfterAnimation` – és opcionálisan konfigurálja a tulajdonságokat, mint a kitöltőszín. Végül mentse a prezentációt a `SaveFormat.Pptx`‑szel, hogy megőrizze az összes hatást.
+
+## Mit fogsz megtanulni
+- **Prezentációk betöltése** – Zökkenőmentes betöltés meglévő fájlokból.  
 - **Diák manipulálása** – Diák klónozása és újként hozzáadása.  
-- **Animációk testreszabása** – Animációs hatások módosítása, kattintásra elrejtés, színek változtatása és animáció után elrejtés.  
-- **Prezentációk mentése** – A szerkesztett bemutató exportálása PPTX formátumban.
+- **Animációk testreszabása** – Animációs hatások módosítása, elrejtés kattintásra, színek változtatása és elrejtés animáció után.  
+- **Prezentációk mentése** – A szerkesztett bemutató exportálása PPTX‑ként.
 
-## Előkövetelmények
+## Előfeltételek
 
 ### Szükséges könyvtárak és függőségek
 - Java Development Kit (JDK) 16 vagy újabb  
-- **Aspose.Slides for Java** könyvtár (hozzáadva Maven, Gradle vagy közvetlen letöltés révén)
+- **Aspose.Slides for Java** könyvtár (Maven, Gradle vagy közvetlen letöltés révén hozzáadva)
 
 ### Környezet beállítási követelmények
-Konfigurálja a Maven‑t vagy Gradle‑t az Aspose.Slides függőség kezeléséhez.
+Konfigurálja a Maven vagy Gradle eszközt az Aspose.Slides függőség kezeléséhez.
 
-### Tudás előkövetelmények
+### Tudás előfeltételek
 Alapvető Java programozási és fájlkezelési ismeretek.
 
-## Az Aspose.Slides beállítása Java-hoz
+## Az Aspose.Slides for Java beállítása
 
-Az alábbiakban a három támogatott módot találja az Aspose.Slides projektbe való beillesztésére.
+Az alábbiakban a három támogatott módot mutatjuk be az Aspose.Slides projektbe való beillesztésére.
 
 **Maven:**  
 ```xml
@@ -113,11 +116,11 @@ Az alábbiakban a három támogatott módot találja az Aspose.Slides projektbe 
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
-**Közvetlen letöltés:**  
-Töltse le a legújabb kiadást a [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+**Direct download:**  
+Töltse le a legújabb kiadást a [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/) oldalról.
 
 ### Licencelés
-Kezdje egy ingyenes próbaverzióval vagy szerezzen be egy ideiglenes licencet a teljes funkciók eléréséhez. A megvásárolt licenc eltávolítja a kiértékelési korlátozásokat.
+Kezdje egy ingyenes próba verzióval vagy szerezzen be egy ideiglenes licencet a teljes funkciók eléréséhez. A megvásárolt licenc eltávolítja a kiértékelési korlátozásokat.
 
 ### Alapvető inicializálás és beállítás
 ```java
@@ -128,19 +131,19 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-## Hogyan használjuk az aspose slides maven‑t fejlett diaanimációkhoz
-Az animációk alkalmazásához először töltsön be egy `Presentation` objektumot, keresse meg a cél diát, és adjon hozzá egy `IEffect`‑et a fő sorozatához. Ezután állítsa be a kívánt `AfterAnimationType`‑ot – például `HideOnNextMouseClick`, `Color` vagy `HideAfterAnimation` – és opcionálisan konfigurálja a tulajdonságokat, mint a kitöltőszín. Végül mentse a prezentációt `SaveFormat.Pptx`‑el, hogy az összes hatás megmaradjon.
+## Hogyan használjuk az Aspose Slides Maven-t fejlett diaanimációkhoz
+Töltsön be egy `Presentation` objektumot, keresse meg a cél diát, és adjon hozzá egy `IEffect`‑et a fő sorozatához. Ezután állítsa be a kívánt `AfterAnimationType`‑ot – például `HideOnNextMouseClick`, `Color` vagy `HideAfterAnimation` – és opcionálisan konfigurálja a tulajdonságokat, mint a kitöltőszín. Végül mentse a prezentációt a `SaveFormat.Pptx`‑szel, hogy megőrizze az összes hatást.
 
-### 1. funkció: prezentáció betöltése
+### Funkció 1: prezentáció betöltése
 
 #### Áttekintés
-A meglévő prezentáció betöltése az első lépés minden manipulációhoz.
+Egy meglévő prezentáció betöltése az első lépés minden manipulációhoz.
 
 #### Definíció horgony
-`Presentation` az Aspose.Slides alaposztálya, amely egy PowerPoint fájlt reprezentál a memóriában, és hozzáférést biztosít a diákhoz, alakzatokhoz és animációs idővonalakhoz.
+A Presentation a központi osztály, amely a teljes PowerPoint fájlt memóriában tárolja.
 
 #### Lépésről‑lépésre megvalósítás
-**Load presentation**  
+**Prezentáció betöltése**  
 ```java
 import com.aspose.slides.*;
 
@@ -160,18 +163,18 @@ try {
     cleanup(pres);
 }
 ```  
-*Miért fontos ez?* A megfelelő erőforrás-kezelés megakadályozza a memória‑szivárgásokat, különösen nagy bemutatók esetén.
+*Miért fontos ez?* Proper resource management prevents memory leaks, especially when handling large decks.
 
-### 2. funkció: új dia hozzáadása és meglévő klónozása (create new slide java)
+### Funkció 2: új dia hozzáadása és meglévő másolása (create new slide java)
 
 #### Áttekintés
-A diák klónozása lehetővé teszi a tartalom újrahasznosítását anélkül, hogy a semmiből építené fel, ami gyakori igény, amikor **create new slide java**‑t szeretne programozottan létrehozni.
+A diák klónozása lehetővé teszi a tartalom újrahasználatát anélkül, hogy a semmiből újraépítené, ami gyakori igény, ha programozottan **create new slide java** szeretnél létrehozni.
 
 #### Definíció horgony
-`ISlide` egyetlen diát képvisel egy `Presentation`‑ben; klónozása pontos másolatot hoz létre az összes alakzatról, animációról és elrendezési beállításról.
+Az ISlide egyetlen diát képvisel egy `Presentation`‑ben.
 
 #### Lépésről‑lépésre megvalósítás
-**Clone slide**  
+**Dia klónozása**  
 ```java
 import com.aspose.slides.*;
 
@@ -183,16 +186,16 @@ try {
 }
 ```
 
-### 3. funkció: az animáció utáni típus módosítása „elrejtés a következő egérkattintásra” (hide on click java)
+### Funkció 3: az animáció utáni típus módosítása „elrejtés a következő egérkattintásra” (hide on click java)
 
 #### Áttekintés
-Rejtse el egy objektumot a következő egérkattintás után, hogy a közönség figyelme az új tartalomra összpontosuljon.
+Egy objektum elrejtése a következő egérkattintás után, hogy a közönség figyelmét az új tartalomra irányítsa.
 
 #### Definíció horgony
-`AfterAnimationType.HideOnNextMouseClick` azt utasítja a dia motorját, hogy a cél alakzatot láthatatlanná tegye a felhasználó következő kattintásakor.
+Az AfterAnimationType.HideOnNextMouseClick elrejti az alakzatot, amikor a következő egérkattintás megtörténik.
 
 #### Lépésről‑lépésre megvalósítás
-**Change animation effect**  
+**Animációs hatás módosítása**  
 ```java
 import com.aspose.slides.*;
 
@@ -209,16 +212,16 @@ try {
 }
 ```
 
-### 4. funkció: az animáció utáni típus módosítása „szín” és a szín tulajdonság beállítása (change animation color java)
+### Funkció 4: az animáció utáni típus módosítása „szín” és a szín tulajdonság beállítása (change animation color java)
 
 #### Áttekintés
-Alkalmazzon színváltozást egy animáció befejezése után, hogy felhívja a figyelmet.
+Alkalmazzon színváltozást egy animáció befejezése után a figyelem felkeltéséhez.
 
 #### Definíció horgony
-`AfterAnimationType.Color` lehetővé teszi, hogy egy alakzat végső kitöltőszínét megadja, miután az animáció befejeződik.
+Az AfterAnimationType.Color megváltoztatja az alakzat kitöltőszínét az animáció befejezése után.
 
 #### Lépésről‑lépésre megvalósítás
-**Set animation color**  
+**Animációs szín beállítása**  
 ```java
 import com.aspose.slides.*;
 import java.awt.Color;
@@ -237,16 +240,16 @@ try {
 }
 ```
 
-### 5. funkció: az animáció utáni típus módosítása „elrejtés animáció után”
+### Funkció 5: az animáció utáni típus módosítása „elrejtés animáció után”
 
 #### Áttekintés
-Automatikusan rejt el egy objektumot, amint az animáció befejeződik, tiszta átmenet érdekében.
+Automatikusan elrejti az objektumot, amint az animáció befejeződik, tiszta átmenet érdekében.
 
 #### Definíció horgony
-`AfterAnimationType.HideAfterAnimation` azonnal eltávolítja az alakzatot a nézetből, miután a kapcsolódó hatás lejátszása befejeződik.
+Az AfterAnimationType.HideAfterAnimation az alakzatot azonnal láthatatlanná teszi az animáció befejezése után.
 
 #### Lépésről‑lépésre megvalósítás
-**Implement hide after animation**  
+**Elrejtés animáció után megvalósítása**  
 ```java
 import com.aspose.slides.*;
 
@@ -263,16 +266,16 @@ try {
 }
 ```
 
-### 6. funkció: prezentáció mentése
+### Funkció 6: prezentáció mentése
 
 #### Áttekintés
-Az összes változtatás megőrzése a fájl PPTX‑ként való mentésével.
+Minden változtatást megőriz a fájl PPTX‑ként való mentésével.
 
 #### Definíció horgony
-`presentation.save(path, SaveFormat.Pptx)` a memóriában lévő `Presentation` objektumot PowerPoint fájlba írja, PPTX formátumot használva, amely megőrzi az összes animációt és médiát.
+A SaveFormat.Pptx az a felsorolásérték, amely PPTX fájlként írja a prezentációt.
 
 #### Lépésről‑lépésre megvalósítás
-**Save presentation**  
+**Prezentáció mentése**  
 ```java
 import com.aspose.slides.*;
 
@@ -287,56 +290,55 @@ try {
 ```
 
 ## Gyakorlati alkalmazások
-- **Oktatási prezentációk** – Kulcsfontosságú koncepciók kiemelése szín‑változó animációkkal.  
-- **Üzleti megbeszélések** – Támogató grafikák elrejtése kattintás után, hogy a figyelem a beszélőre összpontosuljon.  
-- **Termékbemutatók** – Dinamikusan felfedni a funkciókat az animáció utáni elrejtés hatásával.
+- **Oktatási prezentációk** – Kulcsfontosságú koncepciók kiemelése színváltozó animációkkal.  
+- **Üzleti megbeszélések** – Támogató grafikák elrejtése kattintás után, hogy a fókusz a beszélőn maradjon.  
+- **Termékbemutatók** – Dinamikus funkciók felfedése hide‑after‑animation hatásokkal.
 
 ## Teljesítmény szempontok
 - A `Presentation` objektumokat azonnal szabadítsa fel.  
 - Használja a legújabb Aspose.Slides verziót a teljesítményjavulásért.  
-- Figyelje a Java heap használatát nagy bemutatók feldolgozásakor; az Aspose.Slides képes több száz oldalas fájlokat streamelni teljes memória‑fogyasztás nélkül.
+- Figyelje a Java heap használatát nagy bemutatók feldolgozásakor; az Aspose.Slides képes több száz oldalas fájlokat streamelni a teljes memóriahasználat nélkül.
 
 ## Gyakori problémák és megoldások
 
 | Probléma | Megoldás |
 |----------|----------|
-| **Memóriaszivárgás sok dia művelet után** | Mindig hívja meg a `presentation.dispose()`‑t egy `finally` blokkban (ahogy látható). |
-| **Az animáció típusa nem alkalmazódik** | Ellenőrizze, hogy a megfelelő `ISequence` (fő sorozat) felett iterál, és hogy a hatás létezik a dián. |
-| **A mentett fájl sérült** | Győződjön meg róla, hogy a kimeneti útvonal könyvtára létezik, és rendelkezik írási jogosultsággal. |
+| **Memóriaszivárgás sok dia művelet után** | Mindig hívja meg a `presentation.dispose()`‑t egy `finally` blokkban (ahogy a példában látható). |
+| **Az animáció típusa nem alkalmazódik** | Ellenőrizze, hogy a megfelelő `ISequence` (fő sorozat) felett iterál, és hogy az effektus létezik a dián. |
+| **A mentett fájl sérült** | Győződjön meg arról, hogy a kimeneti útvonal könyvtára létezik, és rendelkezik írási jogosultsággal. |
 
 ## Gyakran ismételt kérdések
 
-**Q: Hogyan adok animációt egy újonnan létrehozott alakzathoz?**  
-A: Az alakzat diára való hozzáadása után hozzon létre egy `IEffect`‑et a `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);`‑val, majd állítsa be a kívánt `AfterAnimationType`‑ot.
+**Q: Hogyan adhatok animációt egy újonnan létrehozott alakzathoz?**  
+A: Miután hozzáadta az alakzatot a diához, hozza létre az `IEffect`‑et a `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` hívással, majd állítsa be a kívánt `AfterAnimationType`‑ot.
 
-**Q: Megváltoztathatom az animáció utáni színt a zöldtől eltérőre?**  
-A: Természetesen – cserélje a `Color.GREEN`‑t bármely `java.awt.Color` értékre, például `Color.RED`‑ra vagy `new Color(255, 165, 0)`‑ra narancssárgához.
+**Q: Módosíthatom az animáció utáni színt a zölden kívülire?**  
+A: Természetesen – cserélje a `Color.GREEN`‑t bármely `java.awt.Color` értékre, például `Color.RED` vagy `new Color(255, 165, 0)` narancssárgára.
 
-**Q: Támogatott‑e a „hide on click java” minden diaobjektumnál?**  
-A: Igen, bármely `IShape`, amelyhez kapcsolódik egy `IEffect`, használhatja a `AfterAnimationType.HideOnNextMouseClick`‑ot.
+**Q: Támogatja a „hide on click java” minden diaobjektumnál?**  
+A: Igen, bármely `IShape` amelyhez `IEffect` tartozik, használhatja a `AfterAnimationType.HideOnNextMouseClick`‑et.
 
 **Q: Szükségem van külön licencre minden telepítési környezethez?**  
-A: Egyetlen licenc lefedi az összes környezetet (fejlesztés, tesztelés, produkció), amennyiben betartja a licencfeltételeket.
+A: Egyetlen licenc lefedi az összes környezetet (fejlesztés, tesztelés, termelés), amennyiben betartja a licencfeltételeket.
 
 **Q: Melyik Aspose.Slides verzió szükséges ezekhez a funkciókhoz?**  
 A: A példák az Aspose.Slides 25.4 (jdk16) verziót célozzák, de a korábbi 24.x verziók is támogatják a bemutatott API‑kat.
 
 ---
 
-**Legutóbb frissítve:** 2026-09-28  
-**Tesztelve a következővel:** Aspose.Slides 25.4 (jdk16)  
-**Szerző:** Aspose
+**Last updated:** 2026-12-06  
+**Tested with:** Aspose.Slides 25.4 (jdk16)  
+**Author:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
-- [Animáció hozzáadása PowerPoint diagramhoz Aspose.Slides for Java – Lépésről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-- [Fly animáció hozzáadása PowerPointhoz Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
-- [Dinamikus PowerPoint létrehozása Java – Aspose.Slides animációtípusok útmutató](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
+- [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
+- [Add Fly Animation Powerpoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
+- [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}

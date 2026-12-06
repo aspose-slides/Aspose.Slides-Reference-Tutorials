@@ -1,27 +1,26 @@
 ---
-date: '2026-09-28'
-description: Aspose.Slides Maven kullanarak slayt animasyonu eklemeyi, animasyon rengini
-  değiştirmeyi, tıklama üzerine veya animasyondan sonra nesneleri gizlemeyi ve PPTX
-  kaydetmeyi öğrenin. Bu rehber, Java geliştiricileri için gelişmiş slayt animasyonlarını
-  kapsar.
+date: '2026-12-06'
+description: Aspose Slides Maven for Java kullanarak PowerPoint slaytlarına animation
+  ekleme – colors değiştirme, hide objects on click or after animation, ve sonucu
+  PPTX olarak kaydetme.
+images:
+- /java/animations-transitions/advanced-slide-animations-aspose-slides-java/og-image.png
 keywords:
-- aspose slides maven
-- add slide animation
-- change animation color
-- generate powerpoint java
+- how to add animation
 - hide object after animation
 - hide object on click
-lastmod: '2026-09-28'
-og_description: aspose slides maven, Java geliştiricilerinin slayt animasyonu eklemesine,
-  animasyon rengini değiştirmesine, tıklama üzerine veya animasyondan sonra nesneleri
-  gizlemesine ve PPTX dışa aktarmasına olanak tanır. Dinamik sunumlar oluşturmak için
-  bu adım adım rehberi izleyin.
+- aspose slides maven
+- java slide animation
+lastmod: '2026-12-06'
+og_description: Aspose Slides Maven ile Java'da animation ekleme. Bu kılavuz, animation
+  colors değiştirme, hide objects on click or after animation ve tam animasyonlu bir
+  PPTX dosyasını export etme yollarını gösterir.
 og_image_alt: Guide showing how to add advanced slide animations using Aspose.Slides
   Maven for Java
-og_title: Java'da aspose slides maven ile gelişmiş slayt animasyonlarında uzmanlaşın
+og_title: Aspose Slides Maven ile Java'da animation ekleme
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-06'
   description: Learn how to add slide animation, change animation color, hide objects
     on click or after animation, and save PPTX using Aspose.Slides Maven. This guide
     covers advanced slide animations for Java developers.
@@ -48,7 +47,7 @@ tags:
 - java animations
 - powerpoint generation
 - maven integration
-title: Java'da aspose slides maven ile gelişmiş slayt animasyonlarını nasıl ustalaşılır
+title: Aspose Slides Maven ile Java'da animation ekleme
 url: /tr/java/animations-transitions/advanced-slide-animations-aspose-slides-java/
 weight: 1
 ---
@@ -57,9 +56,9 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# aspose slides maven: Java’da gelişmiş slayt animasyonları
+# Aspose Slides Maven: Java'da gelişmiş slayt animasyonlarını ustalaşın
 
-Bugünün hızlı tempolu sunum dünyasında, **aspose slides maven** düşük seviyeli API'lerle uğraşmadan göz alıcı animasyonlar oluşturma gücünü size verir. İster eğitim dersliği, ister ürün demosu, ister yüksek riskli yatırımcı sunumu hazırlıyor olun, doğru slayt animasyonu izleyicilerinizi odaklanmış tutar ve mesajın hatırlanmasını artırır. Bu rehber, **Aspose.Slides** for Java'ı **Maven** ile kullanarak gelişmiş slayt animasyonlarını hızlı ve güvenilir bir şekilde oluşturmayı, özelleştirmeyi ve kaydetmeyi gösterir.
+Bugünün hızlı tempolu sunum dünyasında, Aspose Slides Maven ile **animasyon eklemenin** nasıl yapılacağını öğrenmek, düşük seviyeli API'lerle uğraşmadan göz alıcı slayt efektleri oluşturma gücünü size verir. Eğitim dersi, ürün demosu ya da yüksek riskli bir yatırımcı sunumu hazırlıyor olun, doğru animasyon izleyicilerinizi odakta tutar ve mesajın hatırlanmasını artırır. Bu rehber, **Aspose.Slides** for Java'ı **Maven** ile kullanarak gelişmiş slayt animasyonlarını hızlı ve güvenilir bir şekilde oluşturmanızı, özelleştirmenizi ve kaydetmenizi adım adım gösterir.
 
 ## Hızlı cevaplar
 - **Aspose.Slides'ı bir Java projesine eklemenin temel yolu nedir?** Use the Maven dependency `com.aspose:aspose-slides`.
@@ -68,16 +67,21 @@ Bugünün hızlı tempolu sunum dünyasında, **aspose slides maven** düşük s
 - **Geliştirme için lisansa ihtiyacım var mı?** A free trial works for evaluation; a license is required for production.
 - **Animasyon sonrası rengi değiştirebilir miyim?** Yes, by setting `AfterAnimationType.Color` and specifying the color.
 
-## aspose slides maven nedir?
-Aspose.Slides Maven entegrasyonu, Maven aracılığıyla sunulan bir dizi Java kütüphanesidir ve PowerPoint dosyalarını programlı olarak oluşturmanıza, düzenlemenize ve render etmenize olanak tanır. PowerPoint dosya formatını soyutlayarak slaytları, şekilleri ve animasyonları saf Java kodu ile manipüle edebilirsiniz.
+## Aspose Slides Maven nedir?
+Aspose Slides Maven entegrasyonu, Maven aracılığıyla sunulan bir dizi Java kütüphanesidir ve PowerPoint dosyalarını programlı olarak oluşturmanıza, düzenlemenize ve render etmenize olanak tanır. PowerPoint dosya formatını soyutlayarak slaytları, şekilleri ve animasyonları saf Java kodu ile manipüle edebilirsiniz.
 
 ## Neden gelişmiş slayt animasyonları önemlidir
-Gelişmiş animasyonlar, bir sunumun görsel akışını kontrol etmenizi, önemli verileri vurgulamanızı ve doğru anda dikkat dağıtıcıları gizlemenizi sağlar. aspose slides maven ile her animasyon özelliğine programlı erişim elde eder, PowerPoint kullanıcı arayüzünün yapamadığı dinamik slayt oluşturmayı mümkün kılar. Bu, daha etkileyici ve verimli sunumlar ortaya çıkar.
+Gelişmiş slayt animasyonları, bir sunumun görsel akışını kontrol etmenizi, ana verileri vurgulamanızı ve doğru anda dikkat dağıtıcıları gizlemenizi sağlar. **Aspose.Slides 50+ giriş ve çıkış formatını destekler** ve tüm dosyayı belleğe yüklemeden çok sayfalı sunumları işleyebilir, mütevazı donanımlarda bile sorunsuz oynatma sunar.
+
+## Bir slayta nasıl animasyon eklenir
+IEffect, bir slayttaki bir şekle uygulanan animasyon etkisini temsil eder.  
+AfterAnimationType, bir şeklin animasyonu tamamlandıktan sonra ne olacağını belirler.  
+Bir sunumu yükleyin, hedef slaytı bulun ve ana sekansına bir `IEffect` ekleyin. Ardından istediğiniz `AfterAnimationType`'ı ayarlayın — örneğin `HideOnNextMouseClick`, `Color` veya `HideAfterAnimation` — ve isteğe bağlı olarak dolgu rengi gibi özellikleri yapılandırın. Son olarak, tüm efektleri korumak için sunumu `SaveFormat.Pptx` ile kaydedin.
 
 ## Neler öğreneceksiniz
 - **Sunumları yükleme** – Mevcut dosyaları sorunsuz bir şekilde yükleyin.  
 - **Slaytları manipüle etme** – Slaytları klonlayın ve yeni olarak ekleyin.  
-- **Animasyonları özelleştirme** – Animasyon efektlerini değiştirin, tıklamayla gizleyin, renkleri değiştirin ve animasyondan sonra gizleyin.  
+- **Animasyonları özelleştirme** – Animasyon etkilerini değiştirin, tıklamayla gizleyin, renkleri değiştirin ve animasyondan sonra gizleyin.  
 - **Sunumları kaydetme** – Düzenlenmiş sunumu PPTX olarak dışa aktarın.
 
 ## Önkoşullar
@@ -92,7 +96,7 @@ Aspose.Slides bağımlılığını yönetmek için Maven veya Gradle'ı yapılan
 ### Bilgi önkoşulları
 Temel Java programlama ve dosya işleme kavramları.
 
-## Aspose.Slides for Java'ı kurma
+## Aspose.Slides for Java'ı Kurma
 
 Aşağıda Aspose.Slides'ı projenize dahil etmenin desteklenen üç yolu bulunmaktadır.
 
@@ -112,10 +116,10 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ```
 
 **Doğrudan indirme:**  
-En son sürümü [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/) adresinden indirin.
+En son sürümü [Aspose.Slides for Java sürümleri](https://releases.aspose.com/slides/java/) adresinden indirin.
 
 ### Lisanslama
-Ücretsiz deneme ile başlayabilir veya tam özellik erişimi için geçici bir lisans alabilirsiniz. Satın alınan lisans, değerlendirme sınırlamalarını kaldırır.
+Ücretsiz deneme ile başlayabilir veya tam özellik erişimi için geçici bir lisans edinebilirsiniz. Satın alınan bir lisans değerlendirme sınırlamalarını ortadan kaldırır.
 
 ### Temel başlatma ve kurulum
 ```java
@@ -126,19 +130,19 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-## Gelişmiş slayt animasyonları için aspose slides maven nasıl kullanılır
-Gelişmiş animasyonları uygulamak için önce bir Presentation nesnesi yükleyin, hedef slaytı bulun ve ana sekansına bir IEffect ekleyin. Ardından HideOnNextMouseClick, Color veya HideAfterAnimation gibi istediğiniz AfterAnimationType'ı ayarlayın ve isteğe bağlı olarak dolgu rengi gibi özellikleri yapılandırın. Son olarak, tüm efektleri korumak için sunumu SaveFormat.Pptx ile kaydedin.
+## Gelişmiş slayt animasyonları için Aspose Slides Maven nasıl kullanılır
+`Presentation` nesnesini yükleyin, hedef slaytı bulun ve ana sekansına bir `IEffect` ekleyin. Ardından istediğiniz `AfterAnimationType`'ı ayarlayın — örneğin `HideOnNextMouseClick`, `Color` veya `HideAfterAnimation` — ve isteğe bağlı olarak dolgu rengi gibi özellikleri yapılandırın. Son olarak, tüm efektleri korumak için sunumu `SaveFormat.Pptx` ile kaydedin.
 
 ### Özellik 1: bir sunumu yükleme
 
 #### Genel Bakış
 Mevcut bir sunumu yüklemek, herhangi bir manipülasyonun ilk adımıdır.
 
-#### Tanım
-`Presentation`, Aspose.Slides'ın bellek içindeki bir PowerPoint dosyasını temsil eden çekirdek sınıfıdır ve slaytlara, şekillere ve animasyon zaman çizelgelerine erişim sağlar.
+#### Tanım bağlantısı
+Presentation, tüm PowerPoint dosyasını bellekte tutan temel sınıftır.
 
 #### Adım adım uygulama
-**Load presentation**  
+**Sunumu yükle**  
 ```java
 import com.aspose.slides.*;
 
@@ -146,7 +150,7 @@ String presentationPath = "YOUR_DOCUMENT_DIRECTORY/AnimationAfterEffect.pptx";
 Presentation pres = new Presentation(presentationPath);
 ```
 
-**Cleanup resources**  
+**Kaynakları temizle**  
 ```java
 void cleanup(Presentation pres) {
     if (pres != null) pres.dispose();
@@ -163,13 +167,13 @@ try {
 ### Özellik 2: yeni bir slayt ekleme ve mevcut bir slaytı klonlama (create new slide java)
 
 #### Genel Bakış
-Slaytları klonlamak, içeriği sıfırdan yeniden oluşturmadan yeniden kullanmanıza olanak tanır; bu, programlı olarak **create new slide java** oluşturmak istediğinizde yaygın bir ihtiyaçtır.
+Slaytları klonlamak, içeriği sıfırdan yeniden inşa etmeden yeniden kullanmanıza olanak tanır; bu, programlı olarak **create new slide java** oluşturmak istediğinizde yaygın bir ihtiyaçtır.
 
-#### Tanım
-`ISlide`, bir `Presentation` içindeki tek bir slaytı temsil eder; onu klonlamak, tüm şekillerin, animasyonların ve düzen ayarlarının tam bir kopyasını oluşturur.
+#### Tanım bağlantısı
+ISlide, bir `Presentation` içinde tek bir slaytı temsil eder.
 
 #### Adım adım uygulama
-**Clone slide**  
+**Slaytı klonla**  
 ```java
 import com.aspose.slides.*;
 
@@ -181,16 +185,16 @@ try {
 }
 ```
 
-### Özellik 3: after animation tipini “sonraki fare tıklamasında gizle” olarak değiştirme (hide on click java)
+### Özellik 3: animasyon sonrası türünü “sonraki fare tıklamasında gizle” olarak değiştirme (hide on click java)
 
 #### Genel Bakış
-İzleyicinin yeni içeriğe odaklanmasını sağlamak için bir nesneyi bir sonraki fare tıklamasından sonra gizleyin.
+Yeni içeriğe izleyicinin odaklanmasını sağlamak için bir nesneyi sonraki fare tıklamasından sonra gizleyin.
 
-#### Tanım
-`AfterAnimationType.HideOnNextMouseClick`, slayt motoruna kullanıcının bir sonraki tıklamasında hedef şekli görünmez yapmasını söyler.
+#### Tanım bağlantısı
+AfterAnimationType.HideOnNextMouseClick, bir sonraki fare tıklaması gerçekleştiğinde şekli gizler.
 
 #### Adım adım uygulama
-**Change animation effect**  
+**Animasyon etkisini değiştir**  
 ```java
 import com.aspose.slides.*;
 
@@ -207,16 +211,16 @@ try {
 }
 ```
 
-### Özellik 4: after animation tipini “renk” olarak değiştirme ve renk özelliğini ayarlama (change animation color java)
+### Özellik 4: animasyon sonrası türünü “renk” olarak değiştirme ve renk özelliğini ayarlama (change animation color java)
 
 #### Genel Bakış
-Bir animasyon tamamlandığında dikkat çekmek için renk değişikliği uygulayın.
+Bir animasyon bittiğinde dikkat çekmek için renk değişikliği uygulayın.
 
-#### Tanım
-`AfterAnimationType.Color`, bir şeklin animasyonu tamamlandığında son dolgu rengini belirlemenizi sağlar.
+#### Tanım bağlantısı
+AfterAnimationType.Color, animasyon sona erdiğinde şeklin dolgu rengini değiştirir.
 
 #### Adım adım uygulama
-**Set animation color**  
+**Animasyon rengini ayarla**  
 ```java
 import com.aspose.slides.*;
 import java.awt.Color;
@@ -235,16 +239,16 @@ try {
 }
 ```
 
-### Özellik 5: after animation tipini “animasyondan sonra gizle” olarak değiştirme
+### Özellik 5: animasyon sonrası türünü “animasyondan sonra gizle” olarak değiştirme
 
 #### Genel Bakış
-Temiz bir geçiş için bir nesneyi animasyonu tamamlandığında otomatik olarak gizleyin.
+Temiz bir geçiş için animasyonu tamamlandığında nesneyi otomatik olarak gizleyin.
 
-#### Tanım
-`AfterAnimationType.HideAfterAnimation`, ilişkili efekt oynatıldıktan hemen sonra şekli görünümden kaldırır.
+#### Tanım bağlantısı
+AfterAnimationType.HideAfterAnimation, animasyon bittiğinde şekli hemen görünmez yapar.
 
 #### Adım adım uygulama
-**Implement hide after animation**  
+**Animasyondan sonra gizlemeyi uygula**  
 ```java
 import com.aspose.slides.*;
 
@@ -264,13 +268,13 @@ try {
 ### Özellik 6: sunumu kaydetme
 
 #### Genel Bakış
-Tüm değişiklikleri PPTX olarak kaydederek kalıcı hale getirin.
+Tüm değişiklikleri PPTX olarak dosyayı kaydederek kalıcı hale getirin.
 
-#### Tanım
-`presentation.save(path, SaveFormat.Pptx)`, bellek içindeki `Presentation` nesnesini tüm animasyonları ve medyaları koruyan PPTX formatında bir PowerPoint dosyasına yazar.
+#### Tanım bağlantısı
+SaveFormat.Pptx, sunumu PPTX dosyası olarak yazan enum değeridir.
 
 #### Adım adım uygulama
-**Save presentation**  
+**Sunumu kaydet**  
 ```java
 import com.aspose.slides.*;
 
@@ -285,56 +289,54 @@ try {
 ```
 
 ## Pratik uygulamalar
-- **Eğitim sunumları** – Renk değişimi animasyonlarıyla temel kavramları vurgulayın.  
-- **İş toplantıları** – Konuşmacıya odaklanmak için bir tıklamadan sonra destekleyici grafikleri gizleyin.  
-- **Ürün lansmanları** – hide‑after‑animation efektleriyle özellikleri dinamik olarak ortaya çıkarın.
+- **Eğitim sunumları** – Renk değişimi animasyonlarıyla ana kavramları vurgulayın.  
+- **İş toplantıları** – Konuşmacıya odaklanmayı sağlamak için bir tıklamadan sonra destekleyici grafikleri gizleyin.  
+- **Ürün lansmanları** – Hide‑after‑animation efektlerini kullanarak özellikleri dinamik olarak ortaya çıkarın.
 
-## Performans değerlendirmeleri
+## Performans hususları
 - `Presentation` nesnelerini hızlı bir şekilde serbest bırakın.  
 - Performans iyileştirmeleri için en son Aspose.Slides sürümünü kullanın.  
-- Büyük sunumları işlerken Java heap kullanımını izleyin; Aspose.Slides, tam bellek tüketimi olmadan çok sayfalı dosyaları akış halinde işleyebilir.
+- Büyük sunumları işlerken Java yığın kullanımını izleyin; Aspose.Slides, tam bellek tüketimi olmadan çok sayfalı dosyaları akış olarak işleyebilir.
 
 ## Yaygın sorunlar ve çözümler
-
 | Sorun | Çözüm |
 |-------|----------|
-| **Çok sayıda slayt işlemi sonrası bellek sızıntısı** | Her zaman (gösterildiği gibi) `presentation.dispose()` metodunu bir `finally` bloğunda çağırın. |
-| **Animasyon tipi uygulanmadı** | Doğru `ISequence` (ana sekans) üzerinde döngü yaptığınızdan ve efektin slaytta mevcut olduğundan emin olun. |
-| **Kaydedilen dosya bozuk** | Çıktı yolu dizininin var olduğundan ve yazma izinlerinizin bulunduğundan emin olun. |
+| **Birçok slayt işlemi sonrası bellek sızıntısı** | Always call `presentation.dispose()` in a `finally` block (as shown). |
+| **Animasyon türü uygulanmadı** | Verify you are iterating over the correct `ISequence` (main sequence) and that the effect exists on the slide. |
+| **Kaydedilen dosya bozuk** | Ensure the output path directory exists and you have write permissions. |
 
-## Sıkça Sorulan Sorular
+## Sıkça sorulan sorular
 
-**S: Yeni oluşturulan bir şekle nasıl animasyon eklerim?**  
-C: Şekli slayta ekledikten sonra `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` ile bir `IEffect` oluşturun ve ardından istediğiniz `AfterAnimationType`'ı ayarlayın.
+**Q: Yeni oluşturulan bir şekle nasıl animasyon ekleyebilirim?**  
+A: Şekli slayta ekledikten sonra, `slide.getTimeline().getMainSequence().addEffect(shape, EffectType.Fade, EffectSubtype.None, 0);` ile bir `IEffect` oluşturun ve ardından istediğiniz `AfterAnimationType`'ı ayarlayın.
 
-**S: after‑animation rengini yeşil dışında bir renge değiştirebilir miyim?**  
-C: Kesinlikle – `Color.GREEN` yerine `java.awt.Color` değerlerinden herhangi birini, örneğin `Color.RED` ya da turuncu için `new Color(255, 165, 0)` kullanabilirsiniz.
+**Q: Animasyon sonrası rengi yeşil dışındaki bir renge değiştirebilir miyim?**  
+A: Kesinlikle – `Color.GREEN` yerine `java.awt.Color` değerlerinden herhangi birini kullanabilirsiniz, örneğin `Color.RED` veya turuncu için `new Color(255, 165, 0)`.
 
-**S: “hide on click java” tüm slayt nesnelerinde destekleniyor mu?**  
-C: Evet, ilişkili bir `IEffect`'i olan herhangi bir `IShape`, `AfterAnimationType.HideOnNextMouseClick` kullanabilir.
+**Q: “hide on click java” tüm slayt nesnelerinde destekleniyor mu?**  
+A: Evet, ilişkili bir `IEffect`'i olan herhangi bir `IShape`, `AfterAnimationType.HideOnNextMouseClick` kullanabilir.
 
-**S: Her dağıtım ortamı için ayrı bir lisans ihtiyacım var mı?**  
-C: Tek bir lisans, lisans koşullarına uyduğunuz sürece tüm ortamları (geliştirme, test, üretim) kapsar.
+**Q: Her dağıtım ortamı için ayrı bir lisans ihtiyacım var mı?**  
+A: Tek bir lisans, lisans koşullarına uyduğunuz sürece tüm ortamları (geliştirme, test, üretim) kapsar.
 
-**S: Bu özellikler için hangi Aspose.Slides sürümü gereklidir?**  
-C: Örnekler Aspose.Slides 25.4 (jdk16) sürümünü hedeflemektedir, ancak önceki 24.x sürümleri de gösterilen API'leri destekler.
+**Q: Bu özellikler için hangi Aspose.Slides sürümü gereklidir?**  
+A: Örnekler Aspose.Slides 25.4 (jdk16) sürümünü hedeflemektedir, ancak önceki 24.x sürümleri de gösterilen API'leri destekler.
 
 ---
 
-**Son güncelleme:** 2026-09-28  
+**Son güncelleme:** 2026-12-06  
 **Test edilen sürüm:** Aspose.Slides 25.4 (jdk16)  
 **Yazar:** Aspose
 
-## İlgili Öğreticiler
+## İlgili öğreticiler
 
-- [PowerPoint grafiğine animasyon ekleme Aspose.Slides for Java ile – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-- [Uçuş Animasyonu Ekleme PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
-- [Dinamik PowerPoint Java Oluşturma – Aspose.Slides Animasyon Türleri Kılavuzu](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
+- [Aspose.Slides for Java kullanarak PowerPoint grafiğine animasyon ekleme – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
+- [Powerpoint'ta Uçuş Animasyonu Ekleme – Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
+- [Dinamik Powerpoint Java Oluşturma – Aspose.Slides Animasyon Türleri Rehberi](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
