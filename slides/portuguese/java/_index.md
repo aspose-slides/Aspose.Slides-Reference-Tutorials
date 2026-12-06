@@ -1,21 +1,24 @@
 ---
-date: 2026-09-28
-description: Aprenda a usar uma java powerpoint library para gerar PPTX, adicionar
-  gráficos, tabelas e converter apresentações para PDF com Aspose.Slides for Java.
+date: 2026-12-06
+description: Converter PPTX para PDF e gerar arquivos PowerPoint com Java usando Aspose.Slides
+  – um guia abrangente para criar, editar e exportar apresentações.
 keywords:
-- java powerpoint library
-- convert pptx to pdf java
+- convert pptx to pdf
+- export powerpoint to pdf
+- save presentation as pdf
+- create powerpoint java
+- memory optimization pptx
 - generate pptx with java
-- maven dependency aspose slides
-lastmod: 2026-09-28
-linktitle: 'Tutoriais Aspose.Slides for Java: Guia de Programação Passo a Passo'
-og_description: java powerpoint library permite gerar PPTX, incorporar gráficos, tabelas
-  e converter para PDF diretamente do Java. Descubra código passo a passo usando Aspose.Slides.
-og_image_alt: Screenshot of a Java‑generated PowerPoint slide showing charts and tables
-og_title: java powerpoint library – criar Powerpoint com Aspose.Slides
+lastmod: 2026-12-06
+linktitle: 'Tutoriais Aspose.Slides para Java: Guia de Programação Passo a Passo'
+og_description: Converter PPTX para PDF e gerar arquivos PowerPoint com Java usando
+  Aspose.Slides – um guia passo a passo que cobre criação, gráficos, tabelas e exportação
+  multi‑formato.
+og_image_alt: 'Developer guide: Convert PPTX to PDF in Java with Aspose.Slides'
+og_title: Converter PPTX para PDF – criar PowerPoint com Java usando Aspose.Slides
 schemas:
 - author: Aspose
-  dateModified: '2026-09-28'
+  dateModified: '2026-12-06'
   description: Learn how to use a java powerpoint library to generate PPTX, add charts,
     tables, and convert presentations to PDF with Aspose.Slides for Java.
   headline: How to use a java powerpoint library – create Powerpoint with Java
@@ -44,7 +47,7 @@ tags:
 - pdf conversion
 - chart creation
 - table manipulation
-title: Como usar uma java powerpoint library – criar Powerpoint com Java
+title: Como converter PPTX para PDF e criar PowerPoint com Java
 url: /pt/java/
 weight: 10
 ---
@@ -53,30 +56,33 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Como usar uma biblioteca java powerpoint – criar Powerpoint com Java
+# Como converter PPTX para PDF e criar PowerPoint com Java
 
-Neste guia você aprenderá a **usar uma biblioteca java powerpoint** para criar, editar e converter arquivos PowerPoint totalmente em Java. Aspose.Slides for Java fornece uma API pure‑Java que elimina a necessidade do Microsoft Office, permitindo gerar arquivos PPTX, adicionar gráficos, inserir tabelas e exportar para PDF ou HTML — tudo a partir de uma única base de código.
+Neste guia você aprenderá a **converter PPTX para PDF** e a criar, editar e exportar arquivos PowerPoint totalmente em Java. Aspose.Slides for Java fornece uma API pure‑Java que elimina a necessidade do Microsoft Office, permitindo gerar arquivos PPTX, adicionar gráficos, inserir tabelas e exportar para PDF ou HTML — tudo a partir de uma única base de código.
 
 ## Respostas rápidas
 - **Qual biblioteca devo usar para criar arquivos PowerPoint em Java?** Aspose.Slides for Java, a principal biblioteca java powerpoint.  
 - **Posso gerar PPTX sem o Microsoft Office?** Sim — Aspose.Slides é 100 % baseado em Java e funciona em qualquer plataforma.  
 - **Qual dependência Maven é necessária?** `com.aspose:aspose-slides` (última versão).  
-- **Preciso de licença para produção?** Uma avaliação gratuita funciona para desenvolvimento; uma licença comercial é necessária para implantações em produção.  
-- **A conversão para PDF é suportada?** Absolutamente — exporte para PDF, HTML, imagens e mais com uma única chamada de API.  
+- **Preciso de licença para produção?** Um teste gratuito funciona para desenvolvimento; uma licença comercial é necessária para implantações em produção.  
+- **A conversão para PDF é suportada?** Absolutamente — exporte para PDF, HTML, imagens e muito mais com uma única chamada de API.  
 
-## O que é uma biblioteca java powerpoint?
-Uma biblioteca java powerpoint é um conjunto de APIs Java que permitem criar, modificar e converter apresentações PowerPoint programaticamente sem o Microsoft Office. Aspose.Slides for Java é a opção mais rica em recursos, suportando mais de 50 formatos de entrada e saída e manipulando apresentações com centenas de slides em modo de uso eficiente de memória.
+## O que é uma biblioteca Java PowerPoint?
+
+Uma biblioteca Java PowerPoint é um conjunto de APIs Java que permitem criar, modificar e converter apresentações PowerPoint programaticamente sem o Microsoft Office. Aspose.Slides for Java é a opção mais rica em recursos, suportando mais de 50 formatos de entrada e saída e manipulando apresentações com centenas de slides de forma eficiente em memória.
 
 ## Por que escolher Aspose.Slides for Java?
-Aspose.Slides processa **apresentações com centenas de páginas 2‑3× mais rápido** que a maioria dos concorrentes, usando menos de 200 MB de RAM em um servidor típico. Suporta **mais de 50 formatos de arquivo**, oferece **renderização de alta fidelidade** e fornece recursos de **segurança de nível empresarial**, como criptografia, assinaturas digitais e controles granulares de permissões.
+
+Aspose.Slides for Java processa **apresentações com centenas de páginas 2‑3× mais rápido** que a maioria dos concorrentes, usando menos de 200 MB de RAM em um servidor típico. Ele suporta **mais de 50 formatos de arquivo**, oferece **renderização de alta fidelidade** e fornece recursos de **segurança nível empresarial**, como criptografia, assinaturas digitais e controles granulares de permissões.
 
 ## Pré-requisitos
 - Java 8 ou superior (Java 11, 17 ou versões LTS posteriores são totalmente suportadas).  
 - Sistema de build Maven ou Gradle (os exemplos usam Maven).  
 - Uma IDE como IntelliJ IDEA, Eclipse ou VS Code.  
 
-## Como criar Powerpoint com Java usando Aspose.Slides
-Nesta seção, percorreremos os passos essenciais que você precisa seguir para começar a criar arquivos PowerPoint programaticamente. Também destacaremos onde você pode **adicionar gráfico powerpoint**, **adicionar tabela powerpoint** e **converter pptx pdf java** mais adiante na série de tutoriais.
+## Como criar PowerPoint com Java usando Aspose.Slides
+
+Nesta seção, percorreremos as etapas essenciais que você precisa seguir para começar a criar arquivos PowerPoint programaticamente. Também destacaremos onde você pode **add chart powerpoint**, **add table powerpoint**, e **convert pptx pdf java** mais adiante na série de tutoriais.
 
 ### Etapa 1: instalar aspose.slides para java
 Adicione a biblioteca ao seu `pom.xml` Maven:
@@ -89,10 +95,10 @@ Adicione a biblioteca ao seu `pom.xml` Maven:
 </dependency>
 ```
 
-Alternativamente, [baixe o JAR diretamente](https://releases.aspose.com/slides/java/) e adicione‑o ao classpath do seu projeto.
+Alternativamente, [baixe o JAR diretamente](https://releases.aspose.com/slides/java/) e adicione-o ao classpath do seu projeto.
 
 ### Etapa 2: criar uma apresentação simples
-A classe `Presentation` é o objeto central do Aspose.Slides que representa um arquivo PowerPoint na memória. Ela oferece controle total sobre slides, formas e conteúdo.
+A classe `Presentation` é o objeto central do Aspose.Slides que representa um arquivo PowerPoint na memória. Ela lhe dá controle total sobre slides, formas e conteúdo.
 
 ```java
 // Create a new presentation
@@ -116,24 +122,21 @@ pres.save("output.pptx", SaveFormat.Pptx);
 > **Dica profissional:** Chame `pres.dispose()` após salvar apresentações grandes para liberar recursos nativos e manter o uso de memória baixo.
 
 ## Por que escolher Aspose.Slides for Java? Seu recurso completo de tutorial
-Aspose.Slides for Java destaca‑se como a biblioteca de manipulação de PowerPoint mais rica em recursos para desenvolvedores Java. Veja por que é a escolha preferida:
-- **Solução 100 % baseada em Java** – Não requer instalação do Microsoft PowerPoint.  
-- **Renderização de alta fidelidade** – Cria apresentações que parecem idênticas em todas as plataformas.  
-- **Suporte extensivo a formatos de arquivo** – Funciona com PPT, PPTX, PDF, HTML e **mais de 20 outros formatos**.  
-- **Desempenho otimizado** – Manipula apresentações com **mais de 500 slides** usando menos de **250 MB** de RAM.  
-- **Pronta para empresas** – Construída para aplicações críticas com documentação abrangente.  
+
+Aspose.Slides for Java destaca-se como a biblioteca de manipulação de PowerPoint mais rica em recursos para desenvolvedores Java. Ela oferece **renderização de alta fidelidade** em mais de 50 formatos, processa **pilhas de slides com mais de 500 slides** usando menos de **250 MB** de RAM, e inclui **criptografia, assinaturas digitais e permissões granulares** integradas para segurança nível empresarial.
 
 ## Tutoriais curados por especialistas para todos os níveis de habilidade
-Nossos tutoriais passo a passo cobrem todos os aspectos do desenvolvimento de PowerPoint em Java. Seja criando relatórios empresariais, visualizações de dados ou apresentações interativas, temos tudo o que você precisa.
 
-### [Fundamentos do PowerPoint em Java](./licensing-and-initialization/)
-**Aprenda programação essencial de PowerPoint com Java** - Inicialize a API corretamente, compreenda as opções de licenciamento e crie suas primeiras apresentações com exemplos de código práticos.
+Nossos tutoriais passo a passo cobrem todos os aspectos do desenvolvimento de PowerPoint em Java. Seja criando relatórios empresariais, visualizações de dados ou apresentações interativas, nós temos tudo o que você precisa.
+
+### [Fundamentos de PowerPoint em Java](./licensing-and-initialization/)
+**Aprenda a programação essencial de PowerPoint com Java** - Inicialize a API corretamente, entenda as opções de licenciamento e crie suas primeiras apresentações com exemplos de código práticos.
 
 ### [Criação Dinâmica de Gráficos em Java](./chart-creation/)
 **Crie gráficos impressionantes de PowerPoint programaticamente** - Domine gráficos de pizza, linhas, dispersão e mais com exemplos de código Java prontos para uso. Visualize seus dados de forma eficaz.
 
 ### [Manipulação Avançada de Dados de Gráficos](./chart-data-manipulation/)
-**Transforme sua visualização de dados** - Aprenda a atualizar dados de gráficos dinamicamente, criar painéis em tempo real e conectar gráficos de PowerPoint a fontes de dados externas.
+**Transforme sua visualização de dados** - Aprenda a atualizar dados de gráficos dinamicamente, criar dashboards em tempo real e conectar gráficos de PowerPoint a fontes de dados externas.
 
 ### [Design e Formatação Profissional de Slides](./customization-and-formatting/)
 **Crie apresentações visualmente impressionantes** - Domine o design de slides, aplique temas profissionais, trabalhe com layouts e personalize a aparência de suas apresentações programaticamente.
@@ -144,14 +147,14 @@ Nossos tutoriais passo a passo cobrem todos os aspectos do desenvolvimento de Po
 ### [Manipulação Abrangente de Imagens e Mídia](./image-handling/)
 **Aperfeiçoe os visuais da sua apresentação** - Aprenda técnicas de inserção de imagens, opções de compressão, efeitos especiais e como trabalhar com vários formatos de imagem em slides de PowerPoint.
 
-### [Conversão PDF e Multi-Formato](./presentation-conversion/)
+### [Conversão para PDF e Multiformato](./presentation-conversion/)
 **Exporte apresentações para qualquer formato** - Converta PowerPoint para PDF, HTML, imagens e mais com resultados de alta fidelidade. Domine a conversão em lote e opções de personalização.
 
-### [Segurança de Nível Empresarial](./document-protection/)
+### [Segurança Nível Empresarial](./document-protection/)
 **Implemente segurança robusta para apresentações** - Adicione senhas, criptografia, assinaturas digitais e controles de permissão aos seus arquivos PowerPoint com código Java simples.
 
 ### [Gerenciamento de Tabelas e Dados](./java-powerpoint-table-manipulation/)
-**Apresente dados de forma eficaz** - Crie tabelas profissionais, importe dados de fontes externas e formate as informações para máxima legibilidade e impacto.
+**Apresente dados de forma eficaz** - Crie tabelas profissionais, importe dados de fontes externas e formate informações para máxima legibilidade e impacto.
 
 ### [SmartArt e Gráficos Avançados](./java-powerpoint-smartart-manipulation/)
 **Crie diagramas profissionais** - Domine a criação e personalização de SmartArt com orientações passo a passo para organogramas, diagramas de processos e ilustrações conceituais.
@@ -160,24 +163,24 @@ Nossos tutoriais passo a passo cobrem todos os aspectos do desenvolvimento de Po
 **Aperfeiçoe sua tipografia** - Aprenda formatação avançada de texto, manipulação de fontes personalizadas, efeitos de texto e técnicas de internacionalização para apresentações globais.
 
 ### [Manipulação de Formas e Mídia](./java-powerpoint-shape-media-insertion/)
-**Crie obras‑primas visuais** - Domine a criação, manipulação e agrupamento de formas, e aprenda a incorporar elementos multimídia como vídeo e áudio em suas apresentações.
+**Crie obras-primas visuais** - Domine a criação, manipulação e agrupamento de formas, e aprenda a incorporar elementos multimídia como vídeo e áudio em suas apresentações.
 
 ### [Propriedades e Metadados da Apresentação](./presentation-properties/)
-**Otimize a gestão de documentos** - Aprenda a trabalhar com metadados da apresentação, propriedades personalizadas e informações do documento para melhor organização e capacidade de busca.
+**Otimize a gestão de documentos** - Aprenda a trabalhar com metadados de apresentação, propriedades personalizadas e informações do documento para melhor organização e capacidade de busca.
 
-### [Opções Avançadas de Salvamento e Saída](./saving-options/)
-**Controle cada detalhe da exportação** - Domine as configurações de compressão, opções de qualidade e parâmetros de exportação personalizados para entrega perfeita da apresentação em qualquer cenário.
+### [Salvar Avançado e Opções de Saída](./saving-options/)
+**Controle cada detalhe da exportação** - Domine configurações de compressão, opções de qualidade e parâmetros de exportação personalizados para entrega perfeita da apresentação em qualquer cenário.
 
 ### [Animação e Efeitos do PowerPoint](./java-powerpoint-animation-effects/)
-**Crie experiências visuais cativantes** - Aprenda a adicionar animações profissionais, transições e efeitos visuais para envolver seu público e enfatizar pontos‑chave.
+**Crie experiências visuais cativantes** - Aprenda a adicionar animações profissionais, transições e efeitos visuais para envolver seu público e enfatizar pontos-chave.
 
 ### [Formatação de Texto e Parágrafos](./java-powerpoint-text-paragraph-management/)
 **Alcance layout de texto perfeito** - Domine espaçamento de parágrafos, marcadores, colunas de texto, caixas de texto e tipografia avançada para slides com aparência profissional.
 
 ### [Introdução ao Aspose.Slides](./getting-started/)
-**Domine os fundamentos do desenvolvimento de PowerPoint em Java** - Guias de instalação, configuração de licenciamento, criação da sua primeira apresentação e compreensão da arquitetura fundamental do Aspose.Slides.
+**Domine o básico do desenvolvimento de PowerPoint em Java** - Guias de instalação, configuração de licenciamento, criação da sua primeira apresentação e compreensão da arquitetura fundamental do Aspose.Slides.
 
-### [Operações de Arquivo de Apresentação](./presentation-operations/)
+### [Operações com Arquivos de Apresentação](./presentation-operations/)
 **Gerencie arquivos PowerPoint programaticamente em Java** - Aprenda a criar, carregar, salvar e converter apresentações entre vários formatos, incluindo PPTX, PPT, PDF e HTML.
 
 ### [Gerenciamento e Manipulação de Slides](./slide-management/)
@@ -205,7 +208,7 @@ Nossos tutoriais passo a passo cobrem todos os aspectos do desenvolvimento de Po
 **Controle a aparência visual dos seus slides** - Trabalhe com temas, esquemas de cores, fundos e formatação de slide mestre para apresentações profissionais consistentes.
 
 ### [Slides Mestres e Modelos](./master-slides-templates/)
-**Crie designs de apresentação reutilizáveis** - Crie e manipule slides mestres, layouts personalizados e geração de apresentações baseada em modelos para consistência entre decks.
+**Construa designs de apresentação reutilizáveis** - Crie e manipule slides mestres, layouts personalizados e geração de apresentações baseadas em modelos para consistência entre decks.
 
 ### [Comentários e Recursos de Revisão](./comments-reviewing/)
 **Implemente ferramentas de colaboração em apresentações** - Adicione, modifique e gerencie comentários, anotações e marcações de revisão programaticamente em arquivos PowerPoint.
@@ -214,13 +217,13 @@ Nossos tutoriais passo a passo cobrem todos os aspectos do desenvolvimento de Po
 **Proteja conteúdo sensível da apresentação** - Implemente proteção por senha, criptografia, assinaturas digitais e controle de acesso para arquivos PowerPoint usando Java.
 
 ### [Cabeçalhos, Rodapés e Notas](./headers-footers-notes/)
-**Adicione metadados essenciais da apresentação** - Gerencie números de slides, cabeçalhos/rodapés, campos de data e notas do apresentador programaticamente em suas apresentações.
+**Adicione metadados essenciais da apresentação** - Gerencie números de slide, cabeçalhos/rodapés, campos de data e notas do apresentador programaticamente em suas apresentações.
 
 ### [Renderização e Impressão de Slides](./printing-rendering/)
 **Converta slides para outros formatos visuais** - Gere imagens de alta qualidade a partir de slides, crie miniaturas e implemente recursos de impressão em suas aplicações Java.
 
 ### [Apresentações Baseadas em Dados](./data-integration/)
-**Conecte apresentações a dados externos** - Vincule o conteúdo dos slides a bancos de dados, XML ou outras fontes de dados para gerar apresentações PowerPoint dinâmicas e alimentadas por dados.
+**Conecte apresentações a dados externos** - Vincule conteúdo de slides a bancos de dados, XML ou outras fontes de dados para gerar apresentações PowerPoint dinâmicas e alimentadas por dados.
 
 ### [Objetos OLE e Conteúdo Incorporado](./ole-objects-embedding/)
 **Trabalhe com documentos compostos e incorporação** - Insira, extraia e manipule objetos incorporados, arquivos vinculados e conteúdo OLE em apresentações PowerPoint.
@@ -229,13 +232,13 @@ Nossos tutoriais passo a passo cobrem todos os aspectos do desenvolvimento de Po
 **Crie aplicações de apresentação eficientes e escaláveis** - Otimize o uso de memória, melhore a velocidade de processamento e manipule apresentações grandes de forma eficaz em ambientes de produção.
 
 ### [Exportação e Conversão de Formatos](./export-conversion/)
-**Transforme apresentações para vários formatos** - Converta arquivos PowerPoint para PDF, HTML, imagens e outros tipos de documento com controle preciso sobre a qualidade da saída.
+**Transforme apresentações em vários formatos** - Converta arquivos PowerPoint para PDF, HTML, imagens e outros tipos de documento com controle preciso sobre a qualidade da saída.
 
 ### [Automação e Scripting do PowerPoint](./vba-macros-automation/)
 **Simplifique fluxos de trabalho de apresentação** - Trabalhe com macros VBA, implemente automação de apresentações e crie operações scriptadas para processamento em lote de PowerPoint.
 
-### [Gerenciamento de Propriedades de Documento](./custom-properties-metadata/)
-**Controle metadados da apresentação de forma eficaz** - Leia e escreva propriedades de documento, crie atributos personalizados e gerencie informações ocultas em arquivos PowerPoint.
+### [Gerenciamento de Propriedades de Documentos](./custom-properties-metadata/)
+**Controle metadados da apresentação de forma eficaz** - Leia e escreva propriedades de documentos, crie atributos personalizados e gerencie informações ocultas em arquivos PowerPoint.
 
 ### [Processamento em Lote de Arquivos PowerPoint](./batch-processing/)
 **Processar múltiplas apresentações de forma eficiente** - Implemente operações em lote, automatize tarefas repetitivas e gerencie grandes coleções de arquivos PowerPoint programaticamente.
@@ -243,10 +246,10 @@ Nossos tutoriais passo a passo cobrem todos os aspectos do desenvolvimento de Po
 ## Perguntas frequentes
 
 **Q: Posso usar Aspose.Slides for Java em um produto comercial?**  
-A: Sim, é necessária uma licença válida da Aspose para uso em produção; uma avaliação gratuita está disponível para avaliação.
+A: Sim, uma licença válida da Aspose é necessária para uso em produção; um teste gratuito está disponível para avaliação.
 
 **Q: A biblioteca suporta gerar PPTX sem o Microsoft Office instalado?**  
-A: Absolutamente. Aspose.Slides é uma solução puramente Java e não depende do Office.
+A: Absolutamente. Aspose.Slides é uma solução pura em Java e não depende do Office.
 
 **Q: Quais versões do Java são compatíveis com o Aspose.Slides mais recente?**  
 A: A biblioteca suporta Java 8 e superiores, incluindo Java 11, 17 e versões LTS posteriores.
@@ -255,24 +258,27 @@ A: A biblioteca suporta Java 8 e superiores, incluindo Java 11, 17 e versõe
 A: Use o método `Save` com `SaveFormat.Pdf` e habilite a propriedade `PdfOptions` `EmbedFullFonts` para obter os melhores resultados.
 
 **Q: Quais são as armadilhas comuns ao gerar arquivos PPTX grandes?**  
-A: Observe o consumo de memória; reutilize objetos de slide quando possível e chame `Presentation.dispose()` após o processamento para liberar recursos.
+A: Fique atento ao consumo de memória; reutilize objetos de slide quando possível e chame `Presentation.dispose()` após o processamento para liberar recursos.
 
-## Junte‑se à nossa comunidade de desenvolvedores em crescimento
+## Junte‑se à nossa comunidade de desenvolvedores
+
 Ao usar Aspose.Slides for Java, você nunca está sozinho em sua jornada de desenvolvimento. Junte‑se a milhares de desenvolvedores em nossa comunidade ativa:
-- **Obtenha ajuda de especialistas** no [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11)  
-- **Acesse documentação abrangente** em [Referência da API Java do Aspose.Slides](https://reference.aspose.com/slides/java/)  
-- **Baixe exemplos prontos para uso** do nosso [repositório no GitHub](https://github.com/aspose-slides/Aspose.Slides-for-Java)  
-- **Mantenha‑se atualizado** com o nosso [blog](https://blog.aspose.com/category/slides/) apresentando os recursos mais recentes e dicas de desenvolvimento  
+
+- **Obtenha ajuda de especialistas** no [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11)  
+- **Acesse documentação abrangente** em [Aspose.Slides Java API Reference](https://reference.aspose.com/slides/java/)  
+- **Baixe exemplos prontos** do nosso [GitHub repository](https://github.com/aspose-slides/Aspose.Slides-for-Java)  
+- **Mantenha-se atualizado** com nosso [blog](https://blog.aspose.com/category/slides/) apresentando os recursos mais recentes e dicas de desenvolvimento  
 
 Comece sua jornada com Aspose.Slides for Java hoje e transforme a forma como você cria e gerencia apresentações PowerPoint programaticamente!
 
 ---
 
-**Última atualização:** 2026-09-28  
-**Testado com:** Aspose.Slides for Java versão mais recente  
+**Última atualização:** 2026-12-06  
+**Testado com:** Aspose.Slides for Java latest version  
 **Autor:** Aspose
 
 ## Tutoriais Relacionados
+
 - [Como Criar e Configurar Apresentações com Aspose.Slides Java: Um Guia Passo a Passo](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
 - [dependência maven do aspose slides: Adicionar e Configurar Gráficos em Apresentações Usando Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Como Criar e Personalizar Tabelas PowerPoint com Aspose.Slides for Java: Um Guia Passo a Passo](/slides/java/tables/aspose-slides-java-powerpoint-tables/)
