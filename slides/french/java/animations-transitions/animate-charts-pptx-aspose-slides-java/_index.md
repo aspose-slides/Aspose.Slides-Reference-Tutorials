@@ -1,32 +1,33 @@
 ---
-date: '2026-10-13'
-description: Apprenez à animer les charts PowerPoint en utilisant Aspose.Slides for
-  Java. Ce guide étape par étape vous montre comment ajouter de l'animation aux charts
-  PowerPoint, augmenter l'engagement et automatiser le processus.
+date: '2026-12-12'
+description: Apprenez comment animer un chart PowerPoint en utilisant Aspose.Slides
+  for Java. Ce guide étape par étape vous montre comment ajouter des animations aux
+  charts PowerPoint, augmenter l'engagement et automatiser le processus.
+images:
+- /java/animations-transitions/animate-charts-pptx-aspose-slides-java/og-image.png
 keywords:
-- animate charts powerpoint
+- animate chart powerpoint
 - how to animate chart
-- generate animated powerpoint
 - add animation powerpoint chart
-lastmod: '2026-10-13'
-og_description: Apprenez à animer les charts PowerPoint en utilisant Aspose.Slides
-  for Java. Suivez ce guide pour ajouter de l'animation aux charts PowerPoint, améliorer
+- animate chart by series
+lastmod: '2026-12-12'
+og_description: Apprenez comment animer un chart PowerPoint en utilisant Aspose.Slides
+  for Java. Suivez ce guide pour ajouter des animations aux charts PowerPoint, améliorer
   les présentations et automatiser le flux de travail.
-og_image_alt: 'Developer guide: animate charts powerpoint using Aspose.Slides for
-  Java'
-og_title: Comment animer les charts PowerPoint avec Aspose.Slides for Java
+og_image_alt: 'Developer guide: animate chart powerpoint using Aspose.Slides for Java'
+og_title: Comment animer un chart PowerPoint avec Aspose.Slides for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-13'
-  description: Learn how to animate charts powerpoint using Aspose.Slides for Java.
+  dateModified: '2026-12-12'
+  description: Learn how to animate chart powerpoint using Aspose.Slides for Java.
     This step‑by‑step guide shows you how to add animation to PowerPoint charts, boost
     engagement, and automate the process.
-  headline: How to animate charts powerpoint with Aspose.Slides for Java
+  headline: How to animate chart powerpoint with Aspose.Slides for Java
   type: TechArticle
-- description: Learn how to animate charts powerpoint using Aspose.Slides for Java.
+- description: Learn how to animate chart powerpoint using Aspose.Slides for Java.
     This step‑by‑step guide shows you how to add animation to PowerPoint charts, boost
     engagement, and automate the process.
-  name: How to animate charts powerpoint with Aspose.Slides for Java
+  name: How to animate chart powerpoint with Aspose.Slides for Java
   steps:
   - name: load the presentation (feature 1 – presentation initialization)
     text: Load your existing PPTX file so you can work on an already‑designed slide
@@ -63,11 +64,11 @@ schemas:
     question: How do I control the duration of each animation?
   type: FAQPage
 tags:
-- animate charts powerpoint
+- animate chart powerpoint
 - Aspose.Slides
 - Java chart animation
 - PowerPoint automation
-title: Comment animer les charts PowerPoint avec Aspose.Slides for Java
+title: Comment animer un chart PowerPoint avec Aspose.Slides for Java
 url: /fr/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
@@ -80,34 +81,33 @@ weight: 1
 
 ## Introduction
 
-Dans le monde des affaires d'aujourd'hui, au rythme rapide, un graphique statique ne capte souvent pas l'attention. **Ajouter une animation à un graphique PowerPoint** vous permet de transformer instantanément des données brutes en une histoire dynamique qui guide votre audience diapositive par diapositive. Dans ce tutoriel, nous parcourrons les étapes exactes pour animer programmétiquement les séries de graphiques dans un fichier PPTX avec Aspose.Slides pour Java — charger une présentation existante, appliquer des effets par série, et enregistrer le résultat animé.
-
-Vous apprendrez comment initialiser un fichier PowerPoint, localiser une forme de graphique, appliquer des effets d'animation, et suivre les meilleures pratiques en matière de performances et de gestion des ressources. À la fin, vous serez capable de générer des présentations PowerPoint animées qui maintiennent l'engagement des spectateurs.
+Dans le monde des affaires d'aujourd'hui, où tout va très vite, un graphique statique ne parvient souvent pas à capter l'attention. Ce guide vous montre comment **animate chart powerpoint** des fichiers de manière programmatique, transformant des chiffres bruts en une histoire dynamique qui guide votre audience diapositive par diapositive. Vous apprendrez à initialiser un fichier PowerPoint, à localiser une forme de graphique, à appliquer des effets par série et à enregistrer le résultat animé — le tout sans ouvrir PowerPoint manuellement.
 
 ## Réponses rapides
-- **Quelle bibliothèque est‑elle nécessaire ?** Aspose.Slides for Java (v25.4+).  
-- **Quelle version de Java est recommandée ?** JDK 16 ou plus récent.  
-- **Puis‑je animer plusieurs séries ?** Oui – parcourez les séries et appliquez les effets.  
-- **Ai‑je besoin d'une licence pour la production ?** Une licence valide d'Aspose.Slides est requise.  
-- **Combien de temps prend l'implémentation ?** Environ 10‑15 minutes pour une animation de base.
+- **Quelle bibliothèque faut‑il ?** Aspose.Slides for Java (v25.4+).  
+- **Quelle version de Java est recommandée ?** JDK 16 ou plus récent.  
+- **Puis‑je animer plusieurs séries ?** Oui – parcourez les séries et appliquez les effets.  
+- **Ai‑je besoin d’une licence pour la production ?** Une licence valide d’Aspose.Slides est requise.  
+- **Combien de temps prend l'implémentation ?** Environ 10‑15 minutes pour une animation de base.
 
-## Qu’est‑ce que « ajouter une animation à un graphique PowerPoint » ?
+## Qu’est‑ce que « add animation to PowerPoint chart » ?
 
-Ajouter une animation à un graphique PowerPoint signifie associer des effets de transition visuels (fondu, apparition, vol, etc.) à des éléments individuels du graphique afin qu'ils se déclenchent automatiquement pendant le diaporama. Cela transforme un simple tableau de données en un récit captivant qui se déroule étape par étape, et les effets peuvent être synchronisés pour apparaître l'un après l'autre, maintenant l'attention du public sur chaque point de donnée lorsqu'il est présenté.
+Ajouter une animation à un **chart powerpoint** attache des effets de transition visuelle (fondu, apparition, vol, etc.) aux éléments du graphique afin qu’ils se déclenchent automatiquement pendant le diaporama. Cela transforme une simple table de données en un récit captivant qui se déroule étape par étape, maintenant l’attention du public sur chaque point de donnée lorsqu’il est présenté.
 
 ## Pourquoi utiliser Aspose.Slides pour Java pour ajouter une animation à un graphique PowerPoint ?
 
-Vous pouvez animer des graphiques de façon programmatique sur des dizaines de fichiers sans jamais ouvrir PowerPoint manuellement. Aspose.Slides pour Java fonctionne sur tout système d'exploitation supportant Java, propose **plus de 30 types d'animation intégrés**, et traite des présentations contenant jusqu'à **500 diapositives avec moins de 100 Mo de mémoire heap** — ce qui le rend idéal pour l'automatisation à grande échelle.
+Vous pouvez animer des graphiques de manière programmatique sur des dizaines de fichiers sans jamais ouvrir PowerPoint manuellement. Aspose.Slides pour Java fonctionne sur tout système d’exploitation supportant Java, propose **plus de 30 types d’animation intégrés**, et traite des présentations contenant jusqu’à **500 diapositives en utilisant moins de 100 Mo de mémoire heap** — ce qui le rend idéal pour l’automatisation à grande échelle.
 
 ## Prérequis
+
 - **Aspose.Slides pour Java** v25.4 ou ultérieur.  
 - **JDK 16** (ou plus récent) installé.  
-- Un IDE tel qu'IntelliJ IDEA, Eclipse ou NetBeans.  
+- Un IDE tel que IntelliJ IDEA, Eclipse ou NetBeans.  
 - Connaissances de base en Java ; une expérience avec Maven ou Gradle est un plus.
 
-## Configuration d'Aspose.Slides pour Java
+## Configuration d’Aspose.Slides pour Java
 
-Ajoutez la bibliothèque à votre projet avec l'un des outils de construction suivants.
+Ajoutez la bibliothèque à votre projet avec l’un des outils de construction suivants.
 
 ### Utilisation de Maven
 ```xml
@@ -125,18 +125,18 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ```
 
 ### Téléchargement direct
-Téléchargez le JAR le plus récent depuis le site officiel : [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+Récupérez le JAR le plus récent sur le site officiel : [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
 
 #### Acquisition de licence
 - **Essai gratuit** – Testez toutes les fonctionnalités sans achat.  
-- **Licence temporaire** – Prolongez la période d'essai pour une évaluation plus approfondie.  
+- **Licence temporaire** – Prolongez la période d’essai pour une évaluation plus approfondie.  
 - **Licence complète** – Requise pour les déploiements en production.
 
-License est une classe qui charge et applique un fichier de licence Aspose.Slides pour activer toutes les fonctionnalités.
+La classe License charge et applique un fichier de licence Aspose.Slides pour activer toutes les fonctionnalités.
 
 ## Initialisation et configuration de base
 
-`Presentation` est la classe principale d'Aspose.Slides qui représente un fichier PowerPoint en mémoire. Après avoir créé une instance de `Presentation`, vous pouvez accéder aux diapositives, aux formes et aux chronologies d'animation.
+`Presentation` est la classe principale d’Aspose.Slides qui représente un fichier PowerPoint en mémoire. Après avoir créé une instance `Presentation`, vous pouvez accéder aux diapositives, aux formes et aux chronologies d’animation.
 
 ```java
 import com.aspose.slides.Presentation;
@@ -147,9 +147,13 @@ Presentation presentation = new Presentation(dataDir + "/ExistingChart.pptx");
 
 ## Guide étape par étape pour ajouter une animation à un graphique PowerPoint
 
-### Étape 1 : charger la présentation (fonctionnalité 1 – initialisation de la présentation)
+### Comment animer un chart powerpoint
 
-Chargez votre fichier PPTX existant afin de travailler sur un jeu de diapositives déjà conçu.
+Chargez le PPTX, localisez le graphique, parcourez chaque série, appliquez un `IEffect` du `EffectType` de votre choix, définissez le timing, puis enregistrez le fichier. Le même schéma peut être réutilisé pour le traitement par lots de plusieurs présentations, vous permettant de générer des fichiers PowerPoint animés à grande échelle.
+
+### Étape 1 : charger la présentation (fonction 1 – initialisation de la présentation)
+
+`Presentation` représente un fichier PowerPoint complet en mémoire, offrant un accès aux diapositives, aux formes et aux chronologies d’animation.  
 
 ```java
 import com.aspose.slides.Presentation;
@@ -162,11 +166,11 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*Pourquoi c’est important :* Charger un PPTX existant vous fournit une toile pour appliquer des animations sans reconstruire la diapositive à partir de zéro.
+*Pourquoi c’est important :* Charger un PPTX existant vous fournit une toile sur laquelle appliquer des animations sans reconstruire la diapositive à partir de zéro.
 
-### Étape 2 : obtenir la diapositive cible et la forme du graphique (fonctionnalité 2 – accès à la diapositive et à la forme)
+### Étape 2 : obtenir la diapositive cible et la forme du graphique (fonction 2 – accès à la diapositive et à la forme)
 
-`IChart` est l'interface qui représente un objet graphique à l'intérieur d'une diapositive. Elle donne accès aux séries, aux catégories et aux points de données.
+`IChart` est l’interface qui représente un objet graphique à l’intérieur d’une diapositive, exposant les séries, les catégories et les points de données pour la manipulation.  
 
 ```java
 import com.aspose.slides.Presentation;
@@ -186,9 +190,9 @@ try {
 ```  
 *Astuce :* Vérifiez le type de forme avec `instanceof IChart` si vos diapositives contiennent du contenu mixte.
 
-### Étape 3 : appliquer des animations à chaque série (fonctionnalité 3 – animation des séries de graphiques)
+### Étape 3 : appliquer des animations à chaque série (fonction 3 – animation des séries de graphique)
 
-`EffectChartMajorGroupingType.BySeries` vous permet d'attacher un effet à chaque série individuellement, garantissant un ordre logique de révélation des données.
+`EffectChartMajorGroupingType.BySeries` regroupe les effets d’animation par séries de graphique individuelles, vous permettant de révéler les séries de données les unes après les autres.  
 
 ```java
 import com.aspose.slides.Presentation;
@@ -222,11 +226,11 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*Pourquoi c’est important :* En animant **les séries de graphiques** individuellement, vous pouvez guider le public à travers les points de données dans un ordre logique, ce qui constitue le cœur de **l’ajout d’animation à un graphique PowerPoint**.
+*Pourquoi c’est important :* En animant les **chart series** individuellement, vous pouvez guider le public à travers les points de données dans un ordre logique, ce qui constitue le cœur de **add animation to PowerPoint chart**.
 
-### Étape 4 : enregistrer la présentation animée (fonctionnalité 4 – sauvegarde de la présentation)
+### Étape 4 : enregistrer la présentation animée (fonction 4 – enregistrement de la présentation)
 
-Enregistrer avec `SaveFormat.Pptx` préserve toutes les données d'animation et assure la compatibilité avec les versions modernes de PowerPoint.
+En enregistrant avec `SaveFormat.Pptx`, vous conservez toutes les données d’animation et assurez la compatibilité avec les versions modernes de PowerPoint.  
 
 ```java
 import com.aspose.slides.Presentation;
@@ -245,70 +249,69 @@ try {
 
 ## Comment animer des graphiques PowerPoint avec Java ?
 
-Chargez le PPTX, localisez le graphique, parcourez chaque série, appliquez un `IEffect` du `EffectType` choisi, définissez le timing, puis enregistrez le fichier. Le même schéma peut être réutilisé pour le traitement par lots de plusieurs présentations, vous permettant de générer des fichiers PowerPoint animés à grande échelle.
+Chargez le PPTX, localisez le graphique, parcourez chaque série, appliquez un `IEffect` du `EffectType` de votre choix, définissez le timing, puis enregistrez le fichier. Le même schéma peut être réutilisé pour le traitement par lots de plusieurs présentations, vous permettant de générer des fichiers PowerPoint animés à grande échelle.
 
 ## Applications pratiques
 
 | Scénario | Comment l'animation des graphiques aide |
 |----------|------------------------------------------|
-| **Rapports d'entreprise** | Mettez en évidence la croissance trimestrielle en révélant chaque série séquentiellement. |
-| **Diapositives éducatives** | Guide les étudiants à travers la résolution de problèmes étape par étape avec des visualisations de données. |
-| **Présentations marketing** | Mettez en avant les indicateurs de performance produit avec des transitions accrocheuses. |
+| **Rapports d’entreprise** | Mettre en évidence la croissance trimestrielle en révélant chaque série séquentiellement. |
+| **Diapositives éducatives** | Guider les étudiants à travers la résolution de problèmes étape par étape avec des visualisations de données. |
+| **Présentations marketing** | Mettre en avant les indicateurs de performance du produit avec des transitions accrocheuses. |
 
 ## Considérations de performance
 
 - **Libérez les objets rapidement** – `presentation.dispose()` libère les ressources natives.  
-- **Surveillez le heap JVM** – Les présentations volumineuses peuvent nécessiter une augmentation des paramètres `-Xmx`.  
-- **Réutilisez les objets lorsque c’est possible** – Évitez de recréer des instances de `Presentation` à l'intérieur de boucles serrées.  
+- **Surveillez le tas JVM** – Les présentations volumineuses peuvent nécessiter d’augmenter les paramètres `-Xmx`.  
+- **Réutilisez les objets lorsque c’est possible** – Évitez de recréer des instances `Presentation` à l’intérieur de boucles serrées.  
 
-## Problèmes courants & solutions
+## Problèmes courants et solutions
 
 | Problème | Solution |
 |----------|----------|
-| *Le graphique ne s'anime pas* | Assurez‑vous de cibler le bon objet `IChart` et que la chronologie de la diapositive n’est pas verrouillée. |
+| *Le graphique ne s’anime pas* | Assurez‑vous de cibler le bon objet `IChart` et que la chronologie de la diapositive n’est pas verrouillée. |
 | *NullPointerException sur les formes* | Vérifiez que la diapositive contient réellement un graphique ; utilisez `if (shape instanceof IChart)`. |
 | *Licence non appliquée* | Appelez `License license = new License(); license.setLicense("Aspose.Slides.Java.lic");` avant de créer `Presentation`. |
 
 ## Questions fréquemment posées
 
-**Q : Quelle est la façon la plus simple d'animer une seule série de graphique ?**  
-R : Utilisez `EffectChartMajorGroupingType.BySeries` avec l'index de la série dans une boucle, comme démontré à l'étape 3.
+**Q : Quelle est la façon la plus simple d’animer une seule série de graphique ?**  
+R : Utilisez `EffectChartMajorGroupingType.BySeries` avec l’indice de la série dans une boucle, comme démontré à l’étape 3.
 
-**Q : Puis‑je combiner différents types d'animation pour le même graphique ?**  
+**Q : Puis‑je combiner différents types d’animation pour le même graphique ?**  
 R : Oui. Ajoutez plusieurs effets au même objet graphique, en spécifiant différentes valeurs `EffectType` (par ex., Fade, Fly, Zoom).
 
 **Q : Ai‑je besoin d’une licence distincte pour chaque environnement de déploiement ?**  
 R : Non. Un seul fichier de licence peut être réutilisé sur plusieurs environnements tant que vous respectez les conditions de licence.
 
-**Q : Est‑il possible d'animer des graphiques dans un PPTX généré à partir de zéro ?**  
-R : Absolument. Créez un graphique programmétiquement, puis appliquez la même logique d'animation présentée ci‑dessus.
+**Q : Est‑il possible d’animer des graphiques dans un PPTX généré à partir de zéro ?**  
+R : Absolument. Créez un graphique programmatiquement, puis appliquez la même logique d’animation présentée ci‑dessus.
 
 **Q : Comment contrôler la durée de chaque animation ?**  
-R : Définissez la propriété `Timing` sur l'objet `IEffect` retourné, par ex., `effect.getTiming().setDuration(2.0);`.
+R : Définissez la propriété `Timing` sur l’objet `IEffect` retourné, par ex., `effect.getTiming().setDuration(2.0);`.
 
 ## Conclusion
 
-Vous avez maintenant maîtrisé **comment animer des graphiques PowerPoint** avec Aspose.Slides pour Java. En chargeant une présentation, en localisant le graphique, en appliquant des effets par série et en enregistrant le résultat, vous pouvez produire des présentations animées de qualité professionnelle à grande échelle.
+Vous avez maintenant maîtrisé **how to animate chart powerpoint** avec Aspose.Slides pour Java. En chargeant une présentation, en localisant le graphique, en appliquant des effets par série et en enregistrant le résultat, vous pouvez produire des présentations animées de qualité professionnelle à grande échelle.
 
 ### Prochaines étapes
-- Expérimentez d'autres valeurs `EffectType` comme `Fly`, `Zoom` ou `Spin`.  
+- Expérimentez d’autres valeurs `EffectType` comme `Fly`, `Zoom` ou `Spin`.  
 - Automatisez le traitement par lots de plusieurs fichiers PPTX dans un répertoire.  
-- Explorez l'API Aspose.Slides pour des transitions de diapositives personnalisées et l'insertion de multimédia.
+- Explorez l’API Aspose.Slides pour des transitions de diapositives personnalisées et l’insertion de multimédia.
 
-Prêt à donner vie à vos données ? Plongez‑y et voyez l'impact que les graphiques animés PowerPoint peuvent avoir sur votre prochaine présentation !
+Prêt à donner vie à vos données ? Plongez‑vous et voyez l’impact que les graphiques animés PowerPoint peuvent avoir sur votre prochaine présentation !
 
 ---
 
-**Dernière mise à jour :** 2026-10-13  
-**Testé avec :** Aspose.Slides for Java 25.4 (JDK 16)  
-**Auteur :** Aspose
+**Last Updated:** 2026-12-12  
+**Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
+**Author:** Aspose
 
 ## Tutoriels associés
 
 - [Comment ajouter un graphique à PowerPoint avec Aspose.Slides pour Java : guide étape par étape](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [Créer un PowerPoint dynamique Java – Guide des types d'animation Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
+- [Créer PowerPoint dynamique Java – Guide des types d’animation Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Comment convertir PowerPoint en GIF avec Aspose.Slides pour Java : guide étape par étape](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
