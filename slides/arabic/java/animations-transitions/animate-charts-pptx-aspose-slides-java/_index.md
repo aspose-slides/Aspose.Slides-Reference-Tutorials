@@ -1,32 +1,33 @@
 ---
-date: '2026-10-13'
-description: تعلم كيفية تحريك مخططات PowerPoint باستخدام Aspose.Slides for Java. يوضح
-  لك هذا الدليل step‑by‑step كيفية إضافة animation إلى مخططات PowerPoint، وزيادة engagement،
-  وأتمتة process.
+date: '2026-12-12'
+description: تعلم كيفية تحريك chart PowerPoint باستخدام Aspose.Slides for Java. هذا
+  step‑by‑step guide يوضح لك كيفية إضافة animation إلى مخططات PowerPoint، وتعزيز التفاعل،
+  وأتمتة العملية.
+images:
+- /java/animations-transitions/animate-charts-pptx-aspose-slides-java/og-image.png
 keywords:
-- animate charts powerpoint
+- animate chart powerpoint
 - how to animate chart
-- generate animated powerpoint
 - add animation powerpoint chart
-lastmod: '2026-10-13'
-og_description: تعلم كيفية تحريك مخططات PowerPoint باستخدام Aspose.Slides for Java.
+- animate chart by series
+lastmod: '2026-12-12'
+og_description: تعلم كيفية تحريك chart PowerPoint باستخدام Aspose.Slides for Java.
   اتبع هذا الدليل لإضافة animation إلى مخططات PowerPoint، وتحسين العروض التقديمية،
   وأتمتة workflow.
-og_image_alt: 'Developer guide: animate charts powerpoint using Aspose.Slides for
-  Java'
-og_title: كيفية تحريك مخططات PowerPoint باستخدام Aspose.Slides for Java
+og_image_alt: 'Developer guide: animate chart powerpoint using Aspose.Slides for Java'
+og_title: كيفية تحريك chart PowerPoint باستخدام Aspose.Slides for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-13'
-  description: Learn how to animate charts powerpoint using Aspose.Slides for Java.
+  dateModified: '2026-12-12'
+  description: Learn how to animate chart powerpoint using Aspose.Slides for Java.
     This step‑by‑step guide shows you how to add animation to PowerPoint charts, boost
     engagement, and automate the process.
-  headline: How to animate charts powerpoint with Aspose.Slides for Java
+  headline: How to animate chart powerpoint with Aspose.Slides for Java
   type: TechArticle
-- description: Learn how to animate charts powerpoint using Aspose.Slides for Java.
+- description: Learn how to animate chart powerpoint using Aspose.Slides for Java.
     This step‑by‑step guide shows you how to add animation to PowerPoint charts, boost
     engagement, and automate the process.
-  name: How to animate charts powerpoint with Aspose.Slides for Java
+  name: How to animate chart powerpoint with Aspose.Slides for Java
   steps:
   - name: load the presentation (feature 1 – presentation initialization)
     text: Load your existing PPTX file so you can work on an already‑designed slide
@@ -63,11 +64,11 @@ schemas:
     question: How do I control the duration of each animation?
   type: FAQPage
 tags:
-- animate charts powerpoint
+- animate chart powerpoint
 - Aspose.Slides
 - Java chart animation
 - PowerPoint automation
-title: كيفية تحريك مخططات PowerPoint باستخدام Aspose.Slides for Java
+title: كيفية تحريك chart PowerPoint باستخدام Aspose.Slides for Java
 url: /ar/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
@@ -76,37 +77,35 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# إضافة حركة إلى مخطط PowerPoint باستخدام Aspose.Slides for Java
+# إضافة حركة إلى مخطط PowerPoint باستخدام Aspose.Slides للـ Java
 
 ## مقدمة
 
-في عالم الأعمال السريع الوتيرة اليوم، غالبًا ما يفشل المخطط الثابت في جذب الانتباه. **إضافة حركة إلى مخطط PowerPoint** تحول على الفور الأرقام الخام إلى قصة ديناميكية توجه جمهورك شريحةً بشريحة. في هذا البرنامج التعليمي سنستعرض الخطوات الدقيقة لتحريك سلاسل المخطط برمجيًا في ملف PPTX باستخدام Aspose.Slides for Java — تحميل عرض تقديمي موجود، تطبيق تأثيرات لكل سلسلة، وحفظ النتيجة المتحركة.
-
-سوف تتعلم كيفية تهيئة ملف PowerPoint، تحديد شكل المخطط، تطبيق تأثيرات الحركة، واتباع إرشادات أفضل الممارسات للأداء وإدارة الموارد. في النهاية، ستكون قادرًا على إنشاء عروض PowerPoint متحركة تحافظ على تفاعل المشاهدين.
+في عالم الأعمال السريع الوتيرة اليوم، غالبًا ما يفشل المخطط الثابت في جذب الانتباه. يوضح هذا الدليل لك كيفية **animate chart powerpoint** للملفات برمجيًا، تحويل الأرقام الخام إلى قصة ديناميكية توجه جمهورك شريحةً بشريحة. ستتعلم كيفية تهيئة ملف PowerPoint، تحديد شكل المخطط، تطبيق تأثيرات على كل سلسلة، وحفظ النتيجة المتحركة — كل ذلك دون فتح PowerPoint يدويًا.
 
 ## إجابات سريعة
 - **ما المكتبة التي أحتاجها؟** Aspose.Slides for Java (v25.4+).  
 - **ما نسخة Java الموصى بها؟** JDK 16 أو أحدث.  
-- **هل يمكنني تحريك سلاسل متعددة؟** نعم – قم بالتكرار عبر السلاسل وتطبيق التأثيرات.  
+- **هل يمكنني تحريك سلاسل متعددة؟** نعم – كرر عبر السلاسل وطبق التأثيرات.  
 - **هل أحتاج إلى ترخيص للإنتاج؟** ترخيص Aspose.Slides صالح مطلوب.  
-- **كم من الوقت تستغرق العملية؟** حوالي 10‑15 دقيقة لتحريك أساسي.
+- **كم من الوقت تستغرق التنفيذ؟** حوالي 10‑15 دقيقة لتطبيق حركة أساسية.
 
 ## ما هو “إضافة حركة إلى مخطط PowerPoint”؟
 
-إضافة حركة إلى مخطط PowerPoint تعني إرفاق تأثيرات انتقال بصرية (تلاشي، ظهور، طيران، إلخ) بعناصر المخطط الفردية بحيث تُشغل تلقائيًا أثناء عرض الشرائح. هذا يحول جدول البيانات العادي إلى سرد جذاب يتكشف خطوةً بخطوة، ويمكن توقيت التأثيرات لتظهر واحدة تلو الأخرى، مما يحافظ على تركيز الجمهور على كل نقطة بيانات عند تقديمها.
+إضافة حركة إلى **chart powerpoint** تُرفق تأثيرات انتقال بصرية (تلاشي، ظهور، طيران، إلخ) بعناصر المخطط بحيث تُعرض تلقائيًا أثناء عرض الشرائح. هذا يحول جدول البيانات العادي إلى سرد جذاب يتكشف خطوةً بخطوة، مما يبقي الجمهور مركزًا على كل نقطة بيانات عند تقديمها.
 
-## لماذا تستخدم Aspose.Slides for Java لإضافة حركة إلى مخطط PowerPoint؟
+## لماذا تستخدم Aspose.Slides للـ Java لإضافة حركة إلى مخطط PowerPoint؟
 
-يمكنك تحريك المخططات برمجيًا عبر العشرات من الملفات دون الحاجة إلى فتح PowerPoint يدويًا. يعمل Aspose.Slides for Java على أي نظام تشغيل يدعم Java، ويقدم **أكثر من 30 نوعًا مدمجًا من الحركات**، ويعالج العروض التي تصل إلى **500 شريحة باستخدام أقل من 100 ميغابايت من ذاكرة الكومة** — مما يجعله مثاليًا للأتمتة على نطاق واسع.
+يمكنك تحريك المخططات برمجيًا عبر العشرات من الملفات دون الحاجة إلى فتح PowerPoint يدويًا. يعمل Aspose.Slides للـ Java على أي نظام تشغيل يدعم Java، ويقدم **30+ نوعًا مدمجًا من الحركات**، ويعالج العروض التي تصل إلى **500 شريحة باستخدام أقل من 100 ميغابايت من ذاكرة الكومة** — مما يجعله مثاليًا للأتمتة على نطاق واسع.
 
 ## المتطلبات المسبقة
 
 - **Aspose.Slides for Java** v25.4 أو أحدث.  
 - **JDK 16** (أو أحدث) مثبت.  
-- بيئة تطوير متكاملة (IDE) مثل IntelliJ IDEA أو Eclipse أو NetBeans.  
-- معرفة أساسية بـ Java؛ الخبرة في Maven أو Gradle تعتبر ميزة.
+- IDE مثل IntelliJ IDEA أو Eclipse أو NetBeans.  
+- معرفة أساسية بـ Java؛ خبرة في Maven أو Gradle ميزة إضافية.
 
-## إعداد Aspose.Slides for Java
+## إعداد Aspose.Slides للـ Java
 
 أضف المكتبة إلى مشروعك باستخدام أحد أدوات البناء التالية.
 
@@ -125,13 +124,13 @@ weight: 1
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
-### تحميل مباشر
+### تنزيل مباشر
 احصل على أحدث ملف JAR من الموقع الرسمي: [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
 
 #### الحصول على الترخيص
-- **نسخة تجريبية مجانية** – اختبار جميع الميزات دون شراء.  
-- **ترخيص مؤقت** – تمديد فترة التجربة لتقييم أعمق.  
-- **ترخيص كامل** – مطلوب لتطبيقات الإنتاج.
+- **Free trial** – اختبار جميع الميزات دون شراء.  
+- **Temporary license** – تمديد فترة التجربة لتقييم أعمق.  
+- **Full license** – مطلوب للنشر في بيئات الإنتاج.
 
 الترخيص هو فئة تقوم بتحميل وتطبيق ملف ترخيص Aspose.Slides لتمكين الوظائف الكاملة.
 
@@ -148,9 +147,13 @@ Presentation presentation = new Presentation(dataDir + "/ExistingChart.pptx");
 
 ## دليل خطوة بخطوة لإضافة حركة إلى مخطط PowerPoint
 
-### الخطوة 1: تحميل العرض التقديمي (الميزة 1 – تهيئة العرض التقديمي)
+### كيفية تحريك chart powerpoint
 
-حمّل ملف PPTX الحالي حتى تتمكن من العمل على مجموعة شرائح مصممة مسبقًا.
+حمّل ملف PPTX، حدد المخطط، كرر عبر كل سلسلة، طبّق `IEffect` من النوع `EffectType` الذي تختاره، اضبط التوقيت، وأخيرًا احفظ الملف. يمكن إعادة استخدام نفس النمط لمعالجة دفعات متعددة من العروض، مما يتيح لك إنشاء ملفات PowerPoint متحركة على نطاق واسع.
+
+### الخطوة 1: تحميل العرض (الميزة 1 – تهيئة العرض)
+
+`Presentation` تمثل ملف PowerPoint كامل في الذاكرة، وتوفر الوصول إلى الشرائح، الأشكال، وجداول توقيت الحركات.  
 
 ```java
 import com.aspose.slides.Presentation;
@@ -163,11 +166,11 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*لماذا هذا مهم:* تحميل PPTX موجود يمنحك لوحة لتطبيق الحركات دون إعادة بناء الشريحة من الصفر.
+*لماذا هذا مهم:* تحميل PPTX موجود يمنحك لوحة لتطبيق الحركات دون الحاجة إلى إعادة بناء الشريحة من الصفر.
 
 ### الخطوة 2: الحصول على الشريحة المستهدفة وشكل المخطط (الميزة 2 – الوصول إلى الشريحة والشكل)
 
-`IChart` هو الواجهة التي تمثل كائن مخطط داخل شريحة. يوفر الوصول إلى السلاسل، الفئات، ونقاط البيانات.
+`IChart` هو الواجهة التي تمثل كائن المخطط داخل الشريحة، وتكشف عن السلاسل، الفئات، ونقاط البيانات للتلاعب.  
 
 ```java
 import com.aspose.slides.Presentation;
@@ -185,11 +188,11 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*نصيحة احترافية:* تحقق من نوع الشكل باستخدام `instanceof IChart` إذا كانت الشرائح تحتوي على محتوى مختلط.
+*نصيحة احترافية:* تحقق من نوع الشكل باستخدام `instanceof IChart` إذا كانت شرائحك تحتوي على محتوى مختلط.
 
 ### الخطوة 3: تطبيق الحركات على كل سلسلة (الميزة 3 – تحريك سلاسل المخطط)
 
-`EffectChartMajorGroupingType.BySeries` يتيح لك إرفاق تأثير لكل سلسلة على حدة، مما يضمن ترتيبًا منطقيًا لعرض البيانات.
+`EffectChartMajorGroupingType.BySeries` يجمع تأثيرات الحركات حسب كل سلسلة مخطط على حدة، مما يتيح لك كشف سلاسل البيانات واحدة تلو الأخرى.  
 
 ```java
 import com.aspose.slides.Presentation;
@@ -223,9 +226,9 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*لماذا هذا مهم:* من خلال تحريك **سلاسل المخطط** بشكل فردي، يمكنك توجيه الجمهور عبر نقاط البيانات بترتيب منطقي، وهو جوهر **إضافة حركة إلى مخطط PowerPoint**.
+*لماذا هذا مهم:* من خلال تحريك **chart series** بشكل فردي، يمكنك توجيه الجمهور عبر نقاط البيانات بترتيب منطقي، وهذا هو جوهر **add animation to PowerPoint chart**.
 
-### الخطوة 4: حفظ العرض المتحرك (الميزة 4 – حفظ العرض التقديمي)
+### الخطوة 4: حفظ العرض المتحرك (الميزة 4 – حفظ العرض)
 
 الحفظ باستخدام `SaveFormat.Pptx` يحافظ على جميع بيانات الحركات ويضمن التوافق مع إصدارات PowerPoint الحديثة.
 
@@ -242,25 +245,25 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*نصيحة:* استخدم `SaveFormat.Pptx` للحصول على أقصى توافق مع إصدارات PowerPoint الحديثة.
+*نصيحة:* استخدم `SaveFormat.Pptx` لأقصى توافق مع إصدارات PowerPoint الحديثة.
 
 ## كيف تحرك المخططات في PowerPoint باستخدام Java؟
 
-حمّل ملف PPTX، حدد المخطط، كرّر عبر كل سلسلة، طبّق `IEffect` من النوع `EffectType` الذي تختاره، اضبط التوقيت، وأخيرًا احفظ الملف. يمكن إعادة استخدام نفس النمط لمعالجة دفعات متعددة من العروض التقديمية، مما يتيح لك إنشاء ملفات PowerPoint متحركة على نطاق واسع.
+حمّل ملف PPTX، حدد المخطط، كرر عبر كل سلسلة، طبّق `IEffect` من النوع `EffectType` الذي تختاره، اضبط التوقيت، وأخيرًا احفظ الملف. يمكن إعادة استخدام نفس النمط لمعالجة دفعات متعددة من العروض، مما يتيح لك إنشاء ملفات PowerPoint متحركة على نطاق واسع.
 
-## التطبيقات العملية
+## تطبيقات عملية
 
 | السيناريو | كيف يساعد تحريك المخططات |
 |----------|----------------------------|
-| **تقارير الأعمال** | تسليط الضوء على النمو ربع السنوي من خلال كشف كل سلسلة بالتتابع. |
-| **شرائح تعليمية** | إرشاد الطلاب عبر حل المشكلات خطوةً بخطوة باستخدام تصورات البيانات. |
-| **عروض تسويقية** | تأكيد مؤشرات أداء المنتج باستخدام انتقالات جذابة بصريًا. |
+| **تقارير الأعمال** | إبراز النمو ربع السنوي من خلال كشف كل سلسلة على التتابع. |
+| **شرائح تعليمية** | إرشاد الطلاب عبر حل المشكلات خطوة بخطوة باستخدام تصورات البيانات. |
+| **عروض تسويقية** | التأكيد على مقاييس أداء المنتج باستخدام انتقالات جذابة بصريًا. |
 
 ## اعتبارات الأداء
 
 - **تخلص من الكائنات بسرعة** – `presentation.dispose()` يحرر الموارد الأصلية.  
-- **راقب ذاكرة الكومة JVM** – قد تتطلب العروض الكبيرة إعدادات `-Xmx` أعلى.  
-- **إعادة استخدام الكائنات عندما يكون ذلك ممكنًا** – تجنّب إنشاء مثيلات `Presentation` داخل الحلقات الضيقة.  
+- **راقب ذاكرة JVM** – قد تتطلب العروض الكبيرة زيادة إعدادات `-Xmx`.  
+- **أعد استخدام الكائنات عندما يكون ذلك ممكنًا** – تجنب إنشاء مثيلات `Presentation` داخل الحلقات الضيقة.  
 
 ## المشكلات الشائعة والحلول
 
@@ -268,48 +271,47 @@ try {
 |-------|----------|
 | *المخطط لا يتحرك* | تأكد من استهداف كائن `IChart` الصحيح وأن جدول توقيت الشريحة غير مقفل. |
 | *NullPointerException على الأشكال* | تحقق من أن الشريحة تحتوي فعليًا على مخطط؛ استخدم `if (shape instanceof IChart)`. |
-| *الترخيص غير مفعّل* | استدعِ `License license = new License(); license.setLicense("Aspose.Slides.Java.lic");` قبل إنشاء `Presentation`. |
+| *الترخيص غير مُطبق* | استدعِ `License license = new License(); license.setLicense("Aspose.Slides.Java.lic");` قبل إنشاء `Presentation`. |
 
 ## الأسئلة المتكررة
 
 **س: ما هي أبسط طريقة لتحريك سلسلة مخطط واحدة؟**  
-استخدم `EffectChartMajorGroupingType.BySeries` مع فهرس السلسلة داخل حلقة، كما هو موضح في الخطوة 3.
+ج: استخدم `EffectChartMajorGroupingType.BySeries` مع فهرس السلسلة داخل حلقة، كما هو موضح في الخطوة 3.
 
 **س: هل يمكنني دمج أنواع حركات مختلفة لنفس المخطط؟**  
-نعم. أضف تأثيرات متعددة لنفس كائن المخطط، مع تحديد قيم `EffectType` مختلفة (مثل Fade، Fly، Zoom).
+ج: نعم. أضف تأثيرات متعددة إلى نفس كائن المخطط، مع تحديد قيم `EffectType` مختلفة (مثل Fade، Fly، Zoom).
 
 **س: هل أحتاج إلى ترخيص منفصل لكل بيئة نشر؟**  
-لا. يمكن إعادة استخدام ملف ترخيص واحد عبر البيئات طالما أنك تلتزم بشروط الترخيص.
+ج: لا. يمكن إعادة استخدام ملف ترخيص واحد عبر البيئات طالما أنك تلتزم بشروط الترخيص.
 
-**س: هل من الممكن تحريك المخططات في PPTX تم إنشاؤه من الصفر؟**  
-بالطبع. أنشئ مخططًا برمجيًا، ثم طبّق نفس منطق التحريك الموضح أعلاه.
+**س: هل يمكن تحريك المخططات في PPTX تم إنشاؤه من الصفر؟**  
+ج: بالتأكيد. أنشئ مخططًا برمجيًا، ثم طبّق نفس منطق التحريك الموضح أعلاه.
 
 **س: كيف أتحكم في مدة كل حركة؟**  
-قم بتعيين خاصية `Timing` على كائن `IEffect` المرجعي، مثل `effect.getTiming().setDuration(2.0);`.
+ج: اضبط خاصية `Timing` على كائن `IEffect` المُرجع، مثال: `effect.getTiming().setDuration(2.0);`.
 
 ## الخلاصة
 
-لقد أصبحت الآن متمكنًا من **كيفية تحريك مخططات PowerPoint** باستخدام Aspose.Slides for Java. من خلال تحميل عرض تقديمي، تحديد المخطط، تطبيق تأثيرات لكل سلسلة، وحفظ النتيجة، يمكنك إنتاج عروض متحركة ذات جودة احترافية على نطاق واسع.
+لقد أتقنت الآن **how to animate chart powerpoint** باستخدام Aspose.Slides للـ Java. من خلال تحميل عرض، تحديد المخطط، تطبيق تأثيرات على كل سلسلة، وحفظ النتيجة، يمكنك إنتاج عروض متحركة بمستوى احترافي على نطاق واسع.
 
 ### الخطوات التالية
 - جرّب قيم `EffectType` أخرى مثل `Fly`، `Zoom`، أو `Spin`.  
 - أتمتة معالجة دفعات متعددة من ملفات PPTX في دليل.  
-- استكشف API الخاص بـ Aspose.Slides للحصول على انتقالات شرائح مخصصة وإدراج وسائط متعددة.
+- استكشف API الخاص بـ Aspose.Slides لإنشاء انتقالات شرائح مخصصة وإدراج وسائط متعددة.
 
-هل أنت مستعد لإحياء بياناتك؟ ابدأ الآن وشاهد الأثر الذي يمكن أن تحدثه المخططات المتحركة في PowerPoint على عرضك التقديمي التالي!
+هل أنت مستعد لإحياء بياناتك؟ انطلق واكتشف الأثر الذي يمكن أن تحدثه المخططات المتحركة في PowerPoint على عرضك التقديمي القادم!
 
 ---
 
-**آخر تحديث:** 2026-10-13  
-**تم الاختبار مع:** Aspose.Slides for Java 25.4 (JDK 16)  
+**آخر تحديث:** 2026-12-12  
+**تم الاختبار مع:** Aspose.Slides للـ Java 25.4 (JDK 16)  
 **المؤلف:** Aspose
 
 ## دروس ذات صلة
 
-- [كيفية إضافة مخطط إلى PowerPoint باستخدام Aspose.Slides for Java: دليل خطوة بخطوة](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-- [إنشاء PowerPoint ديناميكي Java – دليل أنواع حركات Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-- [كيفية تحويل PowerPoint إلى GIF باستخدام Aspose.Slides for Java: دليل خطوة بخطوة](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
+- [كيفية إضافة مخطط إلى PowerPoint باستخدام Aspose.Slides للـ Java: دليل خطوة بخطوة](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
+- [إنشاء PowerPoint ديناميكي باستخدام Java – دليل أنواع حركات Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
+- [كيفية تحويل PowerPoint إلى GIF باستخدام Aspose.Slides للـ Java: دليل خطوة بخطوة](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

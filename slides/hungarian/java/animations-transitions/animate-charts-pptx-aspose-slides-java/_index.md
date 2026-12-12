@@ -1,33 +1,34 @@
 ---
-date: '2026-10-13'
-description: Ismerje meg, hogyan animálhatók PowerPoint diagramok az Aspose.Slides
+date: '2026-12-12'
+description: Ismerje meg, hogyan animálhat diagramot PowerPointban az Aspose.Slides
   for Java használatával. Ez a lépésről‑lépésre útmutató megmutatja, hogyan adhat
-  animációt a PowerPoint diagramokhoz, növelheti a figyelemfelkeltést, és automatizálhatja
-  a folyamatot.
+  animációt a PowerPoint-diagramokhoz, növelheti a felhasználói elkötelezettséget,
+  és automatizálhatja a folyamatot.
+images:
+- /java/animations-transitions/animate-charts-pptx-aspose-slides-java/og-image.png
 keywords:
-- animate charts powerpoint
+- animate chart powerpoint
 - how to animate chart
-- generate animated powerpoint
 - add animation powerpoint chart
-lastmod: '2026-10-13'
-og_description: Ismerje meg, hogyan animálhatók PowerPoint diagramok az Aspose.Slides
-  for Java használatával. Kövesse ezt az útmutatót, hogy animációt adjon a PowerPoint
-  diagramokhoz, javítsa a bemutatókat, és automatizálja a munkafolyamatot.
-og_image_alt: 'Developer guide: animate charts powerpoint using Aspose.Slides for
-  Java'
-og_title: Hogyan animáljunk PowerPoint diagramokat az Aspose.Slides for Java segítségével
+- animate chart by series
+lastmod: '2026-12-12'
+og_description: Ismerje meg, hogyan animálhat diagramot PowerPointban az Aspose.Slides
+  for Java segítségével. Kövesse ezt az útmutatót, hogy animációt adjon a PowerPoint-diagramokhoz,
+  javítsa a bemutatókat, és automatizálja a munkafolyamatot.
+og_image_alt: 'Developer guide: animate chart powerpoint using Aspose.Slides for Java'
+og_title: Hogyan animáljunk diagramot PowerPointban az Aspose.Slides for Java segítségével
 schemas:
 - author: Aspose
-  dateModified: '2026-10-13'
-  description: Learn how to animate charts powerpoint using Aspose.Slides for Java.
+  dateModified: '2026-12-12'
+  description: Learn how to animate chart powerpoint using Aspose.Slides for Java.
     This step‑by‑step guide shows you how to add animation to PowerPoint charts, boost
     engagement, and automate the process.
-  headline: How to animate charts powerpoint with Aspose.Slides for Java
+  headline: How to animate chart powerpoint with Aspose.Slides for Java
   type: TechArticle
-- description: Learn how to animate charts powerpoint using Aspose.Slides for Java.
+- description: Learn how to animate chart powerpoint using Aspose.Slides for Java.
     This step‑by‑step guide shows you how to add animation to PowerPoint charts, boost
     engagement, and automate the process.
-  name: How to animate charts powerpoint with Aspose.Slides for Java
+  name: How to animate chart powerpoint with Aspose.Slides for Java
   steps:
   - name: load the presentation (feature 1 – presentation initialization)
     text: Load your existing PPTX file so you can work on an already‑designed slide
@@ -64,11 +65,11 @@ schemas:
     question: How do I control the duration of each animation?
   type: FAQPage
 tags:
-- animate charts powerpoint
+- animate chart powerpoint
 - Aspose.Slides
 - Java chart animation
 - PowerPoint automation
-title: Hogyan animáljunk PowerPoint diagramokat az Aspose.Slides for Java segítségével
+title: Hogyan animáljunk diagramot PowerPointban az Aspose.Slides for Java segítségével
 url: /hu/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
@@ -77,41 +78,39 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Animáció hozzáadása PowerPoint diagramhoz az Aspose.Slides for Java használatával
+# Animáció hozzáadása PowerPoint diagramhoz az Aspose.Slides for Java segítségével
 
 ## Bevezetés
 
-A mai gyors tempójú üzleti világban egy statikus diagram gyakran nem kelti fel a figyelmet. **Animáció hozzáadása PowerPoint diagramhoz** és azonnal egy nyers számot dinamikus történetté alakít, amely lépésről‑lépésre vezeti a közönséget. Ebben az oktatóanyagban végigvezetünk a pontos lépéseken, hogyan animálhatunk programozottan diagram sorozatokat egy PPTX fájlban az Aspose.Slides for Java‑val – meglévő prezentáció betöltése, sorozatonkénti hatások alkalmazása, és az animált eredmény mentése.
-
-Megtanulja, hogyan inicializáljon egy PowerPoint fájlt, hogyan találja meg a diagram alakzatot, hogyan alkalmazzon animációs hatásokat, és kövesse a legjobb gyakorlatokat a teljesítmény és erőforrás‑kezelés érdekében. A végére képes lesz animált PowerPoint prezentációkat létrehozni, amelyek lekötik a nézők figyelmét.
+A mai gyors tempójú üzleti világban egy statikus diagram gyakran nem kelti fel a figyelmet. Ez az útmutató megmutatja, hogyan **animate chart powerpoint** fájlok programozottan, a nyers számokat egy dinamikus történetté alakítva, amely lépésről lépésre vezeti a közönséget. Megtanulja, hogyan inicializáljon egy PowerPoint fájlt, keresse meg a diagram alakzatát, alkalmazzon soronkénti hatásokat, és mentse el az animált eredményt – mindezt anélkül, hogy manuálisan megnyitná a PowerPointot.
 
 ## Gyors válaszok
 - **Melyik könyvtárra van szükségem?** Aspose.Slides for Java (v25.4+).  
 - **Melyik Java verzió ajánlott?** JDK 16 vagy újabb.  
-- **Animálhatok több sorozatot?** Igen – ciklusban végig a sorozatokon és alkalmazva a hatásokat.  
-- **Szükség van licencre a termeléshez?** Érvényes Aspose.Slides licenc szükséges.  
-- **Mennyi időt vesz igénybe a megvalósítás?** Körülbelül 10‑15 perc egy alap animációhoz.
+- **Animálhatok több sorozatot?** Igen – iteráljon a sorozatokon és alkalmazzon hatásokat.  
+- **Szükségem van licencre a termeléshez?** Érvényes Aspose.Slides licenc szükséges.  
+- **Mennyi időt vesz igénybe a megvalósítás?** Kb. 10‑15 perc egy alap animációhoz.
 
-## Mi az a „animáció hozzáadása PowerPoint diagramhoz”?
+## Mi az a „add animation to PowerPoint chart”?
 
-Az animáció hozzáadása PowerPoint diagramhoz azt jelenti, hogy vizuális átmeneti hatásokat (elhalványulás, megjelenés, repülés stb.) csatolunk az egyes diagram elemekhez, hogy azok automatikusan lejátszódjanak egy diavetítés során. Ez egy egyszerű adat táblát izgalmas narratívává alakít, amely lépésről‑lépésre bontakozik ki, és a hatások időzíthetők egymás után, így a közönség a bemutatott adatpontra fókuszál.
+Az animáció hozzáadása egy **chart powerpoint**-hoz vizuális átmeneti hatásokat (elhalványulás, megjelenés, repülés stb.) csatol a diagram elemeihez, így azok automatikusan lejátszódnak a diavetítés során. Ez egy egyszerű adat táblázatot egy lebilincselő narratívává alakítja, amely lépésről lépésre bontakozik ki, és a közönséget minden adatpontra összpontosítja, ahogy az bemutatásra kerül.
 
-## Miért használjuk az Aspose.Slides for Java‑t animáció hozzáadásához PowerPoint diagramhoz?
+## Miért használja az Aspose.Slides for Java-t animáció hozzáadásához a PowerPoint diagramhoz?
 
-Programozottan animálhat diagramokat tucatnyi fájlban anélkül, hogy manuálisan megnyitná a PowerPointot. Az Aspose.Slides for Java bármely, Java‑t támogató operációs rendszeren fut, **30+ beépített animációtípust** kínál, és akár **500 diát** képes feldolgozni **100 MB‑nál kevesebb heap memóriával** – így ideális nagy‑léptékű automatizáláshoz.
+Diagramokat programozottan animálhat tucatnyi fájlban anélkül, hogy manuálisan megnyitná a PowerPointot. Az Aspose.Slides for Java bármely, Java-t támogató operációs rendszeren fut, **30+ beépített animációtípust** kínál, és akár **500 diát** képes feldolgozni **kevesebb mint 100 MB heap memória** felhasználásával – így ideális nagy léptékű automatizáláshoz.
 
-## Előfeltételek
+## Előkövetelmények
 
 - **Aspose.Slides for Java** v25.4 vagy újabb.  
 - **JDK 16** (vagy újabb) telepítve.  
-- IDE, például IntelliJ IDEA, Eclipse vagy NetBeans.  
+- Egy IDE, például IntelliJ IDEA, Eclipse vagy NetBeans.  
 - Alap Java ismeretek; Maven vagy Gradle tapasztalat előny.
 
 ## Az Aspose.Slides for Java beállítása
 
-Adja hozzá a könyvtárat a projektjéhez az alábbi építőeszközök egyikével.
+Adja hozzá a könyvtárat a projekthez az alábbi építőeszközök egyikével.
 
-### Using Maven
+### Maven használata
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -121,24 +120,24 @@ Adja hozzá a könyvtárat a projektjéhez az alábbi építőeszközök egyiké
 </dependency>
 ```
 
-### Using Gradle
+### Gradle használata
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 ### Közvetlen letöltés
-Töltse le a legújabb JAR‑t a hivatalos oldalról: [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+Töltse le a legújabb JAR-t a hivatalos oldalról: [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
 
 #### Licenc beszerzése
-- **Ingyenes próba** – Tesztelje az összes funkciót vásárlás nélkül.  
-- **Ideiglenes licenc** – Hosszabbítsa meg a próbaidőszakot a részletesebb értékeléshez.  
-- **Teljes licenc** – Szükséges a termelési környezethez.
+- **Free trial** – Tesztelje az összes funkciót vásárlás nélkül.  
+- **Temporary license** – Hosszabbítsa meg a próbaidőszakot a mélyebb értékeléshez.  
+- **Full license** – Szükséges a termelési környezethez.
 
 A License egy osztály, amely betölti és alkalmazza az Aspose.Slides licencfájlt a teljes funkcionalitás engedélyezéséhez.
 
-## Alapvető inicializálás és beállítás
+## Alap inicializálás és beállítás
 
-A `Presentation` az Aspose.Slides központi osztálya, amely egy PowerPoint fájlt reprezentál memóriában. Egy `Presentation` példány létrehozása után hozzáférhet a diákhoz, alakzatokhoz és animációs idővonalakhoz.
+`Presentation` az Aspose.Slides központi osztálya, amely egy PowerPoint fájlt reprezentál a memóriában. `Presentation` példány létrehozása után hozzáférhet diákhoz, alakzatokhoz és animációs idővonalakhoz.
 
 ```java
 import com.aspose.slides.Presentation;
@@ -147,11 +146,15 @@ String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/ExistingChart.pptx");
 ```
 
-## Lépésről‑lépésre útmutató az animáció hozzáadásához PowerPoint diagramhoz
+## Lépésről‑lépésre útmutató az animáció hozzáadásához a PowerPoint diagramhoz
 
-### 1. lépés: a prezentáció betöltése (feature 1 – prezentáció inicializálása)
+### Hogyan animáljuk a chart powerpoint-ot
 
-Töltse be a meglévő PPTX fájlt, hogy egy már megtervezett slide‑decken dolgozhasson.
+Töltse be a PPTX-et, keresse meg a diagramot, iteráljon minden sorozaton, alkalmazzon egy `IEffect`-et a kiválasztott `EffectType`-ból, állítsa be az időzítést, és végül mentse a fájlt. Ugyanaz a minta felhasználható több prezentáció kötegelt feldolgozásához, lehetővé téve animált PowerPoint fájlok tömeges előállítását.
+
+### 1. lépés: a prezentáció betöltése (feature 1 – presentation initialization)
+
+`Presentation` egy teljes PowerPoint fájlt reprezentál a memóriában, hozzáférést biztosítva a diákhoz, alakzatokhoz és animációs idővonalakhoz.
 
 ```java
 import com.aspose.slides.Presentation;
@@ -164,11 +167,11 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*Miért fontos ez:* A meglévő PPTX betöltése egy vásznat biztosít, amelyre animációkat alkalmazhat anélkül, hogy a slide‑t az alapoktól kellene felépíteni.
+*Miért fontos ez:* A meglévő PPTX betöltése egy vásznat ad, amelyre animációkat alkalmazhat anélkül, hogy a diát a semmiből építené újra.
 
-### 2. lépés: a cél slide és diagram alakzat lekérése (feature 2 – slide és alakzat elérése)
+### 2. lépés: a cél diát és diagram alakzatot lekérni (feature 2 – accessing slide and shape)
 
-Az `IChart` interfész képviseli a slide‑on belüli diagram objektumot. Hozzáférést biztosít a sorozatokhoz, kategóriákhoz és adatpontokhoz.
+`IChart` az az interfész, amely egy dián belüli diagram objektumot reprezentál, sorozatokat, kategóriákat és adatpontokat tesz elérhetővé a manipulációhoz.
 
 ```java
 import com.aspose.slides.Presentation;
@@ -186,11 +189,11 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*Pro tipp:* Ellenőrizze az alakzat típusát `instanceof IChart`‑el, ha a diák vegyes tartalmat tartalmaznak.
+*Pro tip:* Ellenőrizze az alakzat típusát `instanceof IChart`-vel, ha a diák vegyes tartalmat tartalmaznak.
 
-### 3. lépés: animációk alkalmazása minden sorozatra (feature 3 – diagram sorozatok animálása)
+### 3. lépés: animációk alkalmazása minden sorozatra (feature 3 – animating chart series)
 
-Az `EffectChartMajorGroupingType.BySeries` lehetővé teszi, hogy egy hatást egyesével minden sorozatra csatoljon, biztosítva a logikus adat‑felfedési sorrendet.
+`EffectChartMajorGroupingType.BySeries` az animációs hatásokat egyedi diagram sorozatok szerint csoportosítja, lehetővé téve, hogy az adat sorozatokat egymás után fedje fel.
 
 ```java
 import com.aspose.slides.Presentation;
@@ -224,11 +227,11 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*Miért fontos ez:* A **diagram sorozatok** egyenkénti animálásával logikus sorrendben vezetheti a közönséget az adatpontokon keresztül, ami a **animáció hozzáadása PowerPoint diagramhoz** lényege.
+*Miért fontos ez:* A **chart series** egyenkénti animálásával logikus sorrendben vezetheti a közönséget az adatpontokon, ami a **add animation to PowerPoint chart** lényege.
 
-### 4. lépés: az animált prezentáció mentése (feature 4 – prezentáció mentése)
+### 4. lépés: az animált prezentáció mentése (feature 4 – saving the presentation)
 
-A `SaveFormat.Pptx`‑vel mentve megmarad minden animációs adat, és biztosítja a kompatibilitást a modern PowerPoint verziókkal.
+A `SaveFormat.Pptx` használatával mentés megőrzi az összes animációs adatot és biztosítja a kompatibilitást a modern PowerPoint verziókkal.
 
 ```java
 import com.aspose.slides.Presentation;
@@ -243,74 +246,73 @@ try {
     if (presentation != null) presentation.dispose();
 }
 ```  
-*Tipp:* Használja a `SaveFormat.Pptx`‑et a legnagyobb kompatibilitás érdekében a modern PowerPoint verziókkal.
+*Tip:* Használja a `SaveFormat.Pptx`-et a maximális kompatibilitás érdekében a modern PowerPoint verziókkal.
 
-## Hogyan animáljunk diagramokat PowerPointban Java‑val?
+## Hogyan animáljunk diagramokat PowerPointban Java-val?
 
-Töltse be a PPTX‑et, keresse meg a diagramot, iteráljon a sorozatokon, alkalmazzon egy `IEffect`‑et a kívánt `EffectType`‑ból, állítsa be az időzítést, majd mentse a fájlt. Ugyanez a minta felhasználható kötegelt feldolgozásra több prezentáció esetén, így nagy léptékben generálhat animált PowerPoint fájlokat.
+Töltse be a PPTX-et, keresse meg a diagramot, iteráljon minden sorozaton, alkalmazzon egy `IEffect`-et a kiválasztott `EffectType`-ból, állítsa be az időzítést, és végül mentse a fájlt. Ugyanaz a minta felhasználható több prezentáció kötegelt feldolgozásához, lehetővé téve animált PowerPoint fájlok tömeges előállítását.
 
 ## Gyakorlati alkalmazások
 
-| Szenárió | Hogyan segít a diagramok animálása |
-|----------|-----------------------------------|
-| **Üzleti jelentések** | Emelje ki a negyedéves növekedést, a sorozatokat sorban felfedve. |
-| **Oktatási diák** | Vezesse a diákokat lépésről‑lépésre a problémamegoldáson adatvizualizációval. |
+| Forgatókönyv | Hogyan segít a diagramok animálása |
+|--------------|------------------------------------|
+| **Üzleti jelentések** | Emelje ki a negyedéves növekedést, a sorozatokat egymás után felfedve. |
+| **Oktatási diák** | Vezesse a diákosokat lépésről lépésre a problémamegoldáson adatvizualizációkkal. |
 | **Marketing anyagok** | Hangsúlyozza a termék teljesítménymutatóit szemrevaló átmenetekkel. |
 
 ## Teljesítmény szempontok
 
-- **Objektumok azonnali felszabadítása** – `presentation.dispose()` felszabadítja a natív erőforrásokat.  
-- **JVM heap monitorozása** – Nagy prezentációkhoz nagyobb `-Xmx` beállításra lehet szükség.  
-- **Objektumok újrahasználata, ha lehetséges** – Kerülje a `Presentation` példányok újbóli létrehozását szoros ciklusokban.  
+- **Objektumok gyors eldobása** – `presentation.dispose()` felszabadítja a natív erőforrásokat.  
+- **JVM heap monitorozása** – Nagy prezentációk esetén szükség lehet megnövelt `-Xmx` beállításokra.  
+- **Objektumok újrahasználata ahol lehetséges** – Kerülje a `Presentation` példányok szoros ciklusokban való újra létrehozását.  
 
 ## Gyakori problémák és megoldások
 
 | Probléma | Megoldás |
 |----------|----------|
-| *A diagram nem animálódik* | Győződjön meg róla, hogy a megfelelő `IChart` objektumot célozza, és a slide idővonal nincs zárolva. |
-| *NullPointerException az alakzatoknál* | Ellenőrizze, hogy a slide valóban tartalmaz diagramot; használja a `if (shape instanceof IChart)` feltételt. |
-| *A licenc nincs alkalmazva* | Hívja meg a `License license = new License(); license.setLicense("Aspose.Slides.Java.lic");` kódot a `Presentation` létrehozása előtt. |
+| *Diagram nem animálódik* | Győződjön meg arról, hogy a megfelelő `IChart` objektumot célozza, és hogy a dia idővonala nincs zárolva. |
+| *NullPointerException az alakzatoknál* | Ellenőrizze, hogy a dia valóban tartalmaz diagramot; használja a `if (shape instanceof IChart)` feltételt. |
+| *Licenc nincs alkalmazva* | `License license = new License(); license.setLicense("Aspose.Slides.Java.lic");` hívása a `Presentation` létrehozása előtt. |
 
 ## Gyakran ismételt kérdések
 
 **K: Mi a legegyszerűbb módja egyetlen diagram sorozat animálásának?**  
-Válasz: Használja az `EffectChartMajorGroupingType.BySeries`‑t a sorozat indexével egy ciklusban, ahogy a 3. lépésben bemutattuk.
+Válasz: Használja a `EffectChartMajorGroupingType.BySeries`-t a sorozat indexével egy ciklusban, ahogyan a 3. lépésben bemutattuk.
 
 **K: Kombinálhatok különböző animációtípusokat ugyanazon diagramhoz?**  
-Válasz: Igen. Több hatást is hozzáadhat ugyanahhoz a diagram objektumhoz, különböző `EffectType` értékekkel (pl. Fade, Fly, Zoom).
+Válasz: Igen. Több hatást adhat ugyanahhoz a diagram objektumhoz, különböző `EffectType` értékek megadásával (pl. Fade, Fly, Zoom).
 
 **K: Szükség van külön licencre minden telepítési környezethez?**  
-Válasz: Nem. Egy licencfájl újrahasználható a környezetek között, amennyiben betartja a licencfeltételeket.
+Válasz: Nem. Egy licencfájl újrahasználható a környezetek között, amíg betartja a licencfeltételeket.
 
-**K: Lehetséges animálni a diagramokat egy teljesen újonnan generált PPTX‑ben?**  
-Válasz: Teljesen. Hozzon létre egy diagramot programozottan, majd alkalmazza ugyanazt az animációs logikát, amit fent bemutattunk.
+**K: Lehetséges animálni a diagramokat egy teljesen újonnan generált PPTX-ben?**  
+Válasz: Teljesen lehetséges. Hozzon létre egy diagramot programozottan, majd alkalmazza a fenti animációs logikát.
 
 **K: Hogyan szabályozhatom az egyes animációk időtartamát?**  
-Válasz: Állítsa be a `Timing` tulajdonságot a visszaadott `IEffect` objektumon, például `effect.getTiming().setDuration(2.0);`.
+Válasz: Állítsa be a `Timing` tulajdonságot a visszakapott `IEffect` objektumon, például `effect.getTiming().setDuration(2.0);`.
 
 ## Következtetés
 
-Most már elsajátította, **hogyan animáljunk diagramokat PowerPointban** az Aspose.Slides for Java‑val. A prezentáció betöltésével, a diagram megtalálásával, sorozatonkénti hatások alkalmazásával és a mentéssel professzionális szintű animált deckeket hozhat létre nagy léptékben.
+Most már elsajátította, **hogyan animálja a chart powerpoint-ot** az Aspose.Slides for Java segítségével. Egy prezentáció betöltésével, a diagram megtalálásával, soronkénti hatások alkalmazásával és az eredmény mentésével professzionális szintű animált prezentációkat hozhat létre nagy léptékben.
 
 ### Következő lépések
-- Kísérletezzen más `EffectType` értékekkel, például `Fly`, `Zoom` vagy `Spin`.  
+- Kísérletezzen más `EffectType` értékekkel, mint a `Fly`, `Zoom` vagy `Spin`.  
 - Automatizálja több PPTX fájl kötegelt feldolgozását egy könyvtárban.  
-- Fedezze fel az Aspose.Slides API‑t egyedi slide átmenetek és multimédia beillesztéshez.
+- Fedezze fel az Aspose.Slides API-t egyedi diaátmenetek és multimédia beillesztéséhez.
 
-Készen áll, hogy életre keltse adatait? Merüljön el, és lássa, milyen hatást érhet el az animált diagramok PowerPointban a következő prezentációjában!
+Készen áll, hogy életre keltse adatait? Merüljön el, és lássa, milyen hatást érhet el az animált PowerPoint diagramokkal a következő prezentációjában!
 
 ---
 
-**Last Updated:** 2026-10-13  
+**Last Updated:** 2026-12-12  
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan adjunk hozzá diagramot PowerPointhoz az Aspose.Slides for Java használatával: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
+- [Hogyan adjunk hozzá diagramot PowerPointhoz az Aspose.Slides for Java segítségével: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Dinamikus PowerPoint létrehozása Java‑val – Aspose.Slides animációtípusok útmutató](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-- [Hogyan konvertáljunk PowerPointot GIF‑be az Aspose.Slides for Java használatával: Lépésről‑lépésre útmutató](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
+- [Hogyan konvertáljunk PowerPointot GIF‑be az Aspose.Slides for Java segítségével: Lépésről‑lépésre útmutató](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
