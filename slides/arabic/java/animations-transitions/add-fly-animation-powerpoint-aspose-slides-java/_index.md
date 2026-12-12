@@ -1,30 +1,33 @@
 ---
-date: '2026-09-22'
-description: تعلم كيفية حفظ PowerPoint مع الرسوم المتحركة باستخدام Aspose.Slides for
-  Java، وكيفية إضافة الرسوم المتحركة، وكيفية تكوين تبعية Maven الخاصة بـ Aspose Slides.
+date: '2026-12-12'
+description: تعلم كيفية إضافة fly animation إلى PowerPoint باستخدام Aspose.Slides
+  for Java، وتكوين تبعية Maven، وتعيين مشغل animation، وحفظ العرض التقديمي مع animation.
+images:
+- /java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/og-image.png
 keywords:
-- how to save powerpoint
-- how to add animation
-- save powerpoint with animation
-- aspose slides maven dependency
-- java add slide animation
-lastmod: '2026-09-22'
-og_description: كيفية حفظ PowerPoint مع الرسوم المتحركة باستخدام Aspose.Slides for
-  Java. يوضح هذا الدليل كيفية إضافة الرسوم المتحركة، وتكوين تبعية Maven، وإنشاء شرائح
-  ديناميكية.
-og_image_alt: 'Developer guide: save PowerPoint with animation using Aspose.Slides
-  for Java'
-og_title: كيفية حفظ PowerPoint مع الرسوم المتحركة باستخدام Aspose.Slides
+- fly animation powerpoint
+- change animation direction
+- set animation trigger
+- save powerpoint animation
+- aspose slides dependency
+lastmod: '2026-12-12'
+og_description: تعلم كيفية إضافة fly animation إلى PowerPoint باستخدام Aspose.Slides
+  for Java، وتكوين تبعية Maven، وتعيين مشغل animation، وحفظ العرض التقديمي مع animation.
+og_image_alt: 'Developer guide: add fly animation PowerPoint using Aspose.Slides for
+  Java'
+og_title: إضافة fly animation إلى PowerPoint باستخدام Aspose.Slides for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-09-22'
-  description: Learn how to save PowerPoint with animation using Aspose.Slides for
-    Java, how to add animation, and how to configure the Aspose Slides Maven dependency.
-  headline: How to save PowerPoint with animation using Aspose.Slides for Java
+  dateModified: '2026-12-12'
+  description: Learn how to add fly animation PowerPoint using Aspose.Slides for Java,
+    configure the Maven dependency, set animation trigger, and save the presentation
+    with animation.
+  headline: Add fly animation PowerPoint with Aspose.Slides for Java
   type: TechArticle
-- description: Learn how to save PowerPoint with animation using Aspose.Slides for
-    Java, how to add animation, and how to configure the Aspose Slides Maven dependency.
-  name: How to save PowerPoint with animation using Aspose.Slides for Java
+- description: Learn how to add fly animation PowerPoint using Aspose.Slides for Java,
+    configure the Maven dependency, set animation trigger, and save the presentation
+    with animation.
+  name: Add fly animation PowerPoint with Aspose.Slides for Java
   steps:
   - name: initialize the presentation object
     text: 'Create and initialize a `Presentation` object that points to your existing
@@ -63,12 +66,12 @@ schemas:
     question: What is the best way to handle exceptions when working with presentations?
   type: FAQPage
 tags:
-- save PowerPoint
+- fly animation powerpoint
 - Aspose.Slides
 - Java animation
-- fly animation
 - PowerPoint API
-title: كيفية حفظ PowerPoint مع الرسوم المتحركة باستخدام Aspose.Slides for Java
+- slide automation
+title: إضافة fly animation إلى PowerPoint باستخدام Aspose.Slides for Java
 url: /ar/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/
 weight: 1
 ---
@@ -77,41 +80,41 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# كيفية حفظ PowerPoint مع الرسوم المتحركة باستخدام Aspose.Slides for Java
+# إضافة حركة طيران PowerPoint باستخدام Aspose.Slides for Java
 
 ## مقدمة
 
-في هذا الدليل ستكتشف **كيفية حفظ ملفات PowerPoint** مع الحفاظ على الرسوم المتحركة المتقدمة. ستتعلم إضافة تأثير طيران إلى فقرة، ضبط مشغل الرسوم المتحركة، وإنشاء ملف `.pptx` نهائي يبدو تمامًا كعرض شرائح تم إنشاؤه يدويًا. باستخدام **Aspose.Slides for Java**، يمكنك أتمتة إنشاء العروض على الخادم دون الحاجة إلى تثبيت Microsoft Office، وهو مثالي للمعالجة الدفعية، خدمات الويب، وخطوط أنابيب CI.
+في هذا الدليل ستكتشف **كيفية إضافة حركة طيران إلى ملفات PowerPoint** مع الحفاظ على الرسوم المتحركة المتقدمة. ستتعلم تطبيق تأثير الطيران على فقرة، ضبط مشغل الرسوم المتحركة، وإنشاء ملف `.pptx` نهائي يبدو تمامًا كعرض شرائح تم إنشاؤه يدويًا. باستخدام **Aspose.Slides for Java**، يمكنك أتمتة إنشاء العروض التقديمية على الخادم دون الحاجة إلى تثبيت Microsoft Office، وهو مثالي للمعالجة الدفعية، خدمات الويب، وأنابيب CI.
 
 ## إجابات سريعة
-- **ما المكتبة التي تضيف حركة الطيران إلى PowerPoint؟** Aspose.Slides for Java.  
-- **ما أداة البناء التي يمكنني استخدامها؟** كل من Maven (`aspose‑slides` Maven dependency) و Gradle مدعومان.  
+- **ما المكتبة التي تضيف حركة طيران إلى PowerPoint؟** Aspose.Slides for Java.  
+- **أي أداة بناء يمكنني استخدامها؟** يدعم كل من Maven (`aspose‑slides` Maven dependency) وGradle.  
 - **كيف أضبط مشغل الرسوم المتحركة؟** استخدم `EffectTriggerType.OnClick` أو `AfterPrevious` في استدعاء `addEffect`.  
-- **هل يمكنني الاختبار بدون ترخيص مدفوع؟** نعم — استخدم نسخة تجريبية مجانية أو **ترخيص Aspose مؤقت** أثناء التطوير.  
+- **هل يمكنني الاختبار دون ترخيص مدفوع؟** نعم—استخدم نسخة تجريبية مجانية أو **ترخيص Aspose مؤقت** أثناء التطوير.  
 - **ما الصيغة التي يجب حفظها للحفاظ على الرسوم المتحركة؟** احفظ كـ `.pptx`؛ الصيغ القديمة تحذف بيانات الرسوم المتحركة.  
 
-## لماذا استخدام Aspose.Slides for Java؟
+## لماذا تستخدم Aspose.Slides for Java؟
 
-حمّل عرضك، أضف حركة طيران، واحفظه — كل ذلك في كودين مختصرين. يدعم Aspose.Slides **أكثر من 50 تنسيقًا للإدخال والإخراج** ويمكنه معالجة عروض تحتوي على **أكثر من 500 شريحة** دون تحميل الملف بالكامل في الذاكرة، مما يجعله أحد أكثر مكتبات Java قابلية للتوسع لأتمتة الشرائح.
+حمّل عرضك التقديمي، طبّق حركة طيران، واحفظه—كل ذلك في كتلتين من التعليمات البرمجية الموجزة. يدعم Aspose.Slides **أكثر من 50 صيغة إدخال وإخراج** ويمكنه معالجة العروض التقديمية التي تحتوي على **أكثر من 500 شريحة** دون تحميل الملف بالكامل إلى الذاكرة، مما يجعله أحد أكثر مكتبات Java قابلية للتوسع لأتمتة الشرائح.
 
 ## المتطلبات المسبقة
 
-قبل البدء، تأكد من أنك تمتلك:
+قبل أن تبدأ، تأكد من أن لديك:
 
-- **Java Development Kit (JDK) 16 أو أعلى** مثبتًا.  
-- بيئة تطوير متكاملة مثل IntelliJ IDEA أو Eclipse أو NetBeans.  
-- إلمام أساسي بـ Java I/O وأدوات البناء Maven أو Gradle.  
+- **مجموعة تطوير جافا (JDK) 16 أو أعلى** مثبتة.  
+- بيئة تطوير متكاملة (IDE) مثل IntelliJ IDEA أو Eclipse أو NetBeans.  
+- إلمام أساسي بـ I/O للملفات في جافا وأدوات بناء Maven أو Gradle.  
 
 ### المكتبات المطلوبة
-- **Aspose.Slides for Java** – الإصدار 25.4 أو أحدث (يفضل أحدث إصدار).  
+- **Aspose.Slides for Java** – الإصدار 25.4 أو أحدث (يوصى بأحدث إصدار).  
 
 ### المتطلبات المعرفية
-- فهم إنشاء كائنات Java ومعالجة الاستثناءات.  
-- معرفة مفاهيم PowerPoint مثل الشرائح، الأشكال، وتأثيرات الرسوم المتحركة.
+- فهم إنشاء كائنات الفئات في جافا ومعالجة الاستثناءات.  
+- الإلمام بمفاهيم PowerPoint مثل الشرائح، الأشكال، وتأثيرات الرسوم المتحركة.
 
 ## إعداد Aspose.Slides for Java
 
-لبدء العمل، أضف مكتبة Aspose.Slides إلى مشروعك.
+للبدء، أضف مكتبة Aspose.Slides إلى مشروعك.
 
 ### تبعية Maven لـ Aspose Slides
 أضف هذه التبعية إلى ملف `pom.xml` الخاص بك:
@@ -125,41 +128,43 @@ weight: 1
 ```
 
 ### إعداد Gradle
-أدرج هذا في ملف `build.gradle` الخاص بك:
+تضمين هذا في ملف `build.gradle` الخاص بك:
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
 ### تحميل مباشر
-حمّل أحدث إصدار من [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+حمّل أحدث نسخة من [إصدارات Aspose.Slides for Java](https://releases.aspose.com/slides/java/).
 
 #### خطوات الحصول على الترخيص
 - **نسخة تجريبية مجانية** – ابدأ بنسخة تجريبية لاستكشاف جميع الميزات.  
 - **ترخيص مؤقت** – احصل على ترخيص مؤقت للوصول الكامل أثناء التطوير.  
 - **شراء** – فكر في ترخيص كامل للنشر في بيئات الإنتاج.
 
-بعد إكمال الإعداد، لننتقل إلى تنفيذ تأثير **الطيران في PowerPoint**.
+بعد إكمال الإعداد، دعنا ننتقل إلى تنفيذ تأثير **حركة طيران PowerPoint**.
 
-## كيفية حفظ PowerPoint مع الرسوم المتحركة باستخدام Aspose.Slides for Java
+## كيفية إضافة حركة طيران PowerPoint باستخدام Aspose.Slides for Java
 
-فيما يلي دليل خطوة بخطوة يرافقك عبر العملية بالكامل، من تحميل الملف إلى حفظ النتيجة المتحركة.
+فيما يلي دليل خطوة بخطوة يرافقك خلال العملية بالكامل، من تحميل الملف إلى حفظ النتيجة المتحركة.
 
 ### ما هي فئة Presentation؟
 
-فئة `Presentation` تمثل ملف PowerPoint في الذاكرة، وتوفر الوصول إلى الشرائح، الأشكال، والرسوم المتحركة. حمّل ملف المصدر، عدّله، ثم احفظه مرة أخرى — كل ذلك دون لمس نظام الملفات حتى استدعاء `save` النهائي.
+فئة `Presentation` هي الكائن الأعلى مستوى في Aspose.Slides الذي يمثل ملف PowerPoint واحد في الذاكرة. تمنحك وصولًا برمجيًا إلى الشرائح، الأشكال، وجداول توقيت الرسوم المتحركة، مما يتيح تعديلًا كاملاً دون تشغيل PowerPoint.
 
-### الخطوة 1: تهيئة كائن العرض
+حمّل ملف المصدر، عدّله، ثم احفظه مرة أخرى—كل ذلك دون لمس نظام الملفات حتى استدعاء `save` النهائي.
+
+### الخطوة 1: تهيئة كائن العرض التقديمي
 
 أنشئ وتهيئ كائن `Presentation` يشير إلى ملف PowerPoint الموجود لديك:
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/Presentation1.pptx");
 ```
-هنا نفتح عرضًا موجودًا اسمه `Presentation1.pptx`. يقوم المُنشئ تلقائيًا بتحليل بنية الملف، مما يجعل كل شريحة وشكل متاحًا عبر نموذج الكائن.
+هنا، نفتح عرضًا تقديميًا موجودًا اسمه `Presentation1.pptx`. يقوم المُنشئ تلقائيًا بتحليل بنية الملف، مما يجعل كل شريحة وشكل متاحين عبر نموذج الكائن.
 
 ### الخطوة 2: الوصول إلى الشريحة والشكلة المستهدفة
 
-استرجع الشريحة الأولى وشكلها الأول من نوع auto‑shape (الذي يحتوي على النص الذي تريد تحريكه):
+استرجع الشريحة الأولى وأول شكل تلقائي (AutoShape) يحتوي على النص الذي تريد تحريكه:
 ```java
 ISlide slide = presentation.getSlides().get_Item(0);
 IAutoShape autoShape = (IAutoShape) slide.getShapes().get_Item(0);
@@ -168,7 +173,7 @@ IAutoShape autoShape = (IAutoShape) slide.getShapes().get_Item(0);
 
 ### الخطوة 3: تطبيق تأثير حركة الطيران
 
-أضف تأثير **الطيران في PowerPoint** إلى الفقرة الأولى من الشكل. يضبط هذا المثال الرسوم المتحركة لتطير من اليسار وتُشغل عند النقر بالفأرة:
+أضف تأثير **حركة طيران PowerPoint** إلى الفقرة الأولى من الشكل. يضبط هذا المثال الرسوم المتحركة لتظهر من اليسار وتُشغَّل عند النقر بالفأرة:
 ```java
 IParagraph paragraph = autoShape.getTextFrame().getParagraphs().get_Item(0);
 IEffect effect = slide.getTimeline().getMainSequence().addEffect(
@@ -178,86 +183,90 @@ IEffect effect = slide.getTimeline().getMainSequence().addEffect(
     EffectTriggerType.OnClick
 );
 ```
-تحدد قيمة التعداد `EffectTriggerType` متى يبدأ التحريك (مثل `OnClick` أو `AfterPrevious`).  
-تحدد قيمة التعداد `EffectSubtype` اتجاه حركة الطيران (مثل `Left` أو `Right`).  
+تحدد قيمة تعداد `EffectTriggerType` متى يبدأ الرسوم المتحركة (مثلاً `OnClick` أو `AfterPrevious`).
+
+تحدد قيمة تعداد `EffectSubtype` اتجاه حركة الطيران (مثلاً `Left`، `Right`).
+
 يمكنك تغيير `EffectSubtype` إلى `Right` أو `Top` أو `Bottom` لتعديل الاتجاه، وتعديل `EffectTriggerType` إلى `AfterPrevious` إذا كنت تفضّل بدءًا تلقائيًا.
 
-#### تكوين مشغل الرسوم المتحركة
+#### ضبط مشغل الرسوم المتحركة
 
-معامل `EffectTriggerType` يتيح لك **تكوين سلوك مشغل الرسوم المتحركة**. `OnClick` ينتظر نقرة المستخدم، بينما `AfterPrevious` يبدأ تلقائيًا بعد انتهاء الرسوم المتحركة السابقة.
+معامل `EffectTriggerType` يتيح لك **ضبط سلوك مشغل الرسوم المتحركة**. `OnClick` ينتظر نقرة المستخدم، بينما `AfterPrevious` يبدأ تلقائيًا بعد انتهاء الرسوم المتحركة السابقة.
 
-### الخطوة 4: حفظ العرض مع الرسوم المتحركة
+### الخطوة 4: حفظ العرض التقديمي مع الرسوم المتحركة
 
-احفظ التغييرات عن طريق حفظ الملف. هذه الخطوة **تحفظ العرض مع الرسوم المتحركة** كما هي:
+احفظ التغييرات عن طريق حفظ الملف. هذه الخطوة **تحفظ العرض التقديمي مع الرسوم المتحركة** كما هي:
 ```java
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationEffectinParagraph.pptx", SaveFormat.Pptx);
 ```
 الحفظ كـ `SaveFormat.Pptx` يضمن كتابة جميع بيانات الرسوم المتحركة إلى ملف الإخراج.
 
-## تطبيقات عملية
+## التطبيقات العملية
 
 يمكن استخدام حركات الطيران في العديد من السيناريوهات الواقعية:
 
-- **العروض التعليمية** – إبراز المفاهيم الرئيسية أو كشف النقاط النقطية واحدة تلو الأخرى.  
-- **الاجتماعات المؤسسية** – تسليط الضوء على النتائج الربعية، الرسوم البيانية، أو المبادرات الإستراتيجية.  
-- **الحملات التسويقية** – إنشاء عروض تقديمية ديناميكية لإطلاق المنتجات تجذب انتباه الجمهور.  
+- **عروض تقديمية تعليمية** – إبراز المفاهيم الرئيسية أو كشف النقاط النقطية واحدة تلو الأخرى.  
+- **اجتماعات الشركات** – تسليط الضوء على النتائج الفصلية، المخططات، أو المبادرات الإستراتيجية.  
+- **حملات تسويقية** – إنشاء عروض إطلاق منتجات ديناميكية تجذب انتباه الجمهور.  
 
-نظرًا لأن الإخراج هو ملف `.pptx` قياسي، فإن أي عارض عروض حديث (PowerPoint، Google Slides، LibreOffice) سيعرض الرسوم المتحركة بشكل صحيح.
+نظرًا لأن الناتج هو ملف `.pptx` قياسي، فإن أي عارض عروض تقديمية حديث (PowerPoint، Google Slides، LibreOffice) سيعرض الرسوم المتحركة بشكل صحيح.
 
 ## اعتبارات الأداء
 
-على الرغم من قوة Aspose.Slides، احرص على مراعاة النصائح التالية للحفاظ على الأداء المثالي:
+على الرغم من قوة Aspose.Slides، احرص على مراعاة النصائح التالية للحفاظ على الأداء الأمثل:
 
-- **تخصيص مساحة heap كافية** – العروض الكبيرة (مئات الشرائح) قد تحتاج إلى `-Xmx2g` أو أكثر.  
-- **تحرير الموارد فورًا** – استخدم try‑with‑resources أو كتلة `finally` لإغلاق كائن `Presentation`.  
-- **تجنب الحلقات غير الضرورية** – عالج فقط الشرائح والأشكال التي تحتاجها؛ العمليات الضخمة قد تزيد من ضغط الذاكرة.
+- **تخصيص مساحة كومة كافية** – قد تتطلب العروض الكبيرة (مئات الشرائح) `-Xmx2g` أو أكثر.  
+- **التخلص من الموارد بسرعة** – استخدم try‑with‑resources أو كتلة `finally` لإغلاق كائن `Presentation`.  
+- **تجنب الحلقات غير الضرورية** – عالج فقط الشرائح والأشكال التي تحتاجها؛ العمليات الضخمة قد تزيد من ضغط الذاكرة.  
+- **القياس** – عادةً ما يتم معالجة مجموعة من 200 شريحة في أقل من ثانيتين على خادم قياسي بثمانية نوى.
 
 ## المشكلات الشائعة والحلول
 
 | المشكلة | الحل |
 |-------|----------|
-| **OutOfMemoryError** عند معالجة ملفات كبيرة | زد حجم heap في JVM (`-Xmx`) وعالج الشرائح على دفعات. |
-| **License not found** error | حمّل ملف الترخيص المؤقت أو المدفوع قبل إنشاء كائن `Presentation`. |
-| **Animation not visible after saving** | تأكد من حفظك كـ `SaveFormat.Pptx`؛ الصيغ القديمة تحذف بيانات الرسوم المتحركة. |
+| **OutOfMemoryError** عند معالجة ملفات كبيرة | زيادة مساحة كومة JVM (`-Xmx`) ومعالجة الشرائح على دفعات. |
+| خطأ **License not found** | حمّل ملف الترخيص المؤقت أو المشتري قبل إنشاء كائن `Presentation`. |
+| **Animation not visible after saving** | تحقق من أنك حفظت كـ `SaveFormat.Pptx`؛ الصيغ القديمة تحذف بيانات الرسوم المتحركة. |
 
 ## الأسئلة المتكررة
 
-**س: كيف أغير اتجاه الرسوم المتحركة؟**  
+**س: كيف أغيّر اتجاه الرسوم المتحركة؟**  
 ج: عدّل معامل `EffectSubtype` في استدعاء `addEffect()` إلى `Right` أو `Top` أو `Bottom`.
 
-**س: هل يمكنني تطبيق حركة الطيران على فقرات متعددة في آنٍ واحد؟**  
-ج: نعم. قم بالتكرار عبر كل فقرة في إطار النص الخاص بالشكل واستدعِ `addEffect` لكل منها.
+**س: هل يمكنني تطبيق حركة الطيران على عدة فقرات في آن واحد؟**  
+ج: نعم. كرّر عبر كل فقرة في إطار نص الشكل واستدعِ `addEffect` لكل واحدة.
 
-**س: ماذا أفعل إذا واجهت أخطاءً أثناء الإعداد؟**  
-ج: تحقق من تكوين Maven/Gradle، تأكد من صحة المصنف (`jdk16`)، وتأكد من تحميل ترخيص Aspose بشكل صحيح.
+**س: ماذا أفعل إذا واجهت أخطاء أثناء الإعداد؟**  
+ج: تحقق مرة أخرى من إعدادات Maven/Gradle، تأكد من اختيار المصنف الصحيح (`jdk16`)، وتأكد من تحميل ترخيص Aspose بشكل صحيح.
 
 **س: كيف أحصل على ترخيص Aspose مؤقت للاختبار؟**  
-ج: زر [temporary Aspose license page](https://purchase.aspose.com/temporary-license/) واتبع عملية الطلب.
+ج: زر [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/) واتبع عملية الطلب.
 
-**س: ما هي أفضل طريقة للتعامل مع الاستثناءات عند العمل مع العروض؟**  
-ج: احطّ كود الوصول إلى الملفات والرسوم المتحركة بكتل try‑catch، واغلق كائن `Presentation` دائمًا في كتلة finally أو استخدم try‑with‑resources.
+**س: ما هي أفضل طريقة للتعامل مع الاستثناءات عند العمل مع العروض التقديمية؟**  
+ج: احيط كود الوصول إلى الملفات والرسوم المتحركة بكتل try‑catch، وتأكد دائمًا من إغلاق كائن `Presentation` في كتلة finally أو استخدم try‑with‑resources.
 
-## موارد
+## الموارد
 
-- **الوثائق**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)  
+- **التوثيق**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)  
 - **التنزيل**: [Latest Releases](https://releases.aspose.com/slides/java/)  
 - **الشراء**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
-- **نسخة تجريبية مجانية**: [Get a Free License](https://releases.aspose.com/slides/java/)  
+- **نسخة تجريبية**: [Get a Free License](https://releases.aspose.com/slides/java/)  
 - **ترخيص مؤقت**: [Apply for Temporary Access](https://purchase.aspose.com/temporary-license/)  
 - **الدعم**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
-ابدأ بأتمتة عروض الشرائح اليوم وتمتع بزيادة الإنتاجية التي تأتي من إضافة الرسوم المتحركة المتقدمة برمجيًا.
+ابدأ بأتمتة مجموعات الشرائح اليوم واستمتع بزيادة الإنتاجية التي تأتي من إضافة الرسوم المتحركة المتقدمة برمجيًا.
 
-**آخر تحديث:** 2026-09-22  
-**تم الاختبار مع:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+---
+
+**آخر تحديث:** 2026-12-12  
+**تم الاختبار مع:** Aspose.Slides for Java 25.4 (مصنف jdk16)  
 **المؤلف:** Aspose
 
 ## دروس ذات صلة
 
-- [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-- [How to Create an Animation Analysis Tool - Retrieve PowerPoint Animation Effects Using Aspose.Slides for Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-- [How to Set Transitions in PowerPoint Slides Using Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
+- [إنشاء PowerPoint ديناميكي Java – دليل أنواع الرسوم المتحركة في Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
+- [كيفية إنشاء أداة تحليل الرسوم المتحركة - استرجاع تأثيرات رسوم PowerPoint باستخدام Aspose.Slides for Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
+- [كيفية ضبط الانتقالات في شرائح PowerPoint باستخدام Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

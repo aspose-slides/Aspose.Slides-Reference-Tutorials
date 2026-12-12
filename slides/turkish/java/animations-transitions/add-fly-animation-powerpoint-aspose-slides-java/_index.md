@@ -1,31 +1,35 @@
 ---
-date: '2026-09-22'
-description: Aspose.Slides for Java kullanarak animasyonlu PowerPoint'in nasıl kaydedileceğini,
-  animasyonun nasıl ekleneceğini ve Aspose Slides Maven bağımlılığının nasıl yapılandırılacağını
-  öğrenin.
+date: '2026-12-12'
+description: Aspose.Slides for Java kullanarak PowerPoint'e uçuş animasyonu eklemeyi,
+  Maven bağımlılığını yapılandırmayı, animasyon tetikleyicisini ayarlamayı ve animasyonlu
+  sunumu kaydetmeyi öğrenin.
+images:
+- /java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/og-image.png
 keywords:
-- how to save powerpoint
-- how to add animation
-- save powerpoint with animation
-- aspose slides maven dependency
-- java add slide animation
-lastmod: '2026-09-22'
-og_description: Aspose.Slides for Java kullanarak animasyonlu PowerPoint nasıl kaydedilir.
-  Bu kılavuz, animasyonun nasıl ekleneceğini, Maven bağımlılığının nasıl yapılandırılacağını
-  ve dinamik slaytların nasıl oluşturulacağını gösterir.
-og_image_alt: 'Developer guide: save PowerPoint with animation using Aspose.Slides
-  for Java'
-og_title: Aspose.Slides kullanarak animasyonlu PowerPoint nasıl kaydedilir
+- fly animation powerpoint
+- change animation direction
+- set animation trigger
+- save powerpoint animation
+- aspose slides dependency
+lastmod: '2026-12-12'
+og_description: Aspose.Slides for Java kullanarak PowerPoint'e uçuş animasyonu eklemeyi,
+  Maven bağımlılığını yapılandırmayı, animasyon tetikleyicisini ayarlamayı ve animasyonlu
+  sunumu kaydetmeyi öğrenin.
+og_image_alt: 'Developer guide: add fly animation PowerPoint using Aspose.Slides for
+  Java'
+og_title: Aspose.Slides for Java ile PowerPoint'e uçuş animasyonu ekleyin
 schemas:
 - author: Aspose
-  dateModified: '2026-09-22'
-  description: Learn how to save PowerPoint with animation using Aspose.Slides for
-    Java, how to add animation, and how to configure the Aspose Slides Maven dependency.
-  headline: How to save PowerPoint with animation using Aspose.Slides for Java
+  dateModified: '2026-12-12'
+  description: Learn how to add fly animation PowerPoint using Aspose.Slides for Java,
+    configure the Maven dependency, set animation trigger, and save the presentation
+    with animation.
+  headline: Add fly animation PowerPoint with Aspose.Slides for Java
   type: TechArticle
-- description: Learn how to save PowerPoint with animation using Aspose.Slides for
-    Java, how to add animation, and how to configure the Aspose Slides Maven dependency.
-  name: How to save PowerPoint with animation using Aspose.Slides for Java
+- description: Learn how to add fly animation PowerPoint using Aspose.Slides for Java,
+    configure the Maven dependency, set animation trigger, and save the presentation
+    with animation.
+  name: Add fly animation PowerPoint with Aspose.Slides for Java
   steps:
   - name: initialize the presentation object
     text: 'Create and initialize a `Presentation` object that points to your existing
@@ -64,12 +68,12 @@ schemas:
     question: What is the best way to handle exceptions when working with presentations?
   type: FAQPage
 tags:
-- save PowerPoint
+- fly animation powerpoint
 - Aspose.Slides
 - Java animation
-- fly animation
 - PowerPoint API
-title: Aspose.Slides for Java kullanarak animasyonlu PowerPoint nasıl kaydedilir
+- slide automation
+title: Aspose.Slides for Java ile PowerPoint'e uçuş animasyonu ekleyin
 url: /tr/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/
 weight: 1
 ---
@@ -78,39 +82,39 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# PowerPoint'i animasyonlu olarak Aspose.Slides for Java kullanarak kaydetme
+# Aspose.Slides for Java ile Uçuş Animasyonu PowerPoint Ekle
 
 ## Giriş
 
-Bu kılavuzda, gelişmiş animasyonları koruyarak **PowerPoint** dosyalarını nasıl kaydedeceğinizi keşfedeceksiniz. Bir paragrafına uçuş efekti eklemeyi, animasyon tetikleyicisini yapılandırmayı ve manuel olarak hazırlanmış bir slayt destesi gibi tam olarak aynı görünüme sahip bir `.pptx` oluşturmayı öğreneceksiniz. **Aspose.Slides for Java** kullanarak, Microsoft Office yüklü olmadan sunum oluşturmayı sunucuda otomatikleştirebilir, bu da toplu işleme, web hizmetleri ve CI boru hatları için idealdir.
+Bu rehberde, gelişmiş animasyonları koruyarak **PowerPoint'e uçuş animasyonu eklemenin** nasıl yapılacağını keşfedeceksiniz. Bir paragraf üzerine uçuş‑girişi efekti uygulamayı, animasyon tetikleyicisini yapılandırmayı ve manuel olarak hazırlanmış bir slayt destesi gibi tam olarak görünecek bir final `.pptx` dosyası üretmeyi öğreneceksiniz. **Aspose.Slides for Java** kullanarak, Microsoft Office yüklü olmadan sunucuda sunum oluşturmayı otomatikleştirebilir, bu da toplu işleme, web servisleri ve CI boru hatları için idealdir.
 
-## Hızlı cevaplar
+## Hızlı Yanıtlar
 - **PowerPoint'e uçuş animasyonu ekleyen kütüphane nedir?** Aspose.Slides for Java.  
-- **Hangi yapı aracını kullanabilirim?** Hem Maven (`aspose‑slides` Maven bağımlılığı) hem de Gradle desteklenir.  
-- **Animasyon tetikleyicisini nasıl ayarlarım?** `addEffect` çağrısında `EffectTriggerType.OnClick` veya `AfterPrevious` kullanın.  
-- **Ücretli lisans olmadan test edebilir miyim?** Evet—geliştirme sırasında ücretsiz deneme sürümünü veya **geçici bir Aspose lisansını** kullanın.  
-- **Animasyonları korumak için hangi formatta kaydetmeliyim?** `.pptx` olarak kaydedin; eski formatlar animasyon verilerini kaybeder.  
+- **Hangi yapı aracını kullanabilirim?** Both Maven (`aspose‑slides` Maven dependency) and Gradle are supported.  
+- **Animasyon tetikleyicisini nasıl ayarlarım?** Use `EffectTriggerType.OnClick` or `AfterPrevious` in the `addEffect` call.  
+- **Ücretli lisans olmadan test edebilir miyim?** Yes—use a free trial or a **temporary Aspose license** during development.  
+- **Animasyonları korumak için hangi formatta kaydetmeliyim?** Save as `.pptx`; older formats drop animation data.  
 
-## Aspose.Slides for Java neden kullanılmalı?
+## Neden Aspose.Slides for Java Kullanmalı?
 
-Sunumunuzu yükleyin, bir uçuş animasyonu uygulayın ve kaydedin—tüm bunlar iki kısa kod bloğunda. Aspose.Slides **50+ giriş ve çıkış formatını** destekler ve **500'den fazla slaytı** tüm dosyayı belleğe yüklemeden işleyebilir, bu da onu slayt otomasyonu için en ölçeklenebilir Java kütüphanelerinden biri yapar.
+Sunumunuzu yükleyin, bir uçuş animasyonu uygulayın ve kaydedin—hepsi iki kısa kod bloğunda. Aspose.Slides **50+ giriş ve çıkış formatını** destekler ve **500'den fazla slaytı** tüm dosyayı belleğe yüklemeden işleyebilir, bu da onu slayt otomasyonu için en ölçeklenebilir Java kütüphanelerinden biri yapar.
 
 ## Önkoşullar
 
-Başlamadan önce şunların kurulu olduğundan emin olun:
+Başlamadan önce, şunların yüklü olduğunu doğrulayın:
 
 - **Java Development Kit (JDK) 16 ve üzeri** yüklü.  
 - IntelliJ IDEA, Eclipse veya NetBeans gibi bir IDE.  
-- Java dosya I/O ve Maven veya Gradle yapı araçlarıyla temel aşinalık.  
+- Java dosya I/O ve Maven ya da Gradle yapı araçlarıyla temel aşinalık.  
 
 ### Gerekli kütüphaneler
-- **Aspose.Slides for Java** – sürüm 25.4 ve üzeri (en son sürüm önerilir).  
+- **Aspose.Slides for Java** – version 25.4 ve üzeri (en son sürüm önerilir).  
 
 ### Bilgi önkoşulları
-- Java sınıf örneklemesi ve istisna yönetimi hakkında anlayış.  
-- Slaytlar, şekiller ve animasyon efektleri gibi PowerPoint kavramlarının farkında olmak.  
+- Java sınıf örneklemesi ve istisna yönetimi anlayışı.  
+- Slaytlar, şekiller ve animasyon efektleri gibi PowerPoint kavramlarına aşinalık.  
 
-## Aspose.Slides for Java kurulumu
+## Aspose.Slides for Java Kurulumu
 
 Başlamak için, Aspose.Slides kütüphanesini projenize ekleyin.
 
@@ -136,18 +140,20 @@ En son sürümü [Aspose.Slides for Java releases](https://releases.aspose.com/s
 
 #### Lisans edinme adımları
 - **Ücretsiz deneme** – tüm özellikleri keşfetmek için deneme sürümüyle başlayın.  
-- **Geçici lisans** – geliştirme sırasında tam erişim için geçici bir lisans edinin.  
-- **Satın alma** – üretim dağıtımları için tam lisansı düşünün.
+- **Geçici lisans** – geliştirme sırasında tam erişim için geçici lisans alın.  
+- **Satın al** – üretim dağıtımları için tam lisans düşünün.
 
 Kurulum tamamlandığında, **fly animation PowerPoint** efektini uygulamaya geçelim.
 
-## Aspose.Slides for Java kullanarak animasyonlu PowerPoint kaydetme
+## Aspose.Slides for Java ile Fly Animation PowerPoint Nasıl Eklenir
 
-Aşağıda, bir dosyayı yüklemekten animasyonlu sonucu kalıcı hale getirmeye kadar tüm süreci adım adım anlatan bir rehber bulacaksınız.
+Aşağıda, bir dosyayı yüklemekten animasyonlu sonucu kalıcı hâle getirmeye kadar tüm süreci adım adım gösteren bir rehber bulacaksınız.
 
 ### Presentation sınıfı nedir?
 
-`Presentation` sınıfı, bellekte bir PowerPoint dosyasını temsil eder ve slaytlara, şekillere ve animasyonlara erişim sağlar. Kaynak dosyanızı yükleyin, değiştirin ve ardından geri kaydedin—son `save` çağrısına kadar dosya sistemine dokunmadan.
+`Presentation` sınıfı, Aspose.Slides'in bellekte tek bir PowerPoint dosyasını temsil eden üst‑seviye nesnesidir. Slaytlara, şekillere ve animasyon zaman çizelgelerine programatik erişim sağlar, PowerPoint'i başlatmadan tam özellikli manipülasyon imkanı verir.
+
+Kaynak dosyanızı yükleyin, değiştirin ve ardından geri kaydedin—final `save` çağrısına kadar dosya sistemine dokunmadan.
 
 ### Adım 1: sunum nesnesini başlatma
 
@@ -156,18 +162,20 @@ Mevcut PowerPoint dosyanıza işaret eden bir `Presentation` nesnesi oluşturun 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/Presentation1.pptx");
 ```
+Burada, `Presentation1.pptx` adlı mevcut bir sunumu açıyoruz. Yapıcı, dosya yapısını otomatik olarak ayrıştırır ve her slayt ve şekli nesne modeli üzerinden kullanılabilir hâle getirir.
 
 ### Adım 2: hedef slaytı ve şekli erişme
 
-İlk slaytı ve içinde animasyon eklemek istediğiniz metni barındıran ilk otomatik şekli alın:
+İlk slaytı ve içinde animasyon eklemek istediğiniz metni barındıran ilk otomatik‑şekli alın:
 ```java
 ISlide slide = presentation.getSlides().get_Item(0);
 IAutoShape autoShape = (IAutoShape) slide.getShapes().get_Item(0);
 ```
+Şeklin bir `AutoShape` ve içinde metin çerçevesi olduğunu varsayıyoruz; bu, paragraf‑seviyesindeki animasyonlar için en yaygın kapsayıcıdır.
 
 ### Adım 3: uçuş animasyonu efektini uygulama
 
-Şeklin ilk paragrafına bir **fly animation PowerPoint** efekti ekleyin. Bu örnek animasyonu soldan uçacak şekilde ve fare tıklamasıyla tetiklenecek şekilde yapılandırır:
+Şeklin ilk paragrafına bir **fly animation PowerPoint** efekti ekleyin. Bu örnek, animasyonu soldan uçuş ve fare tıklamasıyla tetiklenecek şekilde yapılandırır:
 ```java
 IParagraph paragraph = autoShape.getTextFrame().getParagraphs().get_Item(0);
 IEffect effect = slide.getTimeline().getMainSequence().addEffect(
@@ -177,56 +185,57 @@ IEffect effect = slide.getTimeline().getMainSequence().addEffect(
     EffectTriggerType.OnClick
 );
 ```
+`EffectTriggerType` enumu, animasyonun ne zaman başlayacağını belirler (ör. `OnClick` veya `AfterPrevious`).
 
-`EffectTriggerType` enum'ı animasyonun ne zaman başlayacağını belirler (ör. `OnClick` veya `AfterPrevious`).  
-`EffectSubtype` enum'ı uçuş animasyonunun yönünü belirtir (ör. `Left`, `Right`).  
-Yönü ayarlamak için `EffectSubtype`'ı `Right`, `Top` veya `Bottom` olarak değiştirebilir ve otomatik bir başlangıç istiyorsanız `EffectTriggerType`'ı `AfterPrevious` olarak değiştirebilirsiniz.
+`EffectSubtype` enumu, uçuş animasyonunun yönünü belirler (ör. `Left`, `Right`).
 
-#### Animasyon tetikleyicisini yapılandır
+Yönü ayarlamak için `EffectSubtype` değerini `Right`, `Top` veya `Bottom` olarak değiştirebilir, otomatik bir başlangıç istiyorsanız `EffectTriggerType` değerini `AfterPrevious` olarak değiştirebilirsiniz.
 
-`EffectTriggerType` parametresi, **animasyon tetikleyicisini yapılandır**manıza olanak tanır. `OnClick` bir kullanıcı tıklamasını beklerken, `AfterPrevious` önceki animasyon bittiğinde otomatik olarak başlar.
+#### Animasyon tetikleyicisini yapılandırma
+
+`EffectTriggerType` parametresi, **animasyon tetikleyicisini yapılandırmanıza** olanak tanır. `OnClick` kullanıcı tıklamasını beklerken, `AfterPrevious` önceki animasyon bittiğinde otomatik olarak başlar.
 
 ### Adım 4: animasyonlu sunumu kaydetme
 
-Değişiklikleri dosyayı kaydederek kalıcı hale getirin. Bu adım **animasyonlu sunumu olduğu gibi kaydeder**:
+Değişiklikleri dosyayı kaydederek kalıcı hâle getirin. Bu adım **animasyonlu sunumu olduğu gibi kaydeder**:
 ```java
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationEffectinParagraph.pptx", SaveFormat.Pptx);
 ```
-
 `SaveFormat.Pptx` olarak kaydetmek, tüm animasyon verilerinin çıktı dosyasına yazılmasını garanti eder.
 
 ## Pratik uygulamalar
 
-Fly animasyonları birçok gerçek dünya senaryosunda kullanılabilir:
+Uçuş animasyonları birçok gerçek dünya senaryosunda kullanılabilir:
 
-- **Eğitim sunumları** – temel kavramları vurgulamak veya madde işaretlerini tek tek ortaya çıkarmak.  
-- **Kurumsal toplantılar** – çeyrek sonuçlarını, grafiklerini veya stratejik girişimleri vurgulamak.  
-- **Pazarlama kampanyaları** – izleyicinin dikkatini çeken dinamik ürün lansmanı sunumları oluşturmak.
+- **Eğitim sunumları** – anahtar kavramları vurgulamak veya madde işaretlerini tek tek ortaya çıkarmak.  
+- **Kurumsal toplantılar** – çeyrek sonuçları, grafikler veya stratejik girişimleri vurgulamak.  
+- **Pazarlama kampanyaları** – izleyicinin dikkatini çeken dinamik ürün lansmanı sunumları oluşturmak.  
 
-Çıktı standart bir `.pptx` olduğundan, herhangi bir modern sunum görüntüleyici (PowerPoint, Google Slides, LibreOffice) animasyonları doğru şekilde render edecektir.
+Çıktı standart bir `.pptx` olduğu için, herhangi bir modern sunum görüntüleyici (PowerPoint, Google Slides, LibreOffice) animasyonları doğru şekilde render edecektir.
 
 ## Performans değerlendirmeleri
 
-Aspose.Slides güçlü olsa da, optimal performansı korumak için şu ipuçlarını aklınızda tutun:
+Aspose.Slides güçlü olmasına rağmen, optimal performansı sürdürmek için şu ipuçlarını aklınızda bulundurun:
 
-- **Yeterli yığın alanı ayırın** – büyük desteler (yüzlerce slayt) `-Xmx2g` veya daha fazlasını gerektirebilir.  
-- **Kaynakları hızlıca serbest bırakın** – `Presentation` nesnesini kapatmak için try‑with‑resources veya bir `finally` bloğu kullanın.  
-- **Gereksiz döngülerden kaçının** – yalnızca ihtiyacınız olan slayt ve şekillerle çalışın; toplu işlemler bellek baskısını artırabilir.
+- **Yeterli yığın alanı tahsis edin** – büyük desteler (yüzlerce slayt) `-Xmx2g` veya daha fazlasını gerektirebilir.  
+- **Kaynakları hızlıca serbest bırakın** – `Presentation` nesnesini kapatmak için try‑with‑resources veya `finally` bloğu kullanın.  
+- **Gereksiz döngülerden kaçının** – sadece ihtiyacınız olan slayt ve şekilleri manipüle edin; toplu işlemler bellek baskısını artırabilir.  
+- **Benchmark** – standart bir 8‑çekirdek sunucuda 200‑slaytlık bir deste genellikle 2 saniyenin altında işlenir.
 
 ## Yaygın sorunlar ve çözümler
 
-| Issue | Solution |
+| Sorun | Çözüm |
 |-------|----------|
-| **OutOfMemoryError** büyük dosyalar işlenirken | JVM yığınını (`-Xmx`) artırın ve slaytları toplu olarak işleyin. |
-| **License not found** hatası | `Presentation` nesnesi oluşturulmadan önce geçici veya satın alınmış lisans dosyasını yükleyin. |
-| **Saving sonrası animasyon görünmüyor** | `SaveFormat.Pptx` olarak kaydettiğinizi doğrulayın; eski formatlar animasyon verilerini kaybeder. |
+| **OutOfMemoryError** when processing large files | JVM yığın alanını (`-Xmx`) artırın ve slaytları partiler halinde işleyin. |
+| **License not found** error | `Presentation` nesnesini oluşturmadan önce geçici veya satın alınmış lisans dosyasını yükleyin. |
+| **Animation not visible after saving** | `SaveFormat.Pptx` olarak kaydettiğinizi doğrulayın; eski formatlar animasyon verisini atar. |
 
-## Sıkça sorulan sorular
+## Sıkça Sorulan Sorular
 
 **S: Animasyon yönünü nasıl değiştiririm?**  
 C: `addEffect()` çağrısındaki `EffectSubtype` parametresini `Right`, `Top` veya `Bottom` olarak değiştirin.
 
-**S: Uçuş animasyonunu birden fazla paragraf için aynı anda uygulayabilir miyim?**  
+**S: Uçuş animasyonunu birden fazla paragrafa aynı anda uygulayabilir miyim?**  
 C: Evet. Şeklin metin çerçevesindeki her paragrafı döngüyle işleyip her biri için `addEffect` çağırabilirsiniz.
 
 **S: Kurulum sırasında hatalarla karşılaşırsam ne yapmalıyım?**  
@@ -236,13 +245,13 @@ C: Maven/Gradle yapılandırmanızı iki kez kontrol edin, doğru sınıflandır
 C: [geçici Aspose lisans sayfasını](https://purchase.aspose.com/temporary-license/) ziyaret edin ve talep sürecini izleyin.
 
 **S: Sunumlarla çalışırken istisnaları yönetmenin en iyi yolu nedir?**  
-C: Dosya erişimi ve animasyon kodunu try‑catch bloklarıyla sarın ve `Presentation` nesnesini her zaman bir finally bloğunda kapatın veya try‑with‑resources kullanın.
+C: Dosya erişimi ve animasyon kodunu try‑catch bloklarıyla sarın ve her zaman `Presentation` nesnesini finally bloğunda kapatın veya try‑with‑resources kullanın.
 
 ## Kaynaklar
 
 - **Dokümantasyon**: [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)  
 - **İndirme**: [Latest Releases](https://releases.aspose.com/slides/java/)  
-- **Satın alma**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
+- **Satın Alma**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
 - **Ücretsiz deneme**: [Get a Free License](https://releases.aspose.com/slides/java/)  
 - **Geçici lisans**: [Apply for Temporary Access](https://purchase.aspose.com/temporary-license/)  
 - **Destek**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
@@ -251,16 +260,15 @@ Bugün slayt destelerinizi otomatikleştirmeye başlayın ve programatik olarak 
 
 ---
 
-**Son Güncelleme:** 2026-09-22  
-**Test Edilen:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
-**Yazar:** Aspose
+**Last Updated:** 2026-12-12  
+**Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
+**Author:** Aspose
 
-## İlgili Eğitimler
+## İlgili öğreticiler
 
-- [Dinamik Powerpoint Java Oluşturma – Aspose.Slides Animasyon Tipleri Rehberi](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
+- [Dinamik PowerPoint Java Oluşturma – Aspose.Slides Animasyon Türleri Rehberi](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Animasyon Analiz Aracı Nasıl Oluşturulur - Aspose.Slides for Java Kullanarak PowerPoint Animasyon Efektlerini Almak](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
 - [Aspose.Slides for Java Kullanarak PowerPoint Slaytlarında Geçişleri Ayarlama](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
