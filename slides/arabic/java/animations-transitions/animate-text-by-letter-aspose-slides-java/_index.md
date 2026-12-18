@@ -1,23 +1,25 @@
 ---
-date: '2026-10-18'
-description: تعلم كيفية تحريك النص حرفًا بحرف في Java باستخدام Aspose.Slides. يغطي
-  هذا الدليل الإعداد، إضافة oval shape java، ضبط تأخير الرسوم المتحركة، وحفظ العرض
+date: '2026-12-18'
+description: تعلم كيفية تحريك النص حرفًا بحرف في Java باستخدام Aspose.Slides. يوضح
+  لك هذا الدليل كيفية إضافة شكل بيضاوي java، وضبط تأخير الرسوم المتحركة، وحفظ العرض
   التقديمي كملف pptx.
+images:
+- /java/animations-transitions/animate-text-by-letter-aspose-slides-java/og-image.png
 keywords:
 - how to animate text
 - animate text by letter
 - add oval shape java
-- maven aspose slides dependency
+- aspose slides maven dependency
 - set animation delay
-lastmod: '2026-10-18'
+lastmod: '2026-12-18'
 og_description: تعلم كيفية تحريك النص حرفًا بحرف في Java باستخدام Aspose.Slides. يوضح
-  هذا الدليل كيفية إضافة oval shape java، ضبط تأخير الرسوم المتحركة، وحفظ العرض التقديمي
-  كملف pptx.
+  لك هذا الدليل كيفية إضافة شكل بيضاوي java، وضبط تأخير الرسوم المتحركة، وحفظ العرض
+  التقديمي كملف pptx.
 og_image_alt: 'Developer guide: animate text by letter in Java with Aspose.Slides'
-og_title: كيفية تحريك النص حرفًا بحرف في Java باستخدام Aspose.Slides
+og_title: كيفية تحريك النص حرفًا بحرف في Java مع Aspose.Slides
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to animate text by letter in Java using Aspose.Slides. This
     guide covers setup, add oval shape java, set animation delay, and save presentation
     as pptx.
@@ -59,43 +61,42 @@ weight: 1
 
 # تحريك النص حرفًا بحرف في Java باستخدام Aspose.Slides
 
-إنشاء عروض تقديمية جذابة أمر ضروري في بيئة الأعمال سريعة الحركة اليوم، و **how to animate text** بشكل فعال يمكن أن يجعل شرائحك تبرز. في هذا البرنامج التعليمي ستكتشف كيفية تحريك النص حرفًا بحرف بحيث يظهر كل حرف بعد الآخر، مما يمنح عروضك مظهرًا مصقولًا واحترافيًا.
+إنشاء عروض تقديمية جذابة أمر أساسي في بيئة الأعمال سريعة الخطى اليوم، و**كيفية تحريك النص** بفعالية يمكن أن تجعل شرائحك تبرز. في هذا البرنامج التعليمي ستكتشف كيفية تحريك النص حرفًا بحرف بحيث يظهر كل حرف بعد الآخر، مما يمنح عروضك مظهرًا مصقولًا واحترافيًا.
 
 ## إجابات سريعة
 - **ما المكتبة المطلوبة؟** Aspose.Slides for Java  
-- **هل يمكنني إضافة شكل بيضاوي في Java؟** Yes – use the `addAutoShape` method  
-- **كيف يمكنني ضبط تأخير الرسوم المتحركة؟** Call `setDelayBetweenTextParts` on the effect object  
-- **هل أحتاج إلى ترخيص للإنتاج؟** A permanent license is required; a free trial works for development  
-- **ما أدوات البناء المدعومة؟** Maven, Gradle, or manual JAR download  
-- **هل يمكنني حفظ الملف كـ PPTX؟** Yes – call `presentation.save(..., SaveFormat.Pptx)`
+- **هل يمكن إضافة شكل بيضاوي في Java؟** نعم – استخدم طريقة `addAutoShape`  
+- **كيف أضبط تأخير الرسوم المتحركة؟** استدعِ `setDelayBetweenTextParts` على كائن التأثير  
+- **هل أحتاج إلى ترخيص للإنتاج؟** الترخيص الدائم مطلوب؛ النسخة التجريبية المجانية تعمل للتطوير  
+- **ما أدوات البناء المدعومة؟** Maven، Gradle، أو تحميل JAR يدويًا  
+- **هل يمكن حفظ الملف كـ PPTX؟** نعم – استدعِ `presentation.save(..., SaveFormat.Pptx)`
 
 ## ما ستتعلمه
-- **كيفية تحريك النص حرفًا بحرف في شريحة PowerPoint** – جوهر *how to animate text* في Java.  
-- **Add oval shape java** – إدراج شكل بيضاوي وإرفاق النص به.  
+- **كيفية تحريك النص بحرف في شريحة PowerPoint** – جوهر *كيفية تحريك النص* في Java.  
+- **إضافة شكل بيضاوي java** – إدراج إهليلج وإرفاق نص به.  
 - **إعداد Aspose.Slides for Java** باستخدام Maven أو Gradle أو تحميل مباشر.  
-- **Configure animation timing java** للتحكم في سرعة تأثير الحرف بحرف.  
-- **نصائح الأداء** لعروض تقديمية موفرة للذاكرة.
+- **تكوين توقيت الرسوم المتحركة java** للتحكم في سرعة تأثير الحرف‑بحرف.  
+- **نصائح الأداء** لعروض تقديمية فعّالة من حيث الذاكرة.
 
-## لماذا تحريك النص حرفًا بحرف؟
-تحريك كل حرف يجذب انتباه الجمهور، يعزز الرسائل الرئيسية، ويضيف عنصر سرد ديناميكي. يخلق كشفًا متدرجًا يحافظ على تفاعل المشاهدين، يبرز المصطلحات المهمة واحدة تلو الأخرى، ويمنح المتحدثين سيطرة على تدفق السرد، مما يجعل المعلومات المعقدة أسهل في الفهم.
+## لماذا نُحرك النص حرفًا بحرف؟
+تحريك كل حرف يجذب انتباه الجمهور، يعزز الرسائل الرئيسية، ويضيف عنصر سرد ديناميكي. يخلق كشفًا متدرجًا يحافظ على تفاعل المشاهدين، يبرز المصطلحات المهمة واحدةً تلو الأخرى، ويمنح المقدم تحكمًا دقيقًا في تدفق السرد، مما يجعل المعلومات المعقدة أسهل في الفهم.
 
 ## المتطلبات المسبقة
-قبل أن نبدأ، تأكد من أنك تمتلك:
+قبل أن نبدأ، تأكد من وجود ما يلي:
 
 ### المكتبات المطلوبة
-- **Aspose.Slides for Java** – واجهة برمجة التطبيقات الأساسية لإنشاء ومعالجة ملفات PowerPoint. تدعم **50+ تنسيق إدخال وإخراج** ويمكنها معالجة العروض التي تحتوي على **حتى 1,000 شريحة** دون تحميل الملف بالكامل في الذاكرة.  
-- **Java Development Kit (JDK)** – الإصدار 16 أو أحدث.
+- **Aspose.Slides for Java** – API الأساسي لإنشاء ومعالجة ملفات PowerPoint. يدعم **أكثر من 50 تنسيقًا للإدخال والإخراج** ويمكنه معالجة عروض تقديمية تصل إلى **1000 شريحة** دون تحميل الملف بالكامل في الذاكرة.  
 
 ### إعداد البيئة
-- **IDE** – IntelliJ IDEA أو Eclipse (كلاهما يعمل بشكل رائع).  
-- **Build tools** – يُنصح باستخدام Maven أو Gradle لإدارة التبعيات.
+- **IDE** – IntelliJ IDEA أو Eclipse (كلاهما يعملان بشكل ممتاز).  
+- **أدوات البناء** – يُنصح باستخدام Maven أو Gradle لإدارة الاعتمادات.
 
 ### المتطلبات المعرفية
-- مهارات برمجة Java الأساسية.  
-- الإلمام بإضافة التبعيات في Maven/Gradle (مفيد لكنه غير إلزامي).
+- مهارات برمجة Java أساسية.  
+- إلمام بإضافة الاعتمادات في Maven/Gradle (مفيد لكن ليس إلزاميًا).
 
 ## إعداد Aspose.Slides for Java
-يمكنك دمج Aspose.Slides في مشروعك بثلاث طرق. اختر الطريقة التي تتناسب مع سير عملك.
+يمكنك دمج Aspose.Slides في مشروعك بثلاث طرق. اختر ما يناسب سير عملك.
 
 ### Maven (اعتماد maven aspose slides)
 أضف الاعتماد التالي إلى ملف `pom.xml` الخاص بك:
@@ -109,7 +110,7 @@ weight: 1
 ```
 
 ### Gradle (اعتماد maven aspose slides)
-قم بإدراج هذا السطر في ملف `build.gradle` الخاص بك:
+أدرج هذا السطر في ملف `build.gradle` الخاص بك:
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
@@ -117,23 +118,23 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ### تحميل مباشر
 بدلاً من ذلك، يمكنك [تحميل أحدث نسخة](https://releases.aspose.com/slides/java/) مباشرةً من Aspose.
 
-**License acquisition** – لديك عدة خيارات:
-- **Free trial** – تجربة مجانية لمدة 30 يومًا مع مجموعة كاملة من الميزات. استخدم رابط **Start Free Trial**: [Start Free Trial](https://releases.aspose.com/slides/java/).  
-- **Temporary license** – طلب ترخيص تقييم طويل الأمد عبر رابط **Get Temporary License**: [Get Temporary License](https://purchase.aspose.com/).  
-- **Purchase** – الاشتراك يفتح جميع إمكانيات الإنتاج: [Buy Aspose.Slides](https://purchase.aspose.com/buy).
+**الحصول على الترخيص** – لديك عدة خيارات:
+- **تجربة مجانية** – تجربة لمدة 30 يومًا مع جميع الميزات. استخدم رابط **ابدأ التجربة المجانية**: [ابدأ التجربة المجانية](https://releases.aspose.com/slides/java/).  
+- **ترخيص مؤقت** – اطلب ترخيص تقييم طويل الأمد عبر رابط **احصل على ترخيص مؤقت**: [احصل على ترخيص مؤقت](https://purchase.aspose.com/).  
+- **شراء** – الاشتراك يفتح جميع إمكانيات الإنتاج: [شراء Aspose.Slides](https://purchase.aspose.com/buy).
 
 بعد إضافة المكتبة، استورد الحزم المطلوبة في فئة Java الخاصة بك.
 
 ## دليل التنفيذ
-فيما يلي نستعرض المهمتين الرئيسيتين: **animating text by letter** و **adding an oval shape in Java**. كل خطوة تتضمن شرحًا مختصرًا يليه الكود الدقيق الذي تحتاج إلى نسخه.
+فيما يلي نستعرض المهمتين الرئيسيتين: **تحريك النص حرفًا بحرف** و**إضافة شكل بيضاوي في Java**. كل خطوة تتضمن شرحًا مختصرًا يليه الكود الدقيق الذي يمكنك نسخه.
 
-**Definition:** `Presentation` هو الكائن الأعلى مستوى الذي يمثل ملف PowerPoint في الذاكرة.
+**التعريف:** `Presentation` هو الكائن الأعلى مستوى الذي يمثل ملف PowerPoint في الذاكرة.
 
-### كيفية تحريك النص حرفًا بحرف في Java؟
-حمّل `Presentation` جديدًا، أدرج شكلًا بيضاويًا، أرفق إطار نص، أنشئ تأثير “Appear”، اضبط `setDelayBetweenTextParts` على كائن التأثير، وأخيرًا احفظ الملف كـ PPTX. هذا التدفق المتكامل يتطلب عددًا قليلًا من استدعاءات API ويعمل في أقل من ثانية لأحجام الشرائح النموذجية.
+### كيف تحرك النص حرفًا بحرف في Java؟
+حمّل `Presentation` جديدًا، أدخل إهليلجًا، أرفق إطار نص، أنشئ تأثير “Appear”، اضبط `setDelayBetweenTextParts` على كائن التأثير، وأخيرًا احفظ الملف كـ PPTX. هذا التدفق الشامل يتطلب عددًا قليلًا من استدعاءات API ويعمل في أقل من ثانية لأحجام الشرائح النموذجية.
 
 #### مرساة التعريف
-`Presentation` هو كائن المستوى الأعلى في Aspose.Slides الذي يمثل ملف PowerPoint في الذاكرة.
+`Presentation` هو كائن Aspose.Slides الأعلى مستوى الذي يمثل ملف PowerPoint في الذاكرة.
 
 #### 1. إنشاء عرض تقديمي جديد
 أولاً، أنشئ كائن `Presentation` جديد.
@@ -142,48 +143,49 @@ Presentation presentation = new Presentation();
 ```
 
 #### 2. إضافة شكل بيضاوي مع نص (add oval shape java)
-`addAutoShape` يضيف شكلًا تلقائيًا جديدًا (مثل الشكل البيضاوي) إلى الشريحة. `ShapeType.Ellipse` يحدد شكلًا بيضاويًا. بعد ذلك، ضع بيضاويًا على الشريحة الأولى وأعطه النص الذي تريد تحريكه.
+`addAutoShape` يضيف شكلًا تلقائيًا جديدًا (مثل إهليلج) إلى الشريحة. `ShapeType.Ellipse` يحدد شكل إهليلج. بعد ذلك، ضع إهليلجًا على الشريحة الأولى وأعطه النص الذي تريد تحريكه.
 ```java
 IAutoShape oval = presentation.getSlides().get_Item(0).getShapes().addAutoShape(
     ShapeType.Ellipse, 100, 100, 300, 150);
 oval.getTextFrame().setText("The new animated text");
 ```
 
-#### 3. الوصول إلى جدول زمني للرسوم المتحركة
-استرجع الجدول الزمني للشريحة الأولى – هذا هو المكان الذي سترفق فيه تأثير الرسوم المتحركة.
+#### 3. الوصول إلى خط زمني للرسوم المتحركة
+استرجع الخط الزمني للشريحة الأولى – هنا ستُرفق تأثير الرسوم المتحركة.
 ```java
 IAnimationTimeLine timeline = presentation.getSlides().get_Item(0).getTimeline();
 ```
 
 #### 4. إضافة تأثير ظهور
-`IEffect` يمثل تأثيرًا متحركًا يُطبق على كائن شريحة. أنشئ تأثير “Appear” وأخبر Aspose.Slides بتحريك النص **by letter**.
+`IEffect` يمثل تأثيرًا متحركًا يُطبق على كائن شريحة. أنشئ تأثير “Appear” وأخبر Aspose.Slides بتحريك النص **بحرف**.
 ```java
 IEffect effect = timeline.getMainSequence().addEffect(oval, 
     EffectType.Appear, EffectSubtype.None, EffectTriggerType.OnClick);
 effect.setAnimateTextType(AnimateTextType.ByLetter);
 ```
 
-**Definition:** طريقة `setDelayBetweenTextParts` تحدد الوقفة بين الأحرف المتتالية في تحريك النص.
+**التعريف:** طريقة `setDelayBetweenTextParts` تحدد الفاصل الزمني بين الأحرف المتتالية في تحريك النص.
 
 #### 5. ضبط توقيت تحريك النص
-تحكم في سرعة ظهور كل حرف عن طريق ضبط التأخير بين أجزاء النص.  *(هنا ن **set animation delay**.)*
+تحكم في سرعة ظهور كل حرف عن طريق ضبط الفاصل بين أجزاء النص.  
+*(هنا نُحدد **تأخير الرسوم المتحركة**.)*
 ```java
 effect.setDelayBetweenTextParts(-1.5f); // Adjust as needed
 ```
 
-#### 6. حفظ العرض التقديمي (حفظ كـ pptx)
+#### 6. حفظ العرض التقديمي (save as pptx)
 `SaveFormat.Pptx` يشير إلى تنسيق ملف PPTX للحفظ. أخيرًا، اكتب الملف إلى القرص بتنسيق PPTX.
 ```java
 String outFilePath = "YOUR_DOCUMENT_DIRECTORY/AnimateTextEffect_out.pptx";
 presentation.save(outFilePath, SaveFormat.Pptx);
 ```
 
-> **Pro tip:** استخدم تأخيرًا سالبًا (كما هو موضح) لتسلسل فوري، أو قيمة موجبة لإبطاء الرسوم المتحركة.
+> **نصيحة احترافية:** استخدم تأخيرًا سالبًا (كما هو موضح) للحصول على تدفق فوري، أو قيمة موجبة لإبطاء الرسوم المتحركة.
 
-### إضافة أشكال مع نص – شرح تفصيلي (add oval shape java)
+### إضافة أشكال مع نص – شرح مفصل (add oval shape java)
 
 #### مرساة التعريف
-`IAutoShape` هو الواجهة التي تمثل أي شكل تلقائي، مثل الشكل البيضاوي، يمكنه احتواء إطار نص.
+`IAutoShape` هو الواجهة التي تمثل أي شكل تلقائي، مثل إهليلج، يمكنه احتواء إطار نص.
 
 #### 1. تهيئة عرض تقديمي جديد
 ```java
@@ -197,70 +199,79 @@ IAutoShape oval = presentation.getSlides().get_Item(0).getShapes().addAutoShape(
 oval.getTextFrame().setText("The new animated text");
 ```
 
-#### 3. حفظ الملف الناتج (حفظ كـ pptx)
+#### 3. حفظ الملف الناتج (save as pptx)
 ```java
 String outFilePath = "YOUR_DOCUMENT_DIRECTORY/ShapeWithText_out.pptx";
 presentation.save(outFilePath, SaveFormat.Pptx);
 ```
 
-## التطبيقات العملية
-تحريك النص وإضافة الأشكال يمكن أن يرفع من جودة العديد من أنواع العروض التقديمية:
+## كيف تحرك النص حرفًا بحرف في Java؟
+حمّل عرضًا تقديميًا، أضف شكلًا يحتوي على نص، أرفق تأثير “Appear”، اضبط خاصية `AnimateTextType` للتأثير إلى `ByLetter`، واختياريًا عدل التأخير. استدعاءات API هي `presentation.getSlides().get_Item(0).getShapes().addAutoShape(...)`، `slide.getTimeline().getMainSequence().addEffect(...)`، `effect.setAnimateTextType(AnimateTextType.ByLetter)`، و `effect.setDelayBetweenTextParts(value)`. ينتج عن هذه السلسلة كشفًا سلسًا حرفًا بحرف ببضع أسطر من الشيفرة.
+
+## كيف تضيف شكلًا بيضاويًا في Java؟
+استدعِ `slide.getShapes().addAutoShape(ShapeType.Ellipse, x, y, width, height)` لإنشاء إهليلج، ثم استخدم `shape.getTextFrame().setText("Your text")` لإدراج التسمية المطلوبة. يُعامل الإهليلج كأي شكل تلقائي آخر، لذا يمكنك تنسيقه بالتعبئات، الحدود، والدوران قبل إضافة الرسوم المتحركة. يتيح لك هذا النهج وضع رسومات معنونة في أي موضع على الشريحة دون الحاجة إلى ملفات صور خارجية.
+
+## كيف تضبط تأخير الرسوم المتحركة للنص؟
+استدعِ `effect.setDelayBetweenTextParts(delay)` حيث `delay` هو قيمة عائمة تمثل الثواني بين كل حرف. القيم الموجبة تبطئ التدفق، بينما القيم السالبة تجعل الأحرف تظهر فورًا في دفعة واحدة. تعديل هذه الخاصية يتيح لك ضبط الإيقاع ليتناسب مع إيقاع العرض أو لمزامنته مع إشارات صوتية.
+
+## تطبيقات عملية
+تحريك النص وإضافة الأشكال يمكن أن يرفع من جودة العديد من العروض:
 
 | السيناريو | كيف يساعد |
 |----------|-----------|
-| **شرائح تعليمية** | يسلط الضوء على المصطلحات الرئيسية واحدة تلو الأخرى، مع الحفاظ على تركيز الطلاب. |
-| **عروض أعمال** | يجذب الانتباه إلى الأرقام أو المعالم الحرجة. |
-| **عروض تسويقية** | يخلق عروض منتجات ديناميكية تُعجب العملاء. |
+| **شرائح تعليمية** | يبرز المصطلحات الرئيسية واحدةً تلو الأخرى، مما يحافظ على تركيز الطلاب. |
+| **عروض مقترحات الأعمال** | يجذب الانتباه إلى الأرقام أو المعالم الحرجة. |
+| **عروض التسويق** | يخلق عروض منتجات ديناميكية تُبهِر العملاء. |
 
-يمكنك أيضًا دمج هذه التقنيات مع إنشاء شرائح مدفوعة بالبيانات، حيث يتم إمداد المحتوى من قواعد البيانات أو ملفات CSV.
+يمكنك أيضًا دمج هذه التقنيات مع توليد شرائح مدفوع بالبيانات، من خلال إمداد المحتوى من قواعد البيانات أو ملفات CSV.
 
 ## اعتبارات الأداء
-- **Keep shapes lightweight** – تجنب الهندسة المعقدة للغاية.  
-- **Dispose of presentations** عند الانتهاء (مثال: `presentation.dispose();`) لتحرير الذاكرة.  
-- **Use built‑in optimization** – Aspose.Slides يقدم `presentation.getSlides().optimizeResources();` لتقليل استهلاك الذاكرة.
+- **اجعل الأشكال خفيفة** – تجنّب الهندسة المعقدة الزائدة.  
+- **حرّر العروض** عند الانتهاء (مثلًا `presentation.dispose();`) لتحرير الذاكرة.  
+- **استخدم التحسين المدمج** – Aspose.Slides يوفر `presentation.getSlides().optimizeResources();` لتقليل البصمة الذاكرية.
 
 ## المشكلات الشائعة والحلول
-- **File path errors** – تحقق من أن `YOUR_DOCUMENT_DIRECTORY` موجود وقابل للكتابة.  
-- **Missing dependencies** – تأكد من أن إحداثيات Maven/Gradle تتطابق مع إصدار JDK الخاص بك.  
-- **Animation not visible** – تأكد من أن نوع مشغل التأثير يتطابق مع إعدادات انتقال الشريحة.
+- **أخطاء مسار الملف** – تأكد من وجود `YOUR_DOCUMENT_DIRECTORY` وأنه قابل للكتابة.  
+- **اعتمادات مفقودة** – تأكد من أن إحداثيات Maven/Gradle تتطابق مع إصدار JDK الخاص بك.  
+- **الرسوم المتحركة غير مرئية** – تحقق من أن نوع مشغل التأثير يتطابق مع إعدادات انتقال الشريحة.
 
 ## الأسئلة المتكررة
 
-**Q: ما هو Aspose.Slides for Java؟**  
-A: إنه API قوي يتيح للمطورين إنشاء وتحرير وعرض ملفات PowerPoint دون الحاجة إلى Microsoft Office.
+**س: ما هو Aspose.Slides for Java؟**  
+ج: هو API قوي يتيح للمطورين إنشاء وتحرير وعرض ملفات PowerPoint دون الحاجة إلى Microsoft Office.
 
-**Q: كيف أقوم بتحريك النص حرفًا بحرف باستخدام Aspose.Slides؟**  
-A: استدعِ `setAnimateTextType(AnimateTextType.ByLetter)` على `IEffect` المرفق بشكل يحتوي على نص، ثم اضبط التأخير باستخدام `setDelayBetweenTextParts`.
+**س: كيف أحرك النص حرفًا بحرف باستخدام Aspose.Slides؟**  
+ج: استدعِ `setAnimateTextType(AnimateTextType.ByLetter)` على `IEffect` مرفقًا بشكل يحتوي على نص، ثم اضبط التأخير باستخدام `setDelayBetweenTextParts`.
 
-**Q: هل يمكنني تخصيص توقيت الرسوم المتحركة في Aspose.Slides؟**  
-A: نعم، استخدم `setDelayBetweenTextParts(float)` لتحديد الوقفة بين كل حرف؛ يمكن أن تكون القيم سلبية لتسلسل فوري أو موجبة لتأثيرات أبطأ.
+**س: هل يمكنني تخصيص توقيت الرسوم المتحركة في Aspose.Slides؟**  
+ج: نعم، استخدم `setDelayBetweenTextParts(float)` لتحديد الفاصل بين كل حرف؛ القيم السالبة لتدفق فوري والقيم الموجبة لتأثير أبطأ.
 
-**Q: كيف أضيف شكلًا بيضاويًا في Java؟**  
-A: استخدم `addAutoShape(ShapeType.Ellipse, x, y, width, height)` على مجموعة الأشكال في الشريحة، ثم عيّن إطار النص الخاص به.
+**س: كيف أضيف شكلًا بيضاويًا في Java؟**  
+ج: استخدم `addAutoShape(ShapeType.Ellipse, x, y, width, height)` على مجموعة الأشكال في الشريحة، ثم عيّن إطار النص الخاص به.
 
-**Q: هل أحتاج إلى ترخيص للاستخدام الإنتاجي؟**  
-A: يتطلب الترخيص الصالح للنشر التجاري؛ تجربة مجانية تكفي للتطوير والاختبار.
+**س: هل أحتاج إلى ترخيص للاستخدام الإنتاجي؟**  
+ج: الترخيص الصالح مطلوب للنشر التجاري؛ التجربة المجانية تكفي للتطوير والاختبار.
 
-**Q: كيف يمكنني حفظ الملف كـ PPTX؟**  
-A: استدعِ `presentation.save("output.pptx", SaveFormat.Pptx);` كما هو موضح في أمثلة الكود.
+**س: كيف أحفظ الملف كـ PPTX؟**  
+ج: استدعِ `presentation.save("output.pptx", SaveFormat.Pptx);` كما هو موضح في أمثلة الشيفرة.
 
 ## موارد إضافية
-- [مرجع Aspose.Slides Java](https://reference.aspose.com/slides/java/)  
-- [إصدارات Aspose.Slides](https://releases.aspose.com/slides/java/)  
-- [شراء Aspose.Slides](https://purchase.aspose.com/buy)  
-- [ابدأ التجربة المجانية](https://releases.aspose.com/slides/java/)  
+- [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)  
+- [Aspose.Slides Releases](https://releases.aspose.com/slides/java/)  
+- [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
+- [Start Free Trial](https://releases.aspose.com/slides/java/)  
 
 ---
 
-**آخر تحديث:** 2026-10-18  
-**تم الاختبار مع:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**المؤلف:** Aspose
+**آخر تحديث:** 2026-12-18  
+**تم الاختبار مع:** Aspose.Slides 25.4 (مصنف JDK 16)  
+**المؤلف:** Aspose  
 
-## الدروس ذات الصلة
+## دروس ذات صلة
 
-- [اعتماد Maven لـ Aspose Slides – تحريك PowerPoint باستخدام Java](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-- [حفظ PowerPoint مع الرسوم المتحركة باستخدام Aspose.Slides for Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
-- [aspose slides maven - إتقان الرسوم المتحركة المتقدمة للشرائح في Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
+- [Aspose Slides Maven Dependency – Animate PowerPoint with Java](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
+- [Save PowerPoint with Animation Using Aspose.Slides for Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
+- [aspose slides maven - Master Advanced Slide Animations in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

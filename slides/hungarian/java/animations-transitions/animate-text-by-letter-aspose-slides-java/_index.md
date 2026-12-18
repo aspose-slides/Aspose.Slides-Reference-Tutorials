@@ -1,24 +1,25 @@
 ---
-date: '2026-10-18'
+date: '2026-12-18'
 description: Tanulja meg, hogyan animáljon betűnként szöveget Java-ban az Aspose.Slides
-  segítségével. Ez az útmutató lefedi a beállítást, az oval shape java hozzáadását,
-  az animáció késleltetésének beállítását, és a prezentáció pptx formátumban történő
-  mentését.
+  segítségével. Ez az útmutató megmutatja, hogyan adjon hozzá oval shape Java-ban,
+  állítson be animation delay, és mentse a prezentációt pptx formátumban.
+images:
+- /java/animations-transitions/animate-text-by-letter-aspose-slides-java/og-image.png
 keywords:
 - how to animate text
 - animate text by letter
 - add oval shape java
-- maven aspose slides dependency
+- aspose slides maven dependency
 - set animation delay
-lastmod: '2026-10-18'
+lastmod: '2026-12-18'
 og_description: Tanulja meg, hogyan animáljon betűnként szöveget Java-ban az Aspose.Slides
-  segítségével. Ez az útmutató megmutatja, hogyan adjon hozzá oval shape java elemet,
-  állítsa be az animáció késleltetését, és mentse a prezentációt pptx formátumban.
+  segítségével. Ez az útmutató megmutatja, hogyan adjon hozzá oval shape Java-ban,
+  állítson be animation delay, és mentse a prezentációt pptx formátumban.
 og_image_alt: 'Developer guide: animate text by letter in Java with Aspose.Slides'
-og_title: Hogyan animáljunk betűnként szöveget Java-ban az Aspose.Slides segítségével
+og_title: Hogyan animáljunk betűnként szöveget Java-ban az Aspose.Slides használatával
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to animate text by letter in Java using Aspose.Slides. This
     guide covers setup, add oval shape java, set animation delay, and save presentation
     as pptx.
@@ -49,7 +50,7 @@ tags:
 - Java presentation automation
 - PPTX animation
 - Java tutorial
-title: Hogyan animáljunk betűnként szöveget Java-ban az Aspose.Slides segítségével
+title: Hogyan animáljunk betűnként szöveget Java-ban az Aspose.Slides használatával
   – Teljes útmutató
 url: /hu/java/animations-transitions/animate-text-by-letter-aspose-slides-java/
 weight: 1
@@ -59,45 +60,44 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Szöveg betűnkénti animálása Java-ban az Aspose.Slides használatával
+# Szöveg betűnkénti animálása Java-ban az Aspose.Slides segítségével
 
-Látványos prezentációk készítése elengedhetetlen a mai gyorsan változó üzleti környezetben, és a **szöveg animálása** hatékony módon kiemelheti a diáidat. Ebben az útmutatóban megtudod, hogyan animálj szöveget betűnként, hogy minden karakter egymás után jelenjen meg, így a prezentációid kifinomult, professzionális hatást keltenek.
+Figyelemfelkeltő prezentációk készítése elengedhetetlen a mai gyorsan változó üzleti környezetben, és a **szöveg animálása** hatékony módon kiemelheti a diáidat. Ebben az útmutatóban megtanulod, hogyan animálj szöveget betűnként, hogy minden karakter egymás után jelenjen meg, így prezentációid kifinomult, professzionális hatást keltenek.
 
 ## Gyors válaszok
 - **Milyen könyvtár szükséges?** Aspose.Slides for Java  
 - **Hozzáadhatok ovális alakzatot Java-ban?** Igen – használd az `addAutoShape` metódust  
 - **Hogyan állítható be az animáció késleltetése?** Hívd meg a `setDelayBetweenTextParts` metódust az effektus objektumon  
-- **Szükség van licencre a termeléshez?** Állandó licenc szükséges; a ingyenes próba verzió fejlesztéshez elegendő  
-- **Mely építőeszközök támogatottak?** Maven, Gradle vagy kézi JAR letöltés  
-- **Menthető a fájl PPTX formátumban?** Igen – hívd meg a `presentation.save(..., SaveFormat.Pptx)` metódust
+- **Szükség van licencre a termeléshez?** Egy állandó licenc szükséges; a ingyenes próba verzió fejlesztéshez használható  
+- **Mely építőeszközök támogatottak?** Maven, Gradle, vagy manuális JAR letöltés  
+- **Menthető a fájl PPTX formátumban?** Igen – hívd a `presentation.save(..., SaveFormat.Pptx)` metódust
 
-## Mit tanulhatsz meg
+## Mit fogsz megtanulni
 - **Hogyan animálj szöveget betűnként egy PowerPoint dián** – a *szöveg animálása* Java-ban alapja.  
 - **Ovális alakzat hozzáadása Java-ban** – illessz be egy ellipszist és csatolj hozzá szöveget.  
-- **Aspose.Slides for Java beállítása** Maven, Gradle vagy közvetlen letöltés használatával.  
-- **Animáció időzítésének beállítása Java-ban** a betűnkénti hatás sebességének szabályozásához.  
+- **Aspose.Slides for Java beállítása** Maven, Gradle vagy közvetlen letöltés segítségével.  
+- **Animáció időzítésének konfigurálása Java-ban** a betű‑ről‑betű hatás sebességének szabályozásához.  
 - **Teljesítmény tippek** memóriahatékony prezentációkhoz.
 
-## Miért animáljuk a szöveget betűnként?
-Az egyes karakterek animálása felkelti a közönség figyelmét, megerősíti a kulcsüzeneteket, és dinamikus történetmesélő elemet ad hozzá. Lépésről‑lépésre történő megjelenést hoz létre, amely leköti a nézőket, egyesével kiemeli a fontos kifejezéseket, és a prezentáló számára irányítást biztosít a narratív áramlás felett, így a komplex információk könnyebben emészthetőek.
+## Miért animáljuk a szöveget betűről betűre?
+Az egyes karakterek animálása a közönség figyelmét vonja, megerősíti a kulcsüzeneteket, és dinamikus történetmesélési elemet ad hozzá. Létrehoz egy ütemezett megjelenítést, amely leköti a nézőket, egyesével kiemeli a fontos kifejezéseket, és a prezentálónak finomhangolt irányítást biztosít a narratív áramlás felett, így a komplex információk könnyebben emészthetőek.
 
-## Előkövetelmények
+## Előfeltételek
 Mielőtt belemerülnénk, győződj meg róla, hogy rendelkezel a következőkkel:
 
 ### Szükséges könyvtárak
-- **Aspose.Slides for Java** – a fő API PowerPoint fájlok létrehozásához és manipulálásához. Támogat **50+ bemeneti és kimeneti formátumot**, és akár **1000 diát** is képes feldolgozni a teljes fájl memóriába töltése nélkül.  
-- **Java Development Kit (JDK)** – 16-os vagy újabb verzió.
+- **Aspose.Slides for Java** – a fő API a PowerPoint fájlok létrehozásához és manipulálásához. **50+ bemeneti és kimeneti formátumot** támogat, és akár **1 000 diát** képes feldolgozni anélkül, hogy a teljes fájlt a memóriába töltené.
 
 ### Környezet beállítása
-- **IDE** – IntelliJ IDEA vagy Eclipse (mindkettő nagyszerű).  
-- **Build tools** – Maven vagy Gradle ajánlott a függőségkezeléshez.
+- **IDE** – IntelliJ IDEA vagy Eclipse (mindkettő remek).  
+- **Build tools** – Maven vagy Gradle ajánlott a függőségek kezeléséhez.
 
 ### Tudás előfeltételek
 - Alapvető Java programozási ismeretek.  
-- Ismeret a függőségek hozzáadásáról Maven/Gradle-ban (hasznos, de nem kötelező).
+- Maven/Gradle függőségek hozzáadásának ismerete (hasznos, de nem kötelező).
 
 ## Aspose.Slides for Java beállítása
-Az Aspose.Slides három módon integrálható a projektedbe. Válaszd azt, amelyik a munkafolyamatodhoz illik.
+Az Aspose.Slides három módon integrálható a projektedbe. Válaszd ki azt, amelyik a munkafolyamatodhoz leginkább illik.
 
 ### Maven (maven aspose slides függőség)
 Add the following dependency to your `pom.xml` file:
@@ -116,156 +116,160 @@ Include this line in your `build.gradle` file:
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
-### Direct download
-Alternatively, you can [download the latest version](https://releases.aspose.com/slides/java/) directly from Aspose.
+### Közvetlen letöltés
+Alternatívaként letöltheted a legújabb verziót közvetlenül az Aspose-tól: [letöltheted a legújabb verziót](https://releases.aspose.com/slides/java/).
 
-**License acquisition** – You have several options:
-- **Free trial** – 30‑day trial with full feature set. Use the **Start Free Trial** link: [Start Free Trial](https://releases.aspose.com/slides/java/).  
-- **Temporary license** – Request a longer‑term evaluation license via the **Get Temporary License** link: [Get Temporary License](https://purchase.aspose.com/).  
-- **Purchase** – A subscription unlocks all production capabilities: [Buy Aspose.Slides](https://purchase.aspose.com/buy).
+**Licenc beszerzése** – több lehetőséged van:
+- **Ingyenes próba** – 30 napos próba a teljes funkciókészlettel. Használd a **Ingyenes próba indítása** linket: [Ingyenes próba indítása](https://releases.aspose.com/slides/java/).  
+- **Ideiglenes licenc** – Kérj hosszabb távú értékelési licencet a **Get Temporary License** linken: [Get Temporary License](https://purchase.aspose.com/).  
+- **Vásárlás** – Egy előfizetés minden termelési funkciót felold: [Buy Aspose.Slides](https://purchase.aspose.com/buy).
 
-Once the library is added, import the required packages in your Java class.
+Miután a könyvtár hozzá lett adva, importáld a szükséges csomagokat a Java osztályodban.
 
-## Implementation guide
-Below we walk through the two main tasks: **animating text by letter** and **adding an oval shape in Java**. Each step includes a short explanation followed by the exact code you need to copy.
+## Implementációs útmutató
+Az alábbiakban végigvezetünk a két fő feladaton: **szöveg betűnkénti animálása** és **ovális alakzat hozzáadása Java-ban**. Minden lépés rövid magyarázatot tartalmaz, majd a pontos kódot, amelyet másolnod kell.
 
-**Definition:** `Presentation` is the top‑level object that represents a PowerPoint file in memory.
+**Definíció:** `Presentation` a legfelső szintű objektum, amely egy PowerPoint fájlt reprezentál a memóriában.
 
-### How to animate text by letter in Java?
-Load a new `Presentation`, insert an ellipse, attach a text frame, create an “Appear” effect, set `setDelayBetweenTextParts` on the effect object, and finally save the file as PPTX. This end‑to‑end flow requires only a handful of API calls and runs in under a second for typical slide sizes.
+### Hogyan animálj szöveget betűnként Java-ban?
+Tölts be egy új `Presentation` objektumot, illessz be egy ellipszist, csatolj egy szövegkeretet, hozz létre egy „Appear” (Megjelenés) effektust, állítsd be a `setDelayBetweenTextParts` metódust az effektus objektumon, majd végül mentsd a fájlt PPTX formátumban. Ez az vég‑től‑végig folyamat csak néhány API hívást igényel, és a tipikus diaméretek esetén kevesebb mint egy másodperc alatt lefut.
 
-#### Definition anchor
-`Presentation` is Aspose.Slides' top‑level object that represents a PowerPoint file in memory.
+#### Definíció horgony
+`Presentation` az Aspose.Slides legfelső szintű objektuma, amely egy PowerPoint fájlt reprezentál a memóriában.
 
-#### 1. Create a new presentation
-First, instantiate a fresh `Presentation` object.
+#### 1. Új prezentáció létrehozása
+Először hozd létre egy új `Presentation` objektum példányát.
 ```java
 Presentation presentation = new Presentation();
 ```
 
-#### 2. Add an oval shape with text (add oval shape java)
-`addAutoShape` adds a new auto shape (such as an ellipse) to the slide. `ShapeType.Ellipse` specifies an ellipse shape. Next, place an ellipse on the first slide and give it the text you want to animate.
+#### 2. Ovális alakzat hozzáadása szöveggel (add oval shape java)
+`addAutoShape` új automatikus alakzatot (például egy ellipszist) ad a diára. A `ShapeType.Ellipse` egy ellipszis alakzatot határoz meg. Ezután helyezz el egy ellipszist az első dián, és add meg a szöveget, amelyet animálni szeretnél.
 ```java
 IAutoShape oval = presentation.getSlides().get_Item(0).getShapes().addAutoShape(
     ShapeType.Ellipse, 100, 100, 300, 150);
 oval.getTextFrame().setText("The new animated text");
 ```
 
-#### 3. Access the animation timeline
-Retrieve the timeline for the first slide – this is where you’ll attach the animation effect.
+#### 3. Az animáció idővonalának elérése
+Szerezd meg az első dia idővonalát – itt fogod csatolni az animációs effektust.
 ```java
 IAnimationTimeLine timeline = presentation.getSlides().get_Item(0).getTimeline();
 ```
 
-#### 4. Add an appearance effect
-`IEffect` represents an animation effect applied to a slide object. Create an “Appear” effect and tell Aspose.Slides to animate the text **by letter**.
+#### 4. Megjelenési effektus hozzáadása
+`IEffect` egy animációs effektust reprezentál, amely egy diaobjektumra van alkalmazva. Hozz létre egy „Appear” (Megjelenés) effektust, és mondd meg az Aspose.Slides-nek, hogy a szöveget **betűnként** animálja.
 ```java
 IEffect effect = timeline.getMainSequence().addEffect(oval, 
     EffectType.Appear, EffectSubtype.None, EffectTriggerType.OnClick);
 effect.setAnimateTextType(AnimateTextType.ByLetter);
 ```
 
-**Definition:** The `setDelayBetweenTextParts` method sets the pause between successive characters in a text animation.
+**Definíció:** A `setDelayBetweenTextParts` metódus beállítja a szünetet a szöveganimáció egymást követő karakterei között.
 
-#### 5. Configure text animation timing
-Control how fast each character shows up by setting the delay between text parts.  
-*(This is where we **set animation delay**.)*
+#### 5. Szöveganimáció időzítésének beállítása
+Állítsd be, milyen gyorsan jelenjen meg minden karakter a szövegrészek közötti késleltetés beállításával.  
+*(Itt **állítjuk be az animáció késleltetését**.)*
 ```java
 effect.setDelayBetweenTextParts(-1.5f); // Adjust as needed
 ```
 
-#### 6. Save the presentation (save as pptx)
-`SaveFormat.Pptx` indicates the PPTX file format for saving. Finally, write the file to disk in PPTX format.
+#### 6. Prezentáció mentése (mentés pptx-ként)
+`SaveFormat.Pptx` jelzi a PPTX fájlformátumot a mentéshez. Végül írd a fájlt lemezre PPTX formátumban.
 ```java
 String outFilePath = "YOUR_DOCUMENT_DIRECTORY/AnimateTextEffect_out.pptx";
 presentation.save(outFilePath, SaveFormat.Pptx);
 ```
 
-> **Pro tip:** Use a negative delay (as shown) for an instant cascade, or a positive value to slow the animation down.
+> **Pro tipp:** Használj negatív késleltetést (ahogy látható) az azonnali kaszkádhoz, vagy pozitív értéket a animáció lassításához.
 
-### Adding shapes with text – detailed walkthrough (add oval shape java)
+### Alakzatok szöveggel való hozzáadása – részletes útmutató (add oval shape java)
+#### Definíció horgony
+`IAutoShape` egy interfész, amely bármely automatikus alakzatot (például egy ellipszist) reprezentál, amely szövegkeretet tartalmazhat.
 
-#### Definition anchor
-`IAutoShape` is the interface representing any auto‑shape, such as an ellipse, that can contain a text frame.
-
-#### 1. Initialize a new presentation
+#### 1. Új prezentáció inicializálása
 ```java
 Presentation presentation = new Presentation();
 ```
 
-#### 2. Insert an oval shape and set its text
+#### 2. Ovális alakzat beszúrása és szöveg beállítása
 ```java
 IAutoShape oval = presentation.getSlides().get_Item(0).getShapes().addAutoShape(
     ShapeType.Ellipse, 100, 100, 300, 150);
 oval.getTextFrame().setText("The new animated text");
 ```
 
-#### 3. Save the resulting file (save as pptx)
+#### 3. Az eredményfájl mentése (mentés pptx-ként)
 ```java
 String outFilePath = "YOUR_DOCUMENT_DIRECTORY/ShapeWithText_out.pptx";
 presentation.save(outFilePath, SaveFormat.Pptx);
 ```
 
-## Practical applications
-Animating text and adding shapes can elevate many types of presentations:
+## Hogyan animálj szöveget betűnként Java-ban?
+Tölts be egy prezentációt, adj hozzá egy szöveget tartalmazó alakzatot, csatolj egy „Appear” effektust, állítsd be az effektus `AnimateTextType` értékét `ByLetter`‑re, és opcionálisan módosítsd a késleltetést. Az API hívások: `presentation.getSlides().get_Item(0).getShapes().addAutoShape(...)`, `slide.getTimeline().getMainSequence().addEffect(...)`, `effect.setAnimateTextType(AnimateTextType.ByLetter)`, és `effect.setDelayBetweenTextParts(value)`. Ez a sorozat sima, karakter‑ről‑karakter megjelenést eredményez néhány kódsorral.
 
-| Scenario | How it helps |
-|----------|--------------|
-| **Educational slides** | Highlights key terms one‑by‑one, keeping students focused. |
-| **Business proposals** | Draws attention to critical numbers or milestones. |
-| **Marketing decks** | Creates dynamic product showcases that impress clients. |
+## Hogyan adjunk hozzá ovális alakzatot Java-ban?
+Hívd meg a `slide.getShapes().addAutoShape(ShapeType.Ellipse, x, y, width, height)` metódust egy ellipszis létrehozásához, majd használd a `shape.getTextFrame().setText("Your text")` metódust a kívánt felirat beágyazásához. Az ellipszist minden más automatikus alakzathoz hasonlóan kezelik, így kitöltheted, körvonalazhatod és elforgathatod, mielőtt animációkat adnál hozzá. Ez a megközelítés lehetővé teszi feliratos grafikák elhelyezését a dián bárhol külső képfájlok nélkül.
 
-You can also combine these techniques with data‑driven slide generation, feeding content from databases or CSV files.
+## Hogyan állítsuk be az animáció késleltetését a szöveganimációhoz?
+Hívd meg az `effect.setDelayBetweenTextParts(delay)` metódust, ahol a `delay` egy lebegőpontos érték, amely a karakterek közötti másodperceket jelöli. A pozitív értékek lassítják a kaszkádot, míg a negatív értékek azonnali, egyetlen löketben jelenítik meg a karaktereket. Ennek a tulajdonságnak a módosítása lehetővé teszi a tempó finomhangolását a prezentáció ritmusához vagy hangjelzésekkel való szinkronizáláshoz.
 
-## Performance considerations
-- **Keep shapes lightweight** – avoid overly complex geometry.  
-- **Dispose of presentations** when done (e.g., `presentation.dispose();`) to free memory.  
-- **Use built‑in optimization** – Aspose.Slides offers `presentation.getSlides().optimizeResources();` to reduce memory footprint.
+## Gyakorlati alkalmazások
+A szöveg animálása és az alakzatok hozzáadása sokféle prezentációt fel tud emelni:
 
-## Common issues & solutions
-- **File path errors** – Verify that `YOUR_DOCUMENT_DIRECTORY` exists and is writable.  
-- **Missing dependencies** – Ensure the Maven/Gradle coordinates match your JDK version.  
-- **Animation not visible** – Confirm that the effect’s trigger type matches your slide transition settings.
+| Forgatókönyv | Hogyan segít |
+|--------------|--------------|
+| **Oktatási diák** | Kiemeli a kulcsszavakat egyesével, a diák figyelmét fenntartva. |
+| **Üzleti ajánlatok** | Felhívja a figyelmet a kritikus számokra vagy mérföldkövekre. |
+| **Marketing anyagok** | Dinamikus termékbemutatókat hoz létre, amelyek lenyűgözik az ügyfeleket. |
 
-## Frequently asked questions
+## Teljesítmény szempontok
+- **Tartsd az alakzatokat könnyűnek** – kerüld a túl komplex geometriát.  
+- **Szabadítsd fel a prezentációkat** a használat után (pl. `presentation.dispose();`) a memória felszabadításához.  
+- **Használd a beépített optimalizálást** – az Aspose.Slides biztosítja a `presentation.getSlides().optimizeResources();` metódust a memóriahasználat csökkentésére.
 
-**Q: What is Aspose.Slides for Java?**  
-A: It’s a powerful API that lets developers create, edit, and render PowerPoint files without Microsoft Office.
+## Gyakori problémák és megoldások
+- **Fájlútvonal hibák** – Ellenőrizd, hogy a `YOUR_DOCUMENT_DIRECTORY` létezik és írható.  
+- **Hiányzó függőségek** – Győződj meg róla, hogy a Maven/Gradle koordináták megfelelnek a JDK verziódnak.  
+- **Az animáció nem látható** – Ellenőrizd, hogy az effektus trigger típusa megegyezik a diaátmenet beállításaival.
 
-**Q: How do I animate text by letter using Aspose.Slides?**  
-A: Call `setAnimateTextType(AnimateTextType.ByLetter)` on an `IEffect` attached to a shape containing text, then adjust the delay with `setDelayBetweenTextParts`.
+## Gyakran feltett kérdések
 
-**Q: Can I customize animation timing in Aspose.Slides?**  
-A: Yes, use `setDelayBetweenTextParts(float)` to define the pause between each character; values can be negative for instant cascade or positive for slower effects.
+**Q: Mi az Aspose.Slides for Java?**  
+A: Egy erőteljes API, amely lehetővé teszi a fejlesztők számára PowerPoint fájlok létrehozását, szerkesztését és renderelését a Microsoft Office nélkül.
 
-**Q: How do I add an oval shape in Java?**  
-A: Use `addAutoShape(ShapeType.Ellipse, x, y, width, height)` on the slide’s shape collection, then set its text frame.
+**Q: Hogyan animáljak szöveget betűnként az Aspose.Slides használatával?**  
+A: Hívd meg a `setAnimateTextType(AnimateTextType.ByLetter)` metódust egy `IEffect`-en, amely egy szöveget tartalmazó alakzathoz van csatolva, majd állítsd be a késleltetést a `setDelayBetweenTextParts` segítségével.
 
-**Q: Do I need a license for production use?**  
-A: A valid license is required for commercial deployments; a free trial suffices for development and testing.
+**Q: Testreszabhatom az animáció időzítését az Aspose.Slides-ben?**  
+A: Igen, használd a `setDelayBetweenTextParts(float)` metódust a karakterek közötti szünet meghatározásához; az értékek lehetnek negatívak az azonnali kaszkádhoz vagy pozitívak a lassabb hatásokhoz.
 
-**Q: How can I save the file as PPTX?**  
-A: Call `presentation.save("output.pptx", SaveFormat.Pptx);` as shown in the code examples.
+**Q: Hogyan adok hozzá ovális alakzatot Java-ban?**  
+A: Használd a `addAutoShape(ShapeType.Ellipse, x, y, width, height)` metódust a dia alakzatgyűjteményén, majd állítsd be a szövegkeretét.
 
-## Additional resources
-- [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)  
-- [Aspose.Slides Releases](https://releases.aspose.com/slides/java/)  
-- [Buy Aspose.Slides](https://purchase.aspose.com/buy)  
-- [Start Free Trial](https://releases.aspose.com/slides/java/)  
+**Q: Szükség van licencre a termeléshez?**  
+A: Egy érvényes licenc szükséges a kereskedelmi bevetésekhez; egy ingyenes próba elegendő a fejlesztéshez és teszteléshez.
+
+**Q: Hogyan menthetem a fájlt PPTX formátumban?**  
+A: Hívd meg a `presentation.save("output.pptx", SaveFormat.Pptx);` metódust, ahogy a kódpéldákban látható.
+
+## További források
+- [Aspose.Slides Java Referencia](https://reference.aspose.com/slides/java/)  
+- [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/)  
+- [Vásárolj Aspose.Slides](https://purchase.aspose.com/buy)  
+- [Ingyenes próba indítása](https://releases.aspose.com/slides/java/)  
 
 ---
 
-**Last updated:** 2026-10-18  
-**Tested with:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-12-18  
+**Tesztelve ezzel:** Aspose.Slides 25.4 (JDK 16 classifier)  
+**Szerző:** Aspose  
 
+## Kapcsolódó útmutatók
 
-
-## Related tutorials
-
-- [Aspose Slides Maven Dependency – Animate PowerPoint with Java](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-- [Save PowerPoint with Animation Using Aspose.Slides for Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
-- [aspose slides maven - Master Advanced Slide Animations in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
+- [Aspose Slides Maven függőség – PowerPoint animálása Java-val](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
+- [PowerPoint mentése animációval az Aspose.Slides for Java használatával](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
+- [aspose slides maven – Haladó diaanimációk Java-ban](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,7 +1,7 @@
 ---
-date: '2026-10-18'
+date: '2026-12-18'
 description: Learn how to animate text by letter in Java using Aspose.Slides. This
-  guide covers setup, add oval shape java, set animation delay, and save presentation
+  guide shows you how to add oval shape java, set animation delay, and save presentation
   as pptx.
 images:
 - /java/animations-transitions/animate-text-by-letter-aspose-slides-java/og-image.png
@@ -9,17 +9,17 @@ keywords:
 - how to animate text
 - animate text by letter
 - add oval shape java
-- maven aspose slides dependency
+- aspose slides maven dependency
 - set animation delay
-lastmod: '2026-10-18'
+lastmod: '2026-12-18'
 og_description: Learn how to animate text by letter in Java using Aspose.Slides. This
   guide shows you how to add oval shape java, set animation delay, and save presentation
   as pptx.
 og_image_alt: 'Developer guide: animate text by letter in Java with Aspose.Slides'
-og_title: How to animate text by letter in Java using Aspose.Slides
+og_title: How to animate text by letter in Java with Aspose.Slides
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
+  dateModified: '2026-12-18'
   description: Learn how to animate text by letter in Java using Aspose.Slides. This
     guide covers setup, add oval shape java, set animation delay, and save presentation
     as pptx.
@@ -79,14 +79,13 @@ Creating eye‑catching presentations is essential in today’s fast‑moving bu
 - **Performance tips** for memory‑efficient presentations.
 
 ## Why animate text letter‑by‑letter?
-Animating each character draws the audience’s focus, reinforces key messages, and adds a dynamic storytelling element. It creates a paced reveal that keeps viewers engaged, highlights important terms one at a time, and gives presenters control over the narrative flow, making complex information easier to digest.
+Animating each character draws the audience’s focus, reinforces key messages, and adds a dynamic storytelling element. It creates a paced reveal that keeps viewers engaged, highlights important terms one at a time, and gives presenters fine‑grained control over narrative flow, making complex information easier to digest.
 
 ## Prerequisites
 Before we dive in, make sure you have:
 
 ### Required libraries
 - **Aspose.Slides for Java** – the core API for creating and manipulating PowerPoint files. It supports **50+ input and output formats** and can process presentations with **up to 1,000 slides** without loading the entire file into memory.  
-- **Java Development Kit (JDK)** – version 16 or later.
 
 ### Environment setup
 - **IDE** – IntelliJ IDEA or Eclipse (both work great).  
@@ -206,6 +205,15 @@ String outFilePath = "YOUR_DOCUMENT_DIRECTORY/ShapeWithText_out.pptx";
 presentation.save(outFilePath, SaveFormat.Pptx);
 ```
 
+## How to animate text by letter in Java?
+Load a presentation, add a text‑containing shape, attach an “Appear” effect, set the effect’s `AnimateTextType` to `ByLetter`, and optionally adjust the delay. The API calls are `presentation.getSlides().get_Item(0).getShapes().addAutoShape(...)`, `slide.getTimeline().getMainSequence().addEffect(...)`, `effect.setAnimateTextType(AnimateTextType.ByLetter)`, and `effect.setDelayBetweenTextParts(value)`. This sequence produces a smooth, character‑by‑character reveal with just a few lines of code.
+
+## How to add an oval shape in Java?
+Call `slide.getShapes().addAutoShape(ShapeType.Ellipse, x, y, width, height)` to create an ellipse, then use `shape.getTextFrame().setText("Your text")` to embed the desired caption. The ellipse is treated like any other auto‑shape, so you can style it with fills, outlines, and rotation before adding animations. This approach lets you place labeled graphics anywhere on the slide without external image files.
+
+## How to set animation delay for text animation?
+Invoke `effect.setDelayBetweenTextParts(delay)` where `delay` is a floating‑point value representing seconds between each character. Positive values slow the cascade, while negative values make the characters appear instantly in a single burst. Adjusting this property lets you fine‑tune the pacing to match your presentation’s rhythm or to synchronize with audio cues.
+
 ## Practical applications
 Animating text and adding shapes can elevate many types of presentations:
 
@@ -255,11 +263,9 @@ A: Call `presentation.save("output.pptx", SaveFormat.Pptx);` as shown in the cod
 
 ---
 
-**Last updated:** 2026-10-18  
+**Last updated:** 2026-12-18  
 **Tested with:** Aspose.Slides 25.4 (JDK 16 classifier)  
-**Author:** Aspose
-
-
+**Author:** Aspose  
 
 ## Related tutorials
 
