@@ -1,32 +1,32 @@
 ---
-date: '2026-10-18'
-description: تعلم كيفية إضافة تبعية Aspose Slides Maven في Java وتطبيق slide transition
-  effects، وضبط automatic slide advance، وتكوين slide timing للعروض التقديمية dynamic
-  presentations.
+date: '2026-12-23'
+description: تعلم كيفية تعيين تأثيرات الانتقال في Java باستخدام Aspose Slides، وإضافة
+  تبعية Maven، وتكوين automatic slide advance و timing للعروض التقديمية الديناميكية.
+images:
+- /java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/og-image.png
 keywords:
-- aspose slides maven dependency
+- how to set transition
 - set automatic slide advance
 - apply slide transition effect
 - set slide advance time
-lastmod: '2026-10-18'
-og_description: تعلم كيفية إضافة تبعية Aspose Slides Maven في Java وتطبيق slide transition
-  effects، وضبط automatic slide advance، وتكوين slide timing للعروض التقديمية dynamic
-  presentations.
+lastmod: '2026-12-23'
+og_description: تعلم كيفية تعيين تأثيرات الانتقال في Java باستخدام Aspose Slides،
+  وإضافة تبعية Maven، وتكوين automatic slide advance و timing للعروض التقديمية الديناميكية.
 og_image_alt: Developer guide showing Java code that adds Aspose Slides Maven dependency
-  and creates slide transitions
-og_title: كيفية إضافة تبعية Aspose Slides Maven في Java
+  and sets slide transition effects
+og_title: كيفية تعيين الانتقال باستخدام Aspose Slides Maven في Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Learn how to add the Aspose Slides Maven dependency in Java and apply
-    slide transition effects, set automatic slide advance, and configure slide timing
-    for dynamic presentations.
-  headline: How to add the Aspose Slides Maven dependency in Java
+  dateModified: '2026-12-23'
+  description: Learn how to set transition effects in Java with Aspose Slides, add
+    the Maven dependency, and configure automatic slide advance and timing for dynamic
+    presentations.
+  headline: How to set transition with Aspose Slides Maven in Java
   type: TechArticle
-- description: Learn how to add the Aspose Slides Maven dependency in Java and apply
-    slide transition effects, set automatic slide advance, and configure slide timing
-    for dynamic presentations.
-  name: How to add the Aspose Slides Maven dependency in Java
+- description: Learn how to set transition effects in Java with Aspose Slides, add
+    the Maven dependency, and configure automatic slide advance and timing for dynamic
+    presentations.
+  name: How to set transition with Aspose Slides Maven in Java
   steps:
   - name: '**Load the presentation**'
     text: '**Load the presentation**'
@@ -54,10 +54,13 @@ schemas:
       files programmatically from Java applications.
     question: What is Aspose.Slides for Java?
   - answer: Access the slide with `presentation.getSlides().get_Item(index)` and set
-      its transition type using `getSlideShowTransition().setType(...)`.
+      its transition type using `getSlideShowTransition().setType(...)`. `getSlideShowTransition()`
+      returns the transition settings object for a slide.
     question: How do I apply a transition to a specific slide?
   - answer: Yes. Use `setAdvanceAfterTime(milliseconds)` to define how long the slide
-      stays before advancing.
+      stays before advancing. `setAdvanceAfterTime` is a method of the slide’s transition
+      object that sets the duration in milliseconds before the slide automatically
+      advances.
     question: Can I customize the duration of transitions?
   - answer: Dispose of each `Presentation` object as soon as you’re done, avoid loading
       many large files at once, and monitor the JVM heap.
@@ -71,7 +74,7 @@ tags:
 - maven dependency
 - java slide transitions
 - presentation automation
-title: كيفية إضافة تبعية Aspose Slides Maven في Java
+title: كيفية تعيين الانتقال باستخدام Aspose Slides Maven في Java
 url: /ar/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/
 weight: 1
 ---
@@ -80,36 +83,38 @@ weight: 1
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# كيفية إنشاء انتقالات العروض التقديمية في Java باستخدام Aspose.Slides
+# كيفية تعيين تأثيرات الانتقال في Java باستخدام Aspose.Slides
 
 ## المقدمة
-إنشاء عروض تقديمية جذابة أمر حاسم سواء كنت تقدم عرضًا تجاريًا أو تُدرّس صفًا. في هذا الدليل ستتعلم **كيفية إنشاء انتقالات العروض التقديمية** التي تضيف لمسة بصرية، تحسّن تدفق السرد، وتبقي جمهورك متيقظًا. سنظهر لك أيضًا **كيفية إضافة تبعية Aspose Slides Maven** حتى تتمكن من البدء في العمل مع Aspose.Slides for Java فورًا. في النهاية ستحصل على مجموعة شرائح مصقولة جاهزة لإبهار الحضور.
+إنشاء عروض تقديمية جذابة أمر حاسم سواء كنت تقدم عرضًا تجاريًا أو تُدرّس صفًا. في هذا الدليل ستتعلم **كيفية تعيين** تأثيرات الانتقال التي تضيف لمسة بصرية، تحسّن تدفق السرد، وتُبقي جمهورك متيقظًا. سنُظهر لك أيضًا **كيفية إضافة تبعية Aspose Slides Maven** حتى تتمكن من البدء في العمل مع Aspose.Slides for Java فورًا. في النهاية ستحصل على مجموعة شرائح مصقولة جاهزة لإبهار الحضور.
 
-### إجابات سريعة
-طريقة `setAdvanceAfterTime` تُعيّن الشريحة لتنتقل تلقائيًا بعد عدد محدد من المللي ثانية.
-
+## إجابات سريعة
 - **ما المكتبة التي تضيف انتقالات الشرائح في Java؟** Aspose.Slides for Java  
-- **أي انتقال يعطي تأثير حلقة سلس؟** انتقال Circle  
+- **أي انتقال يعطي تأثير دوران سلس؟** انتقال دائرة  
 - **كيف أُعيّن شريحة لتنتقل بعد 5 ثوانٍ؟** استخدم `setAdvanceAfterTime(5000)`  
 - **هل يمكنني استخدام Maven أو Gradle لإضافة Aspose.Slides؟** نعم، كلاهما مدعومان – فقط أضف تبعية Aspose Slides Maven  
-- **هل أحتاج إلى ترخيص للاستخدام في الإنتاج؟** الترخيص التجاري مطلوب  
+- **هل أحتاج إلى ترخيص للاستخدام في الإنتاج؟** يلزم الحصول على ترخيص تجاري  
+
+## كيفية تعيين تأثيرات الانتقال؟
+
+حمّل العرض التقديمي الخاص بك، اختر نوع الانتقال، اضبط التوقيت، ثم احفظ. تُحدد طريقة `setAdvanceAfterTime` مدة بقاء كل شريحة قبل الانتقال تلقائيًا، مما يتيح تشغيلًا بدون تدخل يدوي. يمكنك دمج أي من أكثر من 30 انتقالًا مدمجًا مع توقيت دقيق لتتناسب مع التعليق الصوتي أو التقارير المؤتمتة.
 
 ## ما هي تبعية Aspose Slides Maven؟
-تبعية Aspose Slides Maven هي إحداثية Maven تخبر Maven بتحميل مكتبة Aspose.Slides وتبعياتها المتسلسلة من المستودع المركزي. إضافة هذه التبعية تجعل جميع واجهات برمجة التطبيقات لإنشاء الشرائح، الرسوم المتحركة، والتحويل متاحة وقت التجميع، مما يلغي الحاجة إلى التعامل اليدوي مع ملفات JAR.
+تُعد تبعية Aspose Slides Maven إحداثيًا في Maven يُخبر Maven بتحميل مكتبة Aspose.Slides وتبعياتها المتسلسلة من المستودع المركزي. إضافة هذه التبعية تجعل جميع واجهات برمجة التطبيقات لإنشاء الشرائح، الرسوم المتحركة، والتحويل متاحة أثناء التجميع، مما يلغي الحاجة إلى التعامل اليدوي مع ملفات JAR. لمزيد من التفاصيل راجع الوثائق الرسمية لـ [Aspose.Slides for Java documentation](https://docs.aspose.com/slides/java/).
 
 ## لماذا نستخدم تبعية Aspose Slides Maven؟
-استخدام Maven يضمن حصولك دائمًا على أحدث نسخة مستقرة، مع التحقق التلقائي من checksum وإدارة شجرة التبعيات. تدعم Aspose.Slides **أكثر من 70 تنسيقًا للإدخال والإخراج** ويمكنها معالجة عروض تقديمية تصل إلى **500 شريحة** دون تحميل الملف بالكامل إلى الذاكرة، مما يقلل من ضغط الـ heap على JVM.
+استخدام Maven يضمن حصولك دائمًا على أحدث نسخة مستقرة، مع التحقق التلقائي من checksum وإدارة شجرة التبعيات. يدعم Aspose.Slides **أكثر من 70 تنسيقًا للإدخال والإخراج** ويمكنه معالجة عروض تقديمية تصل إلى **500 شريحة** دون تحميل الملف بالكامل إلى الذاكرة، مما يقلل من ضغط الـ heap على JVM.
 
-## ما هي انتقالات الشرائح الديناميكية؟
-انتقالات الشرائح الديناميكية هي تأثيرات متحركة تُشغل تلقائيًا عند الانتقال من شريحة إلى أخرى. تساعدك على إبراز النقاط الرئيسية، توجيه نظر المشاهد، وجعل العرض يبدو أكثر احترافية. تقدم Aspose.Slides أكثر من 30 نوعًا مدمجًا من الانتقالات، كل منها قابل للتكوين من حيث السرعة والاتجاه.
+## ما هي الانتقالات الديناميكية للشرائح؟
+الانتقالات الديناميكية للشرائح هي تأثيرات متحركة تُشغل تلقائيًا عند الانتقال من شريحة إلى أخرى. تساعدك على إبراز النقاط الرئيسية، توجيه نظر المشاهد، وجعل العرض يبدو أكثر احترافية. يقدم Aspose.Slides أكثر من **30 نوعًا مدمجًا من الانتقالات**، كل منها قابل للتكوين من حيث السرعة والاتجاه.
 
-## لماذا نحدد وقت تقدم الشريحة؟
-تحديد وقت تقدم الشريحة يتيح لك مزامنة الانتقالات مع التعليق الصوتي أو الأتمتة الموقوتة. باستخدام `setAdvanceAfterTime`، يمكنك ضمان عرض كل شريحة لعدد محدد من المللي ثانية، مما يخلق عرضًا تشغيليًا بدون تدخل يدوي يعمل بالضبط كما هو مقصود.
+## لماذا يتم تعيين وقت تقدم الشريحة؟
+تعيين وقت تقدم الشريحة يتيح لك مزامنة الانتقالات مع التعليق الصوتي أو الأتمتة الزمنية. باستخدام `setAdvanceAfterTime`، يمكنك ضمان عرض كل شريحة لعدد محدد من المللي ثانية، مما يُنشئ عرضًا تقديميًا يعمل بدون تدخل يدوي ويعمل بالضبط كما هو مقصود. `setAdvanceAfterTime` هي طريقة لكائن انتقال الشريحة تُحدد المدة بالمللي ثانية قبل أن تتقدم الشريحة تلقائيًا.
 
-## ما الذي ستتعلمه
+## ما ستتعلمه
 - كيفية إعداد Aspose.Slides for Java في مشروعك.  
 - تعليمات خطوة بخطوة **لتطبيق انتقالات شرائح مختلفة**.  
-- نصائح عملية **لتحديد وقت تقدم الشريحة** و**تكوين توقيت الشرائح**.  
+- نصائح عملية **لتعيين وقت تقدم الشريحة** و**تكوين توقيت الشرائح**.  
 - اعتبارات الأداء وأفضل الممارسات للعروض التقديمية الكبيرة.
 
 هل أنت مستعد لتحويل شرائحك؟ لنبدأ بالمتطلبات المسبقة.
@@ -121,7 +126,7 @@ weight: 1
 - **بيئة التطوير** – JDK حديث مثبت وأداة بناء (Maven أو Gradle).  
 - **معرفة أساسية** – إلمام بـ Java، Maven/Gradle، ومفهوم العروض التقديمية.
 
-## إعداد Aspose.Slides for Java
+## إعداد Aspose.Slides لـ Java
 ### تعليمات التثبيت
 
 **Maven:**  
@@ -141,16 +146,16 @@ weight: 1
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
 
-**تحميل مباشر:**  
-يمكنك أيضًا تحميل أحدث JAR من صفحة الإصدارات الرسمية: [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
+**التنزيل المباشر:**  
+يمكنك أيضًا تنزيل أحدث JAR من صفحة الإصدارات الرسمية: [Aspose.Slides for Java releases](https://releases.aspose.com/slides/java/).
 
 ### الحصول على الترخيص
 - **تجربة مجانية** – استكشف الـ API بدون ترخيص لفترة محدودة.  
-- **ترخيص مؤقت** – احصل على مفتاح محدود الزمن للتقييم الموسع.  
+- **ترخيص مؤقت** – احصل على مفتاح محدود الوقت لتقييم موسع.  
 - **ترخيص تجاري** – مطلوب للنشر في بيئات الإنتاج.
 
 ### التهيئة الأساسية
-إليك كيفية تحميل عرض تقديمي موجود لتتمكن من بدء إضافة الانتقالات:
+الفئة `Presentation` هي الكائن الأساسي الذي يمثل ملف PowerPoint في الذاكرة. بعد إنشاء مثيل `Presentation`، يمكنك تحميل، تعديل، وحفظ الشرائح. إليك كيفية تحميل عرض تقديمي موجود لتتمكن من بدء إضافة الانتقالات:
 ```java
 import com.aspose.slides.Presentation;
 
@@ -158,12 +163,13 @@ String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation pres = new Presentation(dataDir + "/YourPresentation.pptx");
 ```
 
-## كيفية إنشاء انتقالات العروض التقديمية باستخدام Aspose.Slides
-سنعرض أدناه ثلاث أنواع مختلفة من الانتقالات. كل مثال يتبع نفس النمط: تحميل الملف، تعيين الانتقال، تكوين التوقيت، حفظ النتيجة، وتنظيف الموارد.
+## كيفية إنشاء انتقالات العرض التقديمي باستخدام Aspose.Slides
 
-### تطبيق انتقال Circle
+سنعرض أدناه ثلاث أنواع مختلفة من الانتقالات. كل مثال يتبع النمط نفسه: تحميل الملف، تعيين الانتقال، ضبط التوقيت، حفظ النتيجة، وتنظيف الموارد.
+
+### تطبيق انتقال دائرة
 #### نظرة عامة
-انتقال Circle يخلق حركة حلقة سلسة تناسب العروض الرسمية.
+انتقال الدائرة يخلق حركة دوران سلسة تعمل جيدًا للعروض الرسمية.
 
 **خطوة بخطوة:**
 
@@ -176,7 +182,7 @@ Presentation pres = new Presentation(dataDir + "/YourPresentation.pptx");
    ```java
    presCircle.getSlides().get_Item(0).getSlideShowTransition().setType(com.aspose.slides.TransitionType.Circle);
    ```
-3. **تكوين توقيت الانتقال**  
+3. **ضبط توقيت الانتقال**  
    ```java
    presCircle.getSlides().get_Item(0).getSlideShowTransition().setAdvanceOnClick(true);
    presCircle.getSlides().get_Item(0).getSlideShowTransition().setAdvanceAfterTime(3000);
@@ -190,9 +196,9 @@ Presentation pres = new Presentation(dataDir + "/YourPresentation.pptx");
    if (presCircle != null) presCircle.dispose();
    ```
 
-### تطبيق انتقال Comb
+### تطبيق انتقال مشط
 #### نظرة عامة
-انتقال Comb يجزّء الشريحة إلى شرائح—مثالي للعروض الهيكلية والشركات.
+انتقال المشط يقسم الشريحة إلى شرائح—ممتاز للعروض الهيكلية والمؤسسية.
 
 **خطوة بخطوة:**
 
@@ -205,7 +211,7 @@ Presentation pres = new Presentation(dataDir + "/YourPresentation.pptx");
    ```java
    presComb.getSlides().get_Item(1).getSlideShowTransition().setType(com.aspose.slides.TransitionType.Comb);
    ```
-3. **تكوين توقيت الانتقال**  
+3. **ضبط توقيت الانتقال**  
    ```java
    presComb.getSlides().get_Item(1).getSlideShowTransition().setAdvanceOnClick(true);
    presComb.getSlides().get_Item(1).getSlideShowTransition().setAdvanceAfterTime(5000);
@@ -219,9 +225,9 @@ Presentation pres = new Presentation(dataDir + "/YourPresentation.pptx");
    if (presComb != null) presComb.dispose();
    ```
 
-### تطبيق انتقال Zoom
+### تطبيق انتقال تكبير
 #### نظرة عامة
-Zoom يركز على منطقة محددة من الشريحة، مما يخلق تأثير دخول جذاب.
+التكبير يركز على منطقة محددة من الشريحة، مما يخلق تأثير دخول جذاب.
 
 **خطوة بخطوة:**
 
@@ -234,7 +240,7 @@ Zoom يركز على منطقة محددة من الشريحة، مما يخلق
    ```java
    presZoom.getSlides().get_Item(2).getSlideShowTransition().setType(com.aspose.slides.TransitionType.Zoom);
    ```
-3. **تكوين توقيت الانتقال**  
+3. **ضبط توقيت الانتقال**  
    ```java
    presZoom.getSlides().get_Item(2).getSlideShowTransition().setAdvanceOnClick(true);
    presZoom.getSlides().get_Item(2).getSlideShowTransition().setAdvanceAfterTime(7000);
@@ -249,15 +255,15 @@ Zoom يركز على منطقة محددة من الشريحة، مما يخلق
    ```
 
 ## تطبيقات عملية
-- **العروض التجارية:** استخدم انتقال Circle لتغييرات سلسة ومهنية بين بنود الجدول.  
-- **المحتوى التعليمي:** طبق Zoom لتسليط الضوء على المخططات أو الصيغ الرئيسية أثناء المحاضرة.  
-- **عروض التسويق:** يعطي تأثير Comb مظهرًا نظيفًا ومنظمًا لتفصيل ميزات المنتج.  
+- **العروض التجارية:** استخدم انتقال الدائرة لتغييرات سلسة ومهنية بين بنود جدول الأعمال.  
+- **المحتوى التعليمي:** طبّق التكبير لتسليط الضوء على المخططات أو الصيغ الرئيسية أثناء المحاضرة.  
+- **شرائح التسويق:** يعطي تأثير المشط مظهرًا نظيفًا ومنظمًا لتفصيل ميزات المنتج.  
 
-يمكنك حتى أتمتة هذه الخطوات في خط أنابيب CI/CD لتوليد مجموعات شرائح تلقائيًا.
+يمكنك حتى أتمتة هذه الخطوات في خط أنابيب CI/CD لتوليد عروض تقديمية تلقائيًا.
 
 ## اعتبارات الأداء
 - **تحرير العروض:** احرص دائمًا على استدعاء `dispose()` لتحرير الموارد الأصلية.  
-- **تجنب معالجة ملفات كبيرة في آنٍ واحد:** عالج عرضًا تقديميًا واحدًا في كل مرة للحفاظ على استهلاك الذاكرة منخفضًا.  
+- **تجنب معالجة ملفات كبيرة في آن واحد:** عالج عرضًا تقديميًا واحدًا في كل مرة للحفاظ على انخفاض استهلاك الذاكرة.  
 - **مراقبة الـ heap:** استخدم أدوات JVM لمراقبة الارتفاعات عند التعامل مع مجموعات شرائح ضخمة.
 
 ## المشكلات الشائعة والحلول
@@ -275,32 +281,31 @@ Zoom يركز على منطقة محددة من الشريحة، مما يخلق
 ج: هو API قوي يتيح لك إنشاء، تعديل، وتحويل ملفات PowerPoint برمجيًا من تطبيقات Java.
 
 **س: كيف أُطبق انتقالًا على شريحة محددة؟**  
-ج: احصل على الشريحة عبر `presentation.getSlides().get_Item(index)` ثم عيّن نوع انتقالها باستخدام `getSlideShowTransition().setType(...)`.
+ج: احصل على الشريحة عبر `presentation.getSlides().get_Item(index)` ثم عيّن نوع الانتقال باستخدام `getSlideShowTransition().setType(...)`. تُعيد `getSlideShowTransition()` كائن إعدادات الانتقال للشريحة.
 
 **س: هل يمكنني تخصيص مدة الانتقالات؟**  
-ج: نعم. استخدم `setAdvanceAfterTime(milliseconds)` لتحديد مدة بقاء الشريحة قبل الانتقال.
+ج: نعم. استخدم `setAdvanceAfterTime(milliseconds)` لتحديد مدة بقاء الشريحة قبل التقدم. `setAdvanceAfterTime` هي طريقة لكائن انتقال الشريحة تُحدد المدة بالمللي ثانية قبل التقدم التلقائي.
 
 **س: ما هي أفضل الممارسات لإدارة الذاكرة؟**  
-ج: حرّر كل كائن `Presentation` بمجرد الانتهاء، تجنّب تحميل ملفات كبيرة متعددة في آنٍ واحد، وراقب heap الـ JVM.
+ج: حرّر كل كائن `Presentation` بمجرد الانتهاء، تجنّب تحميل ملفات كبيرة متعددة في آنٍ واحد، وراقب heap للـ JVM.
 
 **س: أين يمكنني العثور على قائمة كاملة بأنواع الانتقالات المدعومة؟**  
-ج: راجع الوثائق الرسمية لـ [Aspose.Slides for Java documentation](https://docs.aspose.com/slides/java/) للحصول على القائمة الشاملة.
+ج: راجع الوثائق الرسمية لـ [Aspose.Slides for Java documentation](https://docs.aspose.com/slides/java/) للحصول على قائمة شاملة.
 
-## الخاتمة
-أنت الآن تعرف **كيفية إضافة تبعية Aspose Slides Maven**، **إنشاء انتقالات عروض تقديمية** في Java، ضبط أوقات تقدم الشرائح بدقة، وتكوين التوقيت لتجربة مشاهدة أكثر سلاسة. جرّب تأثيرات مختلفة، ادمجها مع رسوم متحركة مخصصة، ودمج هذه المنطق في منصات التقارير أو التعلم الإلكتروني الأكبر.
+## الخلاصة
+أنت الآن تعرف **كيفية إضافة تبعية Aspose Slides Maven**، **إنشاء انتقالات عرض تقديمي** في Java، تعيين أوقات تقدم الشرائح بدقة، وتكوين التوقيت لتجربة مشاهدة أكثر سلاسة. جرّب تأثيرات مختلفة، ادمجها مع رسوم متحركة مخصصة، ودمج هذه المنطق في منصات التقارير أو التعلم الإلكتروني الأكبر.
 
 ---
 
-**آخر تحديث:** 2026-10-18  
+**آخر تحديث:** 2026-12-23  
 **تم الاختبار مع:** Aspose.Slides 25.12 (مصنف JDK 17)  
 **المؤلف:** Aspose
 
-## دروس ذات صلة
+## الدروس ذات الصلة
 
-- [مكتبة java للـ PowerPoint: انتقالات الشرائح مع Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-- [رسوم متحركة شرائح متقدمة Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-- [كيفية تعيين الانتقالات في شرائح PowerPoint باستخدام Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
+- [java powerpoint library: slide transitions with Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
+- [Advanced Slide Animations Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
+- [How to Set Transitions in PowerPoint Slides Using Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
