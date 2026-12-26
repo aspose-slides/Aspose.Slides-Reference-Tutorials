@@ -26,7 +26,7 @@ Aspose.Slides for .NET은 개발자가 .NET 애플리케이션에서 PowerPoint 
 시작하려면 Visual Studio에서 새 .NET 프로젝트를 만들고 Aspose.Slides NuGet 패키지를 설치하세요. NuGet 패키지 관리자 콘솔을 열고 다음 명령을 실행하세요.
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## 프레젠테이션 로딩

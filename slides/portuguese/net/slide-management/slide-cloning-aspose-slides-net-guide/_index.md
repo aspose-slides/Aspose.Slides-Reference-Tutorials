@@ -38,12 +38,12 @@ Configurar a biblioteca Aspose.Slides é fácil. Você pode instalá-la usando v
 
 ### Usando .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Console do gerenciador de pacotes
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Interface do usuário do gerenciador de pacotes NuGet

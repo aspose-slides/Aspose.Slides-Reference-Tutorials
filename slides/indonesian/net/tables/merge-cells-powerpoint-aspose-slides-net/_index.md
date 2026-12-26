@@ -33,12 +33,12 @@ Pastikan Anda telah menginstal pustaka yang diperlukan menggunakan salah satu me
 
 **Menggunakan .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menggunakan Konsol Manajer Paket di Visual Studio:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Melalui UI Pengelola Paket NuGet:**

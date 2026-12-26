@@ -39,13 +39,13 @@ PowerPointスライドのプレースホルダーテキストを手動で更新�
 
 ### .NET CLI の使用:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### パッケージマネージャーの使用:
 NuGet パッケージ マネージャー コンソールで次のように入力します。
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet パッケージ マネージャー UI の使用:

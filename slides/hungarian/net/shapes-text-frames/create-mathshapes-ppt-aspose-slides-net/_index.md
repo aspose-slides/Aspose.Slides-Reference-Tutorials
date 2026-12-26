@@ -36,12 +36,12 @@ Mielőtt elkezdhetnénk a kódolást, be kell állítani a környezetet a szüks
 ### Telepítési lehetőségek
 **.NET parancssori felület használata:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő konzol használata:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:** Keresd meg az „Aspose.Slides” fájlt, és telepítsd a legújabb verziót.

@@ -37,12 +37,12 @@ Chcete-li začít, nainstalujte si do projektu knihovnu Aspose.Slides:
 
 **Použití .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Používání Správce balíčků:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet:**

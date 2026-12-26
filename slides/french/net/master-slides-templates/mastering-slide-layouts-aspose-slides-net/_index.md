@@ -41,12 +41,12 @@ La configuration d'Aspose.Slides est simple. Suivez ces étapes pour installer l
 
 **Utilisation de .NET CLI :**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Utilisation de la console du gestionnaire de packages :**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interface utilisateur du gestionnaire de packages NuGet :**

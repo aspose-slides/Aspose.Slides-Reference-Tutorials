@@ -17,12 +17,12 @@ Aspose.Slides for .NET 提供了强大的功能，可用于以编程方式创建
 
    - 通过 NuGet 包管理器：
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
    
    - 通过 .NET CLI：
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. 将必要的 using 指令添加到您的 C# 文件：

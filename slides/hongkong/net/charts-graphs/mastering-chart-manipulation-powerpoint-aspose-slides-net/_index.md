@@ -28,8 +28,8 @@
 
 ### 環境設定要求
 透過安裝必要的軟體包來配置您的環境：
-- .NET CLI： `dotnet add package Aspose.Slides`
-- 套件管理器控制台： `Install-Package Aspose.Slides`
+- .NET CLI： `dotnet add package Aspose.Slides.NET`
+- 套件管理器控制台： `Install-Package Aspose.Slides.NET`
 
 ### 知識前提
 對 C# 的基本了解和對 PowerPoint 簡報的熟悉將有助於理解本教學。
@@ -39,12 +39,12 @@
 
 **.NET CLI：**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **套件管理器控制台：**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 對於圖形介面使用者：

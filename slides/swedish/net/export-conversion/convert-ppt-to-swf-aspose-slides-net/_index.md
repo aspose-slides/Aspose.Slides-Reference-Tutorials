@@ -35,13 +35,13 @@ För att börja konvertera presentationer måste du först konfigurera Aspose.Sl
 **Använda .NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Använda pakethanterarkonsolen:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-pakethanterarens användargränssnitt:** Sök efter "Aspose.Slides" och installera den senaste versionen.

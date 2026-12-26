@@ -33,12 +33,12 @@ Chcete-li spravovat fonty pomocí knihovny Aspose.Slides, nainstalujte knihovnu 
 
 **Rozhraní příkazového řádku .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Správce balíčků**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet**
@@ -133,7 +133,7 @@ Jste připraveni udělat další krok? Implementujte tyto techniky ve svých pro
 ## Sekce Často kladených otázek
 
 1. **Jak nainstaluji Aspose.Slides na Linuxu?**
-   - Použijte rozhraní .NET CLI s `dotnet add package Aspose.Slides` nebo vámi preferovaný správce balíčků.
+   - Použijte rozhraní .NET CLI s `dotnet add package Aspose.Slides.NET` nebo vámi preferovaný správce balíčků.
 2. **Mohu spravovat fonty v PDF pomocí Aspose.Slides?**
    - Ano, Aspose také nabízí specializovanou knihovnu pro správu písem PDF.
 3. **Co když písmo není uvedeno v načteném poli fontů?**

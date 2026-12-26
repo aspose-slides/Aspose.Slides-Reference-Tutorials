@@ -35,12 +35,12 @@ PowerPoint 슬라이드의 그리드 간격 조정 과정을 자동화하고 싶
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI 사용:**

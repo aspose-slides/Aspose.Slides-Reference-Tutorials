@@ -17,12 +17,12 @@ Koden skapar en ny presentation med en tabell på den första bilden och iterera
 
 1. Installera via NuGet-pakethanteraren:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Eller installera via .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Lägg till namnrymd i din kod:

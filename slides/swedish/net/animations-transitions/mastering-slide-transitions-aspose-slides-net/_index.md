@@ -34,12 +34,12 @@ Integrera Aspose.Slides i ditt projekt med hjälp av din föredragna pakethanter
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakethanterarkonsol**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gränssnitt**

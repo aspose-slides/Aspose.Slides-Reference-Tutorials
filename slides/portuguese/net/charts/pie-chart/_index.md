@@ -20,7 +20,7 @@ Para começar a usar o Aspose.Slides para .NET, siga estas etapas:
 2. Instalar via Gerenciador de Pacotes NuGet  
    Execute o seguinte comando no Console do Gerenciador de Pacotes NuGet:
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 3. Adicionar referências necessárias  

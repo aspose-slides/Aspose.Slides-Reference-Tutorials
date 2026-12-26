@@ -49,14 +49,14 @@
 
 قم بتشغيل الأمر التالي في محطتك الطرفية:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### التثبيت عبر وحدة تحكم إدارة الحزم
 
 قم بتنفيذ هذا الأمر في وحدة التحكم في إدارة الحزم NuGet:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### التثبيت عبر واجهة مستخدم NuGet Package Manager

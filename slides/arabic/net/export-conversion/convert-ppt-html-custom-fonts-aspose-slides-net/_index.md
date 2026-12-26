@@ -40,12 +40,12 @@
 
 **.NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **مدير الحزمة:**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **واجهة مستخدم مدير حزمة NuGet:**

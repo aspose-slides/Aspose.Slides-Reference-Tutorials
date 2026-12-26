@@ -18,7 +18,7 @@ Aspose.Slides untuk .NET adalah pustaka tangguh yang memungkinkan pengembang mem
 Sebelum memulai, pastikan Anda telah menginstal pustaka Aspose.Slides for .NET di proyek Anda. Anda dapat mengunduhnya dari situs web atau menggunakan NuGet Package Manager:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Memuat Presentasi
@@ -122,7 +122,7 @@ Dalam panduan ini, kami telah menjajaki cara mengambil semua slide dalam present
 Anda dapat menginstal Aspose.Slides for .NET menggunakan Pengelola Paket NuGet. Cukup jalankan perintah berikut di Konsol Pengelola Paket:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Dapatkah saya menggunakan Aspose.Slides untuk membuat presentasi baru juga?

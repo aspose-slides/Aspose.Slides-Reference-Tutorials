@@ -30,11 +30,11 @@
 ในการใช้ Aspose.Slides ให้ติดตั้งไลบรารีโดยใช้หนึ่งในวิธีต่อไปนี้:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **คอนโซลตัวจัดการแพ็คเกจ**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **UI ตัวจัดการแพ็กเกจ NuGet**
 - เปิดโปรเจ็กต์ของคุณใน Visual Studio

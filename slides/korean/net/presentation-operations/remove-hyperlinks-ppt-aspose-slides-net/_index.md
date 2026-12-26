@@ -34,12 +34,12 @@ PowerPoint 슬라이드에서 원치 않는 하이퍼링크를 제거하고 싶�
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:** 

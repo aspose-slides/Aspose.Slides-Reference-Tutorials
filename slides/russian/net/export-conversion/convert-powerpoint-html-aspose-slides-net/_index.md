@@ -23,8 +23,8 @@
 
 Убедитесь, что у вас есть необходимые инструменты и знания:
 - **Требуемые библиотеки:** Установите Aspose.Slides для .NET через:
-  - **.NET CLI**: `dotnet add package Aspose.Slides`
-  - **Менеджер пакетов**: `Install-Package Aspose.Slides`
+  - **.NET CLI**: `dotnet add package Aspose.Slides.NET`
+  - **Менеджер пакетов**: `Install-Package Aspose.Slides.NET`
   - **Пользовательский интерфейс диспетчера пакетов NuGet**: Найдите и установите последнюю версию
 - **Настройка среды:** Используйте среду разработки .NET, например Visual Studio.
 - **Необходимые знания:** Базовые знания программирования на C# и операций ввода-вывода файлов в .NET.
@@ -37,12 +37,12 @@ Aspose.Slides можно установить через:
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Менеджер пакетов**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Пользовательский интерфейс менеджера пакетов NuGet:** Найдите «Aspose.Slides» и установите.

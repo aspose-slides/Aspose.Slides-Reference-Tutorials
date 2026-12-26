@@ -41,13 +41,13 @@ To begin using Aspose.Slides, you need to install it. You can do this via severa
 **.NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI:** 

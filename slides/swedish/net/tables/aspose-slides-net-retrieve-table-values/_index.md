@@ -38,12 +38,12 @@ För att använda Aspose.Slides för att hämta effektiva tabellvärden måste d
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakethanterare**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gränssnitt**
@@ -158,7 +158,7 @@ Som nästa steg, överväg att utforska ytterligare funktioner i Aspose.Slides, 
 ## FAQ-sektion
 
 **F1: Hur installerar jag Aspose.Slides i mitt .NET-projekt?**
-A1: Installera det med hjälp av .NET CLI, Package Manager eller NuGet Package Manager-gränssnittet med kommandot `dotnet add package Aspose.Slides`.
+A1: Installera det med hjälp av .NET CLI, Package Manager eller NuGet Package Manager-gränssnittet med kommandot `dotnet add package Aspose.Slides.NET`.
 
 **F2: Kan jag ändra tabellegenskaper efter att jag har hämtat dem?**
 A2: Ja, när du har öppnat en tabells formatinställningar kan du programmatiskt justera dem efter behov.

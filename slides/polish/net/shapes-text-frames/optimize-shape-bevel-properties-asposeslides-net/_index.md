@@ -35,13 +35,13 @@ Aby pracować z Aspose.Slides, zainstaluj go przy użyciu preferowanego menedże
 ### Korzystanie z interfejsu wiersza poleceń .NET
 Uruchom to polecenie w terminalu:
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Konsola Menedżera Pakietów
 Wykonaj następujące polecenie w konsoli Menedżera pakietów programu Visual Studio:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Interfejs użytkownika menedżera pakietów NuGet

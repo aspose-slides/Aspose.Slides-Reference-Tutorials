@@ -23,11 +23,11 @@ Mielőtt belevágnál a 3D forgatási effektek létrehozásába az Aspose.Slides
 Az Aspose.Slides projektben való használatának megkezdéséhez kövesse az alábbi lépéseket:
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Csomagkezelő**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet csomagkezelő felhasználói felület**Keresd meg az „Aspose.Slides” fájlt a Visual Studio NuGet csomagkezelőjében, és telepítsd a legújabb verziót.
 ### Licencszerzés

@@ -38,12 +38,12 @@ Aspose.Slides를 사용하여 유효한 테이블 값을 가져오려면 라이�
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**
@@ -158,7 +158,7 @@ System.Console.WriteLine("Output Directory: " + outputDir);
 ## FAQ 섹션
 
 **질문 1: .NET 프로젝트에 Aspose.Slides를 어떻게 설치합니까?**
-A1: .NET CLI, 패키지 관리자 또는 NuGet 패키지 관리자 UI를 사용하여 다음 명령을 사용하여 설치합니다. `dotnet add package Aspose.Slides`.
+A1: .NET CLI, 패키지 관리자 또는 NuGet 패키지 관리자 UI를 사용하여 다음 명령을 사용하여 설치합니다. `dotnet add package Aspose.Slides.NET`.
 
 **질문 2: 테이블 속성을 검색한 후 수정할 수 있나요?**
 A2: 네, 테이블의 서식 설정에 액세스하면 필요에 따라 프로그래밍 방식으로 조정할 수 있습니다.

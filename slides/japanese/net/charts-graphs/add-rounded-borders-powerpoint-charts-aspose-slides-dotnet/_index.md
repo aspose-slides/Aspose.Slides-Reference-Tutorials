@@ -36,12 +36,12 @@ Aspose.Slides .NET を使えば、PowerPoint のグラフに丸みを帯びた�
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージ マネージャー コンソール:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI:**

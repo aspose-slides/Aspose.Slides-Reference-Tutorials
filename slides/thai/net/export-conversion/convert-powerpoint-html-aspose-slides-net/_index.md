@@ -23,8 +23,8 @@
 
 ให้แน่ใจว่าคุณมีเครื่องมือและความรู้ที่จำเป็น:
 - **ห้องสมุดที่จำเป็น:** ติดตั้ง Aspose.Slides สำหรับ .NET ผ่านทาง:
-  - **.NET CLI**- `dotnet add package Aspose.Slides`
-  - **ตัวจัดการแพ็คเกจ**- `Install-Package Aspose.Slides`
+  - **.NET CLI**- `dotnet add package Aspose.Slides.NET`
+  - **ตัวจัดการแพ็คเกจ**- `Install-Package Aspose.Slides.NET`
   - **UI ตัวจัดการแพ็กเกจ NuGet**: ค้นหาและติดตั้งเวอร์ชั่นล่าสุด
 - **การตั้งค่าสภาพแวดล้อม:** ใช้สภาพแวดล้อมการพัฒนา .NET เช่น Visual Studio
 - **ข้อกำหนดความรู้เบื้องต้น:** ความเข้าใจพื้นฐานเกี่ยวกับการเขียนโปรแกรม C# และการดำเนินการ I/O ไฟล์ใน .NET
@@ -37,12 +37,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **ตัวจัดการแพ็คเกจ**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **UI ตัวจัดการแพ็กเกจ NuGet:** ค้นหา "Aspose.Slides" และติดตั้ง

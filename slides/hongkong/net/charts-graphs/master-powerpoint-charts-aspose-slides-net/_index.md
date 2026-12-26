@@ -41,7 +41,7 @@
 打開終端機並執行以下命令：
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### 透過套件管理器控制台安裝
@@ -49,7 +49,7 @@ dotnet add package Aspose.Slides
 在 Visual Studio 中執行此命令：
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### 使用 NuGet 套件管理器 UI

@@ -17,12 +17,12 @@ Aspose.Slides สำหรับ .NET เป็น API ที่มีประ�
 
 1. ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. ติดตั้งผ่าน .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. เพิ่มการใช้คำสั่งในโค้ดของคุณ:

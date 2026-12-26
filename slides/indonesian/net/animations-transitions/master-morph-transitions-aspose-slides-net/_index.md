@@ -39,12 +39,12 @@ Untuk menggunakan Aspose.Slides, integrasikan ke dalam proyek Anda sebagai berik
 
 **Menggunakan .NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menggunakan Manajer Paket:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet:**

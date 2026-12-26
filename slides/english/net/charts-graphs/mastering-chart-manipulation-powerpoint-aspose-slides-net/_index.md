@@ -34,8 +34,8 @@ To start manipulating charts with Aspose.Slides, ensure you have:
 
 ### Environment Setup Requirements
 Configure your environment by installing necessary packages:
-- .NET CLI: `dotnet add package Aspose.Slides`
-- Package Manager Console: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- Package Manager Console: `Install-Package Aspose.Slides.NET`
 
 ### Knowledge Prerequisites
 A basic understanding of C# and familiarity with PowerPoint presentations will aid in comprehending this tutorial.
@@ -45,12 +45,12 @@ Setting up is straightforward. Install using your preferred method:
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager Console:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 For graphical interface users:

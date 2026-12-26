@@ -28,8 +28,8 @@ A diagramok Aspose.Slides segítségével történő kezelésének megkezdéséh
 
 ### Környezeti beállítási követelmények
 Konfigurálja környezetét a szükséges csomagok telepítésével:
-- .NET parancssori felület: `dotnet add package Aspose.Slides`
-- Csomagkezelő konzol: `Install-Package Aspose.Slides`
+- .NET parancssori felület: `dotnet add package Aspose.Slides.NET`
+- Csomagkezelő konzol: `Install-Package Aspose.Slides.NET`
 
 ### Előfeltételek a tudáshoz
 A C# alapvető ismerete és a PowerPoint-prezentációk ismerete segít megérteni ezt az oktatóanyagot.
@@ -39,12 +39,12 @@ A beállítás egyszerű. Telepítse a kívánt módszerrel:
 
 **.NET parancssori felület:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő konzol:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Grafikus felülettel rendelkező felhasználók számára:

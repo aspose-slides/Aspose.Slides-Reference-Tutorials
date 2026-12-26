@@ -44,13 +44,13 @@ To get started, integrate the Aspose.Slides library into your project. Here’s 
 **Using .NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager Console in Visual Studio:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI:**

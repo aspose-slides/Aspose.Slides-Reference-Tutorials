@@ -36,13 +36,13 @@ Trước khi triển khai tính năng bảo vệ ghi, hãy đảm bảo bạn c�
 **Sử dụng .NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Bảng điều khiển quản lý gói:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet:**

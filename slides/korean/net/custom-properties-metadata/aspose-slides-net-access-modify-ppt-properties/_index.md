@@ -35,13 +35,13 @@
 **.NET CLI**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**
@@ -215,7 +215,7 @@ Aspose.Slides for .NET을 완벽하게 활용하면 문서 관리 역량을 크�
 ### FAQ 섹션
 
 **질문 1: Visual Studio에서 Aspose.Slides for .NET을 어떻게 설치합니까?**
-- NuGet 패키지 관리자 또는 CLI 명령을 사용하세요 `dotnet add package Aspose.Slides`.
+- NuGet 패키지 관리자 또는 CLI 명령을 사용하세요 `dotnet add package Aspose.Slides.NET`.
 
 **질문 2: Aspose.Slides를 사용하여 모든 문서 속성을 수정할 수 있나요?**
 - 일부 부울 속성은 수정할 수 있지만, 다른 속성은 읽기 전용입니다.

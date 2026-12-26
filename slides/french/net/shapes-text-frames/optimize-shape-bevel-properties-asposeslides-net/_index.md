@@ -35,13 +35,13 @@ Pour travailler avec Aspose.Slides, installez-le à l'aide de votre gestionnaire
 ### Utilisation de .NET CLI
 Exécutez cette commande dans votre terminal :
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Console du gestionnaire de paquets
 Exécutez ce qui suit dans la console du gestionnaire de packages de Visual Studio :
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Interface utilisateur du gestionnaire de packages NuGet

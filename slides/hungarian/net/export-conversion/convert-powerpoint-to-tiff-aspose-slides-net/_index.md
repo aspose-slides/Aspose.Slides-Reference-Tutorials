@@ -47,12 +47,12 @@ Az Aspose.Slides .NET-hez való használatának megkezdéséhez adja hozzá a pr
 
 **.NET parancssori felület használata:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő konzol használata:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:**

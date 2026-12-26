@@ -35,11 +35,11 @@ Prima di regolare la spaziatura delle linee, assicurati di aver installato e con
 Installa la libreria Aspose.Slides utilizzando uno di questi metodi:
 **Interfaccia a riga di comando .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Gestore dei pacchetti**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfaccia utente del gestore pacchetti NuGet**
 Cerca "Aspose.Slides" nel NuGet Package Manager e installa la versione più recente.

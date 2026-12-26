@@ -34,12 +34,12 @@ PowerPoint 프레젠테이션에 애니메이션을 적용하는 것은 다양�
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔을 통해:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:**

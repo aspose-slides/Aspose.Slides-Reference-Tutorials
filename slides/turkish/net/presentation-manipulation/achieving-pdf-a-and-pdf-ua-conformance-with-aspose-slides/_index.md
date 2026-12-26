@@ -27,7 +27,7 @@ PDF/A ve PDF/UA uyumluluğunu elde etmenin ayrıntılarına dalmadan önce, proj
 
 ```csharp
 // Aspose.Slides paketini NuGet aracılığıyla yükleyin
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Sunum Dosyaları Yükleniyor
@@ -110,7 +110,7 @@ Aspose.Slides for .NET ile PDF/A ve PDF/UA uyumluluğunu elde etmek, hem arşivl
 NuGet kullanarak .NET için Aspose.Slides'ı yükleyebilirsiniz. NuGet Paket Yöneticisi Konsolunuzda aşağıdaki komutu çalıştırmanız yeterlidir:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Sunumumun uygunluğunu dönüştürmeden önce doğrulayabilir miyim?

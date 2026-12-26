@@ -19,17 +19,17 @@ Aspose.Slides for .NET provides powerful capabilities for creating and manipulat
    
    - NuGet Package Manager:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
    
    - Package Manager Console:
      ```
-     PM> Install-Package Aspose.Slides
+     PM> Install-Package Aspose.Slides.NET
      ```
    
    - .NET CLI:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. Add references to the required namespaces in your C# file:

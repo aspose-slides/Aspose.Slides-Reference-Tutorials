@@ -34,12 +34,12 @@ Aspose.Slides ライブラリをプロジェクトに追加するには、いく
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャーコンソール**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI**：「Aspose.Slides」を検索して最新バージョンをインストールするだけです。

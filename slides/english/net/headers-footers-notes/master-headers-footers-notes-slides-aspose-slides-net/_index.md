@@ -34,12 +34,12 @@ Before implementing the functionality, set up Aspose.Slides for .NET in your pro
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager Console**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Alternatively, use the NuGet Package Manager UI to search and install "Aspose.Slides".

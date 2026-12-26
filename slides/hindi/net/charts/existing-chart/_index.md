@@ -15,12 +15,12 @@ Aspose.Slides for .NET पावरपॉइंट प्रेजेंटे�
 
 1. NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. या .NET CLI का उपयोग करके:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. निम्नलिखित using निर्देश जोड़ें:

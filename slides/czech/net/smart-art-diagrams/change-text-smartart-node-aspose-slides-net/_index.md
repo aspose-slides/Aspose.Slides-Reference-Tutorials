@@ -44,12 +44,12 @@ Chcete-li začít pracovat s Aspose.Slides, nainstalujte balíček jednou z nás
 
 **Použití .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Používání Správce balíčků:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Prostřednictvím uživatelského rozhraní Správce balíčků NuGet:**

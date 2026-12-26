@@ -35,11 +35,11 @@
 قم بتثبيت مكتبة Aspose.Slides باستخدام إحدى الطرق التالية:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **مدير الحزم**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **واجهة مستخدم مدير الحزم NuGet**
 ابحث عن "Aspose.Slides" في مدير الحزم NuGet وقم بتثبيت الإصدار الأحدث.

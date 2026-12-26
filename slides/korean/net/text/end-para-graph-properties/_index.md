@@ -17,17 +17,17 @@ Aspose.Slides for .NET은 개발자가 Microsoft PowerPoint 없이도 PowerPoint
 
 1. NuGet 패키지 관리자를 통해 설치:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. .NET CLI를 통해 설치:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. 패키지 관리자 콘솔을 통해 설치:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. 프로젝트에 참조 추가:

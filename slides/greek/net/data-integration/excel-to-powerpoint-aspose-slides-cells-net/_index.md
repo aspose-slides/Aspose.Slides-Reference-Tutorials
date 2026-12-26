@@ -39,13 +39,13 @@
 **.NET CLI**
 ```bash
 dotnet add package Aspose.Cells
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Κονσόλα διαχείρισης πακέτων**
 ```powershell
 Install-Package Aspose.Cells
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Διεπαφή χρήστη του διαχειριστή πακέτων NuGet**

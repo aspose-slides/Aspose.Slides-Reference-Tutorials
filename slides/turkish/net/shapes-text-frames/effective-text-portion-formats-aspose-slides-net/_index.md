@@ -33,12 +33,12 @@ Aspose.Slides for .NET'i kullanmaya başlamak için, kütüphaneyi projenize yü
 
 **.NET CLI kullanımı:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolunu Kullanma:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla:** 
@@ -121,7 +121,7 @@ Bir sonraki adım olarak, Aspose.Slides'ın diğer işlevlerini keşfedin veya o
 Aspose.Slides for .NET, geliştiricilerin sunucuda Microsoft Office'e ihtiyaç duymadan PowerPoint sunumlarını programlı bir şekilde düzenlemelerine olanak tanıyan güçlü bir kütüphanedir.
 
 **2. Projemde .NET için Aspose.Slides'ı nasıl kurarım?**
-NuGet Paket Yöneticisi aracılığıyla yükleyin `Install-Package Aspose.Slides` veya .NET CLI ile `dotnet add package Aspose.Slides`.
+NuGet Paket Yöneticisi aracılığıyla yükleyin `Install-Package Aspose.Slides.NET` veya .NET CLI ile `dotnet add package Aspose.Slides.NET`.
 
 **3. Aspose.Slides kullanarak mevcut PowerPoint sunumlarımı değiştirebilir miyim?**
 Evet, mevcut sunumları programlı olarak yükleyebilir, düzenleyebilir ve kaydedebilirsiniz.

@@ -37,12 +37,12 @@ Assicurati che il tuo ambiente di sviluppo sia pronto installando le librerie ri
 
 **Utilizzo della CLI .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Utilizzo del Gestore Pacchetti:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet:**

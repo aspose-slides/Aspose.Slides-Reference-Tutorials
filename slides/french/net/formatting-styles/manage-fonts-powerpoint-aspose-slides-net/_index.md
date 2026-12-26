@@ -33,12 +33,12 @@ Pour gérer les polices à l’aide d’Aspose.Slides, suivez ces étapes pour i
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Gestionnaire de paquets**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interface utilisateur du gestionnaire de packages NuGet**
@@ -133,7 +133,7 @@ Prêt à passer à l'étape suivante ? Implémentez ces techniques dans vos pro
 ## Section FAQ
 
 **Comment installer Aspose.Slides sur Linux ?**  
-Utilisez la CLI .NET avec `dotnet add package Aspose.Slides` ou votre gestionnaire de paquets préféré.
+Utilisez la CLI .NET avec `dotnet add package Aspose.Slides.NET` ou votre gestionnaire de paquets préféré.
 
 **Puis-je gérer les polices dans les PDF à l’aide d’Aspose.Slides ?**  
 Oui, Aspose propose également une bibliothèque dédiée à la gestion des polices PDF.

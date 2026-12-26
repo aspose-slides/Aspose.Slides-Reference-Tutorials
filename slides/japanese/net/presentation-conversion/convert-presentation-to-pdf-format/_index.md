@@ -26,7 +26,7 @@ Aspose.Slides for .NETは、開発者が.NETアプリケーションでPowerPoin
 まず、Visual Studioで新しい.NETプロジェクトを作成し、Aspose.Slides NuGetパッケージをインストールします。NuGetパッケージマネージャーコンソールを開き、次のコマンドを実行します。
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## プレゼンテーションの読み込み

@@ -33,12 +33,12 @@ FadedZoom 効果を実装する前に、必要なツールと知識があるこ�
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャー**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI:**

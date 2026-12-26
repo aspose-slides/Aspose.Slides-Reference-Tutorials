@@ -47,12 +47,12 @@ PowerPoint 파일을 탐색하는 것은 표시된(가짜) URL과 실제(진짜)
 
 **.NET CLI 사용:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:**

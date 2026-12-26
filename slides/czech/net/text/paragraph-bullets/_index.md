@@ -15,7 +15,7 @@ Aspose.Slides pro .NET poskytuje robustní funkce pro programovou tvorbu a manip
 
 1. Nainstalujte Aspose.Slides pro .NET pomocí Správce balíčků NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Nebo si balíček stáhněte přímo:

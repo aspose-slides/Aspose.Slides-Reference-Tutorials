@@ -15,13 +15,13 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방�
 
 ```csharp
 // NuGet 패키지 관리자를 통해 설치
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 또는 프로젝트 파일에 다음 참조를 추가하세요.
 
 ```xml
-<PackageReference Include="Aspose.Slides" Version="23.2.0" />
+<PackageReference Include="Aspose.Slides.NET" Version="23.2.0" />
 ```
 
 ## 자원

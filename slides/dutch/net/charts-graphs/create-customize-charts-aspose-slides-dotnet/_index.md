@@ -39,12 +39,12 @@ Aspose.Slides voor .NET is een krachtige bibliotheek waarmee je programmatisch m
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerconsole:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Gebruikersinterface van NuGet Package Manager:** 

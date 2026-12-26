@@ -49,14 +49,14 @@
 
 Выполните следующую команду в терминале:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Установка через консоль диспетчера пакетов
 
 Выполните эту команду в консоли диспетчера пакетов NuGet:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Установка через пользовательский интерфейс диспетчера пакетов NuGet

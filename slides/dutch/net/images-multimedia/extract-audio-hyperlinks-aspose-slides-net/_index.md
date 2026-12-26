@@ -42,12 +42,12 @@ Om audio uit hyperlinks te kunnen extraheren, moet u eerst de Aspose.Slides-bibl
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerconsole:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Gebruikersinterface van NuGet Package Manager:**

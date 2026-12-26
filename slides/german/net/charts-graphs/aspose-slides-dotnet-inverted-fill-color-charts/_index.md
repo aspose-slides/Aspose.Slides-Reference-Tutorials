@@ -29,11 +29,11 @@ Bevor Sie Diagramme mit Aspose.Slides implementieren, stellen Sie sicher, dass S
 Um Aspose.Slides nutzen zu können, müssen Sie es in Ihrem Projekt installieren. Hier sind die verschiedenen Methoden:
 **Verwenden der .NET-CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Verwenden des Paketmanagers:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Verwenden der NuGet-Paket-Manager-Benutzeroberfläche:**
 1. Öffnen Sie den NuGet-Paket-Manager in Ihrer IDE.

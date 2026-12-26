@@ -34,12 +34,12 @@ Om Aspose.Slides te gebruiken voor het maken van diagrammen, installeert u de bi
 
 **.NET CLI**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerder**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gebruikersinterface**: 

@@ -38,12 +38,12 @@ Aspose.Slides'ı etkili tablo değerlerini almak için kullanmak için, kütüph
 
 **.NET Komut Satırı Arayüzü**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü**
@@ -158,7 +158,7 @@ Bir sonraki adım olarak, sunum yönetimi araç setinizi daha da genişletmek i�
 ## SSS Bölümü
 
 **S1: Aspose.Slides'ı .NET projeme nasıl yüklerim?**
-A1: .NET CLI, Paket Yöneticisi veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanarak şu komutu kullanarak yükleyin: `dotnet add package Aspose.Slides`.
+A1: .NET CLI, Paket Yöneticisi veya NuGet Paket Yöneticisi kullanıcı arayüzünü kullanarak şu komutu kullanarak yükleyin: `dotnet add package Aspose.Slides.NET`.
 
 **S2: Tablo özelliklerini aldıktan sonra değiştirebilir miyim?**
 C2: Evet, bir tablonun biçim ayarlarına eriştiğinizde, bunları gerektiği gibi programlı olarak ayarlayabilirsiniz.

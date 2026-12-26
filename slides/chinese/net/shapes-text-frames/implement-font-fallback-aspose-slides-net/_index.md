@@ -27,8 +27,8 @@
 在开始之前，请确保您已：
 
 - **Aspose.Slides for .NET** 已安装库。使用以下任一方法安装：
-  - **.NET CLI**： 跑步 `dotnet add package Aspose.Slides`
-  - **包管理器**： 执行 `Install-Package Aspose.Slides`
+  - **.NET CLI**： 跑步 `dotnet add package Aspose.Slides.NET`
+  - **包管理器**： 执行 `Install-Package Aspose.Slides.NET`
   - **NuGet 包管理器 UI**：搜索并安装最新版本。
 - 使用 .NET Core 或 .NET Framework（4.5 或更高版本）设置的开发环境。
 - 对 C# 编程有基本的了解。

@@ -17,12 +17,12 @@ Dzięki Aspose.Slides możesz programowo dodawać różne kształty do slajdów 
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Instalacja za pomocą .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Dodaj dyrektywę using w swoim kodzie:

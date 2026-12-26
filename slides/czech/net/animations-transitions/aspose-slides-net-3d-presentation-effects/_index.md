@@ -23,11 +23,11 @@ Než se pustíte do vytváření 3D rotačních efektů pomocí Aspose.Slides pr
 Chcete-li začít používat Aspose.Slides ve svém projektu, přidejte jej takto:
 **Rozhraní příkazového řádku .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Správce balíčků**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Uživatelské rozhraní Správce balíčků NuGet**Vyhledejte „Aspose.Slides“ ve Správci balíčků NuGet v aplikaci Visual Studio a nainstalujte nejnovější verzi.
 ### Získání licence

@@ -36,12 +36,12 @@ PowerPoint スライド内の要素を完璧に整列させるのに苦労して
 
 **.NET CLI の使用:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャーの使用:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI:**

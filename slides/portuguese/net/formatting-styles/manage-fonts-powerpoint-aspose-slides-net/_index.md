@@ -33,12 +33,12 @@ Para gerenciar fontes usando o Aspose.Slides, siga estas etapas para instalar a 
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Gerenciador de Pacotes**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interface do usuário do gerenciador de pacotes NuGet**
@@ -133,7 +133,7 @@ Pronto para dar o próximo passo? Implemente essas técnicas em seus projetos e 
 ## Seção de perguntas frequentes
 
 **Como instalo o Aspose.Slides no Linux?**  
-Use o .NET CLI com `dotnet add package Aspose.Slides` ou seu gerenciador de pacotes preferido.
+Use o .NET CLI com `dotnet add package Aspose.Slides.NET` ou seu gerenciador de pacotes preferido.
 
 **Posso gerenciar fontes em PDFs usando o Aspose.Slides?**  
 Sim, o Aspose também oferece uma biblioteca dedicada para gerenciamento de fontes em PDF.

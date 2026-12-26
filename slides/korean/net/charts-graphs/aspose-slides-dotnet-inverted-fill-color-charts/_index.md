@@ -29,11 +29,11 @@ Aspose.Slides로 차트를 구현하기 전에 다음 사항이 있는지 확인
 Aspose.Slides를 사용하려면 프로젝트에 설치해야 합니다. 설치 방법은 다음과 같습니다.
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI 사용:**
 1. IDE에서 NuGet 패키지 관리자를 엽니다.

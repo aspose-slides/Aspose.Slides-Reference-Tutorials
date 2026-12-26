@@ -25,11 +25,11 @@
 ### स्थापना निर्देश
 **.NET CLI का उपयोग करना:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **पैकेज मैनेजर कंसोल का उपयोग करना:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI के माध्यम से:**
 1. अपने IDE में NuGet पैकेज मैनेजर खोलें।

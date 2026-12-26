@@ -15,12 +15,12 @@ Az Aspose.Slides for .NET egy hatékony API, amely lehetővé teszi a fejlesztő
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Vagy a .NET CLI-n keresztül:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Adja hozzá a következő névteret a C# fájljához:

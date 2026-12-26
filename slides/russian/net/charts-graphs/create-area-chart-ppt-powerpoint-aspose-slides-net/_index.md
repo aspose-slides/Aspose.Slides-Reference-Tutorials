@@ -29,12 +29,12 @@
 
 **Использование .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Использование менеджера пакетов:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Пользовательский интерфейс менеджера пакетов NuGet:**

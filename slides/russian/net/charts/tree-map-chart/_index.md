@@ -17,7 +17,7 @@
 1. Загрузите Aspose.Slides для .NET с официального сайта [Страница релизов Aspose](https://releases.aspose.com/slides/net/).  
 2. Установите пакет с помощью диспетчера пакетов NuGet в Visual Studio:  
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```  
 3. Добавьте необходимые пространства имен в свой код:  
    ```csharp

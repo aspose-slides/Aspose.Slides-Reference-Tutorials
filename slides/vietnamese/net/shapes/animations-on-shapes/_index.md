@@ -17,17 +17,17 @@ Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo hiệ
 
    Trình quản lý gói NuGet:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Bảng điều khiển quản lý gói:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NETCLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Thêm các không gian tên cần thiết vào mã C# của bạn:

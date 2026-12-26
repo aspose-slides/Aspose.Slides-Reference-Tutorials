@@ -47,12 +47,12 @@ Với những điều kiện tiên quyết này, chúng ta hãy thiết lập As
 
 **Sử dụng .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Package Manager Console:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet:**

@@ -30,12 +30,12 @@ Aspose.Slides .NET을 활용해 프레젠테이션을 효과적으로 정리하�
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:** "Aspose.Slides"를 검색하여 최신 버전을 설치하세요.

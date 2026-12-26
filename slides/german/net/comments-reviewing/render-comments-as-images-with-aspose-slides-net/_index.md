@@ -37,11 +37,11 @@ Einrichten Ihres Projekts mit **Aspose.Folien** ist unkompliziert. Wählen Sie d
 ### Installationsoptionen
 #### Verwenden der .NET-CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 #### Paket-Manager-Konsole
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 #### NuGet-Paket-Manager-Benutzeroberfläche
 Suchen Sie im NuGet-Paketmanager nach „Aspose.Slides“ und installieren Sie die neueste Version.

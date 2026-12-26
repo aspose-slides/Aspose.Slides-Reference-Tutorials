@@ -43,12 +43,12 @@ PowerPoint sunumlarından gömülü dosyaları çıkarmaya başlamak için önce
 
 **.NET CLI'yi kullanma:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisini Kullanma:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:**

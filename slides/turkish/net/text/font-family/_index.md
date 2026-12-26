@@ -15,12 +15,12 @@ Aspose.Slides for .NET, geliştiricilerin Microsoft Office kurulumu gerektirmede
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. .NET CLI üzerinden kurulum:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Projenize manuel olarak referans ekleyin:

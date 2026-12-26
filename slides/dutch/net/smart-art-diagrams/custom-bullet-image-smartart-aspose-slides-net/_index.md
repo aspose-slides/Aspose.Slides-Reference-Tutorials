@@ -37,12 +37,12 @@ Om Aspose.Slides voor .NET te kunnen gebruiken, moet u eerst het pakket installe
 
 ### .NET CLI gebruiken
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Pakketbeheerconsole
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet Package Manager-gebruikersinterface

@@ -39,12 +39,12 @@
 
 **Использование .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Использование консоли диспетчера пакетов:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Через пользовательский интерфейс диспетчера пакетов NuGet:**

@@ -33,12 +33,12 @@ Bắt đầu với Aspose.Slides rất đơn giản:
 
 **Cài đặt bằng .NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Package Manager Console:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**: Tìm kiếm "Aspose.Slides" và cài đặt phiên bản mới nhất.

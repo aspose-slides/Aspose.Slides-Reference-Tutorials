@@ -23,11 +23,11 @@ Aspose.Slides for .NET を使用して 3D 回転効果を作成する前に、�
 プロジェクトで Aspose.Slides の使用を開始するには、次の手順に従って追加します。
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **パッケージマネージャー**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet パッケージ マネージャー UI**: Visual Studio の NuGet パッケージ マネージャーで「Aspose.Slides」を検索し、最新バージョンをインストールします。
 ### ライセンス取得

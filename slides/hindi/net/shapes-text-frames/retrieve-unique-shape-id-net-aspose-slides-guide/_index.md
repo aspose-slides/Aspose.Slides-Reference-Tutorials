@@ -37,12 +37,12 @@ Aspose.Slides के साथ काम करने के लिए, आप�
 
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज मैनेजर कंसोल (NuGet)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI**

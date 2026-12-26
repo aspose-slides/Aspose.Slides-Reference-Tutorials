@@ -33,13 +33,13 @@ Trước khi bắt đầu, hãy đảm bảo bạn có:
 
 ### .NETCLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Trình quản lý gói
 Chạy lệnh sau trong Bảng điều khiển quản lý gói của bạn:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Giao diện người dùng của Trình quản lý gói NuGet

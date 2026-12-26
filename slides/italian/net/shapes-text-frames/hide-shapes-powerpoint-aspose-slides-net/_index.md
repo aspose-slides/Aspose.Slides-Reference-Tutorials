@@ -33,12 +33,12 @@ Per utilizzare Aspose.Slides nei progetti .NET, seguire uno di questi metodi di 
 
 **Interfaccia della riga di comando .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Gestore pacchetti:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet:** 

@@ -24,8 +24,8 @@
 続行する前に、次のものを用意してください。
 - **.NET開発環境**Visual Studio または同様の IDE。
 - **Aspose.Slides ライブラリ**以下のいずれかの方法でインストールしてください。
-  - **.NET CLI**： 走る `dotnet add package Aspose.Slides`
-  - **パッケージマネージャーコンソール**： 実行する `Install-Package Aspose.Slides`
+  - **.NET CLI**： 走る `dotnet add package Aspose.Slides.NET`
+  - **パッケージマネージャーコンソール**： 実行する `Install-Package Aspose.Slides.NET`
   - **NuGet パッケージ マネージャー UI**: 最新バージョンを検索してインストールします。
 - **ライセンス知識**まずは無料トライアルから、またはより多くの機能を利用するための一時ライセンスを取得してください。 [Asposeのライセンスページ](https://purchase.aspose.com/temporary-license/) 詳細については。
 
@@ -33,7 +33,7 @@
 プロジェクトにまだインストールされていない場合は、Aspose.Slides パッケージをインストールします。
 ```csharp
 // NuGet パッケージ マネージャー コンソールの使用
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 インストール後、ファイルの先頭に次の名前空間を追加して Aspose.Slides を初期化します。
 ```csharp

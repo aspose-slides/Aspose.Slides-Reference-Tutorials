@@ -17,12 +17,12 @@ Avec Aspose.Slides, vous pouvez ajouter par programmation diverses formes à vos
 
 1. Installer via le gestionnaire de packages NuGet :
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installation via .NET CLI :
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Ajoutez la directive using dans votre code :

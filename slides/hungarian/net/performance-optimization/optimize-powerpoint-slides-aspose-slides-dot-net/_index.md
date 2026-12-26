@@ -24,8 +24,8 @@ Nézzük át, milyen előfeltételek szükségesek a kezdéshez.
 
 Mielőtt elkezdenénk, győződjünk meg róla, hogy rendelkezünk a következőkkel:
 - **Aspose.Slides .NET-hez** telepítve. Válasszon egy telepítési módszert az Ön preferenciái alapján:
-  - **.NET parancssori felület**: `dotnet add package Aspose.Slides`
-  - **Csomagkezelő konzol**: `Install-Package Aspose.Slides`
+  - **.NET parancssori felület**: `dotnet add package Aspose.Slides.NET`
+  - **Csomagkezelő konzol**: `Install-Package Aspose.Slides.NET`
   - **NuGet csomagkezelő felhasználói felület**: Keresse meg és telepítse a legújabb verziót.
 - A .NET programozási alapfogalmak, például az osztályok és metódusok ismerete.
 

@@ -39,13 +39,13 @@ Per prima cosa, installa le librerie Aspose utilizzando il tuo gestore di pacche
 **Interfaccia a riga di comando .NET**
 ```bash
 dotnet add package Aspose.Cells
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Console del gestore dei pacchetti**
 ```powershell
 Install-Package Aspose.Cells
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet**

@@ -32,12 +32,12 @@ Trước khi bắt đầu, hãy đảm bảo bạn có những điều sau:
 
 ### Cài đặt thông qua .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Cài đặt thông qua Trình quản lý gói
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Sử dụng NuGet Package Manager UI

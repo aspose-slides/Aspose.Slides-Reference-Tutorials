@@ -35,12 +35,12 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint में 
 
 **.नेट सीएलआई:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI:** NuGet गैलरी में "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।

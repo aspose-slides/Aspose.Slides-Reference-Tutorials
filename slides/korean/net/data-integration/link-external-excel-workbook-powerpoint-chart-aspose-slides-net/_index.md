@@ -40,12 +40,12 @@ Excel 통합 문서와 같은 외부 소스의 데이터를 통합하여 PowerPo
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:**

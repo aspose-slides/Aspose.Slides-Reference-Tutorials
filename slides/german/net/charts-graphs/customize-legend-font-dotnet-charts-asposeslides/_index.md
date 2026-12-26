@@ -38,12 +38,12 @@ Um mit der Anpassung Ihrer Diagrammlegenden zu beginnen, müssen Sie zunächst A
 
 **Verwenden der .NET-CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Über die Paketmanager-Konsole:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Über die NuGet-Paket-Manager-Benutzeroberfläche:**

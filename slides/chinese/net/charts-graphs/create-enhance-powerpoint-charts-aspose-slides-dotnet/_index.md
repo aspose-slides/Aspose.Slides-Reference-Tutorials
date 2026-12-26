@@ -33,12 +33,12 @@ Aspose.Slides 的使用非常简单。您可以通过多种方式安装此软件
 
 **使用 .NET CLI：**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **通过程序包管理器控制台：**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **通过 NuGet 包管理器 UI**：搜索“Aspose.Slides”并安装最新版本。

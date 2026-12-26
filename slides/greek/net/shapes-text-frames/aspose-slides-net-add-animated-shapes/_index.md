@@ -32,12 +32,12 @@
 
 **Χρησιμοποιώντας το .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Χρήση του Διαχειριστή Πακέτων:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Εναλλακτικά, αναζητήστε το "Aspose.Slides" στο περιβάλλον χρήστη του NuGet Package Manager και εγκαταστήστε το.
@@ -208,7 +208,7 @@ using (Presentation pres = new Presentation())
    - Μια ισχυρή βιβλιοθήκη για τη δημιουργία, τροποποίηση και διαχείριση παρουσιάσεων PowerPoint μέσω προγραμματισμού σε εφαρμογές .NET.
 
 2. **Πώς μπορώ να εγκαταστήσω το Aspose.Slides για .NET;**
-   - Χρησιμοποιήστε το NuGet Package Manager με την εντολή `Install-Package Aspose.Slides`.
+   - Χρησιμοποιήστε το NuGet Package Manager με την εντολή `Install-Package Aspose.Slides.NET`.
 
 3. **Μπορώ να προσθέσω προσαρμοσμένες κινούμενες εικόνες χρησιμοποιώντας το Aspose.Slides;**
    - Ναι, μπορείτε να ορίσετε και να εφαρμόσετε προσαρμοσμένες διαδρομές κίνησης σε σχήματα.

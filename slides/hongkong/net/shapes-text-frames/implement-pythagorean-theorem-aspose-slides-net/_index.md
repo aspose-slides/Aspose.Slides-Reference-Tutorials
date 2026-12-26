@@ -37,12 +37,12 @@
 
 **使用 .NET CLI：**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **使用套件管理器：**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 套件管理器 UI：**

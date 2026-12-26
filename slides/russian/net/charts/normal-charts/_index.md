@@ -15,12 +15,12 @@ Aspose.Slides для .NET предоставляет мощные возможн
 
 1. Установка через менеджер пакетов NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Или с помощью .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Добавить пространства имен:

@@ -37,13 +37,13 @@ Než se ponoříme do kódu, ujistěte se, že je ve vašem projektu nainstalov�
 ### Instalace přes CLI
 Pomocí tohoto příkazu přidejte balíček:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Instalace přes Správce balíčků
 V konzoli Správce balíčků spusťte následující příkaz:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Používání uživatelského rozhraní Správce balíčků NuGet

@@ -27,8 +27,8 @@
 ก่อนที่จะเริ่มต้น ให้แน่ใจว่าคุณมี:
 
 - **Aspose.Slides สำหรับ .NET** ติดตั้งไลบรารีแล้ว ติดตั้งโดยใช้วิธีใดวิธีหนึ่งต่อไปนี้:
-  - **.NET CLI**: วิ่ง `dotnet add package Aspose.Slides`
-  - **ตัวจัดการแพ็คเกจ**: ดำเนินการ `Install-Package Aspose.Slides`
+  - **.NET CLI**: วิ่ง `dotnet add package Aspose.Slides.NET`
+  - **ตัวจัดการแพ็คเกจ**: ดำเนินการ `Install-Package Aspose.Slides.NET`
   - **UI ตัวจัดการแพ็กเกจ NuGet**: ค้นหาและติดตั้งเวอร์ชั่นล่าสุด
 - สภาพแวดล้อมการพัฒนาที่ตั้งค่าด้วย .NET Core หรือ .NET Framework (เวอร์ชัน 4.5 หรือใหม่กว่า)
 - ความเข้าใจพื้นฐานในการเขียนโปรแกรม C#

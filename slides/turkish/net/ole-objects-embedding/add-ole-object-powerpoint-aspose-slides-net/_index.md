@@ -37,12 +37,12 @@ Aspose.Slides'ı kullanmaya başlamak için, kütüphaneyi tercih ettiğiniz pak
 
 **.NET Komut Satırı Arayüzü:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:**

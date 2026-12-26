@@ -34,12 +34,12 @@ Aspose.Slides for .NET을 사용하여 직사각형과 같은 사용자 지정 �
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI를 통해:**

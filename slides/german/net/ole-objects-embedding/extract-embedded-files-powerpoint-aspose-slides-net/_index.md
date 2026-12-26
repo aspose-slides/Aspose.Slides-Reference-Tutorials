@@ -43,12 +43,12 @@ Um mit dem Extrahieren eingebetteter Dateien aus PowerPoint-Präsentationen zu b
 
 **Verwenden der .NET-CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Verwenden des Paketmanagers:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-Paket-Manager-Benutzeroberfläche:**

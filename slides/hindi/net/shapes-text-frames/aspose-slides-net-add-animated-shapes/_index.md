@@ -32,12 +32,12 @@ Aspose.Slides का उपयोग शुरू करने के लिए,
 
 **.NET CLI का उपयोग करना:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज मैनेजर का उपयोग करना:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 वैकल्पिक रूप से, NuGet पैकेज मैनेजर UI में "Aspose.Slides" खोजें और इसे इंस्टॉल करें।
@@ -208,7 +208,7 @@ using (Presentation pres = new Presentation())
 .NET अनुप्रयोगों में प्रोग्रामेटिक रूप से पावरपॉइंट प्रस्तुतियों को बनाने, संशोधित करने और प्रबंधित करने के लिए एक शक्तिशाली लाइब्रेरी।
 
 **मैं .NET के लिए Aspose.Slides कैसे स्थापित करूं?**  
-कमांड के साथ NuGet पैकेज मैनेजर का उपयोग करें `Install-Package Aspose.Slides`.
+कमांड के साथ NuGet पैकेज मैनेजर का उपयोग करें `Install-Package Aspose.Slides.NET`.
 
 **क्या मैं Aspose.Slides का उपयोग करके कस्टम एनिमेशन जोड़ सकता हूँ?**  
 हां, आप आकृतियों पर कस्टम एनीमेशन पथ परिभाषित और लागू कर सकते हैं।

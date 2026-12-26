@@ -34,12 +34,12 @@ Bạn có thể thêm thư viện Aspose.Slides vào dự án của mình thông
 
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Bảng điều khiển quản lý gói**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**: Chỉ cần tìm kiếm "Aspose.Slides" và cài đặt phiên bản mới nhất.

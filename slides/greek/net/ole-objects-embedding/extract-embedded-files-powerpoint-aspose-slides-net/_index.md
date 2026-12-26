@@ -43,12 +43,12 @@
 
 **Χρησιμοποιώντας το .NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Χρήση του Διαχειριστή Πακέτων:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Διεπαφή χρήστη του διαχειριστή πακέτων NuGet:**

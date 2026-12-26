@@ -15,12 +15,12 @@ Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt s
 
 1. Installera Aspose.Slides via NuGet-pakethanteraren:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
    
    Alternativt kan du använda .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Lägg till det nödvändiga användingsdirektivet:

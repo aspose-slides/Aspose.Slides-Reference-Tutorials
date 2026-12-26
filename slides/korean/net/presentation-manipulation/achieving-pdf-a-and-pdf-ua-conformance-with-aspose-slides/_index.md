@@ -27,7 +27,7 @@ PDF/A 및 PDF/UA 준수를 위한 세부 사항을 살펴보기 전에, 프로�
 
 ```csharp
 // NuGet을 통해 Aspose.Slides 패키지를 설치하세요
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## 프레젠테이션 파일 로딩
@@ -110,7 +110,7 @@ Aspose.Slides for .NET을 사용하여 PDF/A 및 PDF/UA 준수를 달성하면 �
 NuGet을 사용하여 .NET용 Aspose.Slides를 설치할 수 있습니다. NuGet 패키지 관리자 콘솔에서 다음 명령을 실행하세요.
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### 전환하기 전에 프레젠테이션의 규정 준수 여부를 검증할 수 있나요?

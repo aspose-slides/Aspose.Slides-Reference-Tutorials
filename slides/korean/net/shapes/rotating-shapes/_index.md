@@ -17,12 +17,12 @@ Aspose.Slides를 사용하면 슬라이드에 다양한 모양을 프로그래�
 
 1. NuGet 패키지 관리자를 통해 설치:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. .NET CLI를 통해 설치:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. 코드에 using 지시문을 추가하세요.

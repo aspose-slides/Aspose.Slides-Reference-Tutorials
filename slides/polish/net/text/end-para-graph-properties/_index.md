@@ -17,17 +17,17 @@ Kod tworzy nową prezentację, dodaje prostokątny kształt do pierwszego slajdu
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Instalacja za pomocą .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Instalacja za pomocą konsoli Menedżera pakietów:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Dodaj odniesienie do swojego projektu:

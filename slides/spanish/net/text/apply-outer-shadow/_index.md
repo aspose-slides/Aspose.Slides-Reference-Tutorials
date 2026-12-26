@@ -15,12 +15,12 @@ Aspose.Slides para .NET ofrece potentes funciones para crear y modificar present
 
 1. Instalar Aspose.Slides a través del Administrador de paquetes NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
    
    Alternativamente, puede utilizar la CLI .NET:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Agregue la directiva using necesaria:

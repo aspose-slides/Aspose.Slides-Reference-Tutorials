@@ -24,11 +24,11 @@ PowerPoint 프레젠테이션에서 직접 글꼴 데이터를 추출해야 했�
 프로젝트에서 Aspose.Slides를 사용하려면 다양한 방법을 통해 설치할 수 있습니다.
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자 콘솔**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI**
 - Visual Studio에서 NuGet 패키지 관리자를 엽니다.

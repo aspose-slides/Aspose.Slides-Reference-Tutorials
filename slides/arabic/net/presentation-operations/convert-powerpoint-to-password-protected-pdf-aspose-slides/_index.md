@@ -34,12 +34,12 @@
 
 **استخدام .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **وحدة تحكم إدارة الحزم (NuGet):**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 بدلا من ذلك، استخدم **واجهة مستخدم مدير الحزم NuGet** عن طريق البحث عن "Aspose.Slides" وتثبيته مباشرة.

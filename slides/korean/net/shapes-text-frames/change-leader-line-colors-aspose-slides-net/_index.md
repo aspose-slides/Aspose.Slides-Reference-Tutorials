@@ -35,12 +35,12 @@ PowerPoint 차트의 시각적 매력을 높이는 것은 특히 기업 브랜�
 
 **.NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**: 

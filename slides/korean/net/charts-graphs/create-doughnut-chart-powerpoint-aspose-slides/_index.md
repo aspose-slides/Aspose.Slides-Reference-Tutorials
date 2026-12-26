@@ -33,13 +33,13 @@ Aspose.Slides for .NET을 활용해 사용자 정의 도넛형 차트로 프레�
 **.NET CLI 사용:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔 사용:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI를 통해:**

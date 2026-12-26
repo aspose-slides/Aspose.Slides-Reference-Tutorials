@@ -38,12 +38,12 @@ Ahhoz, hogy az Aspose.Slides segítségével hatékony táblázatértékeket leh
 
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület**
@@ -158,7 +158,7 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 ## GYIK szekció
 
 **1. kérdés: Hogyan telepíthetem az Aspose.Slides-t a .NET projektembe?**
-1. válasz: Telepítse a .NET CLI, a Package Manager vagy a NuGet Package Manager felhasználói felületének használatával a következő paranccsal: `dotnet add package Aspose.Slides`.
+1. válasz: Telepítse a .NET CLI, a Package Manager vagy a NuGet Package Manager felhasználói felületének használatával a következő paranccsal: `dotnet add package Aspose.Slides.NET`.
 
 **2. kérdés: Módosíthatom a tábla tulajdonságait a lekérése után?**
 A2: Igen, miután elérte egy táblázat formázási beállításait, programozottan módosíthatja azokat szükség szerint.

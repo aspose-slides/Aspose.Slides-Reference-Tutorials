@@ -17,17 +17,17 @@ Aspose.Slides for .NET प्रोग्रामेटिक रूप से 
 
    - नुगेट पैकेज मैनेजर:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
 
    - पैकेज प्रबंधक कंसोल:
      ```
-     PM> Install-Package Aspose.Slides
+     PM> Install-Package Aspose.Slides.NET
      ```
 
    - .नेट सीएलआई:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. अपनी C# फ़ाइल में आवश्यक नामस्थान जोड़ें:

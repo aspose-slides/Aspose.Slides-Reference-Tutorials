@@ -40,12 +40,12 @@ Per iniziare, installa la libreria Aspose.Slides utilizzando uno di questi metod
 
 **Utilizzo di .NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Utilizzo di Gestione pacchetti in Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet**

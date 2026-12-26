@@ -24,11 +24,11 @@ För att börja använda Aspose.Slides måste du installera biblioteket. Så hä
 ### Installationsmetoder
 **Använda .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Använda pakethanteraren:**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Via NuGet Package Manager-gränssnittet:**
 - Öppna ditt projekt i Visual Studio.

@@ -17,17 +17,17 @@
    
    - مدير حزمة NuGet:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
    
    - وحدة تحكم مدير الحزمة:
      ```
-     PM> Install-Package Aspose.Slides
+     PM> Install-Package Aspose.Slides.NET
      ```
    
    - .NET CLI:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. أضف المراجع إلى المساحات المطلوبة في ملف C# الخاص بك:

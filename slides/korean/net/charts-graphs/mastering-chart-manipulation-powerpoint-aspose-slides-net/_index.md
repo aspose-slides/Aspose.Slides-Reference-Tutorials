@@ -28,8 +28,8 @@ Aspose.Slides로 차트 조작을 시작하려면 다음 사항이 필요합니�
 
 ### 환경 설정 요구 사항
 필요한 패키지를 설치하여 환경을 구성하세요.
-- .NET CLI: `dotnet add package Aspose.Slides`
-- 패키지 관리자 콘솔: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- 패키지 관리자 콘솔: `Install-Package Aspose.Slides.NET`
 
 ### 지식 전제 조건
 C#에 대한 기본적인 이해와 PowerPoint 프레젠테이션에 대한 친숙함은 이 튜토리얼을 이해하는 데 도움이 될 것입니다.
@@ -39,12 +39,12 @@ C#에 대한 기본적인 이해와 PowerPoint 프레젠테이션에 대한 친�
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 그래픽 인터페이스 사용자의 경우:

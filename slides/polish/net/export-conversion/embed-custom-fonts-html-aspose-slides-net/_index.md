@@ -24,8 +24,8 @@ Zaczynajmy, ale najpierw upewnij się, że masz niezbędne narzędzia.
 Przed kontynuowaniem upewnij się, że masz:
 - **Środowisko programistyczne .NET**:Visual Studio lub podobne środowisko IDE.
 - **Biblioteka Aspose.Slides**Zainstaluj go korzystając z jednej z poniższych metod:
-  - **Interfejs wiersza poleceń .NET**: Uruchomić `dotnet add package Aspose.Slides`
-  - **Konsola Menedżera Pakietów**: Wykonać `Install-Package Aspose.Slides`
+  - **Interfejs wiersza poleceń .NET**: Uruchomić `dotnet add package Aspose.Slides.NET`
+  - **Konsola Menedżera Pakietów**: Wykonać `Install-Package Aspose.Slides.NET`
   - **Interfejs użytkownika menedżera pakietów NuGet**: Wyszukaj i zainstaluj najnowszą wersję.
 - **Licencja Wiedza**: Zacznij od bezpłatnego okresu próbnego lub uzyskaj tymczasową licencję, aby uzyskać więcej funkcji. Odwiedź [Strona licencyjna Aspose](https://purchase.aspose.com/temporary-license/) Więcej szczegółów.
 
@@ -33,7 +33,7 @@ Przed kontynuowaniem upewnij się, że masz:
 Zainstaluj pakiet Aspose.Slides, jeśli jeszcze go nie ma w Twoim projekcie:
 ```csharp
 // Korzystanie z konsoli Menedżera pakietów NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 Po instalacji zainicjuj Aspose.Slides, dodając te przestrzenie nazw na początku pliku:
 ```csharp

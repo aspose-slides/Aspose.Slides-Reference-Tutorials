@@ -37,12 +37,12 @@ To start using Aspose.Slides, you need to install the necessary packages. Depend
 
 **Using .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Using Package Manager:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Alternatively, search for "Aspose.Slides" in the NuGet Package Manager UI and install it.
@@ -213,7 +213,7 @@ By now, you should be equipped with the knowledge to create directories, add sha
 A powerful library to create, modify, and manage PowerPoint presentations programmatically in .NET applications.
 
 **How do I install Aspose.Slides for .NET?**  
-Use the NuGet Package Manager with the command `Install-Package Aspose.Slides`.
+Use the NuGet Package Manager with the command `Install-Package Aspose.Slides.NET`.
 
 **Can I add custom animations using Aspose.Slides?**  
 Yes, you can define and apply custom animation paths to shapes.

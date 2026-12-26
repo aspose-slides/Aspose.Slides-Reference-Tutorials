@@ -32,12 +32,12 @@ Aspose.Slides를 사용하려면 필요한 패키지를 설치해야 합니다. 
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 또는 NuGet 패키지 관리자 UI에서 "Aspose.Slides"를 검색하여 설치하세요.
@@ -208,7 +208,7 @@ using (Presentation pres = new Presentation())
 .NET 애플리케이션에서 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고, 수정하고, 관리할 수 있는 강력한 라이브러리입니다.
 
 **.NET용 Aspose.Slides를 어떻게 설치하나요?**  
-다음 명령을 사용하여 NuGet 패키지 관리자를 사용하세요. `Install-Package Aspose.Slides`.
+다음 명령을 사용하여 NuGet 패키지 관리자를 사용하세요. `Install-Package Aspose.Slides.NET`.
 
 **Aspose.Slides를 사용하여 사용자 정의 애니메이션을 추가할 수 있나요?**  
 네, 모양에 사용자 정의 애니메이션 경로를 정의하고 적용할 수 있습니다.

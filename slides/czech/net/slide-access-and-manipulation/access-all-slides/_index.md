@@ -18,7 +18,7 @@ Aspose.Slides pro .NET je robustní knihovna, která umožňuje vývojářům vy
 Než začneme, ujistěte se, že máte ve svém projektu nainstalovanou knihovnu Aspose.Slides pro .NET. Můžete si ji stáhnout z webových stránek nebo použít Správce balíčků NuGet:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Načítání prezentace
@@ -122,7 +122,7 @@ této příručce jsme prozkoumali, jak načíst všechny snímky v prezentaci P
 Aspose.Slides pro .NET můžete nainstalovat pomocí Správce balíčků NuGet. Jednoduše spusťte následující příkaz v konzoli Správce balíčků:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Mohu použít Aspose.Slides také k vytváření nových prezentací?

@@ -43,11 +43,11 @@ Az Aspose.Slides for .NET használatának megkezdéséhez kövesse az alábbi te
 ### Telepítési módszerek
 - **.NET parancssori felület**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Csomagkezelő konzol**
   ```
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **NuGet csomagkezelő felhasználói felület**  

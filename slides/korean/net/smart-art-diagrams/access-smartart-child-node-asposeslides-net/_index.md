@@ -37,12 +37,12 @@ Aspose.Slides .NET을 사용하면 슬라이드 프레젠테이션 내에서 Sma
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:**
@@ -138,7 +138,7 @@ Aspose.Slides를 사용하여 .NET에서 프레젠테이션 작업을 하는 경
 ## FAQ 섹션
 
 **질문 1: Aspose.Slides for .NET을 어떻게 설치합니까?**
-A1: NuGet 패키지 관리자를 사용하여 설치하세요. `Install-Package Aspose.Slides`.
+A1: NuGet 패키지 관리자를 사용하여 설치하세요. `Install-Package Aspose.Slides.NET`.
 
 **Q2: 여러 자식 노드에 동시에 접근할 수 있나요?**
 A2: 예, 반복합니다. `ChildNodes` 각 노드를 개별적으로 처리하기 위한 컬렉션입니다.

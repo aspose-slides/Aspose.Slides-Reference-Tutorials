@@ -34,12 +34,12 @@ Configurare correttamente l'ambiente è fondamentale per procedere in modo effic
 
 **Interfaccia della riga di comando .NET:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Console del gestore pacchetti:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet:**

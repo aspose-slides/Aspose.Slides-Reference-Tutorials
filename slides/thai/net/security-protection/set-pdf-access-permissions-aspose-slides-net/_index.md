@@ -37,13 +37,13 @@
 ### การติดตั้งผ่าน CLI
 ใช้คำสั่งนี้เพื่อเพิ่มแพ็กเกจ:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### การติดตั้งผ่านตัวจัดการแพ็คเกจ
 ดำเนินการคำสั่งต่อไปนี้ในคอนโซลตัวจัดการแพ็คเกจ:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### การใช้ UI ของตัวจัดการแพ็คเกจ NuGet

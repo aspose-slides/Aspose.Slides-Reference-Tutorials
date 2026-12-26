@@ -37,11 +37,11 @@ Configurer votre projet avec **Aspose.Slides** C'est simple. Choisissez la méth
 ### Options d'installation
 #### Utilisation de .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 #### Console du gestionnaire de paquets
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 #### Interface utilisateur du gestionnaire de packages NuGet
 Recherchez « Aspose.Slides » dans le gestionnaire de packages NuGet et installez la dernière version.

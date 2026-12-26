@@ -38,12 +38,12 @@ Chcete-li začít vytvářet burzovní grafy, musíte si nejprve do projektu nai
 
 - **Rozhraní příkazového řádku .NET**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 
 - **Konzola Správce balíčků**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **Uživatelské rozhraní Správce balíčků NuGet**Vyhledejte „Aspose.Slides“ a nainstalujte nejnovější verzi přímo z vašeho IDE.

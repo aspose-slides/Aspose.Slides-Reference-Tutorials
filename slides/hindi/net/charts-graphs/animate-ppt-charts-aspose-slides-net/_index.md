@@ -33,12 +33,12 @@ Aspose.Slides for .NET का उपयोग करके चार्ट श�
 
 **.NET CLI का उपयोग करना:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज मैनेजर कंसोल का उपयोग करना:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 वैकल्पिक रूप से, NuGet पैकेज मैनेजर UI में "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।

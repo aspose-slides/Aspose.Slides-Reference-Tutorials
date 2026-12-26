@@ -35,13 +35,13 @@
 ### 使用 .NET CLI
 在终端中运行此命令：
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### 程序包管理器控制台
 在 Visual Studio 的包管理器控制台中执行以下操作：
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet 包管理器 UI

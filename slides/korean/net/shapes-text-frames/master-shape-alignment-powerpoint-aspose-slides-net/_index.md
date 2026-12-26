@@ -43,11 +43,11 @@ Aspose.Slides는 PowerPoint 파일을 프로그래밍 방식으로 조작하는 
 다음 방법 중 하나를 사용하여 프로젝트에 Aspose.Slides를 추가합니다.
 - **.NET CLI 사용:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **패키지 관리자 콘솔:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **NuGet 패키지 관리자 UI**: "Aspose.Slides"를 검색하여 최신 버전을 설치하세요.
 
@@ -165,7 +165,7 @@ Aspose.Slides for .NET을 사용하여 모양 정렬을 완벽하게 구현하�
 ## FAQ 섹션(H2)
 
 **.NET용 Aspose.Slides를 어떻게 설치하나요?**  
-NuGet을 사용하여 설치하세요 `Install-Package Aspose.Slides`.
+NuGet을 사용하여 설치하세요 `Install-Package Aspose.Slides.NET`.
 
 **그룹 모양 내에서 모양을 선택적으로 정렬할 수 있나요?**  
 네, 사용하세요 `AlignShapes` 특정 인덱스를 사용한 방법.

@@ -38,12 +38,12 @@ A diagramjelmagyarázatok testreszabásának megkezdéséhez először be kell �
 
 **A .NET parancssori felület használata:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő konzolon keresztül:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **A NuGet csomagkezelő felhasználói felületén keresztül:**

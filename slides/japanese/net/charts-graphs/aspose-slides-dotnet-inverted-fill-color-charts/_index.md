@@ -29,11 +29,11 @@ Aspose.Slides を使用してグラフを実装する前に、次のものを用
 Aspose.Slides を使い始めるには、プロジェクトにインストールする必要があります。以下の方法があります。
 **.NET CLI の使用:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **パッケージマネージャーの使用:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet パッケージ マネージャー UI の使用:**
 1. IDE で NuGet パッケージ マネージャーを開きます。

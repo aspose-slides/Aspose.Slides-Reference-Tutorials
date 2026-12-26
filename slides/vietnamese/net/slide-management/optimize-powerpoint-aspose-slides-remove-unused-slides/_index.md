@@ -34,12 +34,12 @@ Thiết lập môi trường của bạn một cách chính xác là rất quan 
 
 **.NETCLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Bảng điều khiển quản lý gói:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet:**

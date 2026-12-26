@@ -17,17 +17,17 @@ Kód vytvoří novou prezentaci, přidá obdélníkový tvar na první snímek a
 
 1. Instalace přes Správce balíčků NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Instalace přes .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Instalace přes konzoli Správce balíčků:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Přidejte odkaz do svého projektu:

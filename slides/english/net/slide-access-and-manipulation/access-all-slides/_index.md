@@ -18,7 +18,7 @@ Aspose.Slides for .NET is a robust library that enables developers to create, ma
 Before we begin, make sure you have the Aspose.Slides for .NET library installed in your project. You can download it from the website or use NuGet Package Manager:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Loading a Presentation
@@ -122,7 +122,7 @@ In this guide, we've explored how to retrieve all slides within a PowerPoint pre
 You can install Aspose.Slides for .NET using the NuGet Package Manager. Simply run the following command in the Package Manager Console:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Can I use Aspose.Slides to create new presentations as well?

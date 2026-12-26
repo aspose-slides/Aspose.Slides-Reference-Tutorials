@@ -30,11 +30,11 @@ Sebelum menerapkan fitur ini, pastikan Anda memiliki hal berikut:
 Untuk memulai, Anda perlu menginstal Aspose.Slides for .NET di proyek Anda. Berikut caranya:
 **.KLIK NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Manajer Paket**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Antarmuka Pengguna Pengelola Paket NuGet**
 - Cari "Aspose.Slides" dan instal versi terbaru.

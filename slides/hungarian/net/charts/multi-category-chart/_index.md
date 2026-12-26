@@ -15,13 +15,13 @@ Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók pr
 
 ```csharp
 // Telepítés a NuGet csomagkezelőn keresztül
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Vagy adja hozzá a következő hivatkozást a projektfájljához:
 
 ```xml
-<PackageReference Include="Aspose.Slides" Version="23.2.0" />
+<PackageReference Include="Aspose.Slides.NET" Version="23.2.0" />
 ```
 
 ## Erőforrás

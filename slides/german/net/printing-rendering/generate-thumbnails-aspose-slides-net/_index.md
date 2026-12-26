@@ -37,12 +37,12 @@ Aspose.Slides für .NET kann auf verschiedene Arten installiert werden:
 
 **.NET-CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket-Manager (NuGet-Paket-Manager-Konsole):**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-Paket-Manager-Benutzeroberfläche:**

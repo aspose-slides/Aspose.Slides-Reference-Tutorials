@@ -24,8 +24,8 @@ Låt oss börja, men se först till att du har de nödvändiga verktygen.
 Innan du fortsätter, se till att du har:
 - **.NET-utvecklingsmiljö**Visual Studio eller liknande IDE.
 - **Aspose.Slides-biblioteket**Installera det med någon av metoderna nedan:
-  - **.NET CLI**: Spring `dotnet add package Aspose.Slides`
-  - **Pakethanterarkonsol**: Utför `Install-Package Aspose.Slides`
+  - **.NET CLI**: Spring `dotnet add package Aspose.Slides.NET`
+  - **Pakethanterarkonsol**: Utför `Install-Package Aspose.Slides.NET`
   - **NuGet Package Manager-gränssnitt**Sök och installera den senaste versionen.
 - **Licenskunskap**Börja med en gratis provperiod eller skaffa en tillfällig licens för fler funktioner. Besök [Asposes licenssida](https://purchase.aspose.com/temporary-license/) för detaljer.
 
@@ -33,7 +33,7 @@ Innan du fortsätter, se till att du har:
 Installera Aspose.Slides-paketet om det inte redan finns i ditt projekt:
 ```csharp
 // Använda NuGet Package Manager-konsolen
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 Efter installationen, initiera Aspose.Slides genom att lägga till dessa namnrymder i början av din fil:
 ```csharp

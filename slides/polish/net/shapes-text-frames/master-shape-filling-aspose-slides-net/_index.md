@@ -35,12 +35,12 @@ Rozpoczęcie jest proste. Wykonaj poniższe kroki, aby zintegrować Aspose.Slide
 
 **Korzystanie z interfejsu wiersza poleceń .NET**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menedżer pakietów**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfejs użytkownika menedżera pakietów NuGet**

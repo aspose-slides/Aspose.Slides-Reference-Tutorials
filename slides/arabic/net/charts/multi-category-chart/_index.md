@@ -15,13 +15,13 @@
 
 ```csharp
 // التثبيت عبر مدير الحزم NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 أو قم بإضافة المرجع التالي إلى ملف مشروعك:
 
 ```xml
-<PackageReference Include="Aspose.Slides" Version="23.2.0" />
+<PackageReference Include="Aspose.Slides.NET" Version="23.2.0" />
 ```
 
 ## موارد

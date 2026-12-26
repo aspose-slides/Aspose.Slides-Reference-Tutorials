@@ -32,12 +32,12 @@ Aspose.Slides'ı kullanmaya başlamak için gerekli paketleri yüklemeniz gereki
 
 **.NET CLI kullanımı:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisini Kullanma:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Alternatif olarak, NuGet Paket Yöneticisi kullanıcı arayüzünde "Aspose.Slides" ifadesini arayın ve yükleyin.
@@ -208,7 +208,7 @@ Artık, dizinler oluşturma, animasyonlu şekiller ekleme ve Aspose.Slides for .
 .NET uygulamalarında PowerPoint sunumlarını programlı olarak oluşturmak, değiştirmek ve yönetmek için güçlü bir kütüphane.
 
 **Aspose.Slides for .NET'i nasıl yüklerim?**  
-NuGet Paket Yöneticisini şu komutla kullanın `Install-Package Aspose.Slides`.
+NuGet Paket Yöneticisini şu komutla kullanın `Install-Package Aspose.Slides.NET`.
 
 **Aspose.Slides kullanarak özel animasyonlar ekleyebilir miyim?**  
 Evet, şekillere özel animasyon yolları tanımlayabilir ve uygulayabilirsiniz.

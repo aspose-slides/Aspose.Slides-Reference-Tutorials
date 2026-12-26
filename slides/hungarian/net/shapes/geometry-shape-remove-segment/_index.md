@@ -17,12 +17,12 @@ A geometriai útvonal egy alakzat körvonalát határozza meg pontok és szegmen
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Telepítés .NET CLI-n keresztül:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Adja hozzá a using direktívát a kódjához:

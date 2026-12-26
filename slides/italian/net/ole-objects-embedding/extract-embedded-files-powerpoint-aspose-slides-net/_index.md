@@ -43,12 +43,12 @@ Per iniziare a estrarre i file incorporati dalle presentazioni di PowerPoint, de
 
 **Utilizzando la CLI .NET:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Utilizzo del Gestore Pacchetti:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet:**

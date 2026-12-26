@@ -33,12 +33,12 @@ PowerPointで視覚的に魅力的なグラフを作成することは、効果�
 ### インストール方法
 #### .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### パッケージマネージャー
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### NuGet パッケージ マネージャー UI

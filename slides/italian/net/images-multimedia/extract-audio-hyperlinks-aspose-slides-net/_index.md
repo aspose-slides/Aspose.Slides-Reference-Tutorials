@@ -42,12 +42,12 @@ Per iniziare a estrarre l'audio dai collegamenti ipertestuali, è necessario inn
 
 **Interfaccia della riga di comando .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Console del gestore pacchetti:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet:**

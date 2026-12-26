@@ -39,12 +39,12 @@ Menambahkan Aspose.Slides ke proyek Anda mudah saja. Berikut caranya:
 
 **Menggunakan .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menggunakan Konsol Manajer Paket:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Melalui UI Pengelola Paket NuGet:**

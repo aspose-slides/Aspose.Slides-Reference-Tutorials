@@ -33,12 +33,12 @@ A betűtípusok Aspose.Slides használatával történő kezeléséhez kövesse 
 
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület**
@@ -133,7 +133,7 @@ Készen áll a következő lépésre? Alkalmazza ezeket a technikákat projektje
 ## GYIK szekció
 
 **Hogyan telepíthetem az Aspose.Slides-t Linuxra?**  
-Használja a .NET parancssori felületet a következőkkel: `dotnet add package Aspose.Slides` vagy a kívánt csomagkezelőd.
+Használja a .NET parancssori felületet a következőkkel: `dotnet add package Aspose.Slides.NET` vagy a kívánt csomagkezelőd.
 
 **Kezelhetem a betűtípusokat PDF-ekben az Aspose.Slides segítségével?**  
 Igen, az Aspose egy dedikált könyvtárat is kínál a PDF betűtípusok kezeléséhez.

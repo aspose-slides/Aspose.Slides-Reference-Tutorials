@@ -38,12 +38,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **مدير الحزم**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **واجهة مستخدم مدير الحزم NuGet**
@@ -158,7 +158,7 @@ System.Console.WriteLine("Output Directory: " + outputDir);
 ## قسم الأسئلة الشائعة
 
 **س1: كيف أقوم بتثبيت Aspose.Slides في مشروع .NET الخاص بي؟**
-A1: قم بتثبيته باستخدام .NET CLI أو Package Manager أو NuGet Package Manager UI باستخدام الأمر `dotnet add package Aspose.Slides`.
+A1: قم بتثبيته باستخدام .NET CLI أو Package Manager أو NuGet Package Manager UI باستخدام الأمر `dotnet add package Aspose.Slides.NET`.
 
 **س2: هل يمكنني تعديل خصائص الجدول بعد استرجاعها؟**
 ج2: نعم، بمجرد الوصول إلى إعدادات تنسيق الجدول، يمكنك تعديلها برمجيًا حسب الحاجة.

@@ -43,11 +43,11 @@ Az Aspose.Slides egy sokoldalú könyvtár, amely fokozza a PowerPoint fájlok p
 Adja hozzá az Aspose.Slides fájlt a projekthez az alábbi módszerek egyikével:
 - **.NET parancssori felület használata:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Csomagkezelő konzol:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **NuGet csomagkezelő felhasználói felület**Keresd meg az „Aspose.Slides” fájlt, és telepítsd a legújabb verziót.
 
@@ -165,7 +165,7 @@ Készen állsz arra, hogy prezentációs készségeidet a következő szintre em
 ## GYIK szekció (H2)
 
 **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
-Telepítse NuGet segítségével `Install-Package Aspose.Slides`.
+Telepítse NuGet segítségével `Install-Package Aspose.Slides.NET`.
 
 **Szelektíven igazíthatom az alakzatokat egy csoportos alakzaton belül?**  
 Igen, használd a `AlignShapes` metódus specifikus indexekkel.

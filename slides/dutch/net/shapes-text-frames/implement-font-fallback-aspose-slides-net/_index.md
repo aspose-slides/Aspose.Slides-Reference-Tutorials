@@ -27,8 +27,8 @@ Laten we beginnen met het doornemen van de vereisten.
 Voordat u begint, zorg ervoor dat u het volgende heeft:
 
 - **Aspose.Slides voor .NET** Bibliotheek geïnstalleerd. Installeer met een van de volgende methoden:
-  - **.NET CLI**: Loop `dotnet add package Aspose.Slides`
-  - **Pakketbeheerder**: Uitvoeren `Install-Package Aspose.Slides`
+  - **.NET CLI**: Loop `dotnet add package Aspose.Slides.NET`
+  - **Pakketbeheerder**: Uitvoeren `Install-Package Aspose.Slides.NET`
   - **NuGet Package Manager-gebruikersinterface**: Zoek en installeer de nieuwste versie.
 - Een ontwikkelomgeving ingericht met .NET Core of .NET Framework (versie 4.5 of hoger).
 - Basiskennis van C#-programmering.

@@ -25,11 +25,11 @@
 设置 Aspose.Slides 非常简单，您可以使用各种方法将其添加到您的项目中：
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **包管理器**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 包管理器 UI**
 搜索“Aspose.Slides”并安装最新版本。

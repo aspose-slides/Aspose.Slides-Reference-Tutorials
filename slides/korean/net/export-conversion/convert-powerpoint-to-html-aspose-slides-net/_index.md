@@ -40,12 +40,12 @@ Aspose.Slides for .NET이 필요합니다. 이 라이브러리는 프레젠테�
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자를 통해:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:** 

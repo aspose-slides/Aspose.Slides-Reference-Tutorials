@@ -38,12 +38,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Διαχειριστής πακέτων**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Διεπαφή χρήστη του διαχειριστή πακέτων NuGet**
@@ -158,7 +158,7 @@ System.Console.WriteLine("Output Directory: " + outputDir);
 ## Ενότητα Συχνών Ερωτήσεων
 
 **Ε1: Πώς μπορώ να εγκαταστήσω το Aspose.Slides στο έργο .NET μου;**
-A1: Εγκαταστήστε το χρησιμοποιώντας το .NET CLI, το Package Manager ή το NuGet Package Manager UI με την εντολή `dotnet add package Aspose.Slides`.
+A1: Εγκαταστήστε το χρησιμοποιώντας το .NET CLI, το Package Manager ή το NuGet Package Manager UI με την εντολή `dotnet add package Aspose.Slides.NET`.
 
 **Ε2: Μπορώ να τροποποιήσω τις ιδιότητες του πίνακα μετά την ανάκτησή τους;**
 A2: Ναι, αφού αποκτήσετε πρόσβαση στις ρυθμίσεις μορφοποίησης ενός πίνακα, μπορείτε να τις προσαρμόσετε μέσω προγραμματισμού, όπως απαιτείται.

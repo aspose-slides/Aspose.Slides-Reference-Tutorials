@@ -40,12 +40,12 @@ Projenizde Aspose.Slides for .NET'i kullanmak için onu yüklemeniz gerekir. Bun
 
 **.NET CLI kullanımı:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisini Kullanma:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:**

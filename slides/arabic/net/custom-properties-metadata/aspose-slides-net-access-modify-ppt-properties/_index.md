@@ -35,13 +35,13 @@
 **.NET CLI**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **وحدة تحكم مدير الحزم**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **واجهة مستخدم مدير الحزم NuGet**
@@ -215,7 +215,7 @@ documentInfo.WriteBindedPresentation(resultPath);
 ### قسم الأسئلة الشائعة
 
 **س1: كيف أقوم بتثبيت Aspose.Slides لـ .NET في Visual Studio؟**
-- استخدم NuGet Package Manager أو أمر CLI `dotnet add package Aspose.Slides`.
+- استخدم NuGet Package Manager أو أمر CLI `dotnet add package Aspose.Slides.NET`.
 
 **س2: هل يمكنني تعديل كافة خصائص المستند باستخدام Aspose.Slides؟**
 - على الرغم من أنه يمكنك تعديل بعض الخصائص المنطقية، إلا أن البعض الآخر يكون للقراءة فقط.

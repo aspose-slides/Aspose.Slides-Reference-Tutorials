@@ -17,17 +17,17 @@ Aspose.Slides för .NET erbjuder kraftfulla funktioner för att skapa animerade 
 
    NuGet-pakethanterare:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Pakethanterarkonsol:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET CLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Lägg till de namnrymder som krävs i din C#-kod:

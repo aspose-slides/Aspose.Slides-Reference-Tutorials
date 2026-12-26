@@ -30,11 +30,11 @@ Prima di implementare questa funzionalità, assicurati di disporre di quanto seg
 Per iniziare, devi installare Aspose.Slides per .NET nel tuo progetto. Ecco come fare:
 **Interfaccia a riga di comando .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Gestore dei pacchetti**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfaccia utente del gestore pacchetti NuGet**
 - Cerca "Aspose.Slides" e installa la versione più recente.

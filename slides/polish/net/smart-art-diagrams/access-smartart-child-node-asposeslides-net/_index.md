@@ -37,12 +37,12 @@ Aby rozpocząć, musisz zainstalować Aspose.Slides dla .NET w swoim projekcie. 
 
 **Interfejs wiersza poleceń .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsola Menedżera Pakietów:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfejs użytkownika Menedżera pakietów NuGet:**
@@ -138,7 +138,7 @@ Rozważ głębsze zanurzenie się w dokumentacji biblioteki, aby odkryć więcej
 ## Sekcja FAQ
 
 **P1: Jak zainstalować Aspose.Slides dla platformy .NET?**
-A1: Zainstaluj go za pomocą Menedżera pakietów NuGet, używając `Install-Package Aspose.Slides`.
+A1: Zainstaluj go za pomocą Menedżera pakietów NuGet, używając `Install-Package Aspose.Slides.NET`.
 
 **P2: Czy mogę uzyskać dostęp do wielu węzłów podrzędnych jednocześnie?**
 A2: Tak, powtórz `ChildNodes` kolekcja umożliwiająca indywidualne przetwarzanie każdego węzła.

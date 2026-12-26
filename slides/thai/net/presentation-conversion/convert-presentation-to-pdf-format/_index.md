@@ -26,7 +26,7 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีอัน
 ในการเริ่มต้น ให้สร้างโปรเจ็กต์ .NET ใหม่ใน Visual Studio และติดตั้งแพ็กเกจ Aspose.Slides NuGet เปิดคอนโซลตัวจัดการแพ็กเกจ NuGet และเรียกใช้คำสั่งต่อไปนี้:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## การโหลดงานนำเสนอ

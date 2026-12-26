@@ -37,12 +37,12 @@ Om deze functionaliteit te implementeren, moet u eerst Aspose.Slides voor .NET i
 
 **.NET CLI gebruiken**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheer gebruiken**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gebruikersinterface**

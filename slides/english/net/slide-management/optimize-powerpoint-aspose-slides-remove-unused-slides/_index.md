@@ -39,12 +39,12 @@ Setting up your environment correctly is crucial to follow along effectively. Le
 
 **.NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager Console:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI:**

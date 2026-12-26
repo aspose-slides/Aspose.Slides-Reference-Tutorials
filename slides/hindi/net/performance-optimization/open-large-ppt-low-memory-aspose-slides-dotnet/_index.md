@@ -29,11 +29,11 @@
 आरंभ करने के लिए, आपको Aspose.Slides लाइब्रेरी स्थापित करनी होगी। आप इसे विभिन्न तरीकों से कर सकते हैं:
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **पैकेज मैनेजर कंसोल (विजुअल स्टूडियो)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI**
 "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।

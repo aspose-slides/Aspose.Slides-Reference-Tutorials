@@ -28,11 +28,11 @@ Microsoft PowerPoint에서 데이터를 효과적으로 표현하려면 시각�
 Aspose.Slides를 시작하려면 라이브러리를 설치해야 합니다. 다음과 같은 몇 가지 방법을 소개합니다.
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI**
 - Visual Studio에서 프로젝트를 엽니다.

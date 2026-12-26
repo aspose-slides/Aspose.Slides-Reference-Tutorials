@@ -15,12 +15,12 @@ Aspose.Slides für .NET ist eine leistungsstarke API, mit der Entwickler PowerPo
 
 1. Installieren Sie über den NuGet-Paketmanager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Oder über die .NET-CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Fügen Sie Ihrer C#-Datei den folgenden Namespace hinzu:

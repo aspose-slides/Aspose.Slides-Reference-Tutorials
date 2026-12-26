@@ -24,11 +24,11 @@ Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 - **Aspose.Slides .NET Kütüphanesi için**Bu kütüphaneyi paket yöneticilerinden birini kullanarak kurun:
   - **.NET Komut Satırı Arayüzü**:
     ```bash
-    dotnet add package Aspose.Slides
+    dotnet add package Aspose.Slides.NET
     ```
   - **Paket Yöneticisi**:
     ```powershell
-    Install-Package Aspose.Slides
+    Install-Package Aspose.Slides.NET
     ```
   - **NuGet Paket Yöneticisi Kullanıcı Arayüzü**: "Aspose.Slides"ı arayın ve en son sürümü yükleyin.
 - **Çevre Kurulumu**:Visual Studio veya VS Code gibi uyumlu bir .NET geliştirme ortamına sahip olduğunuzdan emin olun.

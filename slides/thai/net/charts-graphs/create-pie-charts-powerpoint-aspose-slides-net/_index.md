@@ -34,12 +34,12 @@ Aspose.Slides เป็นไลบรารีอันทรงพลังท
 
 **การใช้ .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **การใช้คอนโซลตัวจัดการแพ็คเกจ:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **UI ตัวจัดการแพ็กเกจ NuGet:**

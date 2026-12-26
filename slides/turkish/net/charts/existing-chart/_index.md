@@ -15,12 +15,12 @@ Aspose.Slides for .NET, PowerPoint sunumlarını programatik olarak oluşturmak 
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Veya .NET CLI kullanarak:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Aşağıdaki using yönergelerini ekleyin:

@@ -17,12 +17,12 @@ Der Code erstellt eine neue Präsentation mit einer Tabelle auf der ersten Folie
 
 1. Installieren Sie über den NuGet-Paketmanager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Oder installieren Sie über die .NET-CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Fügen Sie Ihrem Code einen Namespace hinzu:

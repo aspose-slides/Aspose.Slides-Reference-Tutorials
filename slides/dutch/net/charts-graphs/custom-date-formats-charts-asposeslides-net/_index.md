@@ -44,13 +44,13 @@ Om aan de slag te gaan met Aspose.Slides voor .NET, volgt u deze installatie-ins
 **.NET CLI**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerder**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gebruikersinterface**

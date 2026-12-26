@@ -35,12 +35,12 @@ Aspose.Slides의 기능을 살펴보려면 C# 프로그래밍에 대한 기본�
 
 **.NET CLI 사용**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**

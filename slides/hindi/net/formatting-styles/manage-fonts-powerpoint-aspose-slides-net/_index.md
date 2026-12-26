@@ -33,12 +33,12 @@ Aspose.Slides का उपयोग करके फ़ॉन्ट प्र�
 
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI**
@@ -133,7 +133,7 @@ Aspose.Slides और फ़ॉन्ट्स के साथ काम कर�
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
 **मैं Linux पर Aspose.Slides कैसे स्थापित करूं?**  
-.NET CLI का उपयोग करें `dotnet add package Aspose.Slides` या अपने पसंदीदा पैकेज प्रबंधक.
+.NET CLI का उपयोग करें `dotnet add package Aspose.Slides.NET` या अपने पसंदीदा पैकेज प्रबंधक.
 
 **क्या मैं Aspose.Slides का उपयोग करके PDF में फ़ॉन्ट प्रबंधित कर सकता हूँ?**  
 हां, Aspose PDF फ़ॉन्ट प्रबंधन के लिए एक समर्पित लाइब्रेरी भी प्रदान करता है।

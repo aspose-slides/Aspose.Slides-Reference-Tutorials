@@ -28,8 +28,8 @@ Aspose.Slides ile grafikleri düzenlemeye başlamak için şunlara sahip olduğu
 
 ### Çevre Kurulum Gereksinimleri
 Gerekli paketleri yükleyerek ortamınızı yapılandırın:
-- .NET Komut Satırı Arayüzü: `dotnet add package Aspose.Slides`
-- Paket Yöneticisi Konsolu: `Install-Package Aspose.Slides`
+- .NET Komut Satırı Arayüzü: `dotnet add package Aspose.Slides.NET`
+- Paket Yöneticisi Konsolu: `Install-Package Aspose.Slides.NET`
 
 ### Bilgi Önkoşulları
 Bu eğitimi anlamak için C# konusunda temel bir anlayışa ve PowerPoint sunumlarına aşinalığa sahip olmanız gerekecektir.
@@ -39,12 +39,12 @@ Kurulumu basittir. Tercih ettiğiniz yöntemi kullanarak yükleyin:
 
 **.NET Komut Satırı Arayüzü:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Grafiksel arayüz kullanıcıları için:

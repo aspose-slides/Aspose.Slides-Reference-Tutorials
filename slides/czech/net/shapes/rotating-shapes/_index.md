@@ -17,12 +17,12 @@ Aspose.Slides můžete programově přidávat do snímků různé tvary a apliko
 
 1. Instalace přes Správce balíčků NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Instalace přes .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Přidejte do kódu direktivu using:

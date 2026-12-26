@@ -17,12 +17,12 @@ Aspose.Slides for .NET 提供了以程式設計方式建立和操作 PowerPoint 
 
    - 透過 NuGet 套件管理器：
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
    
    - 透過 .NET CLI：
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. 將必要的 using 指令新增至您的 C# 檔案：

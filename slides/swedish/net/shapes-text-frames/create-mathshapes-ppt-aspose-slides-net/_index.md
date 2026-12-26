@@ -36,12 +36,12 @@ Innan vi kan börja koda måste du konfigurera din miljö med det nödvändiga b
 ### Installationsalternativ
 **Använda .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Använda pakethanterarkonsolen:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-pakethanterarens användargränssnitt:** Sök efter "Aspose.Slides" och installera den senaste versionen.

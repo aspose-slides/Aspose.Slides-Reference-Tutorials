@@ -33,12 +33,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Менеджер пакетов**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Пользовательский интерфейс диспетчера пакетов NuGet**
@@ -133,7 +133,7 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 ## Раздел часто задаваемых вопросов
 
 1. **Как установить Aspose.Slides на Linux?**
-   - Используйте .NET CLI с `dotnet add package Aspose.Slides` или предпочитаемый вами менеджер пакетов.
+   - Используйте .NET CLI с `dotnet add package Aspose.Slides.NET` или предпочитаемый вами менеджер пакетов.
 2. **Можно ли управлять шрифтами в PDF-файлах с помощью Aspose.Slides?**
    - Да, Aspose также предлагает специальную библиотеку для управления шрифтами PDF.
 3. **Что делать, если шрифт не указан в полученном массиве шрифтов?**

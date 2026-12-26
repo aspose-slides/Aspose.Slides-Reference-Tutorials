@@ -35,13 +35,13 @@
 **.NET सीएलआई**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक कंसोल**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI**
@@ -215,7 +215,7 @@ Aspose.Slides के साथ काम करते समय, इन सर�
 ### अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
 **प्रश्न 1: मैं Visual Studio में .NET के लिए Aspose.Slides कैसे स्थापित करूं?**
-- NuGet पैकेज मैनेजर या CLI कमांड का उपयोग करें `dotnet add package Aspose.Slides`.
+- NuGet पैकेज मैनेजर या CLI कमांड का उपयोग करें `dotnet add package Aspose.Slides.NET`.
 
 **प्रश्न 2: क्या मैं Aspose.Slides के साथ सभी दस्तावेज़ गुणों को संशोधित कर सकता हूँ?**
 - यद्यपि आप कुछ बूलियन गुणों को संशोधित कर सकते हैं, अन्य केवल पढ़ने के लिए ही हैं।

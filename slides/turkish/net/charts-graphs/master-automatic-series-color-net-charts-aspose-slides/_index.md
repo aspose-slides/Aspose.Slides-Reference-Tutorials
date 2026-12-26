@@ -37,12 +37,12 @@ C# programlamanın temel bir anlayışına sahip olmanız önerilir. .NET proje 
 ### Kurulum Talimatları
 **.NET CLI kullanımı:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu Üzerinden:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:**

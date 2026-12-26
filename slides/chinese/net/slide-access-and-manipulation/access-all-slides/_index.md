@@ -18,7 +18,7 @@ Aspose.Slides for .NET 是一个强大的库，使开发人员能够在其 .NET 
 在开始之前，请确保您的项目中已安装 Aspose.Slides for .NET 库。您可以从官网下载，也可以使用 NuGet 包管理器：
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## 加载演示文稿
@@ -122,7 +122,7 @@ class Program
 您可以使用 NuGet 包管理器安装 Aspose.Slides for .NET。只需在包管理器控制台中运行以下命令：
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### 我也可以使用 Aspose.Slides 来创建新的演示文稿吗？

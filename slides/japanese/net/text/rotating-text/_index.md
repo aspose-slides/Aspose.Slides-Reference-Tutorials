@@ -18,13 +18,13 @@ Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログ�
    NuGet パッケージ マネージャーを使用して Aspose.Slides パッケージをインストールします。
    
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
    
    または、.NET CLI を使用します。
    
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. 参照を追加する

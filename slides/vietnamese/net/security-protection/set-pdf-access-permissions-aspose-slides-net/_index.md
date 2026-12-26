@@ -37,13 +37,13 @@ Trước khi tìm hiểu mã, hãy đảm bảo Aspose.Slides đã được cài
 ### Cài đặt thông qua CLI
 Sử dụng lệnh này để thêm gói:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Cài đặt thông qua Trình quản lý gói
 Thực hiện lệnh sau trong Bảng điều khiển quản lý gói:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Sử dụng NuGet Package Manager UI

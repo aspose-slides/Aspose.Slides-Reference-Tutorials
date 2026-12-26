@@ -33,12 +33,12 @@ Innan vi börjar koda, låt oss konfigurera Aspose.Slides-biblioteket i ditt pro
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakethanterarkonsol**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gränssnitt**Sök efter "Aspose.Slides" och klicka på knappen Installera.

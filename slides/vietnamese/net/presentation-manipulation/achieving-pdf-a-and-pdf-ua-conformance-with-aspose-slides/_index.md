@@ -27,7 +27,7 @@ Trước khi đi sâu vào chi tiết để đạt được sự tuân thủ PDF
 
 ```csharp
 // Cài đặt gói Aspose.Slides thông qua NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Đang tải các tập tin trình bày
@@ -110,7 +110,7 @@ presentation.Save("accessible_output.pdf", SaveFormat.Pdf, pdfOptions);
 Bạn có thể cài đặt Aspose.Slides cho .NET bằng NuGet. Chỉ cần chạy lệnh sau trong NuGet Package Manager Console của bạn:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Tôi có thể xác thực tính tuân thủ của bài thuyết trình trước khi chuyển đổi không?

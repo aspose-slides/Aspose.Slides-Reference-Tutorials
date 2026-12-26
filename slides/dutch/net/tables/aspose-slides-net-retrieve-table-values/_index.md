@@ -38,12 +38,12 @@ Om Aspose.Slides te gebruiken voor het ophalen van effectieve tabelwaarden, moet
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerder**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gebruikersinterface**
@@ -158,7 +158,7 @@ Als volgende stap kunt u overwegen om de extra functies van Aspose.Slides te ver
 ## FAQ-sectie
 
 **V1: Hoe installeer ik Aspose.Slides in mijn .NET-project?**
-A1: Installeer het met behulp van de .NET CLI, Package Manager of NuGet Package Manager UI met de opdracht `dotnet add package Aspose.Slides`.
+A1: Installeer het met behulp van de .NET CLI, Package Manager of NuGet Package Manager UI met de opdracht `dotnet add package Aspose.Slides.NET`.
 
 **V2: Kan ik tabeleigenschappen wijzigen nadat ik ze heb opgehaald?**
 A2: Ja, zodra u de opmaakinstellingen van een tabel hebt geopend, kunt u deze indien nodig programmatisch aanpassen.

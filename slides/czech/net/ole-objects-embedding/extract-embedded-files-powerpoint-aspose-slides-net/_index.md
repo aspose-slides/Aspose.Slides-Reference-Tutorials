@@ -43,12 +43,12 @@ Chcete-li začít extrahovat vložené soubory z prezentací v PowerPointu, mus�
 
 **Použití rozhraní .NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Používání Správce balíčků:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet:**

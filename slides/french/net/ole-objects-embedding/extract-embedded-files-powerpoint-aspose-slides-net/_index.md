@@ -43,12 +43,12 @@ Pour commencer à extraire des fichiers intégrés à partir de présentations P
 
 **Utilisation de l'interface de ligne de commande .NET :**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Utilisation du gestionnaire de paquets :**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interface utilisateur du gestionnaire de packages NuGet :**

@@ -32,12 +32,12 @@ Trước khi bắt đầu, bạn cần thiết lập thư viện Aspose.Slides t
 
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Trình quản lý gói**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**: 

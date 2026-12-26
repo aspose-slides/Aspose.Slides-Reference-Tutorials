@@ -35,13 +35,13 @@ Başlamak için Aspose.Slides'ı projenize entegre edin. İşte nasıl:
 **.NET Komut Satırı Arayüzü**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü**
@@ -215,7 +215,7 @@ Sonraki adımlar? Şu adreste bulunan kapsamlı belgeleri inceleyin: [Aspose.Sli
 ### SSS Bölümü
 
 **S1: Visual Studio'da .NET için Aspose.Slides'ı nasıl yüklerim?**
-- NuGet Paket Yöneticisini veya CLI komutunu kullanın `dotnet add package Aspose.Slides`.
+- NuGet Paket Yöneticisini veya CLI komutunu kullanın `dotnet add package Aspose.Slides.NET`.
 
 **S2: Aspose.Slides ile tüm belge özelliklerini değiştirebilir miyim?**
 - Bazı Boole özelliklerini değiştirebilirsiniz ancak bazıları salt okunurdur.

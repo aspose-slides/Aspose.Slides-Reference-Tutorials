@@ -38,12 +38,12 @@ C# में ऑब्जेक्ट-ओरिएंटेड प्रोग�
 
 **.NET CLI का उपयोग करना:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज मैनेजर का उपयोग करना:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 वैकल्पिक रूप से, "Aspose.Slides" को खोजने और स्थापित करने के लिए Visual Studio में NuGet पैकेज मैनेजर UI का उपयोग करें।

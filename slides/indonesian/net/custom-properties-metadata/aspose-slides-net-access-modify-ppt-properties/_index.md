@@ -35,13 +35,13 @@ Untuk memulai, integrasikan Aspose.Slides ke dalam proyek Anda. Berikut caranya:
 **.KLIK NET**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsol Pengelola Paket**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet**
@@ -215,7 +215,7 @@ Langkah selanjutnya? Jelajahi dokumentasi lengkap yang tersedia di [Dokumentasi 
 ### Bagian FAQ
 
 **Q1: Bagaimana cara menginstal Aspose.Slides untuk .NET di Visual Studio?**
-- Gunakan NuGet Package Manager atau perintah CLI `dotnet add package Aspose.Slides`.
+- Gunakan NuGet Package Manager atau perintah CLI `dotnet add package Aspose.Slides.NET`.
 
 **Q2: Dapatkah saya mengubah semua properti dokumen dengan Aspose.Slides?**
 - Meskipun Anda dapat mengubah beberapa properti Boolean, properti lainnya bersifat baca-saja.

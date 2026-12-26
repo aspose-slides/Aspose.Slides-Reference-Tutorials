@@ -45,12 +45,12 @@ Aspose.Slides for .NET ile başlamak için öncelikle kütüphaneyi yüklemeniz 
 
 **.NET Komut Satırı Arayüzü**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü**

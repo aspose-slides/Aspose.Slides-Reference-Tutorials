@@ -15,13 +15,13 @@
 
 ```csharp
 // Εγκατάσταση μέσω του NuGet Package Manager
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Ή προσθέστε την ακόλουθη αναφορά στο αρχείο του έργου σας:
 
 ```xml
-<PackageReference Include="Aspose.Slides" Version="23.2.0" />
+<PackageReference Include="Aspose.Slides.NET" Version="23.2.0" />
 ```
 
 ## Πόροι

@@ -24,11 +24,11 @@ Trước khi bắt đầu, hãy đảm bảo bạn đã chuẩn bị những th�
 ### Phương pháp cài đặt
 **Sử dụng .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Sử dụng Trình quản lý gói:**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Thông qua Giao diện người dùng của Trình quản lý gói NuGet:**
 - Mở dự án của bạn trong Visual Studio.

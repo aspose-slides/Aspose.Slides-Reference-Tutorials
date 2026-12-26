@@ -39,12 +39,12 @@ Chcete-li použít Aspose.Slides, integrujte jej do svého projektu takto:
 
 **Použití rozhraní .NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Používání Správce balíčků:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet:**

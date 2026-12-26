@@ -33,12 +33,12 @@ Az Aspose.Slides használatának megkezdése egyszerű:
 
 **Telepítés .NET CLI használatával:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő konzol használata:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület**Keresd meg az „Aspose.Slides” fájlt, és telepítsd a legújabb verziót.

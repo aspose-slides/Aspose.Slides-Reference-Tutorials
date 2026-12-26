@@ -36,12 +36,12 @@ Az Aspose.Slides .NET-es verziójának használatához telepítenie kell a proje
 
 **.NET parancssori felület**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő konzol**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület**

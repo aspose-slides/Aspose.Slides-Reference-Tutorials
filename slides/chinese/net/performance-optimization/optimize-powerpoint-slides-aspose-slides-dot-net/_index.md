@@ -24,8 +24,8 @@
 
 在开始之前，请确保您已：
 - **Aspose.Slides for .NET** 已安装。请根据您的偏好选择安装方法：
-  - **.NET CLI**： `dotnet add package Aspose.Slides`
-  - **程序包管理器控制台**： `Install-Package Aspose.Slides`
+  - **.NET CLI**： `dotnet add package Aspose.Slides.NET`
+  - **程序包管理器控制台**： `Install-Package Aspose.Slides.NET`
   - **NuGet 包管理器 UI**：搜索并安装最新版本。
 - 对 .NET 编程概念（例如类和方法）有基本的了解。
 

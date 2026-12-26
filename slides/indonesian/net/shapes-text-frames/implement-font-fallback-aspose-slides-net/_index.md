@@ -27,8 +27,8 @@ Mari kita mulai dengan meninjau prasyaratnya.
 Sebelum memulai, pastikan Anda memiliki:
 
 - **Aspose.Slides untuk .NET** pustaka terinstal. Instal menggunakan salah satu metode berikut:
-  - **.KLIK NET**: Berlari `dotnet add package Aspose.Slides`
-  - **Manajer Paket**: Eksekusi `Install-Package Aspose.Slides`
+  - **.KLIK NET**: Berlari `dotnet add package Aspose.Slides.NET`
+  - **Manajer Paket**: Eksekusi `Install-Package Aspose.Slides.NET`
   - **Antarmuka Pengguna Pengelola Paket NuGet**: Cari dan instal versi terbaru.
 - Lingkungan pengembangan yang disiapkan dengan .NET Core atau .NET Framework (versi 4.5 atau lebih baru).
 - Pemahaman dasar tentang pemrograman C#.

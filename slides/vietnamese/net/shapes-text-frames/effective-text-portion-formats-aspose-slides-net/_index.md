@@ -33,12 +33,12 @@ Trước khi triển khai tìm kiếm định dạng hiệu quả, hãy đảm b
 
 **Sử dụng .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Package Manager Console:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Thông qua Giao diện người dùng của Trình quản lý gói NuGet:** 
@@ -121,7 +121,7 @@ Bước tiếp theo, hãy khám phá thêm các chức năng của Aspose.Slides
 Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình mà không cần Microsoft Office trên máy chủ.
 
 **2. Làm thế nào để cài đặt Aspose.Slides cho .NET vào dự án của tôi?**
-Cài đặt nó thông qua NuGet Package Manager bằng cách sử dụng `Install-Package Aspose.Slides` hoặc thông qua .NET CLI với `dotnet add package Aspose.Slides`.
+Cài đặt nó thông qua NuGet Package Manager bằng cách sử dụng `Install-Package Aspose.Slides.NET` hoặc thông qua .NET CLI với `dotnet add package Aspose.Slides.NET`.
 
 **3. Tôi có thể chỉnh sửa các bài thuyết trình PowerPoint hiện có bằng Aspose.Slides không?**
 Có, bạn có thể tải, chỉnh sửa và lưu các bài thuyết trình hiện có theo chương trình.

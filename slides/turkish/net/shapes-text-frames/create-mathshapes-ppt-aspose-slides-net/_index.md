@@ -36,12 +36,12 @@ Kodlamaya başlamadan önce, gerekli kütüphaneyle ortamınızı ayarlamanız g
 ### Kurulum Seçenekleri
 **.NET CLI kullanımı:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolunu Kullanma:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:** "Aspose.Slides"ı arayın ve en son sürümü yükleyin.

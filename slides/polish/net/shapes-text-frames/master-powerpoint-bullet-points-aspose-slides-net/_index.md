@@ -32,12 +32,12 @@ Zintegruj Aspose.Slides ze swoim projektem za pomocą różnych menedżerów pak
 
 **Korzystanie z interfejsu wiersza poleceń .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsola Menedżera Pakietów w programie Visual Studio:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfejs użytkownika Menedżera pakietów NuGet:**

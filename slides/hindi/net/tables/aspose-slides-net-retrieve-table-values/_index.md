@@ -38,12 +38,12 @@ PowerPoint फ़ाइलों में तालिकाओं के भ�
 
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI**
@@ -158,7 +158,7 @@ System.Console.WriteLine("Output Directory: " + outputDir);
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
 **प्रश्न 1: मैं अपने .NET प्रोजेक्ट में Aspose.Slides कैसे स्थापित करूं?**
-A1: इसे .NET CLI, पैकेज मैनेजर, या NuGet पैकेज मैनेजर UI का उपयोग करके कमांड के साथ इंस्टॉल करें `dotnet add package Aspose.Slides`.
+A1: इसे .NET CLI, पैकेज मैनेजर, या NuGet पैकेज मैनेजर UI का उपयोग करके कमांड के साथ इंस्टॉल करें `dotnet add package Aspose.Slides.NET`.
 
 **प्रश्न 2: क्या मैं तालिका गुणों को पुनः प्राप्त करने के बाद उन्हें संशोधित कर सकता हूँ?**
 उत्तर2: हां, एक बार जब आप किसी तालिका की प्रारूप सेटिंग तक पहुंच जाते हैं, तो आप उन्हें आवश्यकतानुसार प्रोग्रामेटिक रूप से समायोजित कर सकते हैं।

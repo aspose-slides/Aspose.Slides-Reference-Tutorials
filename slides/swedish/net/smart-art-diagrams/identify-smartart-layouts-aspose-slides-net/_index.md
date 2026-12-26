@@ -36,12 +36,12 @@ Innan du börjar med kod måste du installera Aspose.Slides för .NET i din utve
 
 - **.NET CLI**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 
 - **Pakethanterare**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **NuGet Package Manager-gränssnitt**Sök efter "Aspose.Slides" och installera den senaste versionen.

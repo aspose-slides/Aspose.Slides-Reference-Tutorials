@@ -27,8 +27,8 @@ Kezdjük az előfeltételek áttekintésével.
 Kezdés előtt győződjön meg arról, hogy rendelkezik a következőkkel:
 
 - **Aspose.Slides .NET-hez** könyvtár telepítve. Telepítse az alábbi módszerek bármelyikével:
-  - **.NET parancssori felület**: Futás `dotnet add package Aspose.Slides`
-  - **Csomagkezelő**Végrehajtás `Install-Package Aspose.Slides`
+  - **.NET parancssori felület**: Futás `dotnet add package Aspose.Slides.NET`
+  - **Csomagkezelő**Végrehajtás `Install-Package Aspose.Slides.NET`
   - **NuGet csomagkezelő felhasználói felület**: Keresse meg és telepítse a legújabb verziót.
 - .NET Core vagy .NET Framework (4.5-ös vagy újabb verzió) verzióval beállított fejlesztői környezet.
 - C# programozás alapjainak ismerete.

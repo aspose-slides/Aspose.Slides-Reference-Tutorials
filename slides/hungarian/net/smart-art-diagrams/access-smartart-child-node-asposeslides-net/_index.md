@@ -37,12 +37,12 @@ A kezdéshez telepítened kell az Aspose.Slides for .NET csomagot a projektedbe.
 
 **.NET parancssori felület:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő konzol:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:**
@@ -138,7 +138,7 @@ Most már megtanultad, hogyan férhetsz hozzá egy adott gyermekcsomóponthoz eg
 ## GYIK szekció
 
 **1. kérdés: Hogyan telepíthetem az Aspose.Slides for .NET programot?**
-V1: Telepítse a NuGet csomagkezelőn keresztül a következővel: `Install-Package Aspose.Slides`.
+V1: Telepítse a NuGet csomagkezelőn keresztül a következővel: `Install-Package Aspose.Slides.NET`.
 
 **2. kérdés: Hozzáférhetek több gyermekcsomóponthoz egyszerre?**
 A2: Igen, ismételje meg a következőt: `ChildNodes` gyűjtemény az egyes csomópontok egyenkénti feldolgozásához.

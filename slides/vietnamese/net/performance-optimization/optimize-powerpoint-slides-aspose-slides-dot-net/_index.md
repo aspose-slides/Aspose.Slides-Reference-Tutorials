@@ -24,8 +24,8 @@ Hãy cùng tìm hiểu những điều kiện tiên quyết cần thiết để 
 
 Trước khi bắt đầu, hãy đảm bảo bạn có:
 - **Aspose.Slides cho .NET** đã cài đặt. Chọn phương pháp cài đặt dựa trên sở thích của bạn:
-  - **.NETCLI**: `dotnet add package Aspose.Slides`
-  - **Bảng điều khiển quản lý gói**: `Install-Package Aspose.Slides`
+  - **.NETCLI**: `dotnet add package Aspose.Slides.NET`
+  - **Bảng điều khiển quản lý gói**: `Install-Package Aspose.Slides.NET`
   - **Giao diện người dùng của Trình quản lý gói NuGet**: Tìm kiếm và cài đặt phiên bản mới nhất.
 - Hiểu biết cơ bản về các khái niệm lập trình .NET, chẳng hạn như lớp và phương thức.
 

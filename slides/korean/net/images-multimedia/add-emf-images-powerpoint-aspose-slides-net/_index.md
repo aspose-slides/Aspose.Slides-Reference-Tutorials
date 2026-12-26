@@ -32,12 +32,12 @@ EMF(Enhanced Metafile Format) 이미지와 같은 시각적 요소를 PowerPoint
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI를 통해:**

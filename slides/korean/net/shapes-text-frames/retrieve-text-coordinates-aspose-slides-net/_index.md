@@ -35,13 +35,13 @@ PowerPoint 슬라이드의 텍스트 부분에 대한 정확한 위치 데이터
 **.NET CLI 사용:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔을 통해:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:** "Aspose.Slides"를 검색하여 최신 버전을 설치하세요.

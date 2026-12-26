@@ -38,13 +38,13 @@
 
 **.NET CLI का उपयोग करना**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज मैनेजर के साथ**
 पैकेज मैनेजर कंसोल में यह कमांड चलाएँ:
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI**

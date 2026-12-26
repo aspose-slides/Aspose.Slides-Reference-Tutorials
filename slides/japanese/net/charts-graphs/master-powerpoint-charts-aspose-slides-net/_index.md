@@ -41,7 +41,7 @@ Aspose.Slides を活用して、プロフェッショナルな PowerPoint プレ
 ターミナルを開き、以下のコマンドを実行します。
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### パッケージマネージャーコンソール経由のインストール
@@ -49,7 +49,7 @@ dotnet add package Aspose.Slides
 Visual Studio 内でこのコマンドを実行します。
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet パッケージ マネージャー UI の使用

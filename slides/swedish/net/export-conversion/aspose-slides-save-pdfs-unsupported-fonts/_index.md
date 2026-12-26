@@ -25,11 +25,11 @@ Innan du implementerar vår lösning, se till att din miljö är korrekt konfigu
 För att använda Aspose.Slides för .NET, installera biblioteket med din föredragna pakethanterare:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Pakethanterare**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Package Manager-gränssnitt**
 - Sök efter "Aspose.Slides" och installera den senaste versionen.

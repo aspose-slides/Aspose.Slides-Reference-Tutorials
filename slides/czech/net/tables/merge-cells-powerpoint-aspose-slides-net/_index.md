@@ -33,12 +33,12 @@ Ujistěte se, že máte nainstalovanou potřebnou knihovnu, a to jednou z těcht
 
 **Použití .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Použití konzole Správce balíčků ve Visual Studiu:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Prostřednictvím uživatelského rozhraní Správce balíčků NuGet:**

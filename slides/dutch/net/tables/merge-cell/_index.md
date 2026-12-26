@@ -15,12 +15,12 @@ Aspose.Slides voor .NET biedt krachtige mogelijkheden voor het maken van geavanc
 
 1. Installeren via NuGet Package Manager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installeren via .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Voeg using statements toe aan uw code:

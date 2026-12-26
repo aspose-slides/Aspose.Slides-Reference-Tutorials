@@ -20,7 +20,7 @@ Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép các nhà ph�
 2. Cài đặt thông qua NuGet Package Manager  
    Chạy lệnh sau trong Bảng điều khiển Trình quản lý gói NuGet:
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 3. Thêm tài liệu tham khảo bắt buộc  

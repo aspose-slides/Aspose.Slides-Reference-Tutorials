@@ -30,11 +30,11 @@ Untuk membuat diagram corong menggunakan Aspose.Slides for .NET, Anda memerlukan
 Untuk menginstal Aspose.Slides, pilih salah satu metode berikut berdasarkan pengaturan pengembangan Anda:
 **.KLIK NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Konsol Manajer Paket di Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Antarmuka Pengguna Pengelola Paket NuGet**: Cari "Aspose.Slides" dan instal versi terbaru.
 

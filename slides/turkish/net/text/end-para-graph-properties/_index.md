@@ -17,17 +17,17 @@ Kod yeni bir sunum oluşturur, ilk slayda dikdörtgen bir şekil ekler ve ardın
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. .NET CLI üzerinden kurulum:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Paket Yöneticisi Konsolu aracılığıyla kurulum:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Projenize Referans Ekleyin:

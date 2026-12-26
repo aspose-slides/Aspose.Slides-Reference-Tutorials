@@ -23,8 +23,8 @@
 
 सुनिश्चित करें कि आपके पास आवश्यक उपकरण और ज्ञान है:
 - **आवश्यक पुस्तकालय:** .NET के लिए Aspose.Slides को इस प्रकार स्थापित करें:
-  - **.NET सीएलआई**: `dotnet add package Aspose.Slides`
-  - **पैकेज प्रबंधक**: `Install-Package Aspose.Slides`
+  - **.NET सीएलआई**: `dotnet add package Aspose.Slides.NET`
+  - **पैकेज प्रबंधक**: `Install-Package Aspose.Slides.NET`
   - **NuGet पैकेज मैनेजर UI**: नवीनतम संस्करण खोजें और स्थापित करें
 - **पर्यावरण सेटअप:** Visual Studio जैसे .NET विकास वातावरण का उपयोग करें.
 - **ज्ञान पूर्वापेक्षाएँ:** .NET में C# प्रोग्रामिंग और फ़ाइल I/O संचालन की बुनियादी समझ।
@@ -37,12 +37,12 @@ Aspose.Slides को निम्न माध्यम से स्थाप�
 
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI:** "Aspose.Slides" खोजें और इंस्टॉल करें।

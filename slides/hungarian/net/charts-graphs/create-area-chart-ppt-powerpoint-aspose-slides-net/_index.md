@@ -29,12 +29,12 @@ Kezdéshez telepítened kell az Aspose.Slides for .NET programot. Így teheted m
 
 **A .NET parancssori felület használata:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő használata:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:**

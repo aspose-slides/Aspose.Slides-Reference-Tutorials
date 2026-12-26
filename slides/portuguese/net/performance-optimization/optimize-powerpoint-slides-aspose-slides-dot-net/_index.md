@@ -24,8 +24,8 @@ Vamos analisar os pré-requisitos necessários para começar.
 
 Antes de começar, certifique-se de ter:
 - **Aspose.Slides para .NET** instalado. Escolha um método de instalação de acordo com sua preferência:
-  - **.NET CLI**: `dotnet add package Aspose.Slides`
-  - **Console do gerenciador de pacotes**: `Install-Package Aspose.Slides`
+  - **.NET CLI**: `dotnet add package Aspose.Slides.NET`
+  - **Console do gerenciador de pacotes**: `Install-Package Aspose.Slides.NET`
   - **Interface do usuário do gerenciador de pacotes NuGet**: Pesquise e instale a versão mais recente.
 - Uma compreensão básica dos conceitos de programação .NET, como classes e métodos.
 

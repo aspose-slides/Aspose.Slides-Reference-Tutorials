@@ -30,11 +30,11 @@ Bevor wir beginnen, stellen Sie sicher, dass Sie über die folgende Konfiguratio
 Um Aspose.Slides in Ihr Projekt zu integrieren, verwenden Sie eine der folgenden Installationsmethoden:
 **.NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Paketmanager**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet-Paket-Manager-Benutzeroberfläche**
 - Öffnen Sie den NuGet-Paketmanager in Ihrer IDE.

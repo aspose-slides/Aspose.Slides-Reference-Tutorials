@@ -23,11 +23,11 @@ Aspose.Slides for .NET ile 3D döndürme efektleri oluşturmaya başlamadan önc
 Projenizde Aspose.Slides'ı kullanmaya başlamak için eklemek üzere şu adımları izleyin:
 **.NET Komut Satırı Arayüzü**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Paket Yöneticisi**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü**:Visual Studio'nun NuGet Paket Yöneticisi'nde "Aspose.Slides" ifadesini arayın ve en son sürümü yükleyin.
 ### Lisans Edinimi

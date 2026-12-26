@@ -17,17 +17,17 @@ Aspose.Slides for .NET zapewnia potężne możliwości programowego tworzenia i 
 
    - Menedżer pakietów NuGet:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
 
    - Konsola Menedżera Pakietów:
      ```
-     PM> Install-Package Aspose.Slides
+     PM> Install-Package Aspose.Slides.NET
      ```
 
    - Interfejs wiersza poleceń .NET:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. Dodaj potrzebną przestrzeń nazw do pliku C#:

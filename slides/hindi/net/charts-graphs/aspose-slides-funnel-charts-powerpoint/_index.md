@@ -30,11 +30,11 @@
 Aspose.Slides को स्थापित करने के लिए, अपने विकास सेटअप के आधार पर निम्नलिखित विधियों में से एक चुनें:
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **विजुअल स्टूडियो में पैकेज मैनेजर कंसोल**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI**: "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।
 

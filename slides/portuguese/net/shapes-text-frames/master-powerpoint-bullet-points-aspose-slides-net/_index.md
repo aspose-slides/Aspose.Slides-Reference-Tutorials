@@ -32,12 +32,12 @@ Integre o Aspose.Slides ao seu projeto usando vários gerenciadores de pacotes:
 
 **Usando o .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Console do Gerenciador de Pacotes no Visual Studio:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interface do Gerenciador de Pacotes NuGet:**

@@ -34,13 +34,13 @@
 
 **استخدام .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **عبر مدير الحزم:**
 افتح وحدة التحكم Package Manager في Visual Studio وقم بتشغيل:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **من خلال واجهة مستخدم NuGet Package Manager:**

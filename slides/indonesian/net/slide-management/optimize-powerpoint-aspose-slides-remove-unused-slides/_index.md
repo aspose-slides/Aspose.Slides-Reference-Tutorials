@@ -34,12 +34,12 @@ Menyiapkan lingkungan Anda dengan benar sangat penting untuk diikuti secara efek
 
 **.NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsol Manajer Paket:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet:**

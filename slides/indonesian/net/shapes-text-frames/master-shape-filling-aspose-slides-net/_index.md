@@ -35,12 +35,12 @@ Memulai sangatlah mudah. Ikuti langkah-langkah berikut untuk mengintegrasikan As
 
 **Menggunakan .NET CLI**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Manajer Paket**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet**

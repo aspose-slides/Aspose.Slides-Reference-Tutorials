@@ -27,8 +27,8 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak font yedek kurallarını uygulam
 Başlamadan önce şunlara sahip olduğunuzdan emin olun:
 
 - **.NET için Aspose.Slides** kütüphane kuruldu. Aşağıdaki yöntemlerden herhangi birini kullanarak kurun:
-  - **.NET Komut Satırı Arayüzü**: Koşmak `dotnet add package Aspose.Slides`
-  - **Paket Yöneticisi**: Uygulamak `Install-Package Aspose.Slides`
+  - **.NET Komut Satırı Arayüzü**: Koşmak `dotnet add package Aspose.Slides.NET`
+  - **Paket Yöneticisi**: Uygulamak `Install-Package Aspose.Slides.NET`
   - **NuGet Paket Yöneticisi Kullanıcı Arayüzü**: En son sürümü arayın ve yükleyin.
 - .NET Core veya .NET Framework (sürüm 4.5 veya üzeri) ile kurulmuş bir geliştirme ortamı.
 - C# programlamanın temel bilgisi.

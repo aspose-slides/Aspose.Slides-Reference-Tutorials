@@ -35,11 +35,11 @@ Stellen Sie vor dem Anpassen des Zeilenabstands sicher, dass Aspose.Slides für 
 Installieren Sie die Aspose.Slides-Bibliothek mit einer der folgenden Methoden:
 **.NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Paketmanager**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet-Paket-Manager-Benutzeroberfläche**
 Suchen Sie im NuGet-Paketmanager nach „Aspose.Slides“ und installieren Sie die neueste Version.

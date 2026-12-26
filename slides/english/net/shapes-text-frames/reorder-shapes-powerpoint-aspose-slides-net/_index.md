@@ -30,11 +30,11 @@ Before starting, ensure you have:
 To use Aspose.Slides in your project, install the library using one of these package managers:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Package Manager**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Package Manager UI:**
 Search for "Aspose.Slides" and install the latest version.

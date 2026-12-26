@@ -37,12 +37,12 @@ Najpierw dodaj pakiet Aspose.Slides do swojego projektu. Oto kilka metod:
 
 **Korzystanie z interfejsu wiersza poleceń .NET:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Korzystanie z Menedżera pakietów:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfejs użytkownika Menedżera pakietów NuGet:**

@@ -35,13 +35,13 @@ PowerPoint 슬라이드에서 텍스트를 추출하여 HTML 형식으로 변환
 **.NET CLI 사용:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Visual Studio에서 패키지 관리자 사용:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**: "Aspose.Slides"를 검색하여 최신 버전을 설치하세요.

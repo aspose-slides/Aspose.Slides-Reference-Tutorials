@@ -34,12 +34,12 @@ Ortamınızı doğru bir şekilde kurmak, etkili bir şekilde takip etmek için 
 
 **.NET Komut Satırı Arayüzü:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:**

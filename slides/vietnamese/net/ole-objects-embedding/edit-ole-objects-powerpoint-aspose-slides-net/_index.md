@@ -38,12 +38,12 @@ Hiểu các khái niệm lập trình hướng đối tượng trong C# sẽ có
 
 **Sử dụng .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Trình quản lý gói:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Ngoài ra, bạn có thể sử dụng Giao diện người dùng Trình quản lý gói NuGet trong Visual Studio để tìm kiếm và cài đặt "Aspose.Slides".

@@ -15,12 +15,12 @@ Aspose.Slides for .NET 提供了在 PowerPoint 簡報中建立複雜表格結構
 
 1. 透過 NuGet 套件管理器安裝：
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. 透過 .NET CLI 安裝：
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. 在您的程式碼中新增使用語句：

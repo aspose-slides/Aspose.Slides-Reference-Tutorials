@@ -43,11 +43,11 @@ Aspose.Slides é uma biblioteca versátil que aprimora sua capacidade de manipul
 Adicione Aspose.Slides ao seu projeto usando um dos seguintes métodos:
 - **Usando o .NET CLI:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Console do gerenciador de pacotes:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **Interface do usuário do gerenciador de pacotes NuGet**: Procure por "Aspose.Slides" e instale a versão mais recente.
 
@@ -165,7 +165,7 @@ Pronto para levar suas habilidades de apresentação para o próximo nível? Imp
 ## Seção de perguntas frequentes (H2)
 
 **Como instalo o Aspose.Slides para .NET?**  
-Instale-o via NuGet usando `Install-Package Aspose.Slides`.
+Instale-o via NuGet usando `Install-Package Aspose.Slides.NET`.
 
 **Posso alinhar formas dentro de um grupo de formas seletivamente?**  
 Sim, use o `AlignShapes` método com índices específicos.

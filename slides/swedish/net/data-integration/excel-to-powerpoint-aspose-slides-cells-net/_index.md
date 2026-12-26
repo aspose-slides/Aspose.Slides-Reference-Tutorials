@@ -39,13 +39,13 @@ Installera först Aspose-biblioteken med din föredragna pakethanterare:
 **.NET CLI**
 ```bash
 dotnet add package Aspose.Cells
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakethanterarkonsol**
 ```powershell
 Install-Package Aspose.Cells
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gränssnitt**

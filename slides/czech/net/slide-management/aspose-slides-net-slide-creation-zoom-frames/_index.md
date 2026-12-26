@@ -36,12 +36,12 @@ Chcete-li začít, musíte si do svého projektového prostředí nainstalovat A
 
 ### Používání rozhraní .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Konzola Správce balíčků
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Uživatelské rozhraní Správce balíčků NuGet

@@ -39,12 +39,12 @@ Aby użyć Aspose.Slides, zintegruj go ze swoim projektem w następujący sposó
 
 **Korzystanie z interfejsu wiersza poleceń .NET:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Korzystanie z Menedżera pakietów:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfejs użytkownika Menedżera pakietów NuGet:**

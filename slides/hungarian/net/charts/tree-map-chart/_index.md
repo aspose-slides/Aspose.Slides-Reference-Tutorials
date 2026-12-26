@@ -17,7 +17,7 @@ Az Aspose.Slides for .NET használatának megkezdéséhez kövesse az alábbi l�
 1. Töltsd le az Aspose.Slides .NET-hez készült verzióját a hivatalos oldalról [Aspose kiadási oldal](https://releases.aspose.com/slides/net/).  
 2. Telepítse a csomagot a NuGet csomagkezelővel a Visual Studio-ban:  
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```  
 3. Adja hozzá a szükséges névtereket a kódjához:  
    ```csharp

@@ -37,13 +37,13 @@ Koda dalmadan önce Aspose.Slides'ın projenizde yüklü olduğundan emin olun:
 ### CLI üzerinden kurulum
 Paketi eklemek için bu komutu kullanın:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Paket Yöneticisi aracılığıyla kurulum
 Paket Yöneticisi Konsolunda aşağıdaki komutu çalıştırın:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet Paket Yöneticisi Kullanıcı Arayüzünü Kullanma

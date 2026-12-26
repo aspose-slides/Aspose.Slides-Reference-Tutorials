@@ -35,11 +35,11 @@ Innan du justerar radavståndet, se till att du har Aspose.Slides för .NET inst
 Installera Aspose.Slides-biblioteket med någon av dessa metoder:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Pakethanterare**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Package Manager-gränssnitt**
 Sök efter "Aspose.Slides" i NuGet-pakethanteraren och installera den senaste versionen.

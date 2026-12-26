@@ -30,11 +30,11 @@ Aspose.Slides for .NET を使用してファネル チャートを作成する�
 Aspose.Slides をインストールするには、開発設定に基づいて次のいずれかの方法を選択します。
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Visual Studio のパッケージ マネージャー コンソール**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet パッケージ マネージャー UI**：「Aspose.Slides」を検索し、最新バージョンをインストールします。
 

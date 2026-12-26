@@ -29,12 +29,12 @@ A bemutató követéséhez győződjön meg arról, hogy rendelkezik a következ
 ### Az Aspose.Slides telepítése .NET-hez
 #### .NET parancssori felület használata
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### Csomagkezelő konzol
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### NuGet csomagkezelő felhasználói felület
@@ -128,7 +128,7 @@ Próbálja meg megvalósítani ezeket a megoldásokat a projektjeiben, és tekin
 
 ## GYIK szekció
 **1. Hogyan telepíthetem az Aspose.Slides-t Linuxra?**
-   - Használja a .NET Core CLI-t vagy a csomagkezelőt a következővel: `dotnet add package Aspose.Slides`.
+   - Használja a .NET Core CLI-t vagy a csomagkezelőt a következővel: `dotnet add package Aspose.Slides.NET`.
 
 **2. Használható az Aspose.Slides felhőalapú alkalmazásokban?**
    - Igen, integrálható bármely, támogatott .NET környezetet futtató alkalmazásba.

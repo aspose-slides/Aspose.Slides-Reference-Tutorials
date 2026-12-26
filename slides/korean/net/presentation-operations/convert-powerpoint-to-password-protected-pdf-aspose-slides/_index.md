@@ -34,12 +34,12 @@ PowerPoint 프레젠테이션을 통해 민감한 정보를 공유하려면 보�
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔(NuGet):**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 또는 다음을 사용하세요. **NuGet 패키지 관리자 UI** "Aspose.Slides"를 검색하여 바로 설치하세요.

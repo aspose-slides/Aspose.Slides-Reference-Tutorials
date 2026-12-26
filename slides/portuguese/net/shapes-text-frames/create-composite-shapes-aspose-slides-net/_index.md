@@ -29,11 +29,11 @@ Vamos configurar o Aspose.Slides no seu projeto!
 Para começar a usar o Aspose.Slides para .NET, você precisa instalar a biblioteca. Aqui estão alguns métodos:
 ### Usando .NET CLI
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 ### Console do gerenciador de pacotes
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 ### Interface do usuário do gerenciador de pacotes NuGet
 Procure por "Aspose.Slides" no Gerenciador de Pacotes NuGet e instale a versão mais recente.

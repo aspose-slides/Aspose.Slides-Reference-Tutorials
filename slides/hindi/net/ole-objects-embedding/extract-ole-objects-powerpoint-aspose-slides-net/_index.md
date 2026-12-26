@@ -42,12 +42,12 @@ Aspose.Slides for .NET के साथ आरंभ करने के लि�
 
 #### .NET सीएलआई
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### पैकेज प्रबंधक कंसोल
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### NuGet पैकेज मैनेजर UI

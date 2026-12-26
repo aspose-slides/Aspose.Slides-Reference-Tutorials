@@ -25,11 +25,11 @@ PowerPoint 프레젠테이션의 텍스트 프레임을 프로그래밍 방식�
 ### 설치 지침
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자 콘솔 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI를 통해:**
 1. IDE에서 NuGet 패키지 관리자를 엽니다.

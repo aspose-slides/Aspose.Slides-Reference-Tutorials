@@ -33,12 +33,12 @@ Aspose.Slides 是一个强大的库，允许开发人员以编程方式处理 Po
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **包管理器**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 包管理器 UI**

@@ -30,11 +30,11 @@
 لتثبيت Aspose.Slides، اختر إحدى الطرق التالية استنادًا إلى إعدادات التطوير الخاصة بك:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **وحدة تحكم إدارة الحزم في Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **واجهة مستخدم مدير الحزم NuGet**:ابحث عن "Aspose.Slides" وقم بتثبيت الإصدار الأحدث.
 

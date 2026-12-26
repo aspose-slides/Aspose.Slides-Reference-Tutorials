@@ -17,17 +17,17 @@ Aspose.Slides for .NET предоставляет мощные возможно�
 
    Менеджер пакетов NuGet:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Консоль менеджера пакетов:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET CLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Добавьте необходимые пространства имен в ваш код C#:

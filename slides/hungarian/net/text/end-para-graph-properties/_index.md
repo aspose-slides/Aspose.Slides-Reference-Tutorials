@@ -17,17 +17,17 @@ A kód létrehoz egy új prezentációt, hozzáad egy téglalap alakú alakzatot
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Telepítés .NET CLI-n keresztül:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Telepítés a Package Manager Console-on keresztül:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Referencia hozzáadása a projekthez:

@@ -28,8 +28,8 @@ Aby rozpocząć manipulowanie wykresami za pomocą Aspose.Slides, upewnij się, 
 
 ### Wymagania dotyczące konfiguracji środowiska
 Skonfiguruj swoje środowisko instalując niezbędne pakiety:
-- Interfejs wiersza poleceń .NET: `dotnet add package Aspose.Slides`
-- Konsola Menedżera Pakietów: `Install-Package Aspose.Slides`
+- Interfejs wiersza poleceń .NET: `dotnet add package Aspose.Slides.NET`
+- Konsola Menedżera Pakietów: `Install-Package Aspose.Slides.NET`
 
 ### Wymagania wstępne dotyczące wiedzy
 Podstawowa znajomość języka C# i znajomość prezentacji PowerPoint pomogą w zrozumieniu tego samouczka.
@@ -39,12 +39,12 @@ Konfiguracja jest prosta. Zainstaluj za pomocą preferowanej metody:
 
 **Interfejs wiersza poleceń .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsola Menedżera Pakietów:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Dla użytkowników interfejsu graficznego:

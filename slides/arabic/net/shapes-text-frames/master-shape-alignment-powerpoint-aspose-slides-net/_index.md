@@ -43,11 +43,11 @@ Aspose.Slides مكتبة متعددة الاستخدامات تُحسّن قدر
 أضف Aspose.Slides إلى مشروعك باستخدام إحدى الطرق التالية:
 - **استخدام .NET CLI:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **وحدة تحكم مدير الحزمة:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **واجهة مستخدم مدير الحزم NuGet**:ابحث عن "Aspose.Slides" وقم بتثبيت الإصدار الأحدث.
 
@@ -165,7 +165,7 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 ## قسم الأسئلة الشائعة (H2)
 
 **كيف أقوم بتثبيت Aspose.Slides لـ .NET؟**  
-قم بتثبيته عبر NuGet باستخدام `Install-Package Aspose.Slides`.
+قم بتثبيته عبر NuGet باستخدام `Install-Package Aspose.Slides.NET`.
 
 **هل يمكنني محاذاة الأشكال داخل شكل المجموعة بشكل انتقائي؟**  
 نعم استخدم `AlignShapes` طريقة مع فهارس محددة.

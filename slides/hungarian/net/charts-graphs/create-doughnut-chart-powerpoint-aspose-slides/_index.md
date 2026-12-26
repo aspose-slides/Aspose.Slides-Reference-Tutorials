@@ -33,13 +33,13 @@ Diagramok létrehozásának megkezdéséhez először be kell állítania az Asp
 **.NET parancssori felület használata:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő konzol használata:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **A NuGet csomagkezelő felhasználói felületén keresztül:**

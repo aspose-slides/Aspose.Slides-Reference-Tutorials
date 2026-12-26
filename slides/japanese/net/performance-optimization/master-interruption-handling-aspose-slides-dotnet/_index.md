@@ -43,13 +43,13 @@ Aspose.Slides で中断処理を実装する前に、次のことを確認して
 **.NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージ マネージャー コンソール:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI:**

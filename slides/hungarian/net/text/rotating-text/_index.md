@@ -18,13 +18,13 @@ Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók pr
    Telepítse az Aspose.Slides csomagot a NuGet csomagkezelővel:
    
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
    
    Vagy a .NET parancssori felület használatával:
    
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Referenciák hozzáadása

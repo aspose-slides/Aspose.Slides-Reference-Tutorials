@@ -45,12 +45,12 @@ To work with **Aspose.Slides for .NET**, install it into your project using one 
 
 **Using .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Using Package Manager:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Through NuGet Package Manager UI:**

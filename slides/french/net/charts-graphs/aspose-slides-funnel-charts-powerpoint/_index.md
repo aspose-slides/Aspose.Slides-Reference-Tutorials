@@ -30,11 +30,11 @@ Pour créer un graphique en entonnoir à l'aide d'Aspose.Slides pour .NET, vous 
 Pour installer Aspose.Slides, choisissez l’une des méthodes suivantes en fonction de votre configuration de développement :
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Console du gestionnaire de packages dans Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interface utilisateur du gestionnaire de packages NuGet**:Recherchez « Aspose.Slides » et installez la dernière version.
 

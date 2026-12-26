@@ -19,17 +19,17 @@ Aspose.Slides for .NET provides powerful capabilities for creating animated text
 
    NuGet Package Manager:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Package Manager Console:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET CLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Add the required namespaces to your C# code:

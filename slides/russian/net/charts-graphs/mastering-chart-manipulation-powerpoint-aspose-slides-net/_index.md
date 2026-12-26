@@ -28,8 +28,8 @@
 
 ### Требования к настройке среды
 Настройте свою среду, установив необходимые пакеты:
-- .NET CLI: `dotnet add package Aspose.Slides`
-- Консоль менеджера пакетов: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- Консоль менеджера пакетов: `Install-Package Aspose.Slides.NET`
 
 ### Необходимые знания
 Базовые знания C# и знакомство с презентациями PowerPoint помогут вам понять это руководство.
@@ -39,12 +39,12 @@
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Консоль менеджера пакетов:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Для пользователей графического интерфейса:

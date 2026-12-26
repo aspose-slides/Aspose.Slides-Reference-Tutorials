@@ -15,7 +15,7 @@ Aspose.Slides для .NET предоставляет надежные возмо
 
 1. Установите Aspose.Slides для .NET с помощью диспетчера пакетов NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Либо загрузите пакет напрямую:

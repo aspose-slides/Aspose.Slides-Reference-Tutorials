@@ -32,12 +32,12 @@ Az Aspose.Slides használatának megkezdéséhez telepítenie kell a szükséges
 
 **.NET parancssori felület használata:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő használata:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Vagy keresse meg az „Aspose.Slides” fájlt a NuGet csomagkezelő felhasználói felületén, és telepítse.
@@ -208,7 +208,7 @@ Mostanra már rendelkezned kell a szükséges tudással ahhoz, hogy könyvtárak
 Egy hatékony könyvtár PowerPoint-bemutatók programozott létrehozásához, módosításához és kezeléséhez .NET-alkalmazásokban.
 
 **Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**  
-Használja a NuGet csomagkezelőt a következő paranccsal: `Install-Package Aspose.Slides`.
+Használja a NuGet csomagkezelőt a következő paranccsal: `Install-Package Aspose.Slides.NET`.
 
 **Hozzáadhatok egyéni animációkat az Aspose.Slides segítségével?**  
 Igen, egyéni animációs útvonalakat definiálhat és alkalmazhat alakzatokra.

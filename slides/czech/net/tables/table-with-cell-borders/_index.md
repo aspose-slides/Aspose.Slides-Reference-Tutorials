@@ -17,12 +17,12 @@ Kód vytvoří novou prezentaci s tabulkou na prvním snímku a poté iteruje je
 
 1. Instalace přes Správce balíčků NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Nebo nainstalujte pomocí .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Přidejte do kódu jmenný prostor:

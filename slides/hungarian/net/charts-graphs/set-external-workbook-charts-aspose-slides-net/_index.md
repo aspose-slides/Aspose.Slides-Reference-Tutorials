@@ -30,11 +30,11 @@ Mielőtt elkezdenénk, győződjünk meg arról, hogy a következő beállítás
 Az Aspose.Slides projektbe való integrálásához használja az alábbi telepítési módszerek egyikét:
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Csomagkezelő**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet csomagkezelő felhasználói felület**
 - Nyisd meg a NuGet csomagkezelőt az IDE-ben.

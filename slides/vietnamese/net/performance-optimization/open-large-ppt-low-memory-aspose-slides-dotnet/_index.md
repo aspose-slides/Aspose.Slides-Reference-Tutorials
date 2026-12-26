@@ -29,11 +29,11 @@ Trước khi triển khai giải pháp này, hãy đảm bảo bạn có những
 Để bắt đầu, bạn cần cài đặt thư viện Aspose.Slides. Bạn có thể thực hiện việc này thông qua nhiều phương pháp khác nhau:
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Bảng điều khiển quản lý gói (Visual Studio)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Giao diện người dùng của Trình quản lý gói NuGet**
 Tìm kiếm "Aspose.Slides" và cài đặt phiên bản mới nhất.

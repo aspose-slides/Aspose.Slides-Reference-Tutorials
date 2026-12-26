@@ -24,8 +24,8 @@
 
 ก่อนที่เราจะเริ่ม ให้แน่ใจว่าคุณมี:
 - **Aspose.Slides สำหรับ .NET** ติดตั้งแล้ว เลือกวิธีการติดตั้งตามความต้องการของคุณ:
-  - **.NET CLI**- `dotnet add package Aspose.Slides`
-  - **คอนโซลตัวจัดการแพ็คเกจ**- `Install-Package Aspose.Slides`
+  - **.NET CLI**- `dotnet add package Aspose.Slides.NET`
+  - **คอนโซลตัวจัดการแพ็คเกจ**- `Install-Package Aspose.Slides.NET`
   - **UI ตัวจัดการแพ็กเกจ NuGet**: ค้นหาและติดตั้งเวอร์ชั่นล่าสุด
 - ความเข้าใจพื้นฐานเกี่ยวกับแนวคิดการเขียนโปรแกรม .NET เช่น คลาสและวิธีการ
 

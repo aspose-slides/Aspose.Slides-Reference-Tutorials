@@ -17,17 +17,17 @@
 
    مدير حزمة NuGet:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    وحدة تحكم مدير الحزمة:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET CLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. أضف مساحات الأسماء المطلوبة إلى كود C# الخاص بك:

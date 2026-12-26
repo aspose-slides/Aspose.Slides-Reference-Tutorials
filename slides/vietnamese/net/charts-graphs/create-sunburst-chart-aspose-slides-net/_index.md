@@ -40,12 +40,12 @@ Trước khi tạo biểu đồ sunburst, hãy xác nhận bạn đáp ứng cá
 
 **Sử dụng .NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Package Manager trong Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**

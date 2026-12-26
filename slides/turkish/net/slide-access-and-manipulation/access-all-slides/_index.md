@@ -18,7 +18,7 @@ Aspose.Slides for .NET, geliştiricilerin .NET uygulamalarında PowerPoint sunum
 Başlamadan önce, projenizde Aspose.Slides for .NET kütüphanesinin yüklü olduğundan emin olun. Bunu web sitesinden indirebilir veya NuGet Paket Yöneticisini kullanabilirsiniz:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Bir Sunumu Yükleme
@@ -122,7 +122,7 @@ Bu kılavuzda, Aspose.Slides for .NET kullanarak bir PowerPoint sunumundaki tüm
 NuGet Paket Yöneticisi'ni kullanarak .NET için Aspose.Slides'ı yükleyebilirsiniz. Paket Yöneticisi Konsolu'nda aşağıdaki komutu çalıştırmanız yeterlidir:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Aspose.Slides'ı yeni sunumlar oluşturmak için de kullanabilir miyim?

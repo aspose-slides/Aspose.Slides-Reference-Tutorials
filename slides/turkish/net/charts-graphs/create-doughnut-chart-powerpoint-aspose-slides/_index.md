@@ -33,13 +33,13 @@ Grafik oluşturmaya başlamak için öncelikle projenizde Aspose.Slides kütüph
 **.NET CLI kullanımı:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolunu Kullanma:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla:**

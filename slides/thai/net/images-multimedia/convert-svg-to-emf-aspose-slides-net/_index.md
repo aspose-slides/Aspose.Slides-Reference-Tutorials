@@ -33,13 +33,13 @@
 **การใช้ .NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **การใช้คอนโซลตัวจัดการแพ็คเกจ:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 อีกวิธีหนึ่งคือใช้ UI ของตัวจัดการแพ็กเกจ NuGet ใน Visual Studio เพื่อค้นหา "Aspose.Slides" และติดตั้ง

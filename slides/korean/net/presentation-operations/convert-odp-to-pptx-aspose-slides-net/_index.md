@@ -41,12 +41,12 @@ OpenDocument Presentation(ODP) 파일을 PowerPoint의 PPTX 형식으로 완벽�
 
 ### .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### 패키지 관리자 콘솔
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet 패키지 관리자 UI

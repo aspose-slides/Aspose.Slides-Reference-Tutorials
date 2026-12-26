@@ -18,7 +18,7 @@ Az Aspose.Slides for .NET egy robusztus könyvtár, amely lehetővé teszi a fej
 Mielőtt elkezdenénk, győződjünk meg róla, hogy az Aspose.Slides for .NET könyvtár telepítve van a projektben. Letöltheted a weboldalról, vagy használhatod a NuGet csomagkezelőt:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Bemutató betöltése
@@ -122,7 +122,7 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan kérhető le az összes diát
 Az Aspose.Slides for .NET programot a NuGet csomagkezelővel telepítheted. Ehhez egyszerűen futtasd a következő parancsot a csomagkezelő konzolon:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Használhatom az Aspose.Slides-t új prezentációk létrehozására is?

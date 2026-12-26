@@ -29,11 +29,11 @@ Antes de sumergirse en la creación de formas compuestas, asegúrese de que est�
 Para empezar a usar Aspose.Slides para .NET, necesita instalar la biblioteca. Aquí tiene varios métodos:
 ### Uso de la CLI de .NET
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 ### Consola del administrador de paquetes
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 ### Interfaz de usuario del administrador de paquetes NuGet
 Busque "Aspose.Slides" en el Administrador de paquetes NuGet e instale la última versión.

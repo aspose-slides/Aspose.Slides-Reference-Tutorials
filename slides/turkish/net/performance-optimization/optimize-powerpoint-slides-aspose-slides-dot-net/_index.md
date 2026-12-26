@@ -24,8 +24,8 @@ Başlamak için gereken ön koşullara bir göz atalım.
 
 Başlamadan önce şunlara sahip olduğunuzdan emin olun:
 - **.NET için Aspose.Slides** yüklendi. Tercihinize göre bir yükleme yöntemi seçin:
-  - **.NET Komut Satırı Arayüzü**: `dotnet add package Aspose.Slides`
-  - **Paket Yöneticisi Konsolu**: `Install-Package Aspose.Slides`
+  - **.NET Komut Satırı Arayüzü**: `dotnet add package Aspose.Slides.NET`
+  - **Paket Yöneticisi Konsolu**: `Install-Package Aspose.Slides.NET`
   - **NuGet Paket Yöneticisi Kullanıcı Arayüzü**: En son sürümü arayın ve yükleyin.
 - Sınıflar ve yöntemler gibi .NET programlama kavramlarına ilişkin temel anlayış.
 

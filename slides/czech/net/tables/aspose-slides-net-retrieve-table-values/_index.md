@@ -38,12 +38,12 @@ Chcete-li použít Aspose.Slides k načítání efektivních hodnot tabulky, je 
 
 **Rozhraní příkazového řádku .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Správce balíčků**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet**
@@ -158,7 +158,7 @@ Jako další krok zvažte prozkoumání dalších funkcí Aspose.Slides, jako je
 ## Sekce Často kladených otázek
 
 **Q1: Jak nainstaluji Aspose.Slides do svého .NET projektu?**
-A1: Nainstalujte jej pomocí rozhraní .NET CLI, Správce balíčků nebo uživatelského rozhraní Správce balíčků NuGet pomocí příkazu `dotnet add package Aspose.Slides`.
+A1: Nainstalujte jej pomocí rozhraní .NET CLI, Správce balíčků nebo uživatelského rozhraní Správce balíčků NuGet pomocí příkazu `dotnet add package Aspose.Slides.NET`.
 
 **Q2: Mohu upravit vlastnosti tabulky po jejím načtení?**
 A2: Ano, jakmile máte přístup k nastavení formátu tabulky, můžete je programově upravit podle potřeby.

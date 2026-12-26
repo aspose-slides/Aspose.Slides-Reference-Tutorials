@@ -36,12 +36,12 @@ Než začneme s kódováním, je potřeba si nastavit prostředí s potřebnou k
 ### Možnosti instalace
 **Použití .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Použití konzole Správce balíčků:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet:** Vyhledejte „Aspose.Slides“ a nainstalujte nejnovější verzi.

@@ -34,12 +34,12 @@ Thiết lập Aspose.Slides rất đơn giản. Thực hiện theo các bước 
 
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Trình quản lý gói**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**

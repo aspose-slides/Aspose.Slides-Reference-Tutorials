@@ -28,11 +28,11 @@ PowerPoint에서 도형 안에 콘텐츠를 열로 구성하면 프레젠테이�
 시작하려면 Aspose.Slides 라이브러리를 설치하세요.
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI를 통해:**
 "Aspose.Slides"를 검색하여 최신 버전을 설치하세요.

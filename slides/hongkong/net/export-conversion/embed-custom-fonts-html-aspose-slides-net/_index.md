@@ -24,8 +24,8 @@
 在繼續之前，請確保您已：
 - **.NET開發環境**：Visual Studio 或類似的 IDE。
 - **Aspose.Slides 庫**：使用以下方法之一進行安裝：
-  - **.NET CLI**： 跑步 `dotnet add package Aspose.Slides`
-  - **套件管理器控制台**： 執行 `Install-Package Aspose.Slides`
+  - **.NET CLI**： 跑步 `dotnet add package Aspose.Slides.NET`
+  - **套件管理器控制台**： 執行 `Install-Package Aspose.Slides.NET`
   - **NuGet 套件管理器 UI**：搜尋並安裝最新版本。
 - **許可證知識**：從免費試用開始或取得臨時許可證以獲得更多功能。訪問 [Aspose 的許可頁面](https://purchase.aspose.com/temporary-license/) 了解詳情。
 
@@ -33,7 +33,7 @@
 如果您的專案中還沒有 Aspose.Slides 套件，請安裝它：
 ```csharp
 // 使用 NuGet 套件管理器控制台
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 安裝後，透過在檔案開頭新增以下命名空間來初始化 Aspose.Slides：
 ```csharp

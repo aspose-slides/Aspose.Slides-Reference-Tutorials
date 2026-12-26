@@ -29,12 +29,12 @@ Aspose.Slides for .NET के साथ आरंभ करना सरल ह�
 
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI**: अपने NuGet पैकेज मैनेजर में "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।

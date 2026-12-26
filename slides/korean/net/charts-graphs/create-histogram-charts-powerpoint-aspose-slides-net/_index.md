@@ -34,12 +34,12 @@ C# 프로그래밍에 대한 기본적인 이해와 Visual Studio와 같은 개�
 
 ### .NET CLI 사용:
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Visual Studio에서 패키지 관리자 콘솔 사용:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet 패키지 관리자 UI를 통해:

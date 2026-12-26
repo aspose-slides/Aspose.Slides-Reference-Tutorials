@@ -27,8 +27,8 @@ Beginnen wir mit der Überprüfung der Voraussetzungen.
 Stellen Sie vor dem Start sicher, dass Sie über Folgendes verfügen:
 
 - **Aspose.Slides für .NET** Bibliothek installiert. Installieren Sie mit einer der folgenden Methoden:
-  - **.NET-CLI**: Laufen `dotnet add package Aspose.Slides`
-  - **Paketmanager**: Ausführen `Install-Package Aspose.Slides`
+  - **.NET-CLI**: Laufen `dotnet add package Aspose.Slides.NET`
+  - **Paketmanager**: Ausführen `Install-Package Aspose.Slides.NET`
   - **NuGet-Paket-Manager-Benutzeroberfläche**: Suchen und installieren Sie die neueste Version.
 - Eine mit .NET Core oder .NET Framework (Version 4.5 oder höher) eingerichtete Entwicklungsumgebung.
 - Grundlegende Kenntnisse der C#-Programmierung.

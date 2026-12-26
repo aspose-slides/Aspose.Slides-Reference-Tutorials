@@ -39,12 +39,12 @@ Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn làm vi
 
 **.NETCLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Bảng điều khiển quản lý gói:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet:** 

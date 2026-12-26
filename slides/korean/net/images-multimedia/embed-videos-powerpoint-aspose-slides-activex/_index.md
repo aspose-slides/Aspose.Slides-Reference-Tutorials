@@ -31,12 +31,12 @@ ActiveX 컨트롤이 포함된 Aspose.Slides for .NET을 사용하여 슬라이�
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI 사용**: 

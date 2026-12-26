@@ -29,12 +29,12 @@ Aspose.Slides를 사용하여 PowerPoint 자동화 작업을 간소화하는 방
 ### .NET용 Aspose.Slides 설치
 #### .NET CLI 사용
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### 패키지 관리자 콘솔
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### NuGet 패키지 관리자 UI
@@ -128,7 +128,7 @@ using (Presentation pres = new Presentation(pptxFileName))
 
 ## FAQ 섹션
 **1. Linux에 Aspose.Slides를 어떻게 설치하나요?**
-   - .NET Core CLI 또는 패키지 관리자를 사용하세요. `dotnet add package Aspose.Slides`.
+   - .NET Core CLI 또는 패키지 관리자를 사용하세요. `dotnet add package Aspose.Slides.NET`.
 
 **2. Aspose.Slides를 클라우드 애플리케이션에서 사용할 수 있나요?**
    - 네, 지원되는 .NET 환경을 실행하는 모든 애플리케이션에 통합할 수 있습니다.

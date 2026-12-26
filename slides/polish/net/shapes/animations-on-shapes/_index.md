@@ -17,17 +17,17 @@ Aspose.Slides for .NET zapewnia potężne możliwości tworzenia animowanych efe
 
    Menedżer pakietów NuGet:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Konsola Menedżera Pakietów:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    Interfejs wiersza poleceń .NET:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Dodaj wymagane przestrzenie nazw do swojego kodu C#:

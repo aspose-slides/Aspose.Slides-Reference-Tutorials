@@ -15,12 +15,12 @@ Aspose.Slides for .NET هي واجهة برمجة تطبيقات فعّالة ت
 
 1. التثبيت عبر مدير حزمة NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    أو باستخدام .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. إضافة المراجع:

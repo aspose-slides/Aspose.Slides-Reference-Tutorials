@@ -39,12 +39,12 @@ Aspose.Slides for .NET 是一個功能強大的程式庫，旨在簡化 .NET 應
 
 **使用 .NET CLI：**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **使用套件管理器：**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 套件管理器 UI：**

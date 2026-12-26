@@ -23,8 +23,8 @@
 
 تأكد من أن لديك الأدوات والمعرفة اللازمة:
 - **المكتبات المطلوبة:** قم بتثبيت Aspose.Slides لـ .NET عبر:
-  - **.NET CLI**: `dotnet add package Aspose.Slides`
-  - **مدير الحزم**: `Install-Package Aspose.Slides`
+  - **.NET CLI**: `dotnet add package Aspose.Slides.NET`
+  - **مدير الحزم**: `Install-Package Aspose.Slides.NET`
   - **واجهة مستخدم مدير الحزم NuGet**:البحث عن الإصدار الأحدث وتثبيته
 - **إعداد البيئة:** استخدم بيئة تطوير .NET مثل Visual Studio.
 - **المتطلبات المعرفية:** فهم أساسي لبرمجة C# وعمليات إدخال وإخراج الملفات في .NET.
@@ -37,12 +37,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **مدير الحزم**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **واجهة مستخدم مدير حزمة NuGet:** ابحث عن "Aspose.Slides" وقم بالتثبيت.

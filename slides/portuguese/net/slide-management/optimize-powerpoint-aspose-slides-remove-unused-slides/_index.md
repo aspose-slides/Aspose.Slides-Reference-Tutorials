@@ -34,12 +34,12 @@ Configurar seu ambiente corretamente é crucial para um acompanhamento eficaz. V
 
 **CLI .NET:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Console do gerenciador de pacotes:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interface do Gerenciador de Pacotes NuGet:**

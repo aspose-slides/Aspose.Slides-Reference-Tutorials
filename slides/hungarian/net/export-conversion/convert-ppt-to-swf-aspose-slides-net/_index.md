@@ -35,13 +35,13 @@ A prezentációk konvertálásának megkezdéséhez először be kell állítani
 **.NET parancssori felület használata:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő konzol használata:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:** Keresd meg az „Aspose.Slides” fájlt, és telepítsd a legújabb verziót.

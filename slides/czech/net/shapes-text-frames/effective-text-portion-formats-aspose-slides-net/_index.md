@@ -33,12 +33,12 @@ Chcete-li začít používat Aspose.Slides pro .NET, nainstalujte si knihovnu do
 
 **Použití .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Použití konzole Správce balíčků:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Prostřednictvím uživatelského rozhraní Správce balíčků NuGet:** 
@@ -121,7 +121,7 @@ Jako další krok prozkoumejte další funkce Aspose.Slides nebo jej integrujte 
 Aspose.Slides pro .NET je výkonná knihovna, která umožňuje vývojářům programově manipulovat s prezentacemi v PowerPointu, aniž by na serveru potřebovali Microsoft Office.
 
 **2. Jak nainstaluji Aspose.Slides pro .NET do svého projektu?**
-Nainstalujte jej pomocí Správce balíčků NuGet pomocí `Install-Package Aspose.Slides` nebo prostřednictvím rozhraní .NET CLI s `dotnet add package Aspose.Slides`.
+Nainstalujte jej pomocí Správce balíčků NuGet pomocí `Install-Package Aspose.Slides.NET` nebo prostřednictvím rozhraní .NET CLI s `dotnet add package Aspose.Slides.NET`.
 
 **3. Mohu upravovat existující prezentace v PowerPointu pomocí Aspose.Slides?**
 Ano, existující prezentace můžete načítat, upravovat a ukládat programově.

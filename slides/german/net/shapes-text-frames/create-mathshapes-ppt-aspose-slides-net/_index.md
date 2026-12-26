@@ -36,12 +36,12 @@ Bevor wir mit dem Programmieren beginnen können, müssen Sie Ihre Umgebung mit 
 ### Installationsoptionen
 **Verwenden der .NET-CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Verwenden der Paketmanager-Konsole:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-Paket-Manager-Benutzeroberfläche:** Suchen Sie nach „Aspose.Slides“ und installieren Sie die neueste Version.

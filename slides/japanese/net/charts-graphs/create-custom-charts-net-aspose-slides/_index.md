@@ -28,11 +28,11 @@ Microsoft PowerPointで効果的なデータプレゼンテーションを行う
 Aspose.Slidesを使い始めるには、ライブラリをインストールする必要があります。インストール方法はいくつかあります。
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **パッケージマネージャー**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet パッケージ マネージャー UI**
 - Visual Studio でプロジェクトを開きます。

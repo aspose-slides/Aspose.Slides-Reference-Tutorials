@@ -17,12 +17,12 @@ Aspose.Slides for .NET प्रोग्रामेटिक रूप से 
 
    - NuGet पैकेज मैनेजर के माध्यम से:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
    
    - .NET CLI के माध्यम से:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. अपनी C# फ़ाइल में आवश्यक using निर्देश जोड़ें:

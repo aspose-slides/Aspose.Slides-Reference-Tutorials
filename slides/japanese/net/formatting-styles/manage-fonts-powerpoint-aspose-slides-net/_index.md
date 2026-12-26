@@ -33,12 +33,12 @@ Aspose.Slides を使用してフォントを管理するには、次の手順に
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャー**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI**
@@ -133,7 +133,7 @@ Aspose.Slides とフォントを使用する場合:
 ## FAQセクション
 
 1. **Linux に Aspose.Slides をインストールするにはどうすればよいですか?**
-   - .NET CLIを使用する `dotnet add package Aspose.Slides` またはお好みのパッケージ マネージャー。
+   - .NET CLIを使用する `dotnet add package Aspose.Slides.NET` またはお好みのパッケージ マネージャー。
 2. **Aspose.Slides を使用して PDF 内のフォントを管理できますか?**
    - はい、Aspose は PDF フォント管理専用のライブラリも提供しています。
 3. **取得したフォント配列にフォントがリストされていない場合はどうなりますか?**

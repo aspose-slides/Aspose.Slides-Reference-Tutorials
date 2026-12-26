@@ -28,8 +28,8 @@ Chcete-li začít manipulovat s grafy pomocí Aspose.Slides, ujistěte se, že m
 
 ### Požadavky na nastavení prostředí
 Nakonfigurujte si prostředí instalací potřebných balíčků:
-- Rozhraní příkazového řádku .NET: `dotnet add package Aspose.Slides`
-- Konzola Správce balíčků: `Install-Package Aspose.Slides`
+- Rozhraní příkazového řádku .NET: `dotnet add package Aspose.Slides.NET`
+- Konzola Správce balíčků: `Install-Package Aspose.Slides.NET`
 
 ### Předpoklady znalostí
 Základní znalost jazyka C# a znalost prezentací v PowerPointu vám pomohou porozumět tomuto tutoriálu.
@@ -39,12 +39,12 @@ Nastavení je jednoduché. Nainstalujte pomocí vámi preferované metody:
 
 **Rozhraní příkazového řádku .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konzola Správce balíčků:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Pro uživatele grafického rozhraní:

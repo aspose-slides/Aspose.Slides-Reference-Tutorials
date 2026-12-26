@@ -15,7 +15,7 @@ Az Aspose.Slides for .NET robusztus képességeket biztosít PowerPoint-bemutat�
 
 1. Telepítse az Aspose.Slides .NET-hez készült verzióját a NuGet csomagkezelővel:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Vagy töltse le közvetlenül a csomagot:

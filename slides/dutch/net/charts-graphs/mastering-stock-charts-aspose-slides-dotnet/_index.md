@@ -38,12 +38,12 @@ Om aandelengrafieken te kunnen maken, moet u eerst Aspose.Slides in uw project i
 
 - **.NET CLI**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 
 - **Pakketbeheerconsole**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **NuGet Package Manager-gebruikersinterface**: Zoek naar "Aspose.Slides" en installeer de nieuwste versie rechtstreeks vanuit uw IDE.

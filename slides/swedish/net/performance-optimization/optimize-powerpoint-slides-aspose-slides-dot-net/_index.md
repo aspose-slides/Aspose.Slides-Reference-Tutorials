@@ -24,8 +24,8 @@ Låt oss dyka in i de förutsättningar som krävs för att komma igång.
 
 Innan vi börjar, se till att du har:
 - **Aspose.Slides för .NET** installerad. Välj en installationsmetod baserat på dina önskemål:
-  - **.NET CLI**: `dotnet add package Aspose.Slides`
-  - **Pakethanterarkonsol**: `Install-Package Aspose.Slides`
+  - **.NET CLI**: `dotnet add package Aspose.Slides.NET`
+  - **Pakethanterarkonsol**: `Install-Package Aspose.Slides.NET`
   - **NuGet Package Manager-gränssnitt**Sök och installera den senaste versionen.
 - Grundläggande förståelse för .NET-programmeringskoncept, såsom klasser och metoder.
 

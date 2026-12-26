@@ -35,12 +35,12 @@ Aspose.Slides for .NET のパワーを活用できるように、環境の設定
 
 **.NET CLI の使用:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージ マネージャー コンソール:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI:**

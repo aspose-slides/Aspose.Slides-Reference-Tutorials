@@ -41,7 +41,7 @@ Aşağıdaki adımları izleyerek Aspose.Slides'ı projenize ekleyin:
 Bir terminal açın ve aşağıdaki komutu çalıştırın:
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Paket Yöneticisi Konsolu aracılığıyla kurulum
@@ -49,7 +49,7 @@ dotnet add package Aspose.Slides
 Bu komutu Visual Studio'da çalıştırın:
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet Paket Yöneticisi Kullanıcı Arayüzünü Kullanma

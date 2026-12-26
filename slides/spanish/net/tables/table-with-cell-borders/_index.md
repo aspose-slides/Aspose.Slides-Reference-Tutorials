@@ -17,12 +17,12 @@ El código crea una nueva presentación con una tabla en la primera diapositiva,
 
 1. Instalar a través del Administrador de paquetes NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. O instalar a través de .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Añade un espacio de nombres a tu código:

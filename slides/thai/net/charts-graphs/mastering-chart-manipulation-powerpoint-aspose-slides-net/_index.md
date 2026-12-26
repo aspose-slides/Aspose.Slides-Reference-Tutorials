@@ -28,8 +28,8 @@
 
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 กำหนดค่าสภาพแวดล้อมของคุณโดยการติดตั้งแพ็กเกจที่จำเป็น:
-- .NET CLI: `dotnet add package Aspose.Slides`
-- คอนโซลตัวจัดการแพ็คเกจ: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- คอนโซลตัวจัดการแพ็คเกจ: `Install-Package Aspose.Slides.NET`
 
 ### ข้อกำหนดเบื้องต้นของความรู้
 ความเข้าใจพื้นฐานเกี่ยวกับ C# และความคุ้นเคยกับการนำเสนอ PowerPoint จะช่วยให้เข้าใจบทช่วยสอนนี้ได้ดีขึ้น
@@ -39,12 +39,12 @@
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **คอนโซลตัวจัดการแพ็คเกจ:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 สำหรับผู้ใช้อินเทอร์เฟซแบบกราฟิก:

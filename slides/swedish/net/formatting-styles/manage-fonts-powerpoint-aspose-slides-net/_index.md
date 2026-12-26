@@ -33,12 +33,12 @@ För att hantera teckensnitt med Aspose.Slides, följ dessa steg för att instal
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakethanterare**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gränssnitt**
@@ -133,7 +133,7 @@ Redo att ta nästa steg? Implementera dessa tekniker i dina projekt och utforska
 ## FAQ-sektion
 
 **Hur installerar jag Aspose.Slides på Linux?**  
-Använd .NET CLI med `dotnet add package Aspose.Slides` eller din föredragna pakethanterare.
+Använd .NET CLI med `dotnet add package Aspose.Slides.NET` eller din föredragna pakethanterare.
 
 **Kan jag hantera teckensnitt i PDF-filer med Aspose.Slides?**  
 Ja, Aspose erbjuder även ett dedikerat bibliotek för hantering av PDF-teckensnitt.

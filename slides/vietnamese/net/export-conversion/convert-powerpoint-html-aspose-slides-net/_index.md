@@ -23,8 +23,8 @@ Trước tiên, hãy chuẩn bị môi trường phát triển của bạn.
 
 Đảm bảo bạn có đủ các công cụ và kiến thức cần thiết:
 - **Thư viện bắt buộc:** Cài đặt Aspose.Slides cho .NET qua:
-  - **.NETCLI**: `dotnet add package Aspose.Slides`
-  - **Trình quản lý gói**: `Install-Package Aspose.Slides`
+  - **.NETCLI**: `dotnet add package Aspose.Slides.NET`
+  - **Trình quản lý gói**: `Install-Package Aspose.Slides.NET`
   - **Giao diện người dùng của Trình quản lý gói NuGet**: Tìm kiếm và cài đặt phiên bản mới nhất
 - **Thiết lập môi trường:** Sử dụng môi trường phát triển .NET như Visual Studio.
 - **Điều kiện tiên quyết về kiến thức:** Hiểu biết cơ bản về lập trình C# và các hoạt động I/O tệp trong .NET.
@@ -37,12 +37,12 @@ Aspose.Slides có thể được cài đặt thông qua:
 
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Trình quản lý gói**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet:** Tìm kiếm "Aspose.Slides" và cài đặt.

@@ -28,11 +28,11 @@ Microsoft PowerPoint में प्रभावी डेटा प्रस�
 Aspose.Slides के साथ आरंभ करने के लिए, आपको लाइब्रेरी स्थापित करनी होगी। यहाँ कई विधियाँ दी गई हैं:
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **पैकेज प्रबंधक**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI**
 - अपना प्रोजेक्ट Visual Studio में खोलें.

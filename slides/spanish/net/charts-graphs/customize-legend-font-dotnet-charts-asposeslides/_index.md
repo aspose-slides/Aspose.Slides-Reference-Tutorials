@@ -38,12 +38,12 @@ Para empezar a personalizar las leyendas de tus gráficos, primero debes configu
 
 **Usando la CLI .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A través de la consola del administrador de paquetes:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **A través de la interfaz de usuario del Administrador de paquetes NuGet:**

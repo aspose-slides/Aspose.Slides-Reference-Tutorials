@@ -29,11 +29,11 @@
 首先，您需要安装 Aspose.Slides 库。您可以通过多种方法安装：
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **包管理器控制台 (Visual Studio)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 包管理器 UI**
 搜索“Aspose.Slides”并安装最新版本。

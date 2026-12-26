@@ -36,12 +36,12 @@ Puoi installare Aspose.Slides utilizzando diversi gestori di pacchetti. Ecco com
 
 **Interfaccia a riga di comando .NET**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Gestore dei pacchetti**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet**

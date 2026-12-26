@@ -43,12 +43,12 @@ PowerPoint プレゼンテーションから埋め込みファイルを抽出す
 
 **.NET CLI の使用:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャーの使用:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI:**

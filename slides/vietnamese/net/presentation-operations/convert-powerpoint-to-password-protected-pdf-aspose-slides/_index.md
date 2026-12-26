@@ -34,12 +34,12 @@ Trước khi bắt đầu chuyển đổi bài thuyết trình, hãy đảm bả
 
 **Sử dụng .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Bảng điều khiển quản lý gói (NuGet):**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Ngoài ra, sử dụng **Giao diện người dùng của Trình quản lý gói NuGet** bằng cách tìm kiếm "Aspose.Slides" và cài đặt trực tiếp.

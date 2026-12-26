@@ -28,8 +28,8 @@ Aspose.Slides を使用してグラフの操作を開始するには、次のも
 
 ### 環境設定要件
 必要なパッケージをインストールして環境を構成します。
-- .NET CLI: `dotnet add package Aspose.Slides`
-- パッケージ マネージャー コンソール: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- パッケージ マネージャー コンソール: `Install-Package Aspose.Slides.NET`
 
 ### 知識の前提条件
 C# の基本的な知識と PowerPoint プレゼンテーションの知識があれば、このチュートリアルを理解するのに役立ちます。
@@ -39,12 +39,12 @@ C# の基本的な知識と PowerPoint プレゼンテーションの知識が�
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージ マネージャー コンソール:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 グラフィカル インターフェイス ユーザーの場合:

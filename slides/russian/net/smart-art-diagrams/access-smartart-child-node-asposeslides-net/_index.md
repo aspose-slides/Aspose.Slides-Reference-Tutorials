@@ -37,12 +37,12 @@
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Консоль менеджера пакетов:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Пользовательский интерфейс менеджера пакетов NuGet:**
@@ -138,7 +138,7 @@ string outString = string.Format("j = {0}, Text = {1}, Level = {2}, Position = {
 ## Раздел часто задаваемых вопросов
 
 **В1: Как установить Aspose.Slides для .NET?**
-A1: Установите его через менеджер пакетов NuGet, используя `Install-Package Aspose.Slides`.
+A1: Установите его через менеджер пакетов NuGet, используя `Install-Package Aspose.Slides.NET`.
 
 **В2: Могу ли я получить доступ к нескольким дочерним узлам одновременно?**
 A2: Да, повторить `ChildNodes` сбор для индивидуальной обработки каждого узла.

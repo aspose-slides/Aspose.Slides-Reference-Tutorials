@@ -38,12 +38,12 @@ To manage fonts using Aspose.Slides, follow these steps to install the library:
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI**
@@ -138,7 +138,7 @@ Ready to take the next step? Implement these techniques in your projects and exp
 ## FAQ Section
 
 **How do I install Aspose.Slides on Linux?**  
-Use the .NET CLI with `dotnet add package Aspose.Slides` or your preferred package manager.
+Use the .NET CLI with `dotnet add package Aspose.Slides.NET` or your preferred package manager.
 
 **Can I manage fonts in PDFs using Aspose.Slides?**  
 Yes, Aspose also offers a dedicated library for PDF font management.

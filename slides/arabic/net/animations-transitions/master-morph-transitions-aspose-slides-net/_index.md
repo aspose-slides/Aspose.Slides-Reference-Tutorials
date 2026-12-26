@@ -39,12 +39,12 @@ Aspose.Slides for .NET هي مكتبة فعّالة مصممة لتبسيط إد
 
 **استخدام .NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **استخدام مدير الحزم:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **واجهة مستخدم مدير حزمة NuGet:**

@@ -18,7 +18,7 @@ Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép các nhà ph�
 Trước khi bắt đầu, hãy đảm bảo bạn đã cài đặt thư viện Aspose.Slides for .NET trong dự án của mình. Bạn có thể tải xuống từ trang web hoặc sử dụng NuGet Package Manager:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Đang tải một bài thuyết trình
@@ -122,7 +122,7 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách lấy tất cả c�
 Bạn có thể cài đặt Aspose.Slides cho .NET bằng NuGet Package Manager. Chỉ cần chạy lệnh sau trong Package Manager Console:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Tôi có thể sử dụng Aspose.Slides để tạo bài thuyết trình mới không?

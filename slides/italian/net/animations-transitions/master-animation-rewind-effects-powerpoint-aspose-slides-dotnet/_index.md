@@ -34,13 +34,13 @@ Per iniziare a utilizzare Aspose.Slides per gestire le animazioni nelle presenta
 
 **Utilizzo della CLI .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Tramite Gestione Pacchetti:**
 Aprire la console di Gestione pacchetti in Visual Studio ed eseguire:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Tramite l'interfaccia utente di NuGet Package Manager:**

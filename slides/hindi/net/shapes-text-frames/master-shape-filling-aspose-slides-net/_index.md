@@ -35,12 +35,12 @@ C# प्रोग्रामिंग की बुनियादी सम�
 
 **.NET CLI का उपयोग करना**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI**

@@ -39,13 +39,13 @@ Bu eğitimi takip etmek için şunlara ihtiyacınız olacak:
 
 ### .NET CLI kullanımı:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Paket Yöneticisini Kullanma:
 NuGet Paket Yöneticisi Konsolunda şunu yazın:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet Paket Yöneticisi Kullanıcı Arayüzünü Kullanma:

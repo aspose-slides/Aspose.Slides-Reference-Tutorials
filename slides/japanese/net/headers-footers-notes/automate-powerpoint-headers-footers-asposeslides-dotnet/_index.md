@@ -29,11 +29,11 @@ PowerPointプレゼンテーションにヘッダー、フッター、スライ�
 Aspose.Slides for .NET を使用するには、ライブラリをインストールする必要があります。インストールにはいくつかの方法があります。
 **.NET CLI の使用:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **パッケージマネージャーの使用:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet パッケージ マネージャー UI:** 
 「Aspose.Slides」を検索し、IDE の NuGet パッケージ マネージャーを通じて最新バージョンを直接インストールします。

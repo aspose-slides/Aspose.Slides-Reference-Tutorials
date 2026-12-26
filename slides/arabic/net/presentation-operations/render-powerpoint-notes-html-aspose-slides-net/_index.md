@@ -24,11 +24,11 @@
 ### طرق التثبيت
 **استخدام .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **استخدام مدير الحزم:**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **عبر واجهة مستخدم NuGet Package Manager:**
 - افتح مشروعك في Visual Studio.

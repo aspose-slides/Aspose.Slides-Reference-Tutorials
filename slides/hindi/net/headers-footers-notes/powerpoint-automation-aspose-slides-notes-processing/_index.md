@@ -29,12 +29,12 @@
 ### .NET के लिए Aspose.Slides स्थापित करना
 #### .NET CLI का उपयोग करना
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### पैकेज प्रबंधक कंसोल
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### NuGet पैकेज मैनेजर UI
@@ -128,7 +128,7 @@ using (Presentation pres = new Presentation(pptxFileName))
 
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 **1. मैं Linux पर Aspose.Slides कैसे स्थापित करूं?**
-   - .NET Core CLI या पैकेज मैनेजर का उपयोग करें `dotnet add package Aspose.Slides`.
+   - .NET Core CLI या पैकेज मैनेजर का उपयोग करें `dotnet add package Aspose.Slides.NET`.
 
 **2. क्या Aspose.Slides का उपयोग क्लाउड अनुप्रयोगों में किया जा सकता है?**
    - हां, इसे समर्थित .NET वातावरण चलाने वाले किसी भी अनुप्रयोग में एकीकृत किया जा सकता है।

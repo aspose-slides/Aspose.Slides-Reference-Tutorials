@@ -33,12 +33,12 @@ Voor het beheren van lettertypen met Aspose.Slides volgt u deze stappen om de bi
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerder**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gebruikersinterface**
@@ -133,7 +133,7 @@ Klaar voor de volgende stap? Implementeer deze technieken in uw projecten en ont
 ## FAQ-sectie
 
 **Hoe installeer ik Aspose.Slides op Linux?**  
-Gebruik de .NET CLI met `dotnet add package Aspose.Slides` of uw favoriete pakketbeheerder.
+Gebruik de .NET CLI met `dotnet add package Aspose.Slides.NET` of uw favoriete pakketbeheerder.
 
 **Kan ik lettertypen in PDF's beheren met Aspose.Slides?**  
 Ja, Aspose biedt ook een speciale bibliotheek voor PDF-lettertypebeheer.

@@ -33,12 +33,12 @@
 
 **.NET CLI का उपयोग करना:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज मैनेजर कंसोल का उपयोग करना:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI के माध्यम से:** 
@@ -121,7 +121,7 @@ Aspose.Slides के साथ काम करते समय, इन सु�
 .NET के लिए Aspose.Slides एक शक्तिशाली लाइब्रेरी है जो डेवलपर्स को सर्वर पर Microsoft Office की आवश्यकता के बिना प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों में हेरफेर करने में सक्षम बनाती है।
 
 **2. मैं अपने प्रोजेक्ट में Aspose.Slides for .NET कैसे स्थापित करूं?**
-इसे NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें `Install-Package Aspose.Slides` या .NET CLI के माध्यम से `dotnet add package Aspose.Slides`.
+इसे NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें `Install-Package Aspose.Slides.NET` या .NET CLI के माध्यम से `dotnet add package Aspose.Slides.NET`.
 
 **3. क्या मैं Aspose.Slides का उपयोग करके मौजूदा पावरपॉइंट प्रस्तुतियों को संशोधित कर सकता हूं?**
 हां, आप मौजूदा प्रस्तुतियों को प्रोग्रामेटिक रूप से लोड, संपादित और सहेज सकते हैं।

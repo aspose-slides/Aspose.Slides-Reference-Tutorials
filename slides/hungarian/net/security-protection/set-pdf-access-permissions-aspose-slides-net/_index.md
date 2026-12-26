@@ -37,13 +37,13 @@ Mielőtt belemerülnénk a kódba, győződjünk meg arról, hogy az Aspose.Slid
 ### Telepítés CLI-n keresztül
 Használja ezt a parancsot a csomag hozzáadásához:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Telepítés csomagkezelőn keresztül
 Hajtsa végre a következő parancsot a Csomagkezelő konzolban:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### A NuGet csomagkezelő felhasználói felületének használata

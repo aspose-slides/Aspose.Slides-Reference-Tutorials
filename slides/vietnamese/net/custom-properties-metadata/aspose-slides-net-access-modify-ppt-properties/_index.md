@@ -35,13 +35,13 @@ Trước khi bắt đầu, hãy đảm bảo bạn có:
 **.NETCLI**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Bảng điều khiển quản lý gói**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**
@@ -215,7 +215,7 @@ Các bước tiếp theo? Khám phá tài liệu mở rộng có sẵn tại [T�
 ### Phần Câu hỏi thường gặp
 
 **Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho .NET trong Visual Studio?**
-- Sử dụng NuGet Package Manager hoặc lệnh CLI `dotnet add package Aspose.Slides`.
+- Sử dụng NuGet Package Manager hoặc lệnh CLI `dotnet add package Aspose.Slides.NET`.
 
 **Câu hỏi 2: Tôi có thể sửa đổi tất cả các thuộc tính của tài liệu bằng Aspose.Slides không?**
 - Trong khi bạn có thể sửa đổi một số thuộc tính Boolean, một số khác lại chỉ có thể đọc.

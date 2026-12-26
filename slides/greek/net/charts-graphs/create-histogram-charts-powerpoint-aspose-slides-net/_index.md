@@ -34,12 +34,12 @@
 
 ### Χρησιμοποιώντας το .NET CLI:
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Χρήση της Κονσόλας Διαχείρισης Πακέτων στο Visual Studio:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Μέσω του περιβάλλοντος εργασίας χρήστη του NuGet Package Manager:

@@ -20,7 +20,7 @@ Aspose.Slides for .NET एक शक्तिशाली लाइब्रे�
 2. NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें  
    NuGet पैकेज मैनेजर कंसोल में निम्नलिखित कमांड चलाएँ:
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 3. आवश्यक संदर्भ जोड़ें  

@@ -31,12 +31,12 @@ Tiếp theo, chúng tôi sẽ tiến hành tích hợp Aspose.Slides vào dự �
 
 ### Sử dụng .NET CLI
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Bảng điều khiển quản lý gói
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Giao diện người dùng của Trình quản lý gói NuGet

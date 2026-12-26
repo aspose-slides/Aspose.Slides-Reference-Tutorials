@@ -41,12 +41,12 @@ Before we can start coding, you need to set up your environment with the necessa
 ### Installation Options
 **Using .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Using Package Manager Console:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI:** Search for "Aspose.Slides" and install the latest version.

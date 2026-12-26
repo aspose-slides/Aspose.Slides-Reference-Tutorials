@@ -33,13 +33,13 @@ Per iniziare a creare grafici, devi prima configurare la libreria Aspose.Slides 
 **Utilizzo della CLI .NET:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Utilizzo della console di Package Manager:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Tramite l'interfaccia utente di NuGet Package Manager:**

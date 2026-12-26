@@ -39,13 +39,13 @@ Először telepítsd az Aspose könyvtárakat a kívánt csomagkezelőddel:
 **.NET parancssori felület**
 ```bash
 dotnet add package Aspose.Cells
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő konzol**
 ```powershell
 Install-Package Aspose.Cells
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület**

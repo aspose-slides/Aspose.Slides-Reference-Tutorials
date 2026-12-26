@@ -31,12 +31,12 @@ C#에서 데이터를 효과적으로 표현하려면 시각적으로 매력적�
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Visual Studio의 패키지 관리자 콘솔을 통해:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:**

@@ -29,11 +29,11 @@ Mielőtt belevágna az összetett alakzatok létrehozásába, győződjön meg a
 Az Aspose.Slides .NET-hez való használatának megkezdéséhez telepítenie kell a könyvtárat. Íme néhány módszer:
 ### .NET parancssori felület használata
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 ### Csomagkezelő konzol
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 ### NuGet csomagkezelő felhasználói felület
 Keresd meg az „Aspose.Slides” fájlt a NuGet csomagkezelőben, és telepítsd a legújabb verziót.

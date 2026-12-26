@@ -30,11 +30,11 @@ PowerPoint プレゼンテーション内の表の更新は、特に大規模な
 Aspose.Slides を使用するには、次のいずれかの方法でライブラリをインストールします。
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **パッケージマネージャーコンソール**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet パッケージ マネージャー UI**
 - Visual Studio でプロジェクトを開きます。

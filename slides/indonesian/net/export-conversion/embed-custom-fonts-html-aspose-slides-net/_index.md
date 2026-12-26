@@ -24,8 +24,8 @@ Mari kita mulai, tetapi pertama-tama pastikan Anda memiliki alat yang diperlukan
 Sebelum melanjutkan, pastikan Anda memiliki:
 - **Lingkungan Pengembangan .NET**Visual Studio atau IDE serupa.
 - **Pustaka Aspose.Slides**: Instal menggunakan salah satu metode di bawah ini:
-  - **.KLIK NET**: Berlari `dotnet add package Aspose.Slides`
-  - **Konsol Pengelola Paket**: Eksekusi `Install-Package Aspose.Slides`
+  - **.KLIK NET**: Berlari `dotnet add package Aspose.Slides.NET`
+  - **Konsol Pengelola Paket**: Eksekusi `Install-Package Aspose.Slides.NET`
   - **Antarmuka Pengguna Pengelola Paket NuGet**: Cari dan instal versi terbaru.
 - **Pengetahuan Lisensi**: Mulailah dengan uji coba gratis atau dapatkan lisensi sementara untuk fitur yang lebih banyak. Kunjungi [Halaman lisensi Aspose](https://purchase.aspose.com/temporary-license/) untuk rinciannya.
 
@@ -33,7 +33,7 @@ Sebelum melanjutkan, pastikan Anda memiliki:
 Instal paket Aspose.Slides jika belum ada di proyek Anda:
 ```csharp
 // Menggunakan Konsol Pengelola Paket NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 Setelah instalasi, inisialisasi Aspose.Slides dengan menambahkan namespace ini di awal file Anda:
 ```csharp

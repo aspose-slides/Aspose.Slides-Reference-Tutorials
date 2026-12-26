@@ -17,17 +17,17 @@ Le code crée une nouvelle présentation, ajoute une forme rectangulaire à la p
 
 1. Installer via le gestionnaire de packages NuGet :
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installation via .NET CLI :
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Installation via la console du gestionnaire de packages :
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Ajoutez une référence à votre projet :

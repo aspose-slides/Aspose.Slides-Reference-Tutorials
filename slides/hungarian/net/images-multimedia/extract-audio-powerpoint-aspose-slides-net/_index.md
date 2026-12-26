@@ -32,11 +32,11 @@ Miután ezeket az előfeltételeket teljesítettük, folytassuk az Aspose.Slides
 Az Aspose.Slides for .NET használatának megkezdéséhez telepítse a könyvtárat a projektjébe. A telepítési módszerek a következők:
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Csomagkezelő**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet csomagkezelő felhasználói felület**
 - Nyisd meg a NuGet csomagkezelőt a Visual Studióban, keresd meg az „Aspose.Slides” kifejezést, és telepítsd a legújabb verziót.

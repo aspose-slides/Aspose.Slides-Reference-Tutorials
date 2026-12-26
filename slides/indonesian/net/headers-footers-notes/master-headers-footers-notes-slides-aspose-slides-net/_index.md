@@ -29,12 +29,12 @@ Sebelum menerapkan fungsionalitas ini, atur Aspose.Slides untuk .NET di proyek A
 
 **.KLIK NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsol Pengelola Paket**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Atau, gunakan UI NuGet Package Manager untuk mencari dan menginstal "Aspose.Slides".

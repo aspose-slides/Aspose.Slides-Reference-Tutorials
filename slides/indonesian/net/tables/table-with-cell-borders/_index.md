@@ -17,12 +17,12 @@ Kode tersebut membuat presentasi baru dengan tabel pada slide pertama, lalu meng
 
 1. Instal melalui Manajer Paket NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Atau instal melalui .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Tambahkan namespace ke kode Anda:

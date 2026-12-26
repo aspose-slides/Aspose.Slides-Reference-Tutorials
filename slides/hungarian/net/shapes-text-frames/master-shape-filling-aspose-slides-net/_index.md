@@ -35,12 +35,12 @@ Az indulás egyszerű. Kövesd az alábbi lépéseket az Aspose.Slides integrál
 
 **.NET parancssori felület használata**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület**

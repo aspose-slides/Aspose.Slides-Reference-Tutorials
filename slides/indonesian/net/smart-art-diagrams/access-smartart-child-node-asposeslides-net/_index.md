@@ -37,12 +37,12 @@ Untuk memulai, Anda perlu menginstal Aspose.Slides for .NET di proyek Anda. Beri
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsol Manajer Paket:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet:**
@@ -138,7 +138,7 @@ Pertimbangkan untuk mempelajari lebih dalam dokumentasi pustaka untuk menemukan 
 ## Bagian FAQ
 
 **Q1: Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-A1: Instal melalui NuGet Package Manager menggunakan `Install-Package Aspose.Slides`.
+A1: Instal melalui NuGet Package Manager menggunakan `Install-Package Aspose.Slides.NET`.
 
 **Q2: Dapatkah saya mengakses beberapa node anak sekaligus?**
 A2: Ya, ulangi lagi `ChildNodes` koleksi untuk memproses setiap node secara individual.

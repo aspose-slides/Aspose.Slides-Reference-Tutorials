@@ -31,12 +31,12 @@
 
 ### .NET CLI를 통한 설치
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### 패키지 관리자 콘솔을 통한 설치
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet 패키지 관리자 UI 사용

@@ -34,12 +34,12 @@ Sie können die Aspose.Slides-Bibliothek auf verschiedene Weise zu Ihrem Projekt
 
 **.NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket-Manager-Konsole**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-Paket-Manager-Benutzeroberfläche**: Suchen Sie einfach nach „Aspose.Slides“ und installieren Sie die neueste Version.

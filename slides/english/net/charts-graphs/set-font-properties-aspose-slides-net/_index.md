@@ -54,14 +54,14 @@ Follow these steps to set up your project using Aspose.Slides for .NET:
 
 Run the following command in your terminal:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Installation via Package Manager Console
 
 Execute this command in the NuGet Package Manager Console:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Installation via NuGet Package Manager UI

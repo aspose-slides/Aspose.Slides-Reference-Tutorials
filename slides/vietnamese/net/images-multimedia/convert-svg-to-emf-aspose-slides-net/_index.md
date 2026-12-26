@@ -33,13 +33,13 @@ Chúng ta hãy bắt đầu! Trước tiên, chúng ta hãy thảo luận về c
 **Sử dụng .NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Package Manager Console:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Ngoài ra, bạn có thể sử dụng NuGet Package Manager UI trong Visual Studio để tìm kiếm "Aspose.Slides" và cài đặt.

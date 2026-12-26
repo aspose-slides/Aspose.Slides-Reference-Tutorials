@@ -15,17 +15,17 @@ Aspose.Slides voor .NET biedt een krachtige API om PowerPoint-presentaties progr
 
 1. Installeren via NuGet Package Manager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installeren via .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Installeren via Package Manager Console:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Handmatige installatie:

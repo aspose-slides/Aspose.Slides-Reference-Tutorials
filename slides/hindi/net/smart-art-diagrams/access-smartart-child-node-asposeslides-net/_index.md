@@ -37,12 +37,12 @@ Aspose.Slides .NET के साथ, आप अपनी स्लाइड प�
 
 **.नेट सीएलआई:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक कंसोल:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI:**
@@ -138,7 +138,7 @@ Aspose.Slides का उपयोग करके .NET में प्रस्
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 
 **प्रश्न 1: मैं .NET के लिए Aspose.Slides कैसे स्थापित करूं?**
-A1: इसे NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें `Install-Package Aspose.Slides`.
+A1: इसे NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें `Install-Package Aspose.Slides.NET`.
 
 **प्रश्न 2: क्या मैं एक साथ कई चाइल्ड नोड्स तक पहुंच सकता हूं?**
 A2: हाँ, इस पर पुनरावृति करें `ChildNodes` प्रत्येक नोड को व्यक्तिगत रूप से संसाधित करने के लिए संग्रह।

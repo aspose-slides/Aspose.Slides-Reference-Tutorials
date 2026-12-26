@@ -18,7 +18,7 @@ Aspose.Slides for .NET 是一個強大的程式庫，使開發人員能夠在其
 在開始之前，請確保您的專案中安裝了 Aspose.Slides for .NET 程式庫。您可以從網站下載它或使用 NuGet 套件管理器：
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## 載入簡報
@@ -122,7 +122,7 @@ class Program
 您可以使用 NuGet 套件管理器安裝 Aspose.Slides for .NET。只需在程式包管理器控制台中執行以下命令：
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### 我也可以使用 Aspose.Slides 來建立新的簡報嗎？

@@ -33,12 +33,12 @@ Aşağıdaki yöntemlerden birini kullanarak gerekli kütüphanenin kurulu oldu�
 
 **.NET CLI kullanımı:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Visual Studio'da Paket Yöneticisi Konsolunu Kullanma:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla:**

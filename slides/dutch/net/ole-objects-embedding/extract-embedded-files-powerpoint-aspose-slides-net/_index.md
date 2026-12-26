@@ -43,12 +43,12 @@ Om ingesloten bestanden uit PowerPoint-presentaties te kunnen extraheren, moet u
 
 **De .NET CLI gebruiken:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheer gebruiken:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Gebruikersinterface van NuGet Package Manager:**

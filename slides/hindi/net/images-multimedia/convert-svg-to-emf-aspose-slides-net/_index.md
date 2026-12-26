@@ -33,13 +33,13 @@ SVG फ़ाइलों को EMF जैसे अधिक सार्व�
 **.NET CLI का उपयोग करना:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज मैनेजर कंसोल का उपयोग करना:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 वैकल्पिक रूप से, "Aspose.Slides" को खोजने और इसे स्थापित करने के लिए Visual Studio में NuGet Package Manager UI का उपयोग करें।

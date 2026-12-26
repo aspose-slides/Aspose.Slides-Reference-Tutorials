@@ -42,12 +42,12 @@ Om Aspose.Slides in je project te kunnen gebruiken, moet je de bibliotheek insta
 
 **.NET CLI gebruiken**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerconsole (Visual Studio)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager-gebruikersinterface**

@@ -26,7 +26,7 @@ Aspose.Slides for .NET 是一个功能强大的库，允许开发人员在其 .N
 首先，在 Visual Studio 中创建一个新的 .NET 项目并安装 Aspose.Slides NuGet 包。打开 NuGet 包管理器控制台并运行以下命令：
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## 加载演示文稿

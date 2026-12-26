@@ -15,12 +15,12 @@
 
 1. التثبيت عبر مدير حزمة NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. التثبيت عبر .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. التثبيت يدويًا:

@@ -29,11 +29,11 @@ PowerPoint 프레젠테이션에 포함된 비디오를 추출해야 했던 적�
 먼저 Aspose.Slides 라이브러리를 설치해야 합니다. 설치 방법은 다음과 같습니다.
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI**
 - Visual Studio에서 프로젝트를 엽니다.

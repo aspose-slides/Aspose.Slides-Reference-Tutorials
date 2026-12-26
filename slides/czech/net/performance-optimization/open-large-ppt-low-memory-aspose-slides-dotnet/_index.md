@@ -29,11 +29,11 @@ Před implementací tohoto řešení se ujistěte, že máte následující:
 Pro začátek je potřeba nainstalovat knihovnu Aspose.Slides. Můžete to provést různými způsoby:
 **Rozhraní příkazového řádku .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Konzola Správce balíčků (Visual Studio)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Uživatelské rozhraní Správce balíčků NuGet**
 Vyhledejte „Aspose.Slides“ a nainstalujte nejnovější verzi.

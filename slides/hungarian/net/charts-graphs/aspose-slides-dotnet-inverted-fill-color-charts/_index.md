@@ -29,11 +29,11 @@ Mielőtt diagramokat implementálna az Aspose.Slides segítségével, győződj�
 Az Aspose.Slides használatának megkezdéséhez telepítenie kell a projektjébe. Íme a különböző módszerek:
 **.NET parancssori felület használata:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **A csomagkezelő használata:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **A NuGet csomagkezelő felhasználói felületének használata:**
 1. Nyisd meg a NuGet csomagkezelőt az IDE-ben.

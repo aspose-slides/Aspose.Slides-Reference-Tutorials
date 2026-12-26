@@ -43,12 +43,12 @@ Untuk mulai mengekstrak file tertanam dari presentasi PowerPoint, pertama-tama A
 
 **Menggunakan .NET CLI:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menggunakan Manajer Paket:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet:**

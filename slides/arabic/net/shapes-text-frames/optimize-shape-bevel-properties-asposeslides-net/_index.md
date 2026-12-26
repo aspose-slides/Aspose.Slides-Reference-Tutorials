@@ -35,13 +35,13 @@
 ### استخدام .NET CLI
 قم بتشغيل هذا الأمر في محطتك الطرفية:
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### وحدة تحكم مدير الحزم
 قم بتنفيذ ما يلي في وحدة التحكم Package Manager في Visual Studio:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### واجهة مستخدم مدير الحزم NuGet

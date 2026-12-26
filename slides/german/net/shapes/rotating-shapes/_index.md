@@ -17,12 +17,12 @@ Mit Aspose.Slides können Sie Ihren Folien programmgesteuert verschiedene Formen
 
 1. Installieren Sie über den NuGet-Paketmanager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installation über .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Fügen Sie Ihrem Code die Using-Direktive hinzu:

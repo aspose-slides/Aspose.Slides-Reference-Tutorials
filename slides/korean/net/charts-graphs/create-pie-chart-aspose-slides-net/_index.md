@@ -26,11 +26,11 @@
 다음과 같은 다양한 방법을 사용하여 .NET용 Aspose.Slides를 프로젝트에 추가할 수 있습니다.
 **.NET CLI**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자 콘솔**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI**
 1. Visual Studio에서 NuGet 패키지 관리자를 엽니다.

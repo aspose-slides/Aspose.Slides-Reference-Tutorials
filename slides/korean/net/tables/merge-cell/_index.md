@@ -15,12 +15,12 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션에서 정교한 표 구�
 
 1. NuGet 패키지 관리자를 통해 설치:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. .NET CLI를 통해 설치:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. 코드에 using 문을 추가하세요.

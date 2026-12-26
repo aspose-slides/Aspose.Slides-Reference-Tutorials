@@ -30,11 +30,11 @@ Chúng ta hãy bắt đầu bằng cách phác thảo những điều kiện ti�
 Để cài đặt Aspose.Slides, hãy chọn một trong các phương pháp sau dựa trên thiết lập phát triển của bạn:
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Bảng điều khiển quản lý gói trong Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Giao diện người dùng của Trình quản lý gói NuGet**: Tìm kiếm "Aspose.Slides" và cài đặt phiên bản mới nhất.
 

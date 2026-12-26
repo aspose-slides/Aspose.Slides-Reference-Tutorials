@@ -24,8 +24,8 @@ Hadi başlayalım, ama önce gerekli araçlara sahip olduğunuzdan emin olun.
 Devam etmeden önce şunlara sahip olduğunuzdan emin olun:
 - **.NET Geliştirme Ortamı**Visual Studio veya benzeri IDE.
 - **Aspose.Slides Kütüphanesi**: Aşağıdaki yöntemlerden birini kullanarak kurulumunu yapın:
-  - **.NET Komut Satırı Arayüzü**: Koşmak `dotnet add package Aspose.Slides`
-  - **Paket Yöneticisi Konsolu**: Uygulamak `Install-Package Aspose.Slides`
+  - **.NET Komut Satırı Arayüzü**: Koşmak `dotnet add package Aspose.Slides.NET`
+  - **Paket Yöneticisi Konsolu**: Uygulamak `Install-Package Aspose.Slides.NET`
   - **NuGet Paket Yöneticisi Kullanıcı Arayüzü**: En son sürümü arayın ve yükleyin.
 - **Lisans Bilgisi**: Ücretsiz denemeyle başlayın veya daha fazla özellik için geçici bir lisans edinin. Ziyaret edin [Aspose'un lisanslama sayfası](https://purchase.aspose.com/temporary-license/) Ayrıntılar için.
 
@@ -33,7 +33,7 @@ Devam etmeden önce şunlara sahip olduğunuzdan emin olun:
 Projenizde yoksa Aspose.Slides paketini yükleyin:
 ```csharp
 // NuGet Paket Yöneticisi Konsolunu Kullanma
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 Kurulumdan sonra, dosyanızın başına şu ad alanlarını ekleyerek Aspose.Slides'ı başlatın:
 ```csharp

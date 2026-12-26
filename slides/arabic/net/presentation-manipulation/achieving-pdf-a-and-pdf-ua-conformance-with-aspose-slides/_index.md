@@ -27,7 +27,7 @@ PDF/A هو نسخة معيارية من تنسيق المستندات المحم
 
 ```csharp
 // قم بتثبيت حزمة Aspose.Slides عبر NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## تحميل ملفات العرض التقديمي
@@ -110,7 +110,7 @@ presentation.Save("accessible_output.pdf", SaveFormat.Pdf, pdfOptions);
 يمكنك تثبيت Aspose.Slides لـ .NET باستخدام NuGet. ما عليك سوى تشغيل الأمر التالي في وحدة تحكم إدارة الحزم NuGet:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### هل يمكنني التحقق من توافق العرض التقديمي الخاص بي قبل التحويل؟

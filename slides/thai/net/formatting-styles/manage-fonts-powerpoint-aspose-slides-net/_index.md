@@ -33,12 +33,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **ตัวจัดการแพ็คเกจ**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **UI ตัวจัดการแพ็กเกจ NuGet**
@@ -133,7 +133,7 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 ## ส่วนคำถามที่พบบ่อย
 
 1. **ฉันจะติดตั้ง Aspose.Slides บน Linux ได้อย่างไร?**
-   - ใช้ .NET CLI ด้วย `dotnet add package Aspose.Slides` หรือตัวจัดการแพ็กเกจที่คุณต้องการ
+   - ใช้ .NET CLI ด้วย `dotnet add package Aspose.Slides.NET` หรือตัวจัดการแพ็กเกจที่คุณต้องการ
 2. **ฉันสามารถจัดการแบบอักษรใน PDF โดยใช้ Aspose.Slides ได้หรือไม่**
    - ใช่ Aspose ยังนำเสนอไลบรารีเฉพาะสำหรับการจัดการฟอนต์ PDF ด้วย
 3. **จะเกิดอะไรขึ้นถ้าแบบอักษรไม่อยู่ในรายการแบบอักษรที่เรียกค้น?**

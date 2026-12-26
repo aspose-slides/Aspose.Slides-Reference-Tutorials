@@ -40,12 +40,12 @@ Getting started is simple. Follow these steps to integrate Aspose.Slides into yo
 
 **Using .NET CLI**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI**

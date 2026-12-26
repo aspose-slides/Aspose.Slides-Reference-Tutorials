@@ -17,12 +17,12 @@ Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để chỉnh s�
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Cài đặt qua .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Thêm lệnh using vào mã của bạn:

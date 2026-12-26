@@ -33,12 +33,12 @@
 
 **Использование .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Использование консоли диспетчера пакетов:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Через пользовательский интерфейс диспетчера пакетов NuGet:** 
@@ -121,7 +121,7 @@ IPortionFormatEffectiveData effectivePortionFormat = localPortionFormat.GetEffec
 Aspose.Slides для .NET — это мощная библиотека, позволяющая разработчикам программно обрабатывать презентации PowerPoint без необходимости установки Microsoft Office на сервере.
 
 **2. Как установить Aspose.Slides для .NET в моем проекте?**
-Установите его через диспетчер пакетов NuGet, используя `Install-Package Aspose.Slides` или через .NET CLI с `dotnet add package Aspose.Slides`.
+Установите его через диспетчер пакетов NuGet, используя `Install-Package Aspose.Slides.NET` или через .NET CLI с `dotnet add package Aspose.Slides.NET`.
 
 **3. Могу ли я изменять существующие презентации PowerPoint с помощью Aspose.Slides?**
 Да, вы можете загружать, редактировать и сохранять существующие презентации программно.

@@ -27,8 +27,8 @@
 قبل البدء، تأكد من أن لديك:
 
 - **Aspose.Slides لـ .NET** تم تثبيت المكتبة. ثبّتها باستخدام أيٍّ من الطرق التالية:
-  - **.NET CLI**: يجري `dotnet add package Aspose.Slides`
-  - **مدير الحزم**: ينفذ `Install-Package Aspose.Slides`
+  - **.NET CLI**: يجري `dotnet add package Aspose.Slides.NET`
+  - **مدير الحزم**: ينفذ `Install-Package Aspose.Slides.NET`
   - **واجهة مستخدم مدير الحزم NuGet**:البحث عن الإصدار الأحدث وتثبيته.
 - بيئة تطوير تم إعدادها باستخدام .NET Core أو .NET Framework (الإصدار 4.5 أو أحدث).
 - فهم أساسي لبرمجة C#.

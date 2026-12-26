@@ -18,7 +18,7 @@ Aspose.Slides for .NET एक मजबूत लाइब्रेरी है
 शुरू करने से पहले, सुनिश्चित करें कि आपके प्रोजेक्ट में Aspose.Slides for .NET लाइब्रेरी स्थापित है। आप इसे वेबसाइट से डाउनलोड कर सकते हैं या NuGet पैकेज मैनेजर का उपयोग कर सकते हैं:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## प्रस्तुति लोड करना
@@ -122,7 +122,7 @@ class Program
 आप NuGet पैकेज मैनेजर का उपयोग करके .NET के लिए Aspose.Slides इंस्टॉल कर सकते हैं। पैकेज मैनेजर कंसोल में बस निम्न कमांड चलाएँ:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### क्या मैं नई प्रस्तुतियाँ बनाने के लिए भी Aspose.Slides का उपयोग कर सकता हूँ?

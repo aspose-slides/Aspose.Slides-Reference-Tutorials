@@ -40,12 +40,12 @@
 
 **.NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **ตัวจัดการแพ็กเกจ:**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **UI ตัวจัดการแพ็กเกจ NuGet:**

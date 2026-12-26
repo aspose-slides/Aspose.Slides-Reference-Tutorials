@@ -26,7 +26,7 @@ Aspose.Slides for .NET مكتبة فعّالة تُمكّن المطورين م�
 للبدء، أنشئ مشروع .NET جديدًا في Visual Studio وثبّت حزمة Aspose.Slides NuGet. افتح وحدة تحكم إدارة الحزم NuGet وشغّل الأمر التالي:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## تحميل عرض تقديمي

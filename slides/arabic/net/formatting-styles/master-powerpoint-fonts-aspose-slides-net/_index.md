@@ -33,13 +33,13 @@
 
 ### .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### مدير الحزم
 قم بتشغيل الأمر التالي في وحدة التحكم في إدارة الحزم الخاصة بك:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### واجهة مستخدم مدير الحزم NuGet

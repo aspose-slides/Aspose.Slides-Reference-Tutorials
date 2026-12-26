@@ -27,7 +27,7 @@ Než se ponoříme do detailů dosažení shody s PDF/A a PDF/UA, budete muset v
 
 ```csharp
 // Nainstalujte balíček Aspose.Slides pomocí NuGetu
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Načítání souborů prezentací
@@ -110,7 +110,7 @@ Dosažení shody s PDF/A a PDF/UA pomocí Aspose.Slides pro .NET vám umožňuje
 Aspose.Slides pro .NET můžete nainstalovat pomocí NuGetu. Jednoduše spusťte následující příkaz v konzoli Správce balíčků NuGet:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Mohu si před konverzí ověřit shodu mé prezentace s předpisy?

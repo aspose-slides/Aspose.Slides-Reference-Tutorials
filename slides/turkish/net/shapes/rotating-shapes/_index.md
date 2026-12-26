@@ -17,12 +17,12 @@ Aspose.Slides ile slaytlarınıza programatik olarak çeşitli şekiller ekleyeb
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. .NET CLI üzerinden kurulum:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Kodunuza using yönergesini ekleyin:

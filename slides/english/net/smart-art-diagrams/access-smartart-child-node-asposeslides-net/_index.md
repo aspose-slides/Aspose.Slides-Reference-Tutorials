@@ -42,12 +42,12 @@ To get started, you'll need to install Aspose.Slides for .NET in your project. H
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager Console:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI:**
@@ -143,7 +143,7 @@ Consider diving deeper into the library's documentation to discover more feature
 ## FAQ Section
 
 **Q1: How do I install Aspose.Slides for .NET?**
-A1: Install it via NuGet Package Manager using `Install-Package Aspose.Slides`.
+A1: Install it via NuGet Package Manager using `Install-Package Aspose.Slides.NET`.
 
 **Q2: Can I access multiple child nodes at once?**
 A2: Yes, iterate over the `ChildNodes` collection to process each node individually.

@@ -17,17 +17,17 @@ Aspose.Slides voor .NET biedt krachtige mogelijkheden voor het programmatisch cr
 
    NuGet-pakketbeheerder:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Pakketbeheerconsole:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET CLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Voeg de vereiste naamruimten toe aan uw C#-code:

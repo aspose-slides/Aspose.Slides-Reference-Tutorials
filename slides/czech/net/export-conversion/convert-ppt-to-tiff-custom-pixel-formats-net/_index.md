@@ -38,12 +38,12 @@ Pro začátek je potřeba do projektu přidat Aspose.Slides. Zde je návod, jak 
 
 **Rozhraní příkazového řádku .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konzola Správce balíčků ve Visual Studiu**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet**

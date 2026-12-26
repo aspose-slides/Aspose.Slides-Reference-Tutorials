@@ -27,8 +27,8 @@ Začněme přezkoumáním předpokladů.
 Než začnete, ujistěte se, že máte:
 
 - **Aspose.Slides pro .NET** Knihovna je nainstalována. Instalaci můžete provést některou z těchto metod:
-  - **Rozhraní příkazového řádku .NET**Běh `dotnet add package Aspose.Slides`
-  - **Správce balíčků**Provést `Install-Package Aspose.Slides`
+  - **Rozhraní příkazového řádku .NET**Běh `dotnet add package Aspose.Slides.NET`
+  - **Správce balíčků**Provést `Install-Package Aspose.Slides.NET`
   - **Uživatelské rozhraní Správce balíčků NuGet**: Vyhledejte a nainstalujte nejnovější verzi.
 - Vývojové prostředí s .NET Core nebo .NET Framework (verze 4.5 nebo novější).
 - Základní znalost programování v C#.

@@ -25,11 +25,11 @@ Aby móc kontynuować, upewnij się, że posiadasz:
 Konfiguracja Aspose.Slides jest prosta i możesz dodać ją do projektu na różne sposoby:
 **Interfejs wiersza poleceń .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Menedżer pakietów**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfejs użytkownika menedżera pakietów NuGet**
 Wyszukaj „Aspose.Slides” i zainstaluj najnowszą wersję.

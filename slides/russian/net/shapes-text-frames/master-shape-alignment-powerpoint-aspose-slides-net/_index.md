@@ -43,11 +43,11 @@ Aspose.Slides — это универсальная библиотека, кот
 Добавьте Aspose.Slides в свой проект одним из следующих способов:
 - **Использование .NET CLI:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Консоль менеджера пакетов:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **Пользовательский интерфейс диспетчера пакетов NuGet**: Найдите «Aspose.Slides» и установите последнюю версию.
 
@@ -164,7 +164,7 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 
 ## Раздел часто задаваемых вопросов (H2)
 1. **Как установить Aspose.Slides для .NET?**
-   - Установите его через NuGet, используя `Install-Package Aspose.Slides`.
+   - Установите его через NuGet, используя `Install-Package Aspose.Slides.NET`.
 
 2. **Можно ли выборочно выравнивать фигуры внутри групповой фигуры?**
    - Да, используйте `AlignShapes` метод с конкретными индексами.

@@ -37,12 +37,12 @@ Um diese Funktionalität zu implementieren, müssen Sie zunächst Aspose.Slides 
 
 **Verwenden der .NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Verwenden des Paketmanagers**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-Paket-Manager-Benutzeroberfläche**

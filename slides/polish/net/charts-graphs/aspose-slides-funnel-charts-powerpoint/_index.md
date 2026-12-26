@@ -30,11 +30,11 @@ Aby utworzyć wykres lejkowy przy użyciu Aspose.Slides dla .NET, będziesz potr
 Aby zainstalować Aspose.Slides, wybierz jedną z następujących metod, w zależności od konfiguracji środowiska programistycznego:
 **Interfejs wiersza poleceń .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Konsola Menedżera Pakietów w programie Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfejs użytkownika menedżera pakietów NuGet**: Wyszukaj „Aspose.Slides” i zainstaluj najnowszą wersję.
 

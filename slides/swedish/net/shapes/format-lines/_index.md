@@ -17,17 +17,17 @@ Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt s
 
    - NuGet-pakethanterare:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
 
    - Pakethanterarkonsol:
      ```
-     PM> Install-Package Aspose.Slides
+     PM> Install-Package Aspose.Slides.NET
      ```
 
    - .NET CLI:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. Lägg till nödvändigt namnutrymme i din C#-fil:

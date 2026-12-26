@@ -28,8 +28,8 @@ Aspose.Slides के साथ चार्ट में हेरफेर श�
 
 ### पर्यावरण सेटअप आवश्यकताएँ
 आवश्यक पैकेज स्थापित करके अपना वातावरण कॉन्फ़िगर करें:
-- .नेट सीएलआई: `dotnet add package Aspose.Slides`
-- पैकेज प्रबंधक कंसोल: `Install-Package Aspose.Slides`
+- .नेट सीएलआई: `dotnet add package Aspose.Slides.NET`
+- पैकेज प्रबंधक कंसोल: `Install-Package Aspose.Slides.NET`
 
 ### ज्ञान पूर्वापेक्षाएँ
 C# की बुनियादी समझ और पावरपॉइंट प्रस्तुतियों से परिचित होना इस ट्यूटोरियल को समझने में सहायक होगा।
@@ -39,12 +39,12 @@ C# की बुनियादी समझ और पावरपॉइंट 
 
 **.नेट सीएलआई:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक कंसोल:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ग्राफ़िकल इंटरफ़ेस उपयोगकर्ताओं के लिए:

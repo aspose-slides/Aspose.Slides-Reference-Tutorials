@@ -34,13 +34,13 @@
 **การใช้ .NET CLI:**
 
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **การใช้ตัวจัดการแพ็คเกจ:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **ผ่านทาง UI ของตัวจัดการแพ็กเกจ NuGet:**

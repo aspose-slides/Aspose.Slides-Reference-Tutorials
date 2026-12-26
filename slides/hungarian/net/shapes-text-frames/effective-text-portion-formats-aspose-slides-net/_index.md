@@ -33,12 +33,12 @@ Az Aspose.Slides for .NET használatának megkezdéséhez telepítse a könyvtá
 
 **.NET parancssori felület használata:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő konzol használata:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **A NuGet csomagkezelő felhasználói felületén keresztül:** 
@@ -121,7 +121,7 @@ Következő lépésként fedezze fel az Aspose.Slides további funkcióit, vagy 
 Az Aspose.Slides for .NET egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék a PowerPoint-bemutatókat anélkül, hogy a Microsoft Office-ra lenne szükség a szerveren.
 
 **2. Hogyan telepíthetem az Aspose.Slides for .NET-et a projektembe?**
-Telepítse a NuGet csomagkezelőn keresztül a következővel: `Install-Package Aspose.Slides` vagy a .NET CLI-n keresztül a `dotnet add package Aspose.Slides`.
+Telepítse a NuGet csomagkezelőn keresztül a következővel: `Install-Package Aspose.Slides.NET` vagy a .NET CLI-n keresztül a `dotnet add package Aspose.Slides.NET`.
 
 **3. Módosíthatom a meglévő PowerPoint prezentációkat az Aspose.Slides segítségével?**
 Igen, programozottan is betölthet, szerkeszthet és menthet meglévő prezentációkat.

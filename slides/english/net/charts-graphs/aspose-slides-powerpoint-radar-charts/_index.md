@@ -39,13 +39,13 @@ To start working with Aspose.Slides, install the package using one of these meth
 **Using .NET CLI:**
 
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Using Package Manager:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Via NuGet Package Manager UI:**

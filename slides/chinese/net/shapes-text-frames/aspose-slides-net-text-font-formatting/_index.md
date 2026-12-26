@@ -24,11 +24,11 @@
 - **Aspose.Slides for .NET 库**：使用以下包管理器之一安装此库：
   - **.NET CLI**：
     ```bash
-    dotnet add package Aspose.Slides
+    dotnet add package Aspose.Slides.NET
     ```
   - **包管理器**：
     ```powershell
-    Install-Package Aspose.Slides
+    Install-Package Aspose.Slides.NET
     ```
   - **NuGet 包管理器 UI**：搜索“Aspose.Slides”并安装最新版本。
 - **环境设置**：确保您有一个兼容的 .NET 开发环境，例如 Visual Studio 或 VS Code。

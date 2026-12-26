@@ -35,12 +35,12 @@
 
 ### การติดตั้งผ่าน .NET CLI
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### การติดตั้งผ่านคอนโซล Package Manager ใน Visual Studio
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### การใช้ UI ของตัวจัดการแพ็คเกจ NuGet

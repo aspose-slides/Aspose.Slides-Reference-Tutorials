@@ -15,13 +15,13 @@ Aspose.Slides pro .NET poskytuje výkonné funkce pro programovou tvorbu a manip
 
 ```csharp
 // Instalace pomocí Správce balíčků NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Nebo přidejte do souboru projektu následující odkaz:
 
 ```xml
-<PackageReference Include="Aspose.Slides" Version="23.2.0" />
+<PackageReference Include="Aspose.Slides.NET" Version="23.2.0" />
 ```
 
 ## Zdroje

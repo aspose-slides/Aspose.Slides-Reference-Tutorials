@@ -35,12 +35,12 @@ La prise en main est simple. Suivez ces étapes pour intégrer Aspose.Slides à 
 
 **Utilisation de .NET CLI**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Gestionnaire de paquets**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interface utilisateur du gestionnaire de packages NuGet**

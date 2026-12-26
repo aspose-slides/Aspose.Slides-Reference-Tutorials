@@ -35,13 +35,13 @@ Pro práci s Aspose.Slides jej nainstalujte pomocí preferovaného správce bal�
 ### Používání rozhraní .NET CLI
 Spusťte tento příkaz ve svém terminálu:
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Konzola Správce balíčků
 V konzoli Správce balíčků ve Visual Studiu spusťte následující:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Uživatelské rozhraní Správce balíčků NuGet

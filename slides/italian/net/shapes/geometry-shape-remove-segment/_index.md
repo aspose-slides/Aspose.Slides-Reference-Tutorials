@@ -17,12 +17,12 @@ Il percorso geometrico definisce il contorno di una forma attraverso una serie d
 
 1. Installa tramite NuGet Package Manager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installa tramite .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Aggiungi la direttiva using nel tuo codice:

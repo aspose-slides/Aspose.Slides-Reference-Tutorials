@@ -37,12 +37,12 @@ Aspose.Slides cho .NET có thể được cài đặt thông qua nhiều phươn
 
 **.NETCLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Trình quản lý gói (Bảng điều khiển Trình quản lý gói NuGet):**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet:**

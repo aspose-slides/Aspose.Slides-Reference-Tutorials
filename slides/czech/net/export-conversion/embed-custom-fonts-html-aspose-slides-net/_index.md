@@ -24,8 +24,8 @@ Začněme, ale nejdříve se ujistěte, že máte potřebné nástroje.
 Než budete pokračovat, ujistěte se, že máte:
 - **Vývojové prostředí .NET**Visual Studio nebo podobné IDE.
 - **Knihovna Aspose.Slides**Nainstalujte jej jednou z níže uvedených metod:
-  - **Rozhraní příkazového řádku .NET**Běh `dotnet add package Aspose.Slides`
-  - **Konzola Správce balíčků**Provést `Install-Package Aspose.Slides`
+  - **Rozhraní příkazového řádku .NET**Běh `dotnet add package Aspose.Slides.NET`
+  - **Konzola Správce balíčků**Provést `Install-Package Aspose.Slides.NET`
   - **Uživatelské rozhraní Správce balíčků NuGet**: Vyhledejte a nainstalujte nejnovější verzi.
 - **Znalosti licencí**Začněte s bezplatnou zkušební verzí nebo si pořiďte dočasnou licenci pro více funkcí. Navštivte [Licenční stránka společnosti Aspose](https://purchase.aspose.com/temporary-license/) pro podrobnosti.
 
@@ -33,7 +33,7 @@ Než budete pokračovat, ujistěte se, že máte:
 Nainstalujte balíček Aspose.Slides, pokud ještě není ve vašem projektu:
 ```csharp
 // Používání konzole Správce balíčků NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 Po instalaci inicializujte Aspose.Slides přidáním těchto jmenných prostorů na začátek souboru:
 ```csharp

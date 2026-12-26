@@ -24,11 +24,11 @@ PowerPointプレゼンテーションから直接フォントデータを抽出�
 プロジェクトで Aspose.Slides の使用を開始するには、さまざまな方法でインストールできます。
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **パッケージマネージャーコンソール**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet パッケージ マネージャー UI**
 - Visual Studio で NuGet パッケージ マネージャーを開きます。

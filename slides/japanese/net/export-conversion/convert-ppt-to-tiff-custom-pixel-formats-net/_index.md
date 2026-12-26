@@ -38,12 +38,12 @@ C# プログラミングの基本的な理解と .NET 環境での作業に慣�
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Visual Studio のパッケージ マネージャー コンソール**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI**

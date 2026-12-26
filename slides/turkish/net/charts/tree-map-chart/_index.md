@@ -17,7 +17,7 @@ Aspose.Slides for .NET'i kullanmaya başlamak için şu adımları izleyin:
 1. Aspose.Slides for .NET'i resmi sitesinden indirin [Aspose sürüm sayfası](https://releases.aspose.com/slides/net/).  
 2. Visual Studio'daki NuGet Paket Yöneticisi'ni kullanarak paketi yükleyin:  
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```  
 3. Kodunuza gerekli ad alanlarını ekleyin:  
    ```csharp

@@ -15,11 +15,11 @@
 
 1. Εγκαταστήστε το Aspose.Slides για .NET μέσω του NuGet Package Manager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
    Ή μέσω .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Προσθέστε αναφορές στο έργο σας:

@@ -38,12 +38,12 @@ Než začnete, ujistěte se, že máte:
 
 #### Použití .NET CLI:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### Použití konzole Správce balíčků:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### Uživatelské rozhraní Správce balíčků NuGet:

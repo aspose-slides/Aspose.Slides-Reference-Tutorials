@@ -36,12 +36,12 @@ PowerPoint 프레젠테이션을 XAML 형식으로 변환하는 데 어려움을
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:** "Aspose.Slides"를 검색하여 최신 버전을 설치하세요.

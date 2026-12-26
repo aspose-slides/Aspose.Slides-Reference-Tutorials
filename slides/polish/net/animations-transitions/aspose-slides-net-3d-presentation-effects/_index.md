@@ -23,11 +23,11 @@ Zanim zaczniesz tworzyć efekty obrotu 3D za pomocą Aspose.Slides dla platformy
 Aby rozpocząć korzystanie z Aspose.Slides w swoim projekcie, wykonaj następujące kroki, aby go dodać:
 **Interfejs wiersza poleceń .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Menedżer pakietów**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfejs użytkownika menedżera pakietów NuGet**: Wyszukaj „Aspose.Slides” w Menedżerze pakietów NuGet programu Visual Studio i zainstaluj najnowszą wersję.
 ### Nabycie licencji

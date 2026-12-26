@@ -37,12 +37,12 @@ Başlamak için, aşağıdaki yöntemlerden birini kullanarak Aspose.Slides kita
 
 **.NET Komut Satırı Arayüzü**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü**: "Aspose.Slides"ı arayın ve yükleyin.

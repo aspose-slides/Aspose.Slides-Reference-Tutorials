@@ -35,12 +35,12 @@
 
 **.NET CLI 설치**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 설치**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**: "Aspose.Slides"를 검색하여 IDE에서 직접 최신 버전을 설치하세요.

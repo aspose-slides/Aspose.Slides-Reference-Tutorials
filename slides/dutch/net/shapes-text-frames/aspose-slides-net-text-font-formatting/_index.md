@@ -24,11 +24,11 @@ Voordat we beginnen, zorg ervoor dat u het volgende heeft:
 - **Aspose.Slides voor .NET-bibliotheek**Installeer deze bibliotheek met behulp van een van de pakketbeheerders:
   - **.NET CLI**:
     ```bash
-    dotnet add package Aspose.Slides
+    dotnet add package Aspose.Slides.NET
     ```
   - **Pakketbeheerder**:
     ```powershell
-    Install-Package Aspose.Slides
+    Install-Package Aspose.Slides.NET
     ```
   - **NuGet Package Manager-gebruikersinterface**: Zoek naar "Aspose.Slides" en installeer de nieuwste versie.
 - **Omgevingsinstelling**: Zorg ervoor dat u over een compatibele .NET-ontwikkelomgeving beschikt, zoals Visual Studio of VS Code.

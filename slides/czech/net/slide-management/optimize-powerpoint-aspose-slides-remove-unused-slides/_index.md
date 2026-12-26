@@ -34,12 +34,12 @@ Správné nastavení prostředí je klíčové pro efektivní pokračování. Po
 
 **Rozhraní příkazového řádku .NET:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konzola Správce balíčků:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet:**

@@ -33,12 +33,12 @@ Untuk mengelola font menggunakan Aspose.Slides, ikuti langkah-langkah berikut un
 
 **.KLIK NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Manajer Paket**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet**
@@ -133,7 +133,7 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan teknik-teknik ini dalam proye
 ## Bagian FAQ
 
 **Bagaimana cara menginstal Aspose.Slides di Linux?**  
-Gunakan .NET CLI dengan `dotnet add package Aspose.Slides` atau manajer paket pilihan Anda.
+Gunakan .NET CLI dengan `dotnet add package Aspose.Slides.NET` atau manajer paket pilihan Anda.
 
 **Bisakah saya mengelola font dalam PDF menggunakan Aspose.Slides?**  
 Ya, Aspose juga menawarkan pustaka khusus untuk manajemen font PDF.

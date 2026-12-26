@@ -49,14 +49,14 @@
 
 在终端中运行以下命令：
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### 通过程序包管理器控制台安装
 
 在 NuGet 包管理器控制台中执行此命令：
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### 通过 NuGet 包管理器 UI 安装

@@ -17,7 +17,7 @@ Tạo biểu đồ Treemap trong PowerPoint có thể dễ dàng với Aspose.Sl
 1. Tải xuống Aspose.Slides cho .NET từ trang web chính thức [Trang phát hành Aspose](https://releases.aspose.com/slides/net/).  
 2. Cài đặt gói bằng NuGet Package Manager trong Visual Studio:  
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```  
 3. Thêm các không gian tên cần thiết vào mã của bạn:  
    ```csharp

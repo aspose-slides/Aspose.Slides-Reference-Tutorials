@@ -20,7 +20,7 @@ Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員無
 2. 透過 NuGet 套件管理器安裝  
    在 NuGet 套件管理器控制台中執行以下命令：
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 3. 新增所需參考  

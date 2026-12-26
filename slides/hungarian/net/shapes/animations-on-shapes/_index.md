@@ -17,17 +17,17 @@ Az Aspose.Slides for .NET hatékony funkciókat kínál animált szövegeffektus
 
    NuGet csomagkezelő:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Csomagkezelő konzol:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET parancssori felület:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Adja hozzá a szükséges névtereket a C# kódjához:

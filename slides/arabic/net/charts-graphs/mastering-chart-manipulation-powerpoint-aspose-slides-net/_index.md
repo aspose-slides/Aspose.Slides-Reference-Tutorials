@@ -28,8 +28,8 @@
 
 ### متطلبات إعداد البيئة
 قم بتكوين بيئتك عن طريق تثبيت الحزم الضرورية:
-- .NET CLI: `dotnet add package Aspose.Slides`
-- وحدة تحكم مدير الحزمة: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- وحدة تحكم مدير الحزمة: `Install-Package Aspose.Slides.NET`
 
 ### متطلبات المعرفة
 إن الفهم الأساسي لـ C# والتعرف على عروض PowerPoint سيساعدك في فهم هذا البرنامج التعليمي.
@@ -39,12 +39,12 @@
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **وحدة تحكم مدير الحزمة:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 لمستخدمي الواجهة الرسومية:

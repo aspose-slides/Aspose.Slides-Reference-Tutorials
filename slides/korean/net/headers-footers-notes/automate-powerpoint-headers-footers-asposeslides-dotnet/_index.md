@@ -29,11 +29,11 @@ PowerPoint 프레젠테이션에 머리글, 바닥글, 슬라이드 번호, 날�
 Aspose.Slides for .NET을 사용하려면 라이브러리를 설치해야 합니다. 다음과 같은 다양한 방법으로 설치할 수 있습니다.
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI:** 
 "Aspose.Slides"를 검색하여 IDE의 NuGet 패키지 관리자를 통해 최신 버전을 직접 설치하세요.

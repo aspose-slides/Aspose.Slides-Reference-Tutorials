@@ -32,12 +32,12 @@ Trước khi bắt đầu, hãy đảm bảo bạn có những điều sau:
 
 **Sử dụng .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Trình quản lý gói:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Ngoài ra, hãy tìm kiếm "Aspose.Slides" trong Giao diện người dùng Trình quản lý gói NuGet và cài đặt nó.
@@ -208,7 +208,7 @@ Bây giờ, bạn đã được trang bị kiến thức để tạo thư mục,
 Một thư viện mạnh mẽ để tạo, chỉnh sửa và quản lý các bài thuyết trình PowerPoint theo chương trình trong các ứng dụng .NET.
 
 **Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
-Sử dụng NuGet Package Manager với lệnh `Install-Package Aspose.Slides`.
+Sử dụng NuGet Package Manager với lệnh `Install-Package Aspose.Slides.NET`.
 
 **Tôi có thể thêm hoạt ảnh tùy chỉnh bằng Aspose.Slides không?**  
 Có, bạn có thể xác định và áp dụng đường dẫn hoạt ảnh tùy chỉnh cho hình dạng.

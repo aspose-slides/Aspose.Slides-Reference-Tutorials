@@ -28,8 +28,8 @@ För att börja manipulera diagram med Aspose.Slides, se till att du har:
 
 ### Krav för miljöinstallation
 Konfigurera din miljö genom att installera nödvändiga paket:
-- .NET CLI: `dotnet add package Aspose.Slides`
-- Pakethanterarkonsol: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- Pakethanterarkonsol: `Install-Package Aspose.Slides.NET`
 
 ### Kunskapsförkunskaper
 Grundläggande förståelse för C# och kännedom om PowerPoint-presentationer kommer att hjälpa till att förstå den här handledningen.
@@ -39,12 +39,12 @@ Installationen är enkel. Installera med din föredragna metod:
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakethanterarkonsol:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 För användare av grafiskt gränssnitt:

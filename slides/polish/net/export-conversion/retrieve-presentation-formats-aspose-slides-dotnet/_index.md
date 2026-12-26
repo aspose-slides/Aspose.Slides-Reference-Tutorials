@@ -39,12 +39,12 @@ Dodanie Aspose.Slides do projektu jest proste. Oto jak to zrobić:
 
 **Korzystanie z interfejsu wiersza poleceń .NET:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Korzystanie z konsoli Menedżera pakietów:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Za pomocą interfejsu użytkownika Menedżera pakietów NuGet:**

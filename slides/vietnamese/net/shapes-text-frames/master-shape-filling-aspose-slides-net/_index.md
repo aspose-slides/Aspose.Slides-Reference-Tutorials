@@ -35,12 +35,12 @@ Bắt đầu thật đơn giản. Thực hiện theo các bước sau để tíc
 
 **Sử dụng .NET CLI**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Trình quản lý gói**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**

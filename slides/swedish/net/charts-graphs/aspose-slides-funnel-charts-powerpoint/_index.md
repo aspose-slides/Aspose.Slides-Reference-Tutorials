@@ -30,11 +30,11 @@ För att skapa ett trattdiagram med Aspose.Slides för .NET behöver du:
 För att installera Aspose.Slides, välj en av följande metoder baserat på din utvecklingskonfiguration:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Pakethanterarkonsolen i Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Package Manager-gränssnitt**Sök efter "Aspose.Slides" och installera den senaste versionen.
 

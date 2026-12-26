@@ -43,11 +43,11 @@ Aspose.Slides is een veelzijdige bibliotheek waarmee u PowerPoint-bestanden prog
 Voeg Aspose.Slides toe aan uw project met behulp van een van de volgende methoden:
 - **Met behulp van .NET CLI:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Pakketbeheerconsole:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **NuGet Package Manager-gebruikersinterface**: Zoek naar "Aspose.Slides" en installeer de nieuwste versie.
 
@@ -165,7 +165,7 @@ Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Implementee
 ## FAQ-sectie (H2)
 
 **Hoe installeer ik Aspose.Slides voor .NET?**  
-Installeer het via NuGet met behulp van `Install-Package Aspose.Slides`.
+Installeer het via NuGet met behulp van `Install-Package Aspose.Slides.NET`.
 
 **Kan ik vormen binnen een groepsvorm selectief uitlijnen?**  
 Ja, gebruik de `AlignShapes` methode met specifieke indexen.

@@ -23,8 +23,8 @@ PowerPoint sunumlarınızı kolay web paylaşımı ve platformlar arası erişil
 
 Gerekli araçlara ve bilgiye sahip olduğunuzdan emin olun:
 - **Gerekli Kütüphaneler:** Aspose.Slides for .NET'i şu şekilde yükleyin:
-  - **.NET Komut Satırı Arayüzü**: `dotnet add package Aspose.Slides`
-  - **Paket Yöneticisi**: `Install-Package Aspose.Slides`
+  - **.NET Komut Satırı Arayüzü**: `dotnet add package Aspose.Slides.NET`
+  - **Paket Yöneticisi**: `Install-Package Aspose.Slides.NET`
   - **NuGet Paket Yöneticisi Kullanıcı Arayüzü**: En son sürümü arayın ve yükleyin
 - **Çevre Kurulumu:** Visual Studio gibi bir .NET geliştirme ortamı kullanın.
 - **Bilgi Ön Koşulları:** C# programlama ve .NET'te dosya G/Ç işlemlerinin temel anlayışı.
@@ -37,12 +37,12 @@ Aspose.Slides şu şekilde kurulabilir:
 
 **.NET Komut Satırı Arayüzü**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:** "Aspose.Slides"ı arayın ve yükleyin.

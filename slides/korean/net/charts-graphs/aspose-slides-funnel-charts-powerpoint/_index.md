@@ -30,11 +30,11 @@ Aspose.Slides for .NET을 사용하여 깔때기형 차트를 만들려면 다�
 Aspose.Slides를 설치하려면 개발 설정에 따라 다음 방법 중 하나를 선택하세요.
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Visual Studio의 패키지 관리자 콘솔**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI**: "Aspose.Slides"를 검색하여 최신 버전을 설치하세요.
 

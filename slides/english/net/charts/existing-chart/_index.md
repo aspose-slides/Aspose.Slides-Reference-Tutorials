@@ -17,12 +17,12 @@ Aspose.Slides for .NET provides powerful APIs to create and modify PowerPoint pr
 
 1. Install via NuGet Package Manager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Or using .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Add the following using directives:

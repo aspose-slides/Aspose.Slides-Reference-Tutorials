@@ -29,11 +29,11 @@
 Για να ξεκινήσετε, πρέπει να εγκαταστήσετε τη βιβλιοθήκη Aspose.Slides. Μπορείτε να το κάνετε αυτό με διάφορες μεθόδους:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Κονσόλα Διαχείρισης Πακέτων (Visual Studio)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Διεπαφή χρήστη του διαχειριστή πακέτων NuGet**
 Αναζητήστε το "Aspose.Slides" και εγκαταστήστε την πιο πρόσφατη έκδοση.

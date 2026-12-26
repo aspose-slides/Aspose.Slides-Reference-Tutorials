@@ -41,12 +41,12 @@ Az Aspose.Slides beállítása egyszerű. Így adhatod hozzá a projektedhez:
 ### Telepítési módszerek:
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő konzol**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület**

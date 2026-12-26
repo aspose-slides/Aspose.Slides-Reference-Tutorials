@@ -15,7 +15,7 @@
 
 1. قم بتثبيت Aspose.Slides لـ .NET باستخدام NuGet Package Manager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. بدلاً من ذلك، قم بتنزيل الحزمة مباشرة:

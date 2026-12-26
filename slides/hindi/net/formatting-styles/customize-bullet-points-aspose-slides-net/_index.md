@@ -45,12 +45,12 @@ Aspose.Slides लाइब्रेरी को स्थापित करन
 
 **.नेट सीएलआई:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI:**

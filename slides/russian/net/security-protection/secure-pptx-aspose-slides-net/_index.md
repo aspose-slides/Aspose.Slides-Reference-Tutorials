@@ -41,12 +41,12 @@
 
 **Использование .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Использование менеджера пакетов:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Использование пользовательского интерфейса диспетчера пакетов NuGet:**

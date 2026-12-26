@@ -17,17 +17,17 @@ Kode tersebut membuat presentasi baru, menambahkan bentuk persegi panjang ke sli
 
 1. Instal melalui Manajer Paket NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Instal melalui .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Instal melalui Konsol Manajer Paket:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Tambahkan Referensi ke Proyek Anda:

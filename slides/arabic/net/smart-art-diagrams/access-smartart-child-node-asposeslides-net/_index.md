@@ -37,12 +37,12 @@
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **وحدة تحكم مدير الحزمة:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **واجهة مستخدم مدير حزمة NuGet:**
@@ -138,7 +138,7 @@ string outString = string.Format("j = {0}, Text = {1}, Level = {2}, Position = {
 ## قسم الأسئلة الشائعة
 
 **س1: كيف أقوم بتثبيت Aspose.Slides لـ .NET؟**
-A1: قم بتثبيته عبر NuGet Package Manager باستخدام `Install-Package Aspose.Slides`.
+A1: قم بتثبيته عبر NuGet Package Manager باستخدام `Install-Package Aspose.Slides.NET`.
 
 **س2: هل يمكنني الوصول إلى عدة عقد فرعية في وقت واحد؟**
 أ2: نعم، كرر ذلك `ChildNodes` مجموعة لمعالجة كل عقدة على حدة.

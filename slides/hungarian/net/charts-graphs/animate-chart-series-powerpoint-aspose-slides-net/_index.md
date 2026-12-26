@@ -44,13 +44,13 @@ Ahhoz, hogy elkezdhesd használni az Aspose.Slides-t diagramok animálására, i
 **.NET parancssori felület használata:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő konzol:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:**

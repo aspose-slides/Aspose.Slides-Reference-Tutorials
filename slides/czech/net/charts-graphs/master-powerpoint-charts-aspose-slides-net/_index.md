@@ -41,7 +41,7 @@ Zahrňte Aspose.Slides do svého projektu podle těchto kroků:
 Otevřete terminál a spusťte níže uvedený příkaz:
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Instalace pomocí konzole Správce balíčků
@@ -49,7 +49,7 @@ dotnet add package Aspose.Slides
 Spusťte tento příkaz v aplikaci Visual Studio:
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Používání uživatelského rozhraní Správce balíčků NuGet

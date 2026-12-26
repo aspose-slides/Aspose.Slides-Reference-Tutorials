@@ -33,12 +33,12 @@ Um Schriftarten mit Aspose.Slides zu verwalten, befolgen Sie diese Schritte, um 
 
 **.NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paketmanager**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-Paket-Manager-Benutzeroberfläche**
@@ -133,7 +133,7 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Techniken in Ihren P
 ## FAQ-Bereich
 
 **Wie installiere ich Aspose.Slides unter Linux?**  
-Verwenden Sie die .NET CLI mit `dotnet add package Aspose.Slides` oder Ihren bevorzugten Paketmanager.
+Verwenden Sie die .NET CLI mit `dotnet add package Aspose.Slides.NET` oder Ihren bevorzugten Paketmanager.
 
 **Kann ich Schriftarten in PDFs mit Aspose.Slides verwalten?**  
 Ja, Aspose bietet auch eine dedizierte Bibliothek für die PDF-Schriftartenverwaltung.

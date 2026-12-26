@@ -28,8 +28,8 @@ Trước khi bắt đầu, hãy đảm bảo bạn đã thiết lập mọi th�
 
 ### Yêu cầu thiết lập môi trường
 Cấu hình môi trường của bạn bằng cách cài đặt các gói cần thiết:
-- .NETCLI: `dotnet add package Aspose.Slides`
-- Bảng điều khiển quản lý gói: `Install-Package Aspose.Slides`
+- .NETCLI: `dotnet add package Aspose.Slides.NET`
+- Bảng điều khiển quản lý gói: `Install-Package Aspose.Slides.NET`
 
 ### Điều kiện tiên quyết về kiến thức
 Hiểu biết cơ bản về C# và quen thuộc với các bài thuyết trình trên PowerPoint sẽ giúp bạn hiểu được hướng dẫn này.
@@ -39,12 +39,12 @@ Thiết lập rất đơn giản. Cài đặt bằng phương pháp bạn thích
 
 **.NETCLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Bảng điều khiển quản lý gói:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Đối với người dùng giao diện đồ họa:

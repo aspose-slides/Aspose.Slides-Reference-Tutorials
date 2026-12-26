@@ -18,7 +18,7 @@
 Πριν ξεκινήσουμε, βεβαιωθείτε ότι έχετε εγκαταστήσει τη βιβλιοθήκη Aspose.Slides for .NET στο έργο σας. Μπορείτε να την κατεβάσετε από τον ιστότοπο ή να χρησιμοποιήσετε το NuGet Package Manager:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Φόρτωση παρουσίασης
@@ -122,7 +122,7 @@ class Program
 Μπορείτε να εγκαταστήσετε το Aspose.Slides για .NET χρησιμοποιώντας το NuGet Package Manager. Απλώς εκτελέστε την ακόλουθη εντολή στην Κονσόλα Package Manager:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Slides για να δημιουργήσω και νέες παρουσιάσεις;

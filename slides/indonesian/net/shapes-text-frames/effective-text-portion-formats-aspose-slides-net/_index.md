@@ -33,12 +33,12 @@ Untuk mulai menggunakan Aspose.Slides for .NET, instal pustaka tersebut di proye
 
 **Menggunakan .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menggunakan Konsol Manajer Paket:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Melalui UI Pengelola Paket NuGet:** 
@@ -121,7 +121,7 @@ Sebagai langkah berikutnya, jelajahi lebih jauh fungsionalitas Aspose.Slides ata
 Aspose.Slides untuk .NET adalah pustaka canggih yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram tanpa memerlukan Microsoft Office di server.
 
 **2. Bagaimana cara menginstal Aspose.Slides untuk .NET di proyek saya?**
-Instal melalui NuGet Package Manager menggunakan `Install-Package Aspose.Slides` atau melalui .NET CLI dengan `dotnet add package Aspose.Slides`.
+Instal melalui NuGet Package Manager menggunakan `Install-Package Aspose.Slides.NET` atau melalui .NET CLI dengan `dotnet add package Aspose.Slides.NET`.
 
 **3. Dapatkah saya memodifikasi presentasi PowerPoint yang ada menggunakan Aspose.Slides?**
 Ya, Anda dapat memuat, mengedit, dan menyimpan presentasi yang ada secara terprogram.

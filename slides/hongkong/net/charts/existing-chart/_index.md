@@ -15,12 +15,12 @@ Aspose.Slides for .NET 提供了強大的 API，可以透過程式設計方式�
 
 1. 透過 NuGet 套件管理器安裝：
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. 或使用 .NET CLI：
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. 新增以下使用指令：

@@ -37,12 +37,12 @@ För att komma igång måste du installera Aspose.Slides för .NET i ditt projek
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakethanterarkonsol:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-pakethanterarens användargränssnitt:**
@@ -138,7 +138,7 @@ Du har nu lärt dig hur du kommer åt en specifik underordnad nod i en SmartArt-
 ## FAQ-sektion
 
 **F1: Hur installerar jag Aspose.Slides för .NET?**
-A1: Installera det via NuGet Package Manager med `Install-Package Aspose.Slides`.
+A1: Installera det via NuGet Package Manager med `Install-Package Aspose.Slides.NET`.
 
 **F2: Kan jag komma åt flera underordnade noder samtidigt?**
 A2: Ja, iterera över `ChildNodes` samling för att bearbeta varje nod individuellt.

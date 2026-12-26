@@ -15,12 +15,12 @@ Az Aspose.Slides for .NET lehetővé teszi a fejlesztők számára interaktív P
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Telepítés .NET CLI-n keresztül:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Manuális telepítés:

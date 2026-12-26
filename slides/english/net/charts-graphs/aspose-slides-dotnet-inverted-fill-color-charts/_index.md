@@ -34,11 +34,11 @@ Before implementing charts with Aspose.Slides, ensure you have the following:
 To start using Aspose.Slides, you'll need to install it in your project. Here are the different methods:
 **Using .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Using Package Manager:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Using NuGet Package Manager UI:**
 1. Open the NuGet Package Manager in your IDE.

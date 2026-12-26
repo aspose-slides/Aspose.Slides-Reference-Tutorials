@@ -37,12 +37,12 @@ Om Aspose.Slides te kunnen gebruiken, moet u de bibliotheek installeren. Hierond
 
 **.NET CLI gebruiken**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **De Package Manager Console gebruiken**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Via de NuGet Package Manager-gebruikersinterface**

@@ -41,12 +41,12 @@ C#에 대한 지식과 파일 형식에 대한 기본적인 이해가 있으면 
 
 ### .NET CLI
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### 패키지 관리자
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet 패키지 관리자 UI

@@ -17,17 +17,17 @@ Aspose.Slides para .NET ofrece potentes funciones para crear efectos de texto an
 
    Administrador de paquetes NuGet:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Consola del administrador de paquetes:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    CLI de .NET:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Agregue los espacios de nombres necesarios a su código C#:

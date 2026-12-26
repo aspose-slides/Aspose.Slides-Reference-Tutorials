@@ -33,12 +33,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **مدير الحزم**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **واجهة مستخدم مدير الحزم NuGet**
@@ -133,7 +133,7 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 ## قسم الأسئلة الشائعة
 
 **كيف أقوم بتثبيت Aspose.Slides على Linux؟**  
-استخدم .NET CLI مع `dotnet add package Aspose.Slides` أو مدير الحزمة المفضل لديك.
+استخدم .NET CLI مع `dotnet add package Aspose.Slides.NET` أو مدير الحزمة المفضل لديك.
 
 **هل يمكنني إدارة الخطوط في ملفات PDF باستخدام Aspose.Slides؟**  
 نعم، يوفر Aspose أيضًا مكتبة مخصصة لإدارة خطوط PDF.

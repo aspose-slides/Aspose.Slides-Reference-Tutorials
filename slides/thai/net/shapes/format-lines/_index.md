@@ -17,17 +17,17 @@ Aspose.Slides สำหรับ .NET มอบความสามารถอ
 
    - ตัวจัดการแพ็กเกจ NuGet:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
 
    - คอนโซลตัวจัดการแพ็คเกจ:
      ```
-     PM> Install-Package Aspose.Slides
+     PM> Install-Package Aspose.Slides.NET
      ```
 
    - .NET CLI:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. เพิ่มเนมสเปซที่จำเป็นลงในไฟล์ C# ของคุณ:

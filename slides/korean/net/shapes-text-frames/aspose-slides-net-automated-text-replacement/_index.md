@@ -39,13 +39,13 @@ PowerPoint 슬라이드의 자리 표시자 텍스트를 수동으로 업데이�
 
 ### .NET CLI 사용:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### 패키지 관리자 사용:
 NuGet 패키지 관리자 콘솔에서 다음을 입력합니다.
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet 패키지 관리자 UI 사용:

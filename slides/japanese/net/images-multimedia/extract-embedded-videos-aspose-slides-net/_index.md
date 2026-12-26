@@ -29,11 +29,11 @@ PowerPointプレゼンテーションに埋め込まれたビデオを抽出し�
 まず、Aspose.Slidesライブラリをインストールする必要があります。インストール方法は以下の通りです。
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **パッケージマネージャー**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet パッケージ マネージャー UI**
 - Visual Studio でプロジェクトを開きます。

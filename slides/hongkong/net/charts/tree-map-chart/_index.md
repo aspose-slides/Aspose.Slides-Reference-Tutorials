@@ -17,7 +17,7 @@
 1. 從官方下載 Aspose.Slides for .NET [Aspose 發佈頁面](https://releases。aspose.com/slides/net/).  
 2. 使用 Visual Studio 中的 NuGet 套件管理器安裝套件：  
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```  
 3. 在程式碼中加入所需的命名空間：  
    ```csharp

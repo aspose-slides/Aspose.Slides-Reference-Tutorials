@@ -36,12 +36,12 @@ Sebelum kita dapat memulai pengkodean, Anda perlu menyiapkan lingkungan Anda den
 ### Opsi Instalasi
 **Menggunakan .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menggunakan Konsol Manajer Paket:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet:** Cari "Aspose.Slides" dan instal versi terbaru.

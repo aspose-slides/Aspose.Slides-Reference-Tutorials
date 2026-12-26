@@ -33,12 +33,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Διαχειριστής πακέτων**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Διεπαφή χρήστη του διαχειριστή πακέτων NuGet**
@@ -133,7 +133,7 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 ## Ενότητα Συχνών Ερωτήσεων
 
 1. **Πώς μπορώ να εγκαταστήσω το Aspose.Slides σε Linux;**
-   - Χρησιμοποιήστε το .NET CLI με `dotnet add package Aspose.Slides` ή ο διαχειριστής πακέτων της προτίμησής σας.
+   - Χρησιμοποιήστε το .NET CLI με `dotnet add package Aspose.Slides.NET` ή ο διαχειριστής πακέτων της προτίμησής σας.
 2. **Μπορώ να διαχειριστώ γραμματοσειρές σε PDF χρησιμοποιώντας το Aspose.Slides;**
    - Ναι, η Aspose προσφέρει επίσης μια ειδική βιβλιοθήκη για τη διαχείριση γραμματοσειρών PDF.
 3. **Τι γίνεται αν μια γραμματοσειρά δεν περιλαμβάνεται στον πίνακα γραμματοσειρών που ανακτήθηκαν;**

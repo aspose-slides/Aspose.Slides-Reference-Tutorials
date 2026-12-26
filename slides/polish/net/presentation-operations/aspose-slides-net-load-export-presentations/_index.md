@@ -29,11 +29,11 @@ Aby skorzystać z tego samouczka, upewnij się, że posiadasz:
 Najpierw zainstaluj pakiet Aspose.Slides, korzystając z jednej z poniższych metod:
 **Interfejs wiersza poleceń .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Konsola Menedżera Pakietów**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfejs użytkownika menedżera pakietów NuGet**: Wyszukaj „Aspose.Slides” i zainstaluj najnowszą wersję.
 ### Etapy uzyskania licencji:

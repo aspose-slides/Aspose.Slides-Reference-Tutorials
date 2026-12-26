@@ -33,12 +33,12 @@ PowerPoint 프레젠테이션에 고품질의 확장 가능한 벡터 그래픽�
 
 **.NET CLI 사용:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:** 

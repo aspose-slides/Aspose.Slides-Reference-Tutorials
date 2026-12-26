@@ -31,12 +31,12 @@ Om lettertypen in diagrammen aan te passen met Aspose.Slides, moet u eerst de bi
 
 **De .NET CLI gebruiken:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheer gebruiken:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI gebruiken:**

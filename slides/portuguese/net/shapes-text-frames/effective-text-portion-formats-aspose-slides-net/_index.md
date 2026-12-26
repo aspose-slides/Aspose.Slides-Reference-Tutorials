@@ -33,12 +33,12 @@ Para começar a usar o Aspose.Slides para .NET, instale a biblioteca no seu proj
 
 **Usando o .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Usando o Console do Gerenciador de Pacotes:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Por meio da interface do usuário do Gerenciador de Pacotes NuGet:** 
@@ -121,7 +121,7 @@ Como próximo passo, explore mais funcionalidades do Aspose.Slides ou integre-o 
 Aspose.Slides para .NET é uma biblioteca poderosa que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente sem precisar do Microsoft Office no servidor.
 
 **2. Como instalo o Aspose.Slides para .NET no meu projeto?**
-Instale-o através do Gerenciador de Pacotes NuGet usando `Install-Package Aspose.Slides` ou através do .NET CLI com `dotnet add package Aspose.Slides`.
+Instale-o através do Gerenciador de Pacotes NuGet usando `Install-Package Aspose.Slides.NET` ou através do .NET CLI com `dotnet add package Aspose.Slides.NET`.
 
 **3. Posso modificar apresentações existentes do PowerPoint usando o Aspose.Slides?**
 Sim, você pode carregar, editar e salvar apresentações existentes programaticamente.

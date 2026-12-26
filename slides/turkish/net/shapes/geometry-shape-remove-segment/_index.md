@@ -17,12 +17,12 @@ Geometri yolu, bir şeklin ana hatlarını bir dizi nokta ve segment aracılığ
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. .NET CLI üzerinden kurulum:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Kodunuza using yönergesini ekleyin:

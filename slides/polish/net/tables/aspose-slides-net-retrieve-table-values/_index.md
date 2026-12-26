@@ -38,12 +38,12 @@ Aby użyć Aspose.Slides do pobierania efektywnych wartości tabeli, musisz zain
 
 **Interfejs wiersza poleceń .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menedżer pakietów**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfejs użytkownika menedżera pakietów NuGet**
@@ -158,7 +158,7 @@ Następnym krokiem jest zapoznanie się z dodatkowymi funkcjami Aspose.Slides, t
 ## Sekcja FAQ
 
 **P1: Jak zainstalować Aspose.Slides w projekcie .NET?**
-A1: Zainstaluj go za pomocą interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet za pomocą polecenia `dotnet add package Aspose.Slides`.
+A1: Zainstaluj go za pomocą interfejsu wiersza poleceń .NET CLI, Menedżera pakietów lub interfejsu użytkownika Menedżera pakietów NuGet za pomocą polecenia `dotnet add package Aspose.Slides.NET`.
 
 **P2: Czy mogę modyfikować właściwości tabeli po ich pobraniu?**
 A2: Tak, po uzyskaniu dostępu do ustawień formatu tabeli możesz je programowo dostosować według potrzeb.

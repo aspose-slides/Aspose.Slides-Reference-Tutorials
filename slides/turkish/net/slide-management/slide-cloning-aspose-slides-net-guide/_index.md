@@ -38,12 +38,12 @@ Aspose.Slides kütüphanesini kurmak kolaydır. Çeşitli paket yöneticilerini 
 
 ### .NET CLI'yi kullanma
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Paket Yöneticisi Konsolu
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet Paket Yöneticisi Kullanıcı Arayüzü

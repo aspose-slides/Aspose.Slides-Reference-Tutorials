@@ -24,8 +24,8 @@
 
 قبل أن نبدأ، تأكد من أن لديك:
 - **Aspose.Slides لـ .NET** تم التثبيت. اختر طريقة التثبيت بناءً على تفضيلاتك:
-  - **.NET CLI**: `dotnet add package Aspose.Slides`
-  - **وحدة تحكم مدير الحزم**: `Install-Package Aspose.Slides`
+  - **.NET CLI**: `dotnet add package Aspose.Slides.NET`
+  - **وحدة تحكم مدير الحزم**: `Install-Package Aspose.Slides.NET`
   - **واجهة مستخدم مدير الحزم NuGet**:البحث عن الإصدار الأحدث وتثبيته.
 - فهم أساسي لمفاهيم برمجة .NET، مثل الفئات والطرق.
 

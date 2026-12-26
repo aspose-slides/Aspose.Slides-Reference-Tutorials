@@ -29,12 +29,12 @@ Abyste mohli postupovat podle tohoto tutoriálu, ujistěte se, že máte násled
 ### Instalace Aspose.Slides pro .NET
 #### Používání rozhraní .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### Konzola Správce balíčků
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### Uživatelské rozhraní Správce balíčků NuGet
@@ -128,7 +128,7 @@ Vyzkoušejte implementovat tato řešení ve svých projektech a prozkoumejte ro
 
 ## Sekce Často kladených otázek
 **1. Jak nainstaluji Aspose.Slides na Linux?**
-   - Použijte rozhraní příkazového řádku .NET Core nebo Správce balíčků s `dotnet add package Aspose.Slides`.
+   - Použijte rozhraní příkazového řádku .NET Core nebo Správce balíčků s `dotnet add package Aspose.Slides.NET`.
 
 **2. Lze Aspose.Slides použít v cloudových aplikacích?**
    - Ano, lze jej integrovat do jakékoli aplikace s podporovaným prostředím .NET.

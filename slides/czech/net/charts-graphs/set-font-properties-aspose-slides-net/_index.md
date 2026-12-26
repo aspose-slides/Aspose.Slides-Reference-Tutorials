@@ -49,14 +49,14 @@ Postupujte podle těchto kroků pro nastavení projektu pomocí Aspose.Slides pr
 
 Spusťte v terminálu následující příkaz:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Instalace pomocí konzole Správce balíčků
 
 Spusťte tento příkaz v konzoli Správce balíčků NuGet:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Instalace pomocí uživatelského rozhraní Správce balíčků NuGet

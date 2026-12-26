@@ -29,12 +29,12 @@ A funkcionalitás megvalósítása előtt állítsa be az Aspose.Slides for .NET
 
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő konzol**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Alternatív megoldásként a NuGet csomagkezelő felhasználói felületén kereshet és telepíthet „Aspose.Slides” fájlt.

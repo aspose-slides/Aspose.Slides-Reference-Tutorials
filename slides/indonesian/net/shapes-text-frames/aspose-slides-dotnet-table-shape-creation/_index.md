@@ -33,12 +33,12 @@ Sebelum kita mulai membuat kode, mari kita siapkan pustaka Aspose.Slides di proy
 
 **.KLIK NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsol Pengelola Paket**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet**: Cari "Aspose.Slides" dan klik tombol Instal.

@@ -18,7 +18,7 @@ Aspose.Slides for .NET هي مكتبة قوية تُمكّن المطورين م
 قبل أن نبدأ، تأكد من تثبيت مكتبة Aspose.Slides for .NET في مشروعك. يمكنك تنزيلها من الموقع الإلكتروني أو استخدام مدير الحزم NuGet:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## تحميل عرض تقديمي
@@ -122,7 +122,7 @@ class Program
 يمكنك تثبيت Aspose.Slides لـ .NET باستخدام مدير الحزم NuGet. ما عليك سوى تشغيل الأمر التالي في وحدة تحكم مدير الحزم:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### هل يمكنني استخدام Aspose.Slides لإنشاء عروض تقديمية جديدة أيضًا؟

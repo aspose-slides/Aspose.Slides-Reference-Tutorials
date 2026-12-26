@@ -38,12 +38,12 @@ Aspose.Slides .NET으로 주식 차트를 만들기 전에 다음 사항이 있�
 
 - **.NET CLI**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 
 - **패키지 관리자 콘솔**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **NuGet 패키지 관리자 UI**: "Aspose.Slides"를 검색하여 IDE에서 직접 최신 버전을 설치하세요.

@@ -38,12 +38,12 @@ Với những điều kiện tiên quyết này, hãy cài đặt Aspose.Slides 
 
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Trình quản lý gói**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**
@@ -158,7 +158,7 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung củ
 ## Phần Câu hỏi thường gặp
 
 **Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides vào dự án .NET của tôi?**
-A1: Cài đặt bằng .NET CLI, Package Manager hoặc NuGet Package Manager UI bằng lệnh `dotnet add package Aspose.Slides`.
+A1: Cài đặt bằng .NET CLI, Package Manager hoặc NuGet Package Manager UI bằng lệnh `dotnet add package Aspose.Slides.NET`.
 
 **Câu hỏi 2: Tôi có thể sửa đổi thuộc tính của bảng sau khi lấy chúng không?**
 A2: Có, sau khi bạn truy cập vào cài đặt định dạng của bảng, bạn có thể lập trình để điều chỉnh chúng theo nhu cầu.

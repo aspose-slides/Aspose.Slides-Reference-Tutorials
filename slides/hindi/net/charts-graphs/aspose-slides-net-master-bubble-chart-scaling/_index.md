@@ -35,12 +35,12 @@
 
 **.नेट सीएलआई:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **विज़ुअल स्टूडियो में पैकेज मैनेजर कंसोल:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI:**

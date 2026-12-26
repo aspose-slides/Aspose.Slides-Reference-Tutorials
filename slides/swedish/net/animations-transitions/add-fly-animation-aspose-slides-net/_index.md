@@ -30,11 +30,11 @@ Innan du implementerar den här funktionen, se till att du har följande:
 För att börja måste du installera Aspose.Slides för .NET i ditt projekt. Så här gör du:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Pakethanterare**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Package Manager-gränssnitt**
 - Sök efter "Aspose.Slides" och installera den senaste versionen.

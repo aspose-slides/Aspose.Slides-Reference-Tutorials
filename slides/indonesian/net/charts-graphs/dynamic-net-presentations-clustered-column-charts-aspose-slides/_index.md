@@ -36,12 +36,12 @@ Tambahkan Aspose.Slides ke proyek Anda menggunakan salah satu metode berikut:
 
 **.KLIK NET**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Manajer Paket**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet:** Cari "Aspose.Slides" di NuGet Package Manager dan instal versi terbaru.

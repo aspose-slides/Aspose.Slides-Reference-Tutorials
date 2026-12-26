@@ -30,11 +30,11 @@ Para criar um gráfico de funil usando o Aspose.Slides para .NET, você precisar
 Para instalar o Aspose.Slides, escolha um dos seguintes métodos com base na sua configuração de desenvolvimento:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Console do Gerenciador de Pacotes no Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interface do usuário do gerenciador de pacotes NuGet**: Procure por "Aspose.Slides" e instale a versão mais recente.
 

@@ -33,12 +33,12 @@ C#과 Aspose.Slides for .NET을 사용하여 동적 표를 만들거나 텍스�
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**: "Aspose.Slides"를 검색하고 설치 버튼을 클릭합니다.

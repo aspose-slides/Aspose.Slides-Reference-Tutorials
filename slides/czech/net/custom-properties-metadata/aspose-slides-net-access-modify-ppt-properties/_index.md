@@ -35,13 +35,13 @@ Chcete-li začít, integrujte Aspose.Slides do svého projektu. Postupujte takto
 **Rozhraní příkazového řádku .NET**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konzola Správce balíčků**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet**
@@ -215,7 +215,7 @@ Další kroky? Prozkoumejte rozsáhlou dokumentaci dostupnou na adrese [Dokument
 ### Sekce Často kladených otázek
 
 **Q1: Jak nainstaluji Aspose.Slides pro .NET ve Visual Studiu?**
-- Použijte Správce balíčků NuGet nebo příkaz CLI `dotnet add package Aspose.Slides`.
+- Použijte Správce balíčků NuGet nebo příkaz CLI `dotnet add package Aspose.Slides.NET`.
 
 **Q2: Mohu upravit všechny vlastnosti dokumentu pomocí Aspose.Slides?**
 - I když některé booleovské vlastnosti můžete upravovat, jiné jsou pouze pro čtení.

@@ -33,12 +33,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **套件管理器**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 套件管理器 UI**
@@ -133,7 +133,7 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 ## 常見問題部分
 
 **如何在 Linux 上安裝 Aspose.Slides？**  
-使用 .NET CLI `dotnet add package Aspose.Slides` 或您首選的套件管理器。
+使用 .NET CLI `dotnet add package Aspose.Slides.NET` 或您首選的套件管理器。
 
 **我可以使用 Aspose.Slides 管理 PDF 中的字體嗎？**  
 是的，Aspose 還提供了用於 PDF 字體管理的專用程式庫。

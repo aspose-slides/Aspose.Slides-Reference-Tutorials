@@ -49,14 +49,14 @@ PowerPoint 차트 내 차트 텍스트의 가독성과 시각적 매력을 높�
 
 터미널에서 다음 명령을 실행하세요.
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### 패키지 관리자 콘솔을 통한 설치
 
 NuGet 패키지 관리자 콘솔에서 다음 명령을 실행하세요.
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet 패키지 관리자 UI를 통한 설치

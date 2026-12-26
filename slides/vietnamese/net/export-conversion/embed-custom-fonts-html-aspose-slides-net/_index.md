@@ -24,8 +24,8 @@ Chúng ta hãy bắt đầu, nhưng trước tiên hãy đảm bảo bạn có �
 Trước khi tiếp tục, hãy đảm bảo bạn có:
 - **Môi trường phát triển .NET**Visual Studio hoặc IDE tương tự.
 - **Thư viện Aspose.Slides**: Cài đặt bằng một trong các phương pháp dưới đây:
-  - **.NETCLI**: Chạy `dotnet add package Aspose.Slides`
-  - **Bảng điều khiển quản lý gói**: Thực hiện `Install-Package Aspose.Slides`
+  - **.NETCLI**: Chạy `dotnet add package Aspose.Slides.NET`
+  - **Bảng điều khiển quản lý gói**: Thực hiện `Install-Package Aspose.Slides.NET`
   - **Giao diện người dùng của Trình quản lý gói NuGet**: Tìm kiếm và cài đặt phiên bản mới nhất.
 - **Kiến thức về giấy phép**: Bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép tạm thời để có thêm nhiều tính năng hơn. Truy cập [Trang cấp phép của Aspose](https://purchase.aspose.com/temporary-license/) để biết thêm chi tiết.
 
@@ -33,7 +33,7 @@ Trước khi tiếp tục, hãy đảm bảo bạn có:
 Cài đặt gói Aspose.Slides nếu nó chưa có trong dự án của bạn:
 ```csharp
 // Sử dụng NuGet Package Manager Console
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 Sau khi cài đặt, hãy khởi tạo Aspose.Slides bằng cách thêm các không gian tên sau vào đầu tệp của bạn:
 ```csharp

@@ -35,12 +35,12 @@ Démarrer avec Aspose.Slides est facile :
 
 ### Installation via .NET CLI
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Installation via la console du gestionnaire de packages dans Visual Studio
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Utilisation de l'interface utilisateur du gestionnaire de packages NuGet

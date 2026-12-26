@@ -35,13 +35,13 @@
 **.NET CLI**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Консоль менеджера пакетов**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Пользовательский интерфейс диспетчера пакетов NuGet**
@@ -215,7 +215,7 @@ documentInfo.WriteBindedPresentation(resultPath);
 ### Раздел часто задаваемых вопросов
 
 **В1: Как установить Aspose.Slides для .NET в Visual Studio?**
-- Используйте диспетчер пакетов NuGet или команду CLI `dotnet add package Aspose.Slides`.
+- Используйте диспетчер пакетов NuGet или команду CLI `dotnet add package Aspose.Slides.NET`.
 
 **В2: Могу ли я изменить все свойства документа с помощью Aspose.Slides?**
 - Хотя некоторые логические свойства можно изменять, другие доступны только для чтения.

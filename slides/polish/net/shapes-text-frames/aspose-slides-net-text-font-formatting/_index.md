@@ -24,11 +24,11 @@ Zanim zaczniemy, upewnij się, że masz następujące rzeczy:
 - **Biblioteka Aspose.Slides dla .NET**Zainstaluj tę bibliotekę przy użyciu jednego z menedżerów pakietów:
   - **Interfejs wiersza poleceń .NET**:
     ```bash
-    dotnet add package Aspose.Slides
+    dotnet add package Aspose.Slides.NET
     ```
   - **Menedżer pakietów**:
     ```powershell
-    Install-Package Aspose.Slides
+    Install-Package Aspose.Slides.NET
     ```
   - **Interfejs użytkownika menedżera pakietów NuGet**: Wyszukaj „Aspose.Slides” i zainstaluj najnowszą wersję.
 - **Konfiguracja środowiska**: Upewnij się, że posiadasz zgodne środowisko programistyczne .NET, takie jak Visual Studio lub VS Code.

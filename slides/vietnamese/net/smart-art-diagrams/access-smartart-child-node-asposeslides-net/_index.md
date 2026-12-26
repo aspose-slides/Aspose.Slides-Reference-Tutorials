@@ -37,12 +37,12 @@ Trước khi chúng tôi bắt đầu triển khai tính năng này, hãy đảm
 
 **.NETCLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Bảng điều khiển quản lý gói:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet:**
@@ -138,7 +138,7 @@ Hãy cân nhắc tìm hiểu sâu hơn về tài liệu của thư viện để 
 ## Phần Câu hỏi thường gặp
 
 **Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-A1: Cài đặt thông qua NuGet Package Manager bằng cách sử dụng `Install-Package Aspose.Slides`.
+A1: Cài đặt thông qua NuGet Package Manager bằng cách sử dụng `Install-Package Aspose.Slides.NET`.
 
 **Câu hỏi 2: Tôi có thể truy cập nhiều nút con cùng lúc không?**
 A2: Có, lặp lại `ChildNodes` bộ sưu tập để xử lý từng nút riêng lẻ.

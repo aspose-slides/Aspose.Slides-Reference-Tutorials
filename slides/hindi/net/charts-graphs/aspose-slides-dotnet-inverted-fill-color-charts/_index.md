@@ -29,11 +29,11 @@ Aspose.Slides के साथ चार्ट लागू करने से 
 Aspose.Slides का उपयोग शुरू करने के लिए, आपको इसे अपने प्रोजेक्ट में इंस्टॉल करना होगा। यहाँ विभिन्न विधियाँ दी गई हैं:
 **.NET CLI का उपयोग करना:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **पैकेज मैनेजर का उपयोग करना:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI का उपयोग करना:**
 1. अपने IDE में NuGet पैकेज मैनेजर खोलें।

@@ -37,11 +37,11 @@ A projekt beállítása a következővel: **Aspose.Slides** egyszerű. Válassza
 ### Telepítési lehetőségek
 #### .NET parancssori felület használata
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 #### Csomagkezelő konzol
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 #### NuGet csomagkezelő felhasználói felület
 Keresd meg az „Aspose.Slides” fájlt a NuGet csomagkezelőben, és telepítsd a legújabb verziót.

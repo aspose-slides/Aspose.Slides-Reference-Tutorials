@@ -27,8 +27,8 @@ Låt oss börja med att granska förutsättningarna.
 Innan du börjar, se till att du har:
 
 - **Aspose.Slides för .NET** bibliotek installerat. Installera med någon av dessa metoder:
-  - **.NET CLI**: Spring `dotnet add package Aspose.Slides`
-  - **Pakethanterare**: Utför `Install-Package Aspose.Slides`
+  - **.NET CLI**: Spring `dotnet add package Aspose.Slides.NET`
+  - **Pakethanterare**: Utför `Install-Package Aspose.Slides.NET`
   - **NuGet Package Manager-gränssnitt**Sök och installera den senaste versionen.
 - En utvecklingsmiljö konfigurerad med .NET Core eller .NET Framework (version 4.5 eller senare).
 - Grundläggande förståelse för C#-programmering.

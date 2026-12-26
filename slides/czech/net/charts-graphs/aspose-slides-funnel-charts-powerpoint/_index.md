@@ -30,11 +30,11 @@ Pro vytvoření trychtýřového grafu pomocí Aspose.Slides pro .NET budete pot
 Chcete-li nainstalovat Aspose.Slides, vyberte jednu z následujících metod na základě vašeho vývojového nastavení:
 **Rozhraní příkazového řádku .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Konzola Správce balíčků ve Visual Studiu**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Uživatelské rozhraní Správce balíčků NuGet**Vyhledejte „Aspose.Slides“ a nainstalujte nejnovější verzi.
 

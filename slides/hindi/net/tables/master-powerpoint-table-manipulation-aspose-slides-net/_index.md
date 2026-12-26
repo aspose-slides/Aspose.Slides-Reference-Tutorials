@@ -30,11 +30,11 @@
 Aspose.Slides का उपयोग करने के लिए, निम्न विधियों में से किसी एक का उपयोग करके लाइब्रेरी स्थापित करें:
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **पैकेज प्रबंधक कंसोल**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI**
 - अपना प्रोजेक्ट Visual Studio में खोलें.

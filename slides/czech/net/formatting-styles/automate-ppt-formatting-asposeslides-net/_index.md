@@ -43,11 +43,11 @@ Chcete-li začít s Aspose.Slides pro .NET, postupujte podle níže uvedených p
 ### Metody instalace
 - **Rozhraní příkazového řádku .NET**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Konzola Správce balíčků**
   ```
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **Uživatelské rozhraní Správce balíčků NuGet**  

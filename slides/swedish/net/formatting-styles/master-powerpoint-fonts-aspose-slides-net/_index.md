@@ -33,13 +33,13 @@ För att använda Aspose.Slides, följ dessa installationssteg:
 
 ### .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Pakethanterare
 Kör följande kommando i din pakethanterarkonsol:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet Package Manager-gränssnitt

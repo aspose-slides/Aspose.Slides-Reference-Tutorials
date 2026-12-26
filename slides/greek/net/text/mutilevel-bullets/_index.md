@@ -15,17 +15,17 @@
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Εγκατάσταση μέσω .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Εγκατάσταση μέσω της Κονσόλας Διαχείρισης Πακέτων:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Χειροκίνητη εγκατάσταση:

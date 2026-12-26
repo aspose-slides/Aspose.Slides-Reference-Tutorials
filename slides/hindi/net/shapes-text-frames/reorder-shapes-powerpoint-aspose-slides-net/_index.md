@@ -25,11 +25,11 @@ Aspose.Slides for .NET का उपयोग करके आकृतियो
 अपने प्रोजेक्ट में Aspose.Slides का उपयोग करने के लिए, इनमें से किसी एक पैकेज मैनेजर का उपयोग करके लाइब्रेरी स्थापित करें:
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **पैकेज प्रबंधक**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI:**
 "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।

@@ -37,13 +37,13 @@ C#の基礎知識と.NETプロジェクトでの作業経験があれば、ス�
 ### CLI経由のインストール
 パッケージを追加するには、次のコマンドを使用します。
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### パッケージマネージャーによるインストール
 パッケージ マネージャー コンソールで次のコマンドを実行します。
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet パッケージ マネージャー UI の使用

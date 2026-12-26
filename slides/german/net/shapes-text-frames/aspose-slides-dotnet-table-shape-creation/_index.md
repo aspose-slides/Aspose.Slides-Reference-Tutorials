@@ -33,12 +33,12 @@ Bevor wir mit dem Programmieren beginnen, richten wir die Aspose.Slides-Biblioth
 
 **.NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket-Manager-Konsole**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-Paket-Manager-Benutzeroberfläche**: Suchen Sie nach „Aspose.Slides“ und klicken Sie auf die Schaltfläche Installieren.

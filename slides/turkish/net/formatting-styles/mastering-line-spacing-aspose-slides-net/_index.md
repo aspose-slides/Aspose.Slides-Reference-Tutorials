@@ -35,11 +35,11 @@ Satır aralığını ayarlamadan önce, geliştirme ortamınızda Aspose.Slides 
 Aspose.Slides kitaplığını aşağıdaki yöntemlerden birini kullanarak yükleyin:
 **.NET Komut Satırı Arayüzü**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Paket Yöneticisi**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü**
 NuGet Paket Yöneticisi'nde "Aspose.Slides" ifadesini arayın ve en son sürümü yükleyin.

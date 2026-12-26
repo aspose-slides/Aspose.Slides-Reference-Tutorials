@@ -15,7 +15,7 @@
 
 1. NuGet Paket Yöneticisi'ni kullanarak .NET için Aspose.Slides'ı yükleyin:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Alternatif olarak paketi doğrudan indirebilirsiniz:

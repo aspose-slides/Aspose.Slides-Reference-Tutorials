@@ -17,12 +17,12 @@ Geometribanan definierar konturen av en form genom en serie punkter och segment.
 
 1. Installera via NuGet-pakethanteraren:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installera via .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Lägg till using-direktivet i din kod:

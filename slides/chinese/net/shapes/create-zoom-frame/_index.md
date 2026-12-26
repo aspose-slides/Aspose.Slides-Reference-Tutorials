@@ -15,12 +15,12 @@ Aspose.Slides for .NET 使开发人员能够使用缩放框架创建交互式 Po
 
 1. 通过 NuGet 包管理器安装：
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. 通过 .NET CLI 安装：
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. 手动安装：

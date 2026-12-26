@@ -27,7 +27,7 @@ Prima di addentrarci nei dettagli per ottenere la conformità PDF/A e PDF/UA, è
 
 ```csharp
 // Installa il pacchetto Aspose.Slides tramite NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Caricamento dei file di presentazione
@@ -110,7 +110,7 @@ Ottenere la conformità PDF/A e PDF/UA con Aspose.Slides per .NET consente di cr
 Puoi installare Aspose.Slides per .NET utilizzando NuGet. È sufficiente eseguire il seguente comando nella console di NuGet Package Manager:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Posso convalidare la conformità della mia presentazione prima della conversione?

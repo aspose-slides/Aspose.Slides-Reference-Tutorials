@@ -15,12 +15,12 @@ Aspose.Slides für .NET ermöglicht Entwicklern die Erstellung interaktiver Powe
 
 1. Installieren Sie über den NuGet-Paketmanager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installation über .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Manuelle Installation:

@@ -29,12 +29,12 @@ Bu eğitimi etkili bir şekilde takip edebilmek için şunlara sahip olduğunuzd
 
 **.NET Komut Satırı Arayüzü**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Alternatif olarak, "Aspose.Slides" öğesini aramak ve yüklemek için NuGet Paket Yöneticisi kullanıcı arayüzünü kullanın.

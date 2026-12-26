@@ -38,12 +38,12 @@ Untuk menggunakan Aspose.Slides guna mengambil nilai tabel yang efektif, Anda pe
 
 **.KLIK NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Manajer Paket**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet**
@@ -158,7 +158,7 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur-fitur tambahan
 ## Bagian FAQ
 
 **Q1: Bagaimana cara menginstal Aspose.Slides di proyek .NET saya?**
-A1: Instal menggunakan .NET CLI, Package Manager, atau NuGet Package Manager UI dengan perintah `dotnet add package Aspose.Slides`.
+A1: Instal menggunakan .NET CLI, Package Manager, atau NuGet Package Manager UI dengan perintah `dotnet add package Aspose.Slides.NET`.
 
 **Q2: Dapatkah saya mengubah properti tabel setelah mengambilnya?**
 A2: Ya, setelah Anda mengakses pengaturan format tabel, Anda dapat menyesuaikannya secara terprogram sesuai kebutuhan.

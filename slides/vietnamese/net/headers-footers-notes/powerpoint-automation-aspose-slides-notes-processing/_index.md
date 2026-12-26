@@ -29,12 +29,12 @@ Hãy cùng tìm hiểu cách bạn có thể sắp xếp hợp lý các tác v�
 ### Cài đặt Aspose.Slides cho .NET
 #### Sử dụng .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### Bảng điều khiển quản lý gói
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### Giao diện người dùng của Trình quản lý gói NuGet
@@ -128,7 +128,7 @@ Hãy thử triển khai các giải pháp này trong các dự án của bạn v
 
 ## Phần Câu hỏi thường gặp
 **1. Làm thế nào để cài đặt Aspose.Slides trên Linux?**
-   - Sử dụng .NET Core CLI hoặc Package Manager với `dotnet add package Aspose.Slides`.
+   - Sử dụng .NET Core CLI hoặc Package Manager với `dotnet add package Aspose.Slides.NET`.
 
 **2. Aspose.Slides có thể được sử dụng trong các ứng dụng đám mây không?**
    - Có, nó có thể được tích hợp vào bất kỳ ứng dụng nào chạy môi trường .NET được hỗ trợ.

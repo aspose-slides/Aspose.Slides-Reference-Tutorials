@@ -43,11 +43,11 @@ Aspose.Slides for .NET を使い始めるには、以下のインストール手
 ### インストール方法
 - **.NET CLI**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **パッケージマネージャーコンソール**
   ```
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **NuGet パッケージ マネージャー UI**  

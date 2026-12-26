@@ -38,12 +38,12 @@ Hisse senedi grafikleri oluşturmaya başlamak için öncelikle projenize Aspose
 
 - **.NET Komut Satırı Arayüzü**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 
 - **Paket Yöneticisi Konsolu**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **NuGet Paket Yöneticisi Kullanıcı Arayüzü**: "Aspose.Slides"ı arayın ve en son sürümü doğrudan IDE'nizden yükleyin.

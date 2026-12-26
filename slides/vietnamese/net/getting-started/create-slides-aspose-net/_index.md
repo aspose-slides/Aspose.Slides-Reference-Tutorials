@@ -34,13 +34,13 @@ Chúng ta hãy bắt đầu bằng việc xem xét các điều kiện tiên quy
 **Sử dụng .NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Package Manager Console:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Sử dụng NuGet Package Manager UI:**

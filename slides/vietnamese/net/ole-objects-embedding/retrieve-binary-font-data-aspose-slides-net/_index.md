@@ -24,11 +24,11 @@ Hãy cùng bắt đầu nhé! Trước khi bắt đầu, hãy đảm bảo bạn
 Để bắt đầu sử dụng Aspose.Slides trong dự án của bạn, bạn có thể cài đặt nó thông qua nhiều phương pháp khác nhau:
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Bảng điều khiển quản lý gói**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Giao diện người dùng của Trình quản lý gói NuGet**
 - Mở Trình quản lý gói NuGet trong Visual Studio.

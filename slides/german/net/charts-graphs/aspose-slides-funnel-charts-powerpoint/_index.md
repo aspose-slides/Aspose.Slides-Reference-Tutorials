@@ -30,11 +30,11 @@ Um ein Trichterdiagramm mit Aspose.Slides für .NET zu erstellen, benötigen Sie
 Um Aspose.Slides zu installieren, wählen Sie je nach Ihrem Entwicklungs-Setup eine der folgenden Methoden:
 **.NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Paket-Manager-Konsole in Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet-Paket-Manager-Benutzeroberfläche**: Suchen Sie nach „Aspose.Slides“ und installieren Sie die neueste Version.
 

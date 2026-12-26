@@ -27,7 +27,7 @@ PDF/UA ย่อมาจาก "PDF/Universal Accessibility" ซึ่งเป
 
 ```csharp
 // ติดตั้งแพ็กเกจ Aspose.Slides ผ่าน NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## กำลังโหลดไฟล์นำเสนอ
@@ -110,7 +110,7 @@ presentation.Save("accessible_output.pdf", SaveFormat.Pdf, pdfOptions);
 คุณสามารถติดตั้ง Aspose.Slides สำหรับ .NET โดยใช้ NuGet เพียงรันคำสั่งต่อไปนี้ในคอนโซลตัวจัดการแพ็กเกจ NuGet ของคุณ:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### ฉันสามารถตรวจสอบความสอดคล้องของการนำเสนอของฉันก่อนการแปลงได้หรือไม่

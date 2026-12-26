@@ -44,13 +44,13 @@ Aspose.Slides를 사용하여 차트 애니메이션을 적용하려면 라이�
 **.NET CLI 사용:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 콘솔:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:**

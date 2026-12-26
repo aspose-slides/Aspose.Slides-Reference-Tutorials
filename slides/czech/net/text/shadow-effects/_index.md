@@ -17,12 +17,12 @@ Aspose.Slides pro .NET poskytuje výkonné funkce pro programově vytvářet a m
 
    - Prostřednictvím Správce balíčků NuGet:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
    
    - Prostřednictvím .NET CLI:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. Přidejte do souboru C# potřebnou direktivu using:

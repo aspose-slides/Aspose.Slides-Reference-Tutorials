@@ -43,11 +43,11 @@ Aspose.Slides 是一个多功能库，可增强您以编程方式操作 PowerPoi
 使用以下方法之一将 Aspose.Slides 添加到您的项目中：
 - **使用 .NET CLI：**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **程序包管理器控制台：**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **NuGet 包管理器 UI**：搜索“Aspose.Slides”并安装最新版本。
 

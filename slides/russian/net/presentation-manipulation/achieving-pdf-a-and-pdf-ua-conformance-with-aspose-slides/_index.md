@@ -27,7 +27,7 @@ PDF/A — это стандартизированная по ISO версия ф
 
 ```csharp
 // Установите пакет Aspose.Slides через NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Загрузка файлов презентации
@@ -110,7 +110,7 @@ presentation.Save("accessible_output.pdf", SaveFormat.Pdf, pdfOptions);
 Вы можете установить Aspose.Slides для .NET с помощью NuGet. Просто выполните следующую команду в консоли диспетчера пакетов NuGet:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Могу ли я проверить соответствие своей презентации требованиям перед конвертацией?

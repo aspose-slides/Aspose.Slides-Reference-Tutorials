@@ -27,7 +27,7 @@
 
 ```csharp
 // Εγκαταστήστε το πακέτο Aspose.Slides μέσω του NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Φόρτωση αρχείων παρουσίασης
@@ -110,7 +110,7 @@ presentation.Save("accessible_output.pdf", SaveFormat.Pdf, pdfOptions);
 Μπορείτε να εγκαταστήσετε το Aspose.Slides για .NET χρησιμοποιώντας το NuGet. Απλώς εκτελέστε την ακόλουθη εντολή στην κονσόλα NuGet Package Manager:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Μπορώ να επικυρώσω τη συμμόρφωση της παρουσίασής μου πριν από τη μετατροπή;

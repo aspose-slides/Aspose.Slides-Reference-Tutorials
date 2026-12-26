@@ -30,11 +30,11 @@
 आरंभ करने के लिए, आपको अपने प्रोजेक्ट में Aspose.Slides for .NET इंस्टॉल करना होगा। यहाँ बताया गया है कि कैसे:
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **पैकेज प्रबंधक**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI**
 - "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।

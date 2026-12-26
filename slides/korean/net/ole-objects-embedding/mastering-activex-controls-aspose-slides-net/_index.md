@@ -37,12 +37,12 @@ ActiveX 컨트롤을 사용하여 PowerPoint 프레젠테이션을 자동화하�
 
 **.NET CLI**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**: "Aspose.Slides"를 검색하여 설치하세요.

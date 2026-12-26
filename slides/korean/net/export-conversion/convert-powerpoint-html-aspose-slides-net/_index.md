@@ -23,8 +23,8 @@ PowerPoint 프레젠테이션을 HTML 형식으로 변환하여 웹에서 쉽게
 
 필요한 도구와 지식이 있는지 확인하세요.
 - **필수 라이브러리:** 다음을 통해 Aspose.Slides for .NET을 설치하세요.
-  - **.NET CLI**: `dotnet add package Aspose.Slides`
-  - **패키지 관리자**: `Install-Package Aspose.Slides`
+  - **.NET CLI**: `dotnet add package Aspose.Slides.NET`
+  - **패키지 관리자**: `Install-Package Aspose.Slides.NET`
   - **NuGet 패키지 관리자 UI**: 최신 버전을 검색하여 설치하세요
 - **환경 설정:** Visual Studio와 같은 .NET 개발 환경을 사용하세요.
 - **지식 전제 조건:** C# 프로그래밍과 .NET에서의 파일 I/O 작업에 대한 기본적인 이해가 있습니다.
@@ -37,12 +37,12 @@ Aspose.Slides는 다음을 통해 설치할 수 있습니다.
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:** "Aspose.Slides"를 검색하여 설치하세요.

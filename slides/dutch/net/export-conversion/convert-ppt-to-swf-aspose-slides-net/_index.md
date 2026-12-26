@@ -35,13 +35,13 @@ Om te beginnen met het converteren van presentaties, moet je eerst de Aspose.Sli
 **Met behulp van .NET CLI:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerconsole gebruiken:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Gebruikersinterface van NuGet Package Manager:** Zoek naar "Aspose.Slides" en installeer de nieuwste versie.

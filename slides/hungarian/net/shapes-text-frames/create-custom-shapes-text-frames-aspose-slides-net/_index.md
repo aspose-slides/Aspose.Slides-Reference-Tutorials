@@ -38,12 +38,12 @@ A kezdéshez telepítenünk kell az Aspose.Slides könyvtárat. Ezt az alábbi m
 
 ### .NET parancssori felület
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Csomagkezelő
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet csomagkezelő felhasználói felület

@@ -18,7 +18,7 @@ Aspose.Slides voor .NET is een robuuste bibliotheek waarmee ontwikkelaars PowerP
 Voordat we beginnen, zorg ervoor dat de Aspose.Slides voor .NET-bibliotheek in je project is geïnstalleerd. Je kunt deze downloaden van de website of NuGet Package Manager gebruiken:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Een presentatie laden
@@ -122,7 +122,7 @@ In deze handleiding hebben we uitgelegd hoe u alle dia's in een PowerPoint-prese
 U kunt Aspose.Slides voor .NET installeren met behulp van de NuGet Package Manager. Voer hiervoor de volgende opdracht uit in de Package Manager Console:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Kan ik Aspose.Slides ook gebruiken om nieuwe presentaties te maken?

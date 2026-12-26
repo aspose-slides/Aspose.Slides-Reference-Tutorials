@@ -23,11 +23,11 @@ Aspose.Slides for .NET के साथ 3D रोटेशन प्रभाव
 अपने प्रोजेक्ट में Aspose.Slides का उपयोग शुरू करने के लिए, इसे जोड़ने के लिए इन चरणों का पालन करें:
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **पैकेज प्रबंधक**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet पैकेज मैनेजर UI**: Visual Studio के NuGet पैकेज मैनेजर में "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।
 ### लाइसेंस अधिग्रहण

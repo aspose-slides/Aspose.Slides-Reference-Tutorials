@@ -15,12 +15,12 @@ Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvá�
 
 1. Instalace přes Správce balíčků NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Instalace přes .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Ručně přidejte odkaz na váš projekt:

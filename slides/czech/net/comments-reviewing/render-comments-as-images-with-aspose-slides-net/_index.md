@@ -37,11 +37,11 @@ Nastavení projektu s **Aspose.Slides** je to jednoduché. Vyberte si způsob in
 ### Možnosti instalace
 #### Používání rozhraní .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 #### Konzola Správce balíčků
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 #### Uživatelské rozhraní Správce balíčků NuGet
 Vyhledejte ve Správci balíčků NuGet soubor „Aspose.Slides“ a nainstalujte nejnovější verzi.

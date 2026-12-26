@@ -29,12 +29,12 @@
 ### تثبيت Aspose.Slides لـ .NET
 #### استخدام .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### وحدة تحكم مدير الحزم
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### واجهة مستخدم مدير الحزم NuGet
@@ -128,7 +128,7 @@ using (Presentation pres = new Presentation(pptxFileName))
 
 ## قسم الأسئلة الشائعة
 **1. كيف أقوم بتثبيت Aspose.Slides على Linux؟**
-   - استخدم .NET Core CLI أو Package Manager مع `dotnet add package Aspose.Slides`.
+   - استخدم .NET Core CLI أو Package Manager مع `dotnet add package Aspose.Slides.NET`.
 
 **2. هل يمكن استخدام Aspose.Slides في تطبيقات السحابة؟**
    - نعم، يمكن دمجه في أي تطبيق يعمل على بيئة .NET المدعومة.

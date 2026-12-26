@@ -36,12 +36,12 @@ Trước khi chúng ta có thể bắt đầu mã hóa, bạn cần thiết lậ
 ### Tùy chọn cài đặt
 **Sử dụng .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Sử dụng Package Manager Console:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet:** Tìm kiếm "Aspose.Slides" và cài đặt phiên bản mới nhất.

@@ -30,11 +30,11 @@ PowerPoint 프레젠테이션의 표를 수동으로 업데이트하는 것은 �
 Aspose.Slides를 사용하려면 다음 방법 중 하나를 사용하여 라이브러리를 설치하세요.
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **패키지 관리자 콘솔**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet 패키지 관리자 UI**
 - Visual Studio에서 프로젝트를 엽니다.

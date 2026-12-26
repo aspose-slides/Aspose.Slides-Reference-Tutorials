@@ -29,12 +29,12 @@
 
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज प्रबंधक कंसोल**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 वैकल्पिक रूप से, "Aspose.Slides" को खोजने और स्थापित करने के लिए NuGet पैकेज मैनेजर UI का उपयोग करें।

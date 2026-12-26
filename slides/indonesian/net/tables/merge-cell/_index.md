@@ -15,12 +15,12 @@ Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat struktur tabe
 
 1. Instal melalui Manajer Paket NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Instal melalui .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Tambahkan pernyataan penggunaan ke kode Anda:

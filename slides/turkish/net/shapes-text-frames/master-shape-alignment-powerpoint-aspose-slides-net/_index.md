@@ -43,11 +43,11 @@ Aspose.Slides, PowerPoint dosyalarını programatik olarak düzenleme yeteneğin
 Aşağıdaki yöntemlerden birini kullanarak Aspose.Slides'ı projenize ekleyin:
 - **.NET CLI kullanımı:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Paket Yöneticisi Konsolu:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **NuGet Paket Yöneticisi Kullanıcı Arayüzü**: "Aspose.Slides"ı arayın ve en son sürümü yükleyin.
 
@@ -165,7 +165,7 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 ## SSS Bölümü (H2)
 
 **Aspose.Slides for .NET'i nasıl yüklerim?**  
-NuGet kullanarak yükleyin `Install-Package Aspose.Slides`.
+NuGet kullanarak yükleyin `Install-Package Aspose.Slides.NET`.
 
 **Bir grup şekli içindeki şekilleri seçici olarak hizalayabilir miyim?**  
 Evet, kullanın `AlignShapes` Belirli indekslere sahip yöntem.

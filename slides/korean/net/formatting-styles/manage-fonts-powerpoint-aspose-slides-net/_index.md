@@ -33,12 +33,12 @@ Aspose.Slides를 사용하여 글꼴을 관리하려면 다음 단계에 따라 
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI**
@@ -133,7 +133,7 @@ Aspose.Slides 및 글꼴을 사용할 때:
 ## FAQ 섹션
 
 **Linux에 Aspose.Slides를 설치하려면 어떻게 해야 하나요?**  
-.NET CLI를 사용하세요 `dotnet add package Aspose.Slides` 또는 선호하는 패키지 관리자를 사용하세요.
+.NET CLI를 사용하세요 `dotnet add package Aspose.Slides.NET` 또는 선호하는 패키지 관리자를 사용하세요.
 
 **Aspose.Slides를 사용하여 PDF의 글꼴을 관리할 수 있나요?**  
 네, Aspose는 PDF 글꼴 관리를 위한 전용 라이브러리도 제공합니다.

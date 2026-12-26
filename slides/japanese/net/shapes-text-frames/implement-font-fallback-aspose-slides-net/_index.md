@@ -27,8 +27,8 @@ Aspose.Slides for .NET でプレゼンテーションを作成する場合、タ
 始める前に、次のものを用意してください。
 
 - **Aspose.Slides .NET 版** ライブラリがインストールされています。以下のいずれかの方法でインストールしてください。
-  - **.NET CLI**： 走る `dotnet add package Aspose.Slides`
-  - **パッケージマネージャー**： 実行する `Install-Package Aspose.Slides`
+  - **.NET CLI**： 走る `dotnet add package Aspose.Slides.NET`
+  - **パッケージマネージャー**： 実行する `Install-Package Aspose.Slides.NET`
   - **NuGet パッケージ マネージャー UI**: 最新バージョンを検索してインストールします。
 - .NET Core または .NET Framework (バージョン 4.5 以降) でセットアップされた開発環境。
 - C# プログラミングの基本的な理解。

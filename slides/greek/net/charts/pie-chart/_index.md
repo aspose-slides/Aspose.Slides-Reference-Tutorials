@@ -20,7 +20,7 @@
 2. Εγκατάσταση μέσω του NuGet Package Manager  
    Εκτελέστε την ακόλουθη εντολή στην κονσόλα NuGet Package Manager:
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 3. Προσθήκη απαιτούμενων αναφορών  

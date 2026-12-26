@@ -29,11 +29,11 @@ Przed wdrożeniem wykresów za pomocą Aspose.Slides upewnij się, że masz nast
 Aby zacząć używać Aspose.Slides, musisz zainstalować go w swoim projekcie. Oto różne metody:
 **Korzystanie z interfejsu wiersza poleceń .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Korzystanie z Menedżera pakietów:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Korzystanie z interfejsu użytkownika Menedżera pakietów NuGet:**
 1. Otwórz Menedżera pakietów NuGet w swoim środowisku IDE.

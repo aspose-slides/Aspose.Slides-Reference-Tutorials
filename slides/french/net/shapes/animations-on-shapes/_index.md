@@ -17,17 +17,17 @@ Aspose.Slides pour .NET offre de puissantes fonctionnalités pour créer des eff
 
    Gestionnaire de paquets NuGet :
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Console du gestionnaire de paquets :
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET CLI :
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Ajoutez les espaces de noms requis à votre code C# :

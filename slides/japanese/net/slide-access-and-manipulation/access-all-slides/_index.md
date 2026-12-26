@@ -18,7 +18,7 @@ Aspose.Slides for .NETは、開発者が.NETアプリケーション内でPowerP
 始める前に、Aspose.Slides for .NET ライブラリがプロジェクトにインストールされていることを確認してください。ウェブサイトからダウンロードするか、NuGet パッケージ マネージャーをご利用ください。
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## プレゼンテーションの読み込み
@@ -122,7 +122,7 @@ class Program
 Aspose.Slides for .NETはNuGetパッケージマネージャーを使ってインストールできます。パッケージマネージャーコンソールで以下のコマンドを実行するだけです。
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Aspose.Slides を使用して新しいプレゼンテーションも作成できますか?

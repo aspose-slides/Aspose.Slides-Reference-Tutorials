@@ -33,13 +33,13 @@ Projenizde Aspose.Slides'ı kullanmak için şu paketi yükleyin:
 **.NET CLI kullanımı:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolunu Kullanma:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Alternatif olarak, Visual Studio'daki NuGet Paket Yöneticisi kullanıcı arayüzünü kullanarak "Aspose.Slides"ı arayıp yükleyebilirsiniz.

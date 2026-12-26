@@ -38,12 +38,12 @@ C#의 객체 지향 프로그래밍 개념을 이해하는 것이 좋습니다. 
 
 **.NET CLI 사용:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자 사용:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 또는 Visual Studio의 NuGet 패키지 관리자 UI를 사용하여 "Aspose.Slides"를 검색하여 설치합니다.

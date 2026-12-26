@@ -43,12 +43,12 @@ A beágyazott fájlok PowerPoint-bemutatókból való kinyerésének megkezdés�
 
 **A .NET parancssori felület használata:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **A csomagkezelő használata:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:**

@@ -17,17 +17,17 @@
    
    - Διαχειριστής πακέτων NuGet:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
    
    - Κονσόλα Διαχείρισης Πακέτων:
      ```
-     PM> Install-Package Aspose.Slides
+     PM> Install-Package Aspose.Slides.NET
      ```
    
    - .NET CLI:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. Προσθέστε αναφορές στους απαιτούμενους χώρους ονομάτων στο αρχείο C# σας:

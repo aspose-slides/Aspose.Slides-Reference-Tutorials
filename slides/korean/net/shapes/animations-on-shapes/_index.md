@@ -17,17 +17,17 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션에 애니메이션 텍�
 
    NuGet 패키지 관리자:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    패키지 관리자 콘솔:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET CLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. C# 코드에 필요한 네임스페이스를 추가합니다.

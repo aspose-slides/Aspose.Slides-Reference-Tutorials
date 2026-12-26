@@ -34,13 +34,13 @@ PowerPointプレゼンテーションのアニメーション管理にAspose.Sli
 
 **.NET CLI の使用:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャー経由:**
 Visual Studio でパッケージ マネージャー コンソールを開き、次を実行します。
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI 経由:**

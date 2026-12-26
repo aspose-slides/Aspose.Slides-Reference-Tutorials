@@ -35,12 +35,12 @@ Aspose.Slides for .NET을 사용하여 PowerPoint에서 모양을 회전하려�
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **패키지 관리자:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 패키지 관리자 UI:** NuGet 갤러리에서 "Aspose.Slides"를 검색하여 최신 버전을 설치하세요.

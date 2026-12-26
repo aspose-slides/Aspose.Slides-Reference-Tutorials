@@ -43,11 +43,11 @@ Aspose.Slides एक बहुमुखी लाइब्रेरी है �
 निम्नलिखित विधियों में से किसी एक का उपयोग करके अपने प्रोजेक्ट में Aspose.Slides जोड़ें:
 - **.NET CLI का उपयोग करना:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **पैकेज प्रबंधक कंसोल:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **NuGet पैकेज मैनेजर UI**: "Aspose.Slides" खोजें और नवीनतम संस्करण स्थापित करें।
 
@@ -165,7 +165,7 @@ Aspose.Slides for .NET के साथ आकार संरेखण मे�
 ## FAQ अनुभाग (H2)
 
 **मैं .NET के लिए Aspose.Slides कैसे स्थापित करूं?**  
-इसे NuGet के माध्यम से इंस्टॉल करें `Install-Package Aspose.Slides`.
+इसे NuGet के माध्यम से इंस्टॉल करें `Install-Package Aspose.Slides.NET`.
 
 **क्या मैं समूह आकृति के भीतर आकृतियों को चुनिंदा रूप से संरेखित कर सकता हूँ?**  
 हां, इसका उपयोग करें `AlignShapes` विशिष्ट अनुक्रमित के साथ विधि.

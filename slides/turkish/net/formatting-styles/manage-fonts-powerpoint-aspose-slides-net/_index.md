@@ -33,12 +33,12 @@ Aspose.Slides kullanarak yazı tiplerini yönetmek için, kitaplığı yüklemek
 
 **.NET Komut Satırı Arayüzü**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü**
@@ -133,7 +133,7 @@ Bir sonraki adımı atmaya hazır mısınız? Bu teknikleri projelerinizde uygul
 ## SSS Bölümü
 
 **Aspose.Slides'ı Linux'a nasıl yüklerim?**  
-.NET CLI'yi şu şekilde kullanın: `dotnet add package Aspose.Slides` veya tercih ettiğiniz paket yöneticisini kullanabilirsiniz.
+.NET CLI'yi şu şekilde kullanın: `dotnet add package Aspose.Slides.NET` veya tercih ettiğiniz paket yöneticisini kullanabilirsiniz.
 
 **Aspose.Slides kullanarak PDF'lerdeki yazı tiplerini yönetebilir miyim?**  
 Evet, Aspose PDF font yönetimi için özel bir kütüphane de sunuyor.

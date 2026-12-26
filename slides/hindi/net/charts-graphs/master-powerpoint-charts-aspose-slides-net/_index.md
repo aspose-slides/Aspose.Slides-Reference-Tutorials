@@ -41,7 +41,7 @@
 टर्मिनल खोलें और नीचे दिया गया कमांड चलाएँ:
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### पैकेज मैनेजर कंसोल के माध्यम से स्थापना
@@ -49,7 +49,7 @@ dotnet add package Aspose.Slides
 Visual Studio में इस आदेश को निष्पादित करें:
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet पैकेज मैनेजर UI का उपयोग करना

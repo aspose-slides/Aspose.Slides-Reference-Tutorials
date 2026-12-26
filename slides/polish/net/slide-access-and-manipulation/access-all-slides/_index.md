@@ -18,7 +18,7 @@ Aspose.Slides for .NET to solidna biblioteka, która umożliwia programistom two
 Zanim zaczniemy, upewnij się, że biblioteka Aspose.Slides for .NET jest zainstalowana w Twoim projekcie. Możesz ją pobrać ze strony internetowej lub użyć NuGet Package Manager:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Ładowanie prezentacji
@@ -122,7 +122,7 @@ tym przewodniku sprawdziliśmy, jak pobrać wszystkie slajdy z prezentacji Power
 Możesz zainstalować Aspose.Slides dla .NET za pomocą NuGet Package Manager. Po prostu uruchom następujące polecenie w konsoli Package Manager:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Czy mogę używać Aspose.Slides również do tworzenia nowych prezentacji?

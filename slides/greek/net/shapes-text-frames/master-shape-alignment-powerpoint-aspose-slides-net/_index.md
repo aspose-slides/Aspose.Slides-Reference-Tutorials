@@ -43,11 +43,11 @@
 Προσθέστε το Aspose.Slides στο έργο σας χρησιμοποιώντας μία από τις ακόλουθες μεθόδους:
 - **Χρησιμοποιώντας το .NET CLI:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Κονσόλα Διαχείρισης Πακέτων:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **Διεπαφή χρήστη του διαχειριστή πακέτων NuGet**Αναζητήστε το "Aspose.Slides" και εγκαταστήστε την πιο πρόσφατη έκδοση.
 
@@ -164,7 +164,7 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 
 ## Ενότητα Συχνών Ερωτήσεων (H2)
 1. **Πώς μπορώ να εγκαταστήσω το Aspose.Slides για .NET;**
-   - Εγκαταστήστε το μέσω NuGet χρησιμοποιώντας `Install-Package Aspose.Slides`.
+   - Εγκαταστήστε το μέσω NuGet χρησιμοποιώντας `Install-Package Aspose.Slides.NET`.
 
 2. **Μπορώ να στοιχίσω επιλεκτικά τα σχήματα μέσα σε ένα σχήμα ομάδας;**
    - Ναι, χρησιμοποιήστε το `AlignShapes` μέθοδος με συγκεκριμένους δείκτες.

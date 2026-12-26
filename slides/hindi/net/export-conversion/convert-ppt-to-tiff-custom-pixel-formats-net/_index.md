@@ -38,12 +38,12 @@ C# प्रोग्रामिंग की बुनियादी सम�
 
 **.NET सीएलआई**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **विजुअल स्टूडियो में पैकेज मैनेजर कंसोल**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI**

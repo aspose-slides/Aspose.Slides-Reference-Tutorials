@@ -24,8 +24,8 @@
 قبل المتابعة، تأكد من أن لديك:
 - **بيئة تطوير .NET**:Visual Studio أو IDE مماثل.
 - **مكتبة Aspose.Slides**:قم بتثبيته باستخدام إحدى الطرق أدناه:
-  - **.NET CLI**: يجري `dotnet add package Aspose.Slides`
-  - **وحدة تحكم مدير الحزم**: ينفذ `Install-Package Aspose.Slides`
+  - **.NET CLI**: يجري `dotnet add package Aspose.Slides.NET`
+  - **وحدة تحكم مدير الحزم**: ينفذ `Install-Package Aspose.Slides.NET`
   - **واجهة مستخدم مدير الحزم NuGet**:البحث عن الإصدار الأحدث وتثبيته.
 - **معرفة الترخيص**ابدأ بفترة تجريبية مجانية أو احصل على ترخيص مؤقت لمزيد من الميزات. تفضل بزيارة [صفحة ترخيص Aspose](https://purchase.aspose.com/temporary-license/) لمزيد من التفاصيل.
 
@@ -33,7 +33,7 @@
 قم بتثبيت حزمة Aspose.Slides إذا لم تكن موجودة بالفعل في مشروعك:
 ```csharp
 // استخدام وحدة تحكم إدارة الحزم NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 بعد التثبيت، قم بتهيئة Aspose.Slides عن طريق إضافة هذه المساحات الاسمية في بداية ملفك:
 ```csharp

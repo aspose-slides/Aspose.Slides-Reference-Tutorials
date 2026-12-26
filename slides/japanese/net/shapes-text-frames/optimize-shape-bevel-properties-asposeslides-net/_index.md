@@ -35,13 +35,13 @@ Aspose.Slides を使用するには、好みのパッケージ マネージャ�
 ### .NET CLIの使用
 ターミナルでこのコマンドを実行します:
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### パッケージマネージャーコンソール
 Visual Studio のパッケージ マネージャー コンソールで次のコマンドを実行します。
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet パッケージ マネージャー UI

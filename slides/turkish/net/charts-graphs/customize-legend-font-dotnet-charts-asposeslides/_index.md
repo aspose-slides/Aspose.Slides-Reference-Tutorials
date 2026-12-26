@@ -38,12 +38,12 @@ Grafik göstergelerinizi özelleştirmeye başlamak için öncelikle projenizde 
 
 **.NET CLI'yi kullanma:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu Üzerinden:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla:**

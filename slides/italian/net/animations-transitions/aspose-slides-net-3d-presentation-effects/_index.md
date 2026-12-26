@@ -23,11 +23,11 @@ Prima di immergerti nella creazione di effetti di rotazione 3D con Aspose.Slides
 Per iniziare a utilizzare Aspose.Slides nel tuo progetto, segui questi passaggi per aggiungerlo:
 **Interfaccia a riga di comando .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Gestore dei pacchetti**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfaccia utente del gestore pacchetti NuGet**: Cerca "Aspose.Slides" in NuGet Package Manager di Visual Studio e installa la versione più recente.
 ### Acquisizione della licenza

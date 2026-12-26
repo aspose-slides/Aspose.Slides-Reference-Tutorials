@@ -30,11 +30,11 @@ Om een trechterdiagram te maken met Aspose.Slides voor .NET hebt u het volgende 
 Om Aspose.Slides te installeren, kiest u een van de volgende methoden, afhankelijk van uw ontwikkelingsconfiguratie:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Pakketbeheerconsole in Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Package Manager-gebruikersinterface**: Zoek naar "Aspose.Slides" en installeer de nieuwste versie.
 

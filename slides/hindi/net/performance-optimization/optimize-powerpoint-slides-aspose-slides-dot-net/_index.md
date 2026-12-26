@@ -24,8 +24,8 @@
 
 शुरू करने से पहले, सुनिश्चित करें कि आपके पास ये हैं:
 - **.NET के लिए Aspose.Slides** स्थापित करें। अपनी पसंद के आधार पर एक स्थापना विधि चुनें:
-  - **.NET सीएलआई**: `dotnet add package Aspose.Slides`
-  - **पैकेज प्रबंधक कंसोल**: `Install-Package Aspose.Slides`
+  - **.NET सीएलआई**: `dotnet add package Aspose.Slides.NET`
+  - **पैकेज प्रबंधक कंसोल**: `Install-Package Aspose.Slides.NET`
   - **NuGet पैकेज मैनेजर UI**: नवीनतम संस्करण खोजें और स्थापित करें।
 - .NET प्रोग्रामिंग अवधारणाओं, जैसे कक्षाएं और विधियां, की बुनियादी समझ।
 

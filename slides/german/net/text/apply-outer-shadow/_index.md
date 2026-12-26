@@ -15,12 +15,12 @@ Aspose.Slides für .NET bietet leistungsstarke Funktionen zum programmgesteuerte
 
 1. Installieren Sie Aspose.Slides über den NuGet-Paketmanager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
    
    Alternativ können Sie die .NET-CLI verwenden:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Fügen Sie die erforderliche Using-Direktive hinzu:

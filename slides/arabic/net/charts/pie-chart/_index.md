@@ -20,7 +20,7 @@ Aspose.Slides for .NET هي مكتبة فعّالة تُمكّن المطوري�
 2. التثبيت عبر مدير الحزم NuGet  
    قم بتشغيل الأمر التالي في وحدة التحكم في إدارة الحزم NuGet:
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 3. أضف المراجع المطلوبة  

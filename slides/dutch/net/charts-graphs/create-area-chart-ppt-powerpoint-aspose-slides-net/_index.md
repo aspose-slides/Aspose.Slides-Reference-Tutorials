@@ -29,12 +29,12 @@ Om te beginnen moet je Aspose.Slides voor .NET installeren. Zo doe je dat:
 
 **De .NET CLI gebruiken:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheer gebruiken:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Gebruikersinterface van NuGet Package Manager:**

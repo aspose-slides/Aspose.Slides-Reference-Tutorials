@@ -24,8 +24,8 @@
 
 시작하기 전에 다음 사항을 확인하세요.
 - **.NET용 Aspose.Slides** 설치됨. 선호도에 따라 설치 방법을 선택하세요.
-  - **.NET CLI**: `dotnet add package Aspose.Slides`
-  - **패키지 관리자 콘솔**: `Install-Package Aspose.Slides`
+  - **.NET CLI**: `dotnet add package Aspose.Slides.NET`
+  - **패키지 관리자 콘솔**: `Install-Package Aspose.Slides.NET`
   - **NuGet 패키지 관리자 UI**: 최신 버전을 검색하여 설치하세요.
 - 클래스와 메서드 등 .NET 프로그래밍 개념에 대한 기본적인 이해.
 

@@ -27,7 +27,7 @@ Sebelum kita menyelami secara spesifik cara mencapai kesesuaian PDF/A dan PDF/UA
 
 ```csharp
 // Instal paket Aspose.Slides melalui NuGet
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Memuat File Presentasi
@@ -110,7 +110,7 @@ Mencapai kesesuaian PDF/A dan PDF/UA dengan Aspose.Slides untuk .NET memberdayak
 Anda dapat menginstal Aspose.Slides for .NET menggunakan NuGet. Cukup jalankan perintah berikut di Konsol Pengelola Paket NuGet Anda:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Dapatkah saya memvalidasi kepatuhan presentasi saya sebelum konversi?

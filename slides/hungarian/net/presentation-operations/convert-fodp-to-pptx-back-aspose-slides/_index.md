@@ -29,12 +29,12 @@ Az Aspose.Slides for .NET használatának megkezdése egyszerű. A telepítést 
 
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület**Keresd meg az „Aspose.Slides” fájlt a NuGet csomagkezelődben, és telepítsd a legújabb verziót.

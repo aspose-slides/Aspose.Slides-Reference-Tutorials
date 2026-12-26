@@ -38,12 +38,12 @@
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Менеджер пакетов**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Пользовательский интерфейс диспетчера пакетов NuGet**
@@ -158,7 +158,7 @@ System.Console.WriteLine("Output Directory: " + outputDir);
 ## Раздел часто задаваемых вопросов
 
 **В1: Как установить Aspose.Slides в мой проект .NET?**
-A1: Установите его с помощью .NET CLI, Package Manager или NuGet Package Manager UI с помощью команды `dotnet add package Aspose.Slides`.
+A1: Установите его с помощью .NET CLI, Package Manager или NuGet Package Manager UI с помощью команды `dotnet add package Aspose.Slides.NET`.
 
 **В2: Могу ли я изменить свойства таблицы после их извлечения?**
 A2: Да, получив доступ к настройкам формата таблицы, вы можете программно настроить их по мере необходимости.

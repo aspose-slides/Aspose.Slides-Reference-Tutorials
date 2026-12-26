@@ -36,12 +36,12 @@ Zanim zaczniemy kodować, musisz skonfigurować środowisko z niezbędną biblio
 ### Opcje instalacji
 **Korzystanie z interfejsu wiersza poleceń .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Korzystanie z konsoli Menedżera pakietów:**
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfejs użytkownika Menedżera pakietów NuGet:** Wyszukaj „Aspose.Slides” i zainstaluj najnowszą wersję.

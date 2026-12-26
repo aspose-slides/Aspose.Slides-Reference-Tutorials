@@ -24,8 +24,8 @@ Kezdjük is, de először győződjünk meg róla, hogy megvannak a szükséges 
 Mielőtt folytatná, győződjön meg arról, hogy rendelkezik a következőkkel:
 - **.NET fejlesztői környezet**Visual Studio vagy hasonló IDE.
 - **Aspose.Slides könyvtár**Telepítse az alábbi módszerek egyikével:
-  - **.NET parancssori felület**: Futás `dotnet add package Aspose.Slides`
-  - **Csomagkezelő konzol**Végrehajtás `Install-Package Aspose.Slides`
+  - **.NET parancssori felület**: Futás `dotnet add package Aspose.Slides.NET`
+  - **Csomagkezelő konzol**Végrehajtás `Install-Package Aspose.Slides.NET`
   - **NuGet csomagkezelő felhasználói felület**: Keresse meg és telepítse a legújabb verziót.
 - **Licencismeretek**: Kezdje ingyenes próbaverzióval, vagy vásároljon ideiglenes licencet további funkciókért. Látogasson el a következőre: [Az Aspose licencelési oldala](https://purchase.aspose.com/temporary-license/) a részletekért.
 
@@ -33,7 +33,7 @@ Mielőtt folytatná, győződjön meg arról, hogy rendelkezik a következőkkel
 Telepítsd az Aspose.Slides csomagot, ha még nincs benne a projektedben:
 ```csharp
 // A NuGet csomagkezelő konzol használata
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 A telepítés után inicializáld az Aspose.Slides fájlt a következő névterek hozzáadásával a fájl elejéhez:
 ```csharp

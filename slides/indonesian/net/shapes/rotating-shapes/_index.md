@@ -17,12 +17,12 @@ Dengan Aspose.Slides, Anda dapat menambahkan berbagai bentuk ke slide secara ter
 
 1. Instal melalui Manajer Paket NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Instal melalui .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Tambahkan perintah using pada kode Anda:

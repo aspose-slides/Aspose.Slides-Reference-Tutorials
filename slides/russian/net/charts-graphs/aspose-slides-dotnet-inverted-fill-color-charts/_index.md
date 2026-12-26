@@ -29,11 +29,11 @@
 Чтобы начать использовать Aspose.Slides, вам нужно установить его в вашем проекте. Вот различные методы:
 **Использование .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Использование менеджера пакетов:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Использование пользовательского интерфейса диспетчера пакетов NuGet:**
 1. Откройте диспетчер пакетов NuGet в вашей среде IDE.

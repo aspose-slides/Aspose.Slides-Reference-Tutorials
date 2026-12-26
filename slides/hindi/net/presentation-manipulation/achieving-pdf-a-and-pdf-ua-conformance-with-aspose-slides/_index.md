@@ -27,7 +27,7 @@ PDF/A पोर्टेबल डॉक्यूमेंट फॉर्मे
 
 ```csharp
 // NuGet के माध्यम से Aspose.Slides पैकेज स्थापित करें
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## प्रस्तुति फ़ाइलें लोड करना
@@ -110,7 +110,7 @@ Aspose.Slides for .NET के साथ PDF/A और PDF/UA अनुरूप�
 आप NuGet का उपयोग करके .NET के लिए Aspose.Slides स्थापित कर सकते हैं। अपने NuGet पैकेज मैनेजर कंसोल में बस निम्न कमांड चलाएँ:
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### क्या मैं रूपांतरण से पहले अपनी प्रस्तुति के अनुपालन को सत्यापित कर सकता हूँ?

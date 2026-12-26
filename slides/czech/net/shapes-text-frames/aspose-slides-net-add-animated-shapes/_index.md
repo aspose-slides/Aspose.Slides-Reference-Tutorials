@@ -32,12 +32,12 @@ Abyste mohli začít používat Aspose.Slides, je třeba nainstalovat potřebné
 
 **Použití .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Používání Správce balíčků:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Případně vyhledejte „Aspose.Slides“ v uživatelském rozhraní Správce balíčků NuGet a nainstalujte jej.
@@ -208,7 +208,7 @@ Nyní byste měli být vybaveni znalostmi pro vytváření adresářů, přidáv
    - Výkonná knihovna pro programovou tvorbu, úpravu a správu prezentací v PowerPointu v aplikacích .NET.
 
 2. **Jak nainstaluji Aspose.Slides pro .NET?**
-   - Použití Správce balíčků NuGet s příkazem `Install-Package Aspose.Slides`.
+   - Použití Správce balíčků NuGet s příkazem `Install-Package Aspose.Slides.NET`.
 
 3. **Mohu přidat vlastní animace pomocí Aspose.Slides?**
    - Ano, můžete definovat a aplikovat vlastní animační cesty na tvary.

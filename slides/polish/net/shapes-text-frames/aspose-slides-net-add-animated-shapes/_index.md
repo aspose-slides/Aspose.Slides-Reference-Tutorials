@@ -32,12 +32,12 @@ Aby rozpocząć korzystanie z Aspose.Slides, musisz zainstalować niezbędne pak
 
 **Korzystanie z interfejsu wiersza poleceń .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Korzystanie z Menedżera pakietów:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Możesz również wyszukać „Aspose.Slides” w interfejsie użytkownika Menedżera pakietów NuGet i zainstalować.
@@ -208,7 +208,7 @@ Teraz powinieneś być wyposażony w wiedzę, aby tworzyć katalogi, dodawać ks
 Potężna biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zarządzanie prezentacjami PowerPoint w aplikacjach .NET.
 
 **Jak zainstalować Aspose.Slides dla .NET?**  
-Użyj Menedżera pakietów NuGet za pomocą polecenia `Install-Package Aspose.Slides`.
+Użyj Menedżera pakietów NuGet za pomocą polecenia `Install-Package Aspose.Slides.NET`.
 
 **Czy mogę dodawać własne animacje za pomocą Aspose.Slides?**  
 Tak, możesz definiować i stosować niestandardowe ścieżki animacji do kształtów.

@@ -15,12 +15,12 @@ Aspose.Slides per .NET consente agli sviluppatori di creare presentazioni PowerP
 
 1. Installa tramite NuGet Package Manager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installa tramite .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Installazione manuale:

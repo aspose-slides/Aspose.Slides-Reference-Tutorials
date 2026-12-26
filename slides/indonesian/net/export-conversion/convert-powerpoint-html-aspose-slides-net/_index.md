@@ -23,8 +23,8 @@ Mari persiapkan lingkungan pengembangan Anda terlebih dahulu.
 
 Pastikan Anda memiliki alat dan pengetahuan yang diperlukan:
 - **Pustaka yang dibutuhkan:** Instal Aspose.Slides untuk .NET melalui:
-  - **.KLIK NET**: `dotnet add package Aspose.Slides`
-  - **Manajer Paket**: `Install-Package Aspose.Slides`
+  - **.KLIK NET**: `dotnet add package Aspose.Slides.NET`
+  - **Manajer Paket**: `Install-Package Aspose.Slides.NET`
   - **Antarmuka Pengguna Pengelola Paket NuGet**: Cari dan instal versi terbaru
 - **Pengaturan Lingkungan:** Gunakan lingkungan pengembangan .NET seperti Visual Studio.
 - **Prasyarat Pengetahuan:** Pemahaman dasar tentang pemrograman C# dan operasi I/O file di .NET.
@@ -37,12 +37,12 @@ Aspose.Slides dapat diinstal melalui:
 
 **.KLIK NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Manajer Paket**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Antarmuka Pengguna Pengelola Paket NuGet:** Cari "Aspose.Slides" dan instal.

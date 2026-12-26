@@ -42,12 +42,12 @@ Visual Studio または互換性のある別の IDE がインストールされ�
 
 #### .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 #### パッケージマネージャーコンソール
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 #### NuGet パッケージ マネージャー UI

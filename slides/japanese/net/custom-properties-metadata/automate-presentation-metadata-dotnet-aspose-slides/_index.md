@@ -43,13 +43,13 @@ Aspose.Slides をプロジェクトに統合するには、次のインストー
 **.NET CLI の使用:**
 
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージ マネージャー コンソールの使用:**
 
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI 経由:**

@@ -35,13 +35,13 @@ PowerPointスライドからテキストを抽出し、HTML形式に変換した
 **.NET CLI の使用:**
 
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Visual Studio でパッケージ マネージャーを使用する:**
 
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI**：「Aspose.Slides」を検索し、最新バージョンをインストールします。

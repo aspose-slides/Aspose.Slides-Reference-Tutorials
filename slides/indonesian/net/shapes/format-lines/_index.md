@@ -17,17 +17,17 @@ Aspose.Slides untuk .NET menyediakan kemampuan canggih untuk membuat dan memodif
 
    - Manajer Paket NuGet:
      ```
-     Install-Package Aspose.Slides
+     Install-Package Aspose.Slides.NET
      ```
 
    - Konsol Manajer Paket:
      ```
-     PM> Install-Package Aspose.Slides
+     PM> Install-Package Aspose.Slides.NET
      ```
 
    - .NET CLI:
      ```
-     dotnet add package Aspose.Slides
+     dotnet add package Aspose.Slides.NET
      ```
 
 2. Tambahkan namespace yang diperlukan ke file C# Anda:

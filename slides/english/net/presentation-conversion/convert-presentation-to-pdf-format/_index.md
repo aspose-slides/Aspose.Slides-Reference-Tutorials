@@ -26,7 +26,7 @@ Before you begin, make sure you have the following:
 To get started, create a new .NET project in Visual Studio and install the Aspose.Slides NuGet package. Open the NuGet Package Manager Console and run the following command:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Loading a Presentation

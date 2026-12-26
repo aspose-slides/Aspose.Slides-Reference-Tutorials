@@ -28,8 +28,8 @@ Om met Aspose.Slides grafieken te kunnen bewerken, moet u het volgende doen:
 
 ### Vereisten voor omgevingsinstellingen
 Configureer uw omgeving door de benodigde pakketten te installeren:
-- .NET CLI: `dotnet add package Aspose.Slides`
-- Pakketbeheerconsole: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- Pakketbeheerconsole: `Install-Package Aspose.Slides.NET`
 
 ### Kennisvereisten
 Een basiskennis van C# en vertrouwdheid met PowerPoint-presentaties zijn handig om deze tutorial te kunnen begrijpen.
@@ -39,12 +39,12 @@ De installatie is eenvoudig. Installeer het apparaat volgens uw voorkeursmethode
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Pakketbeheerconsole:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Voor gebruikers van grafische interfaces:

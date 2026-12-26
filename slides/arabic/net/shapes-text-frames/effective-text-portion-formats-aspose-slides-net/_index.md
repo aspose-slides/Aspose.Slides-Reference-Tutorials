@@ -33,12 +33,12 @@
 
 **استخدام .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **استخدام وحدة تحكم إدارة الحزم:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **عبر واجهة مستخدم NuGet Package Manager:** 
@@ -121,7 +121,7 @@ IPortionFormatEffectiveData effectivePortionFormat = localPortionFormat.GetEffec
 Aspose.Slides for .NET عبارة عن مكتبة قوية تمكن المطورين من التعامل مع عروض PowerPoint التقديمية برمجيًا دون الحاجة إلى Microsoft Office على الخادم.
 
 **2. كيف أقوم بتثبيت Aspose.Slides لـ .NET في مشروعي؟**
-قم بتثبيته عبر NuGet Package Manager باستخدام `Install-Package Aspose.Slides` أو من خلال .NET CLI مع `dotnet add package Aspose.Slides`.
+قم بتثبيته عبر NuGet Package Manager باستخدام `Install-Package Aspose.Slides.NET` أو من خلال .NET CLI مع `dotnet add package Aspose.Slides.NET`.
 
 **3. هل يمكنني تعديل عروض PowerPoint الحالية باستخدام Aspose.Slides؟**
 نعم، يمكنك تحميل العروض التقديمية الموجودة وتحريرها وحفظها برمجيًا.

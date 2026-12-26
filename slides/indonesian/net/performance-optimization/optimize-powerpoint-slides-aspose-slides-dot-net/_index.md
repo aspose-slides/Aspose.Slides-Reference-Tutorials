@@ -24,8 +24,8 @@ Mari kita bahas prasyarat yang diperlukan untuk memulai.
 
 Sebelum kita mulai, pastikan Anda memiliki:
 - **Aspose.Slides untuk .NET** terinstal. Pilih metode instalasi berdasarkan preferensi Anda:
-  - **.KLIK NET**: `dotnet add package Aspose.Slides`
-  - **Konsol Pengelola Paket**: `Install-Package Aspose.Slides`
+  - **.KLIK NET**: `dotnet add package Aspose.Slides.NET`
+  - **Konsol Pengelola Paket**: `Install-Package Aspose.Slides.NET`
   - **Antarmuka Pengguna Pengelola Paket NuGet**: Cari dan instal versi terbaru.
 - Pemahaman dasar tentang konsep pemrograman .NET, seperti kelas dan metode.
 

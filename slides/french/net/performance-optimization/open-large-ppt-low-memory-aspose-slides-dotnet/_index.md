@@ -29,11 +29,11 @@ Avant de mettre en œuvre cette solution, assurez-vous de disposer des élément
 Pour commencer, vous devez installer la bibliothèque Aspose.Slides. Vous pouvez le faire de différentes manières :
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Console du gestionnaire de paquets (Visual Studio)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interface utilisateur du gestionnaire de packages NuGet**
 Recherchez « Aspose.Slides » et installez la dernière version.

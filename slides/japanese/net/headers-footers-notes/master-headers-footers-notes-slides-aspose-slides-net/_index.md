@@ -29,12 +29,12 @@ Aspose.Slides for .NET がプレゼンテーションの書式設定を効率化
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャーコンソール**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 または、NuGet パッケージ マネージャー UI を使用して、「Aspose.Slides」を検索してインストールします。

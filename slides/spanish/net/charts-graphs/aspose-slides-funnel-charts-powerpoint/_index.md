@@ -30,11 +30,11 @@ Para crear un gráfico de embudo con Aspose.Slides para .NET, necesitarás:
 Para instalar Aspose.Slides, elija uno de los siguientes métodos según su configuración de desarrollo:
 **CLI de .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Consola del administrador de paquetes en Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfaz de usuario del administrador de paquetes NuGet**:Busque "Aspose.Slides" e instale la última versión.
 

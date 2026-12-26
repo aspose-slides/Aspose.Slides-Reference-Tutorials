@@ -23,8 +23,8 @@ Először is készítsük elő a fejlesztői környezetünket.
 
 Győződjön meg arról, hogy rendelkezik a szükséges eszközökkel és ismeretekkel:
 - **Szükséges könyvtárak:** Telepítse az Aspose.Slides .NET-et a következő módon:
-  - **.NET parancssori felület**: `dotnet add package Aspose.Slides`
-  - **Csomagkezelő**: `Install-Package Aspose.Slides`
+  - **.NET parancssori felület**: `dotnet add package Aspose.Slides.NET`
+  - **Csomagkezelő**: `Install-Package Aspose.Slides.NET`
   - **NuGet csomagkezelő felhasználói felület**: Keresse meg és telepítse a legújabb verziót
 - **Környezet beállítása:** Használjon .NET fejlesztői környezetet, például a Visual Studio-t.
 - **Előfeltételek a tudáshoz:** C# programozás és fájl I/O műveletek alapjai .NET-ben.
@@ -37,12 +37,12 @@ Az Aspose.Slides telepíthető a következő módon:
 
 **.NET parancssori felület**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:** Keresd meg az „Aspose.Slides” fájlt, és telepítsd.

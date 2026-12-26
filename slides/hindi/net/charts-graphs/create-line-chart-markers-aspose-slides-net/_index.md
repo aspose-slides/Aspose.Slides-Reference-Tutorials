@@ -31,12 +31,12 @@ C# में प्रभावी डेटा प्रस्तुति क�
 
 **.NET CLI का उपयोग करना:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **विजुअल स्टूडियो में पैकेज मैनेजर कंसोल के माध्यम से:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI:**

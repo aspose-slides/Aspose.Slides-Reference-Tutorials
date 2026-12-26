@@ -38,12 +38,12 @@ Para usar o Aspose.Slides para recuperar valores efetivos de tabelas, você prec
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Gerenciador de Pacotes**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interface do usuário do gerenciador de pacotes NuGet**
@@ -158,7 +158,7 @@ Como próximo passo, considere explorar recursos adicionais do Aspose.Slides, co
 ## Seção de perguntas frequentes
 
 **T1: Como instalo o Aspose.Slides no meu projeto .NET?**
-A1: Instale-o usando o .NET CLI, o Gerenciador de Pacotes ou a IU do Gerenciador de Pacotes NuGet com o comando `dotnet add package Aspose.Slides`.
+A1: Instale-o usando o .NET CLI, o Gerenciador de Pacotes ou a IU do Gerenciador de Pacotes NuGet com o comando `dotnet add package Aspose.Slides.NET`.
 
 **P2: Posso modificar as propriedades da tabela depois de recuperá-las?**
 R2: Sim, depois de acessar as configurações de formato de uma tabela, você pode ajustá-las programaticamente conforme necessário.

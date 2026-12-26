@@ -38,12 +38,12 @@ Om de legenda's van uw diagrammen aan te passen, moet u eerst Aspose.Slides in u
 
 **De .NET CLI gebruiken:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Via de Package Manager Console:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Via de NuGet Package Manager-gebruikersinterface:**

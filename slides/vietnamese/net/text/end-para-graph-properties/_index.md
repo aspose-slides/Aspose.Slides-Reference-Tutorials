@@ -17,17 +17,17 @@ Mã này tạo một bản trình bày mới, thêm hình chữ nhật vào tran
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Cài đặt qua .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Cài đặt thông qua Package Manager Console:
    ```
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
 4. Thêm tham chiếu vào dự án của bạn:

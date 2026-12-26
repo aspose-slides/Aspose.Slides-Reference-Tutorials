@@ -37,12 +37,12 @@
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Κονσόλα Διαχείρισης Πακέτων:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Διεπαφή χρήστη του διαχειριστή πακέτων NuGet:**
@@ -138,7 +138,7 @@ string outString = string.Format("j = {0}, Text = {1}, Level = {2}, Position = {
 ## Ενότητα Συχνών Ερωτήσεων
 
 **Ε1: Πώς μπορώ να εγκαταστήσω το Aspose.Slides για .NET;**
-A1: Εγκαταστήστε το μέσω του NuGet Package Manager χρησιμοποιώντας `Install-Package Aspose.Slides`.
+A1: Εγκαταστήστε το μέσω του NuGet Package Manager χρησιμοποιώντας `Install-Package Aspose.Slides.NET`.
 
 **Ε2: Μπορώ να έχω πρόσβαση σε πολλούς θυγατρικούς κόμβους ταυτόχρονα;**
 A2: Ναι, επανάληψη κατά τη διάρκεια του `ChildNodes` συλλογή για την επεξεργασία κάθε κόμβου ξεχωριστά.

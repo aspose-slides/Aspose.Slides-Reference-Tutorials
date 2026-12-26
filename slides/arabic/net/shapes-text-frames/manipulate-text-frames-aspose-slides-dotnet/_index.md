@@ -25,11 +25,11 @@
 ### تعليمات التثبيت
 **استخدام .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **استخدام وحدة تحكم إدارة الحزم:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **عبر واجهة مستخدم NuGet Package Manager:**
 1. افتح مدير الحزم NuGet في IDE الخاص بك.

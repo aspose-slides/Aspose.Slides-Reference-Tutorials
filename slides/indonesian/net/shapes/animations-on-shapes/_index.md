@@ -17,17 +17,17 @@ Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat efek teks ani
 
    Manajer Paket NuGet:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Konsol Manajer Paket:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET CLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Tambahkan namespace yang diperlukan ke kode C# Anda:

@@ -15,13 +15,13 @@ Aspose.Slides for .NET प्रोग्रामेटिक रूप से 
 
 ```csharp
 // NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 या अपनी प्रोजेक्ट फ़ाइल में निम्नलिखित संदर्भ जोड़ें:
 
 ```xml
-<PackageReference Include="Aspose.Slides" Version="23.2.0" />
+<PackageReference Include="Aspose.Slides.NET" Version="23.2.0" />
 ```
 
 ## संसाधन

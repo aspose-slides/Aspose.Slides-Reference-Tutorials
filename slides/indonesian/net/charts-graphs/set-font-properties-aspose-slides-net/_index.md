@@ -49,14 +49,14 @@ Ikuti langkah-langkah berikut untuk menyiapkan proyek Anda menggunakan Aspose.Sl
 
 Jalankan perintah berikut di terminal Anda:
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Instalasi melalui Konsol Manajer Paket
 
 Jalankan perintah ini di Konsol Pengelola Paket NuGet:
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Instalasi melalui UI Pengelola Paket NuGet

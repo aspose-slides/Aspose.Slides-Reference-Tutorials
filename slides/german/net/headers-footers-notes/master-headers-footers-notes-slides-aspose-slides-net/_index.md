@@ -29,12 +29,12 @@ Bevor Sie die Funktionalität implementieren, richten Sie Aspose.Slides für .NE
 
 **.NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket-Manager-Konsole**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Alternativ können Sie die Benutzeroberfläche des NuGet-Paket-Managers verwenden, um „Aspose.Slides“ zu suchen und zu installieren.

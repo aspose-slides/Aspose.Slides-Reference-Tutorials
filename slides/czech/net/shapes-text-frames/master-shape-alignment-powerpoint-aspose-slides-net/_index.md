@@ -43,11 +43,11 @@ Aspose.Slides je všestranná knihovna, která vylepšuje vaše schopnosti progr
 Přidejte Aspose.Slides do svého projektu pomocí jedné z následujících metod:
 - **Použití .NET CLI:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Konzola Správce balíčků:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **Uživatelské rozhraní Správce balíčků NuGet**Vyhledejte „Aspose.Slides“ a nainstalujte nejnovější verzi.
 
@@ -164,7 +164,7 @@ Jste připraveni posunout své prezentační dovednosti na další úroveň? Imp
 
 ## Sekce Často kladených otázek (H2)
 1. **Jak nainstaluji Aspose.Slides pro .NET?**
-   - Nainstalujte si ho přes NuGet pomocí `Install-Package Aspose.Slides`.
+   - Nainstalujte si ho přes NuGet pomocí `Install-Package Aspose.Slides.NET`.
 
 2. **Mohu selektivně zarovnat tvary v rámci skupinového tvaru?**
    - Ano, použijte `AlignShapes` metoda se specifickými indexy.

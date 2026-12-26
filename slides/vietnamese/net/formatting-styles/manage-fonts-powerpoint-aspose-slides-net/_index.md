@@ -33,12 +33,12 @@ Hãy cùng tìm hiểu cách quản lý phông chữ bằng Aspose.Slides cho .N
 
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Trình quản lý gói**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Giao diện người dùng của Trình quản lý gói NuGet**
@@ -133,7 +133,7 @@ Sẵn sàng thực hiện bước tiếp theo? Triển khai các kỹ thuật n�
 ## Phần Câu hỏi thường gặp
 
 **Làm thế nào để cài đặt Aspose.Slides trên Linux?**  
-Sử dụng .NET CLI với `dotnet add package Aspose.Slides` hoặc trình quản lý gói mà bạn thích.
+Sử dụng .NET CLI với `dotnet add package Aspose.Slides.NET` hoặc trình quản lý gói mà bạn thích.
 
 **Tôi có thể quản lý phông chữ trong tệp PDF bằng Aspose.Slides không?**  
 Có, Aspose cũng cung cấp một thư viện chuyên dụng để quản lý phông chữ PDF.

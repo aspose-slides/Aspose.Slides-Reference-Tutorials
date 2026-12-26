@@ -35,11 +35,11 @@ Voordat u de regelafstand aanpast, moet u ervoor zorgen dat Aspose.Slides voor .
 Installeer de Aspose.Slides-bibliotheek met een van de volgende methoden:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Pakketbeheerder**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Package Manager-gebruikersinterface**
 Zoek naar "Aspose.Slides" in de NuGet Package Manager en installeer de nieuwste versie.

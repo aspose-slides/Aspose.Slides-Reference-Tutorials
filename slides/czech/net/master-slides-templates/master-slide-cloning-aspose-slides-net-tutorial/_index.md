@@ -29,12 +29,12 @@ Chcete-li začít, nainstalujte si Aspose.Slides. Zde je návod, jak balíček p
 
 **Rozhraní příkazového řádku .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Správce balíčků**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Případně můžete pomocí uživatelského rozhraní Správce balíčků NuGet vyhledat soubor „Aspose.Slides“ a nainstalovat jej přímo.

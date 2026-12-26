@@ -29,11 +29,11 @@ Bu çözümü uygulamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 Başlamak için Aspose.Slides kütüphanesini yüklemeniz gerekir. Bunu çeşitli yöntemlerle yapabilirsiniz:
 **.NET Komut Satırı Arayüzü**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Paket Yöneticisi Konsolu (Visual Studio)**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü**
 "Aspose.Slides"ı arayın ve en son sürümü yükleyin.

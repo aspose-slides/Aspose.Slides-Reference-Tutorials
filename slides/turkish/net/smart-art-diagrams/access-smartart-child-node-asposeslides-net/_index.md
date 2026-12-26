@@ -37,12 +37,12 @@ Başlamak için projenize .NET için Aspose.Slides'ı yüklemeniz gerekir. Bunu 
 
 **.NET Komut Satırı Arayüzü:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paket Yöneticisi Konsolu:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü:**
@@ -138,7 +138,7 @@ Uygulamalarınıza fayda sağlayabilecek daha fazla özellik keşfetmek için k�
 ## SSS Bölümü
 
 **S1: Aspose.Slides for .NET'i nasıl yüklerim?**
-A1: NuGet Paket Yöneticisi aracılığıyla yükleyin `Install-Package Aspose.Slides`.
+A1: NuGet Paket Yöneticisi aracılığıyla yükleyin `Install-Package Aspose.Slides.NET`.
 
 **S2: Aynı anda birden fazla alt düğüme erişebilir miyim?**
 A2: Evet, üzerinde yineleme yapın `ChildNodes` her düğümü ayrı ayrı işlemek için koleksiyon.

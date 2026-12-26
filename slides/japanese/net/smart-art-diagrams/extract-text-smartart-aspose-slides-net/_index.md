@@ -38,13 +38,13 @@ C#を使ってPowerPointプレゼンテーション内のSmartArtグラフィッ
 
 **.NET CLIの使用**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャーを使用**
 パッケージ マネージャー コンソールで次のコマンドを実行します。
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI**

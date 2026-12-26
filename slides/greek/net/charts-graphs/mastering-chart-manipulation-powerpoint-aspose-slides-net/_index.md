@@ -28,8 +28,8 @@
 
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 Ρυθμίστε τις παραμέτρους του περιβάλλοντός σας εγκαθιστώντας τα απαραίτητα πακέτα:
-- .NET CLI: `dotnet add package Aspose.Slides`
-- Κονσόλα Διαχείρισης Πακέτων: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- Κονσόλα Διαχείρισης Πακέτων: `Install-Package Aspose.Slides.NET`
 
 ### Προαπαιτούμενα Γνώσεων
 Η βασική κατανόηση της C# και η εξοικείωση με τις παρουσιάσεις PowerPoint θα σας βοηθήσουν να κατανοήσετε αυτό το σεμινάριο.
@@ -39,12 +39,12 @@
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Κονσόλα Διαχείρισης Πακέτων:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Για χρήστες γραφικής διεπαφής:

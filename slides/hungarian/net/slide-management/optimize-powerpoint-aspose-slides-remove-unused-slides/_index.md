@@ -34,12 +34,12 @@ A környezet megfelelő beállítása elengedhetetlen a hatékony követés érd
 
 **.NET parancssori felület:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Csomagkezelő konzol:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet csomagkezelő felhasználói felület:**

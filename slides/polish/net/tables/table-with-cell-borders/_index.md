@@ -17,12 +17,12 @@ Kod tworzy nową prezentację z tabelą na pierwszym slajdzie, a następnie prze
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Lub zainstaluj poprzez .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Dodaj przestrzeń nazw do swojego kodu:

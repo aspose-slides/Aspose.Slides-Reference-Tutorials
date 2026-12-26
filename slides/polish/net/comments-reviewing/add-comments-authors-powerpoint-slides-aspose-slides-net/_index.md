@@ -34,12 +34,12 @@ Aby zacząć używać Aspose.Slides, musisz najpierw zainstalować go w swoim pr
 
 ### Instalacja za pomocą .NET CLI
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### Konsola Menedżera Pakietów
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### Interfejs użytkownika menedżera pakietów NuGet

@@ -28,11 +28,11 @@ Başlamadan önce şunlara sahip olduğunuzdan emin olun:
 Başlamak için Aspose.Slides kitaplığını yükleyin:
 **.NET CLI kullanımı:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Paket Yöneticisini Kullanma:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla:**
 "Aspose.Slides"ı arayın ve en son sürümü yükleyin.

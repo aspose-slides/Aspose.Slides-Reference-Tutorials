@@ -28,8 +28,8 @@ Untuk mulai memanipulasi grafik dengan Aspose.Slides, pastikan Anda memiliki:
 
 ### Persyaratan Pengaturan Lingkungan
 Konfigurasikan lingkungan Anda dengan menginstal paket yang diperlukan:
-- .NET CLI: `dotnet add package Aspose.Slides`
-- Konsol Manajer Paket: `Install-Package Aspose.Slides`
+- .NET CLI: `dotnet add package Aspose.Slides.NET`
+- Konsol Manajer Paket: `Install-Package Aspose.Slides.NET`
 
 ### Prasyarat Pengetahuan
 Pemahaman dasar tentang C# dan keakraban dengan presentasi PowerPoint akan membantu dalam memahami tutorial ini.
@@ -39,12 +39,12 @@ Pengaturannya mudah. Instal menggunakan metode pilihan Anda:
 
 **.NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konsol Manajer Paket:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Untuk pengguna antarmuka grafis:

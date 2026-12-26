@@ -48,11 +48,11 @@ Aspose.Slides is a versatile library that enhances your ability to manipulate Po
 Add Aspose.Slides to your project using one of the following methods:
 - **Using .NET CLI:**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 - **Package Manager Console:**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 - **NuGet Package Manager UI**: Search for "Aspose.Slides" and install the latest version.
 
@@ -170,7 +170,7 @@ Ready to take your presentation skills to the next level? Implement these soluti
 ## FAQ Section (H2)
 
 **How do I install Aspose.Slides for .NET?**  
-Install it via NuGet using `Install-Package Aspose.Slides`.
+Install it via NuGet using `Install-Package Aspose.Slides.NET`.
 
 **Can I align shapes within a group shape selectively?**  
 Yes, use the `AlignShapes` method with specific indexes.

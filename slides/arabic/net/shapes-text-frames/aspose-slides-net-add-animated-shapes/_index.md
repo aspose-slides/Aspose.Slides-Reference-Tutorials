@@ -32,12 +32,12 @@
 
 **استخدام .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **استخدام مدير الحزم:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 بدلاً من ذلك، ابحث عن "Aspose.Slides" في واجهة مستخدم NuGet Package Manager وقم بتثبيته.
@@ -208,7 +208,7 @@ using (Presentation pres = new Presentation())
 مكتبة قوية لإنشاء عروض PowerPoint وتعديلها وإدارتها برمجيًا في تطبيقات .NET.
 
 **كيف أقوم بتثبيت Aspose.Slides لـ .NET؟**  
-استخدم مدير الحزم NuGet باستخدام الأمر `Install-Package Aspose.Slides`.
+استخدم مدير الحزم NuGet باستخدام الأمر `Install-Package Aspose.Slides.NET`.
 
 **هل يمكنني إضافة رسوم متحركة مخصصة باستخدام Aspose.Slides؟**  
 نعم، يمكنك تحديد مسارات الرسوم المتحركة المخصصة وتطبيقها على الأشكال.

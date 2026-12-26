@@ -26,7 +26,7 @@ Aspose.Slides для .NET — это мощная библиотека, кото
 Чтобы начать, создайте новый проект .NET в Visual Studio и установите пакет Aspose.Slides NuGet. Откройте консоль диспетчера пакетов NuGet и выполните следующую команду:
 
 ```bash
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## Загрузка презентации

@@ -35,11 +35,11 @@ To create a funnel chart using Aspose.Slides for .NET, you'll need:
 To install Aspose.Slides, choose one of the following methods based on your development setup:
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Package Manager Console in Visual Studio**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **NuGet Package Manager UI**: Search for "Aspose.Slides" and install the latest version.
 

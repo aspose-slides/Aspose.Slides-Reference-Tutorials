@@ -34,12 +34,12 @@ Per iniziare a utilizzare Aspose.Slides per creare grafici a mappa, installa la 
 
 **Interfaccia a riga di comando .NET**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Gestore dei pacchetti**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfaccia utente del gestore pacchetti NuGet**: 

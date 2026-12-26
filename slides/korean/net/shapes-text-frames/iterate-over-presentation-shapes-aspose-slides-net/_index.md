@@ -36,12 +36,12 @@ PowerPoint 프레젠테이션 관련 작업(예: 슬라이드 내 텍스트 상�
 
 - **.NET CLI**
   ```bash
-  dotnet add package Aspose.Slides
+  dotnet add package Aspose.Slides.NET
   ```
 
 - **패키지 관리자**
   ```powershell
-  Install-Package Aspose.Slides
+  Install-Package Aspose.Slides.NET
   ```
 
 - **NuGet 패키지 관리자 UI**

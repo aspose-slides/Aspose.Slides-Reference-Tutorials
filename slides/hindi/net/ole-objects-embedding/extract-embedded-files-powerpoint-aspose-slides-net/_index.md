@@ -43,12 +43,12 @@ PowerPoint प्रस्तुतियों से एम्बेडेड 
 
 **.NET CLI का उपयोग करना:**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **पैकेज मैनेजर का उपयोग करना:**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet पैकेज मैनेजर UI:**

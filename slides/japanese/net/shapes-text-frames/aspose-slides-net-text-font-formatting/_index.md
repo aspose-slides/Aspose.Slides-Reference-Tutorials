@@ -24,11 +24,11 @@
 - **Aspose.Slides for .NET ライブラリ**いずれかのパッケージ マネージャーを使用してこのライブラリをインストールします。
   - **.NET CLI**：
     ```bash
-    dotnet add package Aspose.Slides
+    dotnet add package Aspose.Slides.NET
     ```
   - **パッケージマネージャー**：
     ```powershell
-    Install-Package Aspose.Slides
+    Install-Package Aspose.Slides.NET
     ```
   - **NuGet パッケージ マネージャー UI**：「Aspose.Slides」を検索し、最新バージョンをインストールします。
 - **環境設定**Visual Studio や VS Code などの互換性のある .NET 開発環境があることを確認します。

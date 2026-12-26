@@ -33,12 +33,12 @@ Aby zarządzać czcionkami za pomocą Aspose.Slides, wykonaj następujące kroki
 
 **Interfejs wiersza poleceń .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Menedżer pakietów**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Interfejs użytkownika menedżera pakietów NuGet**
@@ -133,7 +133,7 @@ Gotowy na kolejny krok? Wdróż te techniki w swoich projektach i poznaj dalsze 
 ## Sekcja FAQ
 
 **Jak zainstalować Aspose.Slides w systemie Linux?**  
-Użyj interfejsu wiersza poleceń .NET CLI z `dotnet add package Aspose.Slides` lub preferowanego menedżera pakietów.
+Użyj interfejsu wiersza poleceń .NET CLI z `dotnet add package Aspose.Slides.NET` lub preferowanego menedżera pakietów.
 
 **Czy mogę zarządzać czcionkami w plikach PDF za pomocą Aspose.Slides?**  
 Tak, Aspose oferuje również dedykowaną bibliotekę do zarządzania czcionkami PDF.

@@ -17,12 +17,12 @@ Kod, ilk slaytta bir tablo ile yeni bir sunum oluşturuyor, ardından tüm kenar
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Veya .NET CLI üzerinden yükleyin:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Kodunuza namespace ekleyin:

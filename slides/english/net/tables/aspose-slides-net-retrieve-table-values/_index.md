@@ -43,12 +43,12 @@ To use Aspose.Slides for retrieving effective table values, you need to install 
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Package Manager**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet Package Manager UI**
@@ -163,7 +163,7 @@ As a next step, consider exploring additional features of Aspose.Slides such as 
 ## FAQ Section
 
 **Q1: How do I install Aspose.Slides in my .NET project?**
-A1: Install it using the .NET CLI, Package Manager, or NuGet Package Manager UI with the command `dotnet add package Aspose.Slides`.
+A1: Install it using the .NET CLI, Package Manager, or NuGet Package Manager UI with the command `dotnet add package Aspose.Slides.NET`.
 
 **Q2: Can I modify table properties after retrieving them?**
 A2: Yes, once you have accessed a table's format settings, you can programmatically adjust them as needed.

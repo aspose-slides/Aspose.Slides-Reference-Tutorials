@@ -17,12 +17,12 @@ Der Geometriepfad definiert den Umriss einer Form durch eine Reihe von Punkten u
 
 1. Installieren Sie über den NuGet-Paketmanager:
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installation über .NET CLI:
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Fügen Sie Ihrem Code die Using-Direktive hinzu:

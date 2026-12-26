@@ -27,7 +27,7 @@ PDF/A 是可移植文档格式 (PDF) 的 ISO 标准化版本，专门用于数�
 
 ```csharp
 // 通过 NuGet 安装 Aspose.Slides 包
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ## 加载演示文件
@@ -110,7 +110,7 @@ presentation.Save("accessible_output.pdf", SaveFormat.Pdf, pdfOptions);
 您可以使用 NuGet 安装 Aspose.Slides for .NET。只需在 NuGet 包管理器控制台中运行以下命令：
 
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### 我可以在转换之前验证我的演示文稿的合规性吗？

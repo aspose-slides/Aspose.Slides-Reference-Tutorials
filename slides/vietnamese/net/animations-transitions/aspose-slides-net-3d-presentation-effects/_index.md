@@ -23,11 +23,11 @@ Trước khi bắt đầu tạo hiệu ứng xoay 3D bằng Aspose.Slides cho .N
 Để bắt đầu sử dụng Aspose.Slides trong dự án của bạn, hãy làm theo các bước sau để thêm nó:
 **.NETCLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Trình quản lý gói**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Giao diện người dùng của Trình quản lý gói NuGet**: Tìm kiếm "Aspose.Slides" trong Trình quản lý gói NuGet của Visual Studio và cài đặt phiên bản mới nhất.
 ### Mua lại giấy phép

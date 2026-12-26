@@ -24,8 +24,8 @@ Pojďme se ponořit do předpokladů potřebných k zahájení.
 
 Než začneme, ujistěte se, že máte:
 - **Aspose.Slides pro .NET** nainstalováno. Vyberte způsob instalace podle svých preferencí:
-  - **Rozhraní příkazového řádku .NET**: `dotnet add package Aspose.Slides`
-  - **Konzola Správce balíčků**: `Install-Package Aspose.Slides`
+  - **Rozhraní příkazového řádku .NET**: `dotnet add package Aspose.Slides.NET`
+  - **Konzola Správce balíčků**: `Install-Package Aspose.Slides.NET`
   - **Uživatelské rozhraní Správce balíčků NuGet**: Vyhledejte a nainstalujte nejnovější verzi.
 - Základní znalost programovacích konceptů v .NET, jako jsou třídy a metody.
 

@@ -17,17 +17,17 @@ Aspose.Slides für .NET bietet leistungsstarke Funktionen zum programmgesteuerte
 
    NuGet-Paket-Manager:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Paketmanager-Konsole:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET-CLI:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Fügen Sie Ihrem C#-Code die erforderlichen Namespaces hinzu:

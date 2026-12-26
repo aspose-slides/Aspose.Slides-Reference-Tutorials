@@ -20,7 +20,7 @@ Chcete-li začít s Aspose.Slides pro .NET, postupujte takto:
 2. Instalace pomocí Správce balíčků NuGet  
    Spusťte následující příkaz v konzoli Správce balíčků NuGet:
    ```shell
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 3. Přidat požadované reference  

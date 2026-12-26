@@ -38,12 +38,12 @@ Um Aspose.Slides zum Abrufen effektiver Tabellenwerte zu verwenden, müssen Sie 
 
 **.NET-CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Paketmanager**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet-Paket-Manager-Benutzeroberfläche**
@@ -158,7 +158,7 @@ Erwägen Sie als nächsten Schritt, zusätzliche Funktionen von Aspose.Slides wi
 ## FAQ-Bereich
 
 **F1: Wie installiere ich Aspose.Slides in meinem .NET-Projekt?**
-A1: Installieren Sie es mithilfe der .NET CLI, des Paketmanagers oder der NuGet-Paketmanager-Benutzeroberfläche mit dem Befehl `dotnet add package Aspose.Slides`.
+A1: Installieren Sie es mithilfe der .NET CLI, des Paketmanagers oder der NuGet-Paketmanager-Benutzeroberfläche mit dem Befehl `dotnet add package Aspose.Slides.NET`.
 
 **F2: Kann ich Tabelleneigenschaften nach dem Abrufen ändern?**
 A2: Ja, sobald Sie auf die Formateinstellungen einer Tabelle zugegriffen haben, können Sie diese nach Bedarf programmgesteuert anpassen.

@@ -18,13 +18,13 @@ Aspose.Slides สำหรับ .NET มอบความสามารถอ
    ติดตั้งแพ็กเกจ Aspose.Slides โดยใช้ตัวจัดการแพ็กเกจ NuGet:
    
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
    
    หรือใช้ .NET CLI:
    
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. เพิ่มการอ้างอิง

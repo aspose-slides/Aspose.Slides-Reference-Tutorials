@@ -17,17 +17,17 @@ Aspose.Slides for .NET, PowerPoint sunumlarında programatik olarak animasyonlu 
 
    NuGet Paket Yöneticisi:
    ```csharp
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
    Paket Yöneticisi Konsolu:
    ```csharp
-   PM> Install-Package Aspose.Slides
+   PM> Install-Package Aspose.Slides.NET
    ```
 
    .NET Komut Satırı Arayüzü:
    ```csharp
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 2. Gerekli ad alanlarını C# kodunuza ekleyin:

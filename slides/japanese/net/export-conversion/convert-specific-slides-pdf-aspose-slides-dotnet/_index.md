@@ -31,12 +31,12 @@ Aspose.Slides を .NET アプリケーションに組み込むには、次のイ
 
 ### .NET CLIの使用
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 ### パッケージマネージャーコンソール
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 ### NuGet パッケージ マネージャー UI

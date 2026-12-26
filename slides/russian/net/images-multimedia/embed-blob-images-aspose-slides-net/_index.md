@@ -45,12 +45,12 @@ Aspose.Slides — это мощная библиотека, которая по�
 
 **Использование .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Использование диспетчера пакетов в Visual Studio:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Пользовательский интерфейс менеджера пакетов NuGet:**

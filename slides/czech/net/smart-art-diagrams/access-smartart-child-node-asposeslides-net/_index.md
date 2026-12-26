@@ -37,12 +37,12 @@ Chcete-li začít, budete muset do svého projektu nainstalovat Aspose.Slides pr
 
 **Rozhraní příkazového řádku .NET:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Konzola Správce balíčků:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **Uživatelské rozhraní Správce balíčků NuGet:**
@@ -138,7 +138,7 @@ Zvažte hlubší ponoření se do dokumentace knihovny a objevte další funkce,
 ## Sekce Často kladených otázek
 
 **Q1: Jak nainstaluji Aspose.Slides pro .NET?**
-A1: Nainstalujte jej pomocí Správce balíčků NuGet pomocí `Install-Package Aspose.Slides`.
+A1: Nainstalujte jej pomocí Správce balíčků NuGet pomocí `Install-Package Aspose.Slides.NET`.
 
 **Q2: Mohu přistupovat k více podřízeným uzlům najednou?**
 A2: Ano, iterovat přes `ChildNodes` kolekce pro zpracování každého uzlu jednotlivě.

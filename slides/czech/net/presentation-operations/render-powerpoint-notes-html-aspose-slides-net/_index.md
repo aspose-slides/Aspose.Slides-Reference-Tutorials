@@ -24,11 +24,11 @@ Abyste mohli začít používat Aspose.Slides, budete muset nainstalovat knihovn
 ### Metody instalace
 **Použití .NET CLI:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Používání Správce balíčků:**
 ```shell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Prostřednictvím uživatelského rozhraní Správce balíčků NuGet:**
 - Otevřete svůj projekt ve Visual Studiu.

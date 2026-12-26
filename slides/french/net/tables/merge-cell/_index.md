@@ -15,12 +15,12 @@ Aspose.Slides pour .NET offre de puissantes fonctionnalités pour créer des str
 
 1. Installer via le gestionnaire de packages NuGet :
    ```
-   Install-Package Aspose.Slides
+   Install-Package Aspose.Slides.NET
    ```
 
 2. Installation via .NET CLI :
    ```
-   dotnet add package Aspose.Slides
+   dotnet add package Aspose.Slides.NET
    ```
 
 3. Ajoutez des instructions using à votre code :

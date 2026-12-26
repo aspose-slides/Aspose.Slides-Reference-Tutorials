@@ -40,12 +40,12 @@ PowerPointプレゼンテーション内の特定の図形のサムネイルを�
 
 **.NET CLI の使用:**
 ```shell
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **パッケージマネージャーの使用:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet パッケージ マネージャー UI:**

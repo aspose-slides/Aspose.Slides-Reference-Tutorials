@@ -23,8 +23,8 @@
 
 確保您擁有必要的工具和知識：
 - **所需庫：** 透過以下方式安裝 Aspose.Slides for .NET：
-  - **.NET CLI**： `dotnet add package Aspose.Slides`
-  - **套件管理器**： `Install-Package Aspose.Slides`
+  - **.NET CLI**： `dotnet add package Aspose.Slides.NET`
+  - **套件管理器**： `Install-Package Aspose.Slides.NET`
   - **NuGet 套件管理器 UI**：搜尋並安裝最新版本
 - **環境設定：** 使用像 Visual Studio 這樣的 .NET 開發環境。
 - **知識前提：** 對 C# 程式設計和 .NET 中的檔案 I/O 操作有基本的了解。
@@ -37,12 +37,12 @@ Aspose.Slides 可以透過以下方式安裝：
 
 **.NET CLI**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **套件管理器**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 套件管理器 UI：** 搜尋“Aspose.Slides”並安裝。

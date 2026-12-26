@@ -32,12 +32,12 @@
 
 **Использование .NET CLI:**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **Использование менеджера пакетов:**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 Либо найдите «Aspose.Slides» в пользовательском интерфейсе диспетчера пакетов NuGet и установите его.
@@ -208,7 +208,7 @@ using (Presentation pres = new Presentation())
    - Мощная библиотека для программного создания, изменения и управления презентациями PowerPoint в приложениях .NET.
 
 2. **Как установить Aspose.Slides для .NET?**
-   - Используйте диспетчер пакетов NuGet с помощью команды `Install-Package Aspose.Slides`.
+   - Используйте диспетчер пакетов NuGet с помощью команды `Install-Package Aspose.Slides.NET`.
 
 3. **Могу ли я добавлять пользовательские анимации с помощью Aspose.Slides?**
    - Да, вы можете определять и применять пользовательские пути анимации к фигурам.

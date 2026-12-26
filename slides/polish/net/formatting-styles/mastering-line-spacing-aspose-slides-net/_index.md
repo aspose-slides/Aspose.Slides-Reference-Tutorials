@@ -35,11 +35,11 @@ Przed zmianą odstępu między wierszami upewnij się, że w środowisku program
 Zainstaluj bibliotekę Aspose.Slides, korzystając z jednej z poniższych metod:
 **Interfejs wiersza poleceń .NET**
 ```bash
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 **Menedżer pakietów**
 ```powershell
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 **Interfejs użytkownika menedżera pakietów NuGet**
 Wyszukaj „Aspose.Slides” w Menedżerze pakietów NuGet i zainstaluj najnowszą wersję.

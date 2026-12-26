@@ -33,12 +33,12 @@ Aspose.Slides 的入门非常简单：
 
 **使用 .NET CLI 安装：**
 ```
-dotnet add package Aspose.Slides
+dotnet add package Aspose.Slides.NET
 ```
 
 **使用包管理器控制台：**
 ```
-Install-Package Aspose.Slides
+Install-Package Aspose.Slides.NET
 ```
 
 **NuGet 包管理器 UI**：搜索“Aspose.Slides”并安装最新版本。
