@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 Tải tệp trình bày của bạn bằng trình quản lý ngữ cảnh để xử lý việc quản lý tài nguyên một cách hiệu quả:
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

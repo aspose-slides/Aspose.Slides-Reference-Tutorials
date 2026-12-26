@@ -83,12 +83,6 @@ slide_indices = [0, 2]  # 這將選擇第一張和第三張投影片。
 
 最後，使用 `save` 將這些選定的幻燈片匯出為 PDF 文件的方法：
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
+```

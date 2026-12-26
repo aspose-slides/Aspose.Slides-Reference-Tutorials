@@ -172,11 +172,3 @@ def add_custom_error_bars（）：
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 拥抱 Aspose.Slides 的强大功能并立即开始改变您的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -172,11 +172,3 @@ def add_custom_error_bars():
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides की शक्ति को अपनाएं और आज ही अपनी प्रस्तुतियों को बदलना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

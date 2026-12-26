@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 使用上下文管理器載入您的演示文件以有效地處理資源管理：
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

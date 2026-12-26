@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### 作業内容を保存する
 トランジションを設定したら、プレゼンテーションを保存します。
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## 実用的な応用

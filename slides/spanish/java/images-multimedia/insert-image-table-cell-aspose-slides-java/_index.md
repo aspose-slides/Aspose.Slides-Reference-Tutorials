@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Paso 5: Establecer el relleno de imagen en la celda de la tabla
 Configure la primera celda de la tabla para mostrar la imagen utilizando la configuración de relleno de imagen.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Paso 6: Guardar la presentación
 Guarde su presentación en el disco.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Consejos para la solución de problemas:
 - Asegúrese de que las rutas de las imágenes sean correctas y accesibles.

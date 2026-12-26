@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 Chargez votre fichier de présentation à l'aide d'un gestionnaire de contexte pour gérer efficacement les ressources :
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

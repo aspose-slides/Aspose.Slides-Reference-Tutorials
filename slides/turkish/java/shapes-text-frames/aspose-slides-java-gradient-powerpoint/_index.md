@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### Sunumu Kaydetme
 Sunuyu güncellenmiş arka planla kaydedin:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **Bu Adım Neden:** Değişiklikleri kalıcı hale getirmek için her zaman kaydedin. Kullan `SaveFormat.Pptx` PowerPoint dosyaları için.
 

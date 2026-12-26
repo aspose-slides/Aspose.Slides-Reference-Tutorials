@@ -117,11 +117,11 @@ pres.Slides.AddFromPdf(pdfFileName);
 
 Nakonec uložte upravenou prezentaci jako soubor PPTX:
 
-```csharp	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
+```csharp
+	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 ```
 
 **Proč je to důležité:** Ukládání v `SaveFormat.Pptx` zajišťuje, že váš výstup je kompatibilní s aplikacemi PowerPoint.
-```
 
 ### Tipy pro řešení problémů
 
@@ -179,11 +179,3 @@ Pro další zkoumání zvažte experimentování s dalšími funkcemi poskytovan
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento návod pomohl. Zkuste toto řešení implementovat ještě dnes a zefektivnite proces převodu PDF do PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

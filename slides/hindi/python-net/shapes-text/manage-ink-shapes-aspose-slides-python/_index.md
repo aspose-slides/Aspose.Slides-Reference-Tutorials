@@ -94,12 +94,6 @@ ink_shape.traces[0].brush.size = drawing.SizeF(10, 5)
 
 अपने परिवर्तन करने के बाद, प्रस्तुति को एक नई फ़ाइल में सहेजें:
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/SimpleInk_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/SimpleInk_out.pptx\
+```

@@ -117,11 +117,11 @@ pres.Slides.AddFromPdf(pdfFileName);
 
 Por fim, salve a apresentação modificada como um arquivo PPTX:
 
-```csharp	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
+```csharp
+	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 ```
 
 **Por que isso é importante:** Economizando em `SaveFormat.Pptx` garante que sua saída seja compatível com aplicativos do PowerPoint.
-```
 
 ### Dicas para solução de problemas
 
@@ -179,11 +179,3 @@ Para explorar mais a fundo, considere experimentar outros recursos oferecidos pe
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial tenha sido útil. Experimente implementar a solução hoje mesmo e agilize seu processo de conversão de PDF para PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

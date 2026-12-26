@@ -54,7 +54,8 @@ Mit dieser Funktion können Sie bestimmten Folien Ihrer PowerPoint-Präsentation
 #### Schritt 1: Erforderliche Bibliotheken importieren
 
 Beginnen Sie mit dem Importieren der erforderlichen Module:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

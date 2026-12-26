@@ -54,7 +54,8 @@ Met deze functie kunt u opmerkingen toevoegen aan specifieke dia's in uw PowerPo
 #### Stap 1: Vereiste bibliotheken importeren
 
 Begin met het importeren van de benodigde modules:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

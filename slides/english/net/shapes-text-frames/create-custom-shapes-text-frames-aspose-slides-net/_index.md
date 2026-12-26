@@ -60,7 +60,8 @@ You can start with a free trial by downloading it from [Aspose's website](https:
 ### Basic Initialization and Setup
 Here’s how you initialize Aspose.Slides in your project:
 
-```csharp\using Aspose.Slides;
+```csharp
+using Aspose.Slides;
 
 // Initialize Presentation class that represents a PPTX file.
 Presentation presentation = new Presentation();

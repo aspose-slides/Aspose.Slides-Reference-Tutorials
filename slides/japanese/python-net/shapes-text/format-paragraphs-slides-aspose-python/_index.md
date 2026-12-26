@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 ここでは、2 つの段落を作成し、2 番目の段落の最後の部分に特定の書式を適用します。
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ def format_paragraph_properties():
 
 最後に、両方の段落を図形のテキスト フレームに追加し、プレゼンテーションを保存します。
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

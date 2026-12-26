@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // 10 अंक का अंतर.
 
 अंत में, अपनी प्रस्तुति को नई कॉलम सेटिंग के साथ सेव करें।
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### समस्या निवारण युक्तियों

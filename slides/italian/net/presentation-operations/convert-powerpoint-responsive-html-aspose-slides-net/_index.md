@@ -106,12 +106,6 @@ Questo passaggio è fondamentale per garantire che l'output HTML abbia un aspett
 ##### Passaggio 5: salvare la presentazione come HTML reattivo
 
 Infine, salva la presentazione in formato HTML utilizzando le opzioni specificate:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

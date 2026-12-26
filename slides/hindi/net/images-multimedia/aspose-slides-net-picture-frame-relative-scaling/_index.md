@@ -115,12 +115,6 @@ pf.RelativeScaleWidth = 1.35f; // मूल चौड़ाई के 135% त�
 
 अंत में, संशोधित चित्र फ़्रेम के साथ प्रस्तुति को सहेजें:
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

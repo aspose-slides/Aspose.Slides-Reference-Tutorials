@@ -73,7 +73,8 @@ Aqui, utilizamos `PresentationFactory` para recuperar detalhes sobre um arquivo 
 #### Etapa 2: Verificar senha
 Em seguida, vamos verificar se nossa senha está correta:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ O `check_password` O método retorna um booleano que indica se a senha fornecida
 #### Etapa 3: teste com uma senha incorreta
 Para garantir a robustez, podemos testar com uma senha incorreta:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Altezze delle file
 ```
 **3. Aggiungi una nuova tabella alla diapositiva**
 Crea e posiziona la tabella sulla diapositiva:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Questo aggiunge una tabella nella posizione (50, 50) con le dimensioni specificate.
 **4. Carica e inserisci l'immagine nella presentazione**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Sostituire `YOUR_DOCUMENT_DIRECTORY` con il percorso effettivo in cui è archiviata l'immagine.
 **5. Imposta l'immagine nella cella della tabella**
 Configura la prima cella della tabella per visualizzare l'immagine:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

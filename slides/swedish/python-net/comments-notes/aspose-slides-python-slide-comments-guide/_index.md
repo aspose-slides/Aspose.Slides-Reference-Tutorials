@@ -54,7 +54,8 @@ Den här funktionen låter dig lägga till kommentarer till specifika bilder i d
 #### Steg 1: Importera nödvändiga bibliotek
 
 Börja med att importera nödvändiga moduler:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

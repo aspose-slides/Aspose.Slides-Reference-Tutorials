@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### Çalışmanızı Kaydetme
 Geçişlerinizi yapılandırdıktan sonra sunuyu kaydedin:
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## Pratik Uygulamalar

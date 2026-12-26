@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 Här skapar vi två stycken och tillämpar specifik formatering på den sista delen av det andra stycket:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ Här skapar vi två stycken och tillämpar specifik formatering på den sista de
 
 Slutligen, lägg till båda styckena i formens textram och spara din presentation:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

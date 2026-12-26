@@ -93,12 +93,6 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.fill_format.solid_fil
 
 프레젠테이션을 지정된 디렉토리에 저장합니다.
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_set_color_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_set_color_out.pptx\
+```

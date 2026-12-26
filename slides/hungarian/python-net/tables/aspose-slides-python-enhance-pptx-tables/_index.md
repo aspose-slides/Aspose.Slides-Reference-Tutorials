@@ -68,11 +68,13 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as presentation:
 #### 2. lépés: Betűmagasság konfigurálása
 Hozzon létre és állítson be egy `PortionFormat` objektum a betűmagasság beállításához:
 
-```python\portion_format = slides.PortionFormat()
+```python
+portion_format = slides.PortionFormat()
 portion_format.font_height = 25  # Set desired font height in points
 
 # Apply the text formatting to the table
 table.set_text_format(portion_format)
+```
 
 #### 3. lépés: Mentse el a prezentációját
 módosítások elvégzése után mentse el a prezentációt új fájlnévvel:
@@ -80,11 +82,3 @@ módosítások elvégzése után mentse el a prezentációt új fájlnévvel:
 ```python
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_set_font_height_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

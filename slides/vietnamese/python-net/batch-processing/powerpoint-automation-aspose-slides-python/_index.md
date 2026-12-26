@@ -44,7 +44,8 @@ Trước khi đi sâu vào chi tiết triển khai, hãy đảm bảo rằng b�
 
 Sau khi cài đặt, hãy khởi tạo Aspose.Slides trong tập lệnh Python của bạn để bắt đầu làm việc trên các bản trình bày PowerPoint:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

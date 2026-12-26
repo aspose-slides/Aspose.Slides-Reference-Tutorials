@@ -115,12 +115,6 @@ pf.RelativeScaleWidth = 1.35f; // 元の幅の135%に拡大します
 
 最後に、変更した画像フレームを含むプレゼンテーションを保存します。
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### การบันทึกการนำเสนอของคุณ
 สุดท้ายให้บันทึกการนำเสนอของคุณโดยใช้การเปลี่ยนแปลงทั้งหมด
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 แทนที่ `YOUR_OUTPUT_DIRECTORY` ด้วยเส้นทางจริงที่คุณต้องการบันทึกไฟล์
-```
 
 ## การประยุกต์ใช้งานจริง
 การเพิ่มไฮเปอร์ลิงก์สามารถเพิ่มประสิทธิภาพการนำเสนอได้หลายวิธี:
@@ -144,11 +144,3 @@ A5: เยี่ยมชม [เอกสารประกอบของ Aspo
 - **ทดลองใช้งานฟรี**:ทดลองใช้ Aspose.Slides แบบทดลองใช้งานฟรีได้ที่หน้าการเผยแพร่
 - **ใบอนุญาตชั่วคราว**:สมัครขอใบอนุญาตชั่วคราวเพื่อปลดล็อคความสามารถเต็มรูปแบบ
 - **สนับสนุน**: ต้องการความช่วยเหลือ? เยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

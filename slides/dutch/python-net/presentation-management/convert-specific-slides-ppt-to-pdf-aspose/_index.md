@@ -83,12 +83,6 @@ slide_indices = [0, 2]  # Hiermee selecteert u de 1e en 3e dia.
 
 Gebruik ten slotte de `save` Methode om deze geselecteerde dia's naar een PDF-bestand te exporteren:
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
+```

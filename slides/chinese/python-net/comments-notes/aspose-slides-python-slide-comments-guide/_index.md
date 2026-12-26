@@ -54,7 +54,8 @@ pip install aspose.slides
 #### 步骤 1：导入所需库
 
 首先导入必要的模块：
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

@@ -172,11 +172,3 @@ A: Implemente el manejo de excepciones para administrar errores en tiempo de eje
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Aproveche el poder de Aspose.Slides y comience a transformar sus presentaciones hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

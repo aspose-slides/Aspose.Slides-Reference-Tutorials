@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### Uložení vaší práce
 Jakmile nakonfigurujete přechody, uložte prezentaci:
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## Praktické aplikace

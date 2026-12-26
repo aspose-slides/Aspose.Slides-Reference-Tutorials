@@ -54,7 +54,8 @@ Tato funkce umožňuje přidávat komentáře ke konkrétním snímkům v prezen
 #### Krok 1: Importujte požadované knihovny
 
 Začněte importem potřebných modulů:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### Lưu bài thuyết trình
 Lưu bản trình bày với hình nền đã cập nhật:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **Tại sao cần bước này:** Luôn lưu các thay đổi để duy trì chúng. Sử dụng `SaveFormat.Pptx` đối với tệp PowerPoint.
 

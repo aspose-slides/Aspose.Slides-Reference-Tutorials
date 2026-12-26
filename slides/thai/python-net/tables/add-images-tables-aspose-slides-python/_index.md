@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # ความสูงของแถว
 ```
 **3. เพิ่มตารางใหม่ลงในสไลด์**
 สร้างและวางตำแหน่งตารางของคุณบนสไลด์:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 นี่จะเป็นการเพิ่มตารางที่ตำแหน่ง (50, 50) พร้อมด้วยขนาดที่ระบุ
 **4. โหลดและแทรกภาพลงในงานนำเสนอ**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 แทนที่ `YOUR_DOCUMENT_DIRECTORY` ด้วยเส้นทางจริงที่คุณเก็บภาพไว้
 **5. ตั้งค่ารูปภาพในเซลล์ตาราง**
 กำหนดค่าเซลล์แรกของตารางเพื่อแสดงรูปภาพ:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

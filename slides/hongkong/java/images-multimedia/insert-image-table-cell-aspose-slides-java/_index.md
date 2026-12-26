@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### 步驟5：設定表格儲存格的圖片填充
 配置第一個表格儲存格使用圖片填滿設定顯示影像。
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### 步驟 6：儲存簡報
 將您的簡報儲存到磁碟。
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### 故障排除提示：
 - 確保影像路徑正確且可存取。

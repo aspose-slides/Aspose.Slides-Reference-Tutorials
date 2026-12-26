@@ -54,7 +54,8 @@ Esta función le permite agregar comentarios a diapositivas específicas en su p
 #### Paso 1: Importar las bibliotecas necesarias
 
 Comience importando los módulos necesarios:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

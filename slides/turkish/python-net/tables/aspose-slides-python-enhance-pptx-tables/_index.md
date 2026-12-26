@@ -68,11 +68,13 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as presentation:
 #### Adım 2: Yazı Tipi Yüksekliğini Yapılandırın
 Bir tane oluşturun ve ayarlayın `PortionFormat` yazı tipi yüksekliğini ayarlamak için nesne:
 
-```python\portion_format = slides.PortionFormat()
+```python
+portion_format = slides.PortionFormat()
 portion_format.font_height = 25  # Set desired font height in points
 
 # Apply the text formatting to the table
 table.set_text_format(portion_format)
+```
 
 #### Adım 3: Sununuzu Kaydedin
 Değişiklikleri yaptıktan sonra sununuzu yeni bir dosya adıyla kaydedin:
@@ -80,11 +82,3 @@ Değişiklikleri yaptıktan sonra sununuzu yeni bir dosya adıyla kaydedin:
 ```python
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_set_font_height_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

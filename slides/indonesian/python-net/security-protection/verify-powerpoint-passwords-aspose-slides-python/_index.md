@@ -73,7 +73,8 @@ Di sini, kami memanfaatkan `PresentationFactory` untuk mengambil detail tentang 
 #### Langkah 2: Verifikasi Kata Sandi
 Selanjutnya, mari kita periksa apakah kata sandi kita benar:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ Itu `check_password` metode mengembalikan nilai boolean yang menunjukkan apakah 
 #### Langkah 3: Uji dengan Kata Sandi yang Salah
 Untuk memastikan ketahanan, kita dapat menguji dengan kata sandi yang salah:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

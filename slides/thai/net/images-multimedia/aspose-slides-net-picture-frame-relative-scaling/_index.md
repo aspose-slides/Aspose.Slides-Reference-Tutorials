@@ -115,12 +115,6 @@ pf.RelativeScaleWidth = 1.35f; // ปรับขนาดเป็น 135% ข�
 
 สุดท้ายให้บันทึกงานนำเสนอด้วยกรอบรูปที่ปรับเปลี่ยนแล้ว:
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

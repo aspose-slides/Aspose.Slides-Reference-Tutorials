@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // ระยะห่าง 10 จุด
 
 สุดท้าย ให้บันทึกการนำเสนอของคุณโดยใช้การตั้งค่าคอลัมน์ใหม่ที่นำไปใช้
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### เคล็ดลับการแก้ไขปัญหา

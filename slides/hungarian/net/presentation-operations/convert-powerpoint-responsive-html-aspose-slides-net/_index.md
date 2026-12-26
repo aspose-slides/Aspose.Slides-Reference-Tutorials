@@ -106,12 +106,6 @@ Ez a lépés kulcsfontosságú annak biztosításához, hogy a HTML-kimenet kül
 ##### 5. lépés: Mentse el a prezentációt reszponzív HTML formátumban
 
 Végül mentse el a prezentációt HTML formátumban a megadott beállításokkal:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

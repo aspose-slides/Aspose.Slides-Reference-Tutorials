@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### A prezentáció mentése
 Végül mentse el a prezentációt az összes módosítással együtt.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Csere `YOUR_OUTPUT_DIRECTORY` a fájl mentésének tényleges elérési útjával.
-```
 
 ## Gyakorlati alkalmazások
 Hiperhivatkozások hozzáadása számos módon javíthatja a prezentációkat:
@@ -144,11 +144,3 @@ A5: Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/slides
 - **Ingyenes próbaverzió**Próbáld ki az Aspose.Slides ingyenes próbaverzióját a kiadások oldalán.
 - **Ideiglenes engedély**: Igényeljen ideiglenes licencet a teljes funkcionalitás feloldásához.
 - **Támogatás**Segítségre van szüksége? Látogasson el ide [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

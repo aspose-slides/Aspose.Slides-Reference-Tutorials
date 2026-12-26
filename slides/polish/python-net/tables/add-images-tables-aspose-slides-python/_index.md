@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Wysokość rzędów
 ```
 **3. Dodaj nową tabelę do slajdu**
 Utwórz i umieść tabelę na slajdzie:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Dodaje tabelę na pozycji (50, 50) o określonych wymiarach.
 **4. Załaduj i wstaw obraz do prezentacji**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Zastępować `YOUR_DOCUMENT_DIRECTORY` z rzeczywistą ścieżką, pod którą przechowywany jest Twój obraz.
 **5. Ustaw obraz w komórce tabeli**
 Skonfiguruj pierwszą komórkę tabeli, aby wyświetlić obraz:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### Salvando sua apresentação
 Por fim, salve sua apresentação com todas as alterações aplicadas.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Substituir `YOUR_OUTPUT_DIRECTORY` com o caminho real onde você deseja salvar o arquivo.
-```
 
 ## Aplicações práticas
 Adicionar hiperlinks pode melhorar as apresentações de várias maneiras:
@@ -144,11 +144,3 @@ A5: Visita [Documentação do Aspose](https://reference.aspose.com/slides/python
 - **Teste grátis**: Experimente o Aspose.Slides com uma avaliação gratuita disponível na página de lançamentos.
 - **Licença Temporária**: Solicite uma licença temporária para desbloquear todos os recursos.
 - **Apoiar**: Precisa de ajuda? Visite [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

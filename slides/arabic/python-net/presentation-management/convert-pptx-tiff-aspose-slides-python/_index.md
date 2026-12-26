@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 قم بتحميل ملف العرض التقديمي الخاص بك باستخدام مدير السياق للتعامل مع إدارة الموارد بكفاءة:
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

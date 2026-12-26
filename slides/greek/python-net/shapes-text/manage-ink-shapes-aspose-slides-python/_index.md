@@ -94,12 +94,6 @@ ink_shape.traces[0].brush.size = drawing.SizeF(10, 5)
 
 Αφού κάνετε τις αλλαγές σας, αποθηκεύστε την παρουσίαση σε ένα νέο αρχείο:
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/SimpleInk_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/SimpleInk_out.pptx\
+```

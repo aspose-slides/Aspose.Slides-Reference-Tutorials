@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // 10 포인트 간격.
 
 마지막으로 새로운 열 설정을 적용하여 프레젠테이션을 저장합니다.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### 문제 해결 팁

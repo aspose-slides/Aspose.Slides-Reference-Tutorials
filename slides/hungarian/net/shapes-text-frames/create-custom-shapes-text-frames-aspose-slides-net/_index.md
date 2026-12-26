@@ -55,7 +55,8 @@ Ingyenes próbaverzióval kezdheted, ha letöltöd innen: [Aspose weboldala](htt
 ### Alapvető inicializálás és beállítás
 Így inicializálhatod az Aspose.Slides-t a projektedben:
 
-```csharp\using Aspose.Slides;
+```csharp
+using Aspose.Slides;
 
 // Initialize Presentation class that represents a PPTX file.
 Presentation presentation = new Presentation();

@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 Kaynak yönetimini verimli bir şekilde yönetmek için sunum dosyanızı bir bağlam yöneticisi kullanarak yükleyin:
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

@@ -115,12 +115,6 @@ pf.RelativeScaleWidth = 1.35f; // 缩放至原始宽度的 135%
 
 最后，保存修改后的图片框的演示文稿：
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

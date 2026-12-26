@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Radhöjder
 ```
 **3. Lägg till en ny tabell i bilden**
 Skapa och placera din tabell på bilden:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Detta lägger till en tabell på position (50, 50) med angivna dimensioner.
 **4. Ladda och infoga bild i presentationen**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Ersätta `YOUR_DOCUMENT_DIRECTORY` med den faktiska sökvägen där din bild är lagrad.
 **5. Ställ in bild i tabellcell**
 Konfigurera den första cellen i tabellen för att visa bilden:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### Salvataggio del lavoro
 Dopo aver configurato le transizioni, salva la presentazione:
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## Applicazioni pratiche

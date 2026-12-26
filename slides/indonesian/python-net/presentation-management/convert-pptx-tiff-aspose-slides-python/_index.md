@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 Muat file presentasi Anda menggunakan manajer konteks untuk menangani manajemen sumber daya secara efisien:
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

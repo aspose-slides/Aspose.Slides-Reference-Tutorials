@@ -83,12 +83,6 @@ slide_indices = [0, 2]  # In questo modo vengono selezionate la prima e la terza
 
 Infine, utilizzare il `save` metodo per esportare le diapositive selezionate in un file PDF:
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
+```

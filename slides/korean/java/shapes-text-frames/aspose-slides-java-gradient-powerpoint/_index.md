@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### 프레젠테이션 저장
 업데이트된 배경으로 프레젠테이션을 저장합니다.
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **이 단계의 이유:** 변경 사항을 유지하려면 항상 저장하세요. `SaveFormat.Pptx` PowerPoint 파일의 경우.
 

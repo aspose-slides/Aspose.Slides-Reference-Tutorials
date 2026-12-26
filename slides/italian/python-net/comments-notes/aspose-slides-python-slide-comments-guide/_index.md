@@ -54,7 +54,8 @@ Questa funzionalità consente di aggiungere commenti a diapositive specifiche de
 #### Passaggio 1: importare le librerie richieste
 
 Iniziamo importando i moduli necessari:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

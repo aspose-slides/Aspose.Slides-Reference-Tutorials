@@ -38,7 +38,8 @@ pip install aspose.slides
 
 安裝後，您可以初始化簡報物件以開始使用投影片和圖表。以下是如何開始設定基本環境：
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize a new presentation
 presentation = slides.Presentation()
@@ -47,11 +48,4 @@ presentation = slides.Presentation()
 
 # Save the modified presentation
 presentation.save("output.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

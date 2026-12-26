@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### プレゼンテーションを保存する
 最後に、すべての変更を適用したプレゼンテーションを保存します。
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 交換する `YOUR_OUTPUT_DIRECTORY` ファイルを保存する実際のパスを入力します。
-```
 
 ## 実用的な応用
 ハイパーリンクを追加すると、さまざまな方法でプレゼンテーションを強化できます。
@@ -144,11 +144,3 @@ A5: 訪問 [Asposeのドキュメント](https://reference.aspose.com/slides/pyt
 - **無料トライアル**リリース ページにある無料トライアルで Aspose.Slides をお試しください。
 - **一時ライセンス**全機能のロックを解除するには、一時ライセンスを申請してください。
 - **サポート**ヘルプが必要ですか？ [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

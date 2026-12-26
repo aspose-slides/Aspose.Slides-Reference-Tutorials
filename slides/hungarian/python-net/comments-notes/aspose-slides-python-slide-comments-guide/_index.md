@@ -54,7 +54,8 @@ Ez a funkció lehetővé teszi, hogy megjegyzéseket fűzz a PowerPoint-bemutat�
 #### 1. lépés: Szükséges könyvtárak importálása
 
 Kezdjük a szükséges modulok importálásával:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

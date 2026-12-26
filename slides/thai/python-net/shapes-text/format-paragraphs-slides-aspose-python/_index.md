@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 ที่นี่เราสร้างย่อหน้าสองย่อหน้าและใช้การจัดรูปแบบเฉพาะกับส่วนท้ายของย่อหน้าที่สอง:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ def format_paragraph_properties():
 
 สุดท้ายให้เพิ่มทั้งสองย่อหน้าลงในกรอบข้อความของรูปร่างและบันทึกการนำเสนอของคุณ:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

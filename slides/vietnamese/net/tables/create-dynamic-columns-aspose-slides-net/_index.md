@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // Khoảng cách 10 điểm.
 
 Cuối cùng, hãy lưu bản trình bày của bạn với các thiết lập cột mới được áp dụng.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Mẹo khắc phục sự cố

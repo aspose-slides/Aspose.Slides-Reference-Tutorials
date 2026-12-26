@@ -38,7 +38,8 @@ pip install aspose.slides
 
 설치 후 프레젠테이션 객체를 초기화하여 슬라이드와 차트 작업을 시작할 수 있습니다. 기본 환경 설정 방법은 다음과 같습니다.
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize a new presentation
 presentation = slides.Presentation()
@@ -47,11 +48,4 @@ presentation = slides.Presentation()
 
 # Save the modified presentation
 presentation.save("output.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

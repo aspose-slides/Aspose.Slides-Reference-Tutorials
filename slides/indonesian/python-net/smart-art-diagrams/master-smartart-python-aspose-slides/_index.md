@@ -69,7 +69,8 @@ Itu `with` pernyataan memastikan bahwa sumber daya dikelola secara otomatis.
 ##### Langkah 2: Tambahkan Objek SmartArt
 Berikutnya, kita akan menambahkan objek SmartArt ke slide pertama:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Di Sini, `add_smart_art` membuat grafik SmartArt pada posisi (10, 10) dengan dimensi yang ditentukan. Kami menggunakan `RADIAL_CYCLE` sebagai jenis tata letak kami untuk demonstrasi.
@@ -77,7 +78,8 @@ Di Sini, `add_smart_art` membuat grafik SmartArt pada posisi (10, 10) dengan dim
 ##### Langkah 3: Tambahkan Node ke Objek SmartArt
 Untuk menambahkan konten:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Potongan kode ini menambahkan simpul baru ke objek SmartArt Anda, memperluas strukturnya.
@@ -85,7 +87,8 @@ Potongan kode ini menambahkan simpul baru ke objek SmartArt Anda, memperluas str
 ##### Langkah 4: Periksa apakah Node Baru Tersembunyi
 Terakhir, kami akan memverifikasi visibilitas node yang baru kami tambahkan:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 Itu `is_hidden` atribut menunjukkan apakah node terlihat atau tidak.
@@ -93,7 +96,8 @@ Itu `is_hidden` atribut menunjukkan apakah node terlihat atau tidak.
 ##### Langkah 5: Simpan Presentasi Anda
 Untuk menyelesaikannya, simpan presentasi Anda ke direktori yang ditentukan:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Mengganti `"YOUR_OUTPUT_DIRECTORY"` dengan jalur berkas aktual tempat Anda menginginkan output.

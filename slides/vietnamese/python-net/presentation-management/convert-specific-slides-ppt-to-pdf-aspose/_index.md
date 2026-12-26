@@ -83,12 +83,6 @@ slide_indices = [0, 2]  # Thao tác này sẽ chọn slide thứ 1 và thứ 3.
 
 Cuối cùng, sử dụng `save` phương pháp xuất các slide đã chọn này thành tệp PDF:
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
+```

@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Krok 5: Nastavení výplně obrázku v buňce tabulky
 Nakonfigurujte první buňku tabulky pro zobrazení obrázku pomocí nastavení výplně obrázkem.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Krok 6: Uložte prezentaci
 Uložte prezentaci na disk.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Tipy pro řešení problémů:
 - Ujistěte se, že cesty k obrázkům jsou správné a přístupné.

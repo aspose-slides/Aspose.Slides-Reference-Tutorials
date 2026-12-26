@@ -73,7 +73,8 @@ Burada, biz kullanıyoruz `PresentationFactory` Bir PowerPoint dosyası hakkınd
 #### Adım 2: Şifreyi Doğrulayın
 Şimdi şifremizin doğru olup olmadığını kontrol edelim:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ The `check_password` method, sağlanan parolanın eşleşip eşleşmediğini bel
 #### Adım 3: Yanlış Parola ile Test Edin
 Sağlamlığı garantilemek için yanlış bir parola ile test edebiliriz:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

@@ -172,11 +172,3 @@ A: Wdróż obsługę wyjątków, aby zarządzać błędami czasu wykonania i zap
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Skorzystaj z potencjału Aspose.Slides i zacznij przekształcać swoje prezentacje już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -115,12 +115,6 @@ Cela garantit que votre image est correctement mise à l'échelle, en conservant
 
 Enfin, enregistrez la présentation avec le cadre photo modifié :
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

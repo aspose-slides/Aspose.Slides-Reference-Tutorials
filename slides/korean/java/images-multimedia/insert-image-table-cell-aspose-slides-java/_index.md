@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### 5단계: 표 셀에 그림 채우기 설정
 그림 채우기 설정을 사용하여 첫 번째 표 셀에 이미지를 표시하도록 구성합니다.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### 6단계: 프레젠테이션 저장
 프레젠테이션을 디스크에 저장하세요.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### 문제 해결 팁:
 - 이미지 경로가 올바르고 접근 가능한지 확인하세요.

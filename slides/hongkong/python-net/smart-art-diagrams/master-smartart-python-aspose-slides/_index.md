@@ -69,7 +69,8 @@ def create_smart_art():
 ##### 步驟 2：新增 SmartArt 對象
 接下來，我們將在第一張投影片中新增一個 SmartArt 物件：
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 這裡， `add_smart_art` 在位置 (10, 10) 建立具有指定尺寸的 SmartArt 圖形。我們使用 `RADIAL_CYCLE` 作為我們的演示佈局類型。
@@ -77,7 +78,8 @@ def create_smart_art():
 ##### 步驟 3：向 SmartArt 物件新增節點
 要新增內容：
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 此程式碼片段為您的 SmartArt 物件新增了一個新節點，擴展了其結構。
@@ -85,7 +87,8 @@ def create_smart_art():
 ##### 步驟 4：檢查新節點是否隱藏
 最後，我們將驗證新新增節點的可見性：
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 這 `is_hidden` 屬性指示節點是否可見。
@@ -93,7 +96,8 @@ def create_smart_art():
 ##### 步驟5：儲存簡報
 最後，將您的簡報儲存到指定目錄：
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 代替 `"YOUR_OUTPUT_DIRECTORY"` 使用您想要輸出的實際檔案路徑。

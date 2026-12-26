@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### الخطوة 5: تعيين ملء الصورة في خلية الجدول
 قم بتكوين الخلية الأولى في الجدول لعرض الصورة باستخدام إعدادات تعبئة الصورة.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### الخطوة 6: حفظ العرض التقديمي
 احفظ العرض التقديمي الخاص بك على القرص.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### نصائح استكشاف الأخطاء وإصلاحها:
 - تأكد من أن مسارات الصورة صحيحة ويمكن الوصول إليها.

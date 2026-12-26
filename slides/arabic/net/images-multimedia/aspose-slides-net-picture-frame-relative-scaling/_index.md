@@ -115,12 +115,6 @@ pf.RelativeScaleWidth = 1.35f; // مقياس يصل إلى 135% من العرض 
 
 وأخيرًا، احفظ العرض التقديمي باستخدام إطار الصورة المعدل:
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

@@ -54,7 +54,8 @@ Bu özellik, PowerPoint sunumunuzdaki belirli slaytlara yorum eklemenize olanak 
 #### Adım 1: Gerekli Kitaplıkları İçe Aktarın
 
 Gerekli modülleri içe aktararak başlayalım:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

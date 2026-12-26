@@ -121,7 +121,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Step 5: Set Picture Fill in Table Cell
 Configure the first table cell to display the image using picture fill settings.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -137,7 +138,8 @@ tbl.get_Item(0, 0)
 ```
 #### Step 6: Save the Presentation
 Save your presentation to disk.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Troubleshooting Tips:
 - Ensure image paths are correct and accessible.

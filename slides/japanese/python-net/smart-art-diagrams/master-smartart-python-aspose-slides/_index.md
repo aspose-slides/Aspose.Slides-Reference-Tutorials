@@ -69,7 +69,8 @@ def create_smart_art():
 ##### ステップ2: SmartArtオブジェクトを追加する
 次に、最初のスライドに SmartArt オブジェクトを追加します。
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 ここ、 `add_smart_art` 指定された寸法で位置(10, 10)にSmartArtグラフィックを作成します。 `RADIAL_CYCLE` デモ用のレイアウト タイプとして使用します。
@@ -77,7 +78,8 @@ def create_smart_art():
 ##### ステップ3: SmartArtオブジェクトにノードを追加する
 コンテンツを追加するには:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 このコード スニペットは、SmartArt オブジェクトに新しいノードを追加し、その構造を拡張します。
@@ -85,7 +87,8 @@ def create_smart_art():
 ##### ステップ4: 新しいノードが非表示になっているかどうかを確認する
 最後に、新しく追加したノードの可視性を確認します。
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 その `is_hidden` 属性はノードが可視かどうかを示します。
@@ -93,7 +96,8 @@ def create_smart_art():
 ##### ステップ5: プレゼンテーションを保存する
 最後に、プレゼンテーションを指定されたディレクトリに保存します。
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 交換する `"YOUR_OUTPUT_DIRECTORY"` 出力先の実際のファイル パスを入力します。

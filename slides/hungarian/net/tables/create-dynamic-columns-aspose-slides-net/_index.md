@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // 10 pontos távolság.
 
 Végül mentse el a prezentációt az új oszlopbeállításokkal.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Hibaelhárítási tippek

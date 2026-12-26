@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Stap 5: Afbeelding invullen in tabelcel
 Configureer de eerste tabelcel om de afbeelding weer te geven met behulp van de instellingen voor beeldopvulling.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Stap 6: Sla de presentatie op
 Sla uw presentatie op schijf op.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Tips voor probleemoplossing:
 - Zorg ervoor dat de afbeeldingspaden correct en toegankelijk zijn.

@@ -106,12 +106,6 @@ HtmlOptions htmlOptions = new HtmlOptions { HtmlFormatter = HtmlFormatter.Create
 ##### ステップ5: プレゼンテーションをレスポンシブHTMLとして保存する
 
 最後に、指定されたオプションを使用してプレゼンテーションを HTML 形式で保存します。
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

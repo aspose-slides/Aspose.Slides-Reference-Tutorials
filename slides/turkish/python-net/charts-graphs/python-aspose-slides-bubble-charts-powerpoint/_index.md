@@ -172,11 +172,3 @@ A: Çalışma zamanı hatalarını yönetmek ve kodunuzun düzgün çalışması
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides'ın gücünü kucaklayın ve sunumlarınızı bugünden dönüştürmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

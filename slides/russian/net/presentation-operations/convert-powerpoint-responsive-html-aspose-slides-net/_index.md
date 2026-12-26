@@ -106,12 +106,6 @@ HtmlOptions htmlOptions = new HtmlOptions { HtmlFormatter = HtmlFormatter.Create
 ##### Шаг 5: Сохраните презентацию как адаптивный HTML
 
 Наконец, сохраните презентацию в формате HTML, используя указанные параметры:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

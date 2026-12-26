@@ -44,7 +44,8 @@ Om Aspose.Slides voor Python te gebruiken, installeer je de bibliotheek zoals hi
 
 Na de installatie initialiseert u Aspose.Slides in uw Python-script om aan de slag te gaan met PowerPoint-presentaties:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

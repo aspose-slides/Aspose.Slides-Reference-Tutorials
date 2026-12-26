@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Ύψη σειρών
 ```
 **3. Προσθήκη νέου πίνακα στη διαφάνεια**
 Δημιουργήστε και τοποθετήστε τον πίνακά σας στη διαφάνεια:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Αυτό προσθέτει έναν πίνακα στη θέση (50, 50) με καθορισμένες διαστάσεις.
 **4. Φόρτωση και εισαγωγή εικόνας στην παρουσίαση**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Αντικαθιστώ `YOUR_DOCUMENT_DIRECTORY` με την πραγματική διαδρομή όπου είναι αποθηκευμένη η εικόνα σας.
 **5. Ορισμός εικόνας σε κελί πίνακα**
 Ρυθμίστε τις παραμέτρους του πρώτου κελιού του πίνακα για να εμφανίσετε την εικόνα:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

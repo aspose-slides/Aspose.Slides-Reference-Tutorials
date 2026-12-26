@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // 间距为 10 点。
 
 最后，应用新的列设置保存您的演示文稿。
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### 故障排除提示

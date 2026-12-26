@@ -117,11 +117,11 @@ pres.Slides.AddFromPdf(pdfFileName);
 
 Cuối cùng, lưu bản trình bày đã sửa đổi dưới dạng tệp PPTX:
 
-```csharp	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
+```csharp
+	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 ```
 
 **Tại sao điều này quan trọng:** Lưu trong `SaveFormat.Pptx` đảm bảo rằng đầu ra của bạn tương thích với các ứng dụng PowerPoint.
-```
 
 ### Mẹo khắc phục sự cố
 
@@ -179,11 +179,3 @@ Bây giờ bạn đã thành thạo kỹ thuật nhập tài liệu PDF vào Pow
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Hãy thử triển khai giải pháp ngay hôm nay và đơn giản hóa quy trình chuyển đổi PDF sang PowerPoint của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

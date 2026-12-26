@@ -73,7 +73,8 @@ Ici, nous utilisons `PresentationFactory` pour récupérer les détails d'un fic
 #### Étape 2 : Vérifier le mot de passe
 Ensuite, vérifions si notre mot de passe est correct :
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ Le `check_password` La méthode renvoie un booléen indiquant si le mot de passe
 #### Étape 3 : tester avec un mot de passe incorrect
 Pour garantir la robustesse, nous pouvons tester avec un mot de passe incorrect :
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

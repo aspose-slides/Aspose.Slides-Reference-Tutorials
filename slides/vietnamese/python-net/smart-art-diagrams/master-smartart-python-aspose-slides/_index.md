@@ -69,7 +69,8 @@ Các `with` câu lệnh đảm bảo rằng các tài nguyên được quản l�
 ##### Bước 2: Thêm đối tượng SmartArt
 Tiếp theo, chúng ta sẽ thêm đối tượng SmartArt vào trang chiếu đầu tiên:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Đây, `add_smart_art` tạo đồ họa SmartArt ở vị trí (10, 10) với các kích thước được chỉ định. Chúng tôi sử dụng `RADIAL_CYCLE` là kiểu bố trí để chúng tôi trình diễn.
@@ -77,7 +78,8 @@ Tiếp theo, chúng ta sẽ thêm đối tượng SmartArt vào trang chiếu đ
 ##### Bước 3: Thêm một nút vào đối tượng SmartArt
 Để thêm nội dung:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Đoạn mã này thêm một nút mới vào đối tượng SmartArt của bạn, mở rộng cấu trúc của nó.
@@ -85,7 +87,8 @@ Tiếp theo, chúng ta sẽ thêm đối tượng SmartArt vào trang chiếu đ
 ##### Bước 4: Kiểm tra xem nút mới có bị ẩn không
 Cuối cùng, chúng ta sẽ xác minh khả năng hiển thị của nút mới được thêm vào:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 Các `is_hidden` thuộc tính cho biết nút có hiển thị hay không.
@@ -93,7 +96,8 @@ Các `is_hidden` thuộc tính cho biết nút có hiển thị hay không.
 ##### Bước 5: Lưu bài thuyết trình của bạn
 Để hoàn tất, hãy lưu bài thuyết trình của bạn vào thư mục đã chỉ định:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Thay thế `"YOUR_OUTPUT_DIRECTORY"` với đường dẫn tệp thực tế mà bạn muốn xuất ra.

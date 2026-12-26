@@ -38,7 +38,8 @@ pip install aspose.slides
 
 Kurulumdan sonra, slaytlar ve grafiklerle çalışmaya başlamak için bir sunum nesnesi başlatabilirsiniz. Temel bir ortamı kurmaya nasıl başlayacağınız aşağıda açıklanmıştır:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize a new presentation
 presentation = slides.Presentation()
@@ -47,11 +48,4 @@ presentation = slides.Presentation()
 
 # Save the modified presentation
 presentation.save("output.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

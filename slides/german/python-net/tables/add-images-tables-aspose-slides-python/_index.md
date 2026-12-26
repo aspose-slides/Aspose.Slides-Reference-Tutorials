@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Zeilenhöhen
 ```
 **3. Fügen Sie der Folie eine neue Tabelle hinzu**
 Erstellen und positionieren Sie Ihre Tabelle auf der Folie:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Dadurch wird an der Position (50, 50) eine Tabelle mit den angegebenen Abmessungen hinzugefügt.
 **4. Laden und Einfügen eines Bildes in die Präsentation**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Ersetzen `YOUR_DOCUMENT_DIRECTORY` mit dem tatsächlichen Pfad, in dem Ihr Bild gespeichert ist.
 **5. Bild in Tabellenzelle setzen**
 Konfigurieren Sie die erste Zelle der Tabelle, um das Bild anzuzeigen:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

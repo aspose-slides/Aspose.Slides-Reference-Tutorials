@@ -69,7 +69,8 @@ Der `with` Anweisung stellt sicher, dass die Ressourcen automatisch verwaltet we
 ##### Schritt 2: Hinzufügen eines SmartArt-Objekts
 Als Nächstes fügen wir der ersten Folie ein SmartArt-Objekt hinzu:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Hier, `add_smart_art` erstellt eine SmartArt-Grafik an Position (10, 10) mit den angegebenen Abmessungen. Wir verwenden `RADIAL_CYCLE` als unseren Layouttyp zur Demonstration.
@@ -77,7 +78,8 @@ Hier, `add_smart_art` erstellt eine SmartArt-Grafik an Position (10, 10) mit den
 ##### Schritt 3: Hinzufügen eines Knotens zum SmartArt-Objekt
 So fügen Sie Inhalte hinzu:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Dieser Codeausschnitt fügt Ihrem SmartArt-Objekt einen neuen Knoten hinzu und erweitert so seine Struktur.
@@ -85,7 +87,8 @@ Dieser Codeausschnitt fügt Ihrem SmartArt-Objekt einen neuen Knoten hinzu und e
 ##### Schritt 4: Überprüfen Sie, ob der neue Knoten ausgeblendet ist
 Zuletzt überprüfen wir die Sichtbarkeit unseres neu hinzugefügten Knotens:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 Der `is_hidden` Attribut gibt an, ob der Knoten sichtbar ist oder nicht.
@@ -93,7 +96,8 @@ Der `is_hidden` Attribut gibt an, ob der Knoten sichtbar ist oder nicht.
 ##### Schritt 5: Speichern Sie Ihre Präsentation
 Zum Abschluss speichern Sie Ihre Präsentation in einem angegebenen Verzeichnis:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Ersetzen `"YOUR_OUTPUT_DIRECTORY"` durch Ihren tatsächlichen Dateipfad, in dem Sie die Ausgabe wünschen.

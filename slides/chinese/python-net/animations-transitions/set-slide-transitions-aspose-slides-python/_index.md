@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### 保存您的工作
 配置完过渡后，保存演示文稿：
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## 实际应用

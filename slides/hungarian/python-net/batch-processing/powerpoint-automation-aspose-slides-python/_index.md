@@ -44,7 +44,8 @@ Az Aspose.Slides Pythonhoz való használatának megkezdéséhez telepítse a k�
 
 A telepítés után inicializáld az Aspose.Slides fájlt a Python szkriptedben, hogy elkezdhesd a PowerPoint prezentációk szerkesztését:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

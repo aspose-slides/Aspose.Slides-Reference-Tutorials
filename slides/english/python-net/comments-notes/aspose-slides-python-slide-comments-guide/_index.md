@@ -59,7 +59,8 @@ This feature allows you to add comments to specific slides in your PowerPoint pr
 #### Step 1: Import Required Libraries
 
 Start by importing necessary modules:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

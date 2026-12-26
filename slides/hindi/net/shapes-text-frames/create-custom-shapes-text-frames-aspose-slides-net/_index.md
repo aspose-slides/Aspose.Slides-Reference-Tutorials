@@ -55,7 +55,8 @@ Install-Package Aspose.Slides
 ### बुनियादी आरंभीकरण और सेटअप
 यहां बताया गया है कि आप अपने प्रोजेक्ट में Aspose.Slides को कैसे आरंभ करते हैं:
 
-```csharp\using Aspose.Slides;
+```csharp
+using Aspose.Slides;
 
 // Initialize Presentation class that represents a PPTX file.
 Presentation presentation = new Presentation();

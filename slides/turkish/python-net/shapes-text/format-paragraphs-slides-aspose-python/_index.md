@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 Burada iki paragraf oluşturuyoruz ve ikinci paragrafın son kısmına özel biçimlendirme uyguluyoruz:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ Burada iki paragraf oluşturuyoruz ve ikinci paragrafın son kısmına özel bi�
 
 Son olarak, her iki paragrafı da şeklin metin çerçevesine ekleyin ve sununuzu kaydedin:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

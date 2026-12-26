@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # पंक्ति की ऊंचाई
 ```
 **3. स्लाइड में एक नई तालिका जोड़ें**
 अपनी तालिका बनाएं और उसे स्लाइड पर रखें:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 यह निर्दिष्ट आयामों के साथ स्थिति (50, 50) पर एक तालिका जोड़ता है।
 **4. प्रेजेंटेशन में छवि लोड करें और डालें**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 प्रतिस्थापित करें `YOUR_DOCUMENT_DIRECTORY` वास्तविक पथ के साथ जहां आपकी छवि संग्रहीत है।
 **5. टेबल सेल में छवि सेट करें**
 छवि प्रदर्शित करने के लिए तालिका के पहले कक्ष को कॉन्फ़िगर करें:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

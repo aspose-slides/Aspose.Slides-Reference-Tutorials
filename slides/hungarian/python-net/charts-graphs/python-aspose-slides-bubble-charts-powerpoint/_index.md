@@ -172,11 +172,3 @@ A: Kivételkezelés implementálása a futásidejű hibák kezelésére, biztos�
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Ragadd magadhoz az Aspose.Slides erejét, és kezdd el átalakítani prezentációidat még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

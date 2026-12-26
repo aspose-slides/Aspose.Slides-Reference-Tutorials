@@ -73,7 +73,8 @@ Qui utilizziamo `PresentationFactory` per recuperare i dettagli su un file di Po
 #### Passaggio 2: verifica la password
 Ora controlliamo se la nostra password è corretta:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ IL `check_password` Il metodo restituisce un valore booleano che indica se la pa
 #### Passaggio 3: prova con una password errata
 Per garantire la robustezza, possiamo testare con una password errata:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

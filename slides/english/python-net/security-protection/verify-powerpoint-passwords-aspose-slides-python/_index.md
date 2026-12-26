@@ -78,7 +78,8 @@ Here, we utilize `PresentationFactory` to retrieve details about a PowerPoint fi
 #### Step 2: Verify Password
 Next, let's check if our password is correct:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -88,7 +89,8 @@ The `check_password` method returns a boolean indicating whether the provided pa
 #### Step 3: Test with an Incorrect Password
 To ensure robustness, we can test with an incorrect password:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // Avstånd på 10 punkter.
 
 Spara slutligen din presentation med de nya kolumninställningarna tillämpade.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Felsökningstips

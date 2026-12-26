@@ -69,7 +69,8 @@ def create_smart_art():
 ##### ขั้นตอนที่ 2: เพิ่มวัตถุ SmartArt
 ต่อไปเราจะเพิ่มวัตถุ SmartArt ลงในสไลด์แรก:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 ที่นี่, `add_smart_art` สร้างกราฟิก SmartArt ที่ตำแหน่ง (10, 10) ด้วยขนาดที่กำหนด เราใช้ `RADIAL_CYCLE` เป็นแบบเค้าโครงของเราเพื่อการสาธิต
@@ -77,7 +78,8 @@ def create_smart_art():
 ##### ขั้นตอนที่ 3: เพิ่มโหนดไปยังวัตถุ SmartArt
 เพื่อเพิ่มเนื้อหา:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 โค้ดสั้นๆ นี้จะเพิ่มโหนดใหม่ให้กับอ็อบเจ็กต์ SmartArt ของคุณ เพื่อขยายโครงสร้างของมัน
@@ -85,7 +87,8 @@ def create_smart_art():
 ##### ขั้นตอนที่ 4: ตรวจสอบว่าโหนดใหม่ถูกซ่อนอยู่หรือไม่
 สุดท้ายเราจะตรวจสอบการมองเห็นของโหนดที่เราเพิ่มใหม่:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 การ `is_hidden` คุณลักษณะระบุว่าโหนดจะมองเห็นได้หรือไม่
@@ -93,7 +96,8 @@ def create_smart_art():
 ##### ขั้นตอนที่ 5: บันทึกการนำเสนอของคุณ
 เพื่อสรุป ให้บันทึกการนำเสนอของคุณไปยังไดเร็กทอรีที่ระบุ:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 แทนที่ `"YOUR_OUTPUT_DIRECTORY"` ด้วยเส้นทางไฟล์จริงของคุณที่คุณต้องการเอาท์พุต

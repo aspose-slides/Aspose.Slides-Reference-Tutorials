@@ -106,12 +106,6 @@ Tento krok je klíčový pro zajištění toho, aby váš HTML výstup vypadal s
 ##### Krok 5: Uložte prezentaci jako responzivní HTML
 
 Nakonec uložte prezentaci ve formátu HTML s použitím zadaných možností:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

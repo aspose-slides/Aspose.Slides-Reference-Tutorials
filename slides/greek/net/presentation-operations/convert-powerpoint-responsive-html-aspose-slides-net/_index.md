@@ -106,12 +106,6 @@ HtmlOptions htmlOptions = new HtmlOptions { HtmlFormatter = HtmlFormatter.Create
 ##### Βήμα 5: Αποθήκευση της παρουσίασης ως Responsive HTML
 
 Τέλος, αποθηκεύστε την παρουσίασή σας σε μορφή HTML χρησιμοποιώντας τις καθορισμένες επιλογές:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

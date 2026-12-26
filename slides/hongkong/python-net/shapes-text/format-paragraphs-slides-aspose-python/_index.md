@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 在這裡，我們建立兩個段落，並對第二段的末尾部分套用特定的格式：
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ def format_paragraph_properties():
 
 最後，將兩個段落新增到形狀的文字方塊中並儲存簡報：
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

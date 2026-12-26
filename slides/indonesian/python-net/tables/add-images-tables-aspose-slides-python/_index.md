@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Tinggi baris
 ```
 **3. Tambahkan Tabel Baru ke Slide**
 Buat dan posisikan tabel Anda pada slide:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Ini menambahkan tabel pada posisi (50, 50) dengan dimensi yang ditentukan.
 **4. Memuat dan Memasukkan Gambar ke dalam Presentasi**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Mengganti `YOUR_DOCUMENT_DIRECTORY` dengan jalur sebenarnya tempat gambar Anda disimpan.
 **5. Mengatur Gambar di Sel Tabel**
 Konfigurasikan sel pertama tabel untuk menampilkan gambar:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### การบันทึกการนำเสนอ
 บันทึกการนำเสนอพร้อมพื้นหลังที่อัปเดต:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **เหตุใดจึงต้องทำตามขั้นตอนนี้:** บันทึกการเปลี่ยนแปลงไว้เสมอเพื่อคงไว้ ใช้ `SaveFormat.Pptx` สำหรับไฟล์ PowerPoint
 

@@ -54,7 +54,8 @@ pip install aspose.slides
 #### Шаг 1: Импорт необходимых библиотек
 
 Начните с импорта необходимых модулей:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

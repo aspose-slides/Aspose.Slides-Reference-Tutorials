@@ -68,11 +68,13 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as presentation:
 #### Paso 2: Configurar la altura de la fuente
 Crear y configurar una `PortionFormat` objeto para ajustar la altura de la fuente:
 
-```python\portion_format = slides.PortionFormat()
+```python
+portion_format = slides.PortionFormat()
 portion_format.font_height = 25  # Set desired font height in points
 
 # Apply the text formatting to the table
 table.set_text_format(portion_format)
+```
 
 #### Paso 3: Guarda tu presentación
 Después de realizar los cambios, guarde su presentación con un nuevo nombre de archivo:
@@ -80,11 +82,3 @@ Después de realizar los cambios, guarde su presentación con un nuevo nombre de
 ```python
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_set_font_height_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

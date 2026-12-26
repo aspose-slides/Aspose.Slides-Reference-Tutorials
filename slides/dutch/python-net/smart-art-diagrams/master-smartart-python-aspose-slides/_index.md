@@ -69,7 +69,8 @@ De `with` statement zorgt ervoor dat resources automatisch worden beheerd.
 ##### Stap 2: Een SmartArt-object toevoegen
 Vervolgens voegen we een SmartArt-object toe aan de eerste dia:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Hier, `add_smart_art` maakt een SmartArt-afbeelding op positie (10, 10) met de opgegeven afmetingen. We gebruiken `RADIAL_CYCLE` als ons lay-outtype voor demonstratie.
@@ -77,7 +78,8 @@ Hier, `add_smart_art` maakt een SmartArt-afbeelding op positie (10, 10) met de o
 ##### Stap 3: Een knooppunt toevoegen aan het SmartArt-object
 Om inhoud toe te voegen:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Met dit codefragment voegt u een nieuw knooppunt toe aan uw SmartArt-object, waardoor de structuur ervan wordt uitgebreid.
@@ -85,7 +87,8 @@ Met dit codefragment voegt u een nieuw knooppunt toe aan uw SmartArt-object, waa
 ##### Stap 4: Controleer of het nieuwe knooppunt verborgen is
 Ten slotte controleren we de zichtbaarheid van ons nieuw toegevoegde knooppunt:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 De `is_hidden` kenmerk geeft aan of het knooppunt zichtbaar is of niet.
@@ -93,7 +96,8 @@ De `is_hidden` kenmerk geeft aan of het knooppunt zichtbaar is of niet.
 ##### Stap 5: Sla uw presentatie op
 Om af te ronden, slaat u uw presentatie op in de opgegeven map:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Vervangen `"YOUR_OUTPUT_DIRECTORY"` met het werkelijke bestandspad waar u de uitvoer wilt hebben.

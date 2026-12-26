@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### A prezentáció mentése
 Mentse el a prezentációt a frissített háttérrel:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **Miért ez a lépés:** Mindig mentse el a módosításokat, hogy megőrizze azokat. Használja `SaveFormat.Pptx` PowerPoint fájlokhoz.
 

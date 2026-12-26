@@ -172,11 +172,3 @@ A: นำการจัดการข้อยกเว้นมาใช้�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 สัมผัสพลังของ Aspose.Slides และเริ่มเปลี่ยนแปลงการนำเสนอของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

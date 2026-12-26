@@ -172,11 +172,3 @@ A: Terapkan penanganan pengecualian untuk mengelola kesalahan runtime, guna mema
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides dan mulailah mengubah presentasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### Zapisywanie prezentacji
 Na koniec zapisz prezentację ze wszystkimi wprowadzonymi zmianami.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Zastępować `YOUR_OUTPUT_DIRECTORY` z rzeczywistą ścieżką, gdzie chcesz zapisać plik.
-```
 
 ## Zastosowania praktyczne
 Dodawanie hiperłączy może uatrakcyjnić prezentacje na kilka sposobów:
@@ -144,11 +144,3 @@ A5: Wizyta [Dokumentacja Aspose'a](https://reference.aspose.com/slides/python-ne
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.Slides, korzystając z bezpłatnej wersji próbnej dostępnej na stronie z informacjami o wydaniach.
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję, aby odblokować pełne możliwości.
 - **Wsparcie**: Potrzebujesz pomocy? Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

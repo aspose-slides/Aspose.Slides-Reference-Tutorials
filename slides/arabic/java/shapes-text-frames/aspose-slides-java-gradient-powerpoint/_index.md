@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### حفظ العرض التقديمي
 حفظ العرض التقديمي بالخلفية المحدثة:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **لماذا هذه الخطوة:** احفظ التغييرات دائمًا للحفاظ عليها. استخدم `SaveFormat.Pptx` لملفات PowerPoint.
 

@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 Tutaj tworzymy dwa akapity i stosujemy określone formatowanie do końcowej części drugiego akapitu:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ Tutaj tworzymy dwa akapity i stosujemy określone formatowanie do końcowej czę
 
 Na koniec dodaj oba akapity do ramki tekstowej kształtu i zapisz prezentację:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

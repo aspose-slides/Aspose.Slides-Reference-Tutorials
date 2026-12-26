@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // 10 ポイントの間隔。
 
 最後に、新しい列設定を適用したプレゼンテーションを保存します。
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### トラブルシューティングのヒント

@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Výšky řádků
 ```
 **3. Přidání nové tabulky do snímku**
 Vytvořte a umístěte tabulku na snímek:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Tím se přidá tabulka na pozici (50, 50) se zadanými rozměry.
 **4. Načtení a vložení obrázku do prezentace**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Nahradit `YOUR_DOCUMENT_DIRECTORY` se skutečnou cestou, kde je váš obrázek uložen.
 **5. Nastavení obrázku v buňce tabulky**
 Nakonfigurujte první buňku tabulky pro zobrazení obrázku:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

@@ -115,12 +115,6 @@ pf.RelativeScaleWidth = 1.35f; // Tỷ lệ tới 135% chiều rộng ban đầu
 
 Cuối cùng, lưu bài thuyết trình với khung hình đã chỉnh sửa:
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

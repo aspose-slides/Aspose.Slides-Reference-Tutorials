@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // 10 punto aralık.
 
 Son olarak sununuzu yeni sütun ayarlarını uygulayarak kaydedin.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Sorun Giderme İpuçları

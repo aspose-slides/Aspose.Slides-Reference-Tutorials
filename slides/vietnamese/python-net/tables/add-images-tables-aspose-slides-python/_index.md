@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Chiều cao hàng
 ```
 **3. Thêm một bảng mới vào Slide**
 Tạo và định vị bảng của bạn trên trang chiếu:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Thao tác này sẽ thêm một bảng ở vị trí (50, 50) với các kích thước được chỉ định.
 **4. Tải và chèn hình ảnh vào bài thuyết trình**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Thay thế `YOUR_DOCUMENT_DIRECTORY` với đường dẫn thực tế nơi hình ảnh của bạn được lưu trữ.
 **5. Đặt hình ảnh trong ô bảng**
 Cấu hình ô đầu tiên của bảng để hiển thị hình ảnh:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 โหลดไฟล์การนำเสนอของคุณโดยใช้ตัวจัดการบริบทเพื่อจัดการการจัดการทรัพยากรอย่างมีประสิทธิภาพ:
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // Απόσταση 10 πόντων.
 
 Τέλος, αποθηκεύστε την παρουσίασή σας με τις νέες ρυθμίσεις στήλης που έχουν εφαρμοστεί.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Συμβουλές αντιμετώπισης προβλημάτων

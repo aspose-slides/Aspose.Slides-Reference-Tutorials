@@ -44,7 +44,8 @@
 
 Μετά την εγκατάσταση, αρχικοποιήστε το Aspose.Slides στη δέσμη ενεργειών Python για να ξεκινήσετε να εργάζεστε σε παρουσιάσεις PowerPoint:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

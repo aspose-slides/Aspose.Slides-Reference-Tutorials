@@ -69,7 +69,8 @@ O `with` declaração garante que os recursos sejam gerenciados automaticamente.
 ##### Etapa 2: adicionar um objeto SmartArt
 Em seguida, adicionaremos um objeto SmartArt ao primeiro slide:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Aqui, `add_smart_art` cria um gráfico SmartArt na posição (10, 10) com as dimensões especificadas. Usamos `RADIAL_CYCLE` como nosso tipo de layout para demonstração.
@@ -77,7 +78,8 @@ Aqui, `add_smart_art` cria um gráfico SmartArt na posição (10, 10) com as dim
 ##### Etapa 3: adicionar um nó ao objeto SmartArt
 Para adicionar conteúdo:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Este trecho de código adiciona um novo nó ao seu objeto SmartArt, expandindo sua estrutura.
@@ -85,7 +87,8 @@ Este trecho de código adiciona um novo nó ao seu objeto SmartArt, expandindo s
 ##### Etapa 4: Verifique se o novo nó está oculto
 Por fim, verificaremos a visibilidade do nosso nó recém-adicionado:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 O `is_hidden` atributo indica se o nó está visível ou não.
@@ -93,7 +96,8 @@ O `is_hidden` atributo indica se o nó está visível ou não.
 ##### Etapa 5: Salve sua apresentação
 Para finalizar, salve sua apresentação em um diretório especificado:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Substituir `"YOUR_OUTPUT_DIRECTORY"` com o caminho real do arquivo onde você deseja a saída.

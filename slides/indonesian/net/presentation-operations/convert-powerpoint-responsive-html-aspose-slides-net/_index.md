@@ -106,12 +106,6 @@ Langkah ini penting untuk memastikan keluaran HTML Anda terlihat bagus di berbag
 ##### Langkah 5: Simpan Presentasi sebagai HTML Responsif
 
 Terakhir, simpan presentasi Anda dalam format HTML menggunakan opsi yang ditentukan:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

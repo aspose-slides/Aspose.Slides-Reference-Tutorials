@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Bước 5: Đặt hình ảnh điền vào ô bảng
 Cấu hình ô bảng đầu tiên để hiển thị hình ảnh bằng cách sử dụng cài đặt tô hình ảnh.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Bước 6: Lưu bài thuyết trình
 Lưu bài thuyết trình của bạn vào đĩa.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Mẹo khắc phục sự cố:
 - Đảm bảo đường dẫn hình ảnh chính xác và có thể truy cập được.

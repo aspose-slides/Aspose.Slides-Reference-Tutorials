@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### Αποθήκευση της παρουσίασής σας
 Τέλος, αποθηκεύστε την παρουσίασή σας με όλες τις αλλαγές που έχουν εφαρμοστεί.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Αντικαθιστώ `YOUR_OUTPUT_DIRECTORY` με την πραγματική διαδρομή όπου θέλετε να αποθηκεύσετε το αρχείο.
-```
 
 ## Πρακτικές Εφαρμογές
 Η προσθήκη υπερσυνδέσμων μπορεί να βελτιώσει τις παρουσιάσεις με διάφορους τρόπους:
@@ -144,11 +144,3 @@ A5: Επίσκεψη [Τεκμηρίωση του Aspose](https://reference.aspo
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.Slides με μια δωρεάν δοκιμαστική έκδοση διαθέσιμη στη σελίδα κυκλοφοριών.
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια χρήσης για να ξεκλειδώσετε όλες τις δυνατότητες.
 - **Υποστήριξη**Χρειάζεστε βοήθεια; Επισκεφθείτε [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

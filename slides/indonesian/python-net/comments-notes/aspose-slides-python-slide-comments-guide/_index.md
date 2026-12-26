@@ -54,7 +54,8 @@ Fitur ini memungkinkan Anda menambahkan komentar ke slide tertentu dalam present
 #### Langkah 1: Impor Pustaka yang Diperlukan
 
 Mulailah dengan mengimpor modul yang diperlukan:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

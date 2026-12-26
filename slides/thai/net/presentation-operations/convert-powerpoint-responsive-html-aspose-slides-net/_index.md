@@ -106,12 +106,6 @@ HtmlOptions htmlOptions = new HtmlOptions { HtmlFormatter = HtmlFormatter.Create
 ##### ขั้นตอนที่ 5: บันทึกการนำเสนอเป็น HTML แบบตอบสนอง
 
 สุดท้ายให้บันทึกการนำเสนอของคุณในรูปแบบ HTML โดยใช้ตัวเลือกที่ระบุ:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

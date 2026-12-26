@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 コンテキスト マネージャーを使用してプレゼンテーション ファイルを読み込み、リソース管理を効率的に処理します。
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

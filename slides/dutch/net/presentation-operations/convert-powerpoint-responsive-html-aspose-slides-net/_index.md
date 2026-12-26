@@ -106,12 +106,6 @@ Deze stap is cruciaal om ervoor te zorgen dat uw HTML-uitvoer er op verschillend
 ##### Stap 5: Sla de presentatie op als responsieve HTML
 
 Sla ten slotte uw presentatie op in HTML-formaat met behulp van de opgegeven opties:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

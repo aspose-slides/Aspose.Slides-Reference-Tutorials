@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### प्रस्तुति को सहेजना
 अद्यतन पृष्ठभूमि के साथ प्रस्तुति को सहेजें:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **यह कदम क्यों:** परिवर्तनों को स्थायी रखने के लिए उन्हें हमेशा सहेजें। `SaveFormat.Pptx` पावरपॉइंट फ़ाइलों के लिए.
 

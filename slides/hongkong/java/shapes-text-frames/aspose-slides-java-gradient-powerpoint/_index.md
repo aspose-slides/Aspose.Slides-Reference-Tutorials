@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### 儲存簡報
 儲存具有更新背景的簡報：
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **為什麼要採取這一步驟：** 始終保存變更以使其持久化。使用 `SaveFormat.Pptx` 用於 PowerPoint 文件。
 

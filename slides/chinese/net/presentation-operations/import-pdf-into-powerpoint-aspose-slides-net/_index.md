@@ -117,11 +117,11 @@ pres.Slides.AddFromPdf(pdfFileName);
 
 最后将修改后的演示文稿保存为PPTX文件：
 
-```csharp	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
+```csharp
+	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 ```
 
 **为什么这很重要：** 节省 `SaveFormat.Pptx` 确保您的输出与 PowerPoint 应用程序兼容。
-```
 
 ### 故障排除提示
 
@@ -179,11 +179,3 @@ Aspose.Slides 可以与各种系统集成，例如文档管理平台和云存储
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 希望本教程对您有所帮助。立即尝试实施该解决方案，简化您的 PDF 到 PowerPoint 转换流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

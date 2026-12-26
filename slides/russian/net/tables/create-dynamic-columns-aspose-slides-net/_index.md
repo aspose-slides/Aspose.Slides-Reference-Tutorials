@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // Интервал 10 точек.
 
 Наконец, сохраните презентацию с примененными новыми настройками столбцов.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Советы по устранению неполадок

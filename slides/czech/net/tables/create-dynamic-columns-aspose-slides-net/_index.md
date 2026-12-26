@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // Rozteč 10 bodů.
 
 Nakonec uložte prezentaci s novým nastavením sloupců.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Tipy pro řešení problémů

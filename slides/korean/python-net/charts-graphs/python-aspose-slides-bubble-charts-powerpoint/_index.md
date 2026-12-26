@@ -172,11 +172,3 @@ A: 거품의 크기는 각 지점과 연결된 데이터 값에 따라 결정됩
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides의 힘을 빌려 오늘부터 프레젠테이션을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

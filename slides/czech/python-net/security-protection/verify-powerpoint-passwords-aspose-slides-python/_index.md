@@ -73,7 +73,8 @@ Zde využíváme `PresentationFactory` chcete-li načíst podrobnosti o souboru 
 #### Krok 2: Ověření hesla
 Dále zkontrolujeme, zda je naše heslo správné:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ Ten/Ta/To `check_password` Metoda vrací booleovskou hodnotu označující, zda 
 #### Krok 3: Otestujte s nesprávným heslem
 Pro zajištění robustnosti můžeme provést test s nesprávným heslem:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

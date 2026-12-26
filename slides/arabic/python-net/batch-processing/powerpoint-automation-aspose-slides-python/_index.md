@@ -44,7 +44,8 @@
 
 بعد التثبيت، قم بتشغيل Aspose.Slides في البرنامج النصي Python الخاص بك لبدء العمل على عروض PowerPoint:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

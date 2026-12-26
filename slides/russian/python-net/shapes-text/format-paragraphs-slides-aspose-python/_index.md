@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 Здесь мы создаем два абзаца и применяем особое форматирование к конечной части второго абзаца:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ def format_paragraph_properties():
 
 Наконец, добавьте оба абзаца в текстовую рамку фигуры и сохраните презентацию:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

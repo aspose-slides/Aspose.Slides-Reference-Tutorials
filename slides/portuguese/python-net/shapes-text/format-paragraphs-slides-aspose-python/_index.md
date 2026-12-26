@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 Aqui, criamos dois parágrafos e aplicamos formatação específica à parte final do segundo parágrafo:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ Aqui, criamos dois parágrafos e aplicamos formatação específica à parte fin
 
 Por fim, adicione os dois parágrafos ao quadro de texto da forma e salve sua apresentação:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

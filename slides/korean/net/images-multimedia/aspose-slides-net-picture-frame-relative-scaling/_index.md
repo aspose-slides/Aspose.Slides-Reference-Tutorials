@@ -115,12 +115,6 @@ pf.RelativeScaleWidth = 1.35f; // 원래 너비의 135%까지 확장 가능
 
 마지막으로 수정된 사진 프레임으로 프레젠테이션을 저장합니다.
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

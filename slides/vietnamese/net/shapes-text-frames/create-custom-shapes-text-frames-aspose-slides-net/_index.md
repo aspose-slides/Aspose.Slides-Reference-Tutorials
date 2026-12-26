@@ -55,7 +55,8 @@ Bạn có thể bắt đầu dùng thử miễn phí bằng cách tải xuống 
 ### Khởi tạo và thiết lập cơ bản
 Sau đây là cách bạn khởi tạo Aspose.Slides trong dự án của mình:
 
-```csharp\using Aspose.Slides;
+```csharp
+using Aspose.Slides;
 
 // Initialize Presentation class that represents a PPTX file.
 Presentation presentation = new Presentation();

@@ -172,11 +172,3 @@ A: Implementera undantagshantering för att hantera körtidsfel och säkerställ
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Omfamna kraften i Aspose.Slides och börja förvandla dina presentationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

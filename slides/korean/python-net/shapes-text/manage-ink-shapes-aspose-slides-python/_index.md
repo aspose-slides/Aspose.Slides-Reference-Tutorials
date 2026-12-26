@@ -94,12 +94,6 @@ ink_shape.traces[0].brush.size = drawing.SizeF(10, 5)
 
 변경 사항을 적용한 후 프레젠테이션을 새 파일에 저장합니다.
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/SimpleInk_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/SimpleInk_out.pptx\
+```

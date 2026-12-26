@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Βήμα 5: Ορισμός συμπλήρωσης εικόνας σε κελί πίνακα
 Ρυθμίστε τις παραμέτρους του πρώτου κελιού του πίνακα για να εμφανίσετε την εικόνα χρησιμοποιώντας τις ρυθμίσεις γεμίσματος εικόνας.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Βήμα 6: Αποθήκευση της παρουσίασης
 Αποθηκεύστε την παρουσίασή σας στο δίσκο.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Συμβουλές αντιμετώπισης προβλημάτων:
 - Βεβαιωθείτε ότι οι διαδρομές εικόνας είναι σωστές και προσβάσιμες.

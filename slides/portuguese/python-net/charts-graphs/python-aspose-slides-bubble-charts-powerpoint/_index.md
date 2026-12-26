@@ -172,11 +172,3 @@ R: Implemente o tratamento de exceções para gerenciar erros de tempo de execu�
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Aproveite o poder do Aspose.Slides e comece a transformar suas apresentações hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

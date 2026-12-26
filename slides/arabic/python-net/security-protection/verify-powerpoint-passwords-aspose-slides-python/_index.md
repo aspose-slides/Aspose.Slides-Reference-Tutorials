@@ -73,7 +73,8 @@ def check_presentation_password():
 #### الخطوة 2: التحقق من كلمة المرور
 الآن، دعونا نتحقق من صحة كلمة المرور الخاصة بنا:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ def check_presentation_password():
 #### الخطوة 3: الاختبار باستخدام كلمة مرور غير صحيحة
 لضمان المتانة، يمكننا إجراء اختبار باستخدام كلمة مرور غير صحيحة:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

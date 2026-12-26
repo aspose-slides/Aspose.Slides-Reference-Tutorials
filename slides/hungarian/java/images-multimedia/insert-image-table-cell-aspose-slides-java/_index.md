@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### 5. lépés: Képkitöltés beállítása a táblázatcellában
 Konfigurálja az első táblázatcellát a kép megjelenítéséhez a kép kitöltési beállításaival.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### 6. lépés: Mentse el a prezentációt
 Mentse el a prezentációt lemezre.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Hibaelhárítási tippek:
 - Győződjön meg arról, hogy a képútvonalak helyesek és hozzáférhetőek.

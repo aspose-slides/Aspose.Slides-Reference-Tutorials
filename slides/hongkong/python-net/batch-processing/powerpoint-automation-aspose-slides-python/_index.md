@@ -44,7 +44,8 @@
 
 安裝後，在 Python 腳本中初始化 Aspose.Slides 以開始處理 PowerPoint 簡報：
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

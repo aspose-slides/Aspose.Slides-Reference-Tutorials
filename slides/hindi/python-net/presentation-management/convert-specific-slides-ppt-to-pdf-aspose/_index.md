@@ -83,12 +83,6 @@ slide_indices = [0, 2]  # इससे पहली और तीसरी स�
 
 अंत में, का उपयोग करें `save` इन चयनित स्लाइडों को पीडीएफ फाइल में निर्यात करने की विधि:
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
+```

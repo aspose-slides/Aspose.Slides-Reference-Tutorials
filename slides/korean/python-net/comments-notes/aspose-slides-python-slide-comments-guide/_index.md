@@ -54,7 +54,8 @@ pip install aspose.slides
 #### 1단계: 필요한 라이브러리 가져오기
 
 필요한 모듈을 가져와서 시작하세요.
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

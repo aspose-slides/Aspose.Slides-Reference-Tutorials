@@ -83,12 +83,6 @@ slide_indices = [0, 2]  # 이렇게 하면 1번째와 3번째 슬라이드가 �
 
 마지막으로 다음을 사용합니다. `save` 선택한 슬라이드를 PDF 파일로 내보내는 방법:
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
+```

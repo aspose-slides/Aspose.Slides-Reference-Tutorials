@@ -68,11 +68,13 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as presentation:
 #### 2단계: 글꼴 높이 구성
 생성하고 설정하세요 `PortionFormat` 글꼴 높이를 조정하는 객체:
 
-```python\portion_format = slides.PortionFormat()
+```python
+portion_format = slides.PortionFormat()
 portion_format.font_height = 25  # Set desired font height in points
 
 # Apply the text formatting to the table
 table.set_text_format(portion_format)
+```
 
 #### 3단계: 프레젠테이션 저장
 변경 사항을 적용한 후 새 파일 이름으로 프레젠테이션을 저장합니다.
@@ -80,11 +82,3 @@ table.set_text_format(portion_format)
 ```python
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_set_font_height_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

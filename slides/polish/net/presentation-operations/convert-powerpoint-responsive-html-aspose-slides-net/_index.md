@@ -106,12 +106,6 @@ Ten krok jest kluczowy dla zapewnienia świetnego wyglądu wyników HTML na ró�
 ##### Krok 5: Zapisz prezentację jako responsywny HTML
 
 Na koniec zapisz prezentację w formacie HTML, korzystając z podanych opcji:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

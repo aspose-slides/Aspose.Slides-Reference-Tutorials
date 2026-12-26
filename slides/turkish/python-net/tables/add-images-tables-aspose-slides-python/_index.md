@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Sıra yükseklikleri
 ```
 **3. Slayda Yeni Bir Tablo Ekleyin**
 Tablonuzu oluşturun ve slaytta konumlandırın:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Bu, belirtilen boyutlara sahip (50, 50) konumuna bir tablo ekler.
 **4. Görüntüyü Yükleyin ve Sunuma Ekleyin**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Yer değiştirmek `YOUR_DOCUMENT_DIRECTORY` Resminizin saklandığı gerçek yol ile.
 **5. Tablo Hücresine Görüntüyü Ayarla**
 Tablonun ilk hücresini resmi görüntüleyecek şekilde yapılandırın:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

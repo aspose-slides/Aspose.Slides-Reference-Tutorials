@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // Espacement de 10 points.
 
 Enfin, enregistrez votre présentation avec les nouveaux paramètres de colonne appliqués.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Conseils de dépannage

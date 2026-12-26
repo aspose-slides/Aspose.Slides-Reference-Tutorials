@@ -172,11 +172,3 @@ A: Implementeer uitzonderingsverwerking om runtime-fouten te beheren en een soep
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Omarm de kracht van Aspose.Slides en begin vandaag nog met het transformeren van uw presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

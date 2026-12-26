@@ -55,7 +55,8 @@ Install-Package Aspose.Slides
 ### التهيئة والإعداد الأساسي
 فيما يلي كيفية تهيئة Aspose.Slides في مشروعك:
 
-```csharp\using Aspose.Slides;
+```csharp
+using Aspose.Slides;
 
 // Initialize Presentation class that represents a PPTX file.
 Presentation presentation = new Presentation();

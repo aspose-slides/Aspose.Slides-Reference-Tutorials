@@ -68,11 +68,13 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as presentation:
 #### Bước 2: Cấu hình Chiều cao phông chữ
 Tạo và thiết lập một `PortionFormat` đối tượng để điều chỉnh chiều cao phông chữ:
 
-```python\portion_format = slides.PortionFormat()
+```python
+portion_format = slides.PortionFormat()
 portion_format.font_height = 25  # Set desired font height in points
 
 # Apply the text formatting to the table
 table.set_text_format(portion_format)
+```
 
 #### Bước 3: Lưu bài thuyết trình của bạn
 Sau khi thực hiện thay đổi, hãy lưu bản trình bày của bạn với tên tệp mới:
@@ -80,11 +82,3 @@ Sau khi thực hiện thay đổi, hãy lưu bản trình bày của bạn với
 ```python
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_set_font_height_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

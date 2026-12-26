@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### Salvataggio della presentazione
 Infine, salva la presentazione con tutte le modifiche applicate.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Sostituire `YOUR_OUTPUT_DIRECTORY` con il percorso effettivo in cui vuoi salvare il file.
-```
 
 ## Applicazioni pratiche
 L'aggiunta di collegamenti ipertestuali può migliorare le presentazioni in vari modi:
@@ -144,11 +144,3 @@ A5: Visita [Documentazione di Aspose](https://reference.aspose.com/slides/python
 - **Prova gratuita**: Prova Aspose.Slides con la versione di prova gratuita disponibile nella pagina delle versioni.
 - **Licenza temporanea**: Richiedi una licenza temporanea per sbloccare tutte le funzionalità.
 - **Supporto**: Hai bisogno di aiuto? Visita [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

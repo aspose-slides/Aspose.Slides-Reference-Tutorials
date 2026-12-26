@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 Načtěte soubor prezentace pomocí správce kontextu pro efektivní správu zdrojů:
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

@@ -44,7 +44,8 @@ Python için Aspose.Slides'ı kullanmaya başlamak için, yukarıda gösterildi�
 
 Kurulumdan sonra, PowerPoint sunumları üzerinde çalışmaya başlamak için Aspose.Slides'ı Python betiğinizde başlatın:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

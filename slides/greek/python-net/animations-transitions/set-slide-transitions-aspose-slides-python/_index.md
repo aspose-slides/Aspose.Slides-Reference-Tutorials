@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### Αποθήκευση της εργασίας σας
 Μόλις διαμορφώσετε τις μεταβάσεις σας, αποθηκεύστε την παρουσίαση:
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## Πρακτικές Εφαρμογές

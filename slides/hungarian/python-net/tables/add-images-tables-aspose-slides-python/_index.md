@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Sormagasságok
 ```
 **3. Új táblázat hozzáadása a diához**
 Hozd létre és helyezd el a táblázatodat a dián:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Ez egy táblázatot ad hozzá az (50, 50) pozícióban, megadott méretekkel.
 **4. Kép betöltése és beszúrása a prezentációba**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Csere `YOUR_DOCUMENT_DIRECTORY` a kép tényleges tárolási útvonalával.
 **5. Kép beállítása a táblázat cellájában**
 A táblázat első cellájának konfigurálása a kép megjelenítéséhez:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### حفظ العرض التقديمي الخاص بك
 وأخيرًا، احفظ العرض التقديمي الخاص بك مع تطبيق كافة التغييرات.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 يستبدل `YOUR_OUTPUT_DIRECTORY` مع المسار الفعلي الذي تريد حفظ الملف فيه.
-```
 
 ## التطبيقات العملية
 إن إضافة الارتباطات التشعبية قد يؤدي إلى تحسين العروض التقديمية بطرق مختلفة:
@@ -144,11 +144,3 @@ A1: استخدم pip لتثبيت المكتبة باستخدام `pip install a
 - **نسخة تجريبية مجانية**:جرب Aspose.Slides من خلال الإصدار التجريبي المجاني المتوفر على صفحة الإصدارات.
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت لفتح الإمكانيات الكاملة.
 - **يدعم**:هل تحتاج مساعدة؟ تفضل بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

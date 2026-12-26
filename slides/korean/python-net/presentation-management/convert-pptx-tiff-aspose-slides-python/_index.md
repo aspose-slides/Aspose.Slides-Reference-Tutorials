@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 리소스 관리를 효율적으로 처리하려면 컨텍스트 관리자를 사용하여 프레젠테이션 파일을 로드하세요.
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

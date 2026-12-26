@@ -73,7 +73,8 @@ def check_presentation_password():
 #### चरण 2: पासवर्ड सत्यापित करें
 अब, आइए जाँचें कि हमारा पासवर्ड सही है या नहीं:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ The `check_password` विधि एक बूलियन लौटाती �
 #### चरण 3: गलत पासवर्ड के साथ परीक्षण करें
 मजबूती सुनिश्चित करने के लिए, हम गलत पासवर्ड के साथ परीक्षण कर सकते हैं:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### अपना कार्य सहेजना
 एक बार जब आप अपने संक्रमणों को कॉन्फ़िगर कर लें, तो प्रस्तुति को सहेजें:
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## व्यावहारिक अनुप्रयोगों

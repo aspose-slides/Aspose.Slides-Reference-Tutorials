@@ -172,11 +172,3 @@ A: Реализуйте обработку исключений для упра�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Воспользуйтесь возможностями Aspose.Slides и начните преобразовывать свои презентации уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

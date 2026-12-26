@@ -54,7 +54,8 @@ Este recurso permite que você adicione comentários a slides específicos na su
 #### Etapa 1: Importar bibliotecas necessárias
 
 Comece importando os módulos necessários:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

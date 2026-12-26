@@ -38,7 +38,8 @@ pip install aspose.slides
 
 Dopo l'installazione, è possibile inizializzare un oggetto presentazione per iniziare a lavorare con diapositive e grafici. Ecco come iniziare a configurare un ambiente di base:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize a new presentation
 presentation = slides.Presentation()
@@ -47,11 +48,4 @@ presentation = slides.Presentation()
 
 # Save the modified presentation
 presentation.save("output.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

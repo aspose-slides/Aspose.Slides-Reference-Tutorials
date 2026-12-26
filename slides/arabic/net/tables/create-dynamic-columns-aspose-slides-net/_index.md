@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // تباعد 10 نقاط.
 
 وأخيرًا، احفظ العرض التقديمي الخاص بك مع تطبيق إعدادات العمود الجديدة.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### نصائح استكشاف الأخطاء وإصلاحها

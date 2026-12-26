@@ -69,7 +69,8 @@ A `with` Az utasítás biztosítja az erőforrások automatikus kezelését.
 ##### 2. lépés: SmartArt-objektum hozzáadása
 Ezután hozzáadunk egy SmartArt objektumot az első diához:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Itt, `add_smart_art` létrehoz egy SmartArt grafikát a (10, 10) pozícióban a megadott méretekkel. A következőt használjuk: `RADIAL_CYCLE` mint a demonstrációhoz használt elrendezési típust.
@@ -77,7 +78,8 @@ Itt, `add_smart_art` létrehoz egy SmartArt grafikát a (10, 10) pozícióban a 
 ##### 3. lépés: Csomópont hozzáadása a SmartArt objektumhoz
 Tartalom hozzáadásához:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Ez a kódrészlet egy új csomópontot ad hozzá a SmartArt objektumhoz, kibővítve annak szerkezetét.
@@ -85,7 +87,8 @@ Ez a kódrészlet egy új csomópontot ad hozzá a SmartArt objektumhoz, kibőv�
 ##### 4. lépés: Ellenőrizze, hogy az új csomópont rejtett-e
 Végül ellenőrizzük az újonnan hozzáadott csomópont láthatóságát:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 A `is_hidden` Az attribútum jelzi, hogy a csomópont látható-e vagy sem.
@@ -93,7 +96,8 @@ A `is_hidden` Az attribútum jelzi, hogy a csomópont látható-e vagy sem.
 ##### 5. lépés: Mentse el a prezentációját
 A véglegesítéshez mentse el a prezentációt egy megadott könyvtárba:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Csere `"YOUR_OUTPUT_DIRECTORY"` a tényleges fájlelérési úttal, ahová a kimenetet szeretnéd.

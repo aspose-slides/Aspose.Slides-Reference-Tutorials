@@ -106,12 +106,6 @@ HtmlOptions htmlOptions = new HtmlOptions { HtmlFormatter = HtmlFormatter.Create
 ##### चरण 5: प्रस्तुति को रिस्पॉन्सिव HTML के रूप में सहेजें
 
 अंत में, निर्दिष्ट विकल्पों का उपयोग करके अपनी प्रस्तुति को HTML प्रारूप में सहेजें:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

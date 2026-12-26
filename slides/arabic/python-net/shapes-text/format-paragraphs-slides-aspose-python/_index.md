@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 هنا، نقوم بإنشاء فقرتين ونطبق تنسيقًا محددًا على الجزء الأخير من الفقرة الثانية:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ def format_paragraph_properties():
 
 أخيرًا، أضف الفقرتين إلى إطار النص الخاص بالشكل واحفظ العرض التقديمي الخاص بك:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

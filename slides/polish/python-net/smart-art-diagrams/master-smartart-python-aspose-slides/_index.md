@@ -69,7 +69,8 @@ Ten `with` polecenie zapewnia automatyczne zarządzanie zasobami.
 ##### Krok 2: Dodaj obiekt SmartArt
 Następnie dodamy obiekt SmartArt do pierwszego slajdu:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Tutaj, `add_smart_art` tworzy grafikę SmartArt w pozycji (10, 10) o określonych wymiarach. Używamy `RADIAL_CYCLE` jako nasz typ układu do celów demonstracyjnych.
@@ -77,7 +78,8 @@ Tutaj, `add_smart_art` tworzy grafikę SmartArt w pozycji (10, 10) o określonyc
 ##### Krok 3: Dodaj węzeł do obiektu SmartArt
 Aby dodać treść:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Ten fragment kodu dodaje nowy węzeł do obiektu SmartArt, rozszerzając jego strukturę.
@@ -85,7 +87,8 @@ Ten fragment kodu dodaje nowy węzeł do obiektu SmartArt, rozszerzając jego st
 ##### Krok 4: Sprawdź, czy nowy węzeł jest ukryty
 Na koniec zweryfikujemy widoczność naszego nowo dodanego węzła:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 Ten `is_hidden` Atrybut wskazuje, czy węzeł jest widoczny, czy nie.
@@ -93,7 +96,8 @@ Ten `is_hidden` Atrybut wskazuje, czy węzeł jest widoczny, czy nie.
 ##### Krok 5: Zapisz swoją prezentację
 Aby zakończyć, zapisz prezentację w określonym katalogu:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Zastępować `"YOUR_OUTPUT_DIRECTORY"` z rzeczywistą ścieżką do pliku, w którym chcesz umieścić dane wyjściowe.

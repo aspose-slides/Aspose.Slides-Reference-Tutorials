@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Langkah 5: Atur Isi Gambar di Sel Tabel
 Konfigurasikan sel tabel pertama untuk menampilkan gambar menggunakan pengaturan pengisian gambar.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Langkah 6: Simpan Presentasi
 Simpan presentasi Anda ke disk.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Tips Pemecahan Masalah:
 - Pastikan jalur gambar benar dan dapat diakses.

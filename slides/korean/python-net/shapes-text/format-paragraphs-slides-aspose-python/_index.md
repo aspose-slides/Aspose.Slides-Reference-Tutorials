@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 여기서는 두 개의 문단을 만들고 두 번째 문단의 끝 부분에 특정 서식을 적용합니다.
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ def format_paragraph_properties():
 
 마지막으로 두 문단을 모두 도형의 텍스트 프레임에 추가하고 프레젠테이션을 저장합니다.
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

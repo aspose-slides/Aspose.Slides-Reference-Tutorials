@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 Φορτώστε το αρχείο παρουσίασής σας χρησιμοποιώντας έναν διαχειριστή περιβάλλοντος για να χειριστείτε αποτελεσματικά τη διαχείριση πόρων:
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

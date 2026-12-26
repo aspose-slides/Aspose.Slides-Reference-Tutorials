@@ -110,7 +110,8 @@ format.ColumnSpacing = 10; // Jarak 10 titik.
 
 Terakhir, simpan presentasi Anda dengan pengaturan kolom baru yang diterapkan.
 
-```csharp\presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
+```csharp
+presentation.Save(Path.Combine(yourOutputDirectory, "ColumnCount.pptx"), SaveFormat.Pptx);
 ```
 
 ### Tips Pemecahan Masalah

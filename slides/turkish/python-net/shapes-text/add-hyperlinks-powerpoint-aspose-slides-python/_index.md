@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### Sununuzu Kaydetme
 Son olarak sununuzu tüm değişiklikleri uygulayarak kaydedin.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Yer değiştirmek `YOUR_OUTPUT_DIRECTORY` dosyayı kaydetmek istediğiniz gerçek yol ile.
-```
 
 ## Pratik Uygulamalar
 Köprü metinleri eklemek sunumları çeşitli şekillerde geliştirebilir:
@@ -144,11 +144,3 @@ A5: Ziyaret [Aspose'un belgeleri](https://reference.aspose.com/slides/python-net
 - **Ücretsiz Deneme**:Aspose.Slides'ı sürümler sayfasında bulunan ücretsiz deneme sürümüyle deneyin.
 - **Geçici Lisans**: Tam kapasiteyi açmak için geçici lisans başvurusunda bulunun.
 - **Destek**: Yardıma mı ihtiyacınız var? Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

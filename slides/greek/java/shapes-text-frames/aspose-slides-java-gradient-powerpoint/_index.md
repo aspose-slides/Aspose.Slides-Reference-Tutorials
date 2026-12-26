@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### Αποθήκευση της παρουσίασης
 Αποθηκεύστε την παρουσίαση με το ενημερωμένο φόντο:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **Γιατί αυτό το βήμα:** Να αποθηκεύετε πάντα τις αλλαγές για να διατηρηθούν. Χρησιμοποιήστε την επιλογή "Αποθηκεύστε πάντα τις αλλαγές". `SaveFormat.Pptx` για αρχεία PowerPoint.
 

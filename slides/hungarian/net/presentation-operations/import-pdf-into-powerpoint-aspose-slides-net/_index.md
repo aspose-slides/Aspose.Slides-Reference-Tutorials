@@ -117,11 +117,11 @@ pres.Slides.AddFromPdf(pdfFileName);
 
 Végül mentse el a módosított prezentációt PPTX fájlként:
 
-```csharp	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
+```csharp
+	pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 ```
 
 **Miért fontos ez:** Mentés ide: `SaveFormat.Pptx` biztosítja, hogy a kimenet kompatibilis legyen a PowerPoint alkalmazásokkal.
-```
 
 ### Hibaelhárítási tippek
 
@@ -179,11 +179,3 @@ További felfedezéshez érdemes lehet kipróbálni az Aspose.Slides által bizt
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. Próbálja ki a megoldás bevezetését még ma, és egyszerűsítse PDF-ből PowerPointba konvertálási folyamatát!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

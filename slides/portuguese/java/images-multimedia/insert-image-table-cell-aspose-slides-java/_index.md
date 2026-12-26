@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Etapa 5: definir preenchimento de imagem na célula da tabela
 Configure a primeira célula da tabela para exibir a imagem usando as configurações de preenchimento de imagem.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Etapa 6: Salve a apresentação
 Salve sua apresentação em disco.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Dicas para solução de problemas:
 - Certifique-se de que os caminhos das imagens estejam corretos e acessíveis.

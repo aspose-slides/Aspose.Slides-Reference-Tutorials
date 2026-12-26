@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### Menyimpan Presentasi Anda
 Terakhir, simpan presentasi Anda dengan semua perubahan yang diterapkan.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Mengganti `YOUR_OUTPUT_DIRECTORY` dengan jalur sebenarnya di mana Anda ingin menyimpan berkas.
-```
 
 ## Aplikasi Praktis
 Menambahkan hyperlink dapat meningkatkan presentasi dalam berbagai cara:
@@ -144,11 +144,3 @@ A5: Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net
 - **Uji Coba Gratis**Cobalah Aspose.Slides dengan uji coba gratis yang tersedia di halaman rilis.
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara untuk membuka kemampuan penuh.
 - **Mendukung**: Butuh bantuan? Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

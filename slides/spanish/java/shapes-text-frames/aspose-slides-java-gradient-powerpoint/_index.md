@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### Guardar la presentación
 Guarde la presentación con el fondo actualizado:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **¿Por qué este paso?** Guarde siempre los cambios para que persistan. Usar `SaveFormat.Pptx` para archivos de PowerPoint.
 

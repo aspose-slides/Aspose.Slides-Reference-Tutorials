@@ -106,12 +106,6 @@ Bước này rất quan trọng để đảm bảo đầu ra HTML của bạn tr
 ##### Bước 5: Lưu bài thuyết trình dưới dạng HTML đáp ứng
 
 Cuối cùng, lưu bài thuyết trình của bạn ở định dạng HTML bằng các tùy chọn đã chỉ định:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

@@ -115,12 +115,6 @@ Zo weet u zeker dat uw afbeelding correct wordt geschaald en de beeldverhouding 
 
 Sla ten slotte de presentatie op met het aangepaste afbeeldingskader:
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

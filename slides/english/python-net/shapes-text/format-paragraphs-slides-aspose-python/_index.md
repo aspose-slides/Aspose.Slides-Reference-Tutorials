@@ -77,7 +77,8 @@ def format_paragraph_properties():
 
 Here, we create two paragraphs and apply specific formatting to the end portion of the second paragraph:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -98,7 +99,8 @@ Here, we create two paragraphs and apply specific formatting to the end portion 
 
 Finally, add both paragraphs to the shape's text frame and save your presentation:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

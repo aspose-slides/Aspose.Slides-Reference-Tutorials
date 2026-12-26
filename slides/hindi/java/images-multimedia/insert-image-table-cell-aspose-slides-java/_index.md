@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### चरण 5: तालिका सेल में चित्र भरें सेट करें
 चित्र भरण सेटिंग्स का उपयोग करके छवि प्रदर्शित करने के लिए प्रथम तालिका कक्ष को कॉन्फ़िगर करें।
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### चरण 6: प्रस्तुति सहेजें
 अपनी प्रस्तुति को डिस्क पर सहेजें.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### समस्या निवारण युक्तियों:
 - सुनिश्चित करें कि छवि पथ सही और सुलभ हैं.

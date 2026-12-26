@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### 작업 저장
 전환을 구성한 후 프레젠테이션을 저장합니다.
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## 실제 응용 프로그램

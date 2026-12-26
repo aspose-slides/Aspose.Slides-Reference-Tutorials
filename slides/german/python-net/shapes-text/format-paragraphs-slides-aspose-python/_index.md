@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 Hier erstellen wir zwei Absätze und wenden eine bestimmte Formatierung auf den Endteil des zweiten Absatzes an:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ Hier erstellen wir zwei Absätze und wenden eine bestimmte Formatierung auf den 
 
 Fügen Sie abschließend beide Absätze zum Textrahmen der Form hinzu und speichern Sie Ihre Präsentation:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

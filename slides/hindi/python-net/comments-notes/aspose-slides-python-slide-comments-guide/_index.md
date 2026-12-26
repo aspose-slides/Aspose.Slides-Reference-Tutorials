@@ -54,7 +54,8 @@ pip install aspose.slides
 #### चरण 1: आवश्यक लाइब्रेरीज़ आयात करें
 
 आवश्यक मॉड्यूल आयात करके प्रारंभ करें:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

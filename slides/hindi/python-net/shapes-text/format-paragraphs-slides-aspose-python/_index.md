@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 यहां, हम दो पैराग्राफ बनाते हैं और दूसरे पैराग्राफ के अंतिम भाग पर विशिष्ट स्वरूपण लागू करते हैं:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ def format_paragraph_properties():
 
 अंत में, आकृति के टेक्स्ट फ़्रेम में दोनों पैराग्राफ़ जोड़ें और अपनी प्रस्तुति सहेजें:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

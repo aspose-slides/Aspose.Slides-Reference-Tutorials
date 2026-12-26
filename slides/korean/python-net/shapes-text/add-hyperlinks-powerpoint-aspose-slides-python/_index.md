@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### 프레젠테이션 저장
 마지막으로 모든 변경 사항을 적용하여 프레젠테이션을 저장합니다.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 바꾸다 `YOUR_OUTPUT_DIRECTORY` 파일을 저장하려는 실제 경로를 입력합니다.
-```
 
 ## 실제 응용 프로그램
 하이퍼링크를 추가하면 다양한 방법으로 프레젠테이션을 향상시킬 수 있습니다.
@@ -144,11 +144,3 @@ A5: 방문 [Aspose의 문서](https://reference.aspose.com/slides/python-net/) �
 - **무료 체험**: 릴리스 페이지에서 무료 평가판을 통해 Aspose.Slides를 사용해보세요.
 - **임시 면허**: 모든 기능을 사용하려면 임시 라이센스를 신청하세요.
 - **지원하다**: 도움이 필요하신가요? 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

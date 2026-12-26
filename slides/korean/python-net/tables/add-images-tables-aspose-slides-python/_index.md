@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # 행 높이
 ```
 **3. 슬라이드에 새 표 추가**
 슬라이드에 표를 만들고 배치하세요.
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 이렇게 하면 지정된 차원을 가진 테이블이 위치(50, 50)에 추가됩니다.
 **4. 프레젠테이션에 이미지 로드 및 삽입**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 바꾸다 `YOUR_DOCUMENT_DIRECTORY` 이미지가 저장된 실제 경로를 사용합니다.
 **5. 테이블 셀에 이미지 설정**
 표의 첫 번째 셀에 이미지를 표시하도록 구성합니다.
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

@@ -54,7 +54,8 @@ pip install aspose.slides
 #### ステップ1: 必要なライブラリをインポートする
 
 まず必要なモジュールをインポートします。
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

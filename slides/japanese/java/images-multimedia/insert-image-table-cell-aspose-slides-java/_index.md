@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### ステップ5: 表のセルに画像塗りつぶしを設定する
 画像塗りつぶし設定を使用して、最初のテーブル セルに画像を表示するように設定します。
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### ステップ6: プレゼンテーションを保存する
 プレゼンテーションをディスクに保存します。
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### トラブルシューティングのヒント:
 - 画像パスが正しくアクセス可能であることを確認します。

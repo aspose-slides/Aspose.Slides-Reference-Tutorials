@@ -106,12 +106,6 @@ Cette étape est cruciale pour garantir que votre sortie HTML soit parfaite sur 
 ##### Étape 5 : Enregistrez la présentation au format HTML réactif
 
 Enfin, enregistrez votre présentation au format HTML en utilisant les options spécifiées :
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

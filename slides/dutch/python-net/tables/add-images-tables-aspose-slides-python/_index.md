@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Rijhoogtes
 ```
 **3. Voeg een nieuwe tabel toe aan de dia**
 Maak en positioneer uw tabel op de dia:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Hiermee wordt op positie (50, 50) een tabel toegevoegd met opgegeven afmetingen.
 **4. Afbeelding laden en invoegen in de presentatie**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Vervangen `YOUR_DOCUMENT_DIRECTORY` met het werkelijke pad waar uw afbeelding is opgeslagen.
 **5. Afbeelding in tabelcel instellen**
 Configureer de eerste cel van de tabel om de afbeelding weer te geven:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

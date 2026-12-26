@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### Uložení prezentace
 Nakonec uložte prezentaci se všemi použitými změnami.
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 Nahradit `YOUR_OUTPUT_DIRECTORY` se skutečnou cestou, kam chcete soubor uložit.
-```
 
 ## Praktické aplikace
 Přidání hypertextových odkazů může vylepšit prezentace různými způsoby:
@@ -144,11 +144,3 @@ A5: Návštěva [Dokumentace Aspose](https://reference.aspose.com/slides/python-
 - **Bezplatná zkušební verze**Vyzkoušejte si Aspose.Slides s bezplatnou zkušební verzí dostupnou na stránce s vydáními.
 - **Dočasná licence**: Požádejte o dočasnou licenci pro odemknutí všech funkcí.
 - **Podpora**Potřebujete pomoc? Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

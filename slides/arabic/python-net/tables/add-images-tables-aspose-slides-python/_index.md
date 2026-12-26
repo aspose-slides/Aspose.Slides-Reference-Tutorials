@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # ارتفاعات الصفوف
 ```
 **3. إضافة جدول جديد إلى الشريحة**
 إنشاء الجدول الخاص بك ووضعه على الشريحة:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 يؤدي هذا إلى إضافة جدول في الموضع (50، 50) بأبعاد محددة.
 **4. تحميل الصورة وإدراجها في العرض التقديمي**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 يستبدل `YOUR_DOCUMENT_DIRECTORY` مع المسار الفعلي الذي يتم تخزين صورتك فيه.
 **5. تعيين الصورة في خلية الجدول**
 قم بتكوين الخلية الأولى في الجدول لعرض الصورة:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

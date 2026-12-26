@@ -69,7 +69,8 @@ def create_smart_art():
 ##### الخطوة 2: إضافة كائن SmartArt
 بعد ذلك، سنضيف كائن SmartArt إلى الشريحة الأولى:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 هنا، `add_smart_art` يُنشئ رسم SmartArt في الموضع (10، 10) بالأبعاد المحددة. نستخدم `RADIAL_CYCLE` كنوع تخطيطنا للتوضيح.
@@ -77,7 +78,8 @@ def create_smart_art():
 ##### الخطوة 3: إضافة عقدة إلى كائن SmartArt
 لإضافة المحتوى:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 تضيف مقتطفات التعليمات البرمجية هذه عقدة جديدة إلى كائن SmartArt الخاص بك، مما يؤدي إلى توسيع بنيته.
@@ -85,7 +87,8 @@ def create_smart_art():
 ##### الخطوة 4: التحقق مما إذا كانت العقدة الجديدة مخفية
 أخيرًا، سنتحقق من إمكانية رؤية العقدة التي أضفناها حديثًا:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 ال `is_hidden` تشير الخاصية إلى ما إذا كانت العقدة مرئية أم لا.
@@ -93,7 +96,8 @@ def create_smart_art():
 ##### الخطوة 5: احفظ العرض التقديمي الخاص بك
 لإكمال العرض التقديمي، احفظه في الدليل المحدد:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 يستبدل `"YOUR_OUTPUT_DIRECTORY"` مع مسار الملف الفعلي الذي تريد الإخراج فيه.

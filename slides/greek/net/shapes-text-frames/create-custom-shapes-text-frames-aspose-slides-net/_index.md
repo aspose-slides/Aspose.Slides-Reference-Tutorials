@@ -55,7 +55,8 @@ Install-Package Aspose.Slides
 ### Βασική Αρχικοποίηση και Ρύθμιση
 Δείτε πώς μπορείτε να αρχικοποιήσετε το Aspose.Slides στο έργο σας:
 
-```csharp\using Aspose.Slides;
+```csharp
+using Aspose.Slides;
 
 // Initialize Presentation class that represents a PPTX file.
 Presentation presentation = new Presentation();

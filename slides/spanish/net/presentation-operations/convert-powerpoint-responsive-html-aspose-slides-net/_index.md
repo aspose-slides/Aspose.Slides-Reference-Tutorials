@@ -106,12 +106,6 @@ Este paso es crucial para garantizar que su salida HTML se vea bien en varios di
 ##### Paso 5: Guardar la presentación como HTML adaptable
 
 Por último, guarde su presentación en formato HTML utilizando las opciones especificadas:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 Itt két bekezdést hozunk létre, és a második bekezdés végére speciális formázást alkalmazunk:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ Itt két bekezdést hozunk létre, és a második bekezdés végére speciális 
 
 Végül mindkét bekezdést illessze be az alakzat szövegkeretébe, és mentse el a bemutatót:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

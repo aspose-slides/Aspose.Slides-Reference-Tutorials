@@ -172,11 +172,3 @@ A: Implementare la gestione delle eccezioni per gestire gli errori di runtime, a
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfrutta la potenza di Aspose.Slides e inizia a trasformare le tue presentazioni oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

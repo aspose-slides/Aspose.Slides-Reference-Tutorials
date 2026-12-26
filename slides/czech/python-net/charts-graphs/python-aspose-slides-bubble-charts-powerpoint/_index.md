@@ -172,11 +172,3 @@ A: Implementujte zpracování výjimek pro správu chyb za běhu a zajistěte ta
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Využijte sílu Aspose.Slides a začněte transformovat své prezentace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

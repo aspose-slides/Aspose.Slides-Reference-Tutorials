@@ -69,7 +69,8 @@ The `with` यह कथन सुनिश्चित करता है क�
 ##### चरण 2: स्मार्टआर्ट ऑब्जेक्ट जोड़ें
 इसके बाद, हम पहली स्लाइड में एक स्मार्टआर्ट ऑब्जेक्ट जोड़ेंगे:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 यहाँ, `add_smart_art` निर्दिष्ट आयामों के साथ स्थिति (10, 10) पर एक स्मार्टआर्ट ग्राफ़िक बनाता है। हम उपयोग करते हैं `RADIAL_CYCLE` प्रदर्शन के लिए हमारे लेआउट प्रकार के रूप में।
@@ -77,7 +78,8 @@ The `with` यह कथन सुनिश्चित करता है क�
 ##### चरण 3: स्मार्टआर्ट ऑब्जेक्ट में नोड जोड़ें
 सामग्री जोड़ने के लिए:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 यह कोड स्निपेट आपके स्मार्टआर्ट ऑब्जेक्ट में एक नया नोड जोड़ता है, तथा इसकी संरचना का विस्तार करता है।
@@ -85,7 +87,8 @@ The `with` यह कथन सुनिश्चित करता है क�
 ##### चरण 4: जांचें कि क्या नया नोड छिपा हुआ है
 अंत में, हम अपने नए जोड़े गए नोड की दृश्यता की पुष्टि करेंगे:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 The `is_hidden` विशेषता यह इंगित करती है कि नोड दृश्यमान है या नहीं.
@@ -93,7 +96,8 @@ The `is_hidden` विशेषता यह इंगित करती है
 ##### चरण 5: अपनी प्रस्तुति सहेजें
 अंतिम रूप देने के लिए, अपनी प्रस्तुति को निर्दिष्ट निर्देशिका में सहेजें:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 प्रतिस्थापित करें `"YOUR_OUTPUT_DIRECTORY"` अपने वास्तविक फ़ाइल पथ के साथ जहाँ आप आउटपुट चाहते हैं।

@@ -106,12 +106,6 @@ Bu adım, HTML çıktınızın farklı cihazlarda harika görünmesini sağlamak
 ##### Adım 5: Sunumu Duyarlı HTML Olarak Kaydedin
 
 Son olarak, belirtilen seçenekleri kullanarak sununuzu HTML formatında kaydedin:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

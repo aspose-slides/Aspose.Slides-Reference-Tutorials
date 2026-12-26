@@ -68,11 +68,13 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as presentation:
 #### Étape 2 : Configurer la hauteur de la police
 Créer et configurer un `PortionFormat` objet pour ajuster la hauteur de la police :
 
-```python\portion_format = slides.PortionFormat()
+```python
+portion_format = slides.PortionFormat()
 portion_format.font_height = 25  # Set desired font height in points
 
 # Apply the text formatting to the table
 table.set_text_format(portion_format)
+```
 
 #### Étape 3 : Enregistrez votre présentation
 Après avoir apporté des modifications, enregistrez votre présentation sous un nouveau nom de fichier :
@@ -80,11 +82,3 @@ Après avoir apporté des modifications, enregistrez votre présentation sous un
 ```python
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_set_font_height_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

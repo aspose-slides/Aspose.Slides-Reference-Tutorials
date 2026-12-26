@@ -83,12 +83,6 @@ slide_indices = [0, 2]  # Dadurch werden die 1. und 3. Folie ausgewählt.
 
 Verwenden Sie abschließend die `save` Methode zum Exportieren dieser ausgewählten Folien in eine PDF-Datei:
 
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/convert_specific_slide_to_pdf_out.pdf\
+```

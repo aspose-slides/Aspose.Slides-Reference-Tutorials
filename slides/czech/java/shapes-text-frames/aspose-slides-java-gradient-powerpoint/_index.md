@@ -99,7 +99,8 @@ slide.getBackground().getFillFormat().getGradientFormat().setTileFlip(com.aspose
 
 ##### Uložení prezentace
 Uložte prezentaci s aktualizovaným pozadím:
-```java	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
+```java
+	pres.save(dataDir + "/ContentBG_Grad_out.pptx", com.aspose.slides.SaveFormat.Pptx);
 ```
 **Proč tento krok:** Vždy ukládejte změny, aby se zachovaly. Použijte `SaveFormat.Pptx` pro soubory PowerPointu.
 

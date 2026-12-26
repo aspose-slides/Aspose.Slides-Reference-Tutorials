@@ -172,11 +172,3 @@ A: Triển khai xử lý ngoại lệ để quản lý lỗi thời gian chạy,
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy tận dụng sức mạnh của Aspose.Slides và bắt đầu chuyển đổi bài thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

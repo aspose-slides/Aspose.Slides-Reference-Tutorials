@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Adım 5: Tablo Hücresine Resim Doldurma Ayarı
 Resim doldurma ayarlarını kullanarak ilk tablo hücresini resmi görüntüleyecek şekilde yapılandırın.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Adım 6: Sunumu Kaydedin
 Sunumunuzu diske kaydedin.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Sorun Giderme İpuçları:
 - Resim yollarının doğru ve erişilebilir olduğundan emin olun.

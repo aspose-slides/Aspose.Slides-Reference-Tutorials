@@ -38,7 +38,8 @@ pip install aspose.slides
 
 หลังจากติดตั้งแล้ว คุณสามารถเริ่มต้นวัตถุการนำเสนอเพื่อเริ่มทำงานกับสไลด์และแผนภูมิได้ ต่อไปนี้เป็นวิธีเริ่มต้นการตั้งค่าสภาพแวดล้อมพื้นฐาน:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize a new presentation
 presentation = slides.Presentation()
@@ -47,11 +48,4 @@ presentation = slides.Presentation()
 
 # Save the modified presentation
 presentation.save("output.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

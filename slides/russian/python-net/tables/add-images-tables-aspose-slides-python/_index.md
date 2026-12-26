@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Высота рядов
 ```
 **3. Добавьте новую таблицу на слайд**
 Создайте и разместите таблицу на слайде:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Это добавит таблицу в позицию (50, 50) с указанными размерами.
 **4. Загрузите и вставьте изображение в презентацию**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Заменять `YOUR_DOCUMENT_DIRECTORY` с фактическим путем, где хранится ваше изображение.
 **5. Установить изображение в ячейке таблицы**
 Настройте первую ячейку таблицы для отображения изображения:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

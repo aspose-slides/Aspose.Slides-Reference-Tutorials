@@ -115,12 +115,6 @@ Dadurch wird sichergestellt, dass Ihr Bild richtig skaliert wird und ein konsist
 
 Abschließend speichern Sie die Präsentation mit dem geänderten Bilderrahmen:
 
-```csharp\presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx\
+```

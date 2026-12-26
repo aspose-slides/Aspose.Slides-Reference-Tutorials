@@ -38,7 +38,8 @@ pip install aspose.slides
 
 स्थापना के बाद, आप स्लाइड और चार्ट के साथ काम करना शुरू करने के लिए एक प्रेजेंटेशन ऑब्जेक्ट को आरंभ कर सकते हैं। यहां बताया गया है कि आप एक बुनियादी वातावरण की स्थापना कैसे शुरू करते हैं:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize a new presentation
 presentation = slides.Presentation()
@@ -47,11 +48,4 @@ presentation = slides.Presentation()
 
 # Save the modified presentation
 presentation.save("output.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```

@@ -55,7 +55,8 @@ Install-Package Aspose.Slides
 ### Базовая инициализация и настройка
 Вот как инициализировать Aspose.Slides в вашем проекте:
 
-```csharp\using Aspose.Slides;
+```csharp
+using Aspose.Slides;
 
 // Initialize Presentation class that represents a PPTX file.
 Presentation presentation = new Presentation();

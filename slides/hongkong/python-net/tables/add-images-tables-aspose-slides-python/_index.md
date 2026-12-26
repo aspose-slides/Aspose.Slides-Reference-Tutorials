@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # 行高
 ```
 **3. 在投影片中新增表格**
 在投影片上建立並定位表格：
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 這會在位置 (50, 50) 處新增一個具有指定尺寸的表。
 **4. 載入並插入影像到簡報中**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 代替 `YOUR_DOCUMENT_DIRECTORY` 使用儲存影像的實際路徑。
 **5. 在表格儲存格中設定影像**
 配置表格的第一個儲存格來顯示影像：
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

@@ -44,7 +44,8 @@
 
 หลังจากติดตั้งแล้ว ให้เริ่มต้น Aspose.Slides ในสคริปต์ Python ของคุณเพื่อเริ่มทำงานกับการนำเสนอ PowerPoint:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

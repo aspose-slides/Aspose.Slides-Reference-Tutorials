@@ -69,7 +69,8 @@ def create_smart_art():
 ##### Βήμα 2: Προσθήκη αντικειμένου SmartArt
 Στη συνέχεια, θα προσθέσουμε ένα αντικείμενο SmartArt στην πρώτη διαφάνεια:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Εδώ, `add_smart_art` δημιουργεί ένα γραφικό SmartArt στη θέση (10, 10) με τις καθορισμένες διαστάσεις. Χρησιμοποιούμε `RADIAL_CYCLE` ως τον τύπο διάταξης για επίδειξη.
@@ -77,7 +78,8 @@ def create_smart_art():
 ##### Βήμα 3: Προσθήκη κόμβου στο αντικείμενο SmartArt
 Για να προσθέσετε περιεχόμενο:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Αυτό το τμήμα κώδικα προσθέτει έναν νέο κόμβο στο αντικείμενο SmartArt σας, επεκτείνοντας τη δομή του.
@@ -85,7 +87,8 @@ def create_smart_art():
 ##### Βήμα 4: Ελέγξτε αν ο νέος κόμβος είναι κρυφός
 Τέλος, θα επαληθεύσουμε την ορατότητα του πρόσφατα προστιθέμενου κόμβου μας:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 Ο `is_hidden` Το χαρακτηριστικό υποδεικνύει εάν ο κόμβος είναι ορατός ή όχι.
@@ -93,7 +96,8 @@ def create_smart_art():
 ##### Βήμα 5: Αποθηκεύστε την παρουσίασή σας
 Για να ολοκληρώσετε, αποθηκεύστε την παρουσίασή σας σε έναν καθορισμένο κατάλογο:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Αντικαθιστώ `"YOUR_OUTPUT_DIRECTORY"` με την πραγματική διαδρομή αρχείου όπου θέλετε την έξοδο.

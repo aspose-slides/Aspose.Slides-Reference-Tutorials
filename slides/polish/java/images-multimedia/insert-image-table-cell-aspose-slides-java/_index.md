@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### Krok 5: Ustaw wypełnienie obrazkiem w komórce tabeli
 Skonfiguruj pierwszą komórkę tabeli, aby wyświetlić obraz, korzystając z ustawień wypełniania obrazem.
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### Krok 6: Zapisz prezentację
 Zapisz prezentację na dysku.
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### Wskazówki dotyczące rozwiązywania problemów:
 - Upewnij się, że ścieżki do obrazów są poprawne i dostępne.

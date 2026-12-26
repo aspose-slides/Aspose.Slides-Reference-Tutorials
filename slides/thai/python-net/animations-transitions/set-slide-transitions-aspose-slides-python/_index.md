@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### การบันทึกงานของคุณ
 เมื่อคุณกำหนดค่าการเปลี่ยนแปลงของคุณแล้ว ให้บันทึกการนำเสนอ:
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## การประยุกต์ใช้งานจริง

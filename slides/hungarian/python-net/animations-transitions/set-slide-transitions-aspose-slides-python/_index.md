@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### A munka mentése
 Miután beállítottad az átmeneteket, mentsd el a prezentációt:
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## Gyakorlati alkalmazások

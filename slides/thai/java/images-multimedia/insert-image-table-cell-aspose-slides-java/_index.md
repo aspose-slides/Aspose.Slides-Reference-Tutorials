@@ -116,7 +116,8 @@ IPPImage imgx1 = presentation.getImages().addImage(image);
 ```
 #### ขั้นตอนที่ 5: ตั้งค่าการเติมรูปภาพในเซลล์ตาราง
 กำหนดค่าเซลล์ตารางแรกให้แสดงรูปภาพโดยใช้การตั้งค่าการเติมรูปภาพ
-```java	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
+```java
+	tbl.get_Item(0, 0).getCellFormat().getFillFormat()
     .setFillType(FillType.Picture);
 tbl.get_Item(0, 0)
     .getCellFormat()
@@ -132,7 +133,8 @@ tbl.get_Item(0, 0)
 ```
 #### ขั้นตอนที่ 6: บันทึกการนำเสนอ
 บันทึกการนำเสนอของคุณลงในดิสก์
-```java	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
+```java
+	presentation.save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx);
 ```
 ### เคล็ดลับการแก้ไขปัญหา:
 - ตรวจสอบให้แน่ใจว่าเส้นทางภาพถูกต้องและสามารถเข้าถึงได้

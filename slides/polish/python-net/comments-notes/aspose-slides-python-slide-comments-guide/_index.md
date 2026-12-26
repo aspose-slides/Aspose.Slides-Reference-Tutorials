@@ -54,7 +54,8 @@ Funkcja ta umożliwia dodawanie komentarzy do określonych slajdów prezentacji 
 #### Krok 1: Importuj wymagane biblioteki
 
 Zacznij od zaimportowania niezbędnych modułów:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

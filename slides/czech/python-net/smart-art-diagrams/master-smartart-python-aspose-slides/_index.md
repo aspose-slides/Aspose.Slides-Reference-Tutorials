@@ -69,7 +69,8 @@ Ten/Ta/To `with` příkaz zajišťuje automatickou správu zdrojů.
 ##### Krok 2: Přidání objektu SmartArt
 Dále přidáme objekt SmartArt na první snímek:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Zde, `add_smart_art` vytvoří obrázek SmartArt na pozici (10, 10) se zadanými rozměry. Používáme `RADIAL_CYCLE` jako náš typ rozvržení pro demonstraci.
@@ -77,7 +78,8 @@ Zde, `add_smart_art` vytvoří obrázek SmartArt na pozici (10, 10) se zadanými
 ##### Krok 3: Přidání uzlu k objektu SmartArt
 Chcete-li přidat obsah:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Tento úryvek kódu přidá nový uzel do objektu SmartArt a rozšíří tak jeho strukturu.
@@ -85,7 +87,8 @@ Tento úryvek kódu přidá nový uzel do objektu SmartArt a rozšíří tak jeh
 ##### Krok 4: Zkontrolujte, zda je nový uzel skrytý
 Nakonec ověříme viditelnost nově přidaného uzlu:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 Ten/Ta/To `is_hidden` Atribut označuje, zda je uzel viditelný či nikoli.
@@ -93,7 +96,8 @@ Ten/Ta/To `is_hidden` Atribut označuje, zda je uzel viditelný či nikoli.
 ##### Krok 5: Uložte prezentaci
 Pro dokončení uložte prezentaci do určeného adresáře:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Nahradit `"YOUR_OUTPUT_DIRECTORY"` se skutečnou cestou k souboru, kam chcete výstup.

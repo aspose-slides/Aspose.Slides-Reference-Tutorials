@@ -69,7 +69,8 @@ Le `with` L'instruction garantit que les ressources sont gérées automatiquemen
 ##### Étape 2 : ajouter un objet SmartArt
 Ensuite, nous allons ajouter un objet SmartArt à la première diapositive :
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Ici, `add_smart_art` Crée un graphique SmartArt à la position (10, 10) avec les dimensions spécifiées. Nous utilisons `RADIAL_CYCLE` comme type de mise en page pour la démonstration.
@@ -77,7 +78,8 @@ Ici, `add_smart_art` Crée un graphique SmartArt à la position (10, 10) avec le
 ##### Étape 3 : ajouter un nœud à l’objet SmartArt
 Pour ajouter du contenu :
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Cet extrait de code ajoute un nouveau nœud à votre objet SmartArt, élargissant ainsi sa structure.
@@ -85,7 +87,8 @@ Cet extrait de code ajoute un nouveau nœud à votre objet SmartArt, élargissan
 ##### Étape 4 : Vérifiez si le nouveau nœud est masqué
 Enfin, nous allons vérifier la visibilité de notre nœud nouvellement ajouté :
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 Le `is_hidden` l'attribut indique si le nœud est visible ou non.
@@ -93,7 +96,8 @@ Le `is_hidden` l'attribut indique si le nœud est visible ou non.
 ##### Étape 5 : Enregistrez votre présentation
 Pour finaliser, enregistrez votre présentation dans un répertoire spécifié :
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Remplacer `"YOUR_OUTPUT_DIRECTORY"` avec votre chemin de fichier réel où vous souhaitez la sortie.

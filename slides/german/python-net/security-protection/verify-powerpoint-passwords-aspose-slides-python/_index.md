@@ -73,7 +73,8 @@ Hier nutzen wir `PresentationFactory` um Details zu einer PowerPoint-Datei abzur
 #### Schritt 2: Passwort bestätigen
 Als nächstes überprüfen wir, ob unser Passwort korrekt ist:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ Der `check_password` Die Methode gibt einen Booleschen Wert zurück, der angibt,
 #### Schritt 3: Testen Sie mit einem falschen Passwort
 Um die Robustheit sicherzustellen, können wir mit einem falschen Passwort testen:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

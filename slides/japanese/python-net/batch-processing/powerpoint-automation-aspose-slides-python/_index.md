@@ -44,7 +44,8 @@ Aspose.Slides for Python を使い始めるには、上記のようにライブ�
 
 インストール後、Python スクリプトで Aspose.Slides を初期化して、PowerPoint プレゼンテーションの作業を開始します。
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

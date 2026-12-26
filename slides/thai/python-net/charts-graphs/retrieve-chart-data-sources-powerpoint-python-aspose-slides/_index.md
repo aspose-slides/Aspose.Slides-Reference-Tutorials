@@ -159,11 +159,3 @@ A free trial license provides full feature access, helping you evaluate Aspose.S
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey with Aspose.Slides and enhance your data presentation capabilities today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

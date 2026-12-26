@@ -69,7 +69,8 @@ The `with` ifadesi kaynakların otomatik olarak yönetilmesini sağlar.
 ##### Adım 2: Bir SmartArt Nesnesi Ekleyin
 Şimdi ilk slayda bir SmartArt nesnesi ekleyeceğiz:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Burada, `add_smart_art` (10, 10) konumunda belirtilen boyutlara sahip bir SmartArt grafiği oluşturur. Kullanırız `RADIAL_CYCLE` Gösterim amaçlı düzen türümüz olarak.
@@ -77,7 +78,8 @@ Burada, `add_smart_art` (10, 10) konumunda belirtilen boyutlara sahip bir SmartA
 ##### Adım 3: SmartArt Nesnesine Bir Düğüm Ekleyin
 İçerik eklemek için:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Bu kod parçacığı SmartArt nesnenize yeni bir düğüm ekleyerek yapısını genişletir.
@@ -85,7 +87,8 @@ Bu kod parçacığı SmartArt nesnenize yeni bir düğüm ekleyerek yapısını 
 ##### Adım 4: Yeni Düğümün Gizli Olup Olmadığını Kontrol Edin
 Son olarak yeni eklediğimiz düğümün görünürlüğünü doğrulayacağız:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 The `is_hidden` öznitelik düğümün görünür olup olmadığını belirtir.
@@ -93,7 +96,8 @@ The `is_hidden` öznitelik düğümün görünür olup olmadığını belirtir.
 ##### Adım 5: Sununuzu Kaydedin
 Sonlandırmak için sununuzu belirtilen dizine kaydedin:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Yer değiştirmek `"YOUR_OUTPUT_DIRECTORY"` çıktıyı almak istediğiniz gerçek dosya yolunu belirtin.

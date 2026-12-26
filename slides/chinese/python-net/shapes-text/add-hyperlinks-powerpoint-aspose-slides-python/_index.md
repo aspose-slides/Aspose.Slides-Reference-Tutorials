@@ -100,10 +100,10 @@ shape1.text_frame.paragraphs[0].portions[0].portion_format.font_height = 32
 
 ### 保存您的演示文稿
 最后，保存演示文稿并应用所有更改。
-```python\presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
+```python
+presentation.save("YOUR_OUTPUT_DIRECTORY/hyperlink_add_hyperlink_out.pptx")
 ```
 代替 `YOUR_OUTPUT_DIRECTORY` 替换为您想要保存文件的实际路径。
-```
 
 ## 实际应用
 添加超链接可以通过多种方式增强演示文稿：
@@ -144,11 +144,3 @@ A5：参观 [Aspose 的文档](https://reference.aspose.com/slides/python-net/) 
 - **免费试用**：在发布页面上免费试用 Aspose.Slides。
 - **临时执照**：申请临时许可证以解锁全部功能。
 - **支持**需要帮助？请访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

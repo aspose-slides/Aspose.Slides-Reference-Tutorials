@@ -106,12 +106,6 @@ Dieser Schritt ist entscheidend, um sicherzustellen, dass Ihre HTML-Ausgabe auf 
 ##### Schritt 5: Speichern Sie die Präsentation als Responsive HTML
 
 Speichern Sie Ihre Präsentation abschließend mit den angegebenen Optionen im HTML-Format:
-```csharp\presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+```csharp
+presentation.Save(outputDir + "/ConvertPresentationToResponsiveHTML_out.html\
+```

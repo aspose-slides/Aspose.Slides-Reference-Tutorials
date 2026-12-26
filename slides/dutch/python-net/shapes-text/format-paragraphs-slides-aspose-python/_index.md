@@ -72,7 +72,8 @@ def format_paragraph_properties():
 
 Hier maken we twee alinea's en passen we specifieke opmaak toe op het laatste gedeelte van de tweede alinea:
 
-```python        # Create first paragraph with sample text
+```python
+        # Create first paragraph with sample text
         para1 = slides.Paragraph()
         para1.portions.add(slides.Portion("Sample text"))
 
@@ -93,7 +94,8 @@ Hier maken we twee alinea's en passen we specifieke opmaak toe op het laatste ge
 
 Voeg ten slotte beide alinea's toe aan het tekstkader van de vorm en sla uw presentatie op:
 
-```python        # Add paragraphs to the text frame of the shape
+```python
+        # Add paragraphs to the text frame of the shape
         shape.text_frame.paragraphs.add(para1)
         shape.text_frame.paragraphs.add(para2)
 

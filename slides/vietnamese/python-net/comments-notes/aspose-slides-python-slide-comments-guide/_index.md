@@ -54,7 +54,8 @@ Tính năng này cho phép bạn thêm bình luận vào các slide cụ thể t
 #### Bước 1: Nhập thư viện cần thiết
 
 Bắt đầu bằng cách nhập các mô-đun cần thiết:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

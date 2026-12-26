@@ -55,7 +55,8 @@ Możesz zacząć od bezpłatnej wersji próbnej, pobierając ją ze strony [Stro
 ### Podstawowa inicjalizacja i konfiguracja
 Oto jak zainicjować Aspose.Slides w projekcie:
 
-```csharp\using Aspose.Slides;
+```csharp
+using Aspose.Slides;
 
 // Initialize Presentation class that represents a PPTX file.
 Presentation presentation = new Presentation();

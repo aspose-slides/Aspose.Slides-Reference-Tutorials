@@ -172,11 +172,3 @@ A: 例外処理を実装してランタイム エラーを管理し、コード�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides のパワーを活用して、今すぐプレゼンテーションの変革を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

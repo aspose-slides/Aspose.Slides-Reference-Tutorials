@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # Alturas das linhas
 ```
 **3. Adicione uma nova tabela ao slide**
 Crie e posicione sua tabela no slide:
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 Isso adiciona uma tabela na posição (50, 50) com dimensões especificadas.
 **4. Carregar e inserir imagem na apresentação**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 Substituir `YOUR_DOCUMENT_DIRECTORY` com o caminho real onde sua imagem está armazenada.
 **5. Definir imagem na célula da tabela**
 Configure a primeira célula da tabela para exibir a imagem:
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

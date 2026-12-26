@@ -100,7 +100,8 @@ slide.slide_show_transition.value.from_black = True
 ### Lưu công việc của bạn
 Sau khi cấu hình xong các chuyển tiếp, hãy lưu bản trình bày:
 
-```python\presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
+```python
+presentation.save(output_directory + "transition_SetTransitionEffects_out.pptx")
 ```
 
 ## Ứng dụng thực tế

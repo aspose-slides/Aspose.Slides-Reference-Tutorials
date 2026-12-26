@@ -54,7 +54,8 @@ pip install aspose.slides
 #### Βήμα 1: Εισαγωγή απαιτούμενων βιβλιοθηκών
 
 Ξεκινήστε εισάγοντας τις απαραίτητες ενότητες:
-```python\import aspose.pydrawing as drawing
+```python
+import aspose.pydrawing as drawing
 import aspose.slides as slides
 from datetime import date
 ```

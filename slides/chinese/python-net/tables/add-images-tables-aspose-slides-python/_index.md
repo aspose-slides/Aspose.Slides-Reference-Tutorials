@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # 行高
 ```
 **3. 在幻灯片中添加新表格**
 在幻灯片上创建并定位表格：
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 这会在位置 (50, 50) 处添加一个具有指定尺寸的表。
 **4. 加载并插入图像到演示文稿中**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 代替 `YOUR_DOCUMENT_DIRECTORY` 使用存储图像的实际路径。
 **5. 在表格单元格中设置图像**
 配置表格的第一个单元格来显示图像：
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

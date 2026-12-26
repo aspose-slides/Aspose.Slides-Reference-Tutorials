@@ -44,7 +44,8 @@
 
 स्थापना के बाद, PowerPoint प्रस्तुतियों पर काम शुरू करने के लिए अपनी पायथन स्क्रिप्ट में Aspose.Slides को इनिशियलाइज़ करें:
 
-```python\import aspose.slides as slides
+```python
+import aspose.slides as slides
 
 # Initialize the Presentation object (example)
 with slides.Presentation() as presentation:

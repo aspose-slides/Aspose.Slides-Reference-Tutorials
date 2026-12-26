@@ -73,7 +73,8 @@ def check_presentation_password():
 #### Bước 2: Xác minh mật khẩu
 Tiếp theo, hãy kiểm tra xem mật khẩu của chúng ta có đúng không:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ Các `check_password` phương thức trả về giá trị boolean cho biết m
 #### Bước 3: Kiểm tra với mật khẩu không đúng
 Để đảm bảo tính mạnh mẽ, chúng ta có thể kiểm tra bằng mật khẩu không chính xác:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```

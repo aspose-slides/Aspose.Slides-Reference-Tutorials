@@ -64,7 +64,8 @@ dbl_rows = [100, 100, 100, 100, 90]  # 行の高さ
 ```
 **3. スライドに新しい表を追加する**
 スライド上に表を作成して配置します。
-```python	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
+```python
+	bl = slide.shapes.add_table(50, 50, dbl_cols, dbl_rows)
 ```
 これにより、指定された寸法のテーブルが位置 (50, 50) に追加されます。
 **4. プレゼンテーションに画像を読み込んで挿入する**
@@ -76,7 +77,8 @@ imx1 = presentation.images.add_image(image)
 交換する `YOUR_DOCUMENT_DIRECTORY` 画像が保存されている実際のパスを入力します。
 **5. 表のセルに画像を設定する**
 画像を表示するようにテーブルの最初のセルを設定します。
-```python	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
+```python
+	bl.rows[0][0].cell_format.fill_format.fill_type = slides.FillType.PICTURE
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture_fill_mode = slides.PictureFillMode.STRETCH
 	tbl.rows[0][0].cell_format.fill_format.picture_fill_format.picture.image = imgx1
 ```

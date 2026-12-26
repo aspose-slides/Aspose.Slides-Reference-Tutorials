@@ -69,7 +69,8 @@ The `with` оператор гарантирует автоматическое 
 ##### Шаг 2: Добавьте объект SmartArt
 Далее мы добавим объект SmartArt на первый слайд:
 
-```python	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
+```python
+	smart_art = presentation.slides[0].shapes.add_smart_art(10, 10, 400, 300, slides.smartart.SmartArtLayoutType.RADIAL_CYCLE)
 ```
 
 Здесь, `add_smart_art` создает графику SmartArt в позиции (10, 10) с указанными размерами. Мы используем `RADIAL_CYCLE` как наш тип макета для демонстрации.
@@ -77,7 +78,8 @@ The `with` оператор гарантирует автоматическое 
 ##### Шаг 3: Добавьте узел к объекту SmartArt
 Чтобы добавить контент:
 
-```python	node = smart_art.all_nodes.add_node()
+```python
+	node = smart_art.all_nodes.add_node()
 ```
 
 Этот фрагмент кода добавляет новый узел к объекту SmartArt, расширяя его структуру.
@@ -85,7 +87,8 @@ The `with` оператор гарантирует автоматическое 
 ##### Шаг 4: Проверьте, скрыт ли новый узел.
 Наконец, проверим видимость нашего нового добавленного узла:
 
-```python	print("is_hidden: " + str(node.is_hidden))
+```python
+	print("is_hidden: " + str(node.is_hidden))
 ```
 
 The `is_hidden` атрибут указывает, виден ли узел или нет.
@@ -93,7 +96,8 @@ The `is_hidden` атрибут указывает, виден ли узел ил
 ##### Шаг 5: Сохраните презентацию
 Для завершения сохраните презентацию в указанном каталоге:
 
-```python	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
+```python
+	presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_check_hidden_out.pptx", slides.export.SaveFormat.PPTX)
 ```
 
 Заменять `"YOUR_OUTPUT_DIRECTORY"` на фактический путь к файлу, куда вы хотите получить вывод.

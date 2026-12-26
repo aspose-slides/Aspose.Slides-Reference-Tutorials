@@ -78,7 +78,8 @@ import aspose.slides as slides
 
 संसाधन प्रबंधन को कुशलतापूर्वक संभालने के लिए संदर्भ प्रबंधक का उपयोग करके अपनी प्रस्तुति फ़ाइल लोड करें:
 
-```python\with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
+```python
+with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx') as presentation:
     # Further processing goes here
 ```
 

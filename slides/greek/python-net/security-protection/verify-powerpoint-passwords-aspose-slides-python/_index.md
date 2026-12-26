@@ -73,7 +73,8 @@ def check_presentation_password():
 #### Βήμα 2: Επαλήθευση κωδικού πρόσβασης
 Στη συνέχεια, ας ελέγξουμε αν ο κωδικός πρόσβασής μας είναι σωστός:
 
-```python\    # Check if 'my_password' can open the presentation
+```python
+    # Check if 'my_password' can open the presentation
     is_password_correct = presentation_info.check_password("my_password")
     print(f"The password \\"my_password\\" for the presentation is {is_password_correct}")
 ```
@@ -83,7 +84,8 @@ def check_presentation_password():
 #### Βήμα 3: Δοκιμή με λανθασμένο κωδικό πρόσβασης
 Για να διασφαλίσουμε την ανθεκτικότητα, μπορούμε να κάνουμε δοκιμές με λανθασμένο κωδικό πρόσβασης:
 
-```python\    # Verify if 'pass1' is incorrect
+```python
+    # Verify if 'pass1' is incorrect
     is_password_correct = presentation_info.check_password("pass1")
     print(f"The password \\"pass1\\" for the presentation is {is_password_correct}")
 ```
