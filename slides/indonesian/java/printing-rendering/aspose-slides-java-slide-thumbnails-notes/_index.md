@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat gambar mini slide dengan catatan menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pengaturan, konfigurasi, dan aplikasi praktis."
-"title": "Membuat Thumbnail Slide dengan Catatan Menggunakan Aspose.Slides Java&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Thumbnail Slide dengan Catatan Menggunakan Aspose.Slides Java: Panduan Langkah demi Langkah"
 "url": "/id/java/printing-rendering/aspose-slides-java-slide-thumbnails-notes/"
 "weight": 1
 ---

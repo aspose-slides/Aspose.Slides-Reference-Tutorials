@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как настроить расстояния между метками в диаграммах PowerPoint с помощью Aspose.Slides для Python. Улучшите ясность диаграммы и качество презентации с помощью этого пошагового руководства."
-"title": "Мастер диаграмм PowerPoint&#58; Установка расстояния между метками осей категорий с помощью Aspose.Slides для Python"
+"title": "Мастер диаграмм PowerPoint: Установка расстояния между метками осей категорий с помощью Aspose.Slides для Python"
 "url": "/ru/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

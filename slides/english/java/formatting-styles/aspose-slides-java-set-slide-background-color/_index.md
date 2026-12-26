@@ -1,5 +1,5 @@
 ---
-title: "Set Slide Background Color Using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Set Slide Background Color Using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to set slide background colors in PowerPoint presentations using Aspose.Slides for Java. Automate presentation design with ease and efficiency."
 date: "2025-04-18"
 weight: 1

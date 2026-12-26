@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan teheted még jobbá PowerPoint-bemutatóidat a betűtípus-módosítások elsajátításával az Aspose.Slides for .NET segítségével. Kövesd ezt az útmutatót az olvashatóság és a lebilincselőség javítása érdekében."
-"title": "PowerPoint betűtípusok elsajátítása&#58; Átfogó útmutató a bekezdések módosításához az Aspose.Slides .NET segítségével"
+"title": "PowerPoint betűtípusok elsajátítása: Átfogó útmutató a bekezdések módosításához az Aspose.Slides .NET segítségével"
 "url": "/hu/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

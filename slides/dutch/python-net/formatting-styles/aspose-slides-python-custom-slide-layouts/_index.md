@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je aangepaste dia-indelingen maakt in Python met Aspose.Slides. Verbeter je presentaties efficiënt met tijdelijke aanduidingen, grafieken en tabellen."
-"title": "Hoe u aangepaste dia-indelingen maakt met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Hoe u aangepaste dia-indelingen maakt met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/formatting-styles/aspose-slides-python-custom-slide-layouts/"
 "weight": 1
 ---

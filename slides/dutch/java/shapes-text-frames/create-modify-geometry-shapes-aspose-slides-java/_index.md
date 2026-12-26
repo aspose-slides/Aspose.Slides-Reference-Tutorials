@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u geometrische vormen in PowerPoint-presentaties kunt maken en wijzigen met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding om uw Java-toepassingen te verbeteren."
-"title": "Geometrische vormen in Java onder de knie krijgen met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Geometrische vormen in Java onder de knie krijgen met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/create-modify-geometry-shapes-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Εξασκηθείτε στη διαχείριση συμπλεγμάτων σε παρουσιάσεις Java χρησιμοποιώντας το Aspose.Slides για Java. Μάθετε πώς να ενεργοποιείτε ή να απενεργοποιείτε συμπλέγματα γραμματοσειρών κατά την εξαγωγή ως HTML."
-"title": "Διαχείριση Συμπλέγματα σε Παρουσιάσεις Java&#58; Ένας οδηγός για το Aspose.Slides"
+"title": "Διαχείριση Συμπλέγματα σε Παρουσιάσεις Java: Ένας οδηγός για το Aspose.Slides"
 "url": "/el/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

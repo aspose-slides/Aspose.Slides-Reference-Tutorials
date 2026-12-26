@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 도형과 텍스트를 프로그래밍 방식으로 조작하는 방법을 알아보세요. 동적 콘텐츠로 슬라이드를 더욱 돋보이게 하세요."
-"title": "Java용 Aspose.Slides 마스터하기&#58; PowerPoint에서 고급 도형 및 텍스트 조작"
+"title": "Java용 Aspose.Slides 마스터하기: PowerPoint에서 고급 도형 및 텍스트 조작"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-shapes-text-manipulation/"
 "weight": 1
 ---

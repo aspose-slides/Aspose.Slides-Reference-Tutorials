@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarını nasıl otomatikleştireceğinizi ve geliştireceğinizi öğrenin. Bu kılavuz slaytları yüklemeyi, öğelere erişmeyi, SmartArt'ı düzenlemeyi ve metni çıkarmayı kapsar."
-"title": "Master Aspose.Slides for Java&#58; PowerPoint Manipülasyonunu ve SmartArt Düzenlemesini Otomatikleştirin"
+"title": "Master Aspose.Slides for Java: PowerPoint Manipülasyonunu ve SmartArt Düzenlemesini Otomatikleştirin"
 "url": "/tr/java/slide-management/aspose-slides-java-manipulate-ppt-presentations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการแปลงนิพจน์ทางคณิตศาสตร์ที่ซับซ้อนเป็น LaTeX อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "ส่งออกนิพจน์ทางคณิตศาสตร์ไปยัง LaTeX โดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ส่งออกนิพจน์ทางคณิตศาสตร์ไปยัง LaTeX โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/export-conversion/export-math-to-latex-aspose-slides-dotnet/"
 "weight": 1
 ---

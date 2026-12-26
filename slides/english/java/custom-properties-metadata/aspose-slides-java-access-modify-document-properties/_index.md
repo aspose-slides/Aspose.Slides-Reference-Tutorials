@@ -1,5 +1,5 @@
 ---
-title: "Access and Modify Presentation Document Properties Using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Access and Modify Presentation Document Properties Using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to efficiently access and modify presentation document properties using Aspose.Slides for Java. Perfect for automating tasks in your Java applications."
 date: "2025-04-17"
 weight: 1

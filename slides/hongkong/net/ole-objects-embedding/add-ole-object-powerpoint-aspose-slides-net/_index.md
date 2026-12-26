@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 投影片中嵌入 OLE 物件。本指南涵蓋整合、保存格式和實際應用。"
-"title": "如何使用 Aspose.Slides .NET 在 PowerPoint 中嵌入 OLE 物件&#58;開發者指南"
+"title": "如何使用 Aspose.Slides .NET 在 PowerPoint 中嵌入 OLE 物件:開發者指南"
 "url": "/zh-hant/net/ole-objects-embedding/add-ole-object-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Slides with Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Master Presentation Slides with Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to create and configure professional presentation slides using Aspose.Slides for .NET. This guide covers setup, text formatting, and best practices."
 date: "2025-04-16"
 weight: 1

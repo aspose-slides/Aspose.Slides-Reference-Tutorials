@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中新增和驗證圖表。透過本逐步指南掌握動態圖表整合。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中新增和驗證圖表&#58;綜合指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中新增和驗證圖表:綜合指南"
 "url": "/zh-hant/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

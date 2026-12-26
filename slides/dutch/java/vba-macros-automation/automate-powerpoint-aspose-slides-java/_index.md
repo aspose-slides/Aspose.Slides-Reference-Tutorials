@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Java. Deze handleiding behandelt het programmatisch laden, wijzigen en opslaan van dia's."
-"title": "Automatiseer PowerPoint-presentaties met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Automatiseer PowerPoint-presentaties met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/vba-macros-automation/automate-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

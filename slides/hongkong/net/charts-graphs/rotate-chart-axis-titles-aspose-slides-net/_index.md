@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中旋轉圖表軸標題。本指南提供了具有程式碼範例和實際應用的逐步教學。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中旋轉圖表軸標題&#58;逐步指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中旋轉圖表軸標題:逐步指南"
 "url": "/zh-hant/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

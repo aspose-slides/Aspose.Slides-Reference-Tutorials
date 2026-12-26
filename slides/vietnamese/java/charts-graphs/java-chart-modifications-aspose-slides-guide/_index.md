@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sửa đổi biểu đồ trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, sửa đổi dữ liệu và nhiều hơn nữa."
-"title": "Làm chủ các sửa đổi biểu đồ Java&#58; Hướng dẫn toàn diện về cách sử dụng Aspose.Slides cho Java"
+"title": "Làm chủ các sửa đổi biểu đồ Java: Hướng dẫn toàn diện về cách sử dụng Aspose.Slides cho Java"
 "url": "/vi/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

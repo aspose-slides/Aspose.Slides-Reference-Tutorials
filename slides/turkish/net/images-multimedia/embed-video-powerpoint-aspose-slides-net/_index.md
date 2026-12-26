@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint slaytlarına video yerleştirmeyi öğrenin. Bu kılavuz, kod örnekleriyle kurulum, uygulama ve oynatma yapılandırmasını kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint'e Video Gömme Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint'e Video Gömme Adım Adım Kılavuz"
 "url": "/tr/net/images-multimedia/embed-video-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u moeiteloos diagramlabels in uw PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor .NET. Deze uitgebreide handleiding behandelt alles, van installatie tot geavanceerde aanpassingen."
-"title": "Pas PowerPoint-grafieklabels aan met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Pas PowerPoint-grafieklabels aan met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/customize-chart-labels-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 存取和管理 PowerPoint 元資料。本指南提供了提取演示屬性的逐步說明和程式碼範例。"
-"title": "使用 Aspose.Slides for .NET&#58; 存取 PowerPoint 元資料開發者指南"
+"title": "使用 Aspose.Slides for .NET: 存取 PowerPoint 元資料開發者指南"
 "url": "/zh-hant/net/custom-properties-metadata/access-powerpoint-metadata-aspose-slides-dotnet/"
 "weight": 1
 ---

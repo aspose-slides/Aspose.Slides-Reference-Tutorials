@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как улучшить презентации, связав внешние данные Excel с Aspose.Slides для .NET. Это руководство проведет вас через настройку, конфигурирование и реализацию динамических диаграмм."
-"title": "Как настроить внешнюю книгу для диаграммы в Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Как настроить внешнюю книгу для диаграммы в Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการสร้างแผนภูมิเรดาร์แบบไดนามิกในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อการแสดงภาพข้อมูลที่มีประสิทธิภาพ"
-"title": "Aspose.Slides สำหรับ .NET&#58; วิธีการสร้างแผนภูมิเรดาร์ PowerPoint"
+"title": "Aspose.Slides สำหรับ .NET: วิธีการสร้างแผนภูมิเรดาร์ PowerPoint"
 "url": "/th/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

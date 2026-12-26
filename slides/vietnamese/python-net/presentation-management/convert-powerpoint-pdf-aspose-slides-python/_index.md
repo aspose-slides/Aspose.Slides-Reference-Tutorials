@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình PowerPoint sang PDF một cách liền mạch bằng Aspose.Slides for Python. Làm theo hướng dẫn từng bước của chúng tôi với các ví dụ về mã và ứng dụng thực tế."
-"title": "Chuyển đổi PowerPoint sang PDF bằng Aspose.Slides cho Python&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi PowerPoint sang PDF bằng Aspose.Slides cho Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/presentation-management/convert-powerpoint-pdf-aspose-slides-python/"
 "weight": 1
 ---

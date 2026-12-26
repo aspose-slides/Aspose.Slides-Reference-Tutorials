@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как создавать миниатюры фигур из слайдов PowerPoint с помощью Aspose.Slides для Java. Это пошаговое руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как создать миниатюры фигур в Java с помощью Aspose.Slides&#58; Пошаговое руководство"
+"title": "Как создать миниатюры фигур в Java с помощью Aspose.Slides: Пошаговое руководство"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-create-shape-thumbnails/"
 "weight": 1
 ---

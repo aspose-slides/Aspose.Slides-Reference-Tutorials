@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer dynamische tabellen maken en opmaken in PowerPoint-presentaties met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding voor een duidelijke, visueel aantrekkelijke datapresentatie."
-"title": "Dynamische tabellen in PowerPoint beheersen met Aspose.Slides voor Java&#58; stapsgewijze handleiding"
+"title": "Dynamische tabellen in PowerPoint beheersen met Aspose.Slides voor Java: stapsgewijze handleiding"
 "url": "/nl/java/tables/create-dynamic-tables-ppt-aspose-slides-java/"
 "weight": 1
 ---

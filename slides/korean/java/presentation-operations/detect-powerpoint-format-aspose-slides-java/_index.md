@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 다양한 PowerPoint 형식을 감지하고 관리하는 방법을 알아보세요. 호환성을 보장하고 문서 처리 프로세스를 간소화하세요."
-"title": "Java에서 Aspose.Slides를 사용하여 PowerPoint 형식 감지하기&#58; 개발자 가이드"
+"title": "Java에서 Aspose.Slides를 사용하여 PowerPoint 형식 감지하기: 개발자 가이드"
 "url": "/ko/java/presentation-operations/detect-powerpoint-format-aspose-slides-java/"
 "weight": 1
 ---

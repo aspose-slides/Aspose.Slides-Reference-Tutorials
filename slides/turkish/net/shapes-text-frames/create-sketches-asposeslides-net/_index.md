@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak standart şekillerin taslak çizimlere nasıl dönüştürüleceğini öğrenin. Bu kılavuz kurulum, uygulama ve kaydetme tekniklerini kapsar."
-"title": "Aspose.Slides&#58; ile .NET'te Çizilmiş Şekiller Oluşturun&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides: ile .NET'te Çizilmiş Şekiller Oluşturun: Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

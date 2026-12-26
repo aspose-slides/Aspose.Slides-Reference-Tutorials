@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come automatizzare la creazione di presentazioni impostando la lingua predefinita per il testo e aggiungendo forme con Aspose.Slides per .NET. Perfetto per contenuti multilingue e dinamici."
-"title": "Automatizza le presentazioni con Aspose.Slides&#58; imposta la lingua del testo e aggiungi forme per contenuti multilingue"
+"title": "Automatizza le presentazioni con Aspose.Slides: imposta la lingua del testo e aggiungi forme per contenuti multilingue"
 "url": "/it/net/shapes-text-frames/aspose-slides-net-presentation-automation-language-shapes/"
 "weight": 1
 ---

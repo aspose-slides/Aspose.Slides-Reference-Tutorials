@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách truy cập và sửa đổi các thuộc tính PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cách đọc, sửa đổi và quản lý siêu dữ liệu trình bày hiệu quả."
-"title": "Truy cập & Sửa đổi Thuộc tính PowerPoint với Aspose.Slides .NET&#58; Hướng dẫn Toàn diện"
+"title": "Truy cập & Sửa đổi Thuộc tính PowerPoint với Aspose.Slides .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/custom-properties-metadata/aspose-slides-net-access-modify-ppt-properties/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menambahkan kolom ke bingkai teks di PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Cara Menambahkan Kolom dalam Bingkai Teks Menggunakan Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Kolom dalam Bingkai Teks Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-add-columns-text-frame/"
 "weight": 1
 ---

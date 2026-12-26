@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 有效地存取和操作簡報中的投影片。本指南涵蓋設定、主要功能和效能提示。"
-"title": "掌握 Aspose.Slides .NET&#58;高效存取和操作簡報投影片"
+"title": "掌握 Aspose.Slides .NET:高效存取和操作簡報投影片"
 "url": "/zh-hant/net/slide-management/aspose-slides-net-access-manipulate-slides/"
 "weight": 1
 ---

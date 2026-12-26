@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint to HTML Using Aspose.Slides for Python&#58; With or Without Embedded Images"
+title: "Convert PowerPoint to HTML Using Aspose.Slides for Python: With or Without Embedded Images"
 description: "Learn how to convert PowerPoint presentations to HTML using Aspose.Slides for Python, with options to embed images. Perfect for enhancing web accessibility and sharing slides online."
 date: "2025-04-23"
 weight: 1

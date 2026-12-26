@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki grafiklerden dikey ve yatay eksen değerlerinin nasıl çıkarılacağını öğrenin. Bu adım adım öğreticiyi izleyin."
-"title": "Aspose.Slides for Python Kullanarak Grafik Eksen Değerleri Nasıl Çıkarılır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak Grafik Eksen Değerleri Nasıl Çıkarılır: Adım Adım Kılavuz"
 "url": "/tr/python-net/charts-graphs/extract-chart-axis-values-aspose-slides-python/"
 "weight": 1
 ---

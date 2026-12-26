@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come usare Aspose.Slides per Java per aggiungere immagini personalizzate ed eleganti effetti bicromatici come sfondi per le diapositive. Perfeziona le tue capacità di presentazione con questa guida completa."
-"title": "Master Aspose.Slides Java&#58; migliora le diapositive con effetti di sfondo bicromatico"
+"title": "Master Aspose.Slides Java: migliora le diapositive con effetti di sfondo bicromatico"
 "url": "/it/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

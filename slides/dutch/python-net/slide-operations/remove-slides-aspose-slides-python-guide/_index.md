@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je programmatisch dia's uit PowerPoint-presentaties verwijdert met Aspose.Slides voor Python. Deze uitgebreide handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe dia's te verwijderen met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Hoe dia's te verwijderen met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/slide-operations/remove-slides-aspose-slides-python-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara memperbarui tabel PowerPoint secara terprogram menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pemuatan presentasi, akses slide dan tabel, pembaruan konten, dan penyimpanan perubahan secara efisien."
-"title": "Memperbarui Tabel PowerPoint dengan Aspose.Slides di Java&#58; Panduan Lengkap"
+"title": "Memperbarui Tabel PowerPoint dengan Aspose.Slides di Java: Panduan Lengkap"
 "url": "/id/java/tables/update-powerpoint-tables-aspose-slides-java/"
 "weight": 1
 ---

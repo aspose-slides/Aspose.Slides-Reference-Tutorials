@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zmieniać tła slajdów w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem, aby skutecznie zwiększyć atrakcyjność wizualną slajdów."
-"title": "Jak ustawić kolor tła slajdu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Jak ustawić kolor tła slajdu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/formatting-styles/aspose-slides-dotnet-set-slide-background-color/"
 "weight": 1
 ---

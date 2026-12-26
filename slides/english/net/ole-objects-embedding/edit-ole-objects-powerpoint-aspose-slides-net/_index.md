@@ -1,5 +1,5 @@
 ---
-title: "Edit OLE Objects in PowerPoint Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "Edit OLE Objects in PowerPoint Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to edit OLE objects in PowerPoint presentations using Aspose.Slides .NET. This guide covers extracting, modifying, and updating embedded Excel spreadsheets within slides."
 date: "2025-04-15"
 weight: 1

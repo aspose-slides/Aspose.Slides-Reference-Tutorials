@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara memuat font eksternal menggunakan Aspose.Slides untuk Python. Panduan ini mencakup praktik terbaik, petunjuk langkah demi langkah, dan kiat performa."
-"title": "Memuat Font Eksternal dalam Presentasi Python dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Memuat Font Eksternal dalam Presentasi Python dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

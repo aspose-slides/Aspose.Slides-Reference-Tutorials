@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunum yönetimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, sunumları verimli bir şekilde yüklemeyi, değiştirmeyi ve kaydetmeyi kapsar."
-"title": "Aspose.Slides .NET&#58; ile Sunum Yönetimine İlişkin Kapsamlı Kılavuz Slaytları Yükleme ve Kaydetme"
+"title": "Aspose.Slides .NET: ile Sunum Yönetimine İlişkin Kapsamlı Kılavuz Slaytları Yükleme ve Kaydetme"
 "url": "/tr/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come aggiungere note personalizzate alle diapositive di PowerPoint utilizzando Aspose.Slides per .NET, migliorando le tue presentazioni con annotazioni personalizzate."
-"title": "Aggiungere note personalizzate alle diapositive di PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Aggiungere note personalizzate alle diapositive di PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/headers-footers-notes/add-custom-notes-ppt-aspose-slides-net/"
 "weight": 1
 ---

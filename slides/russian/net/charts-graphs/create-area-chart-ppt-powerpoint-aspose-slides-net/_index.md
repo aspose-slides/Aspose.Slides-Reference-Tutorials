@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать и проверять диаграммы с областями в PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Создание диаграммы с областями в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Создание диаграммы с областями в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/charts-graphs/create-area-chart-ppt-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Ismerje meg, hogyan automatizálhatja a szövegcserét PowerPointban az Aspose.Slides for Java használatával, növelve a termelékenységet és biztosítva a dokumentumok egységességét."
-"title": "Szövegcsere automatizálása PowerPointban az Aspose.Slides Java segítségével&#58; Teljes körű útmutató"
+"title": "Szövegcsere automatizálása PowerPointban az Aspose.Slides Java segítségével: Teljes körű útmutató"
 "url": "/hu/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

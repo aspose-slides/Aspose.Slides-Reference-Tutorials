@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tùy chỉnh tải hình ảnh trong Aspose.Slides cho các bài thuyết trình .NET, đảm bảo tính toàn vẹn và hiệu suất trực quan. Khám phá các phương pháp hay nhất để quản lý hình ảnh hiệu quả."
-"title": "Tải hình ảnh tùy chỉnh với Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện về quản lý hình ảnh trình bày"
+"title": "Tải hình ảnh tùy chỉnh với Aspose.Slides cho .NET: Hướng dẫn toàn diện về quản lý hình ảnh trình bày"
 "url": "/vi/net/images-multimedia/custom-image-loading-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

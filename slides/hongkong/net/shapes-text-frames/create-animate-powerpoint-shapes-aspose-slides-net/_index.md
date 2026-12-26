@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式在 PowerPoint 中建立和製作動畫形狀。本指南涵蓋建立自選圖形、套用變形切換以及儲存簡報。"
-"title": "使用 Aspose.Slides for .NET&#58; 建立和製作 PowerPoint 形狀動畫綜合指南"
+"title": "使用 Aspose.Slides for .NET: 建立和製作 PowerPoint 形狀動畫綜合指南"
 "url": "/zh-hant/net/shapes-text-frames/create-animate-powerpoint-shapes-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak spravovat snímky a obrázky v prezentacích PowerPointu pomocí Aspose.Slides pro Javu. Tato komplexní příručka se zabývá inicializací, přidáváním, formátováním a ukládáním snímků."
-"title": "Zvládnutí Aspose.Slides v Javě&#58; Efektivní správa snímků a obrázků"
+"title": "Zvládnutí Aspose.Slides v Javě: Efektivní správa snímků a obrázků"
 "url": "/cs/java/slide-management/aspose-slides-java-managing-slides-images/"
 "weight": 1
 ---

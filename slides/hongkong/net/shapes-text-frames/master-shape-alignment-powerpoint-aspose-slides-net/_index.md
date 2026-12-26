@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自動對齊 PowerPoint 簡報中的形狀。本指南涵蓋投影片和群組形狀的有效管理。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中掌握形狀對齊&#58;開發者指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中掌握形狀對齊:開發者指南"
 "url": "/zh-hant/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

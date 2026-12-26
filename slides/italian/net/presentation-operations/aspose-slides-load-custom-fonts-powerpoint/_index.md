@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come mantenere la coerenza del brand caricando font personalizzati nelle presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Segui questa guida per integrare efficacemente impostazioni specifiche per i font."
-"title": "Caricare presentazioni PowerPoint con font personalizzati utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Caricare presentazioni PowerPoint con font personalizzati utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

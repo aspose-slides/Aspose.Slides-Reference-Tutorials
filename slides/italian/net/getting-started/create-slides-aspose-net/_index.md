@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come creare, formattare e configurare le diapositive a livello di codice con Aspose.Slides per .NET. Questa guida copre tutto, dalla configurazione alla formattazione avanzata del testo."
-"title": "Come creare e configurare diapositive utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come creare e configurare diapositive utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/getting-started/create-slides-aspose-net/"
 "weight": 1
 ---

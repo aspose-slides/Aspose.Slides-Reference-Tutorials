@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan dan memodifikasi bentuk PowerPoint dengan Aspose.Slides for .NET. Kuasai seni otomatisasi presentasi dengan panduan mendalam ini."
-"title": "Mengotomatiskan Bentuk PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Mengotomatiskan Bentuk PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/shapes-text-frames/automate-powerpoint-shapes-aspose-slides-net/"
 "weight": 1
 ---

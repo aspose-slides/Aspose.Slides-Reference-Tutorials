@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u dynamische bellendiagrammen maakt met Aspose.Slides voor .NET. Deze handleiding behandelt installatie, configuratie en praktische toepassingen."
-"title": "Dynamische bellendiagrammen in .NET met Aspose.Slides&#58; een complete handleiding"
+"title": "Dynamische bellendiagrammen in .NET met Aspose.Slides: een complete handleiding"
 "url": "/nl/net/charts-graphs/aspose-slides-net-dynamic-bubble-charts/"
 "weight": 1
 ---

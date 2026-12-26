@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menyesuaikan properti grid di PowerPoint menggunakan Aspose.Slides untuk Python. Sempurnakan tampilan visual slide dan alur presentasi Anda dengan mudah."
-"title": "Mengoptimalkan Grid PowerPoint dengan Aspose.Slides Python&#58; Panduan Langkah demi Langkah"
+"title": "Mengoptimalkan Grid PowerPoint dengan Aspose.Slides Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

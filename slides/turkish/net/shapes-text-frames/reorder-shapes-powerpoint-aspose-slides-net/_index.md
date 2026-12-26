@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint slaytlarındaki şekilleri dinamik olarak nasıl yeniden sıralayacağınızı öğrenin. Bu kapsamlı kılavuzla şekil düzenlemede ustalaşın."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Şekilleri Yeniden Sıralama&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Şekilleri Yeniden Sıralama: Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/reorder-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
-"description": "Узнайте, как добавлять динамические эффекты нарастания и затухания звука в презентации PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает все&#58; от настройки до внедрения."
-"title": "Улучшите презентации PowerPoint&#58; добавьте плавное усиление/затухание звука с помощью Aspose.Slides для Python"
+"description": "Узнайте, как добавлять динамические эффекты нарастания и затухания звука в презентации PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает все: от настройки до внедрения."
+"title": "Улучшите презентации PowerPoint: добавьте плавное усиление/затухание звука с помощью Aspose.Slides для Python"
 "url": "/ru/python-net/images-multimedia/add-audio-fade-python-powerpoint-asposeslides/"
 "weight": 1
 ---

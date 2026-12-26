@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a criar e estilizar apresentações dinâmicas em Java usando o Aspose.Slides. Este guia aborda tudo, desde a configuração até a aplicação de efeitos visuais."
-"title": "Aspose.Slides para Java&#58; Guia passo a passo para criar e estilizar apresentações"
+"title": "Aspose.Slides para Java: Guia passo a passo para criar e estilizar apresentações"
 "url": "/pt/java/formatting-styles/aspose-slides-java-create-style-presentations/"
 "weight": 1
 ---

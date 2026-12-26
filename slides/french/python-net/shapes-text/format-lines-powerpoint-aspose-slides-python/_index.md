@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à mettre en forme les lignes de vos présentations PowerPoint avec Aspose.Slides pour Python. Améliorez l'esthétique de vos diapositives grâce à des styles de ligne personnalisables."
-"title": "Maîtriser la mise en forme des lignes dans PowerPoint avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Maîtriser la mise en forme des lignes dans PowerPoint avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

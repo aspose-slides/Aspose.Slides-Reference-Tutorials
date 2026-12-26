@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak efektivně klonovat tvary mezi snímky v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Zjednodušte si pracovní postup s touto podrobnou příručkou pro vývojáře."
-"title": "Klonování hlavních tvarů v PowerPointu pomocí Aspose.Slides pro .NET&#58; Průvodce pro vývojáře"
+"title": "Klonování hlavních tvarů v PowerPointu pomocí Aspose.Slides pro .NET: Průvodce pro vývojáře"
 "url": "/cs/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

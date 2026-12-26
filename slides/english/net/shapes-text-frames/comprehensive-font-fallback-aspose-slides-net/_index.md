@@ -1,5 +1,5 @@
 ---
-title: "Implementing Font Fallback in Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Implementing Font Fallback in Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn to implement font fallback in Aspose.Slides for .NET with our comprehensive guide. Ensure consistent document rendering across platforms using custom fallback rules."
 date: "2025-04-16"
 weight: 1

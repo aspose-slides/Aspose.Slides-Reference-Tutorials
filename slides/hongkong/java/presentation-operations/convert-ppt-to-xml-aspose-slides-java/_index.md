@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為 XML 格式。本指南涵蓋設定、轉換步驟和實際應用。"
-"title": "使用 Aspose.Slides for Java&#58; 將 PowerPoint 轉換為 XML綜合指南"
+"title": "使用 Aspose.Slides for Java: 將 PowerPoint 轉換為 XML綜合指南"
 "url": "/zh-hant/java/presentation-operations/convert-ppt-to-xml-aspose-slides-java/"
 "weight": 1
 ---

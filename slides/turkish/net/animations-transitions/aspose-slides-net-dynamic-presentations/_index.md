@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak sunumlarınızı programatik olarak nasıl geliştirebileceğinizi öğrenin; slayt ekleme ve bölüm yakınlaştırmaya odaklanın."
-"title": "Aspose.Slides ile Dinamik Sunumlar&#58; Slayt Ekleme ve .NET'te Yakınlaştırma"
+"title": "Aspose.Slides ile Dinamik Sunumlar: Slayt Ekleme ve .NET'te Yakınlaştırma"
 "url": "/tr/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

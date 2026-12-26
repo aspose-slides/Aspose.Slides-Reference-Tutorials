@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint with Python&#58; Shapes & Animations Using Aspose.Slides"
+title: "Automate PowerPoint with Python: Shapes & Animations Using Aspose.Slides"
 description: "Learn how to automate PowerPoint presentations with Python by adding shapes, text, and animations using Aspose.Slides. Elevate your presentation skills effortlessly."
 date: "2025-04-23"
 weight: 1

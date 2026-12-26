@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать и настраивать воронкообразные диаграммы в PowerPoint с помощью Aspose.Slides для .NET. Улучшите свои презентации с помощью динамической визуализации данных."
-"title": "Как создать воронкообразные диаграммы в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Как создать воронкообразные диаграммы в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

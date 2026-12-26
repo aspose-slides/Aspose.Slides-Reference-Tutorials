@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को कुशलतापूर्वक प्रबंधित, संशोधित और अनुकूलित करना सीखें। प्रस्तुति ऑब्जेक्ट को इंस्टेंटिएट करने, स्लाइड्स में हेरफेर करने और ActiveX नियंत्रणों तक पहुँचने की तकनीकों की खोज करें।"
-"title": "Aspose.Slides Java&#58; में महारत हासिल करें PowerPoint प्रस्तुतियों को प्रबंधित और अनुकूलित करें"
+"title": "Aspose.Slides Java: में महारत हासिल करें PowerPoint प्रस्तुतियों को प्रबंधित और अनुकूलित करें"
 "url": "/hi/java/slide-management/mastering-aspose-slides-java-presentation-management/"
 "weight": 1
 ---

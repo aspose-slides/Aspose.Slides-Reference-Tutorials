@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों में फ़ॉन्ट गुणों में हेरफेर करना सीखें। यह ट्यूटोरियल बेहतर प्रस्तुति डिज़ाइन के लिए फ़ॉन्ट, स्टाइल और रंग बदलने के बारे में बताता है।"
-"title": "Aspose.Slides for Java का उपयोग करके PPTX में फ़ॉन्ट गुणधर्मों को मास्टर करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PPTX में फ़ॉन्ट गुणधर्मों को मास्टर करें: एक व्यापक गाइड"
 "url": "/hi/java/shapes-text-frames/master-font-properties-aspose-slides-java/"
 "weight": 1
 ---

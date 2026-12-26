@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint टेबल टेक्स्ट फ़ॉर्मेटिंग को स्वचालित करने का तरीका जानें। इस विस्तृत ट्यूटोरियल के साथ प्रोग्रामेटिक रूप से प्रस्तुति की गुणवत्ता को बेहतर बनाएँ।"
-"title": "Aspose.Slides for Java के साथ PowerPoint टेबल टेक्स्ट फ़ॉर्मेटिंग में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java के साथ PowerPoint टेबल टेक्स्ट फ़ॉर्मेटिंग में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/tables/master-powerpoint-table-text-formatting-aspose-slides-java/"
 "weight": 1
 ---

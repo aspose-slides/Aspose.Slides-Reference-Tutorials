@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt verbeteren met grafieken en aangepaste lijnen met Aspose.Slides voor Python. Volg deze stapsgewijze handleiding voor effectieve presentatieverbeteringen."
-"title": "Verbeter PowerPoint-presentaties&#58; voeg grafieken en aangepaste lijnen toe met Aspose.Slides Python"
+"title": "Verbeter PowerPoint-presentaties: voeg grafieken en aangepaste lijnen toe met Aspose.Slides Python"
 "url": "/nl/python-net/charts-graphs/aspose-slides-python-enhance-presentations-charts-lines/"
 "weight": 1
 ---

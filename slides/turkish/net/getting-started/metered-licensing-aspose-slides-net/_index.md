@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile ölçülü lisanslamayı nasıl uygulayacağınızı öğrenin. API kullanımını etkili bir şekilde izleyin ve yönetin, maliyetleri optimize edin ve kaynak yönetimini kolaylaştırın."
-"title": "Aspose.Slides for .NET&#58;te Ölçülü Lisanslamanın Uygulanması Geliştiricinin Kılavuzu"
+"title": "Aspose.Slides for .NET:te Ölçülü Lisanslamanın Uygulanması Geliştiricinin Kılavuzu"
 "url": "/tr/net/getting-started/metered-licensing-aspose-slides-net/"
 "weight": 1
 ---

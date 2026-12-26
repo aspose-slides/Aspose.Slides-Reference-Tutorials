@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak implementovat měřené licencování s Aspose.Slides pro .NET. Efektivně monitorujte a spravujte využití API, optimalizujte náklady a zefektivněte správu zdrojů."
-"title": "Implementace měřeného licencování v Aspose.Slides pro .NET&#58; Průvodce pro vývojáře"
+"title": "Implementace měřeného licencování v Aspose.Slides pro .NET: Průvodce pro vývojáře"
 "url": "/cs/net/getting-started/metered-licensing-aspose-slides-net/"
 "weight": 1
 ---

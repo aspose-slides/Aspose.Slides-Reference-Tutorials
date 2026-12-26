@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "PowerPoint चार्ट में गतिशील लेबल के रूप में Excel सेल मानों को एकीकृत करने के लिए Aspose.Slides for .NET का उपयोग करना सीखें। चरण-दर-चरण मार्गदर्शन के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ।"
-"title": "PowerPoint चार्ट में .NET&#58; Excel सेल लेबल के लिए Aspose.Slides | चरण-दर-चरण मार्गदर्शिका"
+"title": "PowerPoint चार्ट में .NET: Excel सेल लेबल के लिए Aspose.Slides | चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

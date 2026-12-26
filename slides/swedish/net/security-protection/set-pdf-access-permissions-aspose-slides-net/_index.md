@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du ställer in åtkomstbehörigheter och lösenordsskydd för PDF-filer som skapats från PowerPoint-presentationer med Aspose.Slides för .NET. Skydda dina dokument enkelt."
-"title": "Ställ in PDF-åtkomstbehörigheter i Aspose.Slides för .NET&#5; Säkra dina dokument"
+"title": "Ställ in PDF-åtkomstbehörigheter i Aspose.Slides för .NET: Säkra dina dokument"
 "url": "/sv/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 이미지를 글머리 기호로 사용하는 방법을 알아보세요. 이 가이드에서는 프레젠테이션의 효과적인 설정, 구현 및 저장 방법을 다룹니다."
-"title": "Aspose.Slides for Java에 이미지 요점 추가하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java에 이미지 요점 추가하기: 종합 가이드"
 "url": "/ko/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

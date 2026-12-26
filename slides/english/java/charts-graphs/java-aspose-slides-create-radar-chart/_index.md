@@ -1,5 +1,5 @@
 ---
-title: "Create Radar Charts in Java Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Create Radar Charts in Java Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to create and customize radar charts in Java with Aspose.Slides. This guide covers setup, chart customization, and data configuration."
 date: "2025-04-17"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo biểu đồ bong bóng động bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Biểu đồ bong bóng động trong .NET với Aspose.Slides&#58; Hướng dẫn đầy đủ"
+"title": "Biểu đồ bong bóng động trong .NET với Aspose.Slides: Hướng dẫn đầy đủ"
 "url": "/vi/net/charts-graphs/aspose-slides-net-dynamic-bubble-charts/"
 "weight": 1
 ---

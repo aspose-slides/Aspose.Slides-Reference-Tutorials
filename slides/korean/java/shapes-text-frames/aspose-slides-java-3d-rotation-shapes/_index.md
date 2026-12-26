@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 사각형 모양에 매력적인 3D 회전 효과를 적용하고 시각적인 매력을 손쉽게 향상시키는 방법을 알아보세요."
-"title": "3D 효과 마스터하기&#58; Java용 Aspose.Slides를 사용하여 도형에 3D 회전 적용"
+"title": "3D 효과 마스터하기: Java용 Aspose.Slides를 사용하여 도형에 3D 회전 적용"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u tekstkaders in PowerPoint-presentaties roteert met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Tekstkaders roteren in PowerPoint met Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "Tekstkaders roteren in PowerPoint met Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come accedere e manipolare in modo efficiente le diapositive tramite indice nelle tue presentazioni utilizzando Aspose.Slides per Java. Semplifica il tuo flusso di lavoro con questa guida dettagliata."
-"title": "Accesso alle diapositive tramite indice utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Accesso alle diapositive tramite indice utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/slide-management/access-slide-by-index-aspose-slides-java/"
 "weight": 1
 ---

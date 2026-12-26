@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách cải thiện biểu đồ PowerPoint của bạn bằng đường viền tròn bằng Aspose.Slides .NET. Thực hiện theo hướng dẫn toàn diện này để có thiết kế bài thuyết trình hiện đại."
-"title": "Cách Thêm Đường Viền Tròn Vào Biểu Đồ PowerPoint Sử Dụng Aspose.Slides .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Đường Viền Tròn Vào Biểu Đồ PowerPoint Sử Dụng Aspose.Slides .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/charts-graphs/add-rounded-borders-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

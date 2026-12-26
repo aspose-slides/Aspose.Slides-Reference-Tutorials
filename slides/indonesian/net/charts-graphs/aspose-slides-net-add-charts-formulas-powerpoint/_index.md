@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menambahkan bagan dinamis dan rumus khusus di PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini membahas cara membuat, menyesuaikan, dan menyimpan presentasi dengan C#."
-"title": "Aspose.Slides .NET&#58; Cara Menambahkan Bagan dan Rumus Dinamis di PowerPoint"
+"title": "Aspose.Slides .NET: Cara Menambahkan Bagan dan Rumus Dinamis di PowerPoint"
 "url": "/id/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

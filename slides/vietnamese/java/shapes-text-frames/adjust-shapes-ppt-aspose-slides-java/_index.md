@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách dễ dàng điều chỉnh hình chữ nhật và hình mũi tên trong bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Cải thiện slide của bạn bằng các tùy chỉnh chuyên nghiệp một cách dễ dàng."
-"title": "Điều chỉnh hình dạng trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Điều chỉnh hình dạng trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/"
 "weight": 1
 ---

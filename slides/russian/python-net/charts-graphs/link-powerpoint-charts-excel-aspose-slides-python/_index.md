@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как связать диаграммы PowerPoint с Excel с помощью Aspose.Slides для Python. Автоматизируйте обновления данных диаграмм и создавайте динамические презентации с легкостью."
-"title": "Свяжите диаграммы PowerPoint с Excel с помощью Aspose.Slides для Python&#58; пошаговое руководство"
+"title": "Свяжите диаграммы PowerPoint с Excel с помощью Aspose.Slides для Python: пошаговое руководство"
 "url": "/ru/python-net/charts-graphs/link-powerpoint-charts-excel-aspose-slides-python/"
 "weight": 1
 ---

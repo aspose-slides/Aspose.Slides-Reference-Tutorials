@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come accedere programmaticamente ai nodi figlio in SmartArt utilizzando Aspose.Slides per Java. Migliora le tue competenze di automazione delle presentazioni e di estrazione dati."
-"title": "Accedi ai nodi figlio SmartArt con Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Accedi ai nodi figlio SmartArt con Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

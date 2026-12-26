@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 슬라이드에 텍스트를 효율적으로 추가하고 사용자 지정하는 방법을 알아보고, 시간을 절약하는 동시에 프레젠테이션을 향상시키세요."
-"title": "슬라이드 제작 마스터하기&#58; Aspose.Slides for .NET을 사용하여 .NET 슬라이드에 텍스트 추가 및 사용자 지정"
+"title": "슬라이드 제작 마스터하기: Aspose.Slides for .NET을 사용하여 .NET 슬라이드에 텍스트 추가 및 사용자 지정"
 "url": "/ko/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

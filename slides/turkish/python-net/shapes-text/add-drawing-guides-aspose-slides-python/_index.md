@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides with Python kullanarak PowerPoint'te dikey ve yatay çizim kılavuzlarının nasıl ekleneceğini öğrenin. Sunum tasarımlarınızı hassas hizalama ile geliştirin."
-"title": "Aspose.Slides ve Python Kullanarak PowerPoint'e Çizim Kılavuzları Ekleme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ve Python Kullanarak PowerPoint'e Çizim Kılavuzları Ekleme: Adım Adım Kılavuz"
 "url": "/tr/python-net/shapes-text/add-drawing-guides-aspose-slides-python/"
 "weight": 1
 ---

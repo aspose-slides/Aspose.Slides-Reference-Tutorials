@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 自動執行示範任務。探索高效閱讀、處理幻燈片和幻燈片動畫。"
-"title": "使用 Aspose.Slides for .NET&#58; 掌握簡報自動化完整指南"
+"title": "使用 Aspose.Slides for .NET: 掌握簡報自動化完整指南"
 "url": "/zh-hant/net/vba-macros-automation/mastering-presentation-automation-aspose-slides-net/"
 "weight": 1
 ---

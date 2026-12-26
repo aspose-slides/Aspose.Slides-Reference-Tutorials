@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 隱藏 PowerPoint 投影片中的形狀。本指南涵蓋了載入簡報、管理形狀以及使用替代文字控制可見性。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中隱藏形狀&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中隱藏形狀:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/hide-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

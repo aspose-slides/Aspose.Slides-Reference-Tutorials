@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come migliorare i tuoi grafici di PowerPoint con bordi arrotondati utilizzando Aspose.Slides .NET. Segui questa guida completa per un design moderno delle tue presentazioni."
-"title": "Come aggiungere bordi arrotondati ai grafici di PowerPoint utilizzando Aspose.Slides .NET&#58; una guida passo passo"
+"title": "Come aggiungere bordi arrotondati ai grafici di PowerPoint utilizzando Aspose.Slides .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/add-rounded-borders-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

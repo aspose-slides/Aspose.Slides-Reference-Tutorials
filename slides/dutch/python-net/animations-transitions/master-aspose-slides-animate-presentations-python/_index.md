@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je Aspose.Slides voor Python gebruikt om PowerPoint-presentaties programmatisch te animeren en beheren. Perfect voor het automatiseren van updates of het integreren van dia's in je software."
-"title": "Master Aspose.Slides&#58; PowerPoint-presentaties animeren in Python"
+"title": "Master Aspose.Slides: PowerPoint-presentaties animeren in Python"
 "url": "/nl/python-net/animations-transitions/master-aspose-slides-animate-presentations-python/"
 "weight": 1
 ---

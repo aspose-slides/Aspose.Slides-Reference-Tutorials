@@ -1,5 +1,5 @@
 ---
-title: "Embed Fonts in PowerPoint Using Aspose.Slides Python&#58; A Step-by-Step Guide"
+title: "Embed Fonts in PowerPoint Using Aspose.Slides Python: A Step-by-Step Guide"
 description: "Learn how to embed fonts in PowerPoint presentations using Aspose.Slides for Python to ensure consistent font display across all devices."
 date: "2025-04-24"
 weight: 1

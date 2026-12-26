@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menguasai format teks dalam tabel PowerPoint menggunakan Aspose.Slides for .NET. Tingkatkan keterbacaan dan konsistensi desain dengan tutorial langkah demi langkah."
-"title": "Menguasai Pemformatan Teks dalam Tabel PowerPoint dengan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Pemformatan Teks dalam Tabel PowerPoint dengan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables/mastering-text-formatting-powerpoint-tables-aspose-slides-dot-net/"
 "weight": 1
 ---

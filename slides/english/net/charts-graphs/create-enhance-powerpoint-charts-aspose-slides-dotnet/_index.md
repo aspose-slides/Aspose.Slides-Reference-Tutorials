@@ -1,5 +1,5 @@
 ---
-title: "Create and Enhance PowerPoint Charts with Aspose.Slides for .NET&#58; A Complete Guide"
+title: "Create and Enhance PowerPoint Charts with Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to create and enhance charts in PowerPoint presentations using Aspose.Slides for .NET. This guide covers chart creation, data manipulation, and visualization techniques."
 date: "2025-04-15"
 weight: 1

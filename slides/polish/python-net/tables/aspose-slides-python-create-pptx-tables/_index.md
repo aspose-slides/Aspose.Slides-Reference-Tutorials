@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Opanuj programowe tworzenie i dostosowywanie tabel programu PowerPoint za pomocą Aspose.Slides dla języka Python. Automatyzuj projektowanie prezentacji bez wysiłku."
-"title": "Tworzenie tabel PPTX w Pythonie przy użyciu Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Tworzenie tabel PPTX w Pythonie przy użyciu Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/python-net/tables/aspose-slides-python-create-pptx-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как соединять фигуры с помощью коннекторов с помощью Aspose.Slides для Java, улучшая свои презентации PowerPoint программными средствами."
-"title": "Мастер Aspose.Slides Java&#58; Эффективное соединение фигур в PowerPoint"
+"title": "Мастер Aspose.Slides Java: Эффективное соединение фигур в PowerPoint"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

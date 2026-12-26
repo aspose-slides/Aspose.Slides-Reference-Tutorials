@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Java용 Aspose.Slides를 사용하여 효율적으로 큰 이미지를 프레젠테이션에 삽입하고, 메모리 사용을 최적화하고, 프레젠테이션 품질을 향상시키는 방법을 알아보세요."
-"title": "Aspose.Slides for Java를 사용하여 프레젠테이션에 큰 이미지 삽입하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 프레젠테이션에 큰 이미지 삽입하기: 완벽한 가이드"
 "url": "/ko/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à créer des présentations captivantes avec Aspose.Slides pour .NET. Ce guide couvre la configuration, les animations, les transitions et l'optimisation de vos diaporamas."
-"title": "Créer des présentations attrayantes avec Aspose.Slides.NET &#58; un guide complet sur les animations et les transitions"
+"title": "Créer des présentations attrayantes avec Aspose.Slides.NET: un guide complet sur les animations et les transitions"
 "url": "/fr/net/animations-transitions/dynamic-presentations-aspose-slides-net-guide/"
 "weight": 1
 ---

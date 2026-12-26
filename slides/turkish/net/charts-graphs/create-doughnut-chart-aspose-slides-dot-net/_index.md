@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında halka grafiklerini zahmetsizce nasıl oluşturacağınızı ve özelleştireceğinizi öğrenin. Bu kapsamlı kılavuzla görsel veri sunumunuzu geliştirin."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Çörek Grafiği Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Çörek Grafiği Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/create-doughnut-chart-aspose-slides-dot-net/"
 "weight": 1
 ---

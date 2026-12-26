@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je Aspose.Slides voor Java gebruikt om dynamische vormen in PowerPoint-presentaties te maken en te verbinden. Verfraai je dia's met ellipsen, rechthoeken en verbindingslijnen."
-"title": "PowerPoint-vormen in Java onder de knie krijgen met Aspose.Slides&#58; vormen maken en verbinden voor dynamische presentaties"
+"title": "PowerPoint-vormen in Java onder de knie krijgen met Aspose.Slides: vormen maken en verbinden voor dynamische presentaties"
 "url": "/nl/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

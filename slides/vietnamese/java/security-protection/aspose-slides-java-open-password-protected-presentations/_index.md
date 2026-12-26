@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách truy cập các bài thuyết trình được bảo vệ bằng mật khẩu bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách mở bài thuyết trình được bảo vệ bằng mật khẩu trong Java với Aspose.Slides&#58; Hướng dẫn đầy đủ"
+"title": "Cách mở bài thuyết trình được bảo vệ bằng mật khẩu trong Java với Aspose.Slides: Hướng dẫn đầy đủ"
 "url": "/vi/java/security-protection/aspose-slides-java-open-password-protected-presentations/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Creating and Formatting AutoShapes in PowerPoint with Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Creating and Formatting AutoShapes in PowerPoint with Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to create and format AutoShapes in PowerPoint presentations using Aspose.Slides for .NET. This guide covers adding shapes, formatting text, and practical applications."
 date: "2025-04-16"
 weight: 1

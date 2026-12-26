@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come modificare le proprietà della griglia in PowerPoint utilizzando Aspose.Slides per Python. Migliora l'aspetto visivo e la fluidità delle tue diapositive senza sforzo."
-"title": "Ottimizzare le griglie di PowerPoint con Aspose.Slides Python&#58; una guida passo passo"
+"title": "Ottimizzare le griglie di PowerPoint con Aspose.Slides Python: una guida passo passo"
 "url": "/it/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

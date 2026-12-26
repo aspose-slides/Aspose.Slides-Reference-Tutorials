@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a mejorar sus diapositivas de presentación con Aspose.Slides para Java. Acceda y modifique los formatos de relleno y línea mediante programación con esta guía completa."
-"title": "Formato de diapositivas de diseño maestro en Aspose.Slides Java&#58; acceso y modificación de formatos de relleno y línea"
+"title": "Formato de diapositivas de diseño maestro en Aspose.Slides Java: acceso y modificación de formatos de relleno y línea"
 "url": "/es/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

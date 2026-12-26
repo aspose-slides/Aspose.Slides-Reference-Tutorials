@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak zautomatyzować formatowanie ramki tekstowej w programie PowerPoint za pomocą Aspose.Slides dla Pythona. Zwiększ produktywność i precyzję dzięki naszemu przewodnikowi krok po kroku."
-"title": "Zautomatyzuj formatowanie ramki tekstowej programu PowerPoint za pomocą Aspose.Slides&#58; Kompleksowy przewodnik po języku Python"
+"title": "Zautomatyzuj formatowanie ramki tekstowej programu PowerPoint za pomocą Aspose.Slides: Kompleksowy przewodnik po języku Python"
 "url": "/pl/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

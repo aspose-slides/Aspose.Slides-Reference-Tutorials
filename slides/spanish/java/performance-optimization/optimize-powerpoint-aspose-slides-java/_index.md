@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a optimizar sus presentaciones de PowerPoint eliminando las diapositivas maestras y de diseño no utilizadas con Aspose.Slides en Java. Mejore el rendimiento, reduzca el tamaño de los archivos y mejore la eficiencia al compartir."
-"title": "Optimice presentaciones de PowerPoint con Aspose.Slides Java&#58; reduzca el tamaño de archivo y mejore el rendimiento"
+"title": "Optimice presentaciones de PowerPoint con Aspose.Slides Java: reduzca el tamaño de archivo y mejore el rendimiento"
 "url": "/es/java/performance-optimization/optimize-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

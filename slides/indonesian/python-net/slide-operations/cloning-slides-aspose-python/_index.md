@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengkloning slide antarbagian dalam presentasi secara efisien menggunakan Aspose.Slides untuk Python. Ikuti panduan langkah demi langkah ini untuk meningkatkan keterampilan manajemen presentasi Anda."
-"title": "Cara Mengkloning Slide di Seluruh Bagian Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Mengkloning Slide di Seluruh Bagian Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/slide-operations/cloning-slides-aspose-python/"
 "weight": 1
 ---

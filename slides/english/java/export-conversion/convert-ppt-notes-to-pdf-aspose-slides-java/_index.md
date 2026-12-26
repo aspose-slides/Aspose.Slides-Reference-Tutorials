@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint Notes to PDF Using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Convert PowerPoint Notes to PDF Using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to effortlessly convert PowerPoint slide notes into PDFs using Aspose.Slides for Java. Streamline your workflow with this step-by-step guide."
 date: "2025-04-17"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 역동적인 프레젠테이션을 만드는 방법을 알아보세요. 이 가이드에서는 설정, 슬라이드 사용자 지정, PPTX 형식으로 저장하는 방법을 다룹니다."
-"title": "Aspose.Slides for Java를 활용한 PowerPoint 제작 마스터하기&#58; 단계별 가이드"
+"title": "Aspose.Slides for Java를 활용한 PowerPoint 제작 마스터하기: 단계별 가이드"
 "url": "/ko/java/getting-started/create-powerpoint-aspose-slides-java-guide/"
 "weight": 1
 ---

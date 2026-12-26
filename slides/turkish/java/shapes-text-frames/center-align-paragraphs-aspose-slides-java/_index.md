@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Bu detaylı Java eğitimiyle, güçlü Aspose.Slides kütüphanesini kullanarak PowerPoint sunumlarında paragrafları nasıl ortalayacağınızı öğrenin. Metin hizalamasında zahmetsizce ustalaşın!"
-"title": "Aspose.Slides for Java Kullanarak PowerPoint'te Paragrafları Ortaya Hizalama&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak PowerPoint'te Paragrafları Ortaya Hizalama: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

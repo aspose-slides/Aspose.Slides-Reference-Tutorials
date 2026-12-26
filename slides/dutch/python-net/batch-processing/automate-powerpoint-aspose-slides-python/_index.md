@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python. Deze handleiding behandelt batchverwerking, het programmatisch toevoegen van dia's en het optimaliseren van je workflow met gedetailleerde codevoorbeelden."
-"title": "Automatiseer PowerPoint-presentaties met Aspose.Slides Python&#58; een handleiding voor batchverwerking"
+"title": "Automatiseer PowerPoint-presentaties met Aspose.Slides Python: een handleiding voor batchverwerking"
 "url": "/nl/python-net/batch-processing/automate-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

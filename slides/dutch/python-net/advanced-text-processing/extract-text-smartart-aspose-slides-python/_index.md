@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe u tekst uit SmartArt-afbeeldingen in PowerPoint-presentaties kunt extraheren met Aspose.Slides voor Python met behulp van deze gedetailleerde handleiding."
-"title": "Tekst uit SmartArt halen in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Tekst uit SmartArt halen in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/advanced-text-processing/extract-text-smartart-aspose-slides-python/"
 "weight": 1
 ---

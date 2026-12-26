@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u efficiënt dia's in presentaties kunt openen en bewerken met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, belangrijkste functies en prestatietips."
-"title": "Master Aspose.Slides .NET&#58; efficiënte toegang tot en manipulatie van presentatieslides"
+"title": "Master Aspose.Slides .NET: efficiënte toegang tot en manipulatie van presentatieslides"
 "url": "/nl/net/slide-management/aspose-slides-net-access-manipulate-slides/"
 "weight": 1
 ---

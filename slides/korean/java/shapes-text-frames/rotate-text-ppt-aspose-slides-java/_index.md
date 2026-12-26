@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드의 텍스트를 회전하는 방법을 알아보세요. 단계별 가이드를 따라 프레젠테이션을 창의적으로 개선해 보세요."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 텍스트 회전하기&#58; 포괄적인 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 텍스트 회전하기: 포괄적인 가이드"
 "url": "/ko/java/shapes-text-frames/rotate-text-ppt-aspose-slides-java/"
 "weight": 1
 ---

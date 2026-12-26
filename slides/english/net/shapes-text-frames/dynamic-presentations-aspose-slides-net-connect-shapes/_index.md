@@ -1,5 +1,5 @@
 ---
-title: "Connecting Shapes in Aspose.Slides .NET&#58; Dynamic Presentation Techniques"
+title: "Connecting Shapes in Aspose.Slides .NET: Dynamic Presentation Techniques"
 description: "Learn how to connect and add shapes dynamically using Aspose.Slides for .NET. Enhance your presentations with precise shape connections."
 date: "2025-04-15"
 weight: 1

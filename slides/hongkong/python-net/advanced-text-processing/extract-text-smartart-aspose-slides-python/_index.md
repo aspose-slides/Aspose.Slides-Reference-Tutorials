@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "透過本詳細指南了解如何使用 Aspose.Slides for Python 從 PowerPoint 簡報中的 SmartArt 圖形中擷取文字。"
-"title": "使用 Aspose.Slides for Python 從 PowerPoint 中的 SmartArt 擷取文字&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 從 PowerPoint 中的 SmartArt 擷取文字:綜合指南"
 "url": "/zh-hant/python-net/advanced-text-processing/extract-text-smartart-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách so sánh các slide master trên các bài thuyết trình bằng Aspose.Slides for Java. Đảm bảo tính nhất quán và đồng nhất trong thiết kế PowerPoint của bạn với hướng dẫn chi tiết này."
-"title": "Làm chủ việc so sánh slide trong Java với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc so sánh slide trong Java với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/slide-management/aspose-slides-java-slide-comparison-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengatur ulang slide PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pengaturan, penerapan kode, dan aplikasi praktis."
-"title": "Mengubah Posisi Slide dengan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Mengubah Posisi Slide dengan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/slide-management/change-slide-positions-aspose-slides-java/"
 "weight": 1
 ---

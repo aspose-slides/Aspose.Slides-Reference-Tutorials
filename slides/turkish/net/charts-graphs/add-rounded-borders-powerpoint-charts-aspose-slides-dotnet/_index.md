@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides .NET kullanarak PowerPoint grafiklerinizi yuvarlatılmış kenarlıklarla nasıl geliştireceğinizi öğrenin. Modern bir sunum tasarımı için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint Grafiklerine Yuvarlatılmış Kenarlıklar Nasıl Eklenir Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint Grafiklerine Yuvarlatılmış Kenarlıklar Nasıl Eklenir Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/add-rounded-borders-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

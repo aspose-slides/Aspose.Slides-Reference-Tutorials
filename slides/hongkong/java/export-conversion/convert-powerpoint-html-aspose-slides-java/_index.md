@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為適合網路的 HTML。透過這份綜合指南增強可近性和協作性。"
-"title": "如何使用 Aspose.Slides for Java 將 PowerPoint 轉換為 HTML&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Java 將 PowerPoint 轉換為 HTML:逐步指南"
 "url": "/zh-hant/java/export-conversion/convert-powerpoint-html-aspose-slides-java/"
 "weight": 1
 ---

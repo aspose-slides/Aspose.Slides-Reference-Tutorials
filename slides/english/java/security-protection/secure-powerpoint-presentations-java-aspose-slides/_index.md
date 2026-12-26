@@ -1,5 +1,5 @@
 ---
-title: "Secure PowerPoint Presentations in Java&#58; Directory Management and Password Encryption with Aspose.Slides"
+title: "Secure PowerPoint Presentations in Java: Directory Management and Password Encryption with Aspose.Slides"
 description: "Learn how to secure your PowerPoint presentations using Java and Aspose.Slides, including directory management and password encryption. Ideal for protecting sensitive data."
 date: "2025-04-17"
 weight: 1

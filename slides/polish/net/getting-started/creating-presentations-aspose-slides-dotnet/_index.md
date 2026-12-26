@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak programowo tworzyć, zarządzać i zapisywać prezentacje za pomocą Aspose.Slides dla platformy .NET. Usprawnij przepływy pracy w projektach .NET dzięki temu szczegółowemu przewodnikowi."
-"title": "Jak tworzyć prezentacje za pomocą Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak tworzyć prezentacje za pomocą Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/creating-presentations-aspose-slides-dotnet/"
 "weight": 1
 ---

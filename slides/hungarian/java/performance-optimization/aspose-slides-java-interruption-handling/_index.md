@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan kezeld szabályosan a megszakításokat az Aspose.Slides Java-ban megszakítási tokenek használatával. Optimalizáld a teljesítményt és javítsd a felhasználói élményt átfogó útmutatónkkal."
-"title": "Aspose.Slides Java&#5; Megszakítási tokenek implementálása a kecses feladatkezeléshez"
+"title": "Aspose.Slides Java: Megszakítási tokenek implementálása a kecses feladatkezeléshez"
 "url": "/hu/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan penambahan bentuk garis ke slide PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan ini untuk petunjuk dan kiat langkah demi langkah."
-"title": "Cara Menambahkan Bentuk Garis ke Slide PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Bentuk Garis ke Slide PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/add-line-shape-pptx-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer grafieken maken en aanpassen in .NET met Aspose.Slides. Deze handleiding behandelt geclusterde kolomdiagrammen, gegevenslabels en vormen voor verbeterde presentaties."
-"title": "Maak aangepaste grafieken in .NET met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Maak aangepaste grafieken in .NET met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/create-custom-charts-net-aspose-slides/"
 "weight": 1
 ---

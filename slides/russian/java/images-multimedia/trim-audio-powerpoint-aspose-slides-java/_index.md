@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как легко обрезать аудиоклипы в презентациях PowerPoint с помощью Aspose.Slides для Java. Улучшите свой мультимедийный контент с помощью нашего пошагового руководства."
-"title": "Обрезка звука в PowerPoint с помощью Aspose.Slides для Java&#58; Подробное руководство"
+"title": "Обрезка звука в PowerPoint с помощью Aspose.Slides для Java: Подробное руководство"
 "url": "/ru/java/images-multimedia/trim-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

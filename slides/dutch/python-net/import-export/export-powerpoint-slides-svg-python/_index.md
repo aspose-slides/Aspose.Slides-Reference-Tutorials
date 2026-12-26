@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-dia's exporteert naar hoogwaardige SVG-bestanden met Aspose.Slides voor Python. Deze stapsgewijze handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "PowerPoint-dia's exporteren naar SVG met Python&#58; een complete gids met Aspose.Slides"
+"title": "PowerPoint-dia's exporteren naar SVG met Python: een complete gids met Aspose.Slides"
 "url": "/nl/python-net/import-export/export-powerpoint-slides-svg-python/"
 "weight": 1
 ---

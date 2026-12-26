@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET ile dizin kurulumu ve köprü metni yönetimi de dahil olmak üzere PowerPoint sunumlarının nasıl otomatikleştirileceğini öğrenin."
-"title": "Aspose.Slides .NET&#58; Sunumlarda Dizin ve Köprü Bağlantısı İşlevselliğini Yönetme"
+"title": "Aspose.Slides .NET: Sunumlarda Dizin ve Köprü Bağlantısı İşlevselliğini Yönetme"
 "url": "/tr/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как легко создавать и настраивать кольцевые диаграммы в презентациях PowerPoint с помощью Aspose.Slides для .NET. Улучшите визуальное представление данных с помощью этого всеобъемлющего руководства."
-"title": "Как создать кольцевую диаграмму в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Как создать кольцевую диаграмму в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/charts-graphs/create-doughnut-chart-aspose-slides-dot-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak wdrożyć licencjonowanie licznikowe za pomocą Aspose.Slides dla .NET. Monitoruj i zarządzaj wykorzystaniem interfejsu API w sposób efektywny, optymalizuj koszty i usprawniaj zarządzanie zasobami."
-"title": "Wdrażanie licencjonowania licznikowego w Aspose.Slides dla .NET&#58; Podręcznik programisty"
+"title": "Wdrażanie licencjonowania licznikowego w Aspose.Slides dla .NET: Podręcznik programisty"
 "url": "/pl/net/getting-started/metered-licensing-aspose-slides-net/"
 "weight": 1
 ---

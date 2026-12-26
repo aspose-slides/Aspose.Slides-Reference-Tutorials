@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à utiliser Aspose.Slides pour .NET pour gérer des présentations avec des polices personnalisées, générer des vignettes et exporter au format PDF/XPS. Idéal pour garantir la cohérence entre les plateformes."
-"title": "Maîtrisez Aspose.Slides .NET &#58; chargez et exportez efficacement des présentations avec des polices personnalisées"
+"title": "Maîtrisez Aspose.Slides .NET: chargez et exportez efficacement des présentations avec des polices personnalisées"
 "url": "/fr/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

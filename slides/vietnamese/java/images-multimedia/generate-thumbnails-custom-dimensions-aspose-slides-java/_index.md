@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo hiệu quả hình ảnh thu nhỏ có kích thước tùy chỉnh từ các slide thuyết trình bằng Aspose.Slides cho Java, kèm theo hướng dẫn thiết lập và triển khai chi tiết."
-"title": "Tạo hình thu nhỏ kích thước tùy chỉnh trong Java bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Tạo hình thu nhỏ kích thước tùy chỉnh trong Java bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/images-multimedia/generate-thumbnails-custom-dimensions-aspose-slides-java/"
 "weight": 1
 ---

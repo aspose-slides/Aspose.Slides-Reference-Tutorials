@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Pythonを使って、図形をパターンで塗りつぶす方法を学びましょう。この包括的なガイドでは、セットアップ、実装、そして実践的な応用方法を網羅しています。"
-"title": "Aspose.Slides for Pythonでパターンを使って図形を塗りつぶす&#58; プレゼンテーションを強化するための完全ガイド"
+"title": "Aspose.Slides for Pythonでパターンを使って図形を塗りつぶす: プレゼンテーションを強化するための完全ガイド"
 "url": "/ja/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как улучшить презентации PowerPoint с помощью диаграмм и пользовательских линий с помощью Aspose.Slides для Python. Следуйте этому пошаговому руководству для эффективного улучшения презентаций."
-"title": "Улучшите презентации PowerPoint&#58; добавьте диаграммы и пользовательские линии с помощью Aspose.Slides Python"
+"title": "Улучшите презентации PowerPoint: добавьте диаграммы и пользовательские линии с помощью Aspose.Slides Python"
 "url": "/ru/python-net/charts-graphs/aspose-slides-python-enhance-presentations-charts-lines/"
 "weight": 1
 ---

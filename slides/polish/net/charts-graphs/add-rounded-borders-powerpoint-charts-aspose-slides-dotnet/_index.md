@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak ulepszyć wykresy PowerPoint za pomocą zaokrąglonych obramowań, korzystając z Aspose.Slides .NET. Postępuj zgodnie z tym kompleksowym przewodnikiem po nowoczesnym projekcie prezentacji."
-"title": "Jak dodać zaokrąglone obramowania do wykresów programu PowerPoint za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać zaokrąglone obramowania do wykresów programu PowerPoint za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/add-rounded-borders-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a agregar y validar gráficos en sus presentaciones de PowerPoint con Aspose.Slides para .NET. Domine la integración dinámica de gráficos con esta guía paso a paso."
-"title": "Agregar y validar gráficos en PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Agregar y validar gráficos en PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u de bewerking van SmartArt-diagrammen in PowerPoint kunt automatiseren met Aspose.Slides voor .NET. Deze handleiding behandelt het eenvoudig laden, wijzigen en opslaan van presentaties."
-"title": "Master Aspose.Slides .NET&#58; SmartArt bewerken en manipuleren in PowerPoint-presentaties"
+"title": "Master Aspose.Slides .NET: SmartArt bewerken en manipuleren in PowerPoint-presentaties"
 "url": "/nl/net/smart-art-diagrams/aspose-slides-net-smartart-presentation-editing/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a usar Aspose.Slides para Java para crear presentaciones atractivas con gráficos y formato personalizados. Siga esta guía completa para profesionales y educadores."
-"title": "Cree presentaciones atractivas con Aspose.Slides para Java&#58; una guía completa sobre formato y estilos"
+"title": "Cree presentaciones atractivas con Aspose.Slides para Java: una guía completa sobre formato y estilos"
 "url": "/es/java/formatting-styles/aspose-slides-java-engaging-presentations-guide/"
 "weight": 1
 ---

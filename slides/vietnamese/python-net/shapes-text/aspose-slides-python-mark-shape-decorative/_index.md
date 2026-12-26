@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách đánh dấu hiệu quả các hình dạng trang trí bằng Aspose.Slides cho Python. Nâng cao bài thuyết trình của bạn bằng các thành phần thiết kế ổn định."
-"title": "Cách đánh dấu hình dạng là trang trí trong Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Cách đánh dấu hình dạng là trang trí trong Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/aspose-slides-python-mark-shape-decorative/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Java untuk mengekstrak objek OLE dari slide PowerPoint, mengoptimalkan alur kerja Anda dengan file yang disematkan, dan meningkatkan manajemen presentasi."
-"title": "Aspose.Slides Java&#58; Mengekstrak dan Mengelola Objek OLE dari Presentasi PowerPoint"
+"title": "Aspose.Slides Java: Mengekstrak dan Mengelola Objek OLE dari Presentasi PowerPoint"
 "url": "/id/java/ole-objects-embedding/aspose-slides-java-extract-ole-objects/"
 "weight": 1
 ---

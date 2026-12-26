@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je de kleuren van cirkeldiagrammen in Python kunt aanpassen met Aspose.Slides. Verbeter je datavisualisatievaardigheden en laat je presentaties opvallen."
-"title": "Hoe u de kleuren van cirkeldiagrammen in Python kunt wijzigen met behulp van Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Hoe u de kleuren van cirkeldiagrammen in Python kunt wijzigen met behulp van Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/python-net/charts-graphs/aspose-slides-python-change-pie-chart-series-colors/"
 "weight": 1
 ---

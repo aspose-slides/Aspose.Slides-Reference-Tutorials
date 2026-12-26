@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách áp dụng hiệu ứng chuyển tiếp slide động theo chương trình trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET, tăng cường tính hấp dẫn và tính nhất quán về mặt hình ảnh."
-"title": "Làm chủ hiệu ứng chuyển tiếp slide trong PowerPoint với Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hiệu ứng chuyển tiếp slide trong PowerPoint với Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/animations-transitions/mastering-slide-transitions-aspose-slides-net/"
 "weight": 1
 ---

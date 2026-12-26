@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 有效管理 PowerPoint 檔案。保護簡報、優化效能並輕鬆處理各種格式。"
-"title": "使用 Aspose.Slides for Java 掌握 PPT 檔案管理&#58;安全性與效能最佳化"
+"title": "使用 Aspose.Slides for Java 掌握 PPT 檔案管理:安全性與效能最佳化"
 "url": "/zh-hant/java/presentation-operations/master-ppt-file-management-aspose-slides-java/"
 "weight": 1
 ---

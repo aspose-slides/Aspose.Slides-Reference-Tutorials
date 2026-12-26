@@ -1,5 +1,5 @@
 ---
-title: "Set PDF Access Permissions in Aspose.Slides for .NET&#58; Secure Your Documents"
+title: "Set PDF Access Permissions in Aspose.Slides for .NET: Secure Your Documents"
 description: "Learn how to set access permissions and password protection for PDFs created from PowerPoint presentations using Aspose.Slides for .NET. Secure your documents with ease."
 date: "2025-04-15"
 weight: 1

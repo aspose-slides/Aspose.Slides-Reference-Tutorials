@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come automatizzare la creazione di grafici utilizzando Aspose.Slides per Python. Questa guida illustra l'installazione, la creazione di grafici a colonne raggruppate, la convalida dei layout e il recupero delle dimensioni dell'area del grafico."
-"title": "Automatizza la creazione di grafici con Aspose.Slides in Python&#58; una guida completa per creare e convalidare grafici"
+"title": "Automatizza la creazione di grafici con Aspose.Slides in Python: una guida completa per creare e convalidare grafici"
 "url": "/it/python-net/charts-graphs/aspose-slides-python-chart-automation/"
 "weight": 1
 ---

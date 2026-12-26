@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีปรับปรุงงานนำเสนอ PowerPoint ของคุณโดยเชี่ยวชาญการปรับเปลี่ยนแบบอักษรโดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคู่มือนี้เพื่อปรับปรุงการอ่านและการมีส่วนร่วม"
-"title": "เรียนรู้ฟอนต์ PowerPoint อย่างเชี่ยวชาญ&#58; คู่มือฉบับสมบูรณ์ในการแก้ไขย่อหน้าด้วย Aspose.Slides .NET"
+"title": "เรียนรู้ฟอนต์ PowerPoint อย่างเชี่ยวชาญ: คู่มือฉบับสมบูรณ์ในการแก้ไขย่อหน้าด้วย Aspose.Slides .NET"
 "url": "/th/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

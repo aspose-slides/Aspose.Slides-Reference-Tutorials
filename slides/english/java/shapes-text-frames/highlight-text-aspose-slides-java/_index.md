@@ -1,5 +1,5 @@
 ---
-title: "Highlight Text in PowerPoint Slides Using Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "Highlight Text in PowerPoint Slides Using Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to automate text highlighting in PowerPoint presentations using Aspose.Slides for Java. Follow this step-by-step guide to enhance your slides effortlessly."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 将 Excel 单元格值集成为 PowerPoint 图表中的动态标签。循序渐进的指导助您提升演示文稿的呈现效果。"
-"title": "Aspose.Slides for .NET&#58; PowerPoint 图表中的 Excel 单元格标签 | 分步指南"
+"title": "Aspose.Slides for .NET: PowerPoint 图表中的 Excel 单元格标签 | 分步指南"
 "url": "/zh/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

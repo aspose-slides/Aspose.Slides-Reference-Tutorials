@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-eigenschappen efficiënt kunt bijwerken met Aspose.Slides voor .NET. Stroomlijn uw workflow met consistente metadata in al uw presentaties."
-"title": "PowerPoint-eigenschappen bijwerken met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "PowerPoint-eigenschappen bijwerken met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/custom-properties-metadata/update-powerpoint-properties-aspose-slides-net/"
 "weight": 1
 ---

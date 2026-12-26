@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как управлять слайдами и изображениями в презентациях PowerPoint с помощью Aspose.Slides для Java. Это всеобъемлющее руководство охватывает инициализацию, добавление, форматирование и сохранение слайдов."
-"title": "Освоение Aspose.Slides Java&#58; Эффективное управление слайдами и изображениями"
+"title": "Освоение Aspose.Slides Java: Эффективное управление слайдами и изображениями"
 "url": "/ru/java/slide-management/aspose-slides-java-managing-slides-images/"
 "weight": 1
 ---

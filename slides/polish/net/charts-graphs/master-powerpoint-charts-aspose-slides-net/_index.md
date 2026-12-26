@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć dynamiczne wykresy PowerPoint przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje wszystko, od konfiguracji po dostosowywanie."
-"title": "Opanuj wykresy PowerPoint dzięki Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj wykresy PowerPoint dzięki Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/master-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

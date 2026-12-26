@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ प्रोग्रामेटिक रूप से प्रेजेंटेशन बनाना और कस्टमाइज़ करना सीखें। आकृतियाँ जोड़ना, फ़ॉर्मेट करना और अपने काम को कुशलतापूर्वक सहेजना सीखें।"
-"title": "Aspose.Slides Java&#58; आसानी से प्रस्तुतियाँ बनाएँ और अनुकूलित करें"
+"title": "Aspose.Slides Java: आसानी से प्रस्तुतियाँ बनाएँ और अनुकूलित करें"
 "url": "/hi/java/getting-started/aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

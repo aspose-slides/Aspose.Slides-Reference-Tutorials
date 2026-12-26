@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a incrustar fuentes personalizadas en archivos HTML de presentaciones de PowerPoint con Aspose.Slides para .NET. Garantice una tipografía consistente y mejore sus presentaciones web."
-"title": "Incrustar fuentes personalizadas en HTML con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Incrustar fuentes personalizadas en HTML con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

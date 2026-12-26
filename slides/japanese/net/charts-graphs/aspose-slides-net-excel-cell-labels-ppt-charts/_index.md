@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、Excel セルの値を PowerPoint グラフの動的なラベルとして統合する方法を学びます。ステップバイステップのガイドで、プレゼンテーションの質を高めましょう。"
-"title": "Aspose.Slides for .NET&#58; PowerPoint グラフの Excel セル ラベル | ステップバイステップ ガイド"
+"title": "Aspose.Slides for .NET: PowerPoint グラフの Excel セル ラベル | ステップバイステップ ガイド"
 "url": "/ja/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

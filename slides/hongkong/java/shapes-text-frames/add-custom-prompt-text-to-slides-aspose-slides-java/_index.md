@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動向 PowerPoint 投影片新增自訂提示文字。使用此綜合指南簡化您的簡報更新。"
-"title": "使用 Aspose.Slides Java 為 PowerPoint 投影片新增自訂提示文字&#58;逐步指南"
+"title": "使用 Aspose.Slides Java 為 PowerPoint 投影片新增自訂提示文字:逐步指南"
 "url": "/zh-hant/java/shapes-text-frames/add-custom-prompt-text-to-slides-aspose-slides-java/"
 "weight": 1
 ---

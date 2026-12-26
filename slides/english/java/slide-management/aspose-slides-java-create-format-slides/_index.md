@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java Tutorial&#58; Create & Format Slides Programmatically"
+title: "Aspose.Slides Java Tutorial: Create & Format Slides Programmatically"
 description: "Master creating and formatting slides in Java using Aspose.Slides. This tutorial covers setup, slide creation, text formatting, and saving presentations."
 date: "2025-04-18"
 weight: 1

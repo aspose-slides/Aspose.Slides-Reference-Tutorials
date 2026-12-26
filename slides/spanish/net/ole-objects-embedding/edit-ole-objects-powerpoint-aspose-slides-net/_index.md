@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a editar objetos OLE en presentaciones de PowerPoint con Aspose.Slides .NET. Esta guía explica cómo extraer, modificar y actualizar hojas de cálculo de Excel incrustadas en las diapositivas."
-"title": "Editar objetos OLE en PowerPoint con Aspose.Slides .NET&#58; Guía paso a paso"
+"title": "Editar objetos OLE en PowerPoint con Aspose.Slides .NET: Guía paso a paso"
 "url": "/es/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

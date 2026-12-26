@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come creare e salvare organigrammi professionali in PowerPoint con Aspose.Slides per Python. Questa guida illustra la configurazione, l'implementazione e la risoluzione dei problemi."
-"title": "Come creare un organigramma usando Aspose.Slides per Python&#58; una guida passo passo"
+"title": "Come creare un organigramma usando Aspose.Slides per Python: una guida passo passo"
 "url": "/it/python-net/smart-art-diagrams/create-organization-chart-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je merkconsistentie behoudt door HTML-headers aan te passen en lettertypen in te sluiten met Aspose.Slides voor Java. Volg deze stapsgewijze tutorial."
-"title": "Aangepaste HTML-header en lettertype-insluiting in Java met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Aangepaste HTML-header en lettertype-insluiting in Java met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

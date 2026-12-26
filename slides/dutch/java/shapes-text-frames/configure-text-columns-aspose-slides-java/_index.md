@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u tekstkolommen efficiënt configureert in Aspose.Slides voor Java. Deze stapsgewijze handleiding behandelt het toevoegen van tekstkaders, het instellen van kolomaantallen en -afstand, en het opslaan van presentaties."
-"title": "Hoe u tekstkolommen in Aspose.Slides voor Java configureert&#58; een stapsgewijze handleiding"
+"title": "Hoe u tekstkolommen in Aspose.Slides voor Java configureert: een stapsgewijze handleiding"
 "url": "/nl/java/shapes-text-frames/configure-text-columns-aspose-slides-java/"
 "weight": 1
 ---

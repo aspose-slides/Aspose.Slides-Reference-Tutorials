@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a insertar audio en diapositivas de PowerPoint con Aspose.Slides para Java, mejorando la interactividad y el profesionalismo de sus presentaciones."
-"title": "Incrustar audio en PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Incrustar audio en PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/images-multimedia/embed-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
-"description": "Lär dig hur du effektivt kommer åt specifika bilder i en PowerPoint-presentation med hjälp av deras unika ID&#58;n med Aspose.Slides för Java. Effektivisera dina bildhanteringsuppgifter."
-"title": "Åtkomst till PowerPoint-bilder via ID med hjälp av Aspose.Slides Java &#5; En omfattande guide"
+"description": "Lär dig hur du effektivt kommer åt specifika bilder i en PowerPoint-presentation med hjälp av deras unika ID:n med Aspose.Slides för Java. Effektivisera dina bildhanteringsuppgifter."
+"title": "Åtkomst till PowerPoint-bilder via ID med hjälp av Aspose.Slides Java: En omfattande guide"
 "url": "/sv/java/slide-management/access-powerpoint-slides-id-aspose-slides-java/"
 "weight": 1
 ---

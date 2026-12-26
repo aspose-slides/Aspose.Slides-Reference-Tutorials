@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u PDF-documenten kunt beveiligen met toegangsrechten met Aspose.Slides in Python. Beheer wachtwoordbeveiliging en afdrukbeperkingen effectief."
-"title": "PDF-toegangsrechten instellen met Aspose.Slides in Python&#58; een uitgebreide handleiding"
+"title": "PDF-toegangsrechten instellen met Aspose.Slides in Python: een uitgebreide handleiding"
 "url": "/nl/python-net/security-protection/set-pdf-access-permissions-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Create SmartArt in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Create SmartArt in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to create and customize SmartArt shapes in PowerPoint with Aspose.Slides for Python. Follow our step-by-step guide to enhance your presentations."
 date: "2025-04-23"
 weight: 1

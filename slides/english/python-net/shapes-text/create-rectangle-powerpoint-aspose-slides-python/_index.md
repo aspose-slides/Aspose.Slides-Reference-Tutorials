@@ -1,5 +1,5 @@
 ---
-title: "Create a Rectangle in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Create a Rectangle in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to automate the creation of rectangles in PowerPoint presentations with Aspose.Slides for Python. Enhance your slideshows effortlessly."
 date: "2025-04-23"
 weight: 1

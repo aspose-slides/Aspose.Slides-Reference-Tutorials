@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как автоматизировать презентации PowerPoint с помощью Aspose.Slides для .NET, включая настройку каталогов и управление гиперссылками."
-"title": "Aspose.Slides .NET&#58; Освоение функциональности каталогов и гиперссылок в презентациях"
+"title": "Aspose.Slides .NET: Освоение функциональности каталогов и гиперссылок в презентациях"
 "url": "/ru/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

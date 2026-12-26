@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a implementar y recuperar hipervínculos de macros en Aspose.Slides para Java con esta guía paso a paso. Mejore la interactividad de sus presentaciones hoy mismo."
-"title": "Implementar y recuperar hipervínculos de macros en Aspose.Slides para Java&#58; una guía completa"
+"title": "Implementar y recuperar hipervínculos de macros en Aspose.Slides para Java: una guía completa"
 "url": "/es/java/vba-macros-automation/implement-retrieve-macro-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u kleurenafbeeldingen kunt converteren naar zwart-wit TIFF-bestanden met Aspose.Slides voor .NET. Volg deze stapsgewijze tutorial om de beeldverwerking in uw projecten te verbeteren."
-"title": "Converteer kleurenafbeeldingen naar zwart-wit TIFF met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Converteer kleurenafbeeldingen naar zwart-wit TIFF met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-multimedia/convert-color-images-black-white-tiff-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come creare word art dinamiche ed eleganti per PowerPoint utilizzando Aspose.Slides per Python. Arricchisci le tue presentazioni con accattivanti effetti di testo."
-"title": "Crea splendide Word Art per PowerPoint con Aspose.Slides per Python&#58; una guida passo passo"
+"title": "Crea splendide Word Art per PowerPoint con Aspose.Slides per Python: una guida passo passo"
 "url": "/it/python-net/shapes-text/create-powerpoint-word-art-aspose-slides-python-guide/"
 "weight": 1
 ---

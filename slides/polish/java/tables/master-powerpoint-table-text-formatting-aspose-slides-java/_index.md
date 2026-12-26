@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zautomatyzować formatowanie tekstu tabeli programu PowerPoint za pomocą Aspose.Slides dla Java. Popraw jakość prezentacji programowo dzięki temu szczegółowemu samouczkowi."
-"title": "Opanuj formatowanie tekstu tabeli programu PowerPoint za pomocą Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Opanuj formatowanie tekstu tabeli programu PowerPoint za pomocą Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/tables/master-powerpoint-table-text-formatting-aspose-slides-java/"
 "weight": 1
 ---

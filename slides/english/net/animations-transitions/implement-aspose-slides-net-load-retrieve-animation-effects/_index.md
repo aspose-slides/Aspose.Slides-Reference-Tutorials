@@ -1,5 +1,5 @@
 ---
-title: "How to Use Aspose.Slides for .NET&#58; Load and Retrieve Animation Effects in PowerPoint Presentations"
+title: "How to Use Aspose.Slides for .NET: Load and Retrieve Animation Effects in PowerPoint Presentations"
 description: "Learn how to load and retrieve animation effects from PowerPoint presentations using Aspose.Slides for .NET. This guide covers setup, code examples, and practical applications."
 date: "2025-04-16"
 weight: 1

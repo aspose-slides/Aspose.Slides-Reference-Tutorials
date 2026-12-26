@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je Aspose.Slides voor Java gebruikt om vormen en tekst in PowerPoint-presentaties programmatisch te bewerken. Verrijk je dia's met dynamische content."
-"title": "Aspose.Slides voor Java onder de knie krijgen&#58; geavanceerde vormen en tekstmanipulatie in PowerPoint"
+"title": "Aspose.Slides voor Java onder de knie krijgen: geavanceerde vormen en tekstmanipulatie in PowerPoint"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-shapes-text-manipulation/"
 "weight": 1
 ---

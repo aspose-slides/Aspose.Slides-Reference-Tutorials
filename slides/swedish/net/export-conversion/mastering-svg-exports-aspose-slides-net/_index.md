@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du exporterar bilder som SVG-filer med Aspose.Slides för .NET. Den här guiden behandlar anpassad form- och textformatering, prestandaoptimering och praktiska tillämpningar."
-"title": "Bemästra SVG-export med Aspose.Slides för .NET&#50; Guide till form- och textformatering"
+"title": "Bemästra SVG-export med Aspose.Slides för .NET: Guide till form- och textformatering"
 "url": "/sv/net/export-conversion/mastering-svg-exports-aspose-slides-net/"
 "weight": 1
 ---

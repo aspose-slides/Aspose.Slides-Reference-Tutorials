@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python에서 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 읽기 전용으로 만드는 방법을 알아보세요. 문서를 효과적으로 보호하고 무단 편집을 방지하세요."
-"title": "PowerPoint 프레젠테이션 보호&#58; Python용 Aspose.Slides 읽기 전용 튜토리얼"
+"title": "PowerPoint 프레젠테이션 보호: Python용 Aspose.Slides 읽기 전용 튜토리얼"
 "url": "/ko/python-net/security-protection/protect-powerpoint-aspose-slides-read-only-tutorial/"
 "weight": 1
 ---

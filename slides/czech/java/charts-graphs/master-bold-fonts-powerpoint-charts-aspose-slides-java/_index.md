@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Naučte se, jak vylepšit své prezentace v PowerPointu nastavením tučného písma v textu grafu pomocí Aspose.Slides pro Javu. Postupujte podle tohoto podrobného návodu pro zlepšení vizuálního dojmu a přehlednosti."
-"title": "Zvládnutí tučných fontů v grafech PowerPointu s Aspose.Slides v Javě&#58; Komplexní průvodce"
+"title": "Zvládnutí tučných fontů v grafech PowerPointu s Aspose.Slides v Javě: Komplexní průvodce"
 "url": "/cs/java/charts-graphs/master-bold-fonts-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

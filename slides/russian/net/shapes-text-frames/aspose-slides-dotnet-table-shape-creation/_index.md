@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как создавать динамические таблицы и фигуры в презентациях PowerPoint с помощью Aspose.Slides для .NET. Следуйте нашему пошаговому руководству для улучшения визуальной привлекательности."
-"title": "Создание таблиц и фигур в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Создание таблиц и фигур в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/aspose-slides-dotnet-table-shape-creation/"
 "weight": 1
 ---

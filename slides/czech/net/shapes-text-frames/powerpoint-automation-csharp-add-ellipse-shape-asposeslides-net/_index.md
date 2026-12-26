@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak automatizovat prezentace v PowerPointu v jazyce C# přidáním elipsovitých tvarů pomocí Aspose.Slides pro .NET. Zjednodušte si pracovní postup s tímto komplexním průvodcem."
-"title": "Automatizace v PowerPointu v C#&#58; Přidání elipsy pomocí Aspose.Slides .NET"
+"title": "Automatizace v PowerPointu v C#: Přidání elipsy pomocí Aspose.Slides .NET"
 "url": "/cs/net/shapes-text-frames/powerpoint-automation-csharp-add-ellipse-shape-asposeslides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a crear y guardar imágenes de gráficos mediante programación con Aspose.Slides para Python. Esta guía paso a paso abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo crear y guardar imágenes de gráficos con Aspose.Slides en Python&#58; guía paso a paso"
+"title": "Cómo crear y guardar imágenes de gráficos con Aspose.Slides en Python: guía paso a paso"
 "url": "/es/python-net/charts-graphs/create-save-chart-images-aspose-slides-python/"
 "weight": 1
 ---

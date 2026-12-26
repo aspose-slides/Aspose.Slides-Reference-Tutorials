@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u SmartArt-knooppunten in PowerPoint-presentaties kunt bewerken met Aspose.Slides voor Python. Verbeter uw datavisualisatie- en presentatievaardigheden moeiteloos."
-"title": "SmartArt-knooppunten in PowerPoint onder de knie krijgen met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "SmartArt-knooppunten in PowerPoint onder de knie krijgen met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

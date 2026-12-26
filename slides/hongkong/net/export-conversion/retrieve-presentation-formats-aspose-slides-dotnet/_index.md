@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式識別和處理簡報檔案格式。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 擷取簡報文件格式逐步指南"
+"title": "如何使用 Aspose.Slides for .NET: 擷取簡報文件格式逐步指南"
 "url": "/zh-hant/net/export-conversion/retrieve-presentation-formats-aspose-slides-dotnet/"
 "weight": 1
 ---

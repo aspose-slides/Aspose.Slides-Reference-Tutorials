@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как создавать и настраивать диаграммы в PowerPoint с помощью Aspose.Slides для Python. Улучшайте свои презентации с помощью профессиональных визуальных эффектов без усилий."
-"title": "Мастер диаграмм PowerPoint с Aspose.Slides для Python&#58; создавайте и настраивайте легко"
+"title": "Мастер диаграмм PowerPoint с Aspose.Slides для Python: создавайте и настраивайте легко"
 "url": "/ru/python-net/charts-graphs/create-customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

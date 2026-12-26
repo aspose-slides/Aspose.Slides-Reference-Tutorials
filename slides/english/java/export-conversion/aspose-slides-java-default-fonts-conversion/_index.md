@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides Java&#58; Setting Default Fonts and Converting Presentations"
+title: "Mastering Aspose.Slides Java: Setting Default Fonts and Converting Presentations"
 description: "Learn how to set default fonts in PowerPoint presentations using Aspose.Slides for Java, and convert them into various formats like PDF and XPS with this comprehensive guide."
 date: "2025-04-18"
 weight: 1

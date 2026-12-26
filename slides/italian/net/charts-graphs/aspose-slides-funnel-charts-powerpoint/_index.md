@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare e personalizzare grafici a imbuto in PowerPoint utilizzando Aspose.Slides per .NET. Migliora le tue presentazioni con la visualizzazione dinamica dei dati."
-"title": "Come creare grafici a imbuto in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Come creare grafici a imbuto in PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

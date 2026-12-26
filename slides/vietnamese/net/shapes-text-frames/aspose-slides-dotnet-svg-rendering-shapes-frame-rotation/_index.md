@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi hình dạng trình bày thành đồ họa vector có thể mở rộng (SVG) bằng Aspose.Slides .NET, duy trì kích thước khung và độ xoay để có các bài thuyết trình chất lượng cao."
-"title": "Render Shapes thành SVG trong Aspose.Slides .NET&#58; Hướng dẫn về kích thước khung và xoay"
+"title": "Render Shapes thành SVG trong Aspose.Slides .NET: Hướng dẫn về kích thước khung và xoay"
 "url": "/vi/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

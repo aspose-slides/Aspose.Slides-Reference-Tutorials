@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come personalizzare i colori delle serie di grafici a torta in Python con Aspose.Slides. Migliora le tue capacità di visualizzazione dei dati e rendi le tue presentazioni uniche."
-"title": "Come modificare i colori delle serie di grafici a torta in Python usando Aspose.Slides&#58; una guida passo passo"
+"title": "Come modificare i colori delle serie di grafici a torta in Python usando Aspose.Slides: una guida passo passo"
 "url": "/it/python-net/charts-graphs/aspose-slides-python-change-pie-chart-series-colors/"
 "weight": 1
 ---

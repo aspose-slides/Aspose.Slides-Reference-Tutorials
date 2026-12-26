@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint to Video Frames Using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Convert PowerPoint to Video Frames Using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to effortlessly convert PowerPoint presentations into video frames using Aspose.Slides for Java. This detailed guide covers setup, implementation, and practical applications."
 date: "2025-04-17"
 weight: 1

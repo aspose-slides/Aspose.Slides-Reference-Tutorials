@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Automation with Aspose.Slides for .NET&#58; A Complete Guide"
+title: "Master Presentation Automation with Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to automate presentation tasks using Aspose.Slides for .NET. Explore reading, processing slides, and slide animations efficiently."
 date: "2025-04-15"
 weight: 1

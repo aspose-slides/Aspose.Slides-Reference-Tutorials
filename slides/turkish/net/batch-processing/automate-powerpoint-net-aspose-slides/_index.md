@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": ".NET ve Aspose.Slides ile PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, verimli sunum oluşturma için slaytları yüklemeyi, animasyonlamayı ve şekilleri yönetmeyi kapsar."
-"title": "Aspose.Slides&#58;ı kullanarak .NET'te PowerPoint Otomasyonunda Ustalaşın Slaytları Programatik Olarak Yükleyin ve Canlandırın"
+"title": "Aspose.Slides:ı kullanarak .NET'te PowerPoint Otomasyonunda Ustalaşın Slaytları Programatik Olarak Yükleyin ve Canlandırın"
 "url": "/tr/net/batch-processing/automate-powerpoint-net-aspose-slides/"
 "weight": 1
 ---

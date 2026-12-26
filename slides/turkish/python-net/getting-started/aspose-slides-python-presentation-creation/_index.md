@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python için Aspose.Slides kullanarak sunumların nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Bu kılavuz slayt arka planlarını, bölümleri ve yakınlaştırma çerçevelerini kapsar."
-"title": "Aspose.Slides for Python ile Usta Sunum Oluşturma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python ile Usta Sunum Oluşturma: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/getting-started/aspose-slides-python-presentation-creation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как преобразовать презентации PowerPoint в удобные для веб-сайтов HTML-форматы, сохраняя заметки докладчика с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству для бесшовной интеграции."
-"title": "Конвертируйте PPTX в HTML с заметками докладчика с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Конвертируйте PPTX в HTML с заметками докладчика с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/presentation-operations/convert-pptx-html-notes-aspose-slides-java/"
 "weight": 1
 ---

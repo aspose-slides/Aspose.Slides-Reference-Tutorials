@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Slide Removal with Aspose.Slides in Python&#58; A Step-by-Step Guide"
+title: "Automate PowerPoint Slide Removal with Aspose.Slides in Python: A Step-by-Step Guide"
 description: "Learn how to automate slide removal in PowerPoint presentations using the Aspose.Slides library in Python. Streamline your editing process efficiently."
 date: "2025-04-23"
 weight: 1

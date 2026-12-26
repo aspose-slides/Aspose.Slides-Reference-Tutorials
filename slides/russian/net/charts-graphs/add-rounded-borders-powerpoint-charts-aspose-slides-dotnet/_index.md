@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как улучшить ваши диаграммы PowerPoint с помощью закругленных границ с помощью Aspose.Slides .NET. Следуйте этому всеобъемлющему руководству для современного дизайна презентации."
-"title": "Как добавить закругленные границы к диаграммам PowerPoint с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Как добавить закругленные границы к диаграммам PowerPoint с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/charts-graphs/add-rounded-borders-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 建立和設定 PowerPoint 簡報。自動建立投影片、自訂背景並新增 SummaryZoomFrames 等進階功能。"
-"title": "使用 Aspose.Slides .NET&#58; 建立和設定簡報綜合指南"
+"title": "使用 Aspose.Slides .NET: 建立和設定簡報綜合指南"
 "url": "/zh-hant/net/getting-started/create-configure-presentation-aspose-slides-net/"
 "weight": 1
 ---

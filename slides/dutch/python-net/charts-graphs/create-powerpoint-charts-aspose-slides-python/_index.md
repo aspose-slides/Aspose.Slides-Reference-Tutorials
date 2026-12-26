@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe u PowerPoint-diagrammen kunt maken en bewerken met Aspose.Slides voor Python. Zo worden uw presentaties nog beter dankzij automatische diagrammen en aanpassingen."
-"title": "PowerPoint-grafieken maken met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "PowerPoint-grafieken maken met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/charts-graphs/create-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

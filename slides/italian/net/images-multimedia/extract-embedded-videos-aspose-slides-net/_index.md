@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come estrarre in modo efficiente video incorporati da presentazioni PowerPoint utilizzando Aspose.Slides per .NET con questa guida completa e dettagliata."
-"title": "Come estrarre video incorporati da PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Come estrarre video incorporati da PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/images-multimedia/extract-embedded-videos-aspose-slides-net/"
 "weight": 1
 ---

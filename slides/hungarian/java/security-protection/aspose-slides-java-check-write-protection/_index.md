@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides Java-ban futó PowerPoint-bemutatókat írásvédettség vagy jelszó igénylésének ellenőrzésére. Gondoskodj a dokumentumok biztonságáról lépésről lépésre szóló útmutatókkal."
-"title": "Aspose.Slides Java&#58; Hogyan ellenőrizhető a prezentáció írásvédelme és jelszóbiztonsága"
+"title": "Aspose.Slides Java: Hogyan ellenőrizhető a prezentáció írásvédelme és jelszóbiztonsága"
 "url": "/hu/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

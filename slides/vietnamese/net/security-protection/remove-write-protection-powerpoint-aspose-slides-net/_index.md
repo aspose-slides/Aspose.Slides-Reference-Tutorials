@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách dễ dàng xóa bảo vệ ghi khỏi bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Nâng cao khả năng chỉnh sửa của bạn với hướng dẫn từng bước của chúng tôi."
-"title": "Mở khóa bài thuyết trình PowerPoint của bạn&#58; Xóa chế độ bảo vệ ghi bằng Aspose.Slides cho .NET"
+"title": "Mở khóa bài thuyết trình PowerPoint của bạn: Xóa chế độ bảo vệ ghi bằng Aspose.Slides cho .NET"
 "url": "/vi/net/security-protection/remove-write-protection-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

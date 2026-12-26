@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tự động thay thế văn bản trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Cập nhật slide hiệu quả trong khi áp dụng kiểu phông chữ tùy chỉnh."
-"title": "Tự động thay thế văn bản PowerPoint&#58; Tìm và thay thế bằng Aspose.Slides cho Python"
+"title": "Tự động thay thế văn bản PowerPoint: Tìm và thay thế bằng Aspose.Slides cho Python"
 "url": "/vi/python-net/advanced-text-processing/powerpoint-automation-text-replace-aspose-slides-python/"
 "weight": 1
 ---

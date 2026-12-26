@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je Aspose.Slides voor Java gebruikt om boeiende presentaties te maken met aangepaste grafieken en opmaak. Volg deze uitgebreide handleiding voor professionals en docenten."
-"title": "Maak boeiende presentaties met Aspose.Slides voor Java&#58; een complete gids voor opmaak en stijlen"
+"title": "Maak boeiende presentaties met Aspose.Slides voor Java: een complete gids voor opmaak en stijlen"
 "url": "/nl/java/formatting-styles/aspose-slides-java-engaging-presentations-guide/"
 "weight": 1
 ---

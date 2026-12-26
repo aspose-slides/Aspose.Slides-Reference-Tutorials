@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengekspor bentuk dari slide PowerPoint ke format SVG berkualitas tinggi menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Mengekspor Bentuk PowerPoint ke SVG Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Mengekspor Bentuk PowerPoint ke SVG Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/export-conversion/export-shapes-to-svg-aspose-slides-net/"
 "weight": 1
 ---

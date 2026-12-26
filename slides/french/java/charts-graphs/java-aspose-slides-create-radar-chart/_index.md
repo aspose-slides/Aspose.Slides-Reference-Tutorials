@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à créer et personnaliser des graphiques radar en Java avec Aspose.Slides. Ce guide couvre la configuration, la personnalisation des graphiques et la configuration des données."
-"title": "Créer des graphiques radar en Java à l'aide d'Aspose.Slides &#58; un guide complet"
+"title": "Créer des graphiques radar en Java à l'aide d'Aspose.Slides: un guide complet"
 "url": "/fr/java/charts-graphs/java-aspose-slides-create-radar-chart/"
 "weight": 1
 ---

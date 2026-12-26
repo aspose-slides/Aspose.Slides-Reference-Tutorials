@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je boeiende presentaties maakt met Aspose.Slides voor .NET. Deze handleiding behandelt het instellen van diavoorstellingen, animaties, overgangen en het optimaliseren ervan."
-"title": "Boeiende presentaties maken met Aspose.Slides.NET&#58; een complete gids voor animaties en overgangen"
+"title": "Boeiende presentaties maken met Aspose.Slides.NET: een complete gids voor animaties en overgangen"
 "url": "/nl/net/animations-transitions/dynamic-presentations-aspose-slides-net-guide/"
 "weight": 1
 ---

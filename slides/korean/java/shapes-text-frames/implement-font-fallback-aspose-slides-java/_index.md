@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 글꼴 대체 규칙을 구현하고 다양한 시스템에서 다국어 프레젠테이션이 올바르게 표시되는지 확인하는 방법을 알아보세요."
-"title": "Aspose.Slides Java에서 글꼴 대체 구현하기&#58; 다국어 프레젠테이션을 위한 포괄적인 가이드"
+"title": "Aspose.Slides Java에서 글꼴 대체 구현하기: 다국어 프레젠테이션을 위한 포괄적인 가이드"
 "url": "/ko/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

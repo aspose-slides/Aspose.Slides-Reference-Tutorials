@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 輕鬆地將影片 blob 整合到您的 PowerPoint 簡報中。本指南涵蓋設定、嵌入影片和實際應用。"
-"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中新增視訊 Blob&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中新增視訊 Blob:綜合指南"
 "url": "/zh-hant/python-net/images-multimedia/add-video-blob-aspose-slides-python/"
 "weight": 1
 ---

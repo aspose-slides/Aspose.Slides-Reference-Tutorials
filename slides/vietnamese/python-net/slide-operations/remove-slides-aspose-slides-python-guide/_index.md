@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách xóa slide khỏi bản trình bày PowerPoint theo chương trình bằng Aspose.Slides for Python. Hướng dẫn toàn diện này bao gồm cài đặt, triển khai và ứng dụng thực tế."
-"title": "Cách xóa slide bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Cách xóa slide bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/slide-operations/remove-slides-aspose-slides-python-guide/"
 "weight": 1
 ---

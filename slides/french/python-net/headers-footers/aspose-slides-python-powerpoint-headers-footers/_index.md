@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à gérer les en-têtes et les pieds de page dans vos diapositives PowerPoint avec Aspose.Slides pour Python. Améliorez efficacement le professionnalisme de vos présentations."
-"title": "Gérer les en-têtes et pieds de page PowerPoint en Python à l'aide d'Aspose.Slides &#58; un guide complet"
+"title": "Gérer les en-têtes et pieds de page PowerPoint en Python à l'aide d'Aspose.Slides: un guide complet"
 "url": "/fr/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

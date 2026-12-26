@@ -1,5 +1,5 @@
 ---
-title: "Master SmartArt in Python&#58; Create Dynamic Presentations with Aspose.Slides"
+title: "Master SmartArt in Python: Create Dynamic Presentations with Aspose.Slides"
 description: "Learn to create and manipulate dynamic SmartArt graphics in PowerPoint presentations using Aspose.Slides for Python. Enhance your presentation skills effortlessly."
 date: "2025-04-23"
 weight: 1

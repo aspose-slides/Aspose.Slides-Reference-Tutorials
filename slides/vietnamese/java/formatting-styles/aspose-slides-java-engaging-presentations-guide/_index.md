@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tạo các bài thuyết trình hấp dẫn với biểu đồ và định dạng tùy chỉnh. Thực hiện theo hướng dẫn toàn diện này dành cho các chuyên gia kinh doanh và nhà giáo dục."
-"title": "Tạo bài thuyết trình hấp dẫn với Aspose.Slides for Java&#58; Hướng dẫn đầy đủ về định dạng và kiểu dáng"
+"title": "Tạo bài thuyết trình hấp dẫn với Aspose.Slides for Java: Hướng dẫn đầy đủ về định dạng và kiểu dáng"
 "url": "/vi/java/formatting-styles/aspose-slides-java-engaging-presentations-guide/"
 "weight": 1
 ---

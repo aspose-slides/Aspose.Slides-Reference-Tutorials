@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как автоматизировать замену шрифтов в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство содержит пошаговые инструкции и примеры кода."
-"title": "Автоматизируйте замену шрифтов в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Автоматизируйте замену шрифтов в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/shapes-text-frames/automate-font-replacement-aspose-slides-dotnet/"
 "weight": 1
 ---

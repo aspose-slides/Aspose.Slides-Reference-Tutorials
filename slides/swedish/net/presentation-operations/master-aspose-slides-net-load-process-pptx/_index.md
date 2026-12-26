@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du effektivt laddar, öppnar och bearbetar PowerPoint-presentationer med Aspose.Slides för .NET. Den här guiden behandlar installation, bildmanipulation och beräkningar av linjeriktning."
-"title": "Bemästra Aspose.Slides .NET&#50; Läser in och bearbetar PPTX-filer effektivt"
+"title": "Bemästra Aspose.Slides .NET: Läser in och bearbetar PPTX-filer effektivt"
 "url": "/sv/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java में टेक्स्ट कॉलम को कुशलतापूर्वक कॉन्फ़िगर करने का तरीका जानें। यह चरण-दर-चरण मार्गदर्शिका टेक्स्ट फ़्रेम जोड़ना, कॉलम काउंट और स्पेसिंग सेट करना और प्रेजेंटेशन सहेजना शामिल करती है।"
-"title": "Aspose.Slides for Java में टेक्स्ट कॉलम कॉन्फ़िगर कैसे करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Slides for Java में टेक्स्ट कॉलम कॉन्फ़िगर कैसे करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/shapes-text-frames/configure-text-columns-aspose-slides-java/"
 "weight": 1
 ---

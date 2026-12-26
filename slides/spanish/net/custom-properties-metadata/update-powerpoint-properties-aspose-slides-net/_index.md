@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a actualizar eficientemente las propiedades de PowerPoint con Aspose.Slides para .NET. Optimice su flujo de trabajo con metadatos consistentes en todas las presentaciones."
-"title": "Cómo actualizar las propiedades de PowerPoint con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo actualizar las propiedades de PowerPoint con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/custom-properties-metadata/update-powerpoint-properties-aspose-slides-net/"
 "weight": 1
 ---

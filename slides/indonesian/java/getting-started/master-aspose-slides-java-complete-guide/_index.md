@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menguasai Aspose.Slides untuk Java, mulai dari menyiapkan presentasi hingga menambahkan gambar dan bentuk. Sempurna bagi pengembang Java yang mencari solusi manajemen presentasi yang tangguh."
-"title": "Aspose.Slides untuk Java&#58; Menguasai Pembuatan Presentasi dan Manajemen Slide dalam Aplikasi Java"
+"title": "Aspose.Slides untuk Java: Menguasai Pembuatan Presentasi dan Manajemen Slide dalam Aplikasi Java"
 "url": "/id/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

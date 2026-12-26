@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak efektivně načítat, otevírat a zpracovávat prezentace v PowerPointu pomocí nástroje Aspose.Slides pro .NET. Tato příručka se zabývá nastavením, manipulací se snímky a výpočty směru čar."
-"title": "Zvládnutí Aspose.Slides .NET&#58; Efektivní načítání a zpracování souborů PPTX"
+"title": "Zvládnutí Aspose.Slides .NET: Efektivní načítání a zpracování souborů PPTX"
 "url": "/cs/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

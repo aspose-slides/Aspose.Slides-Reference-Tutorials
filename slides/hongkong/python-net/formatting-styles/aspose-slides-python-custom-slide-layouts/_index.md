@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides 在 Python 中建立自訂投影片佈局。使用佔位符、圖表和表格有效地增強您的簡報。"
-"title": "如何使用 Aspose.Slides for Python 建立自訂投影片佈局&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Python 建立自訂投影片佈局:逐步指南"
 "url": "/zh-hant/python-net/formatting-styles/aspose-slides-python-custom-slide-layouts/"
 "weight": 1
 ---

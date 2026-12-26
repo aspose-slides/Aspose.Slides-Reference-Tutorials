@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 調整 PowerPoint 投影片中的行距。提高簡報的可讀性和專業性。"
-"title": "使用 Aspose.Slides for Python 調整 PowerPoint 中的行距&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 調整 PowerPoint 中的行距:綜合指南"
 "url": "/zh-hant/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

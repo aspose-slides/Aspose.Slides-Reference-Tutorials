@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a acceder y manipular diapositivas de diseño de forma eficiente con Aspose.Slides para .NET. Esta guía abarca los formatos de relleno y de línea, y ofrece ejemplos prácticos."
-"title": "Acceder a formatos de diseño en .NET con Aspose.Slides&#58; una guía completa"
+"title": "Acceder a formatos de diseño en .NET con Aspose.Slides: una guía completa"
 "url": "/es/net/master-slides-templates/access-layout-formats-aspose-slides-net/"
 "weight": 1
 ---

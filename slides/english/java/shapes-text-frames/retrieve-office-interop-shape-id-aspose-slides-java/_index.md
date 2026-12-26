@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Office Interop Shape ID in Java with Aspose.Slides&#58; A Step-by-Step Guide"
+title: "How to Retrieve Office Interop Shape ID in Java with Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to efficiently extract unique shape identifiers from PowerPoint presentations using Java and Aspose.Slides. Follow this comprehensive guide for seamless integration."
 date: "2025-04-18"
 weight: 1

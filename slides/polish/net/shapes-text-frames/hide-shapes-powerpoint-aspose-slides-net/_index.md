@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak ukryć określone kształty w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby dynamicznie dostosowywać slajdy."
-"title": "Jak ukryć kształty w programie PowerPoint za pomocą Aspose.Slides dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak ukryć kształty w programie PowerPoint za pomocą Aspose.Slides dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/hide-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

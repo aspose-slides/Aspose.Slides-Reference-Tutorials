@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara membuat dan mengelola aturan fallback font dengan Aspose.Slides untuk Python untuk memastikan presentasi Anda konsisten di berbagai sistem."
-"title": "Menguasai Font Fallback di Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Menguasai Font Fallback di Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/aspose-slides-python-font-fallback/"
 "weight": 1
 ---

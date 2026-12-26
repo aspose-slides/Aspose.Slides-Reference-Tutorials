@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 動態自訂 PowerPoint 投影片中的項目符號。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides .NET&#58; 自訂投影片中的項目符號擷取並顯示有效填入資料的逐步指南"
+"title": "使用 Aspose.Slides .NET: 自訂投影片中的項目符號擷取並顯示有效填入資料的逐步指南"
 "url": "/zh-hant/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

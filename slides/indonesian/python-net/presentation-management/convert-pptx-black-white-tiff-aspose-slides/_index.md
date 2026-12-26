@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengonversi file PPTX menjadi gambar TIFF hitam putih menggunakan Aspose.Slides untuk Python. Ikuti panduan langkah demi langkah ini untuk manajemen presentasi yang efisien."
-"title": "Mengubah PowerPoint menjadi TIFF Hitam Putih Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Mengubah PowerPoint menjadi TIFF Hitam Putih Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/presentation-management/convert-pptx-black-white-tiff-aspose-slides/"
 "weight": 1
 ---

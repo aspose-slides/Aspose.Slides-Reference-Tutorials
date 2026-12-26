@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Naucz się tworzyć i dostosowywać wykresy TreeMap w programie PowerPoint za pomocą Aspose.Slides dla języka Java. Ulepsz swoje prezentacje dzięki zaawansowanym technikom wizualizacji danych."
-"title": "Wykresy Master TreeMap w programie PowerPoint przy użyciu Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Wykresy Master TreeMap w programie PowerPoint przy użyciu Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/charts-graphs/master-treemap-charts-ppt-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

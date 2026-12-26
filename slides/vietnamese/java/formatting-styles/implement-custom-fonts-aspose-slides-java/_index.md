@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách nâng cao bài thuyết trình của bạn bằng phông chữ tùy chỉnh bằng Aspose.Slides for Java. Hướng dẫn này bao gồm tải phông chữ từ bộ nhớ và thư mục, đảm bảo tính nhất quán của thương hiệu và tính linh hoạt của thiết kế."
-"title": "Cách triển khai phông chữ tùy chỉnh trong Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách triển khai phông chữ tùy chỉnh trong Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting-styles/implement-custom-fonts-aspose-slides-java/"
 "weight": 1
 ---

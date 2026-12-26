@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u groepsvormen kunt maken en beheren in Aspose.Slides voor .NET, waarmee u uw presentaties kunt verbeteren met georganiseerde content. Ideaal voor ontwikkelaars die C# en Visual Studio gebruiken."
-"title": "Groepsvormen onder de knie krijgen in Aspose.Slides.NET&#58; een uitgebreide tutorial"
+"title": "Groepsvormen onder de knie krijgen in Aspose.Slides.NET: een uitgebreide tutorial"
 "url": "/nl/net/shapes-text-frames/group-shapes-aspose-slides-net-tutorial/"
 "weight": 1
 ---

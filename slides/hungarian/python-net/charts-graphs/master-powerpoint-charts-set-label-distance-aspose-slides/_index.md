@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan állíthatod be a feliratok távolságát a PowerPoint-diagramokban az Aspose.Slides for Python segítségével. Növeld a diagramok érthetőségét és a prezentáció minőségét ezzel a lépésről lépésre szóló útmutatóval."
-"title": "PowerPoint-diagramok mesteri változata&#58; Kategóriatengely-címke távolságának beállítása Aspose.Slides for Python használatával"
+"title": "PowerPoint-diagramok mesteri változata: Kategóriatengely-címke távolságának beállítása Aspose.Slides for Python használatával"
 "url": "/hu/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

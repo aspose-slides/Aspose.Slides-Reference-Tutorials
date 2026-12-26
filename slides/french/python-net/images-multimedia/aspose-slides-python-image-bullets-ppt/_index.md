@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à ajouter des puces d'images à vos présentations PowerPoint avec Aspose.Slides pour Python. Ce guide couvre l'installation, la configuration et des cas d'utilisation pratiques."
-"title": "Aspose.Slides Python &#58; Comment ajouter des puces d'image dans les présentations PowerPoint"
+"title": "Aspose.Slides Python: Comment ajouter des puces d'image dans les présentations PowerPoint"
 "url": "/fr/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

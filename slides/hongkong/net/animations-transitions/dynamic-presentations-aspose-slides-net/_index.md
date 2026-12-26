@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自動建立投影片。本指南涵蓋設定、動態新增投影片以及優化簡報工作流程。"
-"title": "使用 Aspose.Slides .NET 掌握動態簡報&#58;自動建立投影片"
+"title": "使用 Aspose.Slides .NET 掌握動態簡報:自動建立投影片"
 "url": "/zh-hant/net/animations-transitions/dynamic-presentations-aspose-slides-net/"
 "weight": 1
 ---

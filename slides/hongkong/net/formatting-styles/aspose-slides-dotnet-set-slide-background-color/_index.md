@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 變更 PowerPoint 簡報中的投影片背景。按照本指南可以有效地增強幻燈片的視覺吸引力。"
-"title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 中設定幻燈片背景顏色&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 中設定幻燈片背景顏色:綜合指南"
 "url": "/zh-hant/net/formatting-styles/aspose-slides-dotnet-set-slide-background-color/"
 "weight": 1
 ---

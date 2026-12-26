@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Научитесь создавать динамические пузырьковые диаграммы в Java с помощью Aspose.Slides. Подробное руководство для новичков и экспертов."
-"title": "Освоение пузырьковых диаграмм Java с помощью Aspose.Slides&#58; Ваше полное руководство"
+"title": "Освоение пузырьковых диаграмм Java с помощью Aspose.Slides: Ваше полное руководство"
 "url": "/ru/java/charts-graphs/java-bubble-charts-aspose-slides-guide/"
 "weight": 1
 ---

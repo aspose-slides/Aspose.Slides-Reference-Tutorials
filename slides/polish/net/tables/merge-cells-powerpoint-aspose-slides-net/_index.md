@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak scalać komórki w tabelach programu PowerPoint za pomocą Aspose.Slides .NET w celu udoskonalenia projektowania prezentacji. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Jak scalić komórki w tabelach programu PowerPoint za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Jak scalić komórki w tabelach programu PowerPoint za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables/merge-cells-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 从 PowerPoint 幻灯片中提取 OLE 对象，使用嵌入文件优化工作流程，并增强演示文稿管理。"
-"title": "Aspose.Slides Java&#58; 从 PowerPoint 演示文稿中提取和管理 OLE 对象"
+"title": "Aspose.Slides Java: 从 PowerPoint 演示文稿中提取和管理 OLE 对象"
 "url": "/zh/java/ole-objects-embedding/aspose-slides-java-extract-ole-objects/"
 "weight": 1
 ---

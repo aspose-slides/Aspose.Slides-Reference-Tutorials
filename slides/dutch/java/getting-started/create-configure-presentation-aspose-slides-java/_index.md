@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u programmatisch presentaties kunt maken en configureren met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, het maken van grafieken en aanbevolen procedures."
-"title": "Presentaties maken en configureren met Aspose.Slides Java&#58; een stapsgewijze handleiding"
+"title": "Presentaties maken en configureren met Aspose.Slides Java: een stapsgewijze handleiding"
 "url": "/nl/java/getting-started/create-configure-presentation-aspose-slides-java/"
 "weight": 1
 ---

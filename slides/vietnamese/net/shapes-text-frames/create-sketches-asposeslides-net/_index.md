@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách chuyển đổi các hình dạng chuẩn thành các hình vẽ phác thảo bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm các kỹ thuật thiết lập, triển khai và lưu."
-"title": "Tạo hình dạng phác thảo trong .NET với Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Tạo hình dạng phác thảo trong .NET với Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

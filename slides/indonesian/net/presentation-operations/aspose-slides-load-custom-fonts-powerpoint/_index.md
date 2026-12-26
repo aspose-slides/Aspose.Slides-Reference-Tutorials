@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mempertahankan konsistensi merek dengan memuat font khusus dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan ini untuk mengintegrasikan pengaturan font tertentu secara efektif."
-"title": "Memuat Presentasi PowerPoint dengan Font Kustom Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Memuat Presentasi PowerPoint dengan Font Kustom Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

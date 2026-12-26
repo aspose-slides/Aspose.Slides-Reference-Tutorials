@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách liên kết biểu đồ PowerPoint với Excel bằng Aspose.Slides for Python. Tự động cập nhật dữ liệu biểu đồ và tạo các bài thuyết trình động một cách dễ dàng."
-"title": "Liên kết biểu đồ PowerPoint với Excel bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Liên kết biểu đồ PowerPoint với Excel bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/link-powerpoint-charts-excel-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Python untuk mengotomatiskan pembuatan slide, menyesuaikan latar belakang, menambahkan bagian, dan menerapkan bingkai zoom untuk navigasi presentasi yang lebih baik."
-"title": "Kuasai Aspose.Slides untuk Python&#58; Otomatiskan dan Sesuaikan Slide Presentasi Secara Efisien"
+"title": "Kuasai Aspose.Slides untuk Python: Otomatiskan dan Sesuaikan Slide Presentasi Secara Efisien"
 "url": "/id/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

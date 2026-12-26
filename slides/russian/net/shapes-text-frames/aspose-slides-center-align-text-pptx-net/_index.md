@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как выравнивать текст по центру в презентациях PowerPoint с помощью Aspose.Slides для .NET. В этом руководстве рассматриваются настройка, реализация и передовые практики."
-"title": "Выравнивание текста по центру в PPTX с помощью Aspose.Slides для .NET&#58; Руководство разработчика"
+"title": "Выравнивание текста по центру в PPTX с помощью Aspose.Slides для .NET: Руководство разработчика"
 "url": "/ru/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mudah menyesuaikan label bagan dalam presentasi PowerPoint Anda menggunakan Aspose.Slides for .NET. Panduan komprehensif ini mencakup semuanya mulai dari pengaturan hingga penyesuaian tingkat lanjut."
-"title": "Menyesuaikan Label Bagan PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Menyesuaikan Label Bagan PowerPoint Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/customize-chart-labels-aspose-slides-net/"
 "weight": 1
 ---

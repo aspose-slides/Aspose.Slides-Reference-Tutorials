@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak sunularınızdaki slaytlara dizine göre nasıl etkili bir şekilde erişeceğinizi ve bunları nasıl düzenleyeceğinizi öğrenin. Bu ayrıntılı kılavuzla iş akışınızı kolaylaştırın."
-"title": "Aspose.Slides for Java Kullanarak Dizinlere Göre Slaytlara Erişim&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak Dizinlere Göre Slaytlara Erişim: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/slide-management/access-slide-by-index-aspose-slides-java/"
 "weight": 1
 ---

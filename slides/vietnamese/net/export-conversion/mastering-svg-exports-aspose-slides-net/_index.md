@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xuất slide dưới dạng tệp SVG bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm định dạng hình dạng và văn bản tùy chỉnh, tối ưu hóa hiệu suất và các ứng dụng thực tế."
-"title": "Xuất SVG chuyên nghiệp với Aspose.Slides cho .NET&#58; Hướng dẫn định dạng hình dạng và văn bản"
+"title": "Xuất SVG chuyên nghiệp với Aspose.Slides cho .NET: Hướng dẫn định dạng hình dạng và văn bản"
 "url": "/vi/net/export-conversion/mastering-svg-exports-aspose-slides-net/"
 "weight": 1
 ---

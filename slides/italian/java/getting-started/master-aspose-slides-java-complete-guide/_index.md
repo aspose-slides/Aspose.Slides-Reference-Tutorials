@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come padroneggiare Aspose.Slides per Java, dalla creazione delle presentazioni all'aggiunta di immagini e forme. Perfetto per gli sviluppatori Java che cercano soluzioni affidabili per la gestione delle presentazioni."
-"title": "Aspose.Slides per Java&#58; Padroneggiare la creazione di presentazioni e la gestione delle diapositive nelle applicazioni Java"
+"title": "Aspose.Slides per Java: Padroneggiare la creazione di presentazioni e la gestione delle diapositive nelle applicazioni Java"
 "url": "/it/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

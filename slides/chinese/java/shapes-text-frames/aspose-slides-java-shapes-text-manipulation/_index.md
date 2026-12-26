@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "学习如何使用 Aspose.Slides for Java 以编程方式操作 PowerPoint 演示文稿中的形状和文本。使用动态内容增强您的幻灯片效果。"
-"title": "掌握 Aspose.Slides for Java&#58; PowerPoint 中的高级形状和文本操作"
+"title": "掌握 Aspose.Slides for Java: PowerPoint 中的高级形状和文本操作"
 "url": "/zh/java/shapes-text-frames/aspose-slides-java-shapes-text-manipulation/"
 "weight": 1
 ---

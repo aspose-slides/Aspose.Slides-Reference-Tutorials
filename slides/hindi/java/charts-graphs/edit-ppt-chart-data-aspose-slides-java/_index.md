@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में चार्ट डेटा को कुशलतापूर्वक संपादित करना सीखें। यह मार्गदर्शिका सेटअप, कोड उदाहरण और सर्वोत्तम अभ्यासों को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को कैसे संपादित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को कैसे संपादित करें: एक व्यापक गाइड"
 "url": "/hi/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/"
 "weight": 1
 ---

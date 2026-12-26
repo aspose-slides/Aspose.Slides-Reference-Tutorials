@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du automatiserar redigering av SmartArt-diagram i PowerPoint med Aspose.Slides för .NET. Den här guiden beskriver hur du enkelt laddar, ändrar och sparar presentationer."
-"title": "Bemästra Aspose.Slides .NET &#50; Redigera och manipulera SmartArt i PowerPoint-presentationer"
+"title": "Bemästra Aspose.Slides .NET: Redigera och manipulera SmartArt i PowerPoint-presentationer"
 "url": "/sv/net/smart-art-diagrams/aspose-slides-net-smartart-presentation-editing/"
 "weight": 1
 ---

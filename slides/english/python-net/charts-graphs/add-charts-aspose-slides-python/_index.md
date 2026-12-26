@@ -1,5 +1,5 @@
 ---
-title: "How to Add Charts to Slides Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "How to Add Charts to Slides Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to enhance your presentations with dynamic charts using Aspose.Slides for Python. Follow our comprehensive guide to add and customize charts seamlessly."
 date: "2025-04-23"
 weight: 1

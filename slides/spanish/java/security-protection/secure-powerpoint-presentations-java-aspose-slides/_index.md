@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a proteger sus presentaciones de PowerPoint con Java y Aspose.Slides, incluyendo la gestión de directorios y el cifrado de contraseñas. Ideal para proteger datos confidenciales."
-"title": "Presentaciones de PowerPoint seguras en Java&#58; administración de directorios y cifrado de contraseñas con Aspose.Slides"
+"title": "Presentaciones de PowerPoint seguras en Java: administración de directorios y cifrado de contraseñas con Aspose.Slides"
 "url": "/es/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

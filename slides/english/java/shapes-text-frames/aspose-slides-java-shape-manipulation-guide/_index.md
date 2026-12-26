@@ -1,5 +1,5 @@
 ---
-title: "Master Shape Manipulation in Aspose.Slides for Java&#58; A Comprehensive Guide to Dynamic Presentation Creation"
+title: "Master Shape Manipulation in Aspose.Slides for Java: A Comprehensive Guide to Dynamic Presentation Creation"
 description: "Learn how to programmatically create dynamic PowerPoint presentations using Aspose.Slides for Java. This guide covers setup, shape manipulation, and accessibility features."
 date: "2025-04-18"
 weight: 1

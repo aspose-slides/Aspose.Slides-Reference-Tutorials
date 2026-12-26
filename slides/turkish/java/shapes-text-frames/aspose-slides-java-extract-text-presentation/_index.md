@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile PowerPoint sunumlarından metin çıkarmayı öğrenin. Yorumları, slayt metinlerini ve notları etkili bir şekilde çıkarmayı öğrenin."
-"title": "Aspose.Slides for Java Kullanarak Sunumlardan Metin Çıkarma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak Sunumlardan Metin Çıkarma: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-extract-text-presentation/"
 "weight": 1
 ---

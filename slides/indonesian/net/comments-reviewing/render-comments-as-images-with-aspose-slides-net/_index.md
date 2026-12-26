@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menampilkan komentar presentasi sebagai gambar dengan lancar menggunakan Aspose.Slides for .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga penyesuaian, yang akan menyempurnakan alur kerja presentasi Anda."
-"title": "Render Komentar Presentasi sebagai Gambar dengan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Render Komentar Presentasi sebagai Gambar dengan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/comments-reviewing/render-comments-as-images-with-aspose-slides-net/"
 "weight": 1
 ---

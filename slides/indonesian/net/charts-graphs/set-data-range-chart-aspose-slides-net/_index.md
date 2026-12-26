@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara memperbarui data bagan secara dinamis dalam presentasi PowerPoint dengan Aspose.Slides .NET. Ikuti panduan langkah demi langkah ini untuk integrasi yang lancar."
-"title": "Cara Mengatur Rentang Data dalam Bagan Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Rentang Data dalam Bagan Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/set-data-range-chart-aspose-slides-net/"
 "weight": 1
 ---

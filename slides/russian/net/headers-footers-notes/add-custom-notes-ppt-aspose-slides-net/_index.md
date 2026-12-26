@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как добавлять пользовательские заметки к слайдам PowerPoint с помощью Aspose.Slides для .NET, улучшая свои презентации с помощью персонализированных аннотаций."
-"title": "Добавляйте пользовательские заметки к слайдам PowerPoint с помощью Aspose.Slides for .NET&#58; Подробное руководство"
+"title": "Добавляйте пользовательские заметки к слайдам PowerPoint с помощью Aspose.Slides for .NET: Подробное руководство"
 "url": "/ru/net/headers-footers-notes/add-custom-notes-ppt-aspose-slides-net/"
 "weight": 1
 ---

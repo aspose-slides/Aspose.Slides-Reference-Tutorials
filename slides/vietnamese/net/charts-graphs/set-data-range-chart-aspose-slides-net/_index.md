@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách cập nhật dữ liệu biểu đồ động trong bản trình bày PowerPoint bằng Aspose.Slides .NET. Làm theo hướng dẫn từng bước này để tích hợp liền mạch."
-"title": "Cách thiết lập phạm vi dữ liệu trong biểu đồ bằng Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập phạm vi dữ liệu trong biểu đồ bằng Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/set-data-range-chart-aspose-slides-net/"
 "weight": 1
 ---

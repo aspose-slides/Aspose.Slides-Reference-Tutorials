@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "學習使用 Aspose.Slides for Java 自動建立簡報。本指南涵蓋如何有效地建立、自訂和儲存簡報。"
-"title": "掌握 Java 的 Aspose.Slides&#58;建立和自訂 PowerPoint 簡報"
+"title": "掌握 Java 的 Aspose.Slides:建立和自訂 PowerPoint 簡報"
 "url": "/zh-hant/java/formatting-styles/master-aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

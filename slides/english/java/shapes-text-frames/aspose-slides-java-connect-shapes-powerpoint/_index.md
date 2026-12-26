@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Java&#58; Connect Shapes in PowerPoint Efficiently"
+title: "Master Aspose.Slides Java: Connect Shapes in PowerPoint Efficiently"
 description: "Learn how to connect shapes using connectors with Aspose.Slides for Java, enhancing your PowerPoint presentations programmatically."
 date: "2025-04-17"
 weight: 1

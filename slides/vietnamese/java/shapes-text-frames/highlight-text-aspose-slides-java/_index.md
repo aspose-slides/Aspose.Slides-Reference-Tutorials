@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động tô sáng văn bản trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Thực hiện theo hướng dẫn từng bước này để cải thiện slide của bạn một cách dễ dàng."
-"title": "Làm nổi bật văn bản trong các slide PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Làm nổi bật văn bản trong các slide PowerPoint bằng Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

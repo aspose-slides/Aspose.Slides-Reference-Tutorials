@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-presentaties (PPTX) kunt converteren naar XPS-indeling met Aspose.Slides .NET. Zo bent u verzekerd van uitvoer van hoge kwaliteit en aanpasbare opties."
-"title": "Converteer PPTX naar XPS met Aspose.Slides .NET&#58; een complete gids voor professionals"
+"title": "Converteer PPTX naar XPS met Aspose.Slides .NET: een complete gids voor professionals"
 "url": "/nl/net/export-conversion/convert-pptx-to-xps-aspose-slides-net/"
 "weight": 1
 ---

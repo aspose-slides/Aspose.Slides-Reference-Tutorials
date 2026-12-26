@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 有效地自動執行 PowerPoint 簡報中投影片之間的形狀克隆。透過我們的逐步指南簡化您的工作流程並提高工作效率。"
-"title": "使用 Aspose.Slides Java 在 PowerPoint 中自動進行形狀複製&#58;綜合指南"
+"title": "使用 Aspose.Slides Java 在 PowerPoint 中自動進行形狀複製:綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/"
 "weight": 1
 ---

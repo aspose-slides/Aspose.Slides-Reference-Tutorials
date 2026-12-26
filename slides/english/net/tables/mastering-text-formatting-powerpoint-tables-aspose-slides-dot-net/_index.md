@@ -1,5 +1,5 @@
 ---
-title: "Master Text Formatting in PowerPoint Tables with Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Master Text Formatting in PowerPoint Tables with Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to master text formatting in PowerPoint tables using Aspose.Slides for .NET. Enhance readability and design consistency with step-by-step tutorials."
 date: "2025-04-16"
 weight: 1

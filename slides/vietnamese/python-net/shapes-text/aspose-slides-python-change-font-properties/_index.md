@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách thay đổi thuộc tính phông chữ theo chương trình trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Tùy chỉnh phông chữ, kiểu dáng và màu sắc hiệu quả."
-"title": "Master Aspose.Slides cho Python&#58; Thay đổi Thuộc tính Phông chữ PowerPoint theo Chương trình"
+"title": "Master Aspose.Slides cho Python: Thay đổi Thuộc tính Phông chữ PowerPoint theo Chương trình"
 "url": "/vi/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

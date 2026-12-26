@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как извлекать значения вертикальной и горизонтальной оси из диаграмм в презентациях PowerPoint с помощью Aspose.Slides для Python. Следуйте этому пошаговому руководству."
-"title": "Как извлечь значения осей диаграммы с помощью Aspose.Slides для Python&#58; Пошаговое руководство"
+"title": "Как извлечь значения осей диаграммы с помощью Aspose.Slides для Python: Пошаговое руководство"
 "url": "/ru/python-net/charts-graphs/extract-chart-axis-values-aspose-slides-python/"
 "weight": 1
 ---

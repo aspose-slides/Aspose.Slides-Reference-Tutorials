@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à améliorer vos diapositives PowerPoint en ajoutant et en formatant des cadres avec Aspose.Slides pour .NET. Suivez ce guide étape par étape pour une présentation visuellement attrayante."
-"title": "Améliorez vos diapositives PowerPoint avec Aspose.Slides .NET &#58; ajout et formatage de cadres photo"
+"title": "Améliorez vos diapositives PowerPoint avec Aspose.Slides .NET: ajout et formatage de cadres photo"
 "url": "/fr/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

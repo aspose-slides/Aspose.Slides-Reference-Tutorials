@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à utiliser Aspose.Slides pour Java pour charger et convertir des présentations PowerPoint en images vectorielles évolutives (SVG) pour une intégration web fluide. Maîtrisez le chargement, l'exportation et la mise en forme personnalisée des diapositives."
-"title": "Tutoriel Java Aspose.Slides &#58; Conversion de PPTX en SVG pour l'intégration Web"
+"title": "Tutoriel Java Aspose.Slides: Conversion de PPTX en SVG pour l'intégration Web"
 "url": "/fr/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

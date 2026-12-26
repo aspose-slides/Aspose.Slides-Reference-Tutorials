@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、画像フレームを追加し、書式設定することで、PowerPoint スライドの魅力を高める方法を学びましょう。このステップバイステップのガイドに従って、視覚的に魅力的なプレゼンテーションを作成しましょう。"
-"title": "Aspose.Slides .NET で PowerPoint スライドを強化&#58; 画像フレームの追加と書式設定"
+"title": "Aspose.Slides .NET で PowerPoint スライドを強化: 画像フレームの追加と書式設定"
 "url": "/ja/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

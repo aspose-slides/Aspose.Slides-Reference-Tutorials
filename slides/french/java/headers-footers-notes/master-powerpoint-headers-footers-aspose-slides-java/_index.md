@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à gérer efficacement les en-têtes, les pieds de page, les numéros de diapositives et les dates dans vos présentations PowerPoint avec Aspose.Slides pour Java. Suivez ce guide étape par étape."
-"title": "Maîtriser les en-têtes et pieds de page PowerPoint avec Aspose.Slides pour Java &#58; un guide complet"
+"title": "Maîtriser les en-têtes et pieds de page PowerPoint avec Aspose.Slides pour Java: un guide complet"
 "url": "/fr/java/headers-footers-notes/master-powerpoint-headers-footers-aspose-slides-java/"
 "weight": 1
 ---

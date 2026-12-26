@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan pencarian bentuk tertentu dalam presentasi PowerPoint menggunakan teks alternatif dengan Aspose.Slides for .NET. Tingkatkan keterampilan manajemen dokumen Anda dengan panduan lengkap kami."
-"title": "Menguasai Deteksi Bentuk Slide&#58; Menemukan Bentuk Berdasarkan Teks Alternatif Menggunakan Aspose.Slides untuk .NET"
+"title": "Menguasai Deteksi Bentuk Slide: Menemukan Bentuk Berdasarkan Teks Alternatif Menggunakan Aspose.Slides untuk .NET"
 "url": "/id/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

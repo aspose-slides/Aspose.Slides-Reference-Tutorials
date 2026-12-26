@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python için Aspose.Slides'ı kullanarak sunumlarınıza grafik eklemeyi, biçimlendirmeyi ve özelleştirmeyi öğrenin. Bu kılavuz, grafik başlıklarından eksen biçimlendirmeye kadar her şeyi kapsar."
-"title": "Python için Aspose.Slides ile Sunumları Geliştirin&#58; Grafik Oluşturma ve Biçimlendirmede Ustalaşma"
+"title": "Python için Aspose.Slides ile Sunumları Geliştirin: Grafik Oluşturma ve Biçimlendirmede Ustalaşma"
 "url": "/tr/python-net/charts-graphs/aspose-slides-python-chart-tips/"
 "weight": 1
 ---

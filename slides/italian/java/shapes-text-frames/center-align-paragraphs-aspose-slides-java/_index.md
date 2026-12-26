@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come allineare al centro i paragrafi nelle presentazioni di PowerPoint utilizzando la potente libreria Aspose.Slides con questo dettagliato tutorial Java. Padroneggia l'allineamento del testo senza sforzo!"
-"title": "Allineare al centro i paragrafi in PowerPoint con Aspose.Slides per Java&#58; una guida completa"
+"title": "Allineare al centro i paragrafi in PowerPoint con Aspose.Slides per Java: una guida completa"
 "url": "/it/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

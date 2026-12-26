@@ -1,5 +1,5 @@
 ---
-title: "How to Create Charts in PowerPoint Slides Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "How to Create Charts in PowerPoint Slides Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to automate chart creation in PowerPoint with Aspose.Slides for Python. This guide covers setup, pie charts, and worksheet integration."
 date: "2025-04-23"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak efektywnie używać Aspose.Slides for .NET, aby zapewnić spójność czcionek i eksportować wysokiej jakości obrazy slajdów w formacie JPEG."
-"title": "Opanowanie technik podstawiania czcionek i eksportowania obrazów slajdów w Aspose.Slides .NET&#58;"
+"title": "Opanowanie technik podstawiania czcionek i eksportowania obrazów slajdów w Aspose.Slides .NET:"
 "url": "/pl/net/export-conversion/aspose-slides-net-font-substitution-slide-export/"
 "weight": 1
 ---

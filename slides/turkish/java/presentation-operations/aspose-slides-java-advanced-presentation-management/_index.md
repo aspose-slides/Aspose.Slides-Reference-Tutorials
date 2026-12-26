@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile gelişmiş sunum yönetimini öğrenin. Slayt oluşturmayı otomatikleştirin, dizinleri yönetin ve metni verimli bir şekilde özelleştirin."
-"title": "Master Aspose.Slides Java&#58; Gelişmiş Sunum ve Metin Yönetim Teknikleri"
+"title": "Master Aspose.Slides Java: Gelişmiş Sunum ve Metin Yönetim Teknikleri"
 "url": "/tr/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à créer des graphiques en anneau dynamiques avec Aspose.Slides pour .NET. Suivez ce guide pour des instructions étape par étape, incluant la configuration et les fonctionnalités avancées."
-"title": "Guide étape par étape &#58; Créer un graphique en anneau avec Aspose.Slides .NET | Graphiques"
+"title": "Guide étape par étape: Créer un graphique en anneau avec Aspose.Slides .NET | Graphiques"
 "url": "/fr/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

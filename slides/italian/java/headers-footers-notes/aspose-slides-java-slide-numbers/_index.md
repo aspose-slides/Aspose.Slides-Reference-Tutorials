@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come impostare e recuperare i numeri delle diapositive utilizzando Aspose.Slides per Java. Migliora la gestione delle tue presentazioni con questa guida completa."
-"title": "Master Aspose.Slides per Java&#58; imposta e recupera i numeri delle diapositive nelle presentazioni"
+"title": "Master Aspose.Slides per Java: imposta e recupera i numeri delle diapositive nelle presentazioni"
 "url": "/it/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

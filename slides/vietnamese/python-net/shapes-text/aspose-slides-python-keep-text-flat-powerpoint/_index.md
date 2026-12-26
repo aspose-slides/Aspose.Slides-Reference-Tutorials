@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách kiểm soát định dạng văn bản trong PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm việc sửa đổi thuộc tính 'keep_text_flat' để cải thiện bài thuyết trình của bạn."
-"title": "Làm chủ Aspose.Slides trong Python&#58; Cách sửa đổi thuộc tính 'Giữ văn bản phẳng' cho hình dạng và văn bản PowerPoint"
+"title": "Làm chủ Aspose.Slides trong Python: Cách sửa đổi thuộc tính 'Giữ văn bản phẳng' cho hình dạng và văn bản PowerPoint"
 "url": "/vi/python-net/shapes-text/aspose-slides-python-keep-text-flat-powerpoint/"
 "weight": 1
 ---

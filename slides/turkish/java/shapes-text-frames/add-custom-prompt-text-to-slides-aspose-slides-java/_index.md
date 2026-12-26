@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint slaytlarına özel istem metni eklemeyi otomatikleştirmeyi öğrenin. Bu kapsamlı kılavuzla sunum güncellemelerinizi kolaylaştırın."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint Slaytlarına Özel İstem Metni Ekleme Adım Adım Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint Slaytlarına Özel İstem Metni Ekleme Adım Adım Kılavuz"
 "url": "/tr/java/shapes-text-frames/add-custom-prompt-text-to-slides-aspose-slides-java/"
 "weight": 1
 ---

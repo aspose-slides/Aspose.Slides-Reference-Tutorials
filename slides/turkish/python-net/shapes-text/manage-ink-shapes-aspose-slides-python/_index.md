@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile PowerPoint sunumlarındaki mürekkep şekillerinin özelleştirilmesini otomatikleştirmeyi öğrenin. Slaytlarınızın görsel çekiciliğini ve etkileşimini artırın."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Mürekkep Şekillerini Yönetin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Mürekkep Şekillerini Yönetin: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/manage-ink-shapes-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách thiết lập kích thước trang PDF bằng Aspose.Slides cho Python. Làm chủ việc xuất bản trình bày dưới dạng PDF chất lượng cao với kích thước cụ thể."
-"title": "Cách thiết lập kích thước trang PDF bằng Aspose.Slides trong Python&#58; Hướng dẫn đầy đủ"
+"title": "Cách thiết lập kích thước trang PDF bằng Aspose.Slides trong Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/presentation-management/set-pdf-page-size-aspose-slides-python/"
 "weight": 1
 ---

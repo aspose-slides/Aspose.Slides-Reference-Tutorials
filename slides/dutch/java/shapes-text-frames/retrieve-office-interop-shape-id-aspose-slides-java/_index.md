@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u met Java en Aspose.Slides efficiënt unieke vormidentificaties uit PowerPoint-presentaties kunt extraheren. Volg deze uitgebreide handleiding voor naadloze integratie."
-"title": "Hoe u de Office Interop Shape ID in Java kunt ophalen met Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Hoe u de Office Interop Shape ID in Java kunt ophalen met Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/java/shapes-text-frames/retrieve-office-interop-shape-id-aspose-slides-java/"
 "weight": 1
 ---

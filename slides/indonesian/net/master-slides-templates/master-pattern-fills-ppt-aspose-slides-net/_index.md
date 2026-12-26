@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan mengisi bentuk dengan pola khusus menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup pengaturan, penerapan, dan aplikasi praktis."
-"title": "Master Pattern Fills di PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap untuk Pengembang dan Desainer"
+"title": "Master Pattern Fills di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Lengkap untuk Pengembang dan Desainer"
 "url": "/id/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

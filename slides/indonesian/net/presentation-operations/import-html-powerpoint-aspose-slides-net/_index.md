@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengintegrasikan konten HTML ke dalam presentasi PowerPoint dengan mudah menggunakan Aspose.Slides for .NET. Sempurnakan slide Anda dengan media yang kaya dengan mudah."
-"title": "Cara Mengimpor HTML ke PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengimpor HTML ke PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/presentation-operations/import-html-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

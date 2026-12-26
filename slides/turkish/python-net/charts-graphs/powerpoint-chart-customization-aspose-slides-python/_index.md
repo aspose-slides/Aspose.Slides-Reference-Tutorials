@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python kullanarak PowerPoint grafiklerini nasıl otomatikleştireceğinizi ve özelleştireceğinizi öğrenin. Grafik oluşturma, veri noktası özelleştirme ve daha fazlasıyla ilgili ayrıntılı adımlarla sunumlarınızı geliştirin."
-"title": "Aspose.Slides for Python ile PowerPoint Grafik Özelleştirmede Ustalaşın&#58; Adım Adım Kılavuzunuz"
+"title": "Aspose.Slides for Python ile PowerPoint Grafik Özelleştirmede Ustalaşın: Adım Adım Kılavuzunuz"
 "url": "/tr/python-net/charts-graphs/powerpoint-chart-customization-aspose-slides-python/"
 "weight": 1
 ---

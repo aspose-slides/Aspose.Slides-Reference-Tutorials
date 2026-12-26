@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke PDF berkualitas tinggi menggunakan Aspose.Slides untuk .NET dengan pengaturan yang dapat disesuaikan seperti kualitas gambar dan kompresi teks."
-"title": "Cara Mengonversi PowerPoint ke PDF Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Cara Mengonversi PowerPoint ke PDF Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/export-conversion/convert-powerpoint-pdf-aspose-slides-net/"
 "weight": 1
 ---

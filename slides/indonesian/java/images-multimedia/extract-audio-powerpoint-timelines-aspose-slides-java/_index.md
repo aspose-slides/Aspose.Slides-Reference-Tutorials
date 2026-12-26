@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengekstrak audio dari alur waktu slide PowerPoint secara efisien menggunakan Aspose.Slides untuk Java. Otomatiskan presentasi Anda dengan mudah dan tepat."
-"title": "Cara Mengekstrak Audio dari Timeline PowerPoint Menggunakan Aspose.Slides Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Audio dari Timeline PowerPoint Menggunakan Aspose.Slides Java: Panduan Langkah demi Langkah"
 "url": "/id/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/"
 "weight": 1
 ---

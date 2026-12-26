@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中新增和自訂音訊淡入淡出持續時間。透過平滑過渡增強您的幻燈片。"
-"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 中的音訊淡入淡出效果&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 中的音訊淡入淡出效果:綜合指南"
 "url": "/zh-hant/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

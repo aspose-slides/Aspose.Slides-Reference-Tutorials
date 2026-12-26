@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à définir les polices par défaut dans les présentations PowerPoint à l'aide d'Aspose.Slides pour Java et à les convertir en différents formats tels que PDF et XPS avec ce guide complet."
-"title": "Maîtriser Aspose.Slides Java &#58; définition des polices par défaut et conversion des présentations"
+"title": "Maîtriser Aspose.Slides Java: définition des polices par défaut et conversion des présentations"
 "url": "/fr/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

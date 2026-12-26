@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "学习如何使用 Aspose.Slides for .NET 将幻灯片导出为 SVG 文件。本指南涵盖自定义形状和文本格式、性能优化以及实际应用。"
-"title": "使用 Aspose.Slides for .NET 掌握 SVG 导出&#58; 形状和文本格式指南"
+"title": "使用 Aspose.Slides for .NET 掌握 SVG 导出: 形状和文本格式指南"
 "url": "/zh/net/export-conversion/mastering-svg-exports-aspose-slides-net/"
 "weight": 1
 ---

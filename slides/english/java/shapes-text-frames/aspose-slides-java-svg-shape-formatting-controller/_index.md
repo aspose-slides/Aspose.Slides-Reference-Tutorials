@@ -1,5 +1,5 @@
 ---
-title: "Custom SVG Shape Formatting in Java Using Aspose.Slides&#58; A Complete Guide"
+title: "Custom SVG Shape Formatting in Java Using Aspose.Slides: A Complete Guide"
 description: "Learn how to implement custom SVG shape formatting in Java using Aspose.Slides for precise control over presentation design. Enhance your Java applications with this comprehensive guide."
 date: "2025-04-17"
 weight: 1

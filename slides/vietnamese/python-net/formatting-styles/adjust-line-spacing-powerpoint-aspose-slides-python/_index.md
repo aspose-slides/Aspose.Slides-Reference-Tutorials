@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách điều chỉnh khoảng cách dòng trong slide PowerPoint bằng Aspose.Slides for Python. Tăng cường khả năng đọc và tính chuyên nghiệp trong bài thuyết trình của bạn."
-"title": "Điều chỉnh khoảng cách dòng trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Điều chỉnh khoảng cách dòng trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

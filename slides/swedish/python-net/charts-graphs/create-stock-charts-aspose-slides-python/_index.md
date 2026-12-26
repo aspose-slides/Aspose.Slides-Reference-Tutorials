@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hur du skapar effektiva aktiediagram med hjälp av Aspose.Slides-biblioteket för Python. Den här guiden behandlar installation, anpassning av diagram och praktiska tillämpningar."
-"title": "Skapa aktiediagram i Python med Aspose.Slides &#58; En steg-för-steg-guide"
+"title": "Skapa aktiediagram i Python med Aspose.Slides: En steg-för-steg-guide"
 "url": "/sv/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du automatiserar skapandet av presentationer med Aspose.Slides för Java. Anpassa textramar och teckensnitt dynamiskt, perfekt för affärspresentationer eller pedagogiska föreläsningar."
-"title": "Aspose.Slides för Java&#58; dynamiska textramar och guide till teckensnittsanpassning"
+"title": "Aspose.Slides för Java: dynamiska textramar och guide till teckensnittsanpassning"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/"
 "weight": 1
 ---

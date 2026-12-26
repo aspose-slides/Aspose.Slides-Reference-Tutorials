@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je de duur van audiofades in PowerPoint-presentaties kunt toevoegen en aanpassen met Aspose.Slides voor Java. Verbeter je dia's met vloeiende overgangen."
-"title": "Beheers audio-fade-effecten in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers audio-fade-effecten in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

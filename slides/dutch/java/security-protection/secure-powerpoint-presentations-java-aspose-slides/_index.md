@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt beveiligen met Java en Aspose.Slides, inclusief directorybeheer en wachtwoordversleuteling. Ideaal voor het beschermen van gevoelige gegevens."
-"title": "Veilige PowerPoint-presentaties in Java&#58; directorybeheer en wachtwoordversleuteling met Aspose.Slides"
+"title": "Veilige PowerPoint-presentaties in Java: directorybeheer en wachtwoordversleuteling met Aspose.Slides"
 "url": "/nl/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

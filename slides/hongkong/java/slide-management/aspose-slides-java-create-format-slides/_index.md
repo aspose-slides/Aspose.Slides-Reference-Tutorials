@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "掌握使用 Aspose.Slides 在 Java 中建立和格式化投影片。本教學涵蓋設定、投影片建立、文字格式和儲存簡報。"
-"title": "Aspose.Slides Java 教學&#58;以程式設計方式建立和格式化投影片"
+"title": "Aspose.Slides Java 教學:以程式設計方式建立和格式化投影片"
 "url": "/zh-hant/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à maîtriser la mise en forme du texte dans les tableaux PowerPoint avec Aspose.Slides pour .NET. Améliorez la lisibilité et la cohérence de votre conception grâce à des tutoriels pas à pas."
-"title": "Maîtrisez la mise en forme du texte dans les tableaux PowerPoint avec Aspose.Slides pour .NET &#58; un guide complet"
+"title": "Maîtrisez la mise en forme du texte dans les tableaux PowerPoint avec Aspose.Slides pour .NET: un guide complet"
 "url": "/fr/net/tables/mastering-text-formatting-powerpoint-tables-aspose-slides-dot-net/"
 "weight": 1
 ---

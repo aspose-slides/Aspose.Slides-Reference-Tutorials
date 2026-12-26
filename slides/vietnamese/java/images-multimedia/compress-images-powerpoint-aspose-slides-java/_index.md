@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách nén hình ảnh hiệu quả trong các bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Giảm kích thước tệp trong khi vẫn duy trì chất lượng với hướng dẫn toàn diện của chúng tôi."
-"title": "Nén hình ảnh trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Nén hình ảnh trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/images-multimedia/compress-images-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

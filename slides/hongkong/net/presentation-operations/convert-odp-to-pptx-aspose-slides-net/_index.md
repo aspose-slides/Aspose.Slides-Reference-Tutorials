@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 OpenDocument 簡報檔案轉換為 PowerPoint PPTX 格式。請按照本逐步指南確保相容性並保持演示品質。"
-"title": "使用 Aspose.Slides .NET&#58; 將 ODP 轉換為 PPTX綜合指南"
+"title": "使用 Aspose.Slides .NET: 將 ODP 轉換為 PPTX綜合指南"
 "url": "/zh-hant/net/presentation-operations/convert-odp-to-pptx-aspose-slides-net/"
 "weight": 1
 ---

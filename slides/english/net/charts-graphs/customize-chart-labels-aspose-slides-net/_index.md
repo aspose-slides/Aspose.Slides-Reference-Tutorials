@@ -1,5 +1,5 @@
 ---
-title: "Customize PowerPoint Chart Labels Using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Customize PowerPoint Chart Labels Using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to effortlessly customize chart labels in your PowerPoint presentations using Aspose.Slides for .NET. This comprehensive guide covers everything from setup to advanced customization."
 date: "2025-04-15"
 weight: 1

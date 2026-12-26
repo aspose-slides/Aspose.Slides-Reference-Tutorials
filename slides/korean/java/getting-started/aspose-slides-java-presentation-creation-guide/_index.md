@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고, 사용자 지정하고, 관리하는 방법을 알아보세요. 이 가이드에서는 설정부터 고급 기능까지 모든 것을 다룹니다."
-"title": "Aspose.Slides를 활용한 Java 기반 프레젠테이션 제작 마스터하기&#58; 단계별 가이드"
+"title": "Aspose.Slides를 활용한 Java 기반 프레젠테이션 제작 마스터하기: 단계별 가이드"
 "url": "/ko/java/getting-started/aspose-slides-java-presentation-creation-guide/"
 "weight": 1
 ---

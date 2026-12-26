@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides .NET kullanarak sunumları geliştirmeyi öğrenin. Köprüler ekleyin, slaytları C# ile dinamik olarak yönetin ve üretkenliği artırın."
-"title": "Dinamik Sunumlar için Aspose.Slides .NET&#58;te Ustalaşın&#58; Köprüler ve Slayt Yönetimi C#"
+"title": "Dinamik Sunumlar için Aspose.Slides .NET:te Ustalaşın: Köprüler ve Slayt Yönetimi C#"
 "url": "/tr/net/data-integration/mastering-aspose-slides-dot-net-presentation-manipulation/"
 "weight": 1
 ---

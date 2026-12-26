@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как создавать и настраивать презентации с помощью Aspose.Slides для Python. Это руководство охватывает фоны слайдов, разделы и рамки масштабирования."
-"title": "Мастер создания презентаций с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Мастер создания презентаций с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/getting-started/aspose-slides-python-presentation-creation/"
 "weight": 1
 ---

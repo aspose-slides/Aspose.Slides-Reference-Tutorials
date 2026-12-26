@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將簡報中的特定投影片轉換為 PDF。遵循我們的詳細指南並增強選擇性共享。"
-"title": "使用 Aspose.Slides for .NET&#58; 將特定投影片轉換為 PDF逐步指南"
+"title": "使用 Aspose.Slides for .NET: 將特定投影片轉換為 PDF逐步指南"
 "url": "/zh-hant/net/export-conversion/convert-specific-slides-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

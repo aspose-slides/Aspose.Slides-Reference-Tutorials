@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du bäddar in och anpassar Excel-kalkylblad som interaktiva OLE-objekt i PowerPoint med hjälp av Aspose.Slides för .NET. Förbättra dina presentationer med dynamiskt innehåll."
-"title": "Bädda in Excel i PowerPoint med Aspose.Slides för .NET &#5; En komplett guide till OLE-objektramar"
+"title": "Bädda in Excel i PowerPoint med Aspose.Slides för .NET: En komplett guide till OLE-objektramar"
 "url": "/sv/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "जानें कि Aspose.Slides for Java का उपयोग करके स्पीकर नोट्स को बनाए रखते हुए PowerPoint प्रस्तुतियों को वेब-अनुकूल HTML प्रारूपों में कैसे परिवर्तित किया जाए। सहज एकीकरण के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "स्पीकर नोट्स के साथ PPTX को HTML में बदलें Java के लिए Aspose.Slides का उपयोग करके&#58; एक व्यापक गाइड"
+"title": "स्पीकर नोट्स के साथ PPTX को HTML में बदलें Java के लिए Aspose.Slides का उपयोग करके: एक व्यापक गाइड"
 "url": "/hi/java/presentation-operations/convert-pptx-html-notes-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengontrol anotasi tinta selama ekspor PDF menggunakan Aspose.Slides for .NET. Kuasai cara menyembunyikan/menampilkan objek tinta dan mengonfigurasi pengaturan ROP."
-"title": "Aspose.Slides .NET&#58; Cara Menyembunyikan atau Menampilkan Anotasi Tinta dalam Ekspor PDF"
+"title": "Aspose.Slides .NET: Cara Menyembunyikan atau Menampilkan Anotasi Tinta dalam Ekspor PDF"
 "url": "/id/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

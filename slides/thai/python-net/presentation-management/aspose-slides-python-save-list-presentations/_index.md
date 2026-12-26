@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "เรียนรู้วิธีบันทึกการนำเสนอ Aspose.Slides และรายการไฟล์ในไดเรกทอรีด้วย Python พัฒนาทักษะการจัดการการนำเสนอของคุณ"
-"title": "Aspose.Slides Python&#58; วิธีการบันทึกและแสดงรายการงานนำเสนออย่างมีประสิทธิภาพ"
+"title": "Aspose.Slides Python: วิธีการบันทึกและแสดงรายการงานนำเสนออย่างมีประสิทธิภาพ"
 "url": "/th/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

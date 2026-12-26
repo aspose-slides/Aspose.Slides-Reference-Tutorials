@@ -1,5 +1,5 @@
 ---
-title: "Convert PPTX to HTML with Speaker Notes Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Convert PPTX to HTML with Speaker Notes Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to convert PowerPoint presentations to web-friendly HTML formats while retaining speaker notes using Aspose.Slides for Java. Follow this step-by-step guide for seamless integration."
 date: "2025-04-17"
 weight: 1

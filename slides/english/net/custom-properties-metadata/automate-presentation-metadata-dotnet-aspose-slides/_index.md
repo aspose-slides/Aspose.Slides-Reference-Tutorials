@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Metadata with .NET & Aspose.Slides&#58; A Step-by-Step Guide"
+title: "Automate PowerPoint Metadata with .NET & Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to automate updating metadata in PowerPoint presentations using .NET and Aspose.Slides. Streamline your workflow with consistent document properties."
 date: "2025-04-15"
 weight: 1

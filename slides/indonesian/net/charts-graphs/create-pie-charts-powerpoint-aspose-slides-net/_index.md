@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat diagram lingkaran secara efisien di PowerPoint menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah ini mencakup penginstalan, pembuatan diagram, dan manipulasi data."
-"title": "Cara Membuat Diagram Lingkaran di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat Diagram Lingkaran di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/create-pie-charts-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

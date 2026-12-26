@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 從 PowerPoint 簡報中有效地刪除投影片。按照我們的逐步指南，輕鬆實現幻燈片管理自動化。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中按索引刪除投影片&#58;逐步指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中按索引刪除投影片:逐步指南"
 "url": "/zh-hant/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

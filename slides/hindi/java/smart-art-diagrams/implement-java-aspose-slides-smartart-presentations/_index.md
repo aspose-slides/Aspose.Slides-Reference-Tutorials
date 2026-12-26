@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "जानें कि गतिशील स्मार्टआर्ट ग्राफ़िक्स जोड़कर Aspose.Slides for Java का उपयोग करके अपनी प्रस्तुतियों को कैसे बेहतर बनाया जाए। यह मार्गदर्शिका सेटअप, एकीकरण और अनुकूलन को कवर करती है।"
-"title": "Java के लिए Aspose.Slides को लागू करें&#58; SmartArt ग्राफ़िक्स के साथ प्रस्तुतियों को बेहतर बनाएँ"
+"title": "Java के लिए Aspose.Slides को लागू करें: SmartArt ग्राफ़िक्स के साथ प्रस्तुतियों को बेहतर बनाएँ"
 "url": "/hi/java/smart-art-diagrams/implement-java-aspose-slides-smartart-presentations/"
 "weight": 1
 ---

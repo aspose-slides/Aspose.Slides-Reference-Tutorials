@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách thiết lập khoảng cách lưới trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và tối ưu hóa."
-"title": "Làm chủ khoảng cách lưới trong PowerPoint với Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ khoảng cách lưới trong PowerPoint với Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-grid-spacing-presentation/"
 "weight": 1
 ---

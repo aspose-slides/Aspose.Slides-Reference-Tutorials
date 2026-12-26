@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar la gestión de presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía explica cómo cargar, modificar y guardar presentaciones de forma eficiente."
-"title": "Guía completa para la gestión de presentaciones con Aspose.Slides .NET&#58; Carga y guardado de diapositivas"
+"title": "Guía completa para la gestión de presentaciones con Aspose.Slides .NET: Carga y guardado de diapositivas"
 "url": "/es/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 產生帶有註解的投影片縮圖。本指南涵蓋設定、配置和實際應用。"
-"title": "使用 Aspose.Slides Java&#58; 建立帶有註解的幻燈片縮圖逐步指南"
+"title": "使用 Aspose.Slides Java: 建立帶有註解的幻燈片縮圖逐步指南"
 "url": "/zh-hant/java/printing-rendering/aspose-slides-java-slide-thumbnails-notes/"
 "weight": 1
 ---

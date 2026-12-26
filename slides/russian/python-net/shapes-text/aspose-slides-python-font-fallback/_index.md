@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как создавать и управлять правилами резервного копирования шрифтов с помощью Aspose.Slides для Python, чтобы гарантировать единообразие ваших презентаций в разных системах."
-"title": "Освоение возврата шрифтов в Aspose.Slides для Python&#58; Полное руководство"
+"title": "Освоение возврата шрифтов в Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/shapes-text/aspose-slides-python-font-fallback/"
 "weight": 1
 ---

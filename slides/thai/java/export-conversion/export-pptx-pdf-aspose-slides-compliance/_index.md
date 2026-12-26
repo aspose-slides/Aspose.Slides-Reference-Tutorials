@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "เรียนรู้วิธีการแปลงงานนำเสนอ PowerPoint เป็นรูปแบบ PDF ที่เข้ากันได้โดยใช้ Aspose.Slides สำหรับ Java ตรวจสอบว่าเอกสารของคุณตรงตามมาตรฐาน PDF/A-1a, A1b และ PDF/UA"
-"title": "วิธีการส่งออก PPTX เป็น PDF ด้วย Aspose.Slides สำหรับ Java &#58; ปฏิบัติตาม A1a, A1b และ UA"
+"title": "วิธีการส่งออก PPTX เป็น PDF ด้วย Aspose.Slides สำหรับ Java: ปฏิบัติตาม A1a, A1b และ UA"
 "url": "/th/java/export-conversion/export-pptx-pdf-aspose-slides-compliance/"
 "weight": 1
 ---

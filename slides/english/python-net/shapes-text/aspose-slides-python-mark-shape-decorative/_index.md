@@ -1,5 +1,5 @@
 ---
-title: "How to Mark Shapes as Decorative in Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "How to Mark Shapes as Decorative in Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to effectively mark shapes as decorative using Aspose.Slides for Python. Enhance your presentations with stable design elements."
 date: "2025-04-23"
 weight: 1

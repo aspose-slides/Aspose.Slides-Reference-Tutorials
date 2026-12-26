@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a recuperar programaticamente IDs de formas exclusivas em apresentações do PowerPoint usando o Aspose.Slides para .NET. Siga este guia completo para aprimorar suas habilidades de manipulação de apresentações."
-"title": "Como recuperar IDs de formas exclusivas no .NET usando Aspose.Slides&#58; um guia passo a passo"
+"title": "Como recuperar IDs de formas exclusivas no .NET usando Aspose.Slides: um guia passo a passo"
 "url": "/pt/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

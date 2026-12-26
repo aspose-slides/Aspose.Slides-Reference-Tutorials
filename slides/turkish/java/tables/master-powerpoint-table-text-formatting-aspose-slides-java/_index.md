@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint tablo metin biçimlendirmesini nasıl otomatikleştireceğinizi öğrenin. Bu ayrıntılı eğitimle sunum kalitenizi programatik olarak artırın."
-"title": "Aspose.Slides for Java ile PowerPoint Tablo Metin Biçimlendirmesinde Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java ile PowerPoint Tablo Metin Biçimlendirmesinde Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/tables/master-powerpoint-table-text-formatting-aspose-slides-java/"
 "weight": 1
 ---

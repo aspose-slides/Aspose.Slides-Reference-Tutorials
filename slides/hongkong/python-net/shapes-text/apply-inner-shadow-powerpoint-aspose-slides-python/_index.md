@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 對 PowerPoint 中的文字方塊套用內陰影效果。輕鬆且專業地增強您的簡報。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中套用內陰影&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中套用內陰影:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

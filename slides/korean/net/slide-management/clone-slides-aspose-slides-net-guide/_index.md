@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 동일한 프레젠테이션 내에서 슬라이드를 복제하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Slides .NET을 사용하여 PowerPoint에서 슬라이드를 복제하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Slides .NET을 사용하여 PowerPoint에서 슬라이드를 복제하는 방법: 완벽한 가이드"
 "url": "/ko/net/slide-management/clone-slides-aspose-slides-net-guide/"
 "weight": 1
 ---

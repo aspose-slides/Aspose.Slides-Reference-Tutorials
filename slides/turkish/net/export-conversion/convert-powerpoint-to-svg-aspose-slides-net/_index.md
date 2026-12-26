@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarını ölçeklenebilir vektör grafiklerine (SVG) nasıl dönüştüreceğinizi öğrenin. Adım adım talimatları ve en iyi uygulamaları keşfedin."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint'i SVG'ye Dönüştürme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint'i SVG'ye Dönüştürme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/export-conversion/convert-powerpoint-to-svg-aspose-slides-net/"
 "weight": 1
 ---

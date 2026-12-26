@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách ẩn các hình dạng cụ thể trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Làm theo hướng dẫn từng bước này để tùy chỉnh slide của bạn một cách linh hoạt."
-"title": "Cách ẩn hình dạng trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách ẩn hình dạng trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/hide-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

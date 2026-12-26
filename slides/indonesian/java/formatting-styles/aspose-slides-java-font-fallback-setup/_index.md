@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menerapkan aturan fallback font khusus di Aspose.Slides untuk Java, yang memastikan rendering teks yang lancar di seluruh presentasi dengan set karakter yang beragam."
-"title": "Menguasai Font Fallback di Aspose.Slides Java&#58; Panduan Langkah demi Langkah"
+"title": "Menguasai Font Fallback di Aspose.Slides Java: Panduan Langkah demi Langkah"
 "url": "/id/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

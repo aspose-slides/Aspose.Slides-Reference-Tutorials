@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć dynamiczne wykresy bąbelkowe za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, ustawienia i rzeczywiste zastosowania."
-"title": "Dynamiczne wykresy bąbelkowe w .NET z Aspose.Slides&#58; Kompletny przewodnik"
+"title": "Dynamiczne wykresy bąbelkowe w .NET z Aspose.Slides: Kompletny przewodnik"
 "url": "/pl/net/charts-graphs/aspose-slides-net-dynamic-bubble-charts/"
 "weight": 1
 ---

@@ -1,8 +1,8 @@
 ---
 "description": "Aprenda a conservar las fuentes originales al convertir presentaciones a HTML con Aspose.Slides para .NET. Garantice la consistencia de las fuentes y el impacto visual sin esfuerzo."
-"linktitle": "Conservación de fuentes originales&#58; convertir presentaciones a HTML"
+"linktitle": "Conservación de fuentes originales: convertir presentaciones a HTML"
 "second_title": "API de procesamiento de PowerPoint Aspose.Slides .NET"
-"title": "Conservación de fuentes originales&#58; convertir presentaciones a HTML"
+"title": "Conservación de fuentes originales: convertir presentaciones a HTML"
 "url": "/es/net/presentation-conversion/preserving-original-fonts-convert-presentation-to-html/"
 "weight": 14
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie die Präsentationserstellung automatisieren, indem Sie die Standardtextsprache festlegen und Formen mit Aspose.Slides für .NET hinzufügen. Perfekt für mehrsprachige und dynamische Inhalte."
-"title": "Automatisieren Sie Präsentationen mit Aspose.Slides&#58; Legen Sie die Textsprache fest und fügen Sie Formen für mehrsprachige Inhalte hinzu"
+"title": "Automatisieren Sie Präsentationen mit Aspose.Slides: Legen Sie die Textsprache fest und fügen Sie Formen für mehrsprachige Inhalte hinzu"
 "url": "/de/net/shapes-text-frames/aspose-slides-net-presentation-automation-language-shapes/"
 "weight": 1
 ---

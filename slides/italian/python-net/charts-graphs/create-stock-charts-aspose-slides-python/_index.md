@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come creare grafici azionari efficaci utilizzando la libreria Aspose.Slides per Python. Questa guida illustra l'installazione, la personalizzazione dei grafici e le applicazioni pratiche."
-"title": "Crea grafici azionari in Python con Aspose.Slides&#58; una guida passo passo"
+"title": "Crea grafici azionari in Python con Aspose.Slides: una guida passo passo"
 "url": "/it/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách điều chỉnh khoảng cách nhãn trong biểu đồ PowerPoint bằng Aspose.Slides for Python. Nâng cao độ rõ nét của biểu đồ và chất lượng trình bày với hướng dẫn từng bước này."
-"title": "Biểu đồ PowerPoint chính xác&#58; Đặt khoảng cách nhãn trục danh mục bằng Aspose.Slides cho Python"
+"title": "Biểu đồ PowerPoint chính xác: Đặt khoảng cách nhãn trục danh mục bằng Aspose.Slides cho Python"
 "url": "/vi/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

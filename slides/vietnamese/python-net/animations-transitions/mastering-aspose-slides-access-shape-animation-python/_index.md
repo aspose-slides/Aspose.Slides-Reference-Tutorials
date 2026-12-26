@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách truy cập và quản lý hiệu ứng hoạt hình hình dạng trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến ứng dụng thực tế."
-"title": "Truy cập hiệu ứng hoạt hình hình dạng trong Python với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Truy cập hiệu ứng hoạt hình hình dạng trong Python với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/animations-transitions/mastering-aspose-slides-access-shape-animation-python/"
 "weight": 1
 ---

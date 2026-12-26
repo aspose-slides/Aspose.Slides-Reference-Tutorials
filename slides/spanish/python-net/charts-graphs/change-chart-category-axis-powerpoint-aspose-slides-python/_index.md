@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a modificar los ejes de categorías de gráficos en presentaciones de PowerPoint con Aspose.Slides para Python. Esta guía paso a paso mejora la claridad de la presentación de datos."
-"title": "Cómo cambiar el eje de categorías de un gráfico en PowerPoint con Aspose.Slides para Python&#58; guía paso a paso"
+"title": "Cómo cambiar el eje de categorías de un gráfico en PowerPoint con Aspose.Slides para Python: guía paso a paso"
 "url": "/es/python-net/charts-graphs/change-chart-category-axis-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

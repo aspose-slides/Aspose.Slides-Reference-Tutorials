@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint'te metin değiştirmeyi otomatikleştirmeyi öğrenin, böylece üretkenliği artırın ve belgeler arasında tutarlılığı sağlayın."
-"title": "Aspose.Slides Java ile PowerPoint'te Metin Değiştirmeyi Otomatikleştirin&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides Java ile PowerPoint'te Metin Değiştirmeyi Otomatikleştirin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

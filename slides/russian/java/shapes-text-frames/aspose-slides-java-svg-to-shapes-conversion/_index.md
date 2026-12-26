@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Освойте преобразование изображений SVG в редактируемые фигуры с помощью Aspose.Slides для Java. Изучите пошаговое руководство с примерами кода и советами по оптимизации."
-"title": "Преобразование SVG в фигуры в Aspose.Slides Java&#58; Полное руководство"
+"title": "Преобразование SVG в фигуры в Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

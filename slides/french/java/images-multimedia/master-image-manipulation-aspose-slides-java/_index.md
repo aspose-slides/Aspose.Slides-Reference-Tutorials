@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à ajouter et manipuler des images dans vos présentations avec Aspose.Slides pour Java. Ce guide couvre toutes les étapes, de la configuration à l'enregistrement de votre travail."
-"title": "Maîtriser la manipulation d'images en Java avec Aspose.Slides &#58; un guide complet"
+"title": "Maîtriser la manipulation d'images en Java avec Aspose.Slides: un guide complet"
 "url": "/fr/java/images-multimedia/master-image-manipulation-aspose-slides-java/"
 "weight": 1
 ---

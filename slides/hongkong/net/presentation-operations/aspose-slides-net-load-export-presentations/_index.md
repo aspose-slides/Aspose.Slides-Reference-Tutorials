@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "學習使用 Aspose.Slides for .NET 管理具有自訂字體的簡報、產生縮圖以及匯出為 PDF/XPS。非常適合確保跨平台的一致性。"
-"title": "掌握 Aspose.Slides .NET&#58;使用自訂字體有效地載入和匯出簡報"
+"title": "掌握 Aspose.Slides .NET:使用自訂字體有效地載入和匯出簡報"
 "url": "/zh-hant/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

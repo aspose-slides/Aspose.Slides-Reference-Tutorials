@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Python 的 Aspose.Slides 在 PowerPoint 中新增垂直和水平繪圖指南。透過精確對齊來增強您的簡報設計。"
-"title": "使用 Aspose.Slides 和 Python 在 PowerPoint 中新增繪圖指南&#58;逐步指南"
+"title": "使用 Aspose.Slides 和 Python 在 PowerPoint 中新增繪圖指南:逐步指南"
 "url": "/zh-hant/python-net/shapes-text/add-drawing-guides-aspose-slides-python/"
 "weight": 1
 ---

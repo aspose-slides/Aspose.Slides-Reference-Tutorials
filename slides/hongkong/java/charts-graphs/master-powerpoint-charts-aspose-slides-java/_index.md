@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 自訂和增強您的 PowerPoint 圖表。輕鬆變更類別軸類型、配置單位並儲存。"
-"title": "掌握 Java 中的 PowerPoint 圖表&#58; Aspose.Slides 用於動態簡報增強"
+"title": "掌握 Java 中的 PowerPoint 圖表: Aspose.Slides 用於動態簡報增強"
 "url": "/zh-hant/java/charts-graphs/master-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

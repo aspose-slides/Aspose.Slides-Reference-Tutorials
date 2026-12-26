@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a mantener la coherencia de su marca personalizando encabezados HTML e incrustando fuentes con Aspose.Slides para Java. Siga este tutorial paso a paso."
-"title": "Encabezado HTML personalizado e incrustación de fuentes en Java con Aspose.Slides&#58; una guía completa"
+"title": "Encabezado HTML personalizado e incrustación de fuentes en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

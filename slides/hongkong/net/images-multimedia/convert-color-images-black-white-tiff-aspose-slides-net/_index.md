@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將彩色影像轉換為黑白 TIFF 檔案。請按照本逐步教學來增強專案中的影像處理。"
-"title": "使用 Aspose.Slides for .NET&#58; 將彩色影像轉換為黑白 TIFF綜合指南"
+"title": "使用 Aspose.Slides for .NET: 將彩色影像轉換為黑白 TIFF綜合指南"
 "url": "/zh-hant/net/images-multimedia/convert-color-images-black-white-tiff-aspose-slides-net/"
 "weight": 1
 ---

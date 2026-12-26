@@ -1,5 +1,5 @@
 ---
-title: "Generate PowerPoint Shape Thumbnails Using Aspose.Slides in Python&#58; A Step-by-Step Guide"
+title: "Generate PowerPoint Shape Thumbnails Using Aspose.Slides in Python: A Step-by-Step Guide"
 description: "Learn how to create accurate shape thumbnails within PowerPoint slides using Aspose.Slides for Python. Perfect for automated presentations and visual summaries."
 date: "2025-04-23"
 weight: 1

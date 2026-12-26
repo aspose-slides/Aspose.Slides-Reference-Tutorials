@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come impostare la spaziatura della griglia nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Questa guida include suggerimenti per la configurazione, l'implementazione e l'ottimizzazione."
-"title": "Spaziatura della griglia principale in PowerPoint con Aspose.Slides per Java&#58; una guida completa"
+"title": "Spaziatura della griglia principale in PowerPoint con Aspose.Slides per Java: una guida completa"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-grid-spacing-presentation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีควบคุมคำอธิบายหมึกระหว่างการส่งออก PDF โดยใช้ Aspose.Slides สำหรับ .NET เรียนรู้การซ่อน/แสดงวัตถุหมึกและการกำหนดค่าการตั้งค่า ROP"
-"title": "Aspose.Slides .NET&#58; วิธีการซ่อนหรือแสดงคำอธิบายประกอบแบบหมึกในไฟล์ PDF ที่ส่งออก"
+"title": "Aspose.Slides .NET: วิธีการซ่อนหรือแสดงคำอธิบายประกอบแบบหมึกในไฟล์ PDF ที่ส่งออก"
 "url": "/th/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

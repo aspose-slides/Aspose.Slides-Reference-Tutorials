@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-presentaties kunt automatiseren door tekstgedeeltecoördinaten op te halen met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u tekstgedeeltecoördinaten kunt ophalen met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u tekstgedeeltecoördinaten kunt ophalen met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/shapes-text-frames/retrieve-text-coordinates-aspose-slides-net/"
 "weight": 1
 ---

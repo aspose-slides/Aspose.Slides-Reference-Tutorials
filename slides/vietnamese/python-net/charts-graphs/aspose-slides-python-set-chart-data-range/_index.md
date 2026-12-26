@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách cập nhật động các phạm vi dữ liệu biểu đồ trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, triển khai và tối ưu hóa."
-"title": "Cách thiết lập phạm vi dữ liệu biểu đồ trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập phạm vi dữ liệu biểu đồ trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

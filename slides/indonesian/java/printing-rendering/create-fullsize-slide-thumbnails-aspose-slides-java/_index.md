@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat gambar mini ukuran penuh berkualitas tinggi dari bentuk slide PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, penerapan kode, dan praktik terbaik."
-"title": "Membuat Thumbnail Slide Berukuran Penuh Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Membuat Thumbnail Slide Berukuran Penuh Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

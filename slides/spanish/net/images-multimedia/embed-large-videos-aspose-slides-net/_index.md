@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a incrustar fácilmente archivos de vídeo grandes en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía abarca todos los pasos, desde la configuración hasta la implementación."
-"title": "Cómo incrustar vídeos grandes en PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cómo incrustar vídeos grandes en PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/images-multimedia/embed-large-videos-aspose-slides-net/"
 "weight": 1
 ---

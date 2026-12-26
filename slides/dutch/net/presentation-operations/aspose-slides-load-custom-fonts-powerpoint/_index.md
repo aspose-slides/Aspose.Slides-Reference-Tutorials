@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u merkconsistentie behoudt door aangepaste lettertypen in PowerPoint-presentaties te laden met Aspose.Slides voor .NET. Volg deze handleiding om specifieke lettertype-instellingen effectief te integreren."
-"title": "PowerPoint-presentaties laden met aangepaste lettertypen met Aspose.Slides voor .NET&#58; een complete gids"
+"title": "PowerPoint-presentaties laden met aangepaste lettertypen met Aspose.Slides voor .NET: een complete gids"
 "url": "/nl/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

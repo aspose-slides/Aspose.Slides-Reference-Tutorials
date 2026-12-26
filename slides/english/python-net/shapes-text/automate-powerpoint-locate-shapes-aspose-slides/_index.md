@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint&#58; Locate and Manipulate Shapes in Slides Using Aspose.Slides for Python"
+title: "Automate PowerPoint: Locate and Manipulate Shapes in Slides Using Aspose.Slides for Python"
 description: "Learn how to automate PowerPoint by locating shapes using alternative text with Aspose.Slides for Python. Enhance your presentations efficiently."
 date: "2025-04-23"
 weight: 1

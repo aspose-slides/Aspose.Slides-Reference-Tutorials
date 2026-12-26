@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 Java 프레젠테이션에서 합자 관리 방법을 익혀보세요. HTML로 내보낼 때 글꼴 합자를 활성화 또는 비활성화하는 방법을 알아보세요."
-"title": "Java 프레젠테이션에서 합자 관리&#58; Aspose.Slides 가이드"
+"title": "Java 프레젠테이션에서 합자 관리: Aspose.Slides 가이드"
 "url": "/ko/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

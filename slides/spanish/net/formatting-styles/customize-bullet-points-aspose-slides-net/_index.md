@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a personalizar dinámicamente viñetas en diapositivas de PowerPoint con Aspose.Slides para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Personalizar viñetas en diapositivas con Aspose.Slides .NET&#58; una guía paso a paso para recuperar y mostrar datos de relleno efectivos"
+"title": "Personalizar viñetas en diapositivas con Aspose.Slides .NET: una guía paso a paso para recuperar y mostrar datos de relleno efectivos"
 "url": "/es/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

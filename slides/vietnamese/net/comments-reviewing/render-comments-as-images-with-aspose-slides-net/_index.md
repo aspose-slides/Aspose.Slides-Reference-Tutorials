@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách kết xuất liền mạch các bình luận trình bày dưới dạng hình ảnh bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến tùy chỉnh, nâng cao quy trình trình bày của bạn."
-"title": "Hiển thị bình luận trình bày dưới dạng hình ảnh với Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Hiển thị bình luận trình bày dưới dạng hình ảnh với Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/comments-reviewing/render-comments-as-images-with-aspose-slides-net/"
 "weight": 1
 ---

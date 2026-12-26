@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tanulja meg, hogyan szabályozhatja a tintahasználatot PDF exportálás közben az Aspose.Slides for .NET használatával. Sajátítsa el a tintaobjektumok elrejtését/megjelenítését és a ROP-beállítások konfigurálását."
-"title": "Aspose.Slides .NET&#58; Hogyan rejthetjük el vagy jeleníthetjük meg a tintahasználattal készült jegyzeteket PDF exportokban?"
+"title": "Aspose.Slides .NET: Hogyan rejthetjük el vagy jeleníthetjük meg a tintahasználattal készült jegyzeteket PDF exportokban?"
 "url": "/hu/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

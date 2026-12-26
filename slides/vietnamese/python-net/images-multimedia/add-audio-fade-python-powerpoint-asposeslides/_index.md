@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách thêm hiệu ứng fade-in và fade-out âm thanh động vào bản trình bày PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến triển khai."
-"title": "Cải thiện bài thuyết trình PowerPoint&#58; Thêm hiệu ứng âm thanh mờ dần vào/ra bằng Aspose.Slides cho Python"
+"title": "Cải thiện bài thuyết trình PowerPoint: Thêm hiệu ứng âm thanh mờ dần vào/ra bằng Aspose.Slides cho Python"
 "url": "/vi/python-net/images-multimedia/add-audio-fade-python-powerpoint-asposeslides/"
 "weight": 1
 ---

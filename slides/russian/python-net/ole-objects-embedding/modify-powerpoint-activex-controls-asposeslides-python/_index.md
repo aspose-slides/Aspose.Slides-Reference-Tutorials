@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как изменять текст TextBox, подписи кнопок и изображения в PowerPoint с помощью Aspose.Slides с Python. Улучшите свои презентации с помощью интерактивных элементов."
-"title": "Мастер Aspose.Slides для Python&#58; легко изменяйте элементы управления PowerPoint ActiveX"
+"title": "Мастер Aspose.Slides для Python: легко изменяйте элементы управления PowerPoint ActiveX"
 "url": "/ru/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

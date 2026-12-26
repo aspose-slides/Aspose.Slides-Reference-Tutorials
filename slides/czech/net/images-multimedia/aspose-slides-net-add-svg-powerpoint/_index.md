@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak bez problémů přidávat vysoce kvalitní škálovatelnou vektorovou grafiku (SVG) do prezentací v PowerPointu pomocí Aspose.Slides pro .NET. Tato podrobná příručka zahrnuje instalaci, implementaci a optimalizaci."
-"title": "Tutoriál k Aspose.Slides .NET&#58; Přidání SVG do prezentací v PowerPointu"
+"title": "Tutoriál k Aspose.Slides .NET: Přidání SVG do prezentací v PowerPointu"
 "url": "/cs/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come gestire le regole di fallback dei font in Java con Aspose.Slides per ottenere presentazioni dall'aspetto coerente su tutte le piattaforme. Questa guida illustra la configurazione, la creazione di regole e le applicazioni pratiche."
-"title": "Gestire il fallback dei font in Java utilizzando Aspose.Slides&#58; una guida completa"
+"title": "Gestire il fallback dei font in Java utilizzando Aspose.Slides: una guida completa"
 "url": "/it/java/formatting-styles/manage-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

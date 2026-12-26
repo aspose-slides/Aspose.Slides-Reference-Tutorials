@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tạo hiệu ứng động cho các thành phần chuỗi biểu đồ trong bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Nâng cao hình ảnh dữ liệu và thu hút khán giả hiệu quả."
-"title": "Tạo chuỗi biểu đồ PowerPoint hoạt hình bằng Python&#58; Hướng dẫn với Aspose.Slides"
+"title": "Tạo chuỗi biểu đồ PowerPoint hoạt hình bằng Python: Hướng dẫn với Aspose.Slides"
 "url": "/vi/python-net/charts-graphs/animate-chart-series-python-aspose-slides-tutorial/"
 "weight": 1
 ---

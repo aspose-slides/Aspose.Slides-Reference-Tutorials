@@ -1,5 +1,5 @@
 ---
-title: "Mastering Font Fallback in Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Mastering Font Fallback in Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to create and manage font fallback rules with Aspose.Slides for Python to ensure your presentations are consistent across different systems."
 date: "2025-04-24"
 weight: 1

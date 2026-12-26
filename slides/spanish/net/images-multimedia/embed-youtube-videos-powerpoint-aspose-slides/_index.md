@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprende a integrar vídeos de YouTube en tus presentaciones de PowerPoint con Aspose.Slides para .NET. Mejora la interacción con esta guía paso a paso."
-"title": "Incrustar vídeos de YouTube en PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Incrustar vídeos de YouTube en PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/images-multimedia/embed-youtube-videos-powerpoint-aspose-slides/"
 "weight": 1
 ---

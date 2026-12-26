@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come padroneggiare i layout delle diapositive di PowerPoint usando Aspose.Slides per Python con questa guida completa. Migliora le tue presentazioni senza sforzo."
-"title": "Padroneggia i layout delle diapositive di PowerPoint usando Aspose.Slides per Python&#58; una guida completa"
+"title": "Padroneggia i layout delle diapositive di PowerPoint usando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

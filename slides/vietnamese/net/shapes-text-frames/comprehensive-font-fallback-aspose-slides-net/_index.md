@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách triển khai phông chữ dự phòng trong Aspose.Slides cho .NET với hướng dẫn toàn diện của chúng tôi. Đảm bảo kết xuất tài liệu nhất quán trên các nền tảng bằng cách sử dụng các quy tắc dự phòng tùy chỉnh."
-"title": "Triển khai Font Fallback trong Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Triển khai Font Fallback trong Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

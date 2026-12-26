@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak programowo ładować, uzyskiwać dostęp i wyświetlać punkty danych wykresu w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje instalację, konfigurację i przykłady kodu."
-"title": "Ładowanie i wyświetlanie danych wykresu za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Ładowanie i wyświetlanie danych wykresu za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/load-display-chart-data-aspose-slides-net/"
 "weight": 1
 ---

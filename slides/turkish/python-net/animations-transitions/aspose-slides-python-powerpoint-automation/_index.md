@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint animasyonlarını nasıl otomatikleştireceğinizi öğrenin. Bu eğitim sunumları yüklemeyi ve animasyon efektlerini verimli bir şekilde çıkarmayı kapsar."
-"title": "Aspose.Slides for Python ile PowerPoint Animasyonlarını Otomatikleştirin&#58; Kolayca Yükleyin ve Çıkarın"
+"title": "Aspose.Slides for Python ile PowerPoint Animasyonlarını Otomatikleştirin: Kolayca Yükleyin ve Çıkarın"
 "url": "/tr/python-net/animations-transitions/aspose-slides-python-powerpoint-automation/"
 "weight": 1
 ---

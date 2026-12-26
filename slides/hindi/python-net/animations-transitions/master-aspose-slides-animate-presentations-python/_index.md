@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "जानें कि PowerPoint प्रस्तुतियों को प्रोग्रामेटिक रूप से एनिमेट और प्रबंधित करने के लिए Aspose.Slides for Python का उपयोग कैसे करें। अपडेट को स्वचालित करने या अपने सॉफ़्टवेयर में स्लाइड्स को एकीकृत करने के लिए बिल्कुल सही।"
-"title": "मास्टर Aspose.Slides&#58; पायथन में पावरपॉइंट प्रेजेंटेशन को एनिमेट करें"
+"title": "मास्टर Aspose.Slides: पायथन में पावरपॉइंट प्रेजेंटेशन को एनिमेट करें"
 "url": "/hi/python-net/animations-transitions/master-aspose-slides-animate-presentations-python/"
 "weight": 1
 ---

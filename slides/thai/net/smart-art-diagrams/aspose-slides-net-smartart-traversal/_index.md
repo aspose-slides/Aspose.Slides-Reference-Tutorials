@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้การใช้ Aspose.Slides สำหรับ .NET เพื่อโหลดและเคลื่อนผ่านกราฟิก SmartArt ในงานนำเสนอ PowerPoint อย่างมีประสิทธิภาพ เรียนรู้วิธีการด้วยคู่มือฉบับสมบูรณ์นี้"
-"title": "Aspose.Slides .NET&#58; โหลดและเคลื่อนผ่าน SmartArt ในงานนำเสนอ PowerPoint"
+"title": "Aspose.Slides .NET: โหลดและเคลื่อนผ่าน SmartArt ในงานนำเสนอ PowerPoint"
 "url": "/th/net/smart-art-diagrams/aspose-slides-net-smartart-traversal/"
 "weight": 1
 ---

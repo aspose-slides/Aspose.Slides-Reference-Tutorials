@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak şekilleri özel desenlerle doldurarak PowerPoint sunumlarınızı nasıl geliştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint'te Ana Desen Doldurmaları Geliştiriciler ve Tasarımcılar İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint'te Ana Desen Doldurmaları Geliştiriciler ve Tasarımcılar İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

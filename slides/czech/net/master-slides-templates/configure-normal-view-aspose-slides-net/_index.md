@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak nakonfigurovat normální nastavení zobrazení v Aspose.Slides .NET, včetně stavů dělicích pruhů a ikon osnovy. Vylepšete správu svých prezentací s tímto podrobným průvodcem."
-"title": "Konfigurace normálního zobrazení v Aspose.Slides .NET&#58; Komplexní průvodce prezentacemi"
+"title": "Konfigurace normálního zobrazení v Aspose.Slides .NET: Komplexní průvodce prezentacemi"
 "url": "/cs/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

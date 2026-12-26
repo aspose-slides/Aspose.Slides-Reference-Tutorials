@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come confrontare gli schemi di diapositiva tra le presentazioni utilizzando Aspose.Slides per Java. Garantisci coerenza e uniformità nei tuoi progetti PowerPoint con questo tutorial dettagliato."
-"title": "Padroneggiare il confronto delle diapositive in Java con Aspose.Slides&#58; una guida completa"
+"title": "Padroneggiare il confronto delle diapositive in Java con Aspose.Slides: una guida completa"
 "url": "/it/java/slide-management/aspose-slides-java-slide-comparison-guide/"
 "weight": 1
 ---

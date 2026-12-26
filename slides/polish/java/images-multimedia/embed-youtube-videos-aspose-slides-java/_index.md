@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak bezproblemowo osadzać filmy z YouTube w prezentacjach PowerPoint za pomocą Aspose.Slides dla Java. Ten przewodnik obejmuje wszystko, od konfiguracji po optymalizację."
-"title": "Osadzanie filmów z YouTube w programie PowerPoint za pomocą Aspose.Slides dla Java&#58; Kompletny przewodnik"
+"title": "Osadzanie filmów z YouTube w programie PowerPoint za pomocą Aspose.Slides dla Java: Kompletny przewodnik"
 "url": "/pl/java/images-multimedia/embed-youtube-videos-aspose-slides-java/"
 "weight": 1
 ---

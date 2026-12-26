@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "เรียนรู้วิธีปรับปรุงแอปพลิเคชัน Java ของคุณด้วยการสร้างการนำเสนอแบบไดนามิกโดยใช้ Aspose.Slides สำหรับ Java ปรับแต่งสไลด์ การจัดระเบียบส่วน และฟังก์ชันการซูม"
-"title": "ปรับปรุงแอปพลิเคชัน Java ด้วย Aspose.Slides&#58; สร้างและปรับแต่งการนำเสนอ"
+"title": "ปรับปรุงแอปพลิเคชัน Java ด้วย Aspose.Slides: สร้างและปรับแต่งการนำเสนอ"
 "url": "/th/java/getting-started/aspose-slides-java-enhancement/"
 "weight": 1
 ---

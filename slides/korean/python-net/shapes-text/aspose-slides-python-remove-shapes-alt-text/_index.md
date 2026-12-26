@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 슬라이드에서 대체 텍스트를 동적으로 제거하는 방법을 알아보세요. 프레젠테이션을 효율적으로 간소화하세요."
-"title": "Python용 Aspose.Slides를 사용하여 대체 텍스트로 모양을 제거하는 방법&#58; 완벽한 가이드"
+"title": "Python용 Aspose.Slides를 사용하여 대체 텍스트로 모양을 제거하는 방법: 완벽한 가이드"
 "url": "/ko/python-net/shapes-text/aspose-slides-python-remove-shapes-alt-text/"
 "weight": 1
 ---

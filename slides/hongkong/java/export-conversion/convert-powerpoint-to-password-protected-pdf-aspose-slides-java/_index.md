@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報安全地轉換為受密碼保護的 PDF。請按照本逐步指南來增強文件安全性。"
-"title": "使用 Aspose.Slides Java&#58; 將 PowerPoint 轉換為受密碼保護的 PDF綜合指南"
+"title": "使用 Aspose.Slides Java: 將 PowerPoint 轉換為受密碼保護的 PDF綜合指南"
 "url": "/zh-hant/java/export-conversion/convert-powerpoint-to-password-protected-pdf-aspose-slides-java/"
 "weight": 1
 ---

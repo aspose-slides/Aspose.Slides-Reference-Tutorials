@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come automatizzare l'aggiornamento dei metadati nelle presentazioni di PowerPoint utilizzando .NET e Aspose.Slides. Semplifica il tuo flusso di lavoro con proprietà dei documenti coerenti."
-"title": "Automatizzare i metadati di PowerPoint con .NET e Aspose.Slides&#58; una guida passo passo"
+"title": "Automatizzare i metadati di PowerPoint con .NET e Aspose.Slides: una guida passo passo"
 "url": "/it/net/custom-properties-metadata/automate-presentation-metadata-dotnet-aspose-slides/"
 "weight": 1
 ---

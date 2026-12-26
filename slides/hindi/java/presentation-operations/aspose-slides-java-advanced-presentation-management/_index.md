@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ उन्नत प्रस्तुति प्रबंधन सीखें। स्लाइड निर्माण को स्वचालित करें, निर्देशिकाओं का प्रबंधन करें और टेक्स्ट को कुशलतापूर्वक अनुकूलित करें।"
-"title": "मास्टर Aspose.Slides जावा&#58; उन्नत प्रस्तुति और पाठ प्रबंधन तकनीक"
+"title": "मास्टर Aspose.Slides जावा: उन्नत प्रस्तुति और पाठ प्रबंधन तकनीक"
 "url": "/hi/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

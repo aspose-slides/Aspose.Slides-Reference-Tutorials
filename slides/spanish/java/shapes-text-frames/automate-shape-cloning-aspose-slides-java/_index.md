@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a automatizar eficientemente la clonación de formas entre diapositivas en presentaciones de PowerPoint con Aspose.Slides para Java. Optimice su flujo de trabajo y mejore su productividad con nuestra guía paso a paso."
-"title": "Automatizar la clonación de formas en PowerPoint con Aspose.Slides Java&#58; una guía completa"
+"title": "Automatizar la clonación de formas en PowerPoint con Aspose.Slides Java: una guía completa"
 "url": "/es/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/"
 "weight": 1
 ---

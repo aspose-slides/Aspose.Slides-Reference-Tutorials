@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 텍스트를 가운데 정렬하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 PPTX에서 텍스트 가운데 정렬하기&#58; 개발자 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PPTX에서 텍스트 가운데 정렬하기: 개발자 가이드"
 "url": "/ko/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

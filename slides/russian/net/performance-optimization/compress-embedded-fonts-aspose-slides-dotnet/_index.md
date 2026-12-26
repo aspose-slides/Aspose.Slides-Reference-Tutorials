@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как сжимать встроенные шрифты в презентациях с помощью Aspose.Slides для .NET, уменьшая размеры файлов и повышая производительность."
-"title": "Оптимизируйте презентации PowerPoint&#58; сжимайте встроенные шрифты с помощью Aspose.Slides для .NET"
+"title": "Оптимизируйте презентации PowerPoint: сжимайте встроенные шрифты с помощью Aspose.Slides для .NET"
 "url": "/ru/net/performance-optimization/compress-embedded-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python'ı kullanarak, minimum bellek kullanımıyla büyük PowerPoint sunumlarını nasıl verimli bir şekilde yöneteceğinizi ve değiştireceğinizi öğrenin."
-"title": "Büyük PowerPoint Sunumlarında Ustalaşma&#58; Python için Aspose.Slides"
+"title": "Büyük PowerPoint Sunumlarında Ustalaşma: Python için Aspose.Slides"
 "url": "/tr/python-net/presentation-management/efficient-ppt-management-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Set PowerPoint Read-Only Recommended with Aspose.Slides Java&#58; Secure Your Presentations Easily"
+title: "Set PowerPoint Read-Only Recommended with Aspose.Slides Java: Secure Your Presentations Easily"
 description: "Learn how to protect your PowerPoint presentations by setting them as 'Read-Only Recommended' using Aspose.Slides for Java. Enhance presentation security while maintaining accessibility."
 date: "2025-04-17"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Découvrez comment intégrer des polices dans des présentations PowerPoint à l’aide d’Aspose.Slides pour Python pour garantir un affichage cohérent des polices sur tous les appareils."
-"title": "Intégrer des polices dans PowerPoint avec Aspose.Slides Python &#58; un guide étape par étape"
+"title": "Intégrer des polices dans PowerPoint avec Aspose.Slides Python: un guide étape par étape"
 "url": "/fr/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

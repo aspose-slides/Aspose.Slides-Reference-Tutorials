@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo bảng và hình dạng động trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để tăng cường sức hấp dẫn trực quan."
-"title": "Tạo bảng và hình dạng trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo bảng và hình dạng trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/aspose-slides-dotnet-table-shape-creation/"
 "weight": 1
 ---

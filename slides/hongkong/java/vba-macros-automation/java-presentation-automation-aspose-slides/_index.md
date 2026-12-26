@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Java 和 Aspose.Slides 自動化 PowerPoint 簡報。有效率地添加和格式化形狀，節省時間並提高演示品質。"
-"title": "Java 簡報自動化&#58;掌握 Aspose.Slides 的 PowerPoint 形狀與格式"
+"title": "Java 簡報自動化:掌握 Aspose.Slides 的 PowerPoint 形狀與格式"
 "url": "/zh-hant/java/vba-macros-automation/java-presentation-automation-aspose-slides/"
 "weight": 1
 ---

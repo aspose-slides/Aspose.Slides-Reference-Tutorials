@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à créer et personnaliser des présentations par programmation avec Aspose.Slides pour Java. Ce guide couvre la configuration, la gestion des diapositives, la personnalisation des formes, la mise en forme du texte et l'enregistrement des fichiers."
-"title": "Maîtrisez la création de présentations en Java avec Aspose.Slides &#58; un guide complet"
+"title": "Maîtrisez la création de présentations en Java avec Aspose.Slides: un guide complet"
 "url": "/fr/java/getting-started/master-presentation-creation-java-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": ".NET के लिए Aspose.Slides का उपयोग करके PDF निर्यात के दौरान इंक एनोटेशन को नियंत्रित करना सीखें। इंक ऑब्जेक्ट को छिपाना/दिखाना और ROP सेटिंग कॉन्फ़िगर करना सीखें।"
-"title": "Aspose.Slides .NET&#58; PDF एक्सपोर्ट में इंक एनोटेशन को कैसे छिपाएं या दिखाएं"
+"title": "Aspose.Slides .NET: PDF एक्सपोर्ट में इंक एनोटेशन को कैसे छिपाएं या दिखाएं"
 "url": "/hi/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

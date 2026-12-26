@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как программно применять динамические переходы слайдов в презентациях PowerPoint с помощью Aspose.Slides для .NET, повышая визуальную привлекательность и согласованность."
-"title": "Освоение переходов между слайдами в PowerPoint с помощью Aspose.Slides .NET&#58; Подробное руководство"
+"title": "Освоение переходов между слайдами в PowerPoint с помощью Aspose.Slides .NET: Подробное руководство"
 "url": "/ru/net/animations-transitions/mastering-slide-transitions-aspose-slides-net/"
 "weight": 1
 ---

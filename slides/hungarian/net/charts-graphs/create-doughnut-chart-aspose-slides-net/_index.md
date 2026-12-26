@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan hozhatsz létre dinamikus fánkdiagramokat az Aspose.Slides for .NET segítségével. Kövesd ezt az útmutatót a lépésenkénti utasításokért, beleértve a beállítást és a speciális funkciókat is."
-"title": "Lépésről lépésre útmutató&#58; Fánkdiagram létrehozása az Aspose.Slides .NET segítségével | Táblázatok és grafikonok"
+"title": "Lépésről lépésre útmutató: Fánkdiagram létrehozása az Aspose.Slides .NET segítségével | Táblázatok és grafikonok"
 "url": "/hu/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à extraire efficacement les polices de vos présentations PowerPoint avec Aspose.Slides pour Java. Ce guide couvre le chargement de fichiers, l'extraction des données de polices et des applications pratiques."
-"title": "Extraire les polices de PowerPoint à l'aide d'Aspose.Slides pour Java &#58; un guide étape par étape"
+"title": "Extraire les polices de PowerPoint à l'aide d'Aspose.Slides pour Java: un guide étape par étape"
 "url": "/fr/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki metin çerçevelerinin nasıl döndürüleceğini öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint'te Metin Çerçevelerini Döndürme Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint'te Metin Çerçevelerini Döndürme Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

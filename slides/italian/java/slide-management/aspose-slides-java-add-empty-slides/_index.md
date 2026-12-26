@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come aggiungere in modo efficiente più diapositive vuote alle tue presentazioni con Aspose.Slides per Java. Semplifica la gestione delle diapositive e aumenta la produttività."
-"title": "Come aggiungere più diapositive vuote utilizzando Aspose.Slides Java&#58; una guida completa"
+"title": "Come aggiungere più diapositive vuote utilizzando Aspose.Slides Java: una guida completa"
 "url": "/it/java/slide-management/aspose-slides-java-add-empty-slides/"
 "weight": 1
 ---

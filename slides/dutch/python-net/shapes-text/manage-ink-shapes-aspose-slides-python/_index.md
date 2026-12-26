@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je de aanpassing van inktvormen in PowerPoint-presentaties automatiseert met Aspose.Slides voor Python. Verbeter de visuele aantrekkingskracht en interactie van je dia's."
-"title": "Inktvormen beheren in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Inktvormen beheren in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/shapes-text/manage-ink-shapes-aspose-slides-python/"
 "weight": 1
 ---

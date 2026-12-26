@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "เรียนรู้วิธีเพิ่มจุดภาพในงานนำเสนอ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ Python คู่มือนี้ครอบคลุมถึงการติดตั้ง การตั้งค่า และกรณีการใช้งานจริง"
-"title": "Aspose.Slides Python&#58; วิธีการเพิ่มจุดภาพใน PowerPoint PPTs"
+"title": "Aspose.Slides Python: วิธีการเพิ่มจุดภาพใน PowerPoint PPTs"
 "url": "/th/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何透過使用 Aspose.Slides for Java 設定自訂 CLSID 來自訂 PowerPoint 簡報。按照本指南可以增強演示管理和整合。"
-"title": "如何使用 Aspose.Slides for Java 在 PowerPoint 中設定自訂 CLSID&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Java 在 PowerPoint 中設定自訂 CLSID:綜合指南"
 "url": "/zh-hant/java/ole-objects-embedding/customize-powerpoint-clsid-aspose-slides-java/"
 "weight": 1
 ---

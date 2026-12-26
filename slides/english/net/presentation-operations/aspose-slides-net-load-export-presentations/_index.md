@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides .NET&#58; Efficiently Load and Export Presentations with Custom Fonts"
+title: "Master Aspose.Slides .NET: Efficiently Load and Export Presentations with Custom Fonts"
 description: "Learn to use Aspose.Slides for .NET for managing presentations with custom fonts, generating thumbnails, and exporting to PDF/XPS. Ideal for ensuring consistency across platforms."
 date: "2025-04-16"
 weight: 1

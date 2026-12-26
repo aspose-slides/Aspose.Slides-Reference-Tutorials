@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách thêm hướng dẫn vẽ theo chiều dọc và chiều ngang trong PowerPoint bằng Aspose.Slides với Python. Nâng cao thiết kế bản trình bày của bạn với sự căn chỉnh chính xác."
-"title": "Thêm hướng dẫn vẽ trong PowerPoint bằng Aspose.Slides & Python&#58; Hướng dẫn từng bước"
+"title": "Thêm hướng dẫn vẽ trong PowerPoint bằng Aspose.Slides & Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/shapes-text/add-drawing-guides-aspose-slides-python/"
 "weight": 1
 ---

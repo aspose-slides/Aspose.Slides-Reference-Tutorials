@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการแปลงงานนำเสนอ PowerPoint เป็นรูปแบบ PDF โดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า ขั้นตอนการแปลง และเคล็ดลับประสิทธิภาพ"
-"title": "วิธีการแปลง PPTX เป็น PDF โดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการแปลง PPTX เป็น PDF โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/export-conversion/aspose-slides-net-pptx-to-pdf-conversion/"
 "weight": 1
 ---

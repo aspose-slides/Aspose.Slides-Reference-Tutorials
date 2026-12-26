@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a agregar y personalizar gráficos SmartArt en PowerPoint con Aspose.Slides .NET. Optimice el flujo de trabajo de sus presentaciones con nuestra guía paso a paso."
-"title": "Domine Aspose.Slides .NET&#58; agregue y personalice SmartArt en PowerPoint fácilmente"
+"title": "Domine Aspose.Slides .NET: agregue y personalice SmartArt en PowerPoint fácilmente"
 "url": "/es/net/smart-art-diagrams/aspose-slides-net-smartart-powerpoint/"
 "weight": 1
 ---

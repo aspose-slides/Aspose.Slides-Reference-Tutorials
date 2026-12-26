@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách ẩn hình dạng trong slide PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm tải bài thuyết trình, quản lý hình dạng và kiểm soát khả năng hiển thị bằng văn bản thay thế."
-"title": "Ẩn hình dạng trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Ẩn hình dạng trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/hide-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

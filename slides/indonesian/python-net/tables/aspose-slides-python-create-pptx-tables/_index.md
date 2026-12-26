@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Kuasai pembuatan dan penyesuaian tabel PowerPoint secara terprogram dengan Aspose.Slides untuk Python. Otomatiskan desain presentasi dengan mudah."
-"title": "Membuat Tabel PPTX dalam Python Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Membuat Tabel PPTX dalam Python Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/tables/aspose-slides-python-create-pptx-tables/"
 "weight": 1
 ---

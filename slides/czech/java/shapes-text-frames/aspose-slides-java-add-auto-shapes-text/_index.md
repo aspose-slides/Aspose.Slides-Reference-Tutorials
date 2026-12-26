@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak efektivně přidávat automatické tvary a text do slajdů PowerPointu pomocí Aspose.Slides pro Javu. Tento tutoriál poskytuje podrobné pokyny k automatizaci vytváření slajdů."
-"title": "Zvládnutí Aspose.Slides v Javě&#58; Přidávání automatických tvarů a textu do snímků PowerPointu"
+"title": "Zvládnutí Aspose.Slides v Javě: Přidávání automatických tvarů a textu do snímků PowerPointu"
 "url": "/cs/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

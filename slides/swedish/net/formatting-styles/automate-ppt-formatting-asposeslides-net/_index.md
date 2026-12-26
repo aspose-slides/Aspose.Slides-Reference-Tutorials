@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du automatiserar PowerPoint-formatering med Aspose.Slides för .NET. Den här guiden behandlar skapande av kataloger, textformatering och praktiska tillämpningar."
-"title": "Automatisera PowerPoint-formatering med Aspose.Slides .NET &#58; En steg-för-steg-guide"
+"title": "Automatisera PowerPoint-formatering med Aspose.Slides .NET: En steg-för-steg-guide"
 "url": "/sv/net/formatting-styles/automate-ppt-formatting-asposeslides-net/"
 "weight": 1
 ---

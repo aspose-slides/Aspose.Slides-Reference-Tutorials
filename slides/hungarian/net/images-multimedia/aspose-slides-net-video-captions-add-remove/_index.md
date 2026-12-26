@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan adhatsz hozzá és távolíthatsz el videófeliratokat az Aspose.Slides for .NET segítségével. Dobd fel prezentációidat akadálymentes, lebilincselő tartalommal."
-"title": "Videófeliratok hozzáadása és eltávolítása az Aspose.Slides .NET-ben&#58; Átfogó útmutató"
+"title": "Videófeliratok hozzáadása és eltávolítása az Aspose.Slides .NET-ben: Átfogó útmutató"
 "url": "/hu/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

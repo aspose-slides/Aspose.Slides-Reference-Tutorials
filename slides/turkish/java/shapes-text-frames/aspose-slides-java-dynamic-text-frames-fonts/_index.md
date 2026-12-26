@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile sunum oluşturmayı nasıl otomatikleştireceğinizi öğrenin. Metin çerçevelerini ve yazı tiplerini dinamik olarak özelleştirin, iş sunumları veya eğitim dersleri için mükemmeldir."
-"title": "Aspose.Slides for Java&#58; Dinamik Metin Çerçeveleri ve Yazı Tipi Özelleştirme Kılavuzu"
+"title": "Aspose.Slides for Java: Dinamik Metin Çerçeveleri ve Yazı Tipi Özelleştirme Kılavuzu"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/"
 "weight": 1
 ---

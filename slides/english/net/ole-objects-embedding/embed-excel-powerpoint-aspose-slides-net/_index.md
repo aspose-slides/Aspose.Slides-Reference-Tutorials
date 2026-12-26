@@ -1,5 +1,5 @@
 ---
-title: "Embed Excel in PowerPoint using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Embed Excel in PowerPoint using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to embed Excel spreadsheets into PowerPoint presentations seamlessly with Aspose.Slides for .NET. Follow this detailed guide to enhance your slideshows."
 date: "2025-04-15"
 weight: 1

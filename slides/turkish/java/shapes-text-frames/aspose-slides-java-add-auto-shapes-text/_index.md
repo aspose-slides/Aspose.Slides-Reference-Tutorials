@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint slaytlarına otomatik şekiller ve metin eklemeyi nasıl etkili bir şekilde öğreneceksiniz. Bu eğitim, slayt oluşturmayı otomatikleştirme konusunda adım adım rehberlik sağlar."
-"title": "Aspose.Slides Java&#58;da Ustalaşma PowerPoint Slaytlarına Otomatik Şekiller ve Metin Ekleme"
+"title": "Aspose.Slides Java:da Ustalaşma PowerPoint Slaytlarına Otomatik Şekiller ve Metin Ekleme"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

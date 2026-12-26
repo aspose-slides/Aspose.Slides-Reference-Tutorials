@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u vormen in PowerPoint-dia's dynamisch kunt herschikken met Aspose.Slides voor .NET. Leer vormmanipulatie onder de knie te krijgen met deze uitgebreide handleiding."
-"title": "Vormen opnieuw ordenen in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Vormen opnieuw ordenen in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/reorder-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

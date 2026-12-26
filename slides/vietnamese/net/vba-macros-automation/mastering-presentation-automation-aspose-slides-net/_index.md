@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động hóa các tác vụ trình bày bằng Aspose.Slides cho .NET. Khám phá cách đọc, xử lý slide và hoạt ảnh slide hiệu quả."
-"title": "Tự động hóa bài thuyết trình với Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tự động hóa bài thuyết trình với Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/vba-macros-automation/mastering-presentation-automation-aspose-slides-net/"
 "weight": 1
 ---

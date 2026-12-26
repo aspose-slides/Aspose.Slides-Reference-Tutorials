@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je efficiënt automatische vormen en tekst toevoegt aan PowerPoint-dia's met Aspose.Slides voor Java. Deze tutorial biedt stapsgewijze instructies voor het automatiseren van het maken van dia's."
-"title": "Aspose.Slides Java onder de knie krijgen&#58; AutoVormen en tekst toevoegen aan PowerPoint-dia's"
+"title": "Aspose.Slides Java onder de knie krijgen: AutoVormen en tekst toevoegen aan PowerPoint-dia's"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

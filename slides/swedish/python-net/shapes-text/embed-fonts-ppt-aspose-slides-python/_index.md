@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Lär dig hur du bäddar in teckensnitt i PowerPoint-presentationer med Aspose.Slides för Python för att säkerställa enhetlig teckensnittsvisning på alla enheter."
-"title": "Bädda in teckensnitt i PowerPoint med hjälp av Aspose.Slides Python &#58; En steg-för-steg-guide"
+"title": "Bädda in teckensnitt i PowerPoint med hjälp av Aspose.Slides Python: En steg-för-steg-guide"
 "url": "/sv/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar la búsqueda de formas específicas en presentaciones de PowerPoint usando texto alternativo con Aspose.Slides para .NET. Mejore sus habilidades de gestión documental con nuestra guía completa."
-"title": "Dominando la detección de formas en diapositivas&#58; Encontrar formas mediante texto alternativo con Aspose.Slides para .NET"
+"title": "Dominando la detección de formas en diapositivas: Encontrar formas mediante texto alternativo con Aspose.Slides para .NET"
 "url": "/es/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi hiệu quả các biểu thức toán học phức tạp thành LaTeX bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Xuất biểu thức toán học sang LaTeX bằng Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xuất biểu thức toán học sang LaTeX bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/export-conversion/export-math-to-latex-aspose-slides-dotnet/"
 "weight": 1
 ---

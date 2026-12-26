@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 中的自訂像素格式將 PowerPoint 簡報轉換為高品質的 TIFF 影像。掌握簡報轉換技巧。"
-"title": "在 Java 中將 PPTX 轉換為 TIFF&#58;使用 Aspose.Slides 自訂像素格式"
+"title": "在 Java 中將 PPTX 轉換為 TIFF:使用 Aspose.Slides 自訂像素格式"
 "url": "/zh-hant/java/export-conversion/convert-pptx-to-tiff-custom-pixel-format-aspose-slides-java/"
 "weight": 1
 ---

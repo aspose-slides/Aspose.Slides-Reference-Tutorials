@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 호환되는 PDF로 내보내는 방법을 알아보세요. 다양한 플랫폼에서 문서 무결성과 접근성을 확보하세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint를 PDF로 내보내기&#58; 포괄적인 규정 준수 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint를 PDF로 내보내기: 포괄적인 규정 준수 가이드"
 "url": "/ko/net/export-conversion/export-powerpoint-to-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

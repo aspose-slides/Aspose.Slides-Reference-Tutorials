@@ -1,5 +1,5 @@
 ---
-title: "Mastering 3D Effects&#58; Apply 3D Rotation to Shapes Using Aspose.Slides for Java"
+title: "Mastering 3D Effects: Apply 3D Rotation to Shapes Using Aspose.Slides for Java"
 description: "Learn how to apply captivating 3D rotation effects to rectangle shapes in PowerPoint presentations using Aspose.Slides for Java, enhancing visual appeal effortlessly."
 date: "2025-04-17"
 weight: 1

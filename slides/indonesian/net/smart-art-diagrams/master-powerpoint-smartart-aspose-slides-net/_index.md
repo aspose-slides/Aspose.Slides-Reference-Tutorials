@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan dan menyederhanakan presentasi PowerPoint Anda dengan memodifikasi grafik SmartArt menggunakan pustaka Aspose.Slides .NET yang canggih."
-"title": "Mengotomatiskan Modifikasi SmartArt PowerPoint dengan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Mengotomatiskan Modifikasi SmartArt PowerPoint dengan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/smart-art-diagrams/master-powerpoint-smartart-aspose-slides-net/"
 "weight": 1
 ---

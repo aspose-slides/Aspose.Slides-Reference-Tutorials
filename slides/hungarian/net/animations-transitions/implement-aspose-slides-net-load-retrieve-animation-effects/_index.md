@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Ismerje meg, hogyan tölthet be és kérhet le animációs effektusokat PowerPoint-bemutatókból az Aspose.Slides for .NET használatával. Ez az útmutató a beállítást, a kódpéldákat és a gyakorlati alkalmazásokat ismerteti."
-"title": "Az Aspose.Slides használata .NET-hez&#50; Animációs effektek betöltése és lekérése PowerPoint-bemutatókban"
+"title": "Az Aspose.Slides használata .NET-hez: Animációs effektek betöltése és lekérése PowerPoint-bemutatókban"
 "url": "/hu/net/animations-transitions/implement-aspose-slides-net-load-retrieve-animation-effects/"
 "weight": 1
 ---

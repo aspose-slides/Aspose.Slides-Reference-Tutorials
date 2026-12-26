@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tự động trích xuất dữ liệu biểu đồ từ bản trình bày PowerPoint bằng Aspose.Slides for Python. Nâng cao năng suất và hợp lý hóa quy trình làm việc của bạn."
-"title": "Tự động trích xuất dữ liệu biểu đồ PowerPoint với Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Tự động trích xuất dữ liệu biểu đồ PowerPoint với Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-chart-data-extraction/"
 "weight": 1
 ---

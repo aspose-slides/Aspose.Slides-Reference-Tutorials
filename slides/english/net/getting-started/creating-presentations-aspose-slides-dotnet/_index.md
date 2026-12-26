@@ -1,5 +1,5 @@
 ---
-title: "How to Create Presentations with Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "How to Create Presentations with Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to create, manage, and save presentations programmatically using Aspose.Slides for .NET. Streamline your .NET project workflows with this detailed guide."
 date: "2025-04-15"
 weight: 1

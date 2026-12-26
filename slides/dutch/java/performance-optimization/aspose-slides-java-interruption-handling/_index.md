@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je onderbrekingen netjes afhandelt in Aspose.Slides voor Java met behulp van onderbrekingstokens. Optimaliseer de prestaties en verbeter de gebruikerservaring met onze uitgebreide gids."
-"title": "Aspose.Slides Java&#58; implementatie van onderbrekingstokens voor elegant taakbeheer"
+"title": "Aspose.Slides Java: implementatie van onderbrekingstokens voor elegant taakbeheer"
 "url": "/nl/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

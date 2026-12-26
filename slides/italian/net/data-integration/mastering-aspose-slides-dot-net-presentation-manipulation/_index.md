@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Impara a migliorare le tue presentazioni usando Aspose.Slides .NET. Aggiungi collegamenti ipertestuali, gestisci le diapositive in modo dinamico con C# e migliora la produttività."
-"title": "Master Aspose.Slides .NET per presentazioni dinamiche&#58; collegamenti ipertestuali e gestione delle diapositive in C#"
+"title": "Master Aspose.Slides .NET per presentazioni dinamiche: collegamenti ipertestuali e gestione delle diapositive in C#"
 "url": "/it/net/data-integration/mastering-aspose-slides-dot-net-presentation-manipulation/"
 "weight": 1
 ---

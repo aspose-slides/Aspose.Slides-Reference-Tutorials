@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Научитесь загружать, изменять и сохранять презентации PowerPoint с помощью Aspose.Slides Java. Эффективно освойте операции с презентациями с помощью нашего пошагового руководства."
-"title": "Мастерство работы с PowerPoint с помощью Aspose.Slides Java&#58; Полное руководство по работе с презентациями"
+"title": "Мастерство работы с PowerPoint с помощью Aspose.Slides Java: Полное руководство по работе с презентациями"
 "url": "/ru/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/"
 "weight": 1
 ---

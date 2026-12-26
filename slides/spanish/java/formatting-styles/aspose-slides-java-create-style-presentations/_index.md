@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a crear y aplicar estilos a presentaciones dinámicas en Java con Aspose.Slides. Esta guía abarca todo, desde la configuración hasta la aplicación de efectos visuales."
-"title": "Aspose.Slides para Java&#58; Guía paso a paso para crear y diseñar presentaciones"
+"title": "Aspose.Slides para Java: Guía paso a paso para crear y diseñar presentaciones"
 "url": "/es/java/formatting-styles/aspose-slides-java-create-style-presentations/"
 "weight": 1
 ---

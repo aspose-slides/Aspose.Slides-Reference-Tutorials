@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как автоматизировать языковые настройки для текста в фигурах PowerPoint с помощью Aspose.Slides Python. Эффективно улучшайте свои презентации с помощью многоязыковой поддержки."
-"title": "Установка языка в фигурах PowerPoint с помощью Aspose.Slides Python&#58; Полное руководство"
+"title": "Установка языка в фигурах PowerPoint с помощью Aspose.Slides Python: Полное руководство"
 "url": "/ru/python-net/shapes-text/aspose-slides-python-language-settings-presentation-shapes/"
 "weight": 1
 ---

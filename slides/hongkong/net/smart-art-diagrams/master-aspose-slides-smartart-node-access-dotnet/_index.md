@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 存取和操作 PowerPoint 簡報中的 SmartArt 節點。本指南涵蓋設定、程式碼範例和最佳實踐。"
-"title": "掌握 Aspose.Slides 在 .NET&#58; 中存取 SmartArt 節點綜合指南"
+"title": "掌握 Aspose.Slides 在 .NET: 中存取 SmartArt 節點綜合指南"
 "url": "/zh-hant/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

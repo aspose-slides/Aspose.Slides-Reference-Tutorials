@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動在 PowerPoint 簡報中反白顯示文字。按照本逐步指南，您可以輕鬆增強幻燈片效果。"
-"title": "使用 Aspose.Slides Java 在 PowerPoint 投影片中反白顯示文字&#58;逐步指南"
+"title": "使用 Aspose.Slides Java 在 PowerPoint 投影片中反白顯示文字:逐步指南"
 "url": "/zh-hant/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

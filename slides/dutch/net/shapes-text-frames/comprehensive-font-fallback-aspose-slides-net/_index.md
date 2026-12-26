@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je lettertype-fallback implementeert in Aspose.Slides voor .NET met onze uitgebreide handleiding. Zorg voor consistente documentweergave op alle platforms met aangepaste fallback-regels."
-"title": "Implementatie van lettertype-fallback in Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Implementatie van lettertype-fallback in Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

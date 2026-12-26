@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara memutar teks bagan menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pengaturan, penyesuaian, dan praktik terbaik untuk menyempurnakan presentasi Anda."
-"title": "Memutar Teks Bagan di Java dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Memutar Teks Bagan di Java dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/charts-graphs/rotate-chart-texts-aspose-slides-java/"
 "weight": 1
 ---

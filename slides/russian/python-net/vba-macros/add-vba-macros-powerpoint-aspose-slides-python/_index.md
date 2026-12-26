@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как автоматизировать задачи в PowerPoint, добавляя макросы VBA с Aspose.Slides и Python. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Добавьте макросы VBA в PowerPoint с помощью Aspose.Slides и Python&#58; Подробное руководство"
+"title": "Добавьте макросы VBA в PowerPoint с помощью Aspose.Slides и Python: Подробное руководство"
 "url": "/ru/python-net/vba-macros/add-vba-macros-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

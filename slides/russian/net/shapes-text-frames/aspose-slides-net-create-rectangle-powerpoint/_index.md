@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как создавать и настраивать прямоугольники в презентациях PowerPoint с помощью Aspose.Slides для .NET. В этом руководстве рассматриваются методы установки, настройки и кодирования."
-"title": "Создание прямоугольника в PowerPoint с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Создание прямоугольника в PowerPoint с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

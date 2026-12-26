@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides .NET kullanarak sunum şekillerini ölçeklenebilir vektör grafiklerine (SVG) nasıl dönüştüreceğinizi öğrenin; yüksek kaliteli sunumlar için çerçeve boyutunu ve dönüşünü koruyun."
-"title": "Aspose.Slides .NET&#58;te Şekilleri SVG'ye Dönüştürme Çerçeve Boyutu ve Döndürme Kılavuzu"
+"title": "Aspose.Slides .NET:te Şekilleri SVG'ye Dönüştürme Çerçeve Boyutu ve Döndürme Kılavuzu"
 "url": "/tr/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

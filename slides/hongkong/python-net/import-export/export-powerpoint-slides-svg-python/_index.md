@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 PowerPoint 投影片匯出為高品質的 SVG 檔案。本逐步指南涵蓋安裝、設定和實際應用。"
-"title": "如何使用 Python 將 PowerPoint 投影片匯出為 SVG&#58; Aspose.Slides 完整指南"
+"title": "如何使用 Python 將 PowerPoint 投影片匯出為 SVG: Aspose.Slides 完整指南"
 "url": "/zh-hant/python-net/import-export/export-powerpoint-slides-svg-python/"
 "weight": 1
 ---

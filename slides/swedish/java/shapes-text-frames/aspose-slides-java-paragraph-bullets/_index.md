@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du skapar professionella presentationer med styckepunkter med Aspose.Slides i Java. Följ den här guiden för att effektivt implementera symbol- och numrerade punktlistor."
-"title": "Bemästra styckepunkter i Java med hjälp av Aspose.Slides &#59; En omfattande guide för förbättrade presentationer"
+"title": "Bemästra styckepunkter i Java med hjälp av Aspose.Slides: En omfattande guide för förbättrade presentationer"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

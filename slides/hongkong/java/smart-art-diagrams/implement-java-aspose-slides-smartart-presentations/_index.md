@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 透過新增動態 SmartArt 圖形來增強您的簡報。本指南涵蓋設定、整合和客製化。"
-"title": "為 Java 實作 Aspose.Slides&#58;使用 SmartArt 圖形增強簡報"
+"title": "為 Java 實作 Aspose.Slides:使用 SmartArt 圖形增強簡報"
 "url": "/zh-hant/java/smart-art-diagrams/implement-java-aspose-slides-smartart-presentations/"
 "weight": 1
 ---

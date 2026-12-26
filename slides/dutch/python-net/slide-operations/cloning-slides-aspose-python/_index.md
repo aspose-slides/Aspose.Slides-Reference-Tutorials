@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je dia's efficiënt kunt klonen tussen secties in een presentatie met Aspose.Slides voor Python. Volg deze stapsgewijze handleiding om je vaardigheden in presentatiemanagement te verbeteren."
-"title": "Dia's over secties klonen met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Dia's over secties klonen met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/slide-operations/cloning-slides-aspose-python/"
 "weight": 1
 ---

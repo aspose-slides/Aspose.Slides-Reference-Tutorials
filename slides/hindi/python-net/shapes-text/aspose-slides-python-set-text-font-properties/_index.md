@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "जानें कि PowerPoint प्रस्तुतियों में बोल्ड, इटैलिक और रंग जैसे टेक्स्ट फ़ॉन्ट गुण सेट करने के लिए Aspose.Slides for Python का उपयोग कैसे करें। इन शक्तिशाली अनुकूलन तकनीकों के साथ अपनी स्लाइड्स को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Slides for Python&#58; पावरपॉइंट प्रेजेंटेशन में टेक्स्ट फ़ॉन्ट गुण कैसे सेट करें"
+"title": "मास्टर Aspose.Slides for Python: पावरपॉइंट प्रेजेंटेशन में टेक्स्ट फ़ॉन्ट गुण कैसे सेट करें"
 "url": "/hi/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

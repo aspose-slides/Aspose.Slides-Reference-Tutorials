@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java에서 Aspose.Slides를 사용하여 문단 글머리 기호를 활용한 전문적인 프레젠테이션을 만드는 방법을 알아보세요. 이 가이드를 따라 기호 및 번호 매기기 글머리 기호를 효과적으로 구현하세요."
-"title": "Aspose.Slides를 사용하여 Java에서 단락 글머리 기호 마스터하기&#58; 향상된 프레젠테이션을 위한 종합 가이드"
+"title": "Aspose.Slides를 사용하여 Java에서 단락 글머리 기호 마스터하기: 향상된 프레젠테이션을 위한 종합 가이드"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

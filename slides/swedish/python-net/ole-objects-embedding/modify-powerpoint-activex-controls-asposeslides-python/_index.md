@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Lär dig hur du ändrar textboxtext, knapptexter och bilder i PowerPoint med hjälp av Aspose.Slides med Python. Förbättra dina presentationer med interaktiva element."
-"title": "Bemästra Aspose.Slides för Python &#50; Ändra PowerPoint ActiveX-kontroller enkelt"
+"title": "Bemästra Aspose.Slides för Python: Ändra PowerPoint ActiveX-kontroller enkelt"
 "url": "/sv/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

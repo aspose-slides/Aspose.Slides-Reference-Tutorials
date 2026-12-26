@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan adhatsz hozzá alakzatokat és kezelhetsz könyvtárakat az Aspose.Slides for Java használatával. Készíts prezentációkat programozottan könnyedén."
-"title": "Aspose.Slides Java mesterképzés&#58; alakzatok hozzáadása és könyvtárak kezelése prezentációkban"
+"title": "Aspose.Slides Java mesterképzés: alakzatok hozzáadása és könyvtárak kezelése prezentációkban"
 "url": "/hu/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

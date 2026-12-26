@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как эффективно автоматизировать клонирование фигур между слайдами в презентациях PowerPoint с помощью Aspose.Slides для Java. Оптимизируйте свой рабочий процесс и повысьте производительность с помощью нашего пошагового руководства."
-"title": "Автоматизируйте клонирование фигур в PowerPoint с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Автоматизируйте клонирование фигур в PowerPoint с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/"
 "weight": 1
 ---

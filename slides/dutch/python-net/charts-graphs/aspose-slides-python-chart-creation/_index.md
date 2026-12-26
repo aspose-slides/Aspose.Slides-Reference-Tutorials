@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je het maken van diagrammen in PowerPoint kunt automatiseren met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, cirkeldiagrammen en de integratie van werkbladen."
-"title": "Hoe u diagrammen in PowerPoint-dia's maakt met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Hoe u diagrammen in PowerPoint-dia's maakt met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/charts-graphs/aspose-slides-python-chart-creation/"
 "weight": 1
 ---

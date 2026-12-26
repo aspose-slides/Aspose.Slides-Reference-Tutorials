@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Slayt eklemeyi otomatikleştirmek, arka planları özelleştirmek, metin kutuları eklemek, yakınlaştırma çerçeveleri uygulamak ve sunumları etkili bir şekilde kaydetmek için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin."
-"title": "Java&#58;da Ana Sunum Oluşturma&#58; Aspose.Slides Slayt Ekleme ve Özelleştirme Eğitimi"
+"title": "Java:da Ana Sunum Oluşturma: Aspose.Slides Slayt Ekleme ve Özelleştirme Eğitimi"
 "url": "/tr/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

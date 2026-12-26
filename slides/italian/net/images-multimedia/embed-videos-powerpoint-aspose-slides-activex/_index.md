@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come incorporare video nelle tue presentazioni PowerPoint utilizzando Aspose.Slides per .NET con controlli ActiveX. Questa guida fornisce istruzioni dettagliate per un'integrazione perfetta di contenuti multimediali."
-"title": "Incorpora video in PowerPoint utilizzando Aspose.Slides e controlli ActiveX&#58; una guida passo passo"
+"title": "Incorpora video in PowerPoint utilizzando Aspose.Slides e controlli ActiveX: una guida passo passo"
 "url": "/it/net/images-multimedia/embed-videos-powerpoint-aspose-slides-activex/"
 "weight": 1
 ---

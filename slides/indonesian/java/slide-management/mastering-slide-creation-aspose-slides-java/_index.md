@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengotomatiskan dan menyempurnakan proses pembuatan presentasi Anda menggunakan Aspose.Slides untuk Java. Panduan ini mencakup semuanya mulai dari menyiapkan direktori hingga menyimpan presentasi."
-"title": "Menguasai Pembuatan Slide dengan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Menguasai Pembuatan Slide dengan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/slide-management/mastering-slide-creation-aspose-slides-java/"
 "weight": 1
 ---

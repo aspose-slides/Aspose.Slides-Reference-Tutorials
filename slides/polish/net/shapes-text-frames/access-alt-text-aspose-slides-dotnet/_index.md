@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak uzyskać dostęp i zarządzać tekstem alternatywnym w kształtach grupowych w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Zwiększ dostępność dzięki temu kompleksowemu przewodnikowi."
-"title": "Dostęp do tekstu alternatywnego w kształtach grupowych za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Dostęp do tekstu alternatywnego w kształtach grupowych za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/access-alt-text-aspose-slides-dotnet/"
 "weight": 1
 ---

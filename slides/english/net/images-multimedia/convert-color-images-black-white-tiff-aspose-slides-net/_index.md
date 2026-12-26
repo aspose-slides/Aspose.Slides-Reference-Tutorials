@@ -1,5 +1,5 @@
 ---
-title: "Convert Color Images to Black & White TIFF Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Convert Color Images to Black & White TIFF Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to convert color images to black-and-white TIFF files using Aspose.Slides for .NET. Follow this step-by-step tutorial to enhance image processing in your projects."
 date: "2025-04-15"
 weight: 1

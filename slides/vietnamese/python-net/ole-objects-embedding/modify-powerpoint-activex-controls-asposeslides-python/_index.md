@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách sửa đổi văn bản TextBox, chú thích nút và hình ảnh trong PowerPoint bằng Aspose.Slides với Python. Nâng cao bài thuyết trình của bạn bằng các thành phần tương tác."
-"title": "Làm chủ Aspose.Slides cho Python&#58; Sửa đổi các điều khiển ActiveX của PowerPoint một cách dễ dàng"
+"title": "Làm chủ Aspose.Slides cho Python: Sửa đổi các điều khiển ActiveX của PowerPoint một cách dễ dàng"
 "url": "/vi/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tùy chỉnh và cải thiện biểu đồ PowerPoint của bạn bằng Aspose.Slides for Java. Thay đổi loại trục danh mục, cấu hình đơn vị và lưu dễ dàng."
-"title": "Làm chủ biểu đồ PowerPoint trong Java&#58; Aspose.Slides để cải thiện bản trình bày động"
+"title": "Làm chủ biểu đồ PowerPoint trong Java: Aspose.Slides để cải thiện bản trình bày động"
 "url": "/vi/java/charts-graphs/master-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

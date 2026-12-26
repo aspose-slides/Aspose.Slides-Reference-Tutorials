@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak ovládat anotace rukopisu během exportu PDF pomocí Aspose.Slides pro .NET. Zvládněte skrytí/zobrazení objektů rukopisu a konfiguraci nastavení ROP."
-"title": "Aspose.Slides .NET&#58; Jak skrýt nebo zobrazit anotace rukopisem v exportovaných PDF souborech"
+"title": "Aspose.Slides .NET: Jak skrýt nebo zobrazit anotace rukopisem v exportovaných PDF souborech"
 "url": "/cs/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

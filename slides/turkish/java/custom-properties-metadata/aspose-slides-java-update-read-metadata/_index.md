@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak sunum meta verilerini nasıl etkili bir şekilde güncelleyeceğinizi ve okuyacağınızı öğrenin. Yazar, başlık ve daha fazlasını otomatikleştirerek iş akışınızı kolaylaştırın."
-"title": "Aspose.Slides Java&#58; ile Ana Sunum Meta Verilerini Güncelleyin ve PowerPoint Özelliklerini Okuyun"
+"title": "Aspose.Slides Java: ile Ana Sunum Meta Verilerini Güncelleyin ve PowerPoint Özelliklerini Okuyun"
 "url": "/tr/java/custom-properties-metadata/aspose-slides-java-update-read-metadata/"
 "weight": 1
 ---

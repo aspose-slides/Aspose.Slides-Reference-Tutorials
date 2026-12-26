@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 有效壓縮 PowerPoint 簡報中的圖片。減小檔案大小並提高效能。"
-"title": "如何使用 Aspose.Slides Python 壓縮 PowerPoint 中的圖片&#58;逐步指南"
+"title": "如何使用 Aspose.Slides Python 壓縮 PowerPoint 中的圖片:逐步指南"
 "url": "/zh-hant/python-net/images-multimedia/compress-images-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

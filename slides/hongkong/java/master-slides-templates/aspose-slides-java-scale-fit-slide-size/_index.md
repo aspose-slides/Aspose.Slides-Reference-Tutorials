@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 中的 Scale Fit 功能設定投影片大小。本指南涵蓋整合、客製化和實際應用。"
-"title": "掌握 Aspose.Slides for Java 中的投影片大小與比例適配&#58;綜合指南"
+"title": "掌握 Aspose.Slides for Java 中的投影片大小與比例適配:綜合指南"
 "url": "/zh-hant/java/master-slides-templates/aspose-slides-java-scale-fit-slide-size/"
 "weight": 1
 ---

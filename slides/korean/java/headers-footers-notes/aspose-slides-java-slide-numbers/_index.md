@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 슬라이드 번호를 설정하고 가져오는 방법을 알아보세요. 이 포괄적인 가이드를 통해 프레젠테이션 관리를 더욱 효율적으로 개선하세요."
-"title": "Java용 Aspose.Slides 마스터하기&#58; 프레젠테이션에서 슬라이드 번호 설정 및 검색"
+"title": "Java용 Aspose.Slides 마스터하기: 프레젠테이션에서 슬라이드 번호 설정 및 검색"
 "url": "/ko/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

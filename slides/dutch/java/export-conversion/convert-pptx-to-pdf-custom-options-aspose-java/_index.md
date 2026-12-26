@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u PowerPoint-presentaties kunt converteren naar aangepaste PDF's met Aspose.Slides voor Java, inclusief het instellen van de JPEG-kwaliteit en nalevingsniveaus."
-"title": "Converteer PPTX naar aangepaste PDF's met Aspose.Slides voor Java&#58; een complete handleiding"
+"title": "Converteer PPTX naar aangepaste PDF's met Aspose.Slides voor Java: een complete handleiding"
 "url": "/nl/java/export-conversion/convert-pptx-to-pdf-custom-options-aspose-java/"
 "weight": 1
 ---

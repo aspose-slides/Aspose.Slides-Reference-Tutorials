@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à utiliser Aspose.Slides pour Java pour créer et relier des formes dynamiques dans vos présentations PowerPoint. Enrichissez vos diapositives avec des ellipses, des rectangles et des connecteurs."
-"title": "Maîtriser les formes PowerPoint en Java avec Aspose.Slides &#58; Créer et connecter des formes pour des présentations dynamiques"
+"title": "Maîtriser les formes PowerPoint en Java avec Aspose.Slides: Créer et connecter des formes pour des présentations dynamiques"
 "url": "/fr/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

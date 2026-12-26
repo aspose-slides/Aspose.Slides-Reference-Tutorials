@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara memanipulasi simpul SmartArt dalam presentasi PowerPoint dengan Aspose.Slides untuk Python. Tingkatkan keterampilan visualisasi data dan presentasi Anda dengan mudah."
-"title": "Menguasai Node SmartArt di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Menguasai Node SmartArt di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

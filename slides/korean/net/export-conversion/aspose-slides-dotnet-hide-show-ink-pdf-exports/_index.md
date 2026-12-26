@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PDF 내보내기 중에 잉크 주석을 제어하는 방법을 알아보세요. 잉크 객체 숨기기/표시 및 ROP 설정 구성 방법을 익혀보세요."
-"title": "Aspose.Slides .NET&#58; PDF 내보내기에서 잉크 주석을 숨기거나 표시하는 방법"
+"title": "Aspose.Slides .NET: PDF 내보내기에서 잉크 주석을 숨기거나 표시하는 방법"
 "url": "/ko/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u vormen met elkaar verbindt met behulp van connectoren met Aspose.Slides voor Java, waarmee u uw PowerPoint-presentaties programmatisch kunt verbeteren."
-"title": "Master Aspose.Slides Java&#58; Vormen efficiënt verbinden in PowerPoint"
+"title": "Master Aspose.Slides Java: Vormen efficiënt verbinden in PowerPoint"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

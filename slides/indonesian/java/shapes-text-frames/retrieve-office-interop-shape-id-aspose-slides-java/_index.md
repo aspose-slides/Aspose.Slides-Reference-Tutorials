@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengekstraksi pengenal bentuk unik dari presentasi PowerPoint secara efisien menggunakan Java dan Aspose.Slides. Ikuti panduan lengkap ini untuk integrasi yang lancar."
-"title": "Cara Mendapatkan ID Bentuk Interop Office di Java dengan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mendapatkan ID Bentuk Interop Office di Java dengan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/java/shapes-text-frames/retrieve-office-interop-shape-id-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear gráficos de rayos solares dinámicos para la visualización de datos jerárquicos utilizando Aspose.Slides con esta guía completa."
-"title": "Cómo crear un gráfico de rayos de sol en .NET con Aspose.Slides&#58; guía paso a paso"
+"title": "Cómo crear un gráfico de rayos de sol en .NET con Aspose.Slides: guía paso a paso"
 "url": "/es/net/charts-graphs/create-sunburst-chart-aspose-slides-net/"
 "weight": 1
 ---

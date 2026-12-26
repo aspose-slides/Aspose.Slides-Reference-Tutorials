@@ -1,5 +1,5 @@
 ---
-title: "Generate Custom Dimension Thumbnails in Java Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Generate Custom Dimension Thumbnails in Java Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to efficiently generate custom-sized thumbnail images from presentation slides using Aspose.Slides for Java, complete with detailed setup and implementation instructions."
 date: "2025-04-18"
 weight: 1

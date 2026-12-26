@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a mejorar sus diapositivas de PowerPoint añadiendo y formateando marcos de imagen con Aspose.Slides para .NET. Siga esta guía paso a paso para lograr una presentación visualmente atractiva."
-"title": "Mejore las diapositivas de PowerPoint con Aspose.Slides .NET&#58; agregue y dé formato a marcos de imagen"
+"title": "Mejore las diapositivas de PowerPoint con Aspose.Slides .NET: agregue y dé formato a marcos de imagen"
 "url": "/es/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

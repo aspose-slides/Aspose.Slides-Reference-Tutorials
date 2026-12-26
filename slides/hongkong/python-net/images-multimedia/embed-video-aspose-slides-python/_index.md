@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將影片影格無縫嵌入 PowerPoint 投影片中。本指南涵蓋了從設定到實施的所有步驟。"
-"title": "如何使用 Aspose.Slides for Python 將視訊幀嵌入 PowerPoint 幻燈片&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Python 將視訊幀嵌入 PowerPoint 幻燈片:綜合指南"
 "url": "/zh-hant/python-net/images-multimedia/embed-video-aspose-slides-python/"
 "weight": 1
 ---

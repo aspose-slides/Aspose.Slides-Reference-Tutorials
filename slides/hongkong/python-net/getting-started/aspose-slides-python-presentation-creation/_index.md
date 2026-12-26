@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 建立和自訂簡報。本指南涵蓋幻燈片背景、部分和縮放框架。"
-"title": "使用 Aspose.Slides for Python 掌握簡報創建&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 掌握簡報創建:綜合指南"
 "url": "/zh-hant/python-net/getting-started/aspose-slides-python-presentation-creation/"
 "weight": 1
 ---

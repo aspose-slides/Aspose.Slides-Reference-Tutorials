@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為黑白 TIFF 影像。請按照本逐步指南來增強您的簡報處理能力。"
-"title": "使用 Aspose.Slides for Java&#58; 將 PowerPoint 轉換為黑白 TIFF完整指南"
+"title": "使用 Aspose.Slides for Java: 將 PowerPoint 轉換為黑白 TIFF完整指南"
 "url": "/zh-hant/java/export-conversion/convert-powerpoint-black-white-tiff-aspose-slides-java/"
 "weight": 1
 ---

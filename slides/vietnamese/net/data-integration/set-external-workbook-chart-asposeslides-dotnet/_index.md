@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình bằng cách liên kết dữ liệu Excel bên ngoài với Aspose.Slides cho .NET. Hướng dẫn này hướng dẫn bạn cách thiết lập, cấu hình và triển khai biểu đồ động."
-"title": "Cách thiết lập sổ làm việc bên ngoài cho biểu đồ trong Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Cách thiết lập sổ làm việc bên ngoài cho biểu đồ trong Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

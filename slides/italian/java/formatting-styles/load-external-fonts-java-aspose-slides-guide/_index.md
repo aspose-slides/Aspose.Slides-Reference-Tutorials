@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come caricare font personalizzati nelle tue presentazioni Java utilizzando Aspose.Slides. Questa guida illustra la configurazione, l'implementazione e le best practice per migliorare l'aspetto visivo della tua presentazione."
-"title": "Come caricare font esterni in Java utilizzando Aspose.Slides&#58; una guida passo passo"
+"title": "Come caricare font esterni in Java utilizzando Aspose.Slides: una guida passo passo"
 "url": "/it/java/formatting-styles/load-external-fonts-java-aspose-slides-guide/"
 "weight": 1
 ---

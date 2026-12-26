@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách thêm đồ họa vector (SVG) chất lượng cao, có thể mở rộng một cách liền mạch vào bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn từng bước này bao gồm cài đặt, triển khai và tối ưu hóa."
-"title": "Hướng dẫn Aspose.Slides .NET&#58; Thêm SVG vào Bản trình bày PowerPoint"
+"title": "Hướng dẫn Aspose.Slides .NET: Thêm SVG vào Bản trình bày PowerPoint"
 "url": "/vi/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Font Folders in Python Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "How to Retrieve Font Folders in Python Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to manage and locate font directories with Aspose.Slides for Python. This guide covers setup, implementation, and practical applications."
 date: "2025-04-24"
 weight: 1

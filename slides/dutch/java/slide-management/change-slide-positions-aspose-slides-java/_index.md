@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je PowerPoint-dia's opnieuw kunt ordenen met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "Verander diaposities met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Verander diaposities met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/slide-management/change-slide-positions-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a criar e configurar gráficos impressionantes usando o Aspose.Slides para Python. Siga este guia passo a passo para uma visualização de dados eficaz em apresentações."
-"title": "Criando gráficos em Python com Aspose.Slides&#58; um guia completo"
+"title": "Criando gráficos em Python com Aspose.Slides: um guia completo"
 "url": "/pt/python-net/charts-graphs/creating-charts-aspose-slides-python/"
 "weight": 1
 ---

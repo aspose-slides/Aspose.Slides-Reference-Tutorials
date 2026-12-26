@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как манипулировать узлами SmartArt в презентациях PowerPoint с помощью Aspose.Slides для Python. Улучшите свои навыки визуализации и презентации данных без усилий."
-"title": "Освоение узлов SmartArt в PowerPoint с использованием Aspose.Slides для Python&#58; Полное руководство"
+"title": "Освоение узлов SmartArt в PowerPoint с использованием Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách thêm khung video vào slide PowerPoint một cách liền mạch bằng Aspose.Slides for Java. Nâng cao bài thuyết trình của bạn bằng nội dung đa phương tiện động."
-"title": "Thêm khung video vào slide PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Thêm khung video vào slide PowerPoint bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-multimedia/aspose-slides-java-video-frames-ppt/"
 "weight": 1
 ---

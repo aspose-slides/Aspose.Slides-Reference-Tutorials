@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tích hợp hình ảnh liền mạch vào các ô bảng trong PowerPoint bằng Aspose.Slides với Python. Nâng cao bài thuyết trình của bạn bằng hình ảnh động."
-"title": "Thêm hình ảnh vào bảng PowerPoint bằng Aspose.Slides & Python&#58; Hướng dẫn từng bước"
+"title": "Thêm hình ảnh vào bảng PowerPoint bằng Aspose.Slides & Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/tables/add-images-tables-aspose-slides-python/"
 "weight": 1
 ---

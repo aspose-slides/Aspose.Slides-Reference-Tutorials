@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint to Black and White TIFF using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Convert PowerPoint to Black and White TIFF using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to convert PowerPoint presentations to black and white TIFF images with Aspose.Slides for Java. Follow this step-by-step guide to enhance your presentation handling capabilities."
 date: "2025-04-17"
 weight: 1

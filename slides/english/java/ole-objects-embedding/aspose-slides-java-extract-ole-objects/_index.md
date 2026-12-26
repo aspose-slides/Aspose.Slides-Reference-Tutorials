@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java&#58; Extract and Manage OLE Objects from PowerPoint Presentations"
+title: "Aspose.Slides Java: Extract and Manage OLE Objects from PowerPoint Presentations"
 description: "Learn how to use Aspose.Slides for Java to extract OLE objects from PowerPoint slides, optimize your workflow with embedded files, and enhance presentation management."
 date: "2025-04-17"
 weight: 1

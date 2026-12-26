@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自動在 PowerPoint 簡報中建立矩形。輕鬆增強您的幻燈片。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中建立矩形&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中建立矩形:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/create-rectangle-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a agregar formas y administrar directorios con Aspose.Slides para Java. Cree presentaciones programáticamente con facilidad."
-"title": "Domine Aspose.Slides Java&#58; agregue formas y administre directorios en presentaciones"
+"title": "Domine Aspose.Slides Java: agregue formas y administre directorios en presentaciones"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

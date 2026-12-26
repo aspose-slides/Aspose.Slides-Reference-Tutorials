@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come controllare le annotazioni a penna durante le esportazioni PDF utilizzando Aspose.Slides per .NET. Impara a nascondere/mostrare gli oggetti a penna e a configurare le impostazioni ROP."
-"title": "Aspose.Slides .NET&#58; come nascondere o mostrare le annotazioni a penna nelle esportazioni PDF"
+"title": "Aspose.Slides .NET: come nascondere o mostrare le annotazioni a penna nelle esportazioni PDF"
 "url": "/it/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

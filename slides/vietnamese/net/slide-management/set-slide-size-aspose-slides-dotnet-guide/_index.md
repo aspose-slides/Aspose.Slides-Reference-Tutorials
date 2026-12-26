@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thiết lập kích thước slide trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và ứng dụng thực tế."
-"title": "Cách thiết lập kích thước slide với Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách thiết lập kích thước slide với Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

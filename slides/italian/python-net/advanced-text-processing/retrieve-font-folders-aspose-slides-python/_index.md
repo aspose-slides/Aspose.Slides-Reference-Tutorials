@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come gestire e individuare le directory dei font con Aspose.Slides per Python. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come recuperare le cartelle dei font in Python usando Aspose.Slides&#58; una guida completa"
+"title": "Come recuperare le cartelle dei font in Python usando Aspose.Slides: una guida completa"
 "url": "/it/python-net/advanced-text-processing/retrieve-font-folders-aspose-slides-python/"
 "weight": 1
 ---

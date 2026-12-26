@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python kullanarak Excel verilerinizi PowerPoint sunumlarınıza nasıl entegre edeceğinizi öğrenin. Harici çalışma kitaplarına bağlı dinamik grafikler oluşturun ve veri sunumunuzu yükseltin."
-"title": "Aspose.Slides for Python ile PowerPoint'te Harici Çalışma Kitabı Grafikleri Oluşturun&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python ile PowerPoint'te Harici Çalışma Kitabı Grafikleri Oluşturun: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/charts-graphs/aspose-slides-python-external-workbook-charts-powerpoint/"
 "weight": 1
 ---

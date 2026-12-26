@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengelola opsi tinta selama ekspor PDF dengan Aspose.Slides untuk Python. Panduan ini mencakup penyembunyian dan tampilan anotasi, pengoptimalan pengaturan rendering, dan aplikasi praktis."
-"title": "Kontrol Tinta dalam Ekspor PDF Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Kontrol Tinta dalam Ekspor PDF Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/images-multimedia/aspose-slides-python-ink-pdf-export-control/"
 "weight": 1
 ---

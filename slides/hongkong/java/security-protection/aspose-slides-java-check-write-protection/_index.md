@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 檢查 PowerPoint 簡報是否具有寫入保護或需要密碼。透過逐步指南確保文件安全。"
-"title": "Aspose.Slides Java&#58;如何檢查簡報的寫入保護和密碼安全性"
+"title": "Aspose.Slides Java:如何檢查簡報的寫入保護和密碼安全性"
 "url": "/zh-hant/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

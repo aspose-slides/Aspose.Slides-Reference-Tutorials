@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java için Aspose.Slides kullanarak SmartArt grafiklerinin nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Bu kılavuz, sunumlarınızın kurulumunu, özelleştirilmesini ve kaydedilmesini kapsar."
-"title": "Master Aspose.Slides Java&#58; Sunumlarda SmartArt Oluşturun ve Özelleştirin"
+"title": "Master Aspose.Slides Java: Sunumlarda SmartArt Oluşturun ve Özelleştirin"
 "url": "/tr/java/smart-art-diagrams/aspose-slides-java-smartart-tutorial/"
 "weight": 1
 ---

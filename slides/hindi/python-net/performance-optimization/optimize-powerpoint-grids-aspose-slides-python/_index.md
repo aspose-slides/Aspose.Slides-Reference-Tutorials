@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में ग्रिड गुणों को कैसे समायोजित किया जाए। अपनी स्लाइड्स की दृश्य अपील और प्रस्तुति प्रवाह को सहजता से बढ़ाएँ।"
-"title": "Aspose.Slides Python&#58; के साथ PowerPoint ग्रिड को अनुकूलित करें एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Slides Python: के साथ PowerPoint ग्रिड को अनुकूलित करें एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides를 Python과 함께 사용하여 3D 차트를 만들고 사용자 지정하는 방법을 알아보세요. 이 튜토리얼에서는 설정, 차트 사용자 지정, 데이터 관리 등에 대해 다룹니다."
-"title": "Python에서 Aspose.Slides 마스터하기&#58; 동적 프레젠테이션을 위한 3D 차트 만들기 및 사용자 정의"
+"title": "Python에서 Aspose.Slides 마스터하기: 동적 프레젠테이션을 위한 3D 차트 만들기 및 사용자 정의"
 "url": "/ko/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

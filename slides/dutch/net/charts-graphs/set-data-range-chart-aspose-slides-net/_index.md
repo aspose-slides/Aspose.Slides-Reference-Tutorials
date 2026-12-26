@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u grafiekgegevens in PowerPoint-presentaties dynamisch kunt bijwerken met Aspose.Slides .NET. Volg deze stapsgewijze handleiding voor naadloze integratie."
-"title": "Een gegevensbereik in een grafiek instellen met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Een gegevensbereik in een grafiek instellen met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/set-data-range-chart-aspose-slides-net/"
 "weight": 1
 ---

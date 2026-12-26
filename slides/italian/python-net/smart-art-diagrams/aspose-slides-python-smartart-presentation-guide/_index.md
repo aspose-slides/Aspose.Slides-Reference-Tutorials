@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Impara a migliorare le tue presentazioni PowerPoint con Aspose.Slides per Python. Questa guida illustra come creare, formattare e ottimizzare in modo efficiente le forme SmartArt."
-"title": "Padroneggia SmartArt in PowerPoint usando Aspose.Slides per Python&#58; una guida completa"
+"title": "Padroneggia SmartArt in PowerPoint usando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/smart-art-diagrams/aspose-slides-python-smartart-presentation-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Audio Fade Effects in PowerPoint with Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Master Audio Fade Effects in PowerPoint with Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to add and customize audio fade durations in PowerPoint presentations using Aspose.Slides for Java. Enhance your slides with smooth transitions."
 date: "2025-04-18"
 weight: 1

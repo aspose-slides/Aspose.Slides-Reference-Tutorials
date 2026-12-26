@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a rotar el texto de los gráficos con Aspose.Slides para Java. Esta guía explica la configuración, la personalización y las prácticas recomendadas para mejorar sus presentaciones."
-"title": "Girar textos de gráficos en Java con Aspose.Slides&#58; una guía completa"
+"title": "Girar textos de gráficos en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/charts-graphs/rotate-chart-texts-aspose-slides-java/"
 "weight": 1
 ---

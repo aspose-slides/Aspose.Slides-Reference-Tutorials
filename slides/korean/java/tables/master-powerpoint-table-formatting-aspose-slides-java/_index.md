@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 표 서식을 완벽하게 익히세요. 이 가이드는 프로그래밍 방식으로 표 속성을 검색하고 수정하는 단계별 지침과 코드 예제를 제공합니다."
-"title": "Aspose.Slides Java를 활용한 PowerPoint 표 서식 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides Java를 활용한 PowerPoint 표 서식 마스터하기: 종합 가이드"
 "url": "/ko/java/tables/master-powerpoint-table-formatting-aspose-slides-java/"
 "weight": 1
 ---

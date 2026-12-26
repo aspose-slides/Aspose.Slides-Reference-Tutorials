@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie sekcjami prezentacji za pomocą Aspose.Slides dla Java, obejmując zmianę kolejności, usuwanie i dodawanie sekcji."
-"title": "Opanuj Aspose.Slides dla Java&#58; Efektywne zarządzanie sekcją prezentacji"
+"title": "Opanuj Aspose.Slides dla Java: Efektywne zarządzanie sekcją prezentacji"
 "url": "/pl/java/master-slides-templates/aspose-slides-java-section-management/"
 "weight": 1
 ---

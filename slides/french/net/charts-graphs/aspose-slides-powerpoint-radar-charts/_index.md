@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à créer des graphiques radar dynamiques dans vos présentations PowerPoint avec Aspose.Slides pour .NET. Suivez ce guide étape par étape pour une visualisation efficace des données."
-"title": "Aspose.Slides pour .NET &#58; Comment créer des graphiques radar PowerPoint"
+"title": "Aspose.Slides pour .NET: Comment créer des graphiques radar PowerPoint"
 "url": "/fr/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

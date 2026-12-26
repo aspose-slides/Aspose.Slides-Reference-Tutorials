@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint otomasyonunda ustalaşın. Sunumlarınızda metin ve şekillerle dinamik slaytlar oluşturmayı, özelleştirmeyi ve kaydetmeyi öğrenin."
-"title": "Aspose.Slides for .NET ile PowerPoint Otomasyonu&#58; Programatik Olarak Dinamik Slaytlar Oluşturun"
+"title": "Aspose.Slides for .NET ile PowerPoint Otomasyonu: Programatik Olarak Dinamik Slaytlar Oluşturun"
 "url": "/tr/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

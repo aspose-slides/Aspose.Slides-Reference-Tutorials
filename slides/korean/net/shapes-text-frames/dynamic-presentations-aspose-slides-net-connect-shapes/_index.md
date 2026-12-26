@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 모양을 동적으로 연결하고 추가하는 방법을 알아보세요. 정확한 모양 연결로 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.Slides .NET에서 도형 연결하기&#58; 동적 프레젠테이션 기술"
+"title": "Aspose.Slides .NET에서 도형 연결하기: 동적 프레젠테이션 기술"
 "url": "/ko/net/shapes-text-frames/dynamic-presentations-aspose-slides-net-connect-shapes/"
 "weight": 1
 ---

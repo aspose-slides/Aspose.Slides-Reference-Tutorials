@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tạo các bài thuyết trình PowerPoint động, tự động mà không cần Microsoft Office. Hoàn hảo cho việc tích hợp dữ liệu và tự động hóa báo cáo."
-"title": "Làm chủ Aspose.Slides Java cho các bài thuyết trình PowerPoint động&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Aspose.Slides Java cho các bài thuyết trình PowerPoint động: Hướng dẫn toàn diện"
 "url": "/vi/java/data-integration/aspose-slides-java-dynamic-presentations/"
 "weight": 1
 ---

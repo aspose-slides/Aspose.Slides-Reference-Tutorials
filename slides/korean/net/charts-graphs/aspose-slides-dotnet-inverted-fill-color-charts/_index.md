@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides를 사용하여 차트의 음수 값에 대한 채우기 색상을 반전시켜 .NET 프레젠테이션을 향상시키는 방법을 알아보세요."
-"title": "Aspose.Slides를 사용하여 .NET 차트의 채우기 색상 반전하기&#58; 개발자 가이드"
+"title": "Aspose.Slides를 사용하여 .NET 차트의 채우기 색상 반전하기: 개발자 가이드"
 "url": "/ko/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a renderizar comentarios de presentaciones como imágenes sin problemas con Aspose.Slides para .NET. Esta guía abarca todo, desde la configuración hasta la personalización, optimizando el flujo de trabajo de sus presentaciones."
-"title": "Representar comentarios de presentaciones como imágenes con Aspose.Slides .NET&#58; una guía completa"
+"title": "Representar comentarios de presentaciones como imágenes con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/comments-reviewing/render-comments-as-images-with-aspose-slides-net/"
 "weight": 1
 ---

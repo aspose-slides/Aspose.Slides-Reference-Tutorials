@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 OpenDocument 簡報檔案 (.odp) 轉換為 PowerPoint 簡報 (.pptx)。本指南為開發人員提供了全面的演練和實用技巧。"
-"title": "使用 Aspose.Slides Java&#58; 將 ODP 轉換為 PPTX開發人員逐步指南"
+"title": "使用 Aspose.Slides Java: 將 ODP 轉換為 PPTX開發人員逐步指南"
 "url": "/zh-hant/java/presentation-operations/convert-odp-to-pptx-aspose-slides-java/"
 "weight": 1
 ---

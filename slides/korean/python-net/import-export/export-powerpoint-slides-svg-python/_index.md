@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 슬라이드를 고품질 SVG 파일로 내보내는 방법을 알아보세요. 이 단계별 가이드에서는 설치, 설정 및 실제 활용 방법을 다룹니다."
-"title": "Python을 사용하여 PowerPoint 슬라이드를 SVG로 내보내는 방법&#58; Aspose.Slides를 사용한 완벽한 가이드"
+"title": "Python을 사용하여 PowerPoint 슬라이드를 SVG로 내보내는 방법: Aspose.Slides를 사용한 완벽한 가이드"
 "url": "/ko/python-net/import-export/export-powerpoint-slides-svg-python/"
 "weight": 1
 ---

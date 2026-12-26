@@ -1,5 +1,5 @@
 ---
-title: "How to Embed Fonts in HTML Using Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "How to Embed Fonts in HTML Using Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to embed custom fonts into HTML using Aspose.Slides for Java. This guide covers steps to maintain presentation aesthetics by excluding default fonts like Arial."
 date: "2025-04-18"
 weight: 1

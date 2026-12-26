@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke PDF yang dilindungi kata sandi dengan aman menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk meningkatkan keamanan dokumen."
-"title": "Konversi PowerPoint ke PDF yang Dilindungi Kata Sandi dengan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Konversi PowerPoint ke PDF yang Dilindungi Kata Sandi dengan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/export-conversion/convert-powerpoint-to-password-protected-pdf-aspose-slides-java/"
 "weight": 1
 ---

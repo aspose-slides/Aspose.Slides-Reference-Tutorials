@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarında tabloların nasıl oluşturulacağını ve biçimlendirileceğini öğrenin. Bu kılavuz kurulumdan gelişmiş tablo düzenlemesine kadar her şeyi kapsar."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint'te Tablolar Oluşturun ve Biçimlendirin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint'te Tablolar Oluşturun ve Biçimlendirin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/tables/create-format-tables-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

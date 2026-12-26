@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a automatizar el resaltado de texto en presentaciones de PowerPoint con Aspose.Slides para Java. Siga esta guía paso a paso para mejorar sus diapositivas fácilmente."
-"title": "Resaltar texto en diapositivas de PowerPoint con Aspose.Slides Java&#58; guía paso a paso"
+"title": "Resaltar texto en diapositivas de PowerPoint con Aspose.Slides Java: guía paso a paso"
 "url": "/es/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

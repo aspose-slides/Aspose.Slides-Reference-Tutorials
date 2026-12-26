@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come aggiornare dinamicamente gli intervalli di dati dei grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Questa guida illustra configurazione, implementazione e ottimizzazione."
-"title": "Come impostare l'intervallo di dati del grafico in PowerPoint utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Come impostare l'intervallo di dati del grafico in PowerPoint utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

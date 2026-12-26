@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके प्रस्तुतियों को कुशलतापूर्वक लोड और परिवर्तित करना सीखें। प्रस्तुति कार्यों को स्वचालित करके अपने वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": "मास्टर प्रेजेंटेशन मैनेजमेंट&#58; जावा के लिए Aspose.Slides के साथ प्रेजेंटेशन लोड और कन्वर्ट करें"
+"title": "मास्टर प्रेजेंटेशन मैनेजमेंट: जावा के लिए Aspose.Slides के साथ प्रेजेंटेशन लोड और कन्वर्ट करें"
 "url": "/hi/java/presentation-operations/aspose-slides-java-load-convert-presentations/"
 "weight": 1
 ---

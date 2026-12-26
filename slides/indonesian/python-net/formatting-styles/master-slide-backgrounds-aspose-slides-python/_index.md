@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengakses dan mengubah latar belakang slide dengan Aspose.Slides untuk Python. Sempurnakan presentasi PowerPoint Anda dengan langkah-langkah terperinci, contoh, dan aplikasi praktis."
-"title": "Menguasai Latar Belakang Slide dalam Python menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Menguasai Latar Belakang Slide dalam Python menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/formatting-styles/master-slide-backgrounds-aspose-slides-python/"
 "weight": 1
 ---

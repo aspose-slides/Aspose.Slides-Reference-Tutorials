@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tải, truy cập và xử lý hiệu quả các bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, thao tác slide và tính toán hướng dòng."
-"title": "Làm chủ Aspose.Slides .NET&#58; Tải và xử lý tệp PPTX hiệu quả"
+"title": "Làm chủ Aspose.Slides .NET: Tải và xử lý tệp PPTX hiệu quả"
 "url": "/vi/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

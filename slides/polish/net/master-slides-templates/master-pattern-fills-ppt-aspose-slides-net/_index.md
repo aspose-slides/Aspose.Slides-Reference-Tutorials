@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak ulepszyć swoje prezentacje PowerPoint, wypełniając kształty niestandardowymi wzorami za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Wypełnienia wzorców głównych w programie PowerPoint przy użyciu Aspose.Slides .NET&#58; Kompleksowy przewodnik dla programistów i projektantów"
+"title": "Wypełnienia wzorców głównych w programie PowerPoint przy użyciu Aspose.Slides .NET: Kompleksowy przewodnik dla programistów i projektantów"
 "url": "/pl/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

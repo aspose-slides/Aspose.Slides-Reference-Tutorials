@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách xác minh mật khẩu PowerPoint bằng Aspose.Slides for Python. Thực hiện theo hướng dẫn toàn diện này để bảo mật và quản lý hiệu quả các bài thuyết trình được bảo vệ bằng mật khẩu."
-"title": "Cách xác minh mật khẩu PowerPoint bằng Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Cách xác minh mật khẩu PowerPoint bằng Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/security-protection/verify-powerpoint-passwords-aspose-slides-python/"
 "weight": 1
 ---

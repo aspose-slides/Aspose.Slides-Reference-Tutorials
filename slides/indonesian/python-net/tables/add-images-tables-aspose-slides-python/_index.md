@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengintegrasikan gambar ke dalam sel tabel di PowerPoint menggunakan Aspose.Slides dengan Python. Sempurnakan presentasi Anda dengan visual yang dinamis."
-"title": "Menambahkan Gambar ke Tabel PowerPoint Menggunakan Aspose.Slides & Python&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Gambar ke Tabel PowerPoint Menggunakan Aspose.Slides & Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/tables/add-images-tables-aspose-slides-python/"
 "weight": 1
 ---

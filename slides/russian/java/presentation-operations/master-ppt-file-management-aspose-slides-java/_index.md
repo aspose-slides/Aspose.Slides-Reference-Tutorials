@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как эффективно управлять файлами PowerPoint с помощью Aspose.Slides для Java. Защищайте презентации, оптимизируйте производительность и легко обрабатывайте различные форматы."
-"title": "Мастер управления файлами PPT с помощью Aspose.Slides для Java&#58; Безопасность и оптимизация производительности"
+"title": "Мастер управления файлами PPT с помощью Aspose.Slides для Java: Безопасность и оптимизация производительности"
 "url": "/ru/java/presentation-operations/master-ppt-file-management-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides in Python&#58; Create and Customize 3D Charts for Dynamic Presentations"
+title: "Mastering Aspose.Slides in Python: Create and Customize 3D Charts for Dynamic Presentations"
 description: "Learn how to create and customize 3D charts using Aspose.Slides with Python. This tutorial covers setup, chart customization, data management, and more."
 date: "2025-04-22"
 weight: 1

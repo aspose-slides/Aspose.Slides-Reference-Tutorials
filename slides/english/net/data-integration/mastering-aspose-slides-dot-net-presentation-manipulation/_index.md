@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides .NET for Dynamic Presentations&#58; Hyperlinks and Slide Management in C#"
+title: "Master Aspose.Slides .NET for Dynamic Presentations: Hyperlinks and Slide Management in C#"
 description: "Learn to enhance presentations using Aspose.Slides .NET. Add hyperlinks, manage slides dynamically with C#, and improve productivity."
 date: "2025-04-16"
 weight: 1

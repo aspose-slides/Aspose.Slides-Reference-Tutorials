@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách bảo mật tài liệu PDF bằng quyền truy cập bằng Aspose.Slides trong Python. Kiểm soát bảo vệ bằng mật khẩu và hạn chế in hiệu quả."
-"title": "Cách thiết lập quyền truy cập PDF bằng Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập quyền truy cập PDF bằng Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/security-protection/set-pdf-access-permissions-aspose-slides-python/"
 "weight": 1
 ---

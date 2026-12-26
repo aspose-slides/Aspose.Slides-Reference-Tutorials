@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python'da Aspose.Slides kullanarak PowerPoint dosya formatlarını nasıl algılayacağınızı öğrenin. Bu eğitim kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides ile PowerPoint Dosya Biçimlerini Python&#58;da Algılayın&#58; Sunum Yönetimi İçin Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides ile PowerPoint Dosya Biçimlerini Python:da Algılayın: Sunum Yönetimi İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/presentation-management/aspose-slides-python-powerpoint-format-detection/"
 "weight": 1
 ---

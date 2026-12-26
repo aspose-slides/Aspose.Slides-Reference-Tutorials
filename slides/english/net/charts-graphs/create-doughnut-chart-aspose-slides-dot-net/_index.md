@@ -1,5 +1,5 @@
 ---
-title: "How to Create a Doughnut Chart in PowerPoint Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Create a Doughnut Chart in PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to effortlessly create and customize doughnut charts in PowerPoint presentations using Aspose.Slides for .NET. Enhance your visual data presentation with this comprehensive guide."
 date: "2025-04-15"
 weight: 1

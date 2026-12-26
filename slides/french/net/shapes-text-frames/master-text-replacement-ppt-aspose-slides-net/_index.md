@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Découvrez comment gérer efficacement les remplacements de texte dans les présentations PowerPoint à l’aide d’Aspose.Slides pour .NET, en mettant l’accent sur l’implémentation du rappel pour le suivi des modifications."
-"title": "Maîtriser le remplacement de texte dans PowerPoint avec Aspose.Slides .NET &#58; un guide complet sur l'utilisation des rappels pour le suivi"
+"title": "Maîtriser le remplacement de texte dans PowerPoint avec Aspose.Slides .NET: un guide complet sur l'utilisation des rappels pour le suivi"
 "url": "/fr/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

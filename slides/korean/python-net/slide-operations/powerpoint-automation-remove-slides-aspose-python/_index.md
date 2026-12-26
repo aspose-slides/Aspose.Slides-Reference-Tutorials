@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python에서 Aspose.Slides 라이브러리를 사용하여 PowerPoint 프레젠테이션에서 슬라이드를 자동으로 제거하는 방법을 알아보세요. 편집 과정을 효율적으로 간소화하세요."
-"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 슬라이드 제거 자동화하기&#58; 단계별 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 슬라이드 제거 자동화하기: 단계별 가이드"
 "url": "/ko/python-net/slide-operations/powerpoint-automation-remove-slides-aspose-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come migliorare le tue presentazioni con font personalizzati utilizzando Aspose.Slides per Java. Questa guida illustra come caricare i font dalla memoria e dalle directory, garantendo coerenza del brand e flessibilità di design."
-"title": "Come implementare font personalizzati in Aspose.Slides per Java&#58; una guida completa"
+"title": "Come implementare font personalizzati in Aspose.Slides per Java: una guida completa"
 "url": "/it/java/formatting-styles/implement-custom-fonts-aspose-slides-java/"
 "weight": 1
 ---

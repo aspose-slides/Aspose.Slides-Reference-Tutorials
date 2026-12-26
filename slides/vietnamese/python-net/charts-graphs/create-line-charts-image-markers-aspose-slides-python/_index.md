@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ đường với các điểm đánh dấu hình ảnh trong bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Nâng cao kỹ năng trực quan hóa dữ liệu của bạn một cách dễ dàng."
-"title": "Tạo biểu đồ đường với các điểm đánh dấu hình ảnh bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Tạo biểu đồ đường với các điểm đánh dấu hình ảnh bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/create-line-charts-image-markers-aspose-slides-python/"
 "weight": 1
 ---

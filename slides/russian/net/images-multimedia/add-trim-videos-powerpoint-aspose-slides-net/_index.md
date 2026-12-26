@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
-"description": "Узнайте, как легко добавлять и обрезать видео в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает все&#58; от настройки до практических приложений."
-"title": "Как добавлять и обрезать видео в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"description": "Узнайте, как легко добавлять и обрезать видео в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает все: от настройки до практических приложений."
+"title": "Как добавлять и обрезать видео в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/images-multimedia/add-trim-videos-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách kiểm soát việc làm mới hình thu nhỏ trong bản trình bày PowerPoint bằng Aspose.Slides cho Python, tối ưu hóa hiệu suất và sử dụng tài nguyên."
-"title": "Master Aspose.Slides Python&#58; Kiểm soát hiệu quả việc làm mới hình thu nhỏ trong các bài thuyết trình PowerPoint"
+"title": "Master Aspose.Slides Python: Kiểm soát hiệu quả việc làm mới hình thu nhỏ trong các bài thuyết trình PowerPoint"
 "url": "/vi/python-net/images-multimedia/aspose-slides-python-thumbnail-refresh-control/"
 "weight": 1
 ---

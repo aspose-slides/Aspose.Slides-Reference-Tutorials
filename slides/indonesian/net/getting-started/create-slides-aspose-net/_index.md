@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat, memformat, dan mengonfigurasi slide secara terprogram dengan Aspose.Slides for .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga pemformatan teks tingkat lanjut."
-"title": "Cara Membuat dan Mengonfigurasi Slide Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat dan Mengonfigurasi Slide Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/create-slides-aspose-net/"
 "weight": 1
 ---

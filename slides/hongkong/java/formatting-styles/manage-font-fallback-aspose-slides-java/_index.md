@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides 管理 Java 中的字體後備規則，以實現跨平台一致的簡報外觀。本指南涵蓋設定、規則建立和實際應用。"
-"title": "使用 Aspose.Slides&#58; 管理 Java 中的字體回退完整指南"
+"title": "使用 Aspose.Slides: 管理 Java 中的字體回退完整指南"
 "url": "/zh-hant/java/formatting-styles/manage-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

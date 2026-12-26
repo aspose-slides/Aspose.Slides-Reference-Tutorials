@@ -1,5 +1,5 @@
 ---
-title: "Create Organization Charts Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Create Organization Charts Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently create organization charts with Aspose.Slides for .NET. This guide covers setting up, adding SmartArt, and customizing layouts in C#."
 date: "2025-04-16"
 weight: 1

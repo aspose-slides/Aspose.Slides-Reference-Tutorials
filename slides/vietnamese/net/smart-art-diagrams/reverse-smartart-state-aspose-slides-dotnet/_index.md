@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách đảo ngược trạng thái của đồ họa SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cài đặt, thiết lập và triển khai từng bước."
-"title": "Cách đảo ngược trạng thái SmartArt bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách đảo ngược trạng thái SmartArt bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/smart-art-diagrams/reverse-smartart-state-aspose-slides-dotnet/"
 "weight": 1
 ---

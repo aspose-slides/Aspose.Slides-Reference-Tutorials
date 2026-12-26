@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 鎖定或解鎖 PowerPoint 簡報中表格形狀的縱橫比，確保投影片的設計一致。"
-"title": "使用 Aspose.Slides for .NET&#58; 鎖定 PowerPoint 表格中的縱橫比綜合指南"
+"title": "使用 Aspose.Slides for .NET: 鎖定 PowerPoint 表格中的縱橫比綜合指南"
 "url": "/zh-hant/net/tables/lock-aspect-ratio-powerpoint-tables-aspose-slides-net/"
 "weight": 1
 ---

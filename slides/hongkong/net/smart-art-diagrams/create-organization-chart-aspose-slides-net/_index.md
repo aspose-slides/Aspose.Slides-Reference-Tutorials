@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 有效率地建立組織架構圖。本指南介紹如何在 C# 中設定、新增 SmartArt 和自訂佈局。"
-"title": "使用 Aspose.Slides for .NET&#58; 建立組織架構圖綜合指南"
+"title": "使用 Aspose.Slides for .NET: 建立組織架構圖綜合指南"
 "url": "/zh-hant/net/smart-art-diagrams/create-organization-chart-aspose-slides-net/"
 "weight": 1
 ---

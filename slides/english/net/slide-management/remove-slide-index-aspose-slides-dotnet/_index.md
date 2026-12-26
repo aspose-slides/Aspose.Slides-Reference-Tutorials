@@ -1,5 +1,5 @@
 ---
-title: "Remove a Slide by Index in PowerPoint using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Remove a Slide by Index in PowerPoint using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently remove slides from PowerPoint presentations using Aspose.Slides for .NET. Follow our step-by-step guide to automate slide management with ease."
 date: "2025-04-16"
 weight: 1

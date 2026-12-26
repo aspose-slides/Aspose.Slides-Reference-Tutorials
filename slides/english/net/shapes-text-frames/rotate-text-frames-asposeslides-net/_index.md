@@ -1,5 +1,5 @@
 ---
-title: "Rotate Text Frames in PowerPoint Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "Rotate Text Frames in PowerPoint Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to rotate text frames in PowerPoint presentations using Aspose.Slides for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-16"
 weight: 1

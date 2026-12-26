@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Μάθετε πώς να αλλάζετε μέσω προγραμματισμού ιδιότητες του PowerPoint χρησιμοποιώντας το Aspose.Slides για Java, συμπεριλαμβανομένου του συγγραφέα, του τίτλου και άλλων. Ακολουθήστε αυτόν τον αναλυτικό οδηγό για απρόσκοπτη διαχείριση μεταδεδομένων."
-"title": "Πώς να τροποποιήσετε τις ιδιότητες του PowerPoint χρησιμοποιώντας το Aspose.Slides για Java&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να τροποποιήσετε τις ιδιότητες του PowerPoint χρησιμοποιώντας το Aspose.Slides για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/custom-properties-metadata/modify-powerpoint-properties-aspose-slides-java/"
 "weight": 1
 ---

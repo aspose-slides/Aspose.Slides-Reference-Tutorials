@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как настроить цвета рядов круговых диаграмм в Python с помощью Aspose.Slides. Улучшите свои навыки визуализации данных и сделайте свои презентации выдающимися."
-"title": "Как изменить цвета рядов круговой диаграммы в Python с помощью Aspose.Slides&#58; Пошаговое руководство"
+"title": "Как изменить цвета рядов круговой диаграммы в Python с помощью Aspose.Slides: Пошаговое руководство"
 "url": "/ru/python-net/charts-graphs/aspose-slides-python-change-pie-chart-series-colors/"
 "weight": 1
 ---

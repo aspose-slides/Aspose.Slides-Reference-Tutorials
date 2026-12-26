@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak stosować efekty fazowania do kształtów w programie PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby ulepszyć swoje slajdy."
-"title": "Ulepsz prezentacje PowerPoint za pomocą Aspose.Slides .NET&#58; Stosowanie efektów fazowania do kształtów"
+"title": "Ulepsz prezentacje PowerPoint za pomocą Aspose.Slides .NET: Stosowanie efektów fazowania do kształtów"
 "url": "/pl/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

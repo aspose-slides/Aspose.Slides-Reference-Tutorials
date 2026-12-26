@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 비디오를 원활하게 삽입하고 참여도와 상호 작용성을 향상시키는 방법을 알아보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 비디오 삽입하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 비디오 삽입하기: 완벽한 가이드"
 "url": "/ko/net/images-multimedia/embed-videos-ppt-aspose-slides-net/"
 "weight": 1
 ---

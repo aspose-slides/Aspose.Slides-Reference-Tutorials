@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengelola header dan footer dalam slide PowerPoint dengan Aspose.Slides for Python. Tingkatkan profesionalisme presentasi Anda secara efisien."
-"title": "Mengelola Header dan Footer PowerPoint dengan Python Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Mengelola Header dan Footer PowerPoint dengan Python Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

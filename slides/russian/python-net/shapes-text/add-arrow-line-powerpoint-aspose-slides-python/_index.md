@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как добавлять линии в форме стрелок в PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматриваются параметры настройки стилей, цветов и многого другого."
-"title": "Добавьте линию стрелки в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Добавьте линию стрелки в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

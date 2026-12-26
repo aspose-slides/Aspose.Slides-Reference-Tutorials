@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Học cách tạo biểu đồ hình tròn động với nhãn tùy chỉnh bằng Aspose.Slides for Java. Nâng cao kỹ năng thuyết trình của bạn với hướng dẫn từng bước của chúng tôi."
-"title": "Biểu đồ tròn chính trong Java sử dụng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Biểu đồ tròn chính trong Java sử dụng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/master-pie-charts-aspose-slides-java/"
 "weight": 1
 ---

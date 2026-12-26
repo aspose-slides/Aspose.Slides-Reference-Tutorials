@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自動迭代 PowerPoint 簡報中的形狀。本指南涵蓋設定、形狀識別和實際應用。"
-"title": "使用 Aspose.Slides .NET&#58; 自動化 PowerPoint 形狀迭代開發者指南"
+"title": "使用 Aspose.Slides .NET: 自動化 PowerPoint 形狀迭代開發者指南"
 "url": "/zh-hant/net/shapes-text-frames/iterate-over-presentation-shapes-aspose-slides-net/"
 "weight": 1
 ---

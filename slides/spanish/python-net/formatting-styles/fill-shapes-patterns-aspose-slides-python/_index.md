@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a rellenar formas con patrones usando Aspose.Slides para Python. Esta guía completa abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Rellenar formas con patrones en Aspose.Slides para Python&#58; una guía completa para mejorar las presentaciones"
+"title": "Rellenar formas con patrones en Aspose.Slides para Python: una guía completa para mejorar las presentaciones"
 "url": "/es/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

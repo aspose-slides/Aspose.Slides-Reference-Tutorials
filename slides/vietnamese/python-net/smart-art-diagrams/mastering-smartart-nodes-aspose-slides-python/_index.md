@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách thao tác các nút SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Nâng cao kỹ năng trình bày và trực quan hóa dữ liệu của bạn một cách dễ dàng."
-"title": "Làm chủ các nút SmartArt trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các nút SmartArt trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

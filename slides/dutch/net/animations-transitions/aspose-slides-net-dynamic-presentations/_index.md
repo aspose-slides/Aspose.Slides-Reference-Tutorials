@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u presentaties programmatisch kunt verbeteren met Aspose.Slides voor .NET, waarbij de nadruk ligt op het toevoegen van dia's en sectiezoom."
-"title": "Dynamische presentaties met Aspose.Slides&#58; dia's en zoom toevoegen in .NET"
+"title": "Dynamische presentaties met Aspose.Slides: dia's en zoom toevoegen in .NET"
 "url": "/nl/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Automate Presentation Saving in Java with Aspose.Slides&#58; A Step-by-Step Guide"
+title: "Automate Presentation Saving in Java with Aspose.Slides: A Step-by-Step Guide"
 description: "Streamline your presentation workflow using Aspose.Slides for Java. Learn to automate directory creation and save presentations efficiently."
 date: "2025-04-17"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 有效管理 PowerPoint 檔案。探索偵測文件格式和無縫添加投影片的方法，增強您的簡報工作流程。"
-"title": "使用 Aspose.Slides .NET&#58; 掌握 PowerPoint 檔案管理偵測格式並輕鬆新增投影片"
+"title": "使用 Aspose.Slides .NET: 掌握 PowerPoint 檔案管理偵測格式並輕鬆新增投影片"
 "url": "/zh-hant/net/presentation-operations/powerpoint-manipulation-aspose-slides-net-detect-add-slides/"
 "weight": 1
 ---

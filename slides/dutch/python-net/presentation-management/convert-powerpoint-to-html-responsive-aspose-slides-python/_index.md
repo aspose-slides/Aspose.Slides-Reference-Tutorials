@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt omzetten in responsieve, interactieve HTML-documenten met Aspose.Slides voor Python. Perfect voor web-embedding en het delen van content."
-"title": "Converteer PowerPoint naar responsieve HTML met Aspose.Slides in Python&#58; een complete gids"
+"title": "Converteer PowerPoint naar responsieve HTML met Aspose.Slides in Python: een complete gids"
 "url": "/nl/python-net/presentation-management/convert-powerpoint-to-html-responsive-aspose-slides-python/"
 "weight": 1
 ---

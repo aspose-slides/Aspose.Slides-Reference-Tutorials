@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 投影片匯出為具有精確格式的自訂 SVG。本指南涵蓋設定、客製化和實際應用。"
-"title": "使用 Aspose.Slides for Java 將 PowerPoint PPTX 匯出為自訂 SVG&#58;逐步指南"
+"title": "使用 Aspose.Slides for Java 將 PowerPoint PPTX 匯出為自訂 SVG:逐步指南"
 "url": "/zh-hant/java/presentation-operations/export-pptx-to-svg-aspose-slides-java/"
 "weight": 1
 ---

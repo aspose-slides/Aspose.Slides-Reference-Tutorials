@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 슬라이드 텍스트 프레임을 자동화하고 사용자 지정하는 방법을 알아보세요. 자동 맞춤 기능과 도형 사용자 지정 기능으로 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Python에서 슬라이드 텍스트 프레임 자동화하기&#58; Aspose.Slides를 사용하여 자동 맞춤 및 사용자 지정하기"
+"title": "Python에서 슬라이드 텍스트 프레임 자동화하기: Aspose.Slides를 사용하여 자동 맞춤 및 사용자 지정하기"
 "url": "/ko/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

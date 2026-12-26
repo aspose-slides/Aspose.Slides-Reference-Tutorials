@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je efficiënt dia's tussen presentaties kunt klonen met Aspose.Slides voor Python. Deze stapsgewijze handleiding behandelt de installatie, kloontechnieken en best practices."
-"title": "PowerPoint-dia's klonen met Aspose.Slides voor Python&#58; een complete handleiding"
+"title": "PowerPoint-dia's klonen met Aspose.Slides voor Python: een complete handleiding"
 "url": "/nl/python-net/slide-operations/clone-powerpoint-slides-aspose-python-guide/"
 "weight": 1
 ---

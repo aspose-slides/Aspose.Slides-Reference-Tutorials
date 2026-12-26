@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python programmgesteuert Diagrammlayoutdimensionen hinzufügen und abrufen. Optimieren Sie Ihre Präsentationen mit dynamischen Diagrammen."
-"title": "Master Aspose.Slides für Python&#58; Diagrammlayout-Dimensionen hinzufügen und abrufen"
+"title": "Master Aspose.Slides für Python: Diagrammlayout-Dimensionen hinzufügen und abrufen"
 "url": "/de/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

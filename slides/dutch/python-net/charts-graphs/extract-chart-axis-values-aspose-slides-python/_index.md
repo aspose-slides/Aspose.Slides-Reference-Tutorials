@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je verticale en horizontale aswaarden uit grafieken in PowerPoint-presentaties kunt extraheren met Aspose.Slides voor Python. Volg deze stapsgewijze tutorial."
-"title": "Hoe u waarden uit een grafiekas kunt extraheren met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Hoe u waarden uit een grafiekas kunt extraheren met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/charts-graphs/extract-chart-axis-values-aspose-slides-python/"
 "weight": 1
 ---

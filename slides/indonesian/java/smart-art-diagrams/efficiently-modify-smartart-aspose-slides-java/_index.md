@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara memodifikasi SmartArt secara terprogram dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, akses slide, dan modifikasi properti SmartArt."
-"title": "Kuasai Aspose.Slides untuk Java&#58; Ubah SmartArt secara Efisien dalam Presentasi PowerPoint"
+"title": "Kuasai Aspose.Slides untuk Java: Ubah SmartArt secara Efisien dalam Presentasi PowerPoint"
 "url": "/id/java/smart-art-diagrams/efficiently-modify-smartart-aspose-slides-java/"
 "weight": 1
 ---

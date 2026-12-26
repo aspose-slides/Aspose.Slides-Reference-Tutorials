@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-presentaties naar HTML converteert met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, aanpassing en praktische toepassingen."
-"title": "PowerPoint converteren naar HTML met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "PowerPoint converteren naar HTML met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/presentation-operations/convert-powerpoint-slides-html-aspose-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Automate Font Replacement in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Automate Font Replacement in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to automate font replacement in PowerPoint presentations using Aspose.Slides for Python. This guide covers setup, code examples, and practical applications."
 date: "2025-04-24"
 weight: 1

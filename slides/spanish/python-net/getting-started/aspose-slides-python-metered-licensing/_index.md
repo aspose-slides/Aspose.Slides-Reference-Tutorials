@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a implementar licencias medidas con Aspose.Slides en Python. Realice un seguimiento del consumo de la API, administre los recursos eficientemente y garantice el cumplimiento de los límites de licencia."
-"title": "Implementación de licencias medidas en Aspose.Slides para Python&#58; una guía completa"
+"title": "Implementación de licencias medidas en Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

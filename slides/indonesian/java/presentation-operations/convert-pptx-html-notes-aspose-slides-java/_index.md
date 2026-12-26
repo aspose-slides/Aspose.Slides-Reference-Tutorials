@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke format HTML yang ramah web sambil menyimpan catatan pembicara menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk integrasi yang lancar."
-"title": "Konversi PPTX ke HTML dengan Speaker Notes Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Konversi PPTX ke HTML dengan Speaker Notes Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/presentation-operations/convert-pptx-html-notes-aspose-slides-java/"
 "weight": 1
 ---

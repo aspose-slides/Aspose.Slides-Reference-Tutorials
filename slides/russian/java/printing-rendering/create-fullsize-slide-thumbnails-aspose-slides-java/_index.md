@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как создавать высококачественные полноразмерные миниатюры слайдов PowerPoint с помощью Aspose.Slides для Java. В этом руководстве рассматриваются настройка, реализация кода и передовые практики."
-"title": "Создание полноразмерных миниатюр слайдов с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Создание полноразмерных миниатюр слайдов с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naucz się automatyzować zadania programu PowerPoint za pomocą Aspose.Slides .NET. Twórz katalogi, prezentacje i dodawaj kształty z efektami cienia."
-"title": "Zautomatyzuj tworzenie prezentacji PowerPoint za pomocą Aspose.Slides .NET&#58; Katalogi, prezentacje i kształty z cieniami"
+"title": "Zautomatyzuj tworzenie prezentacji PowerPoint za pomocą Aspose.Slides .NET: Katalogi, prezentacje i kształty z cieniami"
 "url": "/pl/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

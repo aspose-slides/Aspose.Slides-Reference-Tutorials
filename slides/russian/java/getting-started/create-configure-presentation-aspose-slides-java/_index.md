@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как создавать и настраивать презентации программно с помощью Aspose.Slides для Java. Это руководство охватывает настройку, создание диаграмм и лучшие практики."
-"title": "Как создавать и настраивать презентации с помощью Aspose.Slides Java&#58; Пошаговое руководство"
+"title": "Как создавать и настраивать презентации с помощью Aspose.Slides Java: Пошаговое руководство"
 "url": "/ru/java/getting-started/create-configure-presentation-aspose-slides-java/"
 "weight": 1
 ---

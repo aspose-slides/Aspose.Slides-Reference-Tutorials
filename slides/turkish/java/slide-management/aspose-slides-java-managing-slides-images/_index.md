@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki slaytları ve görselleri nasıl yöneteceğinizi öğrenin. Bu kapsamlı kılavuz slaytları başlatma, ekleme, biçimlendirme ve kaydetmeyi kapsar."
-"title": "Aspose.Slides Java&#58;da Ustalaşma Slaytları ve Görüntüleri Etkili Şekilde Yönetme"
+"title": "Aspose.Slides Java:da Ustalaşma Slaytları ve Görüntüleri Etkili Şekilde Yönetme"
 "url": "/tr/java/slide-management/aspose-slides-java-managing-slides-images/"
 "weight": 1
 ---

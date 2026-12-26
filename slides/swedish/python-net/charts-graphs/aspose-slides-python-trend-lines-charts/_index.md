@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Lär dig hur du förbättrar dina presentationer genom att lägga till olika trendlinjer i diagram med hjälp av Aspose.Slides för Python. Följ den här steg-för-steg-guiden för att skapa dynamiska, datadrivna bilder."
-"title": "Bemästra Aspose.Slides för Python &#5; Lägga till trendlinjer i diagram i presentationer"
+"title": "Bemästra Aspose.Slides för Python: Lägga till trendlinjer i diagram i presentationer"
 "url": "/sv/python-net/charts-graphs/aspose-slides-python-trend-lines-charts/"
 "weight": 1
 ---

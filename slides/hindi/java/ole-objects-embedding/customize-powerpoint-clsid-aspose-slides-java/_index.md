@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ कस्टम CLSID सेट करके PowerPoint प्रस्तुतियों को कस्टमाइज़ करना सीखें। प्रस्तुति प्रबंधन और एकीकरण को बेहतर बनाने के लिए इस गाइड का पालन करें।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint में कस्टम CLSID कैसे सेट करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint में कस्टम CLSID कैसे सेट करें: एक व्यापक गाइड"
 "url": "/hi/java/ole-objects-embedding/customize-powerpoint-clsid-aspose-slides-java/"
 "weight": 1
 ---

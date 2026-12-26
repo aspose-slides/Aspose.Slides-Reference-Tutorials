@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je grafiekformules kunt automatiseren met Aspose.Slides voor Python. Stroomlijn je data-analyse en presentatiecreatie met dynamische berekeningen."
-"title": "Automatiseer grafiekformules in Python met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Automatiseer grafiekformules in Python met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/charts-graphs/automate-formulas-chart-aspose-slides-python/"
 "weight": 1
 ---

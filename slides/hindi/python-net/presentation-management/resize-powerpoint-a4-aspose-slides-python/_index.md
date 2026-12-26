@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स को A4 आकार में आकार देने का तरीका जानें, चरण-दर-चरण निर्देशों के साथ सामग्री की अखंडता को बनाए रखें।"
-"title": "पायथन में Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स को A4 आकार में बदलें&#58; एक व्यापक गाइड"
+"title": "पायथन में Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स को A4 आकार में बदलें: एक व्यापक गाइड"
 "url": "/hi/python-net/presentation-management/resize-powerpoint-a4-aspose-slides-python/"
 "weight": 1
 ---

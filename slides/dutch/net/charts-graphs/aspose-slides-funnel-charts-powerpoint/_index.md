@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u trechterdiagrammen in PowerPoint maakt en aanpast met Aspose.Slides voor .NET. Verbeter uw presentaties met dynamische datavisualisatie."
-"title": "Hoe u trechterdiagrammen in PowerPoint maakt met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u trechterdiagrammen in PowerPoint maakt met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

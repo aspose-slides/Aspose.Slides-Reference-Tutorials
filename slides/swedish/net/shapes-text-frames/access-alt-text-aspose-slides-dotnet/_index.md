@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du kommer åt och hanterar alternativ text i gruppformer i PowerPoint-presentationer med Aspose.Slides för .NET. Förbättra tillgängligheten med den här omfattande guiden."
-"title": "Åtkomst till alt-text i gruppformer med hjälp av Aspose.Slides .NET &#58; En steg-för-steg-guide"
+"title": "Åtkomst till alt-text i gruppformer med hjälp av Aspose.Slides .NET: En steg-för-steg-guide"
 "url": "/sv/net/shapes-text-frames/access-alt-text-aspose-slides-dotnet/"
 "weight": 1
 ---

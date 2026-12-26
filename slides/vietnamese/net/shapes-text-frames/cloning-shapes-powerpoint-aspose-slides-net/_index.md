@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách sao chép hiệu quả các hình dạng giữa các slide trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hợp lý hóa quy trình làm việc của bạn với hướng dẫn dành cho nhà phát triển chi tiết này."
-"title": "Master Shape Cloning trong PowerPoint sử dụng Aspose.Slides cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Master Shape Cloning trong PowerPoint sử dụng Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

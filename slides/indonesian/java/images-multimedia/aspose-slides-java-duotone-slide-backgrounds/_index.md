@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Java guna menambahkan gambar khusus dan efek duotone yang bergaya sebagai latar belakang slide. Sempurnakan keterampilan presentasi Anda dengan panduan lengkap ini."
-"title": "Kuasai Aspose.Slides Java&#58; Sempurnakan Slide dengan Efek Latar Belakang Duotone"
+"title": "Kuasai Aspose.Slides Java: Sempurnakan Slide dengan Efek Latar Belakang Duotone"
 "url": "/id/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

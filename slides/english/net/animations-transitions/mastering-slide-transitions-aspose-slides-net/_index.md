@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Transitions in PowerPoint with Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Mastering Slide Transitions in PowerPoint with Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to programmatically apply dynamic slide transitions in PowerPoint presentations using Aspose.Slides for .NET, enhancing visual appeal and consistency."
 date: "2025-04-16"
 weight: 1

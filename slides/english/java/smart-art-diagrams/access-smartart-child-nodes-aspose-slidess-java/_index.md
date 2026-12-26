@@ -1,5 +1,5 @@
 ---
-title: "Access SmartArt Child Nodes with Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "Access SmartArt Child Nodes with Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to programmatically access child nodes in SmartArt using Aspose.Slides for Java. Enhance your presentation automation and data extraction skills."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Java với Aspose.Slides. Thêm và định dạng hình dạng hiệu quả, tiết kiệm thời gian và nâng cao chất lượng bài thuyết trình."
-"title": "Tự động hóa bản trình bày Java&#58; Làm chủ Aspose.Slides cho PowerPoint Hình dạng và Định dạng"
+"title": "Tự động hóa bản trình bày Java: Làm chủ Aspose.Slides cho PowerPoint Hình dạng và Định dạng"
 "url": "/vi/java/vba-macros-automation/java-presentation-automation-aspose-slides/"
 "weight": 1
 ---

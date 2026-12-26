@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션을 PDF/A로 변환하고 슬라이드를 이미지로 내보내는 방법을 알아보세요. 문서 관리 워크플로를 효율적으로 개선하세요."
-"title": "Python용 Aspose.Slides를 활용한 파워포인트 변환 마스터하기&#58; 종합 가이드"
+"title": "Python용 Aspose.Slides를 활용한 파워포인트 변환 마스터하기: 종합 가이드"
 "url": "/ko/python-net/presentation-management/aspose-slides-pptx-conversion-guide/"
 "weight": 1
 ---

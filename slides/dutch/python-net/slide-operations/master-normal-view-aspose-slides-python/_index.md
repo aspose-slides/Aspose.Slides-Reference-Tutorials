@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je de normale weergave-instellingen in presentaties kunt aanpassen met Aspose.Slides voor Python. Verbeter het diabeheer en de gebruikerservaring met deze gedetailleerde handleiding."
-"title": "Beheers de normale weergave in presentaties met Aspose.Slides voor Python&#58; een uitgebreide handleiding voor diabewerkingen"
+"title": "Beheers de normale weergave in presentaties met Aspose.Slides voor Python: een uitgebreide handleiding voor diabewerkingen"
 "url": "/nl/python-net/slide-operations/master-normal-view-aspose-slides-python/"
 "weight": 1
 ---

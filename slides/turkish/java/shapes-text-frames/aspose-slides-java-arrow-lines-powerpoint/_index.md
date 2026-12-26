@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Bu ayrıntılı kılavuzla Aspose.Slides for Java kullanarak PowerPoint sunumlarına ok çizgilerinin nasıl ekleneceğini öğrenin. Slaytlarınızı zahmetsizce geliştirin."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint'te Ok Çizgileri Nasıl Eklenir? Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint'te Ok Çizgileri Nasıl Eklenir? Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-arrow-lines-powerpoint/"
 "weight": 1
 ---

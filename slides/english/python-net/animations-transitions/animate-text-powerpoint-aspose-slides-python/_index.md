@@ -1,5 +1,5 @@
 ---
-title: "Animate Text in PowerPoint Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "Animate Text in PowerPoint Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to animate text in PowerPoint with Aspose.Slides for Python, enhancing your presentations with dynamic effects."
 date: "2025-04-24"
 weight: 1

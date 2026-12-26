@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách triển khai và truy xuất siêu liên kết macro trong Aspose.Slides for Java với hướng dẫn từng bước này. Nâng cao tính tương tác của bài thuyết trình của bạn ngay hôm nay."
-"title": "Triển khai và truy xuất siêu liên kết macro trong Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Triển khai và truy xuất siêu liên kết macro trong Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/vba-macros-automation/implement-retrieve-macro-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

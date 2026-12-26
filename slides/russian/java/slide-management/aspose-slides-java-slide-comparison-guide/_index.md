@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как сравнивать образцы слайдов в презентациях с помощью Aspose.Slides для Java. Обеспечьте согласованность и единообразие в дизайне PowerPoint с помощью этого подробного руководства."
-"title": "Освоение сравнения слайдов в Java с помощью Aspose.Slides&#58; Подробное руководство"
+"title": "Освоение сравнения слайдов в Java с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/java/slide-management/aspose-slides-java-slide-comparison-guide/"
 "weight": 1
 ---

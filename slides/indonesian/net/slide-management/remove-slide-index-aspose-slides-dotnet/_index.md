@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menghapus slide dari presentasi PowerPoint secara efisien menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah kami untuk mengotomatiskan manajemen slide dengan mudah."
-"title": "Hapus Slide Berdasarkan Indeks di PowerPoint menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Hapus Slide Berdasarkan Indeks di PowerPoint menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

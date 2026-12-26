@@ -1,5 +1,5 @@
 ---
-title: "Convert ODP to PPTX Using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Convert ODP to PPTX Using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to convert OpenDocument Presentation files to PowerPoint PPTX format using Aspose.Slides for .NET. Follow this step-by-step guide to ensure compatibility and maintain presentation quality."
 date: "2025-04-15"
 weight: 1

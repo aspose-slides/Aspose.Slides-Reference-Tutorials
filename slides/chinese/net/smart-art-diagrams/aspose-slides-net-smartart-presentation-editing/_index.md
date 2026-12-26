@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中自动编辑 SmartArt 图表。本指南涵盖了如何轻松加载、修改和保存演示文稿。"
-"title": "掌握 Aspose.Slides .NET&#58; 在 PowerPoint 演示文稿中编辑和操作 SmartArt"
+"title": "掌握 Aspose.Slides .NET: 在 PowerPoint 演示文稿中编辑和操作 SmartArt"
 "url": "/zh/net/smart-art-diagrams/aspose-slides-net-smartart-presentation-editing/"
 "weight": 1
 ---

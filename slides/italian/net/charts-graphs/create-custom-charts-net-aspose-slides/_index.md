@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Impara a creare e personalizzare grafici in .NET con Aspose.Slides. Questa guida illustra grafici a colonne raggruppate, etichette dati e forme per presentazioni ottimizzate."
-"title": "Creare grafici personalizzati in .NET utilizzando Aspose.Slides&#58; una guida completa"
+"title": "Creare grafici personalizzati in .NET utilizzando Aspose.Slides: una guida completa"
 "url": "/it/net/charts-graphs/create-custom-charts-net-aspose-slides/"
 "weight": 1
 ---

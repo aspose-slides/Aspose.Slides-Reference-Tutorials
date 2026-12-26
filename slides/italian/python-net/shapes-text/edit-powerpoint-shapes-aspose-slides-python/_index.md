@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come modificare e manipolare le forme di PowerPoint utilizzando la classe ShapeUtil in Aspose.Slides per Python. Migliora le tue presentazioni con percorsi grafici personalizzati."
-"title": "Modifica le forme di PowerPoint con Aspose.Slides per Python&#58; una guida completa a ShapeUtil"
+"title": "Modifica le forme di PowerPoint con Aspose.Slides per Python: una guida completa a ShapeUtil"
 "url": "/it/python-net/shapes-text/edit-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

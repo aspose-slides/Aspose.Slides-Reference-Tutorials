@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Audio from PowerPoint Timelines Using Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "How to Extract Audio from PowerPoint Timelines Using Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to efficiently extract audio from PowerPoint slide timelines using Aspose.Slides for Java. Automate your presentations with ease and precision."
 date: "2025-04-18"
 weight: 1

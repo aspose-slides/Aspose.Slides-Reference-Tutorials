@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как эффективно извлекать шрифты из презентаций PowerPoint с помощью Aspose.Slides для Java. В этом руководстве рассматривается загрузка файлов, извлечение данных шрифтов и практические приложения."
-"title": "Извлечение шрифтов из PowerPoint с помощью Aspose.Slides для Java&#58; пошаговое руководство"
+"title": "Извлечение шрифтов из PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство"
 "url": "/ru/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

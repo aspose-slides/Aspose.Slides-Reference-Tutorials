@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να επεξεργάζεστε και να χειρίζεστε σχήματα PowerPoint χρησιμοποιώντας την κλάση ShapeUtil στο Aspose.Slides για Python. Βελτιώστε τις παρουσιάσεις σας με προσαρμοσμένες διαδρομές γραφικών."
-"title": "Επεξεργασία σχημάτων PowerPoint με το Aspose.Slides για Python&#58; Ένας πλήρης οδηγός για το ShapeUtil"
+"title": "Επεξεργασία σχημάτων PowerPoint με το Aspose.Slides για Python: Ένας πλήρης οδηγός για το ShapeUtil"
 "url": "/el/python-net/shapes-text/edit-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python ile metni sütunlara bölerek PowerPoint sunumlarında metin biçimlendirmeyi nasıl otomatikleştireceğinizi öğrenin. Sunum tasarımınızı etkili bir şekilde geliştirin."
-"title": "Aspose.Slides for Python'ı Kullanarak Metni Sütunlara Bölme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python'ı Kullanarak Metni Sütunlara Bölme: Adım Adım Kılavuz"
 "url": "/tr/python-net/advanced-text-processing/split-text-columns-aspose-slides-python/"
 "weight": 1
 ---

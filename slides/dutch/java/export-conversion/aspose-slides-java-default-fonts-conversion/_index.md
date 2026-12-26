@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u standaardlettertypen in PowerPoint-presentaties instelt met Aspose.Slides voor Java en hoe u ze converteert naar verschillende formaten, zoals PDF en XPS, met deze uitgebreide handleiding."
-"title": "Aspose.Slides Java onder de knie krijgen&#58; standaardlettertypen instellen en presentaties converteren"
+"title": "Aspose.Slides Java onder de knie krijgen: standaardlettertypen instellen en presentaties converteren"
 "url": "/nl/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

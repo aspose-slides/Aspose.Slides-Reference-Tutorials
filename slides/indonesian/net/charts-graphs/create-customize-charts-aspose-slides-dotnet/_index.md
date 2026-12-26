@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan menyesuaikan diagram menggunakan Aspose.Slides for .NET, termasuk menampilkan persentase sebagai label data. Ikuti panduan langkah demi langkah ini."
-"title": "Cara Membuat & Menyesuaikan Grafik dengan Aspose.Slides .NET&#58; Menampilkan Persentase sebagai Label"
+"title": "Cara Membuat & Menyesuaikan Grafik dengan Aspose.Slides .NET: Menampilkan Persentase sebagai Label"
 "url": "/id/net/charts-graphs/create-customize-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

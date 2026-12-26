@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come gestire a livello di codice i layout delle diapositive nelle presentazioni utilizzando Aspose.Slides per .NET. Questa guida illustra come recuperare e aggiungere layout alle diapositive, ottimizzando il flusso di lavoro in modo efficiente."
-"title": "Padroneggiare i layout delle diapositive con Aspose.Slides .NET&#58; una guida completa per gli sviluppatori"
+"title": "Padroneggiare i layout delle diapositive con Aspose.Slides .NET: una guida completa per gli sviluppatori"
 "url": "/it/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

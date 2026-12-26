@@ -1,5 +1,5 @@
 ---
-title: "Add Images to PowerPoint Tables Using Aspose.Slides & Python&#58; A Step-by-Step Guide"
+title: "Add Images to PowerPoint Tables Using Aspose.Slides & Python: A Step-by-Step Guide"
 description: "Learn how to seamlessly integrate images into table cells in PowerPoint using Aspose.Slides with Python. Enhance your presentations with dynamic visuals."
 date: "2025-04-23"
 weight: 1

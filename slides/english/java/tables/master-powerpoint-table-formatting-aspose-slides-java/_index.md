@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Table Formatting with Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Master PowerPoint Table Formatting with Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn to master table formatting in PowerPoint presentations using Aspose.Slides for Java. This guide offers step-by-step instructions and code examples for retrieving and modifying table properties programmatically."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET で代替テキストを使用して、PowerPoint プレゼンテーション内の特定の図形を自動検索する方法を学びましょう。包括的なガイドでドキュメント管理スキルを向上させましょう。"
-"title": "スライドの図形検出をマスターする&#58; Aspose.Slides for .NET を使用して代替テキストで図形を検索する"
+"title": "スライドの図形検出をマスターする: Aspose.Slides for .NET を使用して代替テキストで図形を検索する"
 "url": "/ja/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

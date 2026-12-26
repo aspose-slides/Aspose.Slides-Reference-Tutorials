@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang HTML bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cài đặt, tùy chỉnh và ứng dụng thực tế."
-"title": "Chuyển đổi PowerPoint sang HTML bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi PowerPoint sang HTML bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/presentation-operations/convert-powerpoint-slides-html-aspose-net/"
 "weight": 1
 ---

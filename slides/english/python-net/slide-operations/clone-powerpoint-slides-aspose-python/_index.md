@@ -1,5 +1,5 @@
 ---
-title: "Clone PowerPoint Slides with Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "Clone PowerPoint Slides with Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to clone PowerPoint slides using Aspose.Slides for Python. Streamline your workflow by transferring slides between presentations efficiently."
 date: "2025-04-23"
 weight: 1

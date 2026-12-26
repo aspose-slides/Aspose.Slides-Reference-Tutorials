@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyimpan presentasi PowerPoint dengan aman tanpa hyperlink JavaScript menggunakan Aspose.Slides untuk .NET, memastikan berbagi dokumen yang aman."
-"title": "Presentasi PowerPoint yang Aman&#58; Menghapus Tautan JavaScript dengan Aspose.Slides untuk .NET"
+"title": "Presentasi PowerPoint yang Aman: Menghapus Tautan JavaScript dengan Aspose.Slides untuk .NET"
 "url": "/id/net/presentation-operations/save-pptx-no-javascript-links-aspose-slides-net/"
 "weight": 1
 ---

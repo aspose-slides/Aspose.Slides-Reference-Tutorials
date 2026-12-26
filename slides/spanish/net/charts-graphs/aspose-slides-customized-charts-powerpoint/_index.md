@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear atractivas presentaciones de PowerPoint con marcadores de imagen personalizados en gráficos de líneas usando Aspose.Slides para .NET. Mejore sus visualizaciones de datos sin esfuerzo."
-"title": "Gráficos de PowerPoint personalizados en .NET con Aspose.Slides&#58; Agregar marcadores de imagen a gráficos de líneas"
+"title": "Gráficos de PowerPoint personalizados en .NET con Aspose.Slides: Agregar marcadores de imagen a gráficos de líneas"
 "url": "/es/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

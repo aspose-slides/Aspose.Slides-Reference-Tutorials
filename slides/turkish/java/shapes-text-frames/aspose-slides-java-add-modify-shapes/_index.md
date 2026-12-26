@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak slayt oluşturma ve şekil düzenlemeyi nasıl otomatikleştireceğinizi öğrenin. Güçlü Java kod örnekleriyle sunumlarınızı kolaylaştırın."
-"title": "Aspose.Slides for Java&#58; PowerPoint Slaytlarında Şekil Ekleme ve Değiştirme"
+"title": "Aspose.Slides for Java: PowerPoint Slaytlarında Şekil Ekleme ve Değiştirme"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

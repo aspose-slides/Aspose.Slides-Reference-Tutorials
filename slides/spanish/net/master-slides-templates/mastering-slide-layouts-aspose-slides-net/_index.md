@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a gestionar programáticamente el diseño de diapositivas en presentaciones con Aspose.Slides para .NET. Esta guía explica cómo recuperar y añadir diapositivas de diseño, optimizando así su flujo de trabajo."
-"title": "Dominar el diseño de diapositivas con Aspose.Slides .NET&#58; una guía completa para desarrolladores"
+"title": "Dominar el diseño de diapositivas con Aspose.Slides .NET: una guía completa para desarrolladores"
 "url": "/es/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come generare miniature di alta qualità a grandezza naturale delle forme delle diapositive di PowerPoint utilizzando Aspose.Slides per Java. Questa guida illustra la configurazione, l'implementazione del codice e le best practice."
-"title": "Creare miniature di diapositive a grandezza naturale utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Creare miniature di diapositive a grandezza naturale utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

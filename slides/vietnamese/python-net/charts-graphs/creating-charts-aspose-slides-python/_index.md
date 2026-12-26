@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo và cấu hình biểu đồ tuyệt đẹp bằng Aspose.Slides for Python. Làm theo hướng dẫn từng bước này để trực quan hóa dữ liệu hiệu quả trong các bài thuyết trình."
-"title": "Tạo biểu đồ trong Python với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu đồ trong Python với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/charts-graphs/creating-charts-aspose-slides-python/"
 "weight": 1
 ---

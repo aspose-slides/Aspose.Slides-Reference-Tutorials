@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak dodawać i weryfikować wykresy w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Opanuj dynamiczną integrację wykresów dzięki temu przewodnikowi krok po kroku."
-"title": "Dodawanie i sprawdzanie poprawności wykresów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Dodawanie i sprawdzanie poprawności wykresów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

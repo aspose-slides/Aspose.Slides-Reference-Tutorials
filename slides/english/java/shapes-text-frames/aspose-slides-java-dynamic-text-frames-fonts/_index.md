@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for Java&#58; Dynamic Text Frames & Font Customization Guide"
+title: "Aspose.Slides for Java: Dynamic Text Frames & Font Customization Guide"
 description: "Learn how to automate presentation creation with Aspose.Slides for Java. Customize text frames and font styles dynamically, perfect for business pitches or educational lectures."
 date: "2025-04-18"
 weight: 1

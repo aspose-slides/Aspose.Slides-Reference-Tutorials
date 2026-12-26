@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zautomatyzować tworzenie prezentacji za pomocą Aspose.Slides for Java. Dynamicznie dostosuj ramki tekstowe i style czcionek, idealne do prezentacji biznesowych lub wykładów edukacyjnych."
-"title": "Aspose.Slides dla Java&#58; Dynamiczne ramki tekstowe i przewodnik dostosowywania czcionek"
+"title": "Aspose.Slides dla Java: Dynamiczne ramki tekstowe i przewodnik dostosowywania czcionek"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/"
 "weight": 1
 ---

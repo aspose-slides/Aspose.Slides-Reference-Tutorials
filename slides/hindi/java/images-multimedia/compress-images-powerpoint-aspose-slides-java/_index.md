@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में छवियों को कुशलतापूर्वक संपीड़ित करना सीखें। हमारे व्यापक ट्यूटोरियल के साथ गुणवत्ता बनाए रखते हुए फ़ाइल आकार कम करें।"
-"title": "Java के लिए Aspose.Slides का उपयोग करके PowerPoint में छवियों को संपीड़ित करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Java के लिए Aspose.Slides का उपयोग करके PowerPoint में छवियों को संपीड़ित करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/images-multimedia/compress-images-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

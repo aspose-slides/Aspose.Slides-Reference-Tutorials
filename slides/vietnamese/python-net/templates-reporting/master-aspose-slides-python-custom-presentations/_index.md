@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Python để tự động tạo slide, tùy chỉnh nền, thêm phần và triển khai khung thu phóng để điều hướng bản trình bày tốt hơn."
-"title": "Master Aspose.Slides for Python&#58; Tự động hóa và tùy chỉnh các slide trình bày một cách hiệu quả"
+"title": "Master Aspose.Slides for Python: Tự động hóa và tùy chỉnh các slide trình bày một cách hiệu quả"
 "url": "/vi/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

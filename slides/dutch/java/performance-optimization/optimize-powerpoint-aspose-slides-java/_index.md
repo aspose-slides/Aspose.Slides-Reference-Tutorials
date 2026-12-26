@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt stroomlijnen door ongebruikte master- en lay-outdia's te verwijderen met Aspose.Slides in Java. Verbeter de prestaties, verklein de bestandsgrootte en verbeter de efficiëntie van het delen."
-"title": "Optimaliseer PowerPoint-presentaties met Aspose.Slides Java&#58; verklein de bestandsgrootte en verbeter de prestaties"
+"title": "Optimaliseer PowerPoint-presentaties met Aspose.Slides Java: verklein de bestandsgrootte en verbeter de prestaties"
 "url": "/nl/java/performance-optimization/optimize-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

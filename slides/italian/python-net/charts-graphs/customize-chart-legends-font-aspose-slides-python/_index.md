@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come personalizzare le proprietà dei caratteri delle legende dei grafici utilizzando Aspose.Slides per Python. Migliora le tue presentazioni con caratteri in grassetto, corsivo e colorati per le singole voci della legenda."
-"title": "Personalizzazione del carattere delle legende dei grafici con Aspose.Slides per Python&#58; una guida completa"
+"title": "Personalizzazione del carattere delle legende dei grafici con Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/charts-graphs/customize-chart-legends-font-aspose-slides-python/"
 "weight": 1
 ---

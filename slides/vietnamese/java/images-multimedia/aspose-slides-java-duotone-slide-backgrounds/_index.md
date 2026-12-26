@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để thêm hình ảnh tùy chỉnh và hiệu ứng hai tông màu thời trang làm nền slide. Hoàn thiện kỹ năng thuyết trình của bạn với hướng dẫn toàn diện này."
-"title": "Làm chủ Aspose.Slides Java&#58; Nâng cao Slides với Hiệu ứng Nền Duotone"
+"title": "Làm chủ Aspose.Slides Java: Nâng cao Slides với Hiệu ứng Nền Duotone"
 "url": "/vi/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

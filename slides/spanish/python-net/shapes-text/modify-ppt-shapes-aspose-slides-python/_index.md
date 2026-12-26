@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a modificar los ajustes de forma en PowerPoint con Aspose.Slides para Python. Esta guía abarca todo, desde la configuración hasta la personalización avanzada."
-"title": "Modificar formas de PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Modificar formas de PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1
 ---

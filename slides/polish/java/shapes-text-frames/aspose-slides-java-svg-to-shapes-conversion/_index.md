@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Opanuj konwersję obrazów SVG do edytowalnych kształtów za pomocą Aspose.Slides dla Java. Naucz się krok po kroku z przykładami kodu i wskazówkami dotyczącymi optymalizacji."
-"title": "Konwersja SVG do kształtów w Aspose.Slides Java&#58; Kompletny przewodnik"
+"title": "Konwersja SVG do kształtów w Aspose.Slides Java: Kompletny przewodnik"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

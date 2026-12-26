@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come utilizzare Aspose.Slides per Java per automatizzare la creazione di presentazioni, aggiungere forme e migliorare le diapositive. Perfetto per gli sviluppatori che desiderano semplificare i flussi di lavoro."
-"title": "Creazione e decorazione di presentazioni con Aspose.Slides Java&#58; una guida completa"
+"title": "Creazione e decorazione di presentazioni con Aspose.Slides Java: una guida completa"
 "url": "/it/java/getting-started/master-presentation-creation-aspose-slides-java/"
 "weight": 1
 ---

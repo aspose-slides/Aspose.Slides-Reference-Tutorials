@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u presentaties programmatisch kunt maken, beheren en opslaan met Aspose.Slides voor .NET. Stroomlijn uw .NET-projectworkflows met deze gedetailleerde handleiding."
-"title": "Presentaties maken met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Presentaties maken met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/getting-started/creating-presentations-aspose-slides-dotnet/"
 "weight": 1
 ---

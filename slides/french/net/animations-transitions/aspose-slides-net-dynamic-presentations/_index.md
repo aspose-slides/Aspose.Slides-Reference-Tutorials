@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment améliorer les présentations par programmation à l’aide d’Aspose.Slides pour .NET, en vous concentrant sur l’ajout de diapositives et le zoom des sections."
-"title": "Présentations dynamiques avec Aspose.Slides &#58; ajout de diapositives et zoom dans .NET"
+"title": "Présentations dynamiques avec Aspose.Slides: ajout de diapositives et zoom dans .NET"
 "url": "/fr/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Embed Audio in PowerPoint Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Embed Audio in PowerPoint Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to embed audio into PowerPoint slides with Aspose.Slides for Java, enhancing your presentations' interactivity and professionalism."
 date: "2025-04-17"
 weight: 1

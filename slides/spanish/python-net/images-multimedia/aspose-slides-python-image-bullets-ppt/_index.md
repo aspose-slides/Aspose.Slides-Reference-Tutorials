@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprende a añadir viñetas de imagen a tus presentaciones de PowerPoint con Aspose.Slides para Python. Esta guía explica la instalación, la configuración y casos prácticos."
-"title": "Aspose.Slides Python&#58; Cómo agregar viñetas de imágenes en presentaciones de PowerPoint"
+"title": "Aspose.Slides Python: Cómo agregar viñetas de imágenes en presentaciones de PowerPoint"
 "url": "/es/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

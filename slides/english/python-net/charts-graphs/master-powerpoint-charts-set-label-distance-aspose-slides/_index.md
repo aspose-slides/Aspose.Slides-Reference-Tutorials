@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Charts&#58; Set Category Axis Label Distance Using Aspose.Slides for Python"
+title: "Master PowerPoint Charts: Set Category Axis Label Distance Using Aspose.Slides for Python"
 description: "Learn how to adjust label distances in PowerPoint charts using Aspose.Slides for Python. Enhance chart clarity and presentation quality with this step-by-step guide."
 date: "2025-04-23"
 weight: 1

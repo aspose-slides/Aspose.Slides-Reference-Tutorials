@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come esportare le presentazioni di PowerPoint in HTML responsive utilizzando Aspose.Slides per .NET. Assicurati che le tue diapositive siano perfette su qualsiasi dispositivo con questa guida passo passo."
-"title": "Esportare PowerPoint in HTML reattivo utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Esportare PowerPoint in HTML reattivo utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/export-conversion/export-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

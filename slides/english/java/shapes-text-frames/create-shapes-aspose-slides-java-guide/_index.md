@@ -1,5 +1,5 @@
 ---
-title: "Create Shapes with Aspose.Slides for Java&#58; A Complete Guide to Custom Presentation Design"
+title: "Create Shapes with Aspose.Slides for Java: A Complete Guide to Custom Presentation Design"
 description: "Master the art of creating and customizing shapes in presentations using Aspose.Slides for Java. Learn how to add new shapes, configure geometry paths, and save your work efficiently."
 date: "2025-04-18"
 weight: 1

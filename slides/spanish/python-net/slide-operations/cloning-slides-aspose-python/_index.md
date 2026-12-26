@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a clonar diapositivas entre secciones de una presentación de forma eficiente con Aspose.Slides para Python. Sigue esta guía paso a paso para mejorar tus habilidades de gestión de presentaciones."
-"title": "Cómo clonar diapositivas en diferentes secciones con Aspose.Slides para Python&#58; una guía completa"
+"title": "Cómo clonar diapositivas en diferentes secciones con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/slide-operations/cloning-slides-aspose-python/"
 "weight": 1
 ---

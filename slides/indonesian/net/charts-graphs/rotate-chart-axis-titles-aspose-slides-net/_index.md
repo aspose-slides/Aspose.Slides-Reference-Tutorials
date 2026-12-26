@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara memutar judul sumbu bagan di PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini menyediakan tutorial langkah demi langkah dengan contoh kode dan aplikasi di dunia nyata."
-"title": "Memutar Judul Sumbu Bagan di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Memutar Judul Sumbu Bagan di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

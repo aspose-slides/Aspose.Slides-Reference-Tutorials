@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin. Bu eğitim, slaytları etkili bir şekilde oluşturma, özelleştirme ve kaydetme konusunda size rehberlik eder."
-"title": "Master PowerPoint Otomasyonu&#58; Aspose.Slides for .NET kullanarak Sunumlar Oluşturun ve Özelleştirin"
+"title": "Master PowerPoint Otomasyonu: Aspose.Slides for .NET kullanarak Sunumlar Oluşturun ve Özelleştirin"
 "url": "/tr/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

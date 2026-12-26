@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides를 사용하여 Java로 PowerPoint 프레젠테이션을 자동화하는 방법을 알아보세요. 도형을 효율적으로 추가하고 서식을 지정하여 시간을 절약하고 프레젠테이션 품질을 향상하세요."
-"title": "Java 프레젠테이션 자동화&#58; PowerPoint 모양 및 서식을 위한 Aspose.Slides 마스터하기"
+"title": "Java 프레젠테이션 자동화: PowerPoint 모양 및 서식을 위한 Aspose.Slides 마스터하기"
 "url": "/ko/java/vba-macros-automation/java-presentation-automation-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u het bijwerken van metadata in PowerPoint-presentaties kunt automatiseren met .NET en Aspose.Slides. Stroomlijn uw workflow met consistente documenteigenschappen."
-"title": "PowerPoint-metagegevens automatiseren met .NET en Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "PowerPoint-metagegevens automatiseren met .NET en Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/net/custom-properties-metadata/automate-presentation-metadata-dotnet-aspose-slides/"
 "weight": 1
 ---

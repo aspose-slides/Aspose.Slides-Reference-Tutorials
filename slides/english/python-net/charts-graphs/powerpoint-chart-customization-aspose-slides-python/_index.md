@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Chart Customization with Aspose.Slides for Python&#58; Your Step-by-Step Guide"
+title: "Master PowerPoint Chart Customization with Aspose.Slides for Python: Your Step-by-Step Guide"
 description: "Learn how to automate and customize PowerPoint charts using Aspose.Slides for Python. Enhance your presentations with detailed steps on chart creation, data point customization, and more."
 date: "2025-04-22"
 weight: 1

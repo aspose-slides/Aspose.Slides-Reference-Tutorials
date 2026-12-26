@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "पायथन के लिए Aspose.Slides के साथ पावरपॉइंट में टेक्स्ट को एनिमेट करना सीखें, गतिशील प्रभावों के साथ अपनी प्रस्तुतियों को बेहतर बनाएं।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट को एनिमेट करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट को एनिमेट करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/python-net/animations-transitions/animate-text-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

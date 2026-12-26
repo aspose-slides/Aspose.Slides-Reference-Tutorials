@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tự động hóa cài đặt ngôn ngữ cho văn bản trong hình dạng PowerPoint bằng Aspose.Slides Python. Nâng cao bài thuyết trình của bạn với hỗ trợ đa ngôn ngữ một cách hiệu quả."
-"title": "Thiết lập ngôn ngữ trong PowerPoint Shapes bằng Aspose.Slides Python&#58; Hướng dẫn đầy đủ"
+"title": "Thiết lập ngôn ngữ trong PowerPoint Shapes bằng Aspose.Slides Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/shapes-text/aspose-slides-python-language-settings-presentation-shapes/"
 "weight": 1
 ---

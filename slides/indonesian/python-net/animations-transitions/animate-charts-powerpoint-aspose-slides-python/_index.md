@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara menganimasikan bagan dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup cara memuat slide, menganimasikan elemen bagan, dan menyimpan pekerjaan Anda."
-"title": "Cara Menganimasikan Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Menganimasikan Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/animations-transitions/animate-charts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Python 中的 Aspose.Slides 程式庫自動刪除 PowerPoint 簡報中的投影片。有效率簡化您的編輯流程。"
-"title": "使用 Python 中的 Aspose.Slides 自動刪除 PowerPoint 投影片&#58;逐步指南"
+"title": "使用 Python 中的 Aspose.Slides 自動刪除 PowerPoint 投影片:逐步指南"
 "url": "/zh-hant/python-net/slide-operations/powerpoint-automation-remove-slides-aspose-python/"
 "weight": 1
 ---

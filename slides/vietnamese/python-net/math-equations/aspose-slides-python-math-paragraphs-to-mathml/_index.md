@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Python để tạo các đoạn văn toán học và xuất chúng dưới dạng MathML một cách hiệu quả. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Xuất đoạn văn toán học sang MathML bằng Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Xuất đoạn văn toán học sang MathML bằng Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/math-equations/aspose-slides-python-math-paragraphs-to-mathml/"
 "weight": 1
 ---

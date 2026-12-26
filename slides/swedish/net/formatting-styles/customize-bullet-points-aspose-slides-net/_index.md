@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du dynamiskt anpassar punktlistor i PowerPoint-bilder med Aspose.Slides för .NET. Den här guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Anpassa punktlistor i bilder med Aspose.Slides .NET &#5; En steg-för-steg-guide för att hämta och visa effektiv fyllningsdata"
+"title": "Anpassa punktlistor i bilder med Aspose.Slides .NET: En steg-för-steg-guide för att hämta och visa effektiv fyllningsdata"
 "url": "/sv/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

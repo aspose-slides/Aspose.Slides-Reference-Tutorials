@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Python 中的 Aspose.Slides 偵測 PowerPoint 檔案格式。本教程涵蓋設定、實作和實際應用。"
-"title": "使用 Python 中的 Aspose.Slides 偵測 PowerPoint 檔案格式&#58;簡報管理完整指南"
+"title": "使用 Python 中的 Aspose.Slides 偵測 PowerPoint 檔案格式:簡報管理完整指南"
 "url": "/zh-hant/python-net/presentation-management/aspose-slides-python-powerpoint-format-detection/"
 "weight": 1
 ---

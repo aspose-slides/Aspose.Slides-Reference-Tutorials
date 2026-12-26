@@ -1,5 +1,5 @@
 ---
-title: "Change Slide Positions with Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Change Slide Positions with Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to reorganize PowerPoint slides using Aspose.Slides for Java. This guide covers setup, code implementation, and practical applications."
 date: "2025-04-18"
 weight: 1

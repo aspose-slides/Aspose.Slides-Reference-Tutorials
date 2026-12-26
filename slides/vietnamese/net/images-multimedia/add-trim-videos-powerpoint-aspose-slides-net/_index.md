@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thêm và cắt video liền mạch trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến ứng dụng thực tế."
-"title": "Cách Thêm và Cắt Video trong PowerPoint Sử dụng Aspose.Slides cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Cách Thêm và Cắt Video trong PowerPoint Sử dụng Aspose.Slides cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/images-multimedia/add-trim-videos-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

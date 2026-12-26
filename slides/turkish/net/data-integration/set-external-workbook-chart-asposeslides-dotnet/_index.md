@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Harici Excel verilerini Aspose.Slides for .NET ile bağlayarak sunumları nasıl geliştireceğinizi öğrenin. Bu kılavuz, dinamik grafikleri kurma, yapılandırma ve uygulama konusunda size yol gösterir."
-"title": "Aspose.Slides .NET&#58;te Bir Grafik İçin Harici Çalışma Kitabı Nasıl Ayarlanır Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:te Bir Grafik İçin Harici Çalışma Kitabı Nasıl Ayarlanır Adım Adım Kılavuz"
 "url": "/tr/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

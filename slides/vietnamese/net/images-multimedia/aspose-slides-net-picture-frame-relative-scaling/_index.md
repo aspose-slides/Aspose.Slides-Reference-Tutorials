@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách thêm khung hình ảnh với tỷ lệ tương đối bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, xử lý hình ảnh và kỹ thuật tỷ lệ."
-"title": "Cách Thêm Khung Ảnh Với Tỷ Lệ Tương Đối Trong Aspose.Slides .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Khung Ảnh Với Tỷ Lệ Tương Đối Trong Aspose.Slides .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/images-multimedia/aspose-slides-net-picture-frame-relative-scaling/"
 "weight": 1
 ---

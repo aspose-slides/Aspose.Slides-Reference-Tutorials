@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo hình dạng tổng hợp bằng Aspose.Slides cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Tạo hình dạng tổng hợp trong .NET bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Tạo hình dạng tổng hợp trong .NET bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/net/shapes-text-frames/create-composite-shapes-aspose-slides-net/"
 "weight": 1
 ---

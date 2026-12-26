@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "学习如何使用 Aspose.Slides for Java 增强您的演示文稿幻灯片。本指南内容全面，让您能够以编程方式访问和修改填充和线条格式。"
-"title": "Aspose.Slides Java 中的主布局幻灯片格式&#58;访问和修改填充和线条格式"
+"title": "Aspose.Slides Java 中的主布局幻灯片格式:访问和修改填充和线条格式"
 "url": "/zh/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

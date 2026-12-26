@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come convertire le tue presentazioni PowerPoint in HTML responsive con Aspose.Slides per Java. Garantisci una visualizzazione fluida su tutti i dispositivi."
-"title": "Converti PowerPoint in HTML reattivo utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Converti PowerPoint in HTML reattivo utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/export-conversion/convert-powerpoint-responsive-html-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 自動取代 PowerPoint 簡報中的文字。在套用自訂字體樣式的同時有效地更新投影片。"
-"title": "自動執行 PowerPoint 文字替換&#58;使用 Aspose.Slides for Python 進行尋找和替換"
+"title": "自動執行 PowerPoint 文字替換:使用 Aspose.Slides for Python 進行尋找和替換"
 "url": "/zh-hant/python-net/advanced-text-processing/powerpoint-automation-text-replace-aspose-slides-python/"
 "weight": 1
 ---

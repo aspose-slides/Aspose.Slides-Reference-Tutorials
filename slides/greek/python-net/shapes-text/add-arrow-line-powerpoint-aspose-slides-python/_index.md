@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να προσθέτετε γραμμές σε σχήμα βέλους στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει τις επιλογές προσαρμογής για στυλ, χρώματα και άλλα."
-"title": "Προσθήκη γραμμής βέλους στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Προσθήκη γραμμής βέλους στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u programmatisch dia's kunt maken, opmaken en configureren met Aspose.Slides voor .NET. Deze handleiding behandelt alles van installatie tot geavanceerde tekstopmaak."
-"title": "Dia's maken en configureren met Aspose.Slides voor .NET&#58; een complete handleiding"
+"title": "Dia's maken en configureren met Aspose.Slides voor .NET: een complete handleiding"
 "url": "/nl/net/getting-started/create-slides-aspose-net/"
 "weight": 1
 ---

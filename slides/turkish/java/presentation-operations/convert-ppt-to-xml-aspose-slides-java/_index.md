@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "PowerPoint sunumlarını Aspose.Slides for Java ile XML formatına nasıl dönüştüreceğinizi öğrenin. Bu kılavuz kurulum, dönüştürme adımları ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Java kullanarak PowerPoint'i XML'e dönüştürün&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java kullanarak PowerPoint'i XML'e dönüştürün: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/presentation-operations/convert-ppt-to-xml-aspose-slides-java/"
 "weight": 1
 ---

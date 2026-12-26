@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan használhatsz képeket felsorolásjelekként az Aspose.Slides for Java segítségével. Ez az útmutató a prezentációk beállítását, megvalósítását és hatékony mentését ismerteti."
-"title": "Képpontok hozzáadása az Aspose.Slides-ben Java-hoz&#58; Átfogó útmutató"
+"title": "Képpontok hozzáadása az Aspose.Slides-ben Java-hoz: Átfogó útmutató"
 "url": "/hu/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

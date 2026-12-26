@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Domina la creación y personalización de tablas de PowerPoint mediante programación con Aspose.Slides para Python. Automatiza el diseño de presentaciones sin esfuerzo."
-"title": "Crear tablas PPTX en Python con Aspose.Slides&#58; una guía completa"
+"title": "Crear tablas PPTX en Python con Aspose.Slides: una guía completa"
 "url": "/es/python-net/tables/aspose-slides-python-create-pptx-tables/"
 "weight": 1
 ---

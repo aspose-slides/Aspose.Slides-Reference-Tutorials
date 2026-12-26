@@ -1,5 +1,5 @@
 ---
-title: "Master Chart Creation in Java with Aspose.Slides&#58; A Comprehensive Guide for Developers"
+title: "Master Chart Creation in Java with Aspose.Slides: A Comprehensive Guide for Developers"
 description: "Learn how to create and customize charts in Java presentations using Aspose.Slides. This guide covers everything from setting up your environment to saving your presentation."
 date: "2025-04-17"
 weight: 1

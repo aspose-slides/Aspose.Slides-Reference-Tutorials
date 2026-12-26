@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara membuat dan menyesuaikan diagram garis dengan penanda gambar dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Tingkatkan keterampilan visualisasi data Anda dengan mudah."
-"title": "Membuat Grafik Garis dengan Penanda Gambar Menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Grafik Garis dengan Penanda Gambar Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/create-line-charts-image-markers-aspose-slides-python/"
 "weight": 1
 ---

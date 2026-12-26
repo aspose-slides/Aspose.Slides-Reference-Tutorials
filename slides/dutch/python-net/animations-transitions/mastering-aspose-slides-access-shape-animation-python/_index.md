@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je vormanimatie-effecten in PowerPoint-presentaties kunt openen en beheren met Aspose.Slides voor Python. Deze handleiding behandelt alles, van installatie tot praktische toepassingen."
-"title": "Toegang tot vormanimatie-effecten in Python met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Toegang tot vormanimatie-effecten in Python met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/animations-transitions/mastering-aspose-slides-access-shape-animation-python/"
 "weight": 1
 ---

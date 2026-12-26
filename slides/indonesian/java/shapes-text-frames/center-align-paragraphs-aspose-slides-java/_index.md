@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara meratakan tengah paragraf dalam presentasi PowerPoint menggunakan pustaka Aspose.Slides yang canggih dengan tutorial Java terperinci ini. Kuasai penyelarasan teks dengan mudah!"
-"title": "Ratakan Paragraf di Tengah PowerPoint Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Ratakan Paragraf di Tengah PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

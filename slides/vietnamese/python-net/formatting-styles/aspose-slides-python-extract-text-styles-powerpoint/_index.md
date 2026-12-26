@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách trích xuất kiểu văn bản từ bản trình bày PowerPoint bằng Aspose.Slides for Python. Tự động hóa quy trình làm việc tài liệu của bạn và nâng cao khả năng xử lý bản trình bày."
-"title": "Trích xuất kiểu văn bản từ PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn đầy đủ"
+"title": "Trích xuất kiểu văn bản từ PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/formatting-styles/aspose-slides-python-extract-text-styles-powerpoint/"
 "weight": 1
 ---

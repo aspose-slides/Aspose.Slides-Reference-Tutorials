@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan penggantian font dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan contoh kode."
-"title": "Mengotomatiskan Penggantian Font di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Mengotomatiskan Penggantian Font di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/shapes-text-frames/automate-font-replacement-aspose-slides-dotnet/"
 "weight": 1
 ---

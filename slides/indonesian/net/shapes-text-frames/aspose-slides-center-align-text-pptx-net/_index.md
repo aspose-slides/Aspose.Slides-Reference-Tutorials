@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara meratakan teks di tengah presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Meratakan Teks di Tengah dalam PPTX Menggunakan Aspose.Slides untuk .NET&#58; Panduan Pengembang"
+"title": "Meratakan Teks di Tengah dalam PPTX Menggunakan Aspose.Slides untuk .NET: Panduan Pengembang"
 "url": "/id/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

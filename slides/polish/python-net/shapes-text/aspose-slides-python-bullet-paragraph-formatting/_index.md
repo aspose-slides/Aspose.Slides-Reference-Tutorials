@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak używać Aspose.Slides dla Pythona, aby ulepszyć swoje prezentacje dzięki precyzyjnemu wcięciu punktowemu i formatowaniu akapitów. Zwiększ profesjonalizm swoich slajdów już dziś."
-"title": "Master Aspose.Slides Python&#58; Ulepsz slajdy dzięki wcięciom punktowym i formatowaniu akapitów"
+"title": "Master Aspose.Slides Python: Ulepsz slajdy dzięki wcięciom punktowym i formatowaniu akapitów"
 "url": "/pl/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

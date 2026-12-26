@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je dynamische vormen in je PowerPoint-dia's kunt maken en stylen met Aspose.Slides voor Python. Verbeter presentaties met aangepaste opvullingen, lijnen en tekst."
-"title": "Master Aspose.Slides voor dynamische PowerPoint-vormen&#58; dia's maken en stylen in Python"
+"title": "Master Aspose.Slides voor dynamische PowerPoint-vormen: dia's maken en stylen in Python"
 "url": "/nl/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

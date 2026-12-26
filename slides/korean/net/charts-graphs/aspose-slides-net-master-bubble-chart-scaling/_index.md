@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 거품 크기를 효과적으로 조절하고 PowerPoint 프레젠테이션에서 정확하고 인상적인 데이터 시각화를 보장하는 방법을 알아보세요."
-"title": "Aspose.Slides for .NET에서 버블 차트 크기 조정 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET에서 버블 차트 크기 조정 마스터하기: 종합 가이드"
 "url": "/ko/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

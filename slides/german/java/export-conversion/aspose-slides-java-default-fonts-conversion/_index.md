@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie in diesem umfassenden Handbuch, wie Sie mit Aspose.Slides für Java Standardschriftarten in PowerPoint-Präsentationen festlegen und diese in verschiedene Formate wie PDF und XPS konvertieren."
-"title": "Aspose.Slides Java beherrschen&#58; Standardschriftarten festlegen und Präsentationen konvertieren"
+"title": "Aspose.Slides Java beherrschen: Standardschriftarten festlegen und Präsentationen konvertieren"
 "url": "/de/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

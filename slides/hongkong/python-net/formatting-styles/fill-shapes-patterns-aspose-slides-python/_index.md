@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 以圖案填滿形狀。本綜合指南涵蓋設定、實施和實際應用。"
-"title": "在 Aspose.Slides for Python 中使用圖案填滿形狀&#58;增強簡報的完整指南"
+"title": "在 Aspose.Slides for Python 中使用圖案填滿形狀:增強簡報的完整指南"
 "url": "/zh-hant/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

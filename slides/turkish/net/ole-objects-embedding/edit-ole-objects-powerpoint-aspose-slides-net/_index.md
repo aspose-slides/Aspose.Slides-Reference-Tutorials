@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides .NET kullanarak PowerPoint sunumlarındaki OLE nesnelerini nasıl düzenleyeceğinizi öğrenin. Bu kılavuz, slaytlar içindeki gömülü Excel elektronik tablolarını çıkarmayı, değiştirmeyi ve güncellemeyi kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint'te OLE Nesnelerini Düzenleme Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint'te OLE Nesnelerini Düzenleme Adım Adım Kılavuz"
 "url": "/tr/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

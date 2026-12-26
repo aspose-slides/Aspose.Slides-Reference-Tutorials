@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Научитесь улучшать презентации с помощью Aspose.Slides .NET. Добавляйте гиперссылки, динамически управляйте слайдами с помощью C# и повышайте производительность."
-"title": "Мастер Aspose.Slides .NET для динамических презентаций&#58; гиперссылки и управление слайдами на языке C#"
+"title": "Мастер Aspose.Slides .NET для динамических презентаций: гиперссылки и управление слайдами на языке C#"
 "url": "/ru/net/data-integration/mastering-aspose-slides-dot-net-presentation-manipulation/"
 "weight": 1
 ---

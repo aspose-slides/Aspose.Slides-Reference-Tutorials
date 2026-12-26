@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se automatizovat úlohy v PowerPointu pomocí Aspose.Slides .NET. Snadno vytvářejte adresáře, prezentace a přidávejte tvary se stínovými efekty."
-"title": "Automatizujte tvorbu PowerPointu pomocí Aspose.Slides .NET&#58; adresáře, prezentace a tvary se stíny"
+"title": "Automatizujte tvorbu PowerPointu pomocí Aspose.Slides .NET: adresáře, prezentace a tvary se stíny"
 "url": "/cs/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

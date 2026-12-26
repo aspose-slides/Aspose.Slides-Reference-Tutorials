@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีฝังวิดีโอลงในงานนำเสนอ PowerPoint ได้อย่างราบรื่นโดยใช้ Aspose.Slides สำหรับ .NET เพื่อเพิ่มการมีส่วนร่วมและการโต้ตอบ"
-"title": "ฝังวิดีโอใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ฝังวิดีโอใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/images-multimedia/embed-videos-ppt-aspose-slides-net/"
 "weight": 1
 ---

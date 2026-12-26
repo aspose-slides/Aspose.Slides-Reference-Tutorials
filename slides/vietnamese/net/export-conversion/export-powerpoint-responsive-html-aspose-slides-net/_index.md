@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xuất bản trình bày PowerPoint sang HTML phản hồi bằng Aspose.Slides cho .NET. Đảm bảo các slide của bạn trông tuyệt vời trên mọi thiết bị với hướng dẫn từng bước này."
-"title": "Xuất PowerPoint sang HTML đáp ứng bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Xuất PowerPoint sang HTML đáp ứng bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/export-conversion/export-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

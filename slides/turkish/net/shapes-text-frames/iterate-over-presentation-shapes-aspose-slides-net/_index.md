@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki şekillerin yinelemesini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz kurulum, şekil tanımlama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides .NET ile PowerPoint Şekil Yinelemesini Otomatikleştirin&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Aspose.Slides .NET ile PowerPoint Şekil Yinelemesini Otomatikleştirin: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/shapes-text-frames/iterate-over-presentation-shapes-aspose-slides-net/"
 "weight": 1
 ---

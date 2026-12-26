@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u OLE-objecten in PowerPoint-presentaties bewerkt met Aspose.Slides .NET. Deze handleiding behandelt het extraheren, wijzigen en bijwerken van ingesloten Excel-spreadsheets in dia's."
-"title": "OLE-objecten bewerken in PowerPoint met Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "OLE-objecten bewerken in PowerPoint met Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tạo biểu đồ hình vòng tròn bằng Python và Aspose.Slides. Hướng dẫn từng bước này bao gồm thiết lập, tùy chỉnh và các phương pháp hay nhất để nâng cao bài thuyết trình của bạn."
-"title": "Cách tạo biểu đồ hình tròn trong Python bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Cách tạo biểu đồ hình tròn trong Python bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/python-aspose-slides-doughnut-chart-tutorial/"
 "weight": 1
 ---

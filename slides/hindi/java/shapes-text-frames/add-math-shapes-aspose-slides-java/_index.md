@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "जानें कि Aspose.Slides for Java के साथ PowerPoint स्लाइडों में गणितीय आकृतियों को आसानी से कैसे एकीकृत किया जाए, जिससे आपकी प्रस्तुतियाँ बेहतर बनें।"
-"title": "प्रस्तुतिकरण को बेहतर बनाएँ&#58; Java के लिए Aspose.Slides का उपयोग करके स्लाइड में गणितीय आकृतियाँ जोड़ें"
+"title": "प्रस्तुतिकरण को बेहतर बनाएँ: Java के लिए Aspose.Slides का उपयोग करके स्लाइड में गणितीय आकृतियाँ जोड़ें"
 "url": "/hi/java/shapes-text-frames/add-math-shapes-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak wdrożyć reguły zapasowego stosowania czcionek w Aspose.Slides dla platformy .NET, aby mieć pewność, że tekst w prezentacjach będzie wyświetlany poprawnie w różnych językach i skryptach."
-"title": "Jak ustawić reguły zapasowe czcionek w Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak ustawić reguły zapasowe czcionek w Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/shapes-text-frames/implement-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

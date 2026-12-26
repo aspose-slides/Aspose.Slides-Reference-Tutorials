@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Làm chủ việc tạo và tùy chỉnh bảng PowerPoint theo chương trình với Aspose.Slides for Python. Tự động hóa thiết kế bản trình bày một cách dễ dàng."
-"title": "Tạo bảng PPTX trong Python bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Tạo bảng PPTX trong Python bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/tables/aspose-slides-python-create-pptx-tables/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides .NET&#58; Font Substitution & Slide Image Export Techniques"
+title: "Mastering Aspose.Slides .NET: Font Substitution & Slide Image Export Techniques"
 description: "Learn how to effectively use Aspose.Slides for .NET to ensure font consistency and export high-quality slide images in JPEG format."
 date: "2025-04-16"
 weight: 1

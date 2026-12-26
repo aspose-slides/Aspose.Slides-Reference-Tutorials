@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a configurar permisos de acceso y proteger con contraseña los archivos PDF creados a partir de presentaciones de PowerPoint con Aspose.Slides para .NET. Proteja sus documentos fácilmente."
-"title": "Configurar permisos de acceso a PDF en Aspose.Slides para .NET&#58; Proteja sus documentos"
+"title": "Configurar permisos de acceso a PDF en Aspose.Slides para .NET: Proteja sus documentos"
 "url": "/es/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

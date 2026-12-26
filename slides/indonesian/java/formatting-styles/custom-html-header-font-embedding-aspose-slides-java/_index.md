@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menjaga konsistensi merek dengan menyesuaikan tajuk HTML dan menyematkan font menggunakan Aspose.Slides untuk Java. Ikuti tutorial langkah demi langkah ini."
-"title": "Penyematan Header & Font HTML Kustom di Java dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Penyematan Header & Font HTML Kustom di Java dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

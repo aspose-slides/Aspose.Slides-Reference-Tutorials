@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin, böylece zamandan tasarruf edin ve kuruluşunuzda tutarlılığı sağlayın."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint Sunum Oluşturma İşlemini Otomatikleştirin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint Sunum Oluşturma İşlemini Otomatikleştirin: Adım Adım Kılavuz"
 "url": "/tr/net/vba-macros-automation/automate-presentation-creation-aspose-slides-net/"
 "weight": 1
 ---

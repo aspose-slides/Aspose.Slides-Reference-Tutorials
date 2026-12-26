@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 PowerPoint 簡報轉換為帶有完整註釋和評論的互動式 HTML5。非常適合教育工作者、行銷人員和技術愛好者。"
-"title": "綜合指南&#58;使用 Python 中的 Aspose.Slides 將 PowerPoint 轉換為 HTML5"
+"title": "綜合指南:使用 Python 中的 Aspose.Slides 將 PowerPoint 轉換為 HTML5"
 "url": "/zh-hant/python-net/presentation-management/convert-powerpoint-html5-aspose-slides-python/"
 "weight": 1
 ---

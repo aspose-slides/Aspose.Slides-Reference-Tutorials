@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 슬라이드에 정확한 모양 썸네일을 만드는 방법을 알아보세요. 자동화된 프레젠테이션과 시각적 요약에 적합합니다."
-"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 모양 축소판 생성하기&#58; 단계별 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 모양 축소판 생성하기: 단계별 가이드"
 "url": "/ko/python-net/shapes-text/create-powerpoint-shape-thumbnails-aspose-slides-python-guide/"
 "weight": 1
 ---

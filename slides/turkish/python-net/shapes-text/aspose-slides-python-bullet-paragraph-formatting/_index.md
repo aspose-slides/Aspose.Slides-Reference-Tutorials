@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Sunumlarınızı hassas madde işareti girintisi ve paragraf biçimlendirmesiyle geliştirmek için Aspose.Slides for Python'ı nasıl kullanacağınızı öğrenin. Slaytlarınızın profesyonelliğini bugün artırın."
-"title": "Master Aspose.Slides Python&#58; Slaytları Madde İşareti Girintisi ve Paragraf Biçimlendirmesiyle Geliştirin"
+"title": "Master Aspose.Slides Python: Slaytları Madde İşareti Girintisi ve Paragraf Biçimlendirmesiyle Geliştirin"
 "url": "/tr/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

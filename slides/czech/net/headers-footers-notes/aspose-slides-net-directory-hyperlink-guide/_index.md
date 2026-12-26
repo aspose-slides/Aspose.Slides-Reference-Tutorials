@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak automatizovat prezentace v PowerPointu pomocí Aspose.Slides pro .NET, včetně nastavení adresářů a správy hypertextových odkazů."
-"title": "Aspose.Slides .NET&#58; Zvládnutí funkcí adresářů a hypertextových odkazů v prezentacích"
+"title": "Aspose.Slides .NET: Zvládnutí funkcí adresářů a hypertextových odkazů v prezentacích"
 "url": "/cs/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

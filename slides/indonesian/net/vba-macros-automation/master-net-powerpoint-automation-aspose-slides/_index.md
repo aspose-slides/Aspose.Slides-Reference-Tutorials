@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint menggunakan Aspose.Slides for .NET. Tingkatkan keterampilan Anda dalam memuat, menyimpan, dan memanipulasi bentuk SmartArt."
-"title": "Kuasai Otomatisasi PowerPoint .NET dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Kuasai Otomatisasi PowerPoint .NET dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/net/vba-macros-automation/master-net-powerpoint-automation-aspose-slides/"
 "weight": 1
 ---

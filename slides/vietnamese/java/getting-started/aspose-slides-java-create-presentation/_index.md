@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tự động thêm slide, tùy chỉnh hình nền, chèn hộp văn bản, áp dụng khung thu phóng và lưu bài thuyết trình hiệu quả."
-"title": "Master Presentation Creation trong Java&#58; Hướng dẫn Aspose.Slides để thêm và tùy chỉnh Slide"
+"title": "Master Presentation Creation trong Java: Hướng dẫn Aspose.Slides để thêm và tùy chỉnh Slide"
 "url": "/vi/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

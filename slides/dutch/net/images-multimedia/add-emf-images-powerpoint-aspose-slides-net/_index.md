@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u EMF-afbeeldingen, inclusief gecomprimeerde formaten, naadloos kunt integreren in uw PowerPoint-presentaties met Aspose.Slides voor .NET. Verrijk uw digitale presentaties met hoogwaardige beelden."
-"title": "Hoe u EMF-afbeeldingen aan PowerPoint toevoegt met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u EMF-afbeeldingen aan PowerPoint toevoegt met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-multimedia/add-emf-images-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

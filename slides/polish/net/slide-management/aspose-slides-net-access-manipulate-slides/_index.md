@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak skutecznie uzyskiwać dostęp i manipulować slajdami w prezentacjach, używając Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, kluczowe funkcje i wskazówki dotyczące wydajności."
-"title": "Opanuj Aspose.Slides .NET&#58; Efektywny dostęp i manipulacja slajdami prezentacji"
+"title": "Opanuj Aspose.Slides .NET: Efektywny dostęp i manipulacja slajdami prezentacji"
 "url": "/pl/net/slide-management/aspose-slides-net-access-manipulate-slides/"
 "weight": 1
 ---

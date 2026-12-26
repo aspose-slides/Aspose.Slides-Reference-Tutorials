@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET dynamische Diagramme und benutzerdefinierte Formeln in PowerPoint hinzufügen. Diese Anleitung behandelt das Erstellen, Anpassen und Speichern von Präsentationen mit C#."
-"title": "Aspose.Slides .NET&#58; So fügen Sie dynamische Diagramme und Formeln in PowerPoint hinzu"
+"title": "Aspose.Slides .NET: So fügen Sie dynamische Diagramme und Formeln in PowerPoint hinzu"
 "url": "/de/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

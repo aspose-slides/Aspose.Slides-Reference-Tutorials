@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как настроить цвета гиперссылок в PowerPoint с помощью Aspose.Slides для .NET. Улучшите свои презентации с помощью ярких, кликабельных ссылок."
-"title": "Мастер Aspose.Slides для .NET&#58; Настройка цветов гиперссылок в PowerPoint"
+"title": "Мастер Aspose.Slides для .NET: Настройка цветов гиперссылок в PowerPoint"
 "url": "/ru/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

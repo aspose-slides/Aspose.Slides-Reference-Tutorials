@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как интегрировать данные Excel в презентации PowerPoint с помощью Aspose.Slides для Python. Создавайте динамические диаграммы, связанные с внешними рабочими книгами, и повышайте качество представления данных."
-"title": "Создание внешних диаграмм рабочей книги в PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Создание внешних диаграмм рабочей книги в PowerPoint с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/charts-graphs/aspose-slides-python-external-workbook-charts-powerpoint/"
 "weight": 1
 ---

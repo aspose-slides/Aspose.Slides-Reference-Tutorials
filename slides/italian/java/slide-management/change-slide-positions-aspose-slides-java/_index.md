@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come riorganizzare le diapositive di PowerPoint utilizzando Aspose.Slides per Java. Questa guida illustra la configurazione, l'implementazione del codice e le applicazioni pratiche."
-"title": "Modificare le posizioni delle diapositive con Aspose.Slides per Java&#58; una guida completa"
+"title": "Modificare le posizioni delle diapositive con Aspose.Slides per Java: una guida completa"
 "url": "/it/java/slide-management/change-slide-positions-aspose-slides-java/"
 "weight": 1
 ---

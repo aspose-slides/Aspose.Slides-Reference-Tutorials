@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à utiliser Aspose.Slides pour Java pour manipuler par programmation des formes et du texte dans vos présentations PowerPoint. Enrichissez vos diapositives avec du contenu dynamique."
-"title": "Maîtriser Aspose.Slides pour Java &#58; manipulation avancée de formes et de texte dans PowerPoint"
+"title": "Maîtriser Aspose.Slides pour Java: manipulation avancée de formes et de texte dans PowerPoint"
 "url": "/fr/java/shapes-text-frames/aspose-slides-java-shapes-text-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come automatizzare i confronti tra gli schemi di diapositiva utilizzando Aspose.Slides per .NET. Migliora la coerenza delle presentazioni e semplifica il flusso di lavoro con la nostra guida passo passo."
-"title": "Confronto tra master di diapositive utilizzando Aspose.Slides .NET&#58; una guida completa"
+"title": "Confronto tra master di diapositive utilizzando Aspose.Slides .NET: una guida completa"
 "url": "/it/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

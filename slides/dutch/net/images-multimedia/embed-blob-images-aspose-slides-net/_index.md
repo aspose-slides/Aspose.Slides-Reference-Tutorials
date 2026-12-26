@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u blob-afbeeldingen naadloos in PowerPoint-presentaties kunt insluiten met Aspose.Slides voor .NET. Zo zorgt u voor efficiënt resourcebeheer en beelden van hoge kwaliteit."
-"title": "Blob-afbeeldingen in PowerPoint insluiten met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Blob-afbeeldingen in PowerPoint insluiten met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

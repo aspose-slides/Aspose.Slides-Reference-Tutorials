@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u presentaties programmatisch kunt maken en aanpassen met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, het beheer van dia's, het aanpassen van vormen, het opmaken van tekst en het opslaan van bestanden."
-"title": "Leer presentaties maken in Java met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Leer presentaties maken in Java met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/master-presentation-creation-java-aspose-slides/"
 "weight": 1
 ---

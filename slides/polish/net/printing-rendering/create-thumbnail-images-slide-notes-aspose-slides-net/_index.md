@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak tworzyć miniatury notatek do slajdów za pomocą Aspose.Slides dla platformy .NET, zwiększając w ten sposób możliwości zarządzania prezentacjami."
-"title": "Generowanie miniatur obrazów z notatek slajdów przy użyciu Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Generowanie miniatur obrazów z notatek slajdów przy użyciu Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/printing-rendering/create-thumbnail-images-slide-notes-aspose-slides-net/"
 "weight": 1
 ---

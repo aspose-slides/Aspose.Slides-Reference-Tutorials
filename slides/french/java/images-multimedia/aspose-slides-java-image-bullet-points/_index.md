@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à utiliser des images comme puces avec Aspose.Slides pour Java. Ce guide explique comment configurer, mettre en œuvre et enregistrer efficacement vos présentations."
-"title": "Ajouter des puces d'image dans Aspose.Slides pour Java &#58; un guide complet"
+"title": "Ajouter des puces d'image dans Aspose.Slides pour Java: un guide complet"
 "url": "/fr/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

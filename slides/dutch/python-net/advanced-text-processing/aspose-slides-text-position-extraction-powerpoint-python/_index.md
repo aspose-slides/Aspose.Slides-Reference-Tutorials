@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je tekstposities uit PowerPoint-dia's kunt extraheren met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Tekstposities uit PowerPoint extraheren met Aspose.Slides in Python&#58; een uitgebreide handleiding"
+"title": "Tekstposities uit PowerPoint extraheren met Aspose.Slides in Python: een uitgebreide handleiding"
 "url": "/nl/python-net/advanced-text-processing/aspose-slides-text-position-extraction-powerpoint-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menambahkan dan menampilkan komentar slide dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Tingkatkan kolaborasi dan sederhanakan umpan balik langsung dalam slide Anda."
-"title": "Cara Menambahkan dan Menampilkan Komentar pada Slide PowerPoint menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan dan Menampilkan Komentar pada Slide PowerPoint menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/comments-notes/aspose-slides-python-slide-comments-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在演示文稿中添加、修改和管理 SmartArt 图形。循序渐进的指导，提升演示文稿的视觉吸引力。"
-"title": "Aspose.Slides Java&#58; 在演示文稿中添加和操作 SmartArt"
+"title": "Aspose.Slides Java: 在演示文稿中添加和操作 SmartArt"
 "url": "/zh/java/smart-art-diagrams/aspose-slides-java-smartart-manipulation/"
 "weight": 1
 ---

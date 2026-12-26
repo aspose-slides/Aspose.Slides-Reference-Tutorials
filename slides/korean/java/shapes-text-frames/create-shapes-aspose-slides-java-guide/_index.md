@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 프레젠테이션에서 도형을 만들고 사용자 지정하는 기술을 익혀 보세요. 새로운 도형을 추가하고, 지오메트리 경로를 구성하고, 작업을 효율적으로 저장하는 방법을 알아보세요."
-"title": "Aspose.Slides for Java를 사용하여 모양 만들기&#58; 맞춤형 프레젠테이션 디자인을 위한 완벽한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 모양 만들기: 맞춤형 프레젠테이션 디자인을 위한 완벽한 가이드"
 "url": "/ko/java/shapes-text-frames/create-shapes-aspose-slides-java-guide/"
 "weight": 1
 ---

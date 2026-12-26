@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come contrassegnare efficacemente le forme come decorative utilizzando Aspose.Slides per Python. Arricchisci le tue presentazioni con elementi di design stabili."
-"title": "Come contrassegnare le forme come decorative in Aspose.Slides per Python&#58; una guida completa"
+"title": "Come contrassegnare le forme come decorative in Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/shapes-text/aspose-slides-python-mark-shape-decorative/"
 "weight": 1
 ---

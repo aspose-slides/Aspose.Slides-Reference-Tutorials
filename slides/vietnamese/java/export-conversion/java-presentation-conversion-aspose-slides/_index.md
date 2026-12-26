@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình bằng Aspose.Slides for Java, quản lý tài nguyên hiệu quả và hợp lý hóa quy trình làm việc của bạn. Lý tưởng cho doanh nghiệp và nhà phát triển."
-"title": "Chuyển đổi bản trình bày Java với Aspose.Slides&#58; Hướng dẫn toàn diện về quản lý tài nguyên hiệu quả"
+"title": "Chuyển đổi bản trình bày Java với Aspose.Slides: Hướng dẫn toàn diện về quản lý tài nguyên hiệu quả"
 "url": "/vi/java/export-conversion/java-presentation-conversion-aspose-slides/"
 "weight": 1
 ---

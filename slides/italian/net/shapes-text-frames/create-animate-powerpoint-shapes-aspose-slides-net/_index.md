@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come creare e animare forme in PowerPoint tramite Aspose.Slides per .NET. Questa guida illustra la creazione di forme, l'applicazione di transizioni Morph e il salvataggio delle presentazioni."
-"title": "Crea e anima forme di PowerPoint con Aspose.Slides per .NET&#58; una guida completa"
+"title": "Crea e anima forme di PowerPoint con Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/shapes-text-frames/create-animate-powerpoint-shapes-aspose-slides-net/"
 "weight": 1
 ---

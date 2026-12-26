@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile PowerPoint slaytlarındaki başlıkları ve alt bilgileri yönetmeyi öğrenin. Sunumlarınızın profesyonelliğini etkili bir şekilde artırın."
-"title": "Aspose.Slides&#58;ı Kullanarak Python'da PowerPoint Başlıklarını ve Alt Bilgilerini Yönetin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Python'da PowerPoint Başlıklarını ve Alt Bilgilerini Yönetin Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

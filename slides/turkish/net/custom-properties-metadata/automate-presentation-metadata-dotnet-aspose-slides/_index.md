@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": ".NET ve Aspose.Slides kullanarak PowerPoint sunumlarındaki meta verileri güncellemeyi otomatikleştirmeyi öğrenin. Tutarlı belge özellikleriyle iş akışınızı kolaylaştırın."
-"title": ".NET ve Aspose.Slides ile PowerPoint Meta Verilerini Otomatikleştirin&#58; Adım Adım Kılavuz"
+"title": ".NET ve Aspose.Slides ile PowerPoint Meta Verilerini Otomatikleştirin: Adım Adım Kılavuz"
 "url": "/tr/net/custom-properties-metadata/automate-presentation-metadata-dotnet-aspose-slides/"
 "weight": 1
 ---

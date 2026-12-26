@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengaktifkan kontrol media selama mode tayangan slide dengan Aspose.Slides untuk Java. Tingkatkan interaktivitas dan pengalaman pengguna presentasi Anda dengan mudah."
-"title": "Cara Mengaktifkan Kontrol Media dalam Mode Slideshow Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Cara Mengaktifkan Kontrol Media dalam Mode Slideshow Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/images-multimedia/enable-media-controls-slideshow-aspose-slides-java/"
 "weight": 1
 ---

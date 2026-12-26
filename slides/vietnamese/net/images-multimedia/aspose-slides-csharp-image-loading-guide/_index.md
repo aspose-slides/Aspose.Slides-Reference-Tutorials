@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tích hợp hình ảnh một cách liền mạch vào bài thuyết trình PowerPoint của bạn bằng Aspose.Slides và C#. Cải thiện hiệu quả các slide bằng các thành phần trực quan."
-"title": "Cách tải hình ảnh trong Aspose.Slides bằng C#&#58; Hướng dẫn từng bước dành cho nhà phát triển .NET"
+"title": "Cách tải hình ảnh trong Aspose.Slides bằng C#: Hướng dẫn từng bước dành cho nhà phát triển .NET"
 "url": "/vi/net/images-multimedia/aspose-slides-csharp-image-loading-guide/"
 "weight": 1
 ---

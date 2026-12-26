@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách thêm các đường mũi tên vào bản trình bày PowerPoint bằng Aspose.Slides for Java với hướng dẫn chi tiết này. Cải thiện slide của bạn một cách dễ dàng."
-"title": "Cách thêm các đường mũi tên trong PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm các đường mũi tên trong PowerPoint bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-arrow-lines-powerpoint/"
 "weight": 1
 ---

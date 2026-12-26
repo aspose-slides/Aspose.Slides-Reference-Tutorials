@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat presentasi PowerPoint yang menarik dengan penanda gambar yang disesuaikan dalam diagram garis menggunakan Aspose.Slides for .NET. Tingkatkan visualisasi data Anda dengan mudah."
-"title": "Bagan PowerPoint yang Disesuaikan dalam .NET menggunakan Aspose.Slides&#58; Tambahkan Penanda Gambar ke Bagan Garis"
+"title": "Bagan PowerPoint yang Disesuaikan dalam .NET menggunakan Aspose.Slides: Tambahkan Penanda Gambar ke Bagan Garis"
 "url": "/id/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

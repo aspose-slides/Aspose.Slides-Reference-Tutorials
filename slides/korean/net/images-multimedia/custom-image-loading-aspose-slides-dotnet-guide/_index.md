@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides에서 .NET 프레젠테이션의 이미지 로딩을 사용자 지정하여 시각적 무결성과 성능을 보장하는 방법을 알아보세요. 효과적인 이미지 관리 모범 사례도 살펴보세요."
-"title": "Aspose.Slides for .NET을 사용한 사용자 정의 이미지 로딩&#58; 프레젠테이션 이미지 관리를 위한 포괄적인 가이드"
+"title": "Aspose.Slides for .NET을 사용한 사용자 정의 이미지 로딩: 프레젠테이션 이미지 관리를 위한 포괄적인 가이드"
 "url": "/ko/net/images-multimedia/custom-image-loading-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

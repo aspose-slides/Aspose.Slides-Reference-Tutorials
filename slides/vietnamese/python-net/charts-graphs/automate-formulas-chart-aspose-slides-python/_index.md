@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tự động hóa công thức biểu đồ bằng Aspose.Slides for Python. Hợp lý hóa việc phân tích dữ liệu và tạo bản trình bày của bạn bằng các phép tính động."
-"title": "Tự động hóa công thức biểu đồ trong Python với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa công thức biểu đồ trong Python với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/charts-graphs/automate-formulas-chart-aspose-slides-python/"
 "weight": 1
 ---

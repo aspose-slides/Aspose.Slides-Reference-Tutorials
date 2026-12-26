@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come aggiungere colonne alle cornici di testo in PowerPoint utilizzando Aspose.Slides per Java. Questa guida illustra la configurazione, l'implementazione e le best practice."
-"title": "Come aggiungere colonne nelle cornici di testo utilizzando Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Come aggiungere colonne nelle cornici di testo utilizzando Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-add-columns-text-frame/"
 "weight": 1
 ---

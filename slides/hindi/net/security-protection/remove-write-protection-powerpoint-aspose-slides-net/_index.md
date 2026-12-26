@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "जानें कि Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों से लेखन सुरक्षा को आसानी से कैसे हटाया जाए। हमारे चरण-दर-चरण मार्गदर्शिका के साथ अपनी संपादन क्षमताओं को बढ़ाएँ।"
-"title": "अपने पावरपॉइंट प्रेजेंटेशन को अनलॉक करें&#58; .NET के लिए Aspose.Slides का उपयोग करके लेखन सुरक्षा हटाएँ"
+"title": "अपने पावरपॉइंट प्रेजेंटेशन को अनलॉक करें: .NET के लिए Aspose.Slides का उपयोग करके लेखन सुरक्षा हटाएँ"
 "url": "/hi/net/security-protection/remove-write-protection-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

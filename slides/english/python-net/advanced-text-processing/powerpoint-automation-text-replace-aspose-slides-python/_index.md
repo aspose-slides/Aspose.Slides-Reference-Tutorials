@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Text Replacement&#58; Find and Replace with Aspose.Slides for Python"
+title: "Automate PowerPoint Text Replacement: Find and Replace with Aspose.Slides for Python"
 description: "Learn how to automate text replacement in PowerPoint presentations using Aspose.Slides for Python. Update slides efficiently while applying custom font styles."
 date: "2025-04-24"
 weight: 1

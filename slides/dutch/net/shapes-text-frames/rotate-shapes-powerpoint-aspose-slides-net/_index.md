@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je vormen in PowerPoint-presentaties roteert met Aspose.Slides voor .NET met deze stapsgewijze handleiding. Verbeter je dia's moeiteloos."
-"title": "Vormen roteren in PowerPoint met Aspose.Slides voor .NET&#58; een complete handleiding"
+"title": "Vormen roteren in PowerPoint met Aspose.Slides voor .NET: een complete handleiding"
 "url": "/nl/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

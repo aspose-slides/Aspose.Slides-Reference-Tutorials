@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 建立動態簡報。本指南涵蓋設定、幻燈片自訂以及以 PPTX 格式儲存。"
-"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 建立&#58;逐步指南"
+"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 建立:逐步指南"
 "url": "/zh-hant/java/getting-started/create-powerpoint-aspose-slides-java-guide/"
 "weight": 1
 ---

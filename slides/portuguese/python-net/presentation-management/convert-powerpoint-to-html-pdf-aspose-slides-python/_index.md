@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a converter facilmente apresentações do PowerPoint em HTML compatível com a web e em formatos PDF universais usando o Aspose.Slides para Python. Comece hoje mesmo!"
-"title": "Converta PowerPoint para HTML e PDF em Python usando Aspose.Slides&#58; um guia completo"
+"title": "Converta PowerPoint para HTML e PDF em Python usando Aspose.Slides: um guia completo"
 "url": "/pt/python-net/presentation-management/convert-powerpoint-to-html-pdf-aspose-slides-python/"
 "weight": 1
 ---

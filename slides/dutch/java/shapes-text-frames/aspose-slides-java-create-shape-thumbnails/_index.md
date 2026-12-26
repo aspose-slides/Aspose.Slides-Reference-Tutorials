@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je vormminiaturen genereert uit PowerPoint-dia's met Aspose.Slides voor Java. Deze stapsgewijze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u vormminiaturen in Java maakt met Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Hoe u vormminiaturen in Java maakt met Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-create-shape-thumbnails/"
 "weight": 1
 ---

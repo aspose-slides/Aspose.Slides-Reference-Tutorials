@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi PDF thành bản trình bày PowerPoint hiệu quả bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và hiệu suất."
-"title": "Cách nhập PDF vào PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách nhập PDF vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/presentation-operations/import-pdf-into-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

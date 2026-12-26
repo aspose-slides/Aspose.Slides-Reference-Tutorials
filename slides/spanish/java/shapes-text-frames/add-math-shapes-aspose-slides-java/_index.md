@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a integrar sin esfuerzo formas matemáticas en diapositivas de PowerPoint con Aspose.Slides para Java, mejorando sus presentaciones."
-"title": "Mejore sus presentaciones&#58; Añada figuras matemáticas a las diapositivas con Aspose.Slides para Java"
+"title": "Mejore sus presentaciones: Añada figuras matemáticas a las diapositivas con Aspose.Slides para Java"
 "url": "/es/java/shapes-text-frames/add-math-shapes-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint to Responsive HTML using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Convert PowerPoint to Responsive HTML using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to convert your PowerPoint presentations into responsive HTML with Aspose.Slides for Java. Ensure seamless viewing across all devices."
 date: "2025-04-17"
 weight: 1

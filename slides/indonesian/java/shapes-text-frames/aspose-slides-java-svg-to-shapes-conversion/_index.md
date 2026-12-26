@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Kuasai cara mengonversi gambar SVG menjadi bentuk yang dapat diedit menggunakan Aspose.Slides untuk Java. Pelajari langkah demi langkah dengan contoh kode dan kiat pengoptimalan."
-"title": "Konversi SVG ke Bentuk di Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Konversi SVG ke Bentuk di Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

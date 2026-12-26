@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à charger des polices personnalisées dans vos présentations Java avec Aspose.Slides. Ce guide couvre la configuration, la mise en œuvre et les bonnes pratiques pour améliorer l'attrait visuel de votre présentation."
-"title": "Comment charger des polices externes en Java avec Aspose.Slides &#58; un guide étape par étape"
+"title": "Comment charger des polices externes en Java avec Aspose.Slides: un guide étape par étape"
 "url": "/fr/java/formatting-styles/load-external-fonts-java-aspose-slides-guide/"
 "weight": 1
 ---

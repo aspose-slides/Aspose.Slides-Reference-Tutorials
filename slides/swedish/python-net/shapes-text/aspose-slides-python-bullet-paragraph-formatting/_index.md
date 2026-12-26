@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Lär dig hur du använder Aspose.Slides för Python för att förbättra dina presentationer med exakt punktindrag och styckeformatering. Öka professionalismen i dina bilder idag."
-"title": "Bemästra Aspose.Slides Python &#5; Förbättra bilder med punktindrag och styckeformatering"
+"title": "Bemästra Aspose.Slides Python: Förbättra bilder med punktindrag och styckeformatering"
 "url": "/sv/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

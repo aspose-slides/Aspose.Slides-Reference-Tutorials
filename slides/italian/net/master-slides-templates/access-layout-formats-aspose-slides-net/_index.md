@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come accedere e manipolare in modo efficiente il layout delle diapositive utilizzando Aspose.Slides per .NET. Questa guida illustra i formati di riempimento e di riga e fornisce esempi pratici."
-"title": "Accesso ai formati di layout in .NET con Aspose.Slides&#58; una guida completa"
+"title": "Accesso ai formati di layout in .NET con Aspose.Slides: una guida completa"
 "url": "/it/net/master-slides-templates/access-layout-formats-aspose-slides-net/"
 "weight": 1
 ---

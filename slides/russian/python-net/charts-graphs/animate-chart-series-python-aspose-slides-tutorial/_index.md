@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как анимировать элементы серии диаграмм в презентациях PowerPoint с помощью Aspose.Slides для Python. Улучшите визуальные данные и эффективно вовлекайте аудиторию."
-"title": "Анимация серии диаграмм PowerPoint с использованием Python&#58; Руководство с Aspose.Slides"
+"title": "Анимация серии диаграмм PowerPoint с использованием Python: Руководство с Aspose.Slides"
 "url": "/ru/python-net/charts-graphs/animate-chart-series-python-aspose-slides-tutorial/"
 "weight": 1
 ---

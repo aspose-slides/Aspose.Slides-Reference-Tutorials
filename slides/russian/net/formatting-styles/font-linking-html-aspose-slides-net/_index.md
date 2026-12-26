@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как обеспечить единообразную визуализацию шрифтов при конвертации презентаций в HTML с помощью Aspose.Slides для .NET путем непосредственного внедрения шрифтов."
-"title": "Как связать шрифты в HTML с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Как связать шрифты в HTML с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/formatting-styles/font-linking-html-aspose-slides-net/"
 "weight": 1
 ---

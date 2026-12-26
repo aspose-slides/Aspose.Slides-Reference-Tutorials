@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile ActiveX denetimlerini kullanarak PowerPoint sunumlarınıza videoları nasıl yerleştireceğinizi öğrenin. Bu kılavuz, multimedya içeriğinin sorunsuz entegrasyonu için adım adım talimatlar sağlar."
-"title": "Aspose.Slides ve ActiveX Denetimlerini Kullanarak PowerPoint'e Video Gömme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ve ActiveX Denetimlerini Kullanarak PowerPoint'e Video Gömme: Adım Adım Kılavuz"
 "url": "/tr/net/images-multimedia/embed-videos-powerpoint-aspose-slides-activex/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig förbättra dina presentationsbilder med Aspose.Slides för Java. Få åtkomst till och ändra fyllnings- och linjeformat programmatiskt med den här omfattande guiden."
-"title": "Formatering av huvudlayout i Aspose.Slides Java&#50; Åtkomst och ändring av fyllnings- och linjeformat"
+"title": "Formatering av huvudlayout i Aspose.Slides Java: Åtkomst och ändring av fyllnings- och linjeformat"
 "url": "/sv/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

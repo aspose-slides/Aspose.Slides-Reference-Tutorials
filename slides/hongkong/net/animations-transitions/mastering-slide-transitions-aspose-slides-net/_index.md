@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式在 PowerPoint 簡報中套用動態投影片切換，增強視覺吸引力和一致性。"
-"title": "使用 Aspose.Slides .NET&#58; 掌握 PowerPoint 中的投影片切換綜合指南"
+"title": "使用 Aspose.Slides .NET: 掌握 PowerPoint 中的投影片切換綜合指南"
 "url": "/zh-hant/net/animations-transitions/mastering-slide-transitions-aspose-slides-net/"
 "weight": 1
 ---

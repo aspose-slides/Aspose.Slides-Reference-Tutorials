@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak automatyzować prezentacje PowerPoint za pomocą Aspose.Slides for Java. Ten przewodnik obejmuje konfigurację, ładowanie plików PPTX i efektywne zarządzanie zasobami."
-"title": "Poznaj automatyzację programu PowerPoint za pomocą Aspose.Slides Java&#58; Przewodnik krok po kroku"
+"title": "Poznaj automatyzację programu PowerPoint za pomocą Aspose.Slides Java: Przewodnik krok po kroku"
 "url": "/pl/java/getting-started/mastering-presentation-loading-aspose-slides-java/"
 "weight": 1
 ---

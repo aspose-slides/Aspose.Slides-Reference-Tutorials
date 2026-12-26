@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menambahkan dan memvalidasi grafik dalam presentasi PowerPoint Anda menggunakan Aspose.Slides for .NET. Kuasai integrasi grafik dinamis dengan panduan langkah demi langkah ini."
-"title": "Menambahkan dan Memvalidasi Bagan di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Menambahkan dan Memvalidasi Bagan di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

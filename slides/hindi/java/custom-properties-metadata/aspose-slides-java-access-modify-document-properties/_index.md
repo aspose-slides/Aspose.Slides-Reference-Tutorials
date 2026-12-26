@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके प्रस्तुति दस्तावेज़ गुणों तक कुशलतापूर्वक पहुँचना और उन्हें संशोधित करना सीखें। आपके Java अनुप्रयोगों में कार्यों को स्वचालित करने के लिए बिल्कुल सही।"
-"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुति दस्तावेज़ गुणों तक पहुँचें और उन्हें संशोधित करें&#58; एक संपूर्ण मार्गदर्शिका"
+"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुति दस्तावेज़ गुणों तक पहुँचें और उन्हें संशोधित करें: एक संपूर्ण मार्गदर्शिका"
 "url": "/hi/java/custom-properties-metadata/aspose-slides-java-access-modify-document-properties/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Access Alt Text in Group Shapes Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "Access Alt Text in Group Shapes Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to access and manage alternative text in group shapes within PowerPoint presentations using Aspose.Slides for .NET. Enhance accessibility with this comprehensive guide."
 date: "2025-04-15"
 weight: 1

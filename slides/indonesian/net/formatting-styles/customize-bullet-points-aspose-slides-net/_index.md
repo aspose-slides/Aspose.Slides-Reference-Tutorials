@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyesuaikan poin-poin penting secara dinamis dalam slide PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup pengaturan, penerapan, dan aplikasi praktis."
-"title": "Kustomisasi Poin-Poin Penting dalam Slide dengan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah untuk Mengambil dan Menampilkan Data Isian yang Efektif"
+"title": "Kustomisasi Poin-Poin Penting dalam Slide dengan Aspose.Slides .NET: Panduan Langkah demi Langkah untuk Mengambil dan Menampilkan Data Isian yang Efektif"
 "url": "/id/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

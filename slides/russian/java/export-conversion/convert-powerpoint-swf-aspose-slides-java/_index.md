@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как легко конвертировать файлы PowerPoint в формат SWF с помощью Aspose.Slides для Java. Включает настройку, примеры кода и передовой опыт."
-"title": "Конвертируйте PowerPoint в SWF на Java с помощью Aspose.Slides&#58; Пошаговое руководство"
+"title": "Конвертируйте PowerPoint в SWF на Java с помощью Aspose.Slides: Пошаговое руководство"
 "url": "/ru/java/export-conversion/convert-powerpoint-swf-aspose-slides-java/"
 "weight": 1
 ---

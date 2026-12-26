@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo hiệu ứng động cho chuỗi biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, kỹ thuật hoạt hình và ứng dụng thực tế."
-"title": "Tạo chuỗi biểu đồ động trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo chuỗi biểu đồ động trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/animate-chart-series-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

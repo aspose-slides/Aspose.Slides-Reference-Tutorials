@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi các điều khiển phương tiện trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Tăng cường sự tham gia của khán giả và hợp lý hóa các bản trình chiếu của bạn."
-"title": "Làm chủ các điều khiển phương tiện trong PowerPoint với Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các điều khiển phương tiện trong PowerPoint với Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

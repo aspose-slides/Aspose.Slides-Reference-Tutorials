@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo và hoạt hình hóa các hình dạng với hiệu ứng Faded Zoom trong bài thuyết trình bằng Aspose.Slides for Python. Thực hiện theo hướng dẫn từng bước này để cải thiện slide của bạn một cách năng động."
-"title": "Làm hoạt hình các hình dạng trong bài thuyết trình bằng Aspose.Slides & Python&#58; Hướng dẫn từng bước"
+"title": "Làm hoạt hình các hình dạng trong bài thuyết trình bằng Aspose.Slides & Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/animations-transitions/animate-shapes-aspose-slides-python/"
 "weight": 1
 ---

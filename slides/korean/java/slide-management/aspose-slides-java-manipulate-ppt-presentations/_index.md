@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 자동화하고 개선하는 방법을 알아보세요. 이 가이드에서는 슬라이드 로드, 요소 접근, SmartArt 조작, 텍스트 추출 방법을 다룹니다."
-"title": "Java용 Aspose.Slides 마스터하기&#58; PowerPoint 조작 및 SmartArt 편집 자동화"
+"title": "Java용 Aspose.Slides 마스터하기: PowerPoint 조작 및 SmartArt 편집 자동화"
 "url": "/ko/java/slide-management/aspose-slides-java-manipulate-ppt-presentations/"
 "weight": 1
 ---

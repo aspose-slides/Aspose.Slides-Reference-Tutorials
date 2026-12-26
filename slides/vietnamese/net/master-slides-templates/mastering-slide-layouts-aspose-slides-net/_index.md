@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách quản lý bố cục slide theo chương trình trong bài thuyết trình bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm việc truy xuất và thêm slide bố cục, tối ưu hóa quy trình làm việc của bạn một cách hiệu quả."
-"title": "Làm chủ bố cục slide với Aspose.Slides .NET&#58; Hướng dẫn đầy đủ cho nhà phát triển"
+"title": "Làm chủ bố cục slide với Aspose.Slides .NET: Hướng dẫn đầy đủ cho nhà phát triển"
 "url": "/vi/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come creare e personalizzare rettangoli nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra le procedure di installazione, configurazione e programmazione."
-"title": "Crea un rettangolo in PowerPoint usando Aspose.Slides .NET&#58; una guida passo passo"
+"title": "Crea un rettangolo in PowerPoint usando Aspose.Slides .NET: una guida passo passo"
 "url": "/it/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

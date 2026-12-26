@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo biểu đồ sunburst động để trực quan hóa dữ liệu phân cấp bằng Aspose.Slides với hướng dẫn toàn diện này."
-"title": "Cách tạo biểu đồ Sunburst trong .NET bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Cách tạo biểu đồ Sunburst trong .NET bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/create-sunburst-chart-aspose-slides-net/"
 "weight": 1
 ---

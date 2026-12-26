@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je PowerPoint-bestanden naadloos naar SWF-formaat converteert met Aspose.Slides voor Java. Inclusief installatie, codevoorbeelden en best practices."
-"title": "PowerPoint naar SWF converteren in Java met Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "PowerPoint naar SWF converteren in Java met Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/java/export-conversion/convert-powerpoint-swf-aspose-slides-java/"
 "weight": 1
 ---

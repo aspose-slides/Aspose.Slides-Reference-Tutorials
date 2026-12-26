@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 建立動態 PowerPoint 圖表。本指南涵蓋了從設定到客製化的所有內容。"
-"title": "使用 Aspose.Slides .NET 掌握 PowerPoint 圖表&#58;綜合指南"
+"title": "使用 Aspose.Slides .NET 掌握 PowerPoint 圖表:綜合指南"
 "url": "/zh-hant/net/charts-graphs/master-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

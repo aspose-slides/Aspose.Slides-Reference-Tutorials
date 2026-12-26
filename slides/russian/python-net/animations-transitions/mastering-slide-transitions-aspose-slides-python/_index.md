@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как применять и настраивать переходы слайдов в презентациях PowerPoint с помощью Aspose.Slides для Python. Идеально подходит для разработчиков, желающих улучшить динамику презентации."
-"title": "Мастер переходов слайдов с использованием Aspose.Slides для Python&#58; Полное руководство"
+"title": "Мастер переходов слайдов с использованием Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/animations-transitions/mastering-slide-transitions-aspose-slides-python/"
 "weight": 1
 ---

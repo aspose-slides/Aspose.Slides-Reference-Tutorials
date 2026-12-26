@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中套用和自訂投影片切換。非常適合希望增強演示動態的開發人員。"
-"title": "使用 Aspose.Slides for Python 掌握投影片過渡&#58;完整指南"
+"title": "使用 Aspose.Slides for Python 掌握投影片過渡:完整指南"
 "url": "/zh-hant/python-net/animations-transitions/mastering-slide-transitions-aspose-slides-python/"
 "weight": 1
 ---

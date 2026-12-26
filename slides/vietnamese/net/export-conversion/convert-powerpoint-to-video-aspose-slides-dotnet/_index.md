@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình PowerPoint của bạn thành video hấp dẫn bằng Aspose.Slides for .NET. Thực hiện theo hướng dẫn từng bước này để tăng cường sự tương tác và giữ chân người xem."
-"title": "Chuyển đổi PowerPoint sang Video dễ dàng với Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi PowerPoint sang Video dễ dàng với Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/export-conversion/convert-powerpoint-to-video-aspose-slides-dotnet/"
 "weight": 1
 ---

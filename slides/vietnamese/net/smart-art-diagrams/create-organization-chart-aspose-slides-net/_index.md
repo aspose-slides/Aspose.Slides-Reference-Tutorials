@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo biểu đồ tổ chức hiệu quả với Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, thêm SmartArt và tùy chỉnh bố cục trong C#."
-"title": "Tạo biểu đồ tổ chức bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu đồ tổ chức bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/smart-art-diagrams/create-organization-chart-aspose-slides-net/"
 "weight": 1
 ---

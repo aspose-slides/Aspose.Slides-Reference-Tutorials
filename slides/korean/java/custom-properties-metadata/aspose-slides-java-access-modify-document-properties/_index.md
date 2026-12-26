@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 프레젠테이션 문서 속성에 효율적으로 액세스하고 수정하는 방법을 알아보세요. Java 애플리케이션의 작업 자동화에 적합합니다."
-"title": "Aspose.Slides for Java를 사용하여 프레젠테이션 문서 속성에 액세스하고 수정하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 프레젠테이션 문서 속성에 액세스하고 수정하기: 완벽한 가이드"
 "url": "/ko/java/custom-properties-metadata/aspose-slides-java-access-modify-document-properties/"
 "weight": 1
 ---

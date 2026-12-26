@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 차트 제목, 축, 범례 및 격자선을 숨기는 방법을 알아보세요. 마커와 선 스타일을 사용하여 시리즈 모양을 사용자 정의하세요."
-"title": "Aspose.Slides .NET에서 마스터 차트 사용자 지정&#58; 차트 요소 숨기기 및 향상"
+"title": "Aspose.Slides .NET에서 마스터 차트 사용자 지정: 차트 요소 숨기기 및 향상"
 "url": "/ko/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

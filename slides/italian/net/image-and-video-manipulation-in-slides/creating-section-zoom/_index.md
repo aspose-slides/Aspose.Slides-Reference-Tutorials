@@ -2,7 +2,7 @@
 "description": "Scopri come creare slide di presentazione accattivanti con zoom di sezione utilizzando Aspose.Slides per .NET. Migliora le tue presentazioni con funzionalità interattive."
 "linktitle": "Creazione di zoom di sezione nelle diapositive della presentazione con Aspose.Slides"
 "second_title": "API di elaborazione PowerPoint Aspose.Slides .NET"
-"title": "Sezione Zoom di Aspose.Slides&#58; migliora le tue presentazioni"
+"title": "Sezione Zoom di Aspose.Slides: migliora le tue presentazioni"
 "url": "/it/net/image-and-video-manipulation-in-slides/creating-section-zoom/"
 "weight": 13
 ---

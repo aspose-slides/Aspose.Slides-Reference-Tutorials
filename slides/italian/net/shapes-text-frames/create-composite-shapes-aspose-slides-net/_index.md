@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come creare forme composite con Aspose.Slides per .NET. Questa guida passo passo illustra la configurazione, l'implementazione del codice e le applicazioni pratiche."
-"title": "Creare forme composite in .NET utilizzando Aspose.Slides&#58; una guida completa"
+"title": "Creare forme composite in .NET utilizzando Aspose.Slides: una guida completa"
 "url": "/it/net/shapes-text-frames/create-composite-shapes-aspose-slides-net/"
 "weight": 1
 ---

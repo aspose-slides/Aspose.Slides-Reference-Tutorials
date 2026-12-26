@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式建立、格式化和設定投影片。本指南涵蓋了從設定到高級文字格式的所有內容。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 建立和設定投影片完整指南"
+"title": "如何使用 Aspose.Slides for .NET: 建立和設定投影片完整指南"
 "url": "/zh-hant/net/getting-started/create-slides-aspose-net/"
 "weight": 1
 ---

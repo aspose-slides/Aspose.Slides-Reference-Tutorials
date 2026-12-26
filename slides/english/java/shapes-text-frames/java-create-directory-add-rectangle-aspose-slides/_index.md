@@ -1,5 +1,5 @@
 ---
-title: "Java&#58; Create Directory & Add Rectangle Shape Using Aspose.Slides | Comprehensive Guide"
+title: "Java: Create Directory & Add Rectangle Shape Using Aspose.Slides | Comprehensive Guide"
 description: "Learn how to create directories and add rectangle shapes in Java presentations using Aspose.Slides. This step-by-step guide covers prerequisites, implementation, and best practices."
 date: "2025-04-18"
 weight: 1

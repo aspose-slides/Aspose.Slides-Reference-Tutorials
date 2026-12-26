@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie Aufzählungspunkte in PowerPoint-Folien mit Aspose.Slides für .NET dynamisch anpassen. Diese Anleitung behandelt Einrichtung, Implementierung und praktische Anwendungen."
-"title": "Anpassen von Aufzählungspunkten in Folien mit Aspose.Slides .NET&#58; Eine Schritt-für-Schritt-Anleitung zum Abrufen und Anzeigen effektiver Fülldaten"
+"title": "Anpassen von Aufzählungspunkten in Folien mit Aspose.Slides .NET: Eine Schritt-für-Schritt-Anleitung zum Abrufen und Anzeigen effektiver Fülldaten"
 "url": "/de/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

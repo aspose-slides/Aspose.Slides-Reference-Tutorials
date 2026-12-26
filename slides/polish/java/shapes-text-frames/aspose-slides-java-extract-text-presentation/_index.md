@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Opanuj ekstrakcję tekstu z prezentacji PowerPoint za pomocą Aspose.Slides dla Java. Naucz się efektywnie wyodrębniać komentarze, teksty slajdów i notatki."
-"title": "Wyodrębnij tekst z prezentacji za pomocą Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Wyodrębnij tekst z prezentacji za pomocą Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-extract-text-presentation/"
 "weight": 1
 ---

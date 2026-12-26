@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thiết lập màu nền slide trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Tự động hóa thiết kế bản trình bày một cách dễ dàng và hiệu quả."
-"title": "Đặt màu nền cho slide bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Đặt màu nền cho slide bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting-styles/aspose-slides-java-set-slide-background-color/"
 "weight": 1
 ---

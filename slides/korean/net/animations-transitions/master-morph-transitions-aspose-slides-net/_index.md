@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 모핑 유형 전환 효과를 매끄럽게 통합하는 방법을 알아보세요. 부드러운 애니메이션으로 슬라이드를 더욱 돋보이게 하세요."
-"title": "PPTX에서 모프 전환 마스터하기&#58; Aspose.Slides for .NET 가이드"
+"title": "PPTX에서 모프 전환 마스터하기: Aspose.Slides for .NET 가이드"
 "url": "/ko/net/animations-transitions/master-morph-transitions-aspose-slides-net/"
 "weight": 1
 ---

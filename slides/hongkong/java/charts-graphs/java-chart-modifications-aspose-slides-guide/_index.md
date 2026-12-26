@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 修改 PowerPoint 簡報中的圖表。本指南涵蓋設定、資料修改等內容。"
-"title": "掌握 Java 圖表修改&#58; Aspose.Slides for Java 使用指南"
+"title": "掌握 Java 圖表修改: Aspose.Slides for Java 使用指南"
 "url": "/zh-hant/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

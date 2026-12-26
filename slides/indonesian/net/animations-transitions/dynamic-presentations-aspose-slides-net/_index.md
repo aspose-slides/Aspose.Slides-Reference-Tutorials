@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan pembuatan slide menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup penyiapan, penambahan slide secara dinamis, dan pengoptimalan alur kerja presentasi."
-"title": "Menguasai Presentasi Dinamis dengan Aspose.Slides .NET&#58; Mengotomatiskan Pembuatan Slide"
+"title": "Menguasai Presentasi Dinamis dengan Aspose.Slides .NET: Mengotomatiskan Pembuatan Slide"
 "url": "/id/net/animations-transitions/dynamic-presentations-aspose-slides-net/"
 "weight": 1
 ---

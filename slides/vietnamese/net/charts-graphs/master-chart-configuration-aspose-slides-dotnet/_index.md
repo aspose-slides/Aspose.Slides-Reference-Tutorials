@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Học cách cấu hình tiêu đề biểu đồ, trục và chú thích bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập cơ bản đến tùy chỉnh nâng cao."
-"title": "Cấu hình biểu đồ chính trong .NET với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Cấu hình biểu đồ chính trong .NET với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/master-chart-configuration-aspose-slides-dotnet/"
 "weight": 1
 ---

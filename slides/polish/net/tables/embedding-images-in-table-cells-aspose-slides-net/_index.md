@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak bezproblemowo osadzać obrazy w komórkach tabeli w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ulepsz swoje slajdy dzięki temu prostemu samouczkowi."
-"title": "Jak osadzać obrazy w komórkach tabeli programu PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Jak osadzać obrazy w komórkach tabeli programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/tables/embedding-images-in-table-cells-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Java için Aspose.Slides'ta kesinti belirteçlerini kullanarak kesintileri zarif bir şekilde nasıl ele alacağınızı öğrenin. Kapsamlı kılavuzumuzla performansı optimize edin ve kullanıcı deneyimini iyileştirin."
-"title": "Aspose.Slides Java&#58; Zarif Görev Yönetimi için Kesinti Belirteçlerini Uygulama"
+"title": "Aspose.Slides Java: Zarif Görev Yönetimi için Kesinti Belirteçlerini Uygulama"
 "url": "/tr/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

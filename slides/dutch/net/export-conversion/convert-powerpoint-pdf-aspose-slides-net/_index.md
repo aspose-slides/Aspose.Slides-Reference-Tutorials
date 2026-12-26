@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-presentaties kunt converteren naar PDF's van hoge kwaliteit met Aspose.Slides voor .NET, met aanpasbare instellingen zoals beeldkwaliteit en tekstcompressie."
-"title": "PowerPoint naar PDF converteren met Aspose.Slides .NET&#58; een complete handleiding"
+"title": "PowerPoint naar PDF converteren met Aspose.Slides .NET: een complete handleiding"
 "url": "/nl/net/export-conversion/convert-powerpoint-pdf-aspose-slides-net/"
 "weight": 1
 ---

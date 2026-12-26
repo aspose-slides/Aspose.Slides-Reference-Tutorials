@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Μάθετε πώς να αυτοματοποιήσετε τη μορφοποίηση του PowerPoint με το Aspose.Slides για .NET. Αυτός ο οδηγός καλύπτει τη δημιουργία καταλόγων, τη μορφοποίηση κειμένου και πρακτικές εφαρμογές."
-"title": "Αυτοματοποίηση μορφοποίησης PowerPoint χρησιμοποιώντας το Aspose.Slides .NET™&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Αυτοματοποίηση μορφοποίησης PowerPoint χρησιμοποιώντας το Aspose.Slides .NET™: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/net/formatting-styles/automate-ppt-formatting-asposeslides-net/"
 "weight": 1
 ---

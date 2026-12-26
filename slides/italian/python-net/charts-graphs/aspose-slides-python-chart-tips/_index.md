@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come aggiungere, formattare e personalizzare i grafici nelle tue presentazioni utilizzando Aspose.Slides per Python. Questa guida copre tutto, dai titoli dei grafici alla formattazione degli assi."
-"title": "Migliora le presentazioni con Aspose.Slides per Python&#58; padroneggia la creazione e la formattazione dei grafici"
+"title": "Migliora le presentazioni con Aspose.Slides per Python: padroneggia la creazione e la formattazione dei grafici"
 "url": "/it/python-net/charts-graphs/aspose-slides-python-chart-tips/"
 "weight": 1
 ---

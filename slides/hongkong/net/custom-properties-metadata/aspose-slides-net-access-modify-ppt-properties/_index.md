@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 存取和修改 PowerPoint 屬性。本指南涵蓋如何有效地讀取、修改和管理簡報元資料。"
-"title": "使用 Aspose.Slides .NET 存取和修改 PowerPoint 屬性&#58;綜合指南"
+"title": "使用 Aspose.Slides .NET 存取和修改 PowerPoint 屬性:綜合指南"
 "url": "/zh-hant/net/custom-properties-metadata/aspose-slides-net-access-modify-ppt-properties/"
 "weight": 1
 ---

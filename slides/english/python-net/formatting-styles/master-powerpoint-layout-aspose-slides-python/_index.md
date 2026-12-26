@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Slide Layouts Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Master PowerPoint Slide Layouts Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to master PowerPoint slide layouts using Aspose.Slides for Python with this comprehensive guide. Enhance your presentations effortlessly."
 date: "2025-04-23"
 weight: 1

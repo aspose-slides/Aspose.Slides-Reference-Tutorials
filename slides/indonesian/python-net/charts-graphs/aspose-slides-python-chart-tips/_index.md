@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara menambahkan, memformat, dan menyesuaikan diagram dalam presentasi Anda menggunakan Aspose.Slides untuk Python. Panduan ini mencakup semuanya, mulai dari judul diagram hingga pemformatan sumbu."
-"title": "Tingkatkan Presentasi dengan Aspose.Slides untuk Python&#58; Menguasai Pembuatan dan Pemformatan Bagan"
+"title": "Tingkatkan Presentasi dengan Aspose.Slides untuk Python: Menguasai Pembuatan dan Pemformatan Bagan"
 "url": "/id/python-net/charts-graphs/aspose-slides-python-chart-tips/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come convertire i file OpenDocument Presentation in formato PowerPoint PPTX utilizzando Aspose.Slides per .NET. Segui questa guida dettagliata per garantire la compatibilità e mantenere la qualità della presentazione."
-"title": "Convertire ODP in PPTX utilizzando Aspose.Slides .NET&#58; una guida completa"
+"title": "Convertire ODP in PPTX utilizzando Aspose.Slides .NET: una guida completa"
 "url": "/it/net/presentation-operations/convert-odp-to-pptx-aspose-slides-net/"
 "weight": 1
 ---

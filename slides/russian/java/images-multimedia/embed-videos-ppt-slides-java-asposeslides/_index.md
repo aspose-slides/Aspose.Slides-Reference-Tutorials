@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как встраивать видео в презентации PowerPoint с помощью Java и Aspose.Slides. В этом руководстве рассматриваются создание каталога, методы встраивания видео и передовые практики."
-"title": "Встраивание видео в слайды PowerPoint с помощью Java и Aspose.Slides&#58; Подробное руководство"
+"title": "Встраивание видео в слайды PowerPoint с помощью Java и Aspose.Slides: Подробное руководство"
 "url": "/ru/java/images-multimedia/embed-videos-ppt-slides-java-asposeslides/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides Java for Culturally Accurate Data&#58; A Comprehensive Guide"
+title: "Mastering Aspose.Slides Java for Culturally Accurate Data: A Comprehensive Guide"
 description: "Learn to set preferred cultures and calculate spreadsheet formulas accurately in presentations using Aspose.Slides Java. Enhance your data-driven presentations with culturally accurate calculations."
 date: "2025-04-17"
 weight: 1

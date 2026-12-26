@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Creation in Java&#58; Aspose.Slides Tutorial for Adding and Customizing Slides"
+title: "Master Presentation Creation in Java: Aspose.Slides Tutorial for Adding and Customizing Slides"
 description: "Learn how to use Aspose.Slides for Java to automate adding slides, customize backgrounds, insert text boxes, apply zoom frames, and save presentations effectively."
 date: "2025-04-17"
 weight: 1

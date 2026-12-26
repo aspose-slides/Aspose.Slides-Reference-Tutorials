@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je lijnvormen in PowerPoint kunt maken, opmaken en opslaan met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Lijnvormen maken en opmaken in .NET met Aspose.Slides&#58; een complete handleiding"
+"title": "Lijnvormen maken en opmaken in .NET met Aspose.Slides: een complete handleiding"
 "url": "/nl/net/shapes-text-frames/create-format-line-shapes-aspose-slides-net/"
 "weight": 1
 ---

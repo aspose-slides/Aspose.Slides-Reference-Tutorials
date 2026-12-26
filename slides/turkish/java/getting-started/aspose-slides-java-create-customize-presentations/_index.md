@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java ile programatik olarak sunumlar oluşturmayı ve özelleştirmeyi öğrenin. Şekiller ekleme, biçimlendirme ve çalışmanızı verimli bir şekilde kaydetme konusunda ustalaşın."
-"title": "Aspose.Slides Java&#58; Sunumları Kolayca Oluşturun ve Özelleştirin"
+"title": "Aspose.Slides Java: Sunumları Kolayca Oluşturun ve Özelleştirin"
 "url": "/tr/java/getting-started/aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

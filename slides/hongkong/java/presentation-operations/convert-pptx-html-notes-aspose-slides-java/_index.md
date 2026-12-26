@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為適合網路的 HTML 格式，同時保留演講者備註。請按照本逐步指南實現無縫整合。"
-"title": "使用 Aspose.Slides for Java 將 PPTX 轉換為帶有演講者備註的 HTML&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 將 PPTX 轉換為帶有演講者備註的 HTML:綜合指南"
 "url": "/zh-hant/java/presentation-operations/convert-pptx-html-notes-aspose-slides-java/"
 "weight": 1
 ---

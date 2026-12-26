@@ -1,8 +1,8 @@
 ---
 "description": "Mejore sus presentaciones con vídeos incrustados con Aspose.Slides para .NET. Siga nuestra guía paso a paso para una integración perfecta."
-"linktitle": "Aspose.Slides&#58; Cómo añadir vídeos incrustados en presentaciones .NET"
+"linktitle": "Aspose.Slides: Cómo añadir vídeos incrustados en presentaciones .NET"
 "second_title": "API de procesamiento de PowerPoint Aspose.Slides .NET"
-"title": "Aspose.Slides&#58; Cómo añadir vídeos incrustados en presentaciones .NET"
+"title": "Aspose.Slides: Cómo añadir vídeos incrustados en presentaciones .NET"
 "url": "/es/net/image-and-video-manipulation-in-slides/adding-embedded-video-frame/"
 "weight": 19
 ---

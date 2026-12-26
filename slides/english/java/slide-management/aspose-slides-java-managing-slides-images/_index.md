@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides Java&#58; Managing Slides and Images Effectively"
+title: "Mastering Aspose.Slides Java: Managing Slides and Images Effectively"
 description: "Learn how to manage slides and images in PowerPoint presentations using Aspose.Slides for Java. This comprehensive guide covers initializing, adding, formatting, and saving slides."
 date: "2025-04-18"
 weight: 1

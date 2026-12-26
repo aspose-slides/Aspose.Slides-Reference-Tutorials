@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengelola dan memodifikasi presentasi PowerPoint besar secara efisien menggunakan Aspose.Slides untuk Python dengan penggunaan memori minimal."
-"title": "Menguasai Presentasi PowerPoint yang Besar&#58; Aspose.Slides untuk Python"
+"title": "Menguasai Presentasi PowerPoint yang Besar: Aspose.Slides untuk Python"
 "url": "/id/python-net/presentation-management/efficient-ppt-management-aspose-slides-python/"
 "weight": 1
 ---

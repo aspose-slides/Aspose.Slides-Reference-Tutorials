@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a renderizar estilos de degradado en presentaciones de PowerPoint con Aspose.Slides para Java. Esta guía abarca las técnicas de configuración, implementación y optimización."
-"title": "Representación de estilo degradado en PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Representación de estilo degradado en PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/formatting-styles/aspose-slides-java-gradient-style-rendering/"
 "weight": 1
 ---

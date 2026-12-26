@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come caricare e recuperare effetti di animazione dalle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche."
-"title": "Come utilizzare Aspose.Slides per .NET&#58; caricare e recuperare effetti di animazione nelle presentazioni di PowerPoint"
+"title": "Come utilizzare Aspose.Slides per .NET: caricare e recuperare effetti di animazione nelle presentazioni di PowerPoint"
 "url": "/it/net/animations-transitions/implement-aspose-slides-net-load-retrieve-animation-effects/"
 "weight": 1
 ---

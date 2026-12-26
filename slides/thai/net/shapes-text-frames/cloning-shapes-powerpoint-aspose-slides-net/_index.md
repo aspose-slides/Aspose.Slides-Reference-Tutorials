@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการโคลนรูปร่างระหว่างสไลด์ในงานนำเสนอ PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET ปรับปรุงเวิร์กโฟลว์ของคุณด้วยคู่มือสำหรับนักพัฒนาโดยละเอียดนี้"
-"title": "การโคลนรูปร่างอย่างมืออาชีพใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือสำหรับนักพัฒนา"
+"title": "การโคลนรูปร่างอย่างมืออาชีพใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

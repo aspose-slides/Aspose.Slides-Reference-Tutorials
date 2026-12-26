@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak bezproblemowo osadzać arkusze kalkulacyjne programu Excel w prezentacjach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET. Postępuj zgodnie z tym szczegółowym przewodnikiem, aby ulepszyć swoje pokazy slajdów."
-"title": "Osadź program Excel w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Osadź program Excel w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengatur ukuran halaman PDF khusus untuk presentasi menggunakan Aspose.Slides untuk Java. Pastikan dokumen Anda memenuhi persyaratan format tertentu dengan panduan langkah demi langkah ini."
-"title": "Mengatur Ukuran Halaman PDF di Java Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Mengatur Ukuran Halaman PDF di Java Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/export-conversion/set-pdf-page-size-java-aspose-slides/"
 "weight": 1
 ---

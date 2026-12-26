@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je de tekstopmaak in PowerPoint-presentaties kunt automatiseren door tekst in kolommen te splitsen met Aspose.Slides voor Python. Verbeter je presentatieontwerp efficiënt."
-"title": "Tekst in kolommen splitsen met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Tekst in kolommen splitsen met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/advanced-text-processing/split-text-columns-aspose-slides-python/"
 "weight": 1
 ---

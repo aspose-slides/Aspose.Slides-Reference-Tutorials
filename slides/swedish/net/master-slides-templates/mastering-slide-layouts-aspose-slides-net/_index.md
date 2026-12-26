@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du programmatiskt hanterar bildlayouter i presentationer med Aspose.Slides för .NET. Den här guiden handlar om att hämta och lägga till layoutbilder, vilket effektivt optimerar ditt arbetsflöde."
-"title": "Bemästra bildlayouter med Aspose.Slides .NET &#58; En komplett guide för utvecklare"
+"title": "Bemästra bildlayouter med Aspose.Slides .NET: En komplett guide för utvecklare"
 "url": "/sv/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

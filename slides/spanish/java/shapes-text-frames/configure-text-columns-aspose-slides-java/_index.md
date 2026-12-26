@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a configurar eficientemente columnas de texto en Aspose.Slides para Java. Esta guía paso a paso explica cómo agregar marcos de texto, configurar el número y el espaciado de columnas, y guardar presentaciones."
-"title": "Cómo configurar columnas de texto en Aspose.Slides para Java&#58; guía paso a paso"
+"title": "Cómo configurar columnas de texto en Aspose.Slides para Java: guía paso a paso"
 "url": "/es/java/shapes-text-frames/configure-text-columns-aspose-slides-java/"
 "weight": 1
 ---

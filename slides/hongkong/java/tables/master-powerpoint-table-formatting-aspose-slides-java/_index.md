@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "學習使用 Aspose.Slides for Java 掌握 PowerPoint 簡報中的表格格式。本指南提供了以程式設計方式檢索和修改表格屬性的逐步說明和程式碼範例。"
-"title": "使用 Aspose.Slides Java 掌握 PowerPoint 表格格式&#58;綜合指南"
+"title": "使用 Aspose.Slides Java 掌握 PowerPoint 表格格式:綜合指南"
 "url": "/zh-hant/java/tables/master-powerpoint-table-formatting-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 메타데이터에 액세스하고 관리하는 방법을 알아보세요. 이 가이드에서는 프레젠테이션 속성을 추출하는 단계별 지침과 코드 예제를 제공합니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 메타데이터에 액세스하기&#58; 개발자 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 메타데이터에 액세스하기: 개발자 가이드"
 "url": "/ko/net/custom-properties-metadata/access-powerpoint-metadata-aspose-slides-dotnet/"
 "weight": 1
 ---

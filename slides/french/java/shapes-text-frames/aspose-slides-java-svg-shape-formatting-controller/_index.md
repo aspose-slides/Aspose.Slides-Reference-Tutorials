@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à implémenter un formatage de formes SVG personnalisé en Java avec Aspose.Slides pour un contrôle précis de la conception de vos présentations. Améliorez vos applications Java grâce à ce guide complet."
-"title": "Formatage de formes SVG personnalisées en Java avec Aspose.Slides &#58; un guide complet"
+"title": "Formatage de formes SVG personnalisées en Java avec Aspose.Slides: un guide complet"
 "url": "/fr/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

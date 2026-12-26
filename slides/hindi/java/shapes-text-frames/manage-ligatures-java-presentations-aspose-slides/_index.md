@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके Java प्रस्तुतियों में लिगेचर प्रबंधन में महारत हासिल करें। HTML के रूप में निर्यात करते समय फ़ॉन्ट लिगेचर को सक्षम या अक्षम करना सीखें।"
-"title": "जावा प्रेजेंटेशन में लिगचर प्रबंधित करें&#58; Aspose.Slides के लिए एक गाइड"
+"title": "जावा प्रेजेंटेशन में लिगचर प्रबंधित करें: Aspose.Slides के लिए एक गाइड"
 "url": "/hi/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

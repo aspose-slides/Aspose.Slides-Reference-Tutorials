@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a acceder y manipular diapositivas programáticamente con Aspose.Slides para Java. Siga esta guía paso a paso para optimizar sus aplicaciones Java con funciones de gestión de diapositivas."
-"title": "Acceder a diapositivas por índice en Java&#58; una guía completa con Aspose.Slides"
+"title": "Acceder a diapositivas por índice en Java: una guía completa con Aspose.Slides"
 "url": "/es/java/slide-management/access-slides-by-index-aspose-slides-java/"
 "weight": 1
 ---

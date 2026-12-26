@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Java untuk memuat dan mengonversi presentasi ke dalam format HTML secara efisien. Tingkatkan distribusi konten dengan panduan langkah demi langkah ini."
-"title": "Master Aspose.Slides Java&#58; Mengonversi Presentasi ke HTML"
+"title": "Master Aspose.Slides Java: Mengonversi Presentasi ke HTML"
 "url": "/id/java/presentation-operations/aspose-slides-java-load-export-html/"
 "weight": 1
 ---

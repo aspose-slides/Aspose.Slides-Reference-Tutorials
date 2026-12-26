@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je PowerPoint-presentaties exporteert naar responsieve HTML met Aspose.Slides voor .NET. Zorg ervoor dat je dia's er op elk apparaat fantastisch uitzien met deze stapsgewijze handleiding."
-"title": "PowerPoint exporteren naar responsieve HTML met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "PowerPoint exporteren naar responsieve HTML met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/export-conversion/export-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

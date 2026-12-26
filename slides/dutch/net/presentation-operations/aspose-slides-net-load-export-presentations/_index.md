@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer Aspose.Slides voor .NET gebruiken voor het beheren van presentaties met aangepaste lettertypen, het genereren van miniaturen en het exporteren naar PDF/XPS. Ideaal om consistentie op alle platforms te garanderen."
-"title": "Master Aspose.Slides .NET&#58; laad en exporteer presentaties efficiënt met aangepaste lettertypen"
+"title": "Master Aspose.Slides .NET: laad en exporteer presentaties efficiënt met aangepaste lettertypen"
 "url": "/nl/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

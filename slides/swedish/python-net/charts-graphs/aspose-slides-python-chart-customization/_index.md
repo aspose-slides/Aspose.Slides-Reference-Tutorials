@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Lär dig hur du effektiviserar dina PowerPoint-diagram genom att dölja onödiga element och anpassa seriestilar med Aspose.Slides för Python. Förbättra tydlighet och estetik i dina presentationer."
-"title": "Förbättra PowerPoint-diagram med Python &#53; Dölj information och stilserier med Aspose.Slides"
+"title": "Förbättra PowerPoint-diagram med Python: Dölj information och stilserier med Aspose.Slides"
 "url": "/sv/python-net/charts-graphs/aspose-slides-python-chart-customization/"
 "weight": 1
 ---

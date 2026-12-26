@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 깔때기형 차트를 만들고 사용자 지정하는 방법을 알아보세요. 동적 데이터 시각화로 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 깔때기형 차트를 만드는 방법&#58; 단계별 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 깔때기형 차트를 만드는 방법: 단계별 가이드"
 "url": "/ko/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

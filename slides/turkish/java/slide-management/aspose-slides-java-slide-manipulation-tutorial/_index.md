@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides kullanarak Java'da slayt manipülasyonunda ustalaşmayı öğrenin. Kurulumdan gelişmiş tekniklere kadar sunum becerilerinizi zahmetsizce geliştirin."
-"title": "Java için Aspose.Slides&#58; Ana Slayt İşleme Teknikleri"
+"title": "Java için Aspose.Slides: Ana Slayt İşleme Teknikleri"
 "url": "/tr/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

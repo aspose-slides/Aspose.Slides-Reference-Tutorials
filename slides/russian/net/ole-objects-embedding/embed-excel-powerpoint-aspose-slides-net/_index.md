@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как легко встраивать таблицы Excel в презентации PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому подробному руководству, чтобы улучшить свои слайд-шоу."
-"title": "Встраивание Excel в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Встраивание Excel в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

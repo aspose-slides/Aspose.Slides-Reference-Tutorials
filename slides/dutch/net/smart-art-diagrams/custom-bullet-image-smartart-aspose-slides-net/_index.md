@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt verbeteren door aangepaste opsommingstekens in SmartArt-afbeeldingen in te stellen met Aspose.Slides voor .NET."
-"title": "Aangepaste opsommingstekenafbeelding in SmartArt met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Aangepaste opsommingstekenafbeelding in SmartArt met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/smart-art-diagrams/custom-bullet-image-smartart-aspose-slides-net/"
 "weight": 1
 ---

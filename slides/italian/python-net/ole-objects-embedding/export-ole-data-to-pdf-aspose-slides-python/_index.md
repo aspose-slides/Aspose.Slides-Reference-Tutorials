@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come convertire presentazioni PowerPoint con oggetti incorporati in PDF, preservandone i dettagli, utilizzando Aspose.Slides per Python. Segui questa guida completa per gestire i dati OLE in modo efficace."
-"title": "Esportare dati OLE in PDF utilizzando Aspose.Slides in Python&#58; una guida passo passo"
+"title": "Esportare dati OLE in PDF utilizzando Aspose.Slides in Python: una guida passo passo"
 "url": "/it/python-net/ole-objects-embedding/export-ole-data-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u uw presentatieslides kunt verbeteren met Aspose.Slides voor Java. Open en wijzig opvul- en lijnformaten programmatisch met deze uitgebreide handleiding."
-"title": "Hoofdopmaak van dia's in Aspose.Slides Java&#58; toegang tot en wijziging van opvul- en lijnopmaak"
+"title": "Hoofdopmaak van dia's in Aspose.Slides Java: toegang tot en wijziging van opvul- en lijnopmaak"
 "url": "/nl/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

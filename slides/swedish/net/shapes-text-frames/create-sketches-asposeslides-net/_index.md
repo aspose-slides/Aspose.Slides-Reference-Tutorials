@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du omvandlar standardformer till skissade klotter med Aspose.Slides för .NET. Den här guiden behandlar installations-, implementerings- och sparningstekniker."
-"title": "Skapa skissade former i .NET med Aspose.Slides &#58; En steg-för-steg-guide"
+"title": "Skapa skissade former i .NET med Aspose.Slides: En steg-för-steg-guide"
 "url": "/sv/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

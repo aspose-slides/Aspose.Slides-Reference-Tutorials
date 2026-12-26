@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "تعرّف على كيفية إضافة رسومات متجهية عالية الجودة وقابلة للتطوير (SVG) بسلاسة إلى عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. يغطي هذا الدليل خطوة بخطوة التثبيت والتنفيذ والتحسين."
-"title": "برنامج Aspose.Slides .NET التعليمي&#58; إضافة SVG إلى عروض PowerPoint التقديمية"
+"title": "برنامج Aspose.Slides .NET التعليمي: إضافة SVG إلى عروض PowerPoint التقديمية"
 "url": "/ar/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

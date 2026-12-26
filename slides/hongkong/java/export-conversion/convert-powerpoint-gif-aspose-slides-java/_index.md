@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為動畫 GIF。本教學涵蓋設定、自訂選項和效能技巧。"
-"title": "如何使用 Aspose.Slides for Java 將 PowerPoint 轉換為 GIF&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Java 將 PowerPoint 轉換為 GIF:逐步指南"
 "url": "/zh-hant/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/"
 "weight": 1
 ---

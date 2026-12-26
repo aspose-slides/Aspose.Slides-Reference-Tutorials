@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Μάθετε πώς να εξάγετε αποτελεσματικά γραμματοσειρές από παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Αυτός ο οδηγός καλύπτει τη φόρτωση αρχείων, την εξαγωγή δεδομένων γραμματοσειρών και πρακτικές εφαρμογές."
-"title": "Εξαγωγή γραμματοσειρών από το PowerPoint χρησιμοποιώντας το Aspose.Slides για Java&#58; Οδηγός βήμα προς βήμα"
+"title": "Εξαγωγή γραμματοσειρών από το PowerPoint χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός βήμα προς βήμα"
 "url": "/el/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

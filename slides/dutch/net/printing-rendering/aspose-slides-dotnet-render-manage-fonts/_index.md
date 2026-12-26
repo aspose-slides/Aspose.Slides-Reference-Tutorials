@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u Aspose.Slides voor .NET kunt gebruiken om PowerPoint-dia's als afbeeldingen weer te geven en eenvoudig ingesloten lettertypen te beheren. Verbeter uw C#-applicaties vandaag nog."
-"title": "Aspose.Slides voor .NET&#58; PowerPoint-dia's renderen en lettertypen effectief beheren"
+"title": "Aspose.Slides voor .NET: PowerPoint-dia's renderen en lettertypen effectief beheren"
 "url": "/nl/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

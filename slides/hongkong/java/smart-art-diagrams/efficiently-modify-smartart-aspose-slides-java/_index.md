@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 以程式設計方式修改 PowerPoint 簡報中的 SmartArt。本指南涵蓋設定、存取投影片和修改 SmartArt 屬性。"
-"title": "掌握 Java 的 Aspose.Slides&#58;在 PowerPoint 簡報中有效率地修改 SmartArt"
+"title": "掌握 Java 的 Aspose.Slides:在 PowerPoint 簡報中有效率地修改 SmartArt"
 "url": "/zh-hant/java/smart-art-diagrams/efficiently-modify-smartart-aspose-slides-java/"
 "weight": 1
 ---

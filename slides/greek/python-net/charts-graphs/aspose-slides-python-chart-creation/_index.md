@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να αυτοματοποιήσετε τη δημιουργία γραφημάτων στο PowerPoint με το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει τη ρύθμιση, τα γραφήματα πίτας και την ενσωμάτωση φύλλων εργασίας."
-"title": "Πώς να δημιουργήσετε γραφήματα σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Πώς να δημιουργήσετε γραφήματα σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/charts-graphs/aspose-slides-python-chart-creation/"
 "weight": 1
 ---

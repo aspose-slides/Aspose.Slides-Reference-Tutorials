@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a convertir presentaciones de PowerPoint a formato PDF con Aspose.Slides para .NET. Esta guía explica la configuración, los pasos de conversión y consejos de rendimiento."
-"title": "Cómo convertir PPTX a PDF con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cómo convertir PPTX a PDF con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/export-conversion/aspose-slides-net-pptx-to-pdf-conversion/"
 "weight": 1
 ---

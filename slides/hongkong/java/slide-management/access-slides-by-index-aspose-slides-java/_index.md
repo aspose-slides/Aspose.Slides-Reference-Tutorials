@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 以程式設計方式存取和操作投影片。請按照本逐步指南，使用幻燈片管理功能增強您的 Java 應用程式。"
-"title": "在 Java 中透過索引存取投影片&#58; Aspose.Slides 使用完整指南"
+"title": "在 Java 中透過索引存取投影片: Aspose.Slides 使用完整指南"
 "url": "/zh-hant/java/slide-management/access-slides-by-index-aspose-slides-java/"
 "weight": 1
 ---

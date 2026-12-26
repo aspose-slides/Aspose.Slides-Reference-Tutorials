@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να συνδέετε γραφήματα PowerPoint με το Excel χρησιμοποιώντας το Aspose.Slides για Python. Αυτοματοποιήστε τις ενημερώσεις δεδομένων γραφημάτων και δημιουργήστε δυναμικές παρουσιάσεις με ευκολία."
-"title": "Σύνδεση γραφημάτων PowerPoint με Excel χρησιμοποιώντας το Aspose.Slides για Python&#58; Οδηγός βήμα προς βήμα"
+"title": "Σύνδεση γραφημάτων PowerPoint με Excel χρησιμοποιώντας το Aspose.Slides για Python: Οδηγός βήμα προς βήμα"
 "url": "/el/python-net/charts-graphs/link-powerpoint-charts-excel-aspose-slides-python/"
 "weight": 1
 ---

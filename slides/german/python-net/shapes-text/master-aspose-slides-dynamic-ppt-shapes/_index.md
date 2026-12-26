@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python dynamische Formen auf Ihren PowerPoint-Folien erstellen und gestalten. Optimieren Sie Präsentationen mit benutzerdefinierten Füllungen, Linien und Text."
-"title": "Master Aspose.Slides für dynamische PowerPoint-Formen&#58; Erstellen und Gestalten von Folien in Python"
+"title": "Master Aspose.Slides für dynamische PowerPoint-Formen: Erstellen und Gestalten von Folien in Python"
 "url": "/de/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

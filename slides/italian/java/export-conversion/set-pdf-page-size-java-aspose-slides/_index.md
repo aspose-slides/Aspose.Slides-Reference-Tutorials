@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come impostare dimensioni di pagina PDF personalizzate per le presentazioni utilizzando Aspose.Slides per Java. Assicurati che i tuoi documenti soddisfino requisiti di formattazione specifici con questa guida dettagliata."
-"title": "Impostare le dimensioni della pagina PDF in Java utilizzando Aspose.Slides&#58; una guida completa"
+"title": "Impostare le dimensioni della pagina PDF in Java utilizzando Aspose.Slides: una guida completa"
 "url": "/it/java/export-conversion/set-pdf-page-size-java-aspose-slides/"
 "weight": 1
 ---

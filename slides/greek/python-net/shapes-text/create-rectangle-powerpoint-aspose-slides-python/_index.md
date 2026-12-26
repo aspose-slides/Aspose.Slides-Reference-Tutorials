@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να αυτοματοποιείτε τη δημιουργία ορθογωνίων σε παρουσιάσεις PowerPoint με το Aspose.Slides για Python. Βελτιώστε τις παρουσιάσεις σας χωρίς κόπο."
-"title": "Δημιουργήστε ένα ορθογώνιο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας πλήρης οδηγός"
+"title": "Δημιουργήστε ένα ορθογώνιο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας πλήρης οδηγός"
 "url": "/el/python-net/shapes-text/create-rectangle-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

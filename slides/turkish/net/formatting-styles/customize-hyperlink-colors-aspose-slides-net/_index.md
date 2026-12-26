@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te köprü renklerini nasıl özelleştireceğinizi öğrenin. Sunumlarınızı canlı, tıklanabilir bağlantılarla geliştirin."
-"title": "Master Aspose.Slides for .NET&#58; PowerPoint'te Köprü Renklerini Özelleştirme"
+"title": "Master Aspose.Slides for .NET: PowerPoint'te Köprü Renklerini Özelleştirme"
 "url": "/tr/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

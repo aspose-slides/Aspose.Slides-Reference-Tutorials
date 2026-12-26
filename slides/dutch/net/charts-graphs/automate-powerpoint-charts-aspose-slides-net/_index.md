@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-grafiekmanipulatie kunt automatiseren met Aspose.Slides voor .NET. Zo bespaart u tijd en vermindert u fouten in presentaties."
-"title": "PowerPoint-grafieken automatiseren met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "PowerPoint-grafieken automatiseren met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/automate-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menyesuaikan spasi baris dalam slide PowerPoint dengan Aspose.Slides untuk Python. Tingkatkan keterbacaan dan profesionalisme dalam presentasi Anda."
-"title": "Menyesuaikan Spasi Baris di PowerPoint menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Menyesuaikan Spasi Baris di PowerPoint menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

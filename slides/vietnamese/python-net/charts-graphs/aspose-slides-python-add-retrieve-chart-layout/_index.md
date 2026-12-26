@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách lập trình thêm và lấy kích thước bố cục biểu đồ bằng Aspose.Slides cho Python. Nâng cao bài thuyết trình của bạn bằng biểu đồ động."
-"title": "Master Aspose.Slides cho Python&#58; Thêm & Lấy Kích thước Bố cục Biểu đồ"
+"title": "Master Aspose.Slides cho Python: Thêm & Lấy Kích thước Bố cục Biểu đồ"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

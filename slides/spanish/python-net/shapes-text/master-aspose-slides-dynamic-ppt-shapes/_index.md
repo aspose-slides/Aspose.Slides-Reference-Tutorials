@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a crear y aplicar estilo a formas dinámicas en tus diapositivas de PowerPoint con Aspose.Slides para Python. Mejora tus presentaciones con rellenos, líneas y texto personalizados."
-"title": "Domine Aspose.Slides para formas dinámicas de PowerPoint&#58; cree y aplique estilo a diapositivas en Python"
+"title": "Domine Aspose.Slides para formas dinámicas de PowerPoint: cree y aplique estilo a diapositivas en Python"
 "url": "/es/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

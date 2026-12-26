@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการเปรียบเทียบต้นแบบสไลด์อัตโนมัติโดยใช้ Aspose.Slides สำหรับ .NET ปรับปรุงความสอดคล้องของการนำเสนอและปรับปรุงเวิร์กโฟลว์ของคุณด้วยคู่มือทีละขั้นตอนของเรา"
-"title": "การเปรียบเทียบ Slide Masters โดยใช้ Aspose.Slides .NET&#58; คำแนะนำฉบับสมบูรณ์"
+"title": "การเปรียบเทียบ Slide Masters โดยใช้ Aspose.Slides .NET: คำแนะนำฉบับสมบูรณ์"
 "url": "/th/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

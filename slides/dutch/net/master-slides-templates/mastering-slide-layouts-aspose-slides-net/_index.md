@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u dia-indelingen in presentaties programmatisch kunt beheren met Aspose.Slides voor .NET. Deze handleiding behandelt het ophalen en toevoegen van dia-indelingen, waardoor uw workflow efficiënt wordt geoptimaliseerd."
-"title": "Dia-indelingen onder de knie krijgen met Aspose.Slides .NET&#58; een complete handleiding voor ontwikkelaars"
+"title": "Dia-indelingen onder de knie krijgen met Aspose.Slides .NET: een complete handleiding voor ontwikkelaars"
 "url": "/nl/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

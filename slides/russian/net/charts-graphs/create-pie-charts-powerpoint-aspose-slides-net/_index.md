@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как эффективно создавать круговые диаграммы в PowerPoint с помощью Aspose.Slides для .NET. Это пошаговое руководство охватывает установку, создание диаграмм и обработку данных."
-"title": "Как создать круговые диаграммы в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Как создать круговые диаграммы в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/charts-graphs/create-pie-charts-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

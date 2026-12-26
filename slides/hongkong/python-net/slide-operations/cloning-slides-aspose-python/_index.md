@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在簡報的各個部分之間有效地複製投影片。請按照本逐步指南來提升您的簡報管理技能。"
-"title": "如何使用 Aspose.Slides for Python 跨部分複製幻燈片&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Python 跨部分複製幻燈片:綜合指南"
 "url": "/zh-hant/python-net/slide-operations/cloning-slides-aspose-python/"
 "weight": 1
 ---

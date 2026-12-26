@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer geavanceerd presentatiebeheer met Aspose.Slides voor Java. Automatiseer het maken van dia's, beheer mappen en pas tekst efficiënt aan."
-"title": "Master Aspose.Slides Java&#58; geavanceerde presentatie- en tekstbeheertechnieken"
+"title": "Master Aspose.Slides Java: geavanceerde presentatie- en tekstbeheertechnieken"
 "url": "/nl/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

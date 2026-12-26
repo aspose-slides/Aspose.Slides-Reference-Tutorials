@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET ile organizasyon şemalarını nasıl etkili bir şekilde oluşturacağınızı öğrenin. Bu kılavuz, C# dilinde SmartArt'ı kurmayı, eklemeyi ve düzenleri özelleştirmeyi kapsar."
-"title": "Aspose.Slides for .NET Kullanarak Organizasyon Şemaları Oluşturun&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak Organizasyon Şemaları Oluşturun: Kapsamlı Bir Kılavuz"
 "url": "/tr/net/smart-art-diagrams/create-organization-chart-aspose-slides-net/"
 "weight": 1
 ---

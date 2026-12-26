@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come automatizzare le presentazioni di PowerPoint utilizzando Aspose.Slides per Python, con funzionalità di affiancamento delle immagini e personalizzazione delle forme."
-"title": "Automatizza la creazione di presentazioni con Aspose.Slides in Python&#58; una guida completa"
+"title": "Automatizza la creazione di presentazioni con Aspose.Slides in Python: una guida completa"
 "url": "/it/python-net/generation-ai-integration/automate-presentation-creation-aspose-slides-python/"
 "weight": 1
 ---

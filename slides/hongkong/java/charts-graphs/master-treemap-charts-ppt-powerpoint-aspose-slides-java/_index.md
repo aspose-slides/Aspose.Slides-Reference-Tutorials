@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "學習使用 Aspose.Slides for Java 在 PowerPoint 中建立和自訂 TreeMap 圖表。使用先進的資料視覺化技術增強您的簡報。"
-"title": "使用 Aspose.Slides for Java&#58; 在 PowerPoint 中掌握 TreeMap 圖表綜合指南"
+"title": "使用 Aspose.Slides for Java: 在 PowerPoint 中掌握 TreeMap 圖表綜合指南"
 "url": "/zh-hant/java/charts-graphs/master-treemap-charts-ppt-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "学习如何使用 Aspose.Slides for Java 以编程方式创建和自定义演示文稿。掌握如何高效地添加形状、设置格式和保存您的作品。"
-"title": "Aspose.Slides Java&#58;轻松创建和定制演示文稿"
+"title": "Aspose.Slides Java:轻松创建和定制演示文稿"
 "url": "/zh/java/getting-started/aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

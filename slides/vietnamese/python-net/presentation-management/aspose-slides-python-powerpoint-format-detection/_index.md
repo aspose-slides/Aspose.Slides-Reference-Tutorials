@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách phát hiện định dạng tệp PowerPoint bằng Aspose.Slides trong Python. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Phát hiện định dạng tệp PowerPoint bằng Aspose.Slides trong Python&#58; Hướng dẫn đầy đủ về quản lý bản trình bày"
+"title": "Phát hiện định dạng tệp PowerPoint bằng Aspose.Slides trong Python: Hướng dẫn đầy đủ về quản lý bản trình bày"
 "url": "/vi/python-net/presentation-management/aspose-slides-python-powerpoint-format-detection/"
 "weight": 1
 ---

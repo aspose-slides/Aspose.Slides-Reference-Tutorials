@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 新增形狀和管理目錄。輕鬆以程式設計方式建立簡報。"
-"title": "掌握 Aspose.Slides Java&#58;在簡報中新增形狀和管理目錄"
+"title": "掌握 Aspose.Slides Java:在簡報中新增形狀和管理目錄"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

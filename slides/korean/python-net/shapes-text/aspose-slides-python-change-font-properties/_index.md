@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션의 글꼴 속성을 프로그래밍 방식으로 변경하는 방법을 알아보세요. 글꼴, 스타일, 색상을 효과적으로 사용자 정의할 수 있습니다."
-"title": "Python용 Aspose.Slides 마스터하기&#58; PowerPoint 글꼴 속성을 프로그래밍 방식으로 변경"
+"title": "Python용 Aspose.Slides 마스터하기: PowerPoint 글꼴 속성을 프로그래밍 방식으로 변경"
 "url": "/ko/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come generare miniature di diapositive con note utilizzando Aspose.Slides per Java. Questa guida illustra installazione, configurazione e applicazioni pratiche."
-"title": "Creare miniature di diapositive con note utilizzando Aspose.Slides Java&#58; una guida passo passo"
+"title": "Creare miniature di diapositive con note utilizzando Aspose.Slides Java: una guida passo passo"
 "url": "/it/java/printing-rendering/aspose-slides-java-slide-thumbnails-notes/"
 "weight": 1
 ---

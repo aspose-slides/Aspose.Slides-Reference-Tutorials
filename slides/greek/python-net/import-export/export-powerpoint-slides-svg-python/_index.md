@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να εξάγετε διαφάνειες PowerPoint σε αρχεία SVG υψηλής ποιότητας χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός βήμα προς βήμα καλύπτει την εγκατάσταση, τη ρύθμιση και τις πρακτικές εφαρμογές."
-"title": "Πώς να εξάγετε διαφάνειες PowerPoint σε SVG χρησιμοποιώντας Python&#58; Ένας πλήρης οδηγός με το Aspose.Slides"
+"title": "Πώς να εξάγετε διαφάνειες PowerPoint σε SVG χρησιμοποιώντας Python: Ένας πλήρης οδηγός με το Aspose.Slides"
 "url": "/el/python-net/import-export/export-powerpoint-slides-svg-python/"
 "weight": 1
 ---

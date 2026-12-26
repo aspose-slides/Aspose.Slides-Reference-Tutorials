@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как эффективно масштабировать размеры пузырьков с помощью Aspose.Slides для .NET, обеспечивая точную и эффективную визуализацию данных в презентациях PowerPoint."
-"title": "Освоение масштабирования пузырьковых диаграмм в Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Освоение масштабирования пузырьковых диаграмм в Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

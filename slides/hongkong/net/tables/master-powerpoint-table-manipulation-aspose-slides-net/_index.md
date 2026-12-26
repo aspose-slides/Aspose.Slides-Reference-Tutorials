@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中自動執行表格操作，包括設定、存取和修改技術。"
-"title": "使用 Aspose.Slides for .NET&#58; 自動化 PowerPoint 表格操作綜合指南"
+"title": "使用 Aspose.Slides for .NET: 自動化 PowerPoint 表格操作綜合指南"
 "url": "/zh-hant/net/tables/master-powerpoint-table-manipulation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "जानें कि Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को अनुकूलित PDF में कैसे परिवर्तित किया जाए, जिसमें JPEG गुणवत्ता और अनुपालन स्तर सेट करना भी शामिल है।"
-"title": "Aspose.Slides for Java का उपयोग करके PPTX को कस्टम PDF में बदलें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PPTX को कस्टम PDF में बदलें: एक संपूर्ण गाइड"
 "url": "/hi/java/export-conversion/convert-pptx-to-pdf-custom-options-aspose-java/"
 "weight": 1
 ---

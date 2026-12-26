@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Научитесь мастерски форматировать таблицы в презентациях PowerPoint с помощью Aspose.Slides для Java. Это руководство предлагает пошаговые инструкции и примеры кода для программного извлечения и изменения свойств таблиц."
-"title": "Мастер форматирования таблиц PowerPoint с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Мастер форматирования таблиц PowerPoint с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/tables/master-powerpoint-table-formatting-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à créer et à gérer des règles de secours de police avec Aspose.Slides pour Python pour garantir que vos présentations sont cohérentes sur différents systèmes."
-"title": "Maîtriser les polices de secours dans Aspose.Slides pour Python &#58; un guide complet"
+"title": "Maîtriser les polices de secours dans Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/shapes-text/aspose-slides-python-font-fallback/"
 "weight": 1
 ---

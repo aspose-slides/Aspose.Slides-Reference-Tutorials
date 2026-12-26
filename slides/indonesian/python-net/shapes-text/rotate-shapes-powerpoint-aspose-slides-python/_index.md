@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara memutar bentuk secara dinamis dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Sempurnakan slide Anda dengan transformasi kreatif dengan mudah."
-"title": "Memutar Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Memutar Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/rotate-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

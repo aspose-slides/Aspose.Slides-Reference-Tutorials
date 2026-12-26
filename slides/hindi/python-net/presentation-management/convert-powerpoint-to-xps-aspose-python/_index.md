@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन में Aspose.Slides का उपयोग करके आसानी से PowerPoint प्रस्तुतियों को XPS प्रारूप में कैसे परिवर्तित किया जाए। यह मार्गदर्शिका सेटअप, रूपांतरण चरणों और निर्यात विकल्पों को कवर करती है।"
-"title": "Aspose.Slides for Python का उपयोग करके PowerPoint को XPS में बदलें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Python का उपयोग करके PowerPoint को XPS में बदलें: एक व्यापक गाइड"
 "url": "/hi/python-net/presentation-management/convert-powerpoint-to-xps-aspose-python/"
 "weight": 1
 ---

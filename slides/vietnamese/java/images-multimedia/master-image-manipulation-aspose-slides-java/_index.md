@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách thêm và thao tác hình ảnh trong bài thuyết trình bằng Aspose.Slides for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến lưu tác phẩm của bạn."
-"title": "Làm chủ việc xử lý hình ảnh trong Java bằng Aspose.Slides&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ việc xử lý hình ảnh trong Java bằng Aspose.Slides: Hướng dẫn đầy đủ"
 "url": "/vi/java/images-multimedia/master-image-manipulation-aspose-slides-java/"
 "weight": 1
 ---

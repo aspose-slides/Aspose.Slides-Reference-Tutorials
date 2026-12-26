@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarından metin stilleri çıkarmayı öğrenin. Belge iş akışlarınızı otomatikleştirin ve sunum işleme yeteneklerinizi geliştirin."
-"title": "Aspose.Slides for Python ile PowerPoint'ten Metin Stilleri Çıkarın&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides for Python ile PowerPoint'ten Metin Stilleri Çıkarın: Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/aspose-slides-python-extract-text-styles-powerpoint/"
 "weight": 1
 ---

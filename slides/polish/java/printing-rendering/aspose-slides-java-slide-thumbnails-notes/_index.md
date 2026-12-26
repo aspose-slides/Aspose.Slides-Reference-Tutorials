@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak generować miniatury slajdów z notatkami za pomocą Aspose.Slides dla Java. Ten przewodnik obejmuje konfigurację, ustawienia i praktyczne zastosowania."
-"title": "Tworzenie miniatur slajdów z notatkami przy użyciu Aspose.Slides Java&#58; Przewodnik krok po kroku"
+"title": "Tworzenie miniatur slajdów z notatkami przy użyciu Aspose.Slides Java: Przewodnik krok po kroku"
 "url": "/pl/java/printing-rendering/aspose-slides-java-slide-thumbnails-notes/"
 "weight": 1
 ---

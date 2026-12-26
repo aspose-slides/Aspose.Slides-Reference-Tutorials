@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u mappen kunt aanmaken en rechthoekige vormen kunt toevoegen aan Java-presentaties met Aspose.Slides. Deze stapsgewijze handleiding behandelt de vereisten, implementatie en best practices."
-"title": "Java&#58; map maken en rechthoekige vorm toevoegen met Aspose.Slides | Uitgebreide handleiding"
+"title": "Java: map maken en rechthoekige vorm toevoegen met Aspose.Slides | Uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

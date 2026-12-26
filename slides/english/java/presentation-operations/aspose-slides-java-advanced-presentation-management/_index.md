@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Java&#58; Advanced Presentation and Text Management Techniques"
+title: "Master Aspose.Slides Java: Advanced Presentation and Text Management Techniques"
 description: "Learn advanced presentation management with Aspose.Slides for Java. Automate slide creation, manage directories, and customize text efficiently."
 date: "2025-04-18"
 weight: 1

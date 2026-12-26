@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a actualizar tablas de PowerPoint mediante programación con Aspose.Slides para Java. Esta guía explica cómo cargar presentaciones, acceder a diapositivas y tablas, actualizar contenido y guardar cambios de forma eficiente."
-"title": "Actualizar tablas de PowerPoint con Aspose.Slides en Java&#58; una guía completa"
+"title": "Actualizar tablas de PowerPoint con Aspose.Slides en Java: una guía completa"
 "url": "/es/java/tables/update-powerpoint-tables-aspose-slides-java/"
 "weight": 1
 ---

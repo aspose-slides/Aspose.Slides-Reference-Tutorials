@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để kiểm tra xem bản trình bày PowerPoint có được bảo vệ chống ghi hay yêu cầu mật khẩu không. Đảm bảo tính bảo mật của tài liệu với hướng dẫn từng bước."
-"title": "Aspose.Slides Java&#58; Cách kiểm tra bảo vệ ghi bài thuyết trình và bảo mật mật khẩu"
+"title": "Aspose.Slides Java: Cách kiểm tra bảo vệ ghi bài thuyết trình và bảo mật mật khẩu"
 "url": "/vi/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

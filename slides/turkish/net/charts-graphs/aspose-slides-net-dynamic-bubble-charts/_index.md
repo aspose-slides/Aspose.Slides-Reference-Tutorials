@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak dinamik kabarcık grafikleri oluşturmayı öğrenin. Bu kılavuz kurulum, yapılandırma ve gerçek dünya uygulamalarını kapsar."
-"title": "Aspose.Slides ile .NET'te Dinamik Balon Grafikleri&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides ile .NET'te Dinamik Balon Grafikleri: Tam Bir Kılavuz"
 "url": "/tr/net/charts-graphs/aspose-slides-net-dynamic-bubble-charts/"
 "weight": 1
 ---

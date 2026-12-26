@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 自動設定 PowerPoint 簡報中的投影片母版檢視。簡化您的工作流程並確保投影片之間的一致性。"
-"title": "如何使用 Aspose.Slides .NET 在 PPTX 中設定投影片母版檢視&#58;綜合指南"
+"title": "如何使用 Aspose.Slides .NET 在 PPTX 中設定投影片母版檢視:綜合指南"
 "url": "/zh-hant/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

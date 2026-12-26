@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tùy chỉnh động các điểm bullet trong slide PowerPoint bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Tùy chỉnh các điểm đánh dấu trong Slides với Aspose.Slides .NET&#58; Hướng dẫn từng bước để truy xuất và hiển thị dữ liệu điền hiệu quả"
+"title": "Tùy chỉnh các điểm đánh dấu trong Slides với Aspose.Slides .NET: Hướng dẫn từng bước để truy xuất và hiển thị dữ liệu điền hiệu quả"
 "url": "/vi/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

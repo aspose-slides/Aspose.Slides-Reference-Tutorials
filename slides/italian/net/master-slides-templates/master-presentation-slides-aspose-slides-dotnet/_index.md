@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come creare e configurare slide di presentazioni professionali utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, la formattazione del testo e le best practice."
-"title": "Presentazione master con Aspose.Slides per .NET&#58; una guida completa"
+"title": "Presentazione master con Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/master-slides-templates/master-presentation-slides-aspose-slides-dotnet/"
 "weight": 1
 ---

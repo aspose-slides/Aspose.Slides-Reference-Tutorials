@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare e convalidare grafici ad area in PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Creare un grafico ad area in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Creare un grafico ad area in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/charts-graphs/create-area-chart-ppt-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

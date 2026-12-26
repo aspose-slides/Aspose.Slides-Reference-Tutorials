@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為相容的 PDF 格式。確保您的文件符合 PDF/A-1a、A1b 和 PDF/UA 標準。"
-"title": "如何使用 Aspose.Slides for Java 將 PPTX 匯出為 PDF&#58;實作 A1a、A1b 和 UA 合規性"
+"title": "如何使用 Aspose.Slides for Java 將 PPTX 匯出為 PDF:實作 A1a、A1b 和 UA 合規性"
 "url": "/zh-hant/java/export-conversion/export-pptx-pdf-aspose-slides-compliance/"
 "weight": 1
 ---

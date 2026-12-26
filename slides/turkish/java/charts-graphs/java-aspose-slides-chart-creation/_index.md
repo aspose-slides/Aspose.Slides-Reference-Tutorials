@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides kullanarak Java sunumlarında grafiklerin nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Bu kılavuz, ortamınızı kurmaktan sunumunuzu kaydetmeye kadar her şeyi kapsar."
-"title": "Aspose.Slides ile Java'da Ana Grafik Oluşturma&#58; Geliştiriciler İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides ile Java'da Ana Grafik Oluşturma: Geliştiriciler İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/charts-graphs/java-aspose-slides-chart-creation/"
 "weight": 1
 ---

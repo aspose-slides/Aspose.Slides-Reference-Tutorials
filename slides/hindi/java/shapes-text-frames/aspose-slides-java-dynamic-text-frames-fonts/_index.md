@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ प्रेजेंटेशन निर्माण को स्वचालित करने का तरीका जानें। टेक्स्ट फ़्रेम और फ़ॉन्ट शैलियों को गतिशील रूप से अनुकूलित करें, जो व्यावसायिक पिचों या शैक्षिक व्याख्यानों के लिए एकदम सही है।"
-"title": "Aspose.Slides for Java&#58; डायनामिक टेक्स्ट फ्रेम्स और फ़ॉन्ट अनुकूलन गाइड"
+"title": "Aspose.Slides for Java: डायनामिक टेक्स्ट फ्रेम्स और फ़ॉन्ट अनुकूलन गाइड"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/"
 "weight": 1
 ---

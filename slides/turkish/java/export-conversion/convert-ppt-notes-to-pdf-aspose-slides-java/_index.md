@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint slayt notlarını zahmetsizce PDF'lere nasıl dönüştüreceğinizi öğrenin. Bu adım adım kılavuzla iş akışınızı kolaylaştırın."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint Notlarını PDF'ye Dönüştürün Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint Notlarını PDF'ye Dönüştürün Kapsamlı Bir Kılavuz"
 "url": "/tr/java/export-conversion/convert-ppt-notes-to-pdf-aspose-slides-java/"
 "weight": 1
 ---

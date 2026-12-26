@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將簡報和筆記從 PowerPoint 匯出到 HTML5。掌握增強跨平台可訪問性的步驟。"
-"title": "使用 Aspose.Slides for .NET 將 PowerPoint 筆記匯出為 HTML5&#58;逐步指南"
+"title": "使用 Aspose.Slides for .NET 將 PowerPoint 筆記匯出為 HTML5:逐步指南"
 "url": "/zh-hant/net/export-conversion/export-ppt-notes-html5-aspose-slides-dotnet/"
 "weight": 1
 ---

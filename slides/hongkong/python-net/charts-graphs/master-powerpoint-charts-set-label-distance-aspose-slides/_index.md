@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 調整 PowerPoint 圖表中的標籤距離。透過本逐步指南提高圖表清晰度和演示品質。"
-"title": "掌握 PowerPoint 圖表&#58;使用 Aspose.Slides for Python 設定類別軸標籤距離"
+"title": "掌握 PowerPoint 圖表:使用 Aspose.Slides for Python 設定類別軸標籤距離"
 "url": "/zh-hant/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

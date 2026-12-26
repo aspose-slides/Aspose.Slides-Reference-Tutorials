@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zautomatyzować wyróżnianie tekstu w prezentacjach PowerPoint za pomocą Aspose.Slides for Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby bez wysiłku ulepszyć swoje slajdy."
-"title": "Podświetlanie tekstu w slajdach programu PowerPoint za pomocą Aspose.Slides Java&#58; Przewodnik krok po kroku"
+"title": "Podświetlanie tekstu w slajdach programu PowerPoint za pomocą Aspose.Slides Java: Przewodnik krok po kroku"
 "url": "/pl/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

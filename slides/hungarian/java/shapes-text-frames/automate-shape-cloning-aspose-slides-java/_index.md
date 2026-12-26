@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Ismerje meg, hogyan automatizálhatja hatékonyan az alakzatok klónozását a PowerPoint-bemutatók diák között az Aspose.Slides for Java segítségével. Egyszerűsítse munkafolyamatát és növelje termelékenységét lépésről lépésre szóló útmutatónkkal."
-"title": "Alakzatklónozás automatizálása PowerPointban az Aspose.Slides Java segítségével&#58; Átfogó útmutató"
+"title": "Alakzatklónozás automatizálása PowerPointban az Aspose.Slides Java segítségével: Átfogó útmutató"
 "url": "/hu/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tạo và lưu biểu đồ tổ chức chuyên nghiệp trong PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, triển khai và khắc phục sự cố."
-"title": "Cách tạo sơ đồ tổ chức bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Cách tạo sơ đồ tổ chức bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/smart-art-diagrams/create-organization-chart-aspose-slides-python/"
 "weight": 1
 ---

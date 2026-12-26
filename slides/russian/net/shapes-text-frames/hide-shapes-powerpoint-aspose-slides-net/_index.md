@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как скрыть определенные фигуры в презентациях PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому пошаговому руководству, чтобы динамически адаптировать слайды."
-"title": "Как скрыть фигуры в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Как скрыть фигуры в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/hide-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

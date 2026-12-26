@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να ενσωματώνετε εύκολα βίντεο σε blobs στις παρουσιάσεις PowerPoint σας με το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την ενσωμάτωση βίντεο και πρακτικές εφαρμογές."
-"title": "Πώς να προσθέσετε ένα βίντεο σε μορφή blob στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να προσθέσετε ένα βίντεο σε μορφή blob στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας πλήρης οδηγός"
 "url": "/el/python-net/images-multimedia/add-video-blob-aspose-slides-python/"
 "weight": 1
 ---

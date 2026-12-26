@@ -1,5 +1,5 @@
 ---
-title: "Mastering Large PowerPoint Presentations&#58; Aspose.Slides for Python"
+title: "Mastering Large PowerPoint Presentations: Aspose.Slides for Python"
 description: "Learn how to efficiently manage and modify large PowerPoint presentations using Aspose.Slides for Python with minimal memory usage."
 date: "2025-04-23"
 weight: 1

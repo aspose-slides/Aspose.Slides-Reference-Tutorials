@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je PowerPoint-presentaties in C# kunt automatiseren door ellipsvormen toe te voegen met Aspose.Slides voor .NET. Stroomlijn je workflow met deze uitgebreide handleiding."
-"title": "C# PowerPoint-automatisering&#58; ellipsvorm toevoegen met Aspose.Slides .NET"
+"title": "C# PowerPoint-automatisering: ellipsvorm toevoegen met Aspose.Slides .NET"
 "url": "/nl/net/shapes-text-frames/powerpoint-automation-csharp-add-ellipse-shape-asposeslides-net/"
 "weight": 1
 ---

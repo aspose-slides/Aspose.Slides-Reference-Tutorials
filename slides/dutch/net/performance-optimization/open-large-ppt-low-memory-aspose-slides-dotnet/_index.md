@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u grote PowerPoint-presentaties efficiënt kunt openen met een laag geheugengebruik met Aspose.Slides voor .NET. Deze handleiding behandelt technieken en best practices voor prestatieoptimalisatie."
-"title": "Hoe u grote PowerPoint-presentaties efficiënt kunt openen met Aspose.Slides voor .NET&#58; oplossing voor weinig geheugen"
+"title": "Hoe u grote PowerPoint-presentaties efficiënt kunt openen met Aspose.Slides voor .NET: oplossing voor weinig geheugen"
 "url": "/nl/net/performance-optimization/open-large-ppt-low-memory-aspose-slides-dotnet/"
 "weight": 1
 ---

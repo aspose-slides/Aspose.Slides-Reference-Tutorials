@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naucz się formatować tabele w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java. Ten przewodnik oferuje instrukcje krok po kroku i przykłady kodu do pobierania i modyfikowania właściwości tabeli programowo."
-"title": "Opanuj formatowanie tabeli w programie PowerPoint za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Opanuj formatowanie tabeli w programie PowerPoint za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/tables/master-powerpoint-table-formatting-aspose-slides-java/"
 "weight": 1
 ---

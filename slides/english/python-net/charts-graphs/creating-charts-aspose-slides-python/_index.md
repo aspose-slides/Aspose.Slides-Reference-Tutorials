@@ -1,5 +1,5 @@
 ---
-title: "Creating Charts in Python with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Creating Charts in Python with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to create and configure stunning charts using Aspose.Slides for Python. Follow this step-by-step guide for effective data visualization in presentations."
 date: "2025-04-23"
 weight: 1

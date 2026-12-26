@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je de rotatiehoek van tekst in PowerPoint-dia's kunt aanpassen met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Tekstkaders roteren in PowerPoint met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Tekstkaders roteren in PowerPoint met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/shapes-text/custom-text-rotation-aspose-slides-python/"
 "weight": 1
 ---

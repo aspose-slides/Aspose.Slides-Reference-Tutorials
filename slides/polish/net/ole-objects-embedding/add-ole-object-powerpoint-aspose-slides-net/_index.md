@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak osadzać obiekty OLE w slajdach programu PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje integrację, zapisywanie formatów i praktyczne zastosowania."
-"title": "Jak osadzać obiekty OLE w programie PowerPoint za pomocą Aspose.Slides .NET&#58; Podręcznik programisty"
+"title": "Jak osadzać obiekty OLE w programie PowerPoint za pomocą Aspose.Slides .NET: Podręcznik programisty"
 "url": "/pl/net/ole-objects-embedding/add-ole-object-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

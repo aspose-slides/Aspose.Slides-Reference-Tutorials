@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tạo bảng PowerPoint bằng Aspose.Slides for Python. Hướng dẫn từng bước này đơn giản hóa quy trình, đảm bảo tính nhất quán trong các bài thuyết trình của bạn."
-"title": "Tạo bảng PowerPoint bằng Aspose.Slides và Python&#58; Hướng dẫn từng bước"
+"title": "Tạo bảng PowerPoint bằng Aspose.Slides và Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/tables/create-powerpoint-tables-aspose-slides-python/"
 "weight": 1
 ---

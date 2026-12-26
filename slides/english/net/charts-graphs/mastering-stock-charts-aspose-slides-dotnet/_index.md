@@ -1,5 +1,5 @@
 ---
-title: "Mastering Stock Charts in Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Mastering Stock Charts in Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to create and customize stock charts using Aspose.Slides .NET with this comprehensive guide. Enhance your financial presentations effectively."
 date: "2025-04-15"
 weight: 1

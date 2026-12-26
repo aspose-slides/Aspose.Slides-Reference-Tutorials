@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何設定 Aspose.Slides for Java 來管理文件目錄、初始化簡報以及有效地格式化投影片。簡化您的簡報建立過程。"
-"title": "Aspose.Slides Java 教學課程&#58;設定、投影片格式與文件管理"
+"title": "Aspose.Slides Java 教學課程:設定、投影片格式與文件管理"
 "url": "/zh-hant/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

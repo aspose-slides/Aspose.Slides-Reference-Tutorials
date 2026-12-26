@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a automatizar la creación de gráficos en PowerPoint con Aspose.Slides para Python. Esta guía abarca la configuración, los gráficos circulares y la integración con hojas de cálculo."
-"title": "Cómo crear gráficos en diapositivas de PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Cómo crear gráficos en diapositivas de PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/charts-graphs/aspose-slides-python-chart-creation/"
 "weight": 1
 ---

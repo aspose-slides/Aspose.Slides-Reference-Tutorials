@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear y personalizar fácilmente gráficos de anillos en presentaciones de PowerPoint con Aspose.Slides para .NET. Mejore su presentación visual de datos con esta guía completa."
-"title": "Cómo crear un gráfico de anillos en PowerPoint con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo crear un gráfico de anillos en PowerPoint con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/charts-graphs/create-doughnut-chart-aspose-slides-dot-net/"
 "weight": 1
 ---

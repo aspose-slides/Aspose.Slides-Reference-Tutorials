@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo các bài thuyết trình PowerPoint hấp dẫn với các điểm đánh dấu hình ảnh tùy chỉnh trong biểu đồ đường bằng Aspose.Slides cho .NET. Nâng cao khả năng trực quan hóa dữ liệu của bạn một cách dễ dàng."
-"title": "Biểu đồ PowerPoint tùy chỉnh trong .NET bằng Aspose.Slides&#58; Thêm Đánh dấu Hình ảnh vào Biểu đồ Đường"
+"title": "Biểu đồ PowerPoint tùy chỉnh trong .NET bằng Aspose.Slides: Thêm Đánh dấu Hình ảnh vào Biểu đồ Đường"
 "url": "/vi/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

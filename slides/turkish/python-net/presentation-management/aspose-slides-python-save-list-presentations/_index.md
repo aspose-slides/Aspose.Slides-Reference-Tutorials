@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides sunumlarını ve liste dosyalarını Python ile bir dizine nasıl kaydedeceğinizi öğrenin. Sunum yönetimi becerilerinizi geliştirin."
-"title": "Aspose.Slides Python&#58; Sunumları Etkili Şekilde Nasıl Kaydedebilir ve Listeleyebilirsiniz"
+"title": "Aspose.Slides Python: Sunumları Etkili Şekilde Nasıl Kaydedebilir ve Listeleyebilirsiniz"
 "url": "/tr/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как эффективно добавлять и настраивать текст на слайдах с помощью Aspose.Slides для .NET, улучшая свои презентации и экономя время."
-"title": "Мастерство создания слайдов&#58; добавление и настройка текста в слайды .NET с помощью Aspose.Slides для .NET"
+"title": "Мастерство создания слайдов: добавление и настройка текста в слайды .NET с помощью Aspose.Slides для .NET"
 "url": "/ru/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách áp dụng hiệu ứng vát cho hình dạng trong PowerPoint bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn từng bước này để cải thiện slide của bạn."
-"title": "Cải thiện bài thuyết trình PowerPoint với Aspose.Slides .NET&#58; Áp dụng hiệu ứng vát cho hình dạng"
+"title": "Cải thiện bài thuyết trình PowerPoint với Aspose.Slides .NET: Áp dụng hiệu ứng vát cho hình dạng"
 "url": "/vi/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

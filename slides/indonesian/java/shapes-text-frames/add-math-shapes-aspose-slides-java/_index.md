@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengintegrasikan bentuk matematika ke dalam slide PowerPoint dengan mudah dengan Aspose.Slides untuk Java, yang akan menyempurnakan presentasi Anda."
-"title": "Meningkatkan Presentasi&#58; Menambahkan Bentuk Matematika ke Slide Menggunakan Aspose.Slides untuk Java"
+"title": "Meningkatkan Presentasi: Menambahkan Bentuk Matematika ke Slide Menggunakan Aspose.Slides untuk Java"
 "url": "/id/java/shapes-text-frames/add-math-shapes-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak přepínat ovládací prvky médií v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Zvyšte zapojení publika a zefektivnite své prezentace."
-"title": "Zvládnutí ovládání médií v PowerPointu s Aspose.Slides .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí ovládání médií v PowerPointu s Aspose.Slides .NET: Komplexní průvodce"
 "url": "/cs/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

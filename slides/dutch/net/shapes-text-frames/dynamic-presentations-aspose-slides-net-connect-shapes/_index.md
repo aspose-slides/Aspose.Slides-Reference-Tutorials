@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u vormen dynamisch kunt verbinden en toevoegen met Aspose.Slides voor .NET. Verbeter uw presentaties met nauwkeurige vormverbindingen."
-"title": "Vormen verbinden in Aspose.Slides .NET&#58; dynamische presentatietechnieken"
+"title": "Vormen verbinden in Aspose.Slides .NET: dynamische presentatietechnieken"
 "url": "/nl/net/shapes-text-frames/dynamic-presentations-aspose-slides-net-connect-shapes/"
 "weight": 1
 ---

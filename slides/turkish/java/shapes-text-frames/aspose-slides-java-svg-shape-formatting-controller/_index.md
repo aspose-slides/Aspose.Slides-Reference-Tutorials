@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Sunum tasarımı üzerinde hassas kontrol için Aspose.Slides'ı kullanarak Java'da özel SVG şekil biçimlendirmesini nasıl uygulayacağınızı öğrenin. Bu kapsamlı kılavuzla Java uygulamalarınızı geliştirin."
-"title": "Aspose.Slides&#58;ı Kullanarak Java'da Özel SVG Şekil Biçimlendirmesi&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Java'da Özel SVG Şekil Biçimlendirmesi: Tam Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

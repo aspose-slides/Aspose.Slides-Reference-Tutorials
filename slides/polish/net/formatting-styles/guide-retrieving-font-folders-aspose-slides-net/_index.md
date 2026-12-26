@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak efektywnie zarządzać katalogami czcionek za pomocą Aspose.Slides dla platformy .NET, zapewniając spójny wygląd prezentacji w różnych systemach."
-"title": "Jak odzyskać foldery czcionek w Aspose.Slides dla .NET&#58; Kompletny przewodnik"
+"title": "Jak odzyskać foldery czcionek w Aspose.Slides dla .NET: Kompletny przewodnik"
 "url": "/pl/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

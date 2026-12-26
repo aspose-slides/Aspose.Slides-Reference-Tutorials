@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi slide tertentu dari presentasi ke PDF menggunakan Aspose.Slides for .NET. Ikuti panduan terperinci kami dan tingkatkan pembagian selektif."
-"title": "Mengonversi Slide Tertentu ke PDF Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengonversi Slide Tertentu ke PDF Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/export-conversion/convert-specific-slides-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

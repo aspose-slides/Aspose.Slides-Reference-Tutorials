@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "PowerPoint slaytlarını resim olarak işlemek ve gömülü yazı tiplerini kolayca yönetmek için Aspose.Slides for .NET'i nasıl kullanacağınızı öğrenin. C# uygulamalarınızı bugün geliştirin."
-"title": "Aspose.Slides for .NET&#58; PowerPoint Slaytlarını Oluşturun ve Yazı Tiplerini Etkili Şekilde Yönetin"
+"title": "Aspose.Slides for .NET: PowerPoint Slaytlarını Oluşturun ve Yazı Tiplerini Etkili Şekilde Yönetin"
 "url": "/tr/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

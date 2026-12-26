@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng cách thành thạo sửa đổi phông chữ bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn này để cải thiện khả năng đọc và tương tác."
-"title": "Làm chủ phông chữ PowerPoint&#58; Hướng dẫn toàn diện về cách sửa đổi đoạn văn bằng Aspose.Slides .NET"
+"title": "Làm chủ phông chữ PowerPoint: Hướng dẫn toàn diện về cách sửa đổi đoạn văn bằng Aspose.Slides .NET"
 "url": "/vi/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u grafieken in PowerPoint-presentaties kunt maken en verbeteren met Aspose.Slides voor .NET. Deze handleiding behandelt het maken van grafieken, gegevensmanipulatie en visualisatietechnieken."
-"title": "Maak en verbeter PowerPoint-grafieken met Aspose.Slides voor .NET&#58; een complete gids"
+"title": "Maak en verbeter PowerPoint-grafieken met Aspose.Slides voor .NET: een complete gids"
 "url": "/nl/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

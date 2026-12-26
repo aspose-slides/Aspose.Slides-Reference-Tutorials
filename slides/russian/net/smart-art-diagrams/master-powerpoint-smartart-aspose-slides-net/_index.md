@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как автоматизировать и оптимизировать презентации PowerPoint, изменяя графику SmartArt с помощью мощной библиотеки Aspose.Slides .NET."
-"title": "Автоматизация изменения PowerPoint SmartArt с помощью Aspose.Slides .NET&#58; Полное руководство"
+"title": "Автоматизация изменения PowerPoint SmartArt с помощью Aspose.Slides .NET: Полное руководство"
 "url": "/ru/net/smart-art-diagrams/master-powerpoint-smartart-aspose-slides-net/"
 "weight": 1
 ---

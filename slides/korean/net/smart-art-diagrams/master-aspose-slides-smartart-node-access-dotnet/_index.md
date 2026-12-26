@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 SmartArt 노드에 액세스하고 조작하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제, 그리고 모범 사례를 다룹니다."
-"title": ".NET에서 SmartArt 노드 액세스를 위한 Aspose.Slides 마스터하기&#58; 종합 가이드"
+"title": ".NET에서 SmartArt 노드 액세스를 위한 Aspose.Slides 마스터하기: 종합 가이드"
 "url": "/ko/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

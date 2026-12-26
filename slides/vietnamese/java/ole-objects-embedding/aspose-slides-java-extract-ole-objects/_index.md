@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để trích xuất các đối tượng OLE từ các slide PowerPoint, tối ưu hóa quy trình làm việc của bạn với các tệp nhúng và nâng cao khả năng quản lý bản trình bày."
-"title": "Aspose.Slides Java&#58; Trích xuất và quản lý các đối tượng OLE từ các bài thuyết trình PowerPoint"
+"title": "Aspose.Slides Java: Trích xuất và quản lý các đối tượng OLE từ các bài thuyết trình PowerPoint"
 "url": "/vi/java/ole-objects-embedding/aspose-slides-java-extract-ole-objects/"
 "weight": 1
 ---

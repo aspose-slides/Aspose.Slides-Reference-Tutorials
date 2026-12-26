@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a conectar formas usando conectores con Aspose.Slides para Java, mejorando sus presentaciones de PowerPoint mediante programación."
-"title": "Domine Aspose.Slides Java&#58; Conecte formas en PowerPoint de manera eficiente"
+"title": "Domine Aspose.Slides Java: Conecte formas en PowerPoint de manera eficiente"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

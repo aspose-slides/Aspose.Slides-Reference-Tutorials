@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u presentaties efficiënt kunt opslaan en afbeeldingen kunt extraheren met Aspose.Slides voor .NET. Verbeter uw workflow met krachtig, geautomatiseerd presentatiebeheer."
-"title": "Beheer presentaties met Aspose.Slides voor .NET&#58; afbeeldingen opslaan en extraheren uit PowerPoint-bestanden"
+"title": "Beheer presentaties met Aspose.Slides voor .NET: afbeeldingen opslaan en extraheren uit PowerPoint-bestanden"
 "url": "/nl/net/master-slides-templates/aspose-slides-net-save-extract-images/"
 "weight": 1
 ---

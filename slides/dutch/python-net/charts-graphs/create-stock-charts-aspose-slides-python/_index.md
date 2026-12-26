@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u effectieve aandelengrafieken maakt met de Aspose.Slides-bibliotheek voor Python. Deze handleiding behandelt de installatie, het aanpassen van grafieken en praktische toepassingen."
-"title": "Maak aandelengrafieken in Python met Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Maak aandelengrafieken in Python met Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

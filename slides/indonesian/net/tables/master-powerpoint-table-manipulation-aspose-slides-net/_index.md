@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan manipulasi tabel di PowerPoint menggunakan Aspose.Slides untuk .NET, termasuk teknik penyiapan, akses, dan modifikasi."
-"title": "Otomatisasi Manipulasi Tabel PowerPoint dengan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Otomatisasi Manipulasi Tabel PowerPoint dengan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables/master-powerpoint-table-manipulation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come nascondere titoli, assi, legende e linee della griglia dei grafici utilizzando Aspose.Slides per .NET. Personalizza l'aspetto delle serie con marcatori e stili di linea."
-"title": "Personalizzazione del grafico principale in Aspose.Slides .NET&#58; nascondere e migliorare gli elementi del grafico"
+"title": "Personalizzazione del grafico principale in Aspose.Slides .NET: nascondere e migliorare gli elementi del grafico"
 "url": "/it/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

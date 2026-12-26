@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Comparisons in Java with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Mastering Slide Comparisons in Java with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to compare slide masters across presentations using Aspose.Slides for Java. Ensure consistency and uniformity in your PowerPoint designs with this detailed tutorial."
 date: "2025-04-18"
 weight: 1

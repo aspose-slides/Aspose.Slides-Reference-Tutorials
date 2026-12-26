@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να ενσωματώνετε απρόσκοπτα καρέ βίντεο σε διαφάνειες PowerPoint με το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει όλα τα βήματα, από την εγκατάσταση έως την υλοποίηση."
-"title": "Πώς να ενσωματώσετε καρέ βίντεο σε διαφάνειες του PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Πώς να ενσωματώσετε καρέ βίντεο σε διαφάνειες του PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/images-multimedia/embed-video-aspose-slides-python/"
 "weight": 1
 ---

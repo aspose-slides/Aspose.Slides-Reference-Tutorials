@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak skutecznie tworzyć schematy organizacyjne za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurowanie, dodawanie SmartArt i dostosowywanie układów w C#."
-"title": "Tworzenie schematów organizacyjnych przy użyciu Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie schematów organizacyjnych przy użyciu Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/smart-art-diagrams/create-organization-chart-aspose-slides-net/"
 "weight": 1
 ---

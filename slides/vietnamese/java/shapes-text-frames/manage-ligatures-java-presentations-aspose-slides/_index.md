@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Quản lý chữ ghép trong các bài thuyết trình Java bằng Aspose.Slides for Java. Tìm hiểu cách bật hoặc tắt chữ ghép phông chữ khi xuất dưới dạng HTML."
-"title": "Quản lý các chữ ghép trong các bài thuyết trình Java&#58; Hướng dẫn về Aspose.Slides"
+"title": "Quản lý các chữ ghép trong các bài thuyết trình Java: Hướng dẫn về Aspose.Slides"
 "url": "/vi/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

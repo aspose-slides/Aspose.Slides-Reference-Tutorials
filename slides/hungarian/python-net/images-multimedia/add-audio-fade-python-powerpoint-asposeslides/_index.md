@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan adhatsz hozzá dinamikus hangeffekteket a PowerPoint-bemutatókhoz az Aspose.Slides Pythonhoz való használatával. Ez az útmutató mindent lefed a beállítástól a megvalósításig."
-"title": "PowerPoint prezentációk javítása&#51; Hangfelvétel hozzáadása az Aspose.Slides for Python használatával"
+"title": "PowerPoint prezentációk javítása: Hangfelvétel hozzáadása az Aspose.Slides for Python használatával"
 "url": "/hu/python-net/images-multimedia/add-audio-fade-python-powerpoint-asposeslides/"
 "weight": 1
 ---

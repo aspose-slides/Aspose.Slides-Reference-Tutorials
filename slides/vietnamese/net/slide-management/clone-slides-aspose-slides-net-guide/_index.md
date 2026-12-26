@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách sao chép các slide trong cùng một bản trình bày bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách sao chép slide trong PowerPoint bằng Aspose.Slides .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách sao chép slide trong PowerPoint bằng Aspose.Slides .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/slide-management/clone-slides-aspose-slides-net-guide/"
 "weight": 1
 ---

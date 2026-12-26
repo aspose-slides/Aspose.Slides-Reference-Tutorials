@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการบันทึกงานนำเสนอและแยกภาพอย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET ปรับปรุงเวิร์กโฟลว์ของคุณด้วยการจัดการงานนำเสนออัตโนมัติอันทรงพลัง"
-"title": "จัดการการนำเสนออย่างมืออาชีพด้วย Aspose.Slides สำหรับ .NET&#58; บันทึกและแยกภาพจากไฟล์ PowerPoint"
+"title": "จัดการการนำเสนออย่างมืออาชีพด้วย Aspose.Slides สำหรับ .NET: บันทึกและแยกภาพจากไฟล์ PowerPoint"
 "url": "/th/net/master-slides-templates/aspose-slides-net-save-extract-images/"
 "weight": 1
 ---

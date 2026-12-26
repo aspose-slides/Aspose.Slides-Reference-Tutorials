@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint şekillerini ölçeklenebilir vektör grafiklerine (SVG) nasıl dönüştüreceğinizi öğrenin. Java projelerinizi etkili SVG dönüşümüyle geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint Şekillerini SVG'ye Dönüştürme Tam Bir Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint Şekillerini SVG'ye Dönüştürme Tam Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/convert-powerpoint-shapes-svg-aspose-slides-java/"
 "weight": 1
 ---

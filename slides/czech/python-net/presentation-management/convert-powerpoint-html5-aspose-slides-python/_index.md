@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Naučte se, jak převést prezentace v PowerPointu do interaktivního HTML5 s poznámkami a komentáři pomocí Aspose.Slides pro Python. Ideální pro pedagogy, marketéry a technické nadšence."
-"title": "Komplexní průvodce&#58; Převod PowerPointu do HTML5 pomocí Aspose.Slides v Pythonu"
+"title": "Komplexní průvodce: Převod PowerPointu do HTML5 pomocí Aspose.Slides v Pythonu"
 "url": "/cs/python-net/presentation-management/convert-powerpoint-html5-aspose-slides-python/"
 "weight": 1
 ---

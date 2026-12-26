@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyematkan video ke dalam presentasi PowerPoint Anda menggunakan Aspose.Slides for .NET dengan kontrol ActiveX. Panduan ini menyediakan petunjuk langkah demi langkah untuk integrasi konten multimedia yang lancar."
-"title": "Sematkan Video di PowerPoint Menggunakan Aspose.Slides dan Kontrol ActiveX&#58; Panduan Langkah demi Langkah"
+"title": "Sematkan Video di PowerPoint Menggunakan Aspose.Slides dan Kontrol ActiveX: Panduan Langkah demi Langkah"
 "url": "/id/net/images-multimedia/embed-videos-powerpoint-aspose-slides-activex/"
 "weight": 1
 ---

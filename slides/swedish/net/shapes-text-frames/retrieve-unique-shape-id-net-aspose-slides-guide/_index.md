@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
-"description": "Lär dig hur du programmatiskt hämtar unika form-ID&#58;n i PowerPoint-presentationer med Aspose.Slides för .NET. Följ den här omfattande guiden för att förbättra dina färdigheter i presentationshantering."
-"title": "Så här hämtar du unika form-ID&#58;n i .NET med hjälp av Aspose.Slides - en steg-för-steg-guide"
+"description": "Lär dig hur du programmatiskt hämtar unika form-ID:n i PowerPoint-presentationer med Aspose.Slides för .NET. Följ den här omfattande guiden för att förbättra dina färdigheter i presentationshantering."
+"title": "Så här hämtar du unika form-ID:n i .NET med hjälp av Aspose.Slides - en steg-för-steg-guide"
 "url": "/sv/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

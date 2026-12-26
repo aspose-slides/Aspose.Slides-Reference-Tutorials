@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan hozhatsz létre, érhetsz el és módosíthatsz PowerPoint prezentációkat az Aspose.Slides Java verziójával ezzel a lépésről lépésre haladó útmutatóval. Tökéletes jelentéskészítés vagy üzleti irányítópultok automatizálásához."
-"title": "Aspose.Slides Java elsajátítása&#58; prezentációk hatékony készítése és fejlesztése"
+"title": "Aspose.Slides Java elsajátítása: prezentációk hatékony készítése és fejlesztése"
 "url": "/hu/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

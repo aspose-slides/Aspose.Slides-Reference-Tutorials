@@ -1,5 +1,5 @@
 ---
-title: "How to Compress Images in PowerPoint using Aspose.Slides Python&#58; A Step-by-Step Guide"
+title: "How to Compress Images in PowerPoint using Aspose.Slides Python: A Step-by-Step Guide"
 description: "Learn how to efficiently compress images in PowerPoint presentations using Aspose.Slides for Python. Reduce file sizes and enhance performance."
 date: "2025-04-23"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "学习如何使用 Aspose.Slides for .NET 创建动态圆环图。请按照本指南获取分步说明，包括设置和高级功能。"
-"title": "分步指南&#58;使用 Aspose.Slides .NET 创建甜甜圈图 | 图表和图形"
+"title": "分步指南:使用 Aspose.Slides .NET 创建甜甜圈图 | 图表和图形"
 "url": "/zh/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

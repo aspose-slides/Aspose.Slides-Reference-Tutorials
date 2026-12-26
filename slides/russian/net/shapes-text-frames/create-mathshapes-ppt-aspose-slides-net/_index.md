@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как интегрировать сложные математические уравнения в презентации PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому всеобъемлющему руководству, чтобы улучшить свои слайды."
-"title": "Создание математических фигур в PowerPoint с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Создание математических фигур в PowerPoint с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/create-mathshapes-ppt-aspose-slides-net/"
 "weight": 1
 ---

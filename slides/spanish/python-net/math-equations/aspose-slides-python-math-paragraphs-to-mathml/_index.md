@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a usar Aspose.Slides para Python para crear párrafos matemáticos y exportarlos como MathML eficientemente. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Exportar párrafos matemáticos a MathML con Aspose.Slides en Python&#58; una guía completa"
+"title": "Exportar párrafos matemáticos a MathML con Aspose.Slides en Python: una guía completa"
 "url": "/es/python-net/math-equations/aspose-slides-python-math-paragraphs-to-mathml/"
 "weight": 1
 ---

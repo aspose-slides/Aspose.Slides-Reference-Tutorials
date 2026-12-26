@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara membandingkan slide master antar presentasi PowerPoint secara efisien menggunakan Aspose.Slides untuk Python. Sederhanakan pengelolaan dokumen Anda dengan panduan lengkap ini."
-"title": "Perbandingan Master Slide dalam Python Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Perbandingan Master Slide dalam Python Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/formatting-styles/master-slide-comparison-aspose-slides-python-guide/"
 "weight": 1
 ---

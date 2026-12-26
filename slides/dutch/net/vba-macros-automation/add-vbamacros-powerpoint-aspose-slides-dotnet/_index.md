@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u PowerPoint-presentaties kunt automatiseren met VBA-macro's met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, het toevoegen van modules en het opslaan van uw presentatie met macro's."
-"title": "VBA-macro's toevoegen aan PowerPoint met Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "VBA-macro's toevoegen aan PowerPoint met Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/vba-macros-automation/add-vbamacros-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

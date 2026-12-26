@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer SVG-afbeeldingen omzetten naar bewerkbare vormen met Aspose.Slides voor Java. Leer stap voor stap met codevoorbeelden en optimalisatietips."
-"title": "SVG converteren naar vormen in Aspose.Slides Java&#58; een complete gids"
+"title": "SVG converteren naar vormen in Aspose.Slides Java: een complete gids"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

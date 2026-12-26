@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides 和 Python 修改 PowerPoint 中的 TextBox 文字、按鈕標題和圖片。利用互動元素增強您的簡報效果。"
-"title": "掌握 Python 的 Aspose.Slides&#58;輕鬆修改 PowerPoint ActiveX 控制項"
+"title": "掌握 Python 的 Aspose.Slides:輕鬆修改 PowerPoint ActiveX 控制項"
 "url": "/zh-hant/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

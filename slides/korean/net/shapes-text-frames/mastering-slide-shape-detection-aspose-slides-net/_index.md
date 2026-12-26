@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 특정 도형을 자동으로 찾는 방법을 알아보세요. 포괄적인 가이드를 통해 문서 관리 능력을 향상시키세요."
-"title": "Aspose.Slides for .NET을 사용하여 슬라이드 모양 감지 마스터하기&#58; 대체 텍스트로 모양 찾기"
+"title": "Aspose.Slides for .NET을 사용하여 슬라이드 모양 감지 마스터하기: 대체 텍스트로 모양 찾기"
 "url": "/ko/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

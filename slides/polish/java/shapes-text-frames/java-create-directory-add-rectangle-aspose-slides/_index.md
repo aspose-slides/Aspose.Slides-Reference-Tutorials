@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak tworzyć katalogi i dodawać kształty prostokątów w prezentacjach Java przy użyciu Aspose.Slides. Ten przewodnik krok po kroku obejmuje wymagania wstępne, implementację i najlepsze praktyki."
-"title": "Java&#58; Tworzenie katalogu i dodawanie kształtu prostokąta za pomocą Aspose.Slides | Kompleksowy przewodnik"
+"title": "Java: Tworzenie katalogu i dodawanie kształtu prostokąta za pomocą Aspose.Slides | Kompleksowy przewodnik"
 "url": "/pl/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

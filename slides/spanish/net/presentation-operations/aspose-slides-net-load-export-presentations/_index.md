@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a usar Aspose.Slides para .NET para gestionar presentaciones con fuentes personalizadas, generar miniaturas y exportar a PDF/XPS. Ideal para garantizar la coherencia entre plataformas."
-"title": "Domine Aspose.Slides .NET®&#58; Cargue y exporte presentaciones de manera eficiente con fuentes personalizadas"
+"title": "Domine Aspose.Slides .NET®: Cargue y exporte presentaciones de manera eficiente con fuentes personalizadas"
 "url": "/es/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как легко преобразовать заметки к слайдам PowerPoint в PDF-файлы с помощью Aspose.Slides для Java. Оптимизируйте свой рабочий процесс с помощью этого пошагового руководства."
-"title": "Конвертируйте заметки PowerPoint в PDF с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Конвертируйте заметки PowerPoint в PDF с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/export-conversion/convert-ppt-notes-to-pdf-aspose-slides-java/"
 "weight": 1
 ---

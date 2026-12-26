@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menggunakan Aspose.Slides for .NET untuk menampilkan slide PowerPoint sebagai gambar dan mengelola font yang disematkan dengan mudah. Tingkatkan aplikasi C# Anda hari ini."
-"title": "Aspose.Slides untuk .NET&#58; Render Slide PowerPoint dan Kelola Font Secara Efektif"
+"title": "Aspose.Slides untuk .NET: Render Slide PowerPoint dan Kelola Font Secara Efektif"
 "url": "/id/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

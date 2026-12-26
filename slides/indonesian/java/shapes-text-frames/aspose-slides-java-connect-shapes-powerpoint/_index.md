@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menghubungkan bentuk menggunakan konektor dengan Aspose.Slides untuk Java, menyempurnakan presentasi PowerPoint Anda secara terprogram."
-"title": "Kuasai Aspose.Slides Java&#58; Hubungkan Bentuk di PowerPoint Secara Efisien"
+"title": "Kuasai Aspose.Slides Java: Hubungkan Bentuk di PowerPoint Secara Efisien"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

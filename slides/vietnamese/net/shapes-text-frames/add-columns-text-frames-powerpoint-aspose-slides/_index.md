@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thêm cột vào khung văn bản trong PowerPoint một cách dễ dàng bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến triển khai."
-"title": "Cách Thêm Cột Vào Khung Văn Bản Trong PowerPoint Sử Dụng Aspose.Slides Cho .NET&#58; Hướng Dẫn Toàn Diện"
+"title": "Cách Thêm Cột Vào Khung Văn Bản Trong PowerPoint Sử Dụng Aspose.Slides Cho .NET: Hướng Dẫn Toàn Diện"
 "url": "/vi/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

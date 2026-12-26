@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 프레임에 열을 쉽게 추가하는 방법을 알아보세요. 이 가이드에서는 설정부터 구현까지 모든 것을 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 프레임에 열을 추가하는 방법&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 프레임에 열을 추가하는 방법: 종합 가이드"
 "url": "/ko/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

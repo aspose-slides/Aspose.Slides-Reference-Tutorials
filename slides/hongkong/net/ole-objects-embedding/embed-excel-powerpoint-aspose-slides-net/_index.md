@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 Excel 電子表格無縫嵌入到 PowerPoint 簡報中。請按照這個詳細的指南來增強您的幻燈片效果。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入 Excel&#58;逐步指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入 Excel:逐步指南"
 "url": "/zh-hant/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan konvertálhatsz könnyedén PowerPoint prezentációkat videoképkockákká az Aspose.Slides for Java segítségével. Ez a részletes útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
-"title": "PowerPoint videókeretekké konvertálása Aspose.Slides Java használatával&#58; Átfogó útmutató"
+"title": "PowerPoint videókeretekké konvertálása Aspose.Slides Java használatával: Átfogó útmutató"
 "url": "/hu/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

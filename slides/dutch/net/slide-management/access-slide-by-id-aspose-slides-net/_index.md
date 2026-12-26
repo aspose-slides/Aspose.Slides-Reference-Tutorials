@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u efficiënt dia's kunt ophalen en bewerken op basis van hun unieke ID's in PowerPoint-presentaties met Aspose.Slides voor .NET."
-"title": "Toegang tot dia's op ID in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Toegang tot dia's op ID in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

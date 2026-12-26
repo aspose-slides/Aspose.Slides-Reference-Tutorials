@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak tworzyć i dostosowywać grafiki SmartArt za pomocą Aspose.Slides dla Java. Ten przewodnik obejmuje konfigurację, dostosowywanie i zapisywanie prezentacji."
-"title": "Master Aspose.Slides Java&#58; Twórz i dostosowuj SmartArt w prezentacjach"
+"title": "Master Aspose.Slides Java: Twórz i dostosowuj SmartArt w prezentacjach"
 "url": "/pl/java/smart-art-diagrams/aspose-slides-java-smartart-tutorial/"
 "weight": 1
 ---

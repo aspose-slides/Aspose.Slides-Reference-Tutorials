@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan teheted PowerPoint-bemutatóidat írásvédetté az Aspose.Slides segítségével Pythonban. Védd hatékonyan a dokumentumokat, és akadályozd meg a jogosulatlan szerkesztéseket."
-"title": "PowerPoint-bemutatók védelme&#58; Aspose.Slides csak olvasható oktatóanyag Pythonhoz"
+"title": "PowerPoint-bemutatók védelme: Aspose.Slides csak olvasható oktatóanyag Pythonhoz"
 "url": "/hu/python-net/security-protection/protect-powerpoint-aspose-slides-read-only-tutorial/"
 "weight": 1
 ---

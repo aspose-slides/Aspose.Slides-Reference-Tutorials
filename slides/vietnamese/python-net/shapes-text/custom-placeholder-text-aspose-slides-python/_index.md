@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách thêm và tùy chỉnh văn bản giữ chỗ trong bản trình bày PowerPoint bằng Aspose.Slides cho Python, tăng cường tính tương tác và thương hiệu."
-"title": "Văn bản giữ chỗ tùy chỉnh trong PowerPoint sử dụng Aspose.Slides cho Python&#58; Hướng dẫn đầy đủ"
+"title": "Văn bản giữ chỗ tùy chỉnh trong PowerPoint sử dụng Aspose.Slides cho Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/shapes-text/custom-placeholder-text-aspose-slides-python/"
 "weight": 1
 ---

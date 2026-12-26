@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile PowerPoint sunumlarında dikdörtgenlerin oluşturulmasını nasıl otomatikleştireceğinizi öğrenin. Slayt gösterilerinizi zahmetsizce geliştirin."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Dikdörtgen Oluşturma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Dikdörtgen Oluşturma: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/create-rectangle-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

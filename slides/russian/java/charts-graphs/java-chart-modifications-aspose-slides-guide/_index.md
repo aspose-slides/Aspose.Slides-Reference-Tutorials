@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как изменять диаграммы в презентациях PowerPoint с помощью Aspose.Slides для Java. Это руководство охватывает настройку, изменение данных и многое другое."
-"title": "Мастерство модификации диаграмм Java&#58; полное руководство по использованию Aspose.Slides для Java"
+"title": "Мастерство модификации диаграмм Java: полное руководство по использованию Aspose.Slides для Java"
 "url": "/ru/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

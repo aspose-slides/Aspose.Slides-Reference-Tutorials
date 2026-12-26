@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du lägger till och tar bort videotexter med Aspose.Slides för .NET. Förbättra dina presentationer med lättillgängligt och engagerande innehåll."
-"title": "Lägga till och ta bort videotexter i Aspose.Slides .NET &#5; En omfattande guide"
+"title": "Lägga till och ta bort videotexter i Aspose.Slides .NET: En omfattande guide"
 "url": "/sv/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

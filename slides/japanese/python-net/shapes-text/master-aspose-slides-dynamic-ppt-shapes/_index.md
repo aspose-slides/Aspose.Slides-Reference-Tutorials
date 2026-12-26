@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint スライドに動的な図形を作成し、スタイルを設定する方法を学びます。カスタムの塗りつぶし、線、テキストでプレゼンテーションを魅力的に演出します。"
-"title": "ダイナミックなPowerPoint図形のためのマスターAspose.Slides&#58; Pythonでスライドを作成し、スタイルを設定する"
+"title": "ダイナミックなPowerPoint図形のためのマスターAspose.Slides: Pythonでスライドを作成し、スタイルを設定する"
 "url": "/ja/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

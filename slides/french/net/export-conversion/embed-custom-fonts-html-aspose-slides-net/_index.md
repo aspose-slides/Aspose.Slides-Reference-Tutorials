@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à intégrer des polices personnalisées dans des fichiers HTML de présentations PowerPoint avec Aspose.Slides pour .NET. Assurez une typographie cohérente et améliorez vos présentations web."
-"title": "Intégrer des polices personnalisées dans HTML à l'aide d'Aspose.Slides pour .NET &#58; un guide étape par étape"
+"title": "Intégrer des polices personnalisées dans HTML à l'aide d'Aspose.Slides pour .NET: un guide étape par étape"
 "url": "/fr/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

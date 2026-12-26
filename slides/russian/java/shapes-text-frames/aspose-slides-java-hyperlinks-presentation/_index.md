@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как добавлять и форматировать гиперссылки в презентациях PowerPoint с помощью Aspose.Slides для Java, повышая интерактивность с помощью понятных шагов."
-"title": "Мастер Aspose.Slides для Java&#58; Добавление гиперссылок в презентации"
+"title": "Мастер Aspose.Slides для Java: Добавление гиперссылок в презентации"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

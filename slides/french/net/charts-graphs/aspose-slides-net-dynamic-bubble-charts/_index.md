@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à créer des graphiques à bulles dynamiques avec Aspose.Slides pour .NET. Ce guide couvre l'installation, la configuration et les applications concrètes."
-"title": "Graphiques à bulles dynamiques dans .NET avec Aspose.Slides &#58; un guide complet"
+"title": "Graphiques à bulles dynamiques dans .NET avec Aspose.Slides: un guide complet"
 "url": "/fr/net/charts-graphs/aspose-slides-net-dynamic-bubble-charts/"
 "weight": 1
 ---

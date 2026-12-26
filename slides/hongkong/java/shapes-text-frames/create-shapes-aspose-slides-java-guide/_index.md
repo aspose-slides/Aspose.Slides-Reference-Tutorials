@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "掌握使用 Aspose.Slides for Java 在簡報中創作和自訂形狀的藝術。了解如何新增形狀、配置幾何路徑以及有效地保存您的工作。"
-"title": "使用 Aspose.Slides for Java 建立形狀&#58;客製化示範設計完整指南"
+"title": "使用 Aspose.Slides for Java 建立形狀:客製化示範設計完整指南"
 "url": "/zh-hant/java/shapes-text-frames/create-shapes-aspose-slides-java-guide/"
 "weight": 1
 ---

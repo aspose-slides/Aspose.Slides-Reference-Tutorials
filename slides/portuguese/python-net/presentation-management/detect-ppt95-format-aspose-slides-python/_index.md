@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a identificar formatos antigos do PowerPoint (PPT95) usando o Aspose.Slides para Python. Este guia aborda configuração, implementação e aplicações práticas."
-"title": "Detectar o formato PPT95 em Python usando Aspose.Slides&#58; um guia passo a passo"
+"title": "Detectar o formato PPT95 em Python usando Aspose.Slides: um guia passo a passo"
 "url": "/pt/python-net/presentation-management/detect-ppt95-format-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Extract Fonts from PowerPoint Using Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "Extract Fonts from PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently extract fonts from PowerPoint presentations using Aspose.Slides for Java. This guide covers loading files, extracting font data, and practical applications."
 date: "2025-04-18"
 weight: 1

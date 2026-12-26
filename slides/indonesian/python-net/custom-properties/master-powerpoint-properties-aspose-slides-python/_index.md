@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengelola dan menyesuaikan properti dokumen PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup cara membaca, memodifikasi, dan menyimpan metadata secara efisien."
-"title": "Menguasai Properti PowerPoint dengan Aspose.Slides di Python&#58; Panduan Lengkap"
+"title": "Menguasai Properti PowerPoint dengan Aspose.Slides di Python: Panduan Lengkap"
 "url": "/id/python-net/custom-properties/master-powerpoint-properties-aspose-slides-python/"
 "weight": 1
 ---

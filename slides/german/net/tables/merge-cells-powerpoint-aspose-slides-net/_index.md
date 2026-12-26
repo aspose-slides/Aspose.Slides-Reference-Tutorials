@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie Zellen in PowerPoint-Tabellen mit Aspose.Slides .NET zusammenführen, um das Präsentationsdesign zu verbessern. Diese Anleitung behandelt Einrichtung, Implementierung und bewährte Methoden."
-"title": "So führen Sie Zellen in PowerPoint-Tabellen mit Aspose.Slides .NET zusammen&#58; Ein umfassender Leitfaden"
+"title": "So führen Sie Zellen in PowerPoint-Tabellen mit Aspose.Slides .NET zusammen: Ein umfassender Leitfaden"
 "url": "/de/net/tables/merge-cells-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

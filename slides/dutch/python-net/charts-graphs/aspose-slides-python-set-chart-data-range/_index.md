@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u grafiekgegevensbereiken in PowerPoint-presentaties dynamisch kunt bijwerken met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, implementatie en optimalisatie."
-"title": "Hoe u een grafiekgegevensbereik in PowerPoint instelt met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Hoe u een grafiekgegevensbereik in PowerPoint instelt met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

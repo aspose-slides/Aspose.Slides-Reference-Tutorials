@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "เรียนรู้วิธีการเข้าถึงและจัดการเอฟเฟ็กต์แอนิเมชันรูปร่างในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python คู่มือนี้ครอบคลุมทุกอย่างตั้งแต่การตั้งค่าไปจนถึงการใช้งานจริง"
-"title": "การเข้าถึงเอฟเฟกต์แอนิเมชันรูปร่างใน Python ด้วย Aspose.Slides&#58; คู่มือฉบับสมบูรณ์"
+"title": "การเข้าถึงเอฟเฟกต์แอนิเมชันรูปร่างใน Python ด้วย Aspose.Slides: คู่มือฉบับสมบูรณ์"
 "url": "/th/python-net/animations-transitions/mastering-aspose-slides-access-shape-animation-python/"
 "weight": 1
 ---

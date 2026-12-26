@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách lập trình tải, truy cập và hiển thị các điểm dữ liệu biểu đồ trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cài đặt, thiết lập và ví dụ về mã."
-"title": "Tải và Hiển thị Dữ liệu Biểu đồ Sử dụng Aspose.Slides .NET&#58; Hướng dẫn Toàn diện"
+"title": "Tải và Hiển thị Dữ liệu Biểu đồ Sử dụng Aspose.Slides .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/charts-graphs/load-display-chart-data-aspose-slides-net/"
 "weight": 1
 ---

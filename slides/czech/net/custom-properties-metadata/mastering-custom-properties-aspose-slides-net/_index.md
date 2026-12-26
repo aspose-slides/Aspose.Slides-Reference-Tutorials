@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak efektivně spravovat vlastní vlastnosti dokumentů pomocí Aspose.Slides pro .NET a vylepšit tak své prezentace v PowerPointu. Postupujte podle tohoto podrobného návodu pro bezproblémovou integraci a správu."
-"title": "Zvládnutí vlastních vlastností dokumentů v Aspose.Slides pro .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí vlastních vlastností dokumentů v Aspose.Slides pro .NET: Komplexní průvodce"
 "url": "/cs/net/custom-properties-metadata/mastering-custom-properties-aspose-slides-net/"
 "weight": 1
 ---

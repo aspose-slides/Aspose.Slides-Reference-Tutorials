@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara memverifikasi kata sandi PowerPoint dengan Aspose.Slides untuk Python. Ikuti panduan lengkap ini untuk mengamankan dan mengelola presentasi yang dilindungi kata sandi secara efisien."
-"title": "Cara Memverifikasi Kata Sandi PowerPoint Menggunakan Aspose.Slides di Python&#58; Panduan Lengkap"
+"title": "Cara Memverifikasi Kata Sandi PowerPoint Menggunakan Aspose.Slides di Python: Panduan Lengkap"
 "url": "/id/python-net/security-protection/verify-powerpoint-passwords-aspose-slides-python/"
 "weight": 1
 ---

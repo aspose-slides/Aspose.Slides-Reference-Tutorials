@@ -1,5 +1,5 @@
 ---
-title: "Creating Tables and Shapes in PowerPoint with Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Creating Tables and Shapes in PowerPoint with Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to create dynamic tables and shapes in PowerPoint presentations using Aspose.Slides for .NET. Follow our step-by-step guide for enhanced visual appeal."
 date: "2025-04-16"
 weight: 1

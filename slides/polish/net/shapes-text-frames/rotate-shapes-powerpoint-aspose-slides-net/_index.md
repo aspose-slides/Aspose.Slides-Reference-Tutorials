@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak obracać kształty w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET dzięki temu przewodnikowi krok po kroku. Ulepszaj swoje slajdy bez wysiłku."
-"title": "Obracanie kształtów w programie PowerPoint za pomocą Aspose.Slides dla .NET&#58; Kompletny przewodnik"
+"title": "Obracanie kształtów w programie PowerPoint za pomocą Aspose.Slides dla .NET: Kompletny przewodnik"
 "url": "/pl/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

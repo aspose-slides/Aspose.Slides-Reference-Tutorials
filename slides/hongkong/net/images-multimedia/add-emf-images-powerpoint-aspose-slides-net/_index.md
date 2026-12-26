@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 將 EMF 影像（包括壓縮格式）無縫整合到您的 PowerPoint 簡報中。利用高品質的視覺效果增強您的數位簡報。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 將 EMF 影像新增至 PowerPoint綜合指南"
+"title": "如何使用 Aspose.Slides for .NET: 將 EMF 影像新增至 PowerPoint綜合指南"
 "url": "/zh-hant/net/images-multimedia/add-emf-images-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

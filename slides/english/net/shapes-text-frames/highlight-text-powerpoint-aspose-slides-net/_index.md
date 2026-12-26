@@ -1,5 +1,5 @@
 ---
-title: "How to Highlight Text in PowerPoint Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Highlight Text in PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to highlight text in PowerPoint presentations with Aspose.Slides for .NET. This guide covers setup, code examples, and practical applications."
 date: "2025-04-16"
 weight: 1

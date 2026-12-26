@@ -1,5 +1,5 @@
 ---
-"description": "Lär dig hur du effektivt använder mätad licensering med Aspose.Slides för .NET. Integrera API&#58;er sömlöst samtidigt som du betalar för faktisk användning."
+"description": "Lär dig hur du effektivt använder mätad licensering med Aspose.Slides för .NET. Integrera API:er sömlöst samtidigt som du betalar för faktisk användning."
 "linktitle": "Mätad licensanvändning"
 "second_title": "Aspose.Slides .NET PowerPoint-bearbetnings-API"
 "title": "Mätad licensanvändning"

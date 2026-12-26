@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 修改 PowerPoint 簡報中的圖表類別軸。本逐步指南增強了資料呈現的清晰度。"
-"title": "如何使用 Aspose.Slides for Python 更改 PowerPoint 中的圖表類別軸&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Python 更改 PowerPoint 中的圖表類別軸:逐步指南"
 "url": "/zh-hant/python-net/charts-graphs/change-chart-category-axis-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

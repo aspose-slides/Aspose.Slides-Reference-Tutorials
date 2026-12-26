@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengakses dan memanipulasi node SmartArt dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup penyiapan, contoh kode, dan praktik terbaik."
-"title": "Menguasai Aspose.Slides untuk Akses Node SmartArt di .NET&#58; Panduan Lengkap"
+"title": "Menguasai Aspose.Slides untuk Akses Node SmartArt di .NET: Panduan Lengkap"
 "url": "/id/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

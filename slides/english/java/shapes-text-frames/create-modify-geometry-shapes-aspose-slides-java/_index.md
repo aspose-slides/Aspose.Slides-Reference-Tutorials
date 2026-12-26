@@ -1,5 +1,5 @@
 ---
-title: "Mastering Geometry Shapes in Java with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Mastering Geometry Shapes in Java with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to create and modify geometry shapes in PowerPoint presentations using Aspose.Slides for Java. Follow this step-by-step guide to enhance your Java applications."
 date: "2025-04-18"
 weight: 1

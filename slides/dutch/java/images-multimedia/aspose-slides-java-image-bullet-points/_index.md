@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je afbeeldingen als opsommingstekens kunt gebruiken met Aspose.Slides voor Java. Deze handleiding behandelt het effectief instellen, implementeren en opslaan van presentaties."
-"title": "Opsommingstekens toevoegen aan afbeeldingen in Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Opsommingstekens toevoegen aan afbeeldingen in Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

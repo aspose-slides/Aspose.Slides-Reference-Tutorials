@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách truy xuất và thao tác hiệu quả các slide theo ID duy nhất của chúng trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET."
-"title": "Truy cập Slide theo ID trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Truy cập Slide theo ID trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

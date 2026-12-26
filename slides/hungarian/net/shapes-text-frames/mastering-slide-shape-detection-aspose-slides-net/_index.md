@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tanulja meg, hogyan automatizálhatja adott alakzatok keresését PowerPoint-bemutatókban alternatív szöveg használatával az Aspose.Slides for .NET segítségével. Fejlessze dokumentumkezelési készségeit átfogó útmutatónkkal."
-"title": "Diaformátum-észlelés elsajátítása&#50; Alakzatok keresése alternatív szöveg alapján az Aspose.Slides for .NET használatával"
+"title": "Diaformátum-észlelés elsajátítása: Alakzatok keresése alternatív szöveg alapján az Aspose.Slides for .NET használatával"
 "url": "/hu/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

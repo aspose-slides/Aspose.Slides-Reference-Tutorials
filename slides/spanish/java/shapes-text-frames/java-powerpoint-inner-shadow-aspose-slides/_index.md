@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a aplicar un efecto de sombra interior al texto en presentaciones de PowerPoint con Aspose.Slides para Java. Mejore el atractivo visual de sus diapositivas con esta guía completa."
-"title": "PowerPoint con Java&#58; Aplicar efecto de sombra interior con Aspose.Slides"
+"title": "PowerPoint con Java: Aplicar efecto de sombra interior con Aspose.Slides"
 "url": "/es/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

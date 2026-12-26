@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何透過使用 Aspose.Slides for .NET 載入外部字體來增強您的簡報。本指南涵蓋設定、整合和實際應用。"
-"title": "如何使用 Aspose.Slides for .NET 在簡報中載入外部字體&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for .NET 在簡報中載入外部字體:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/load-external-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách kiểm soát chú thích mực trong quá trình xuất PDF bằng Aspose.Slides cho .NET. Nắm vững cách ẩn/hiển thị đối tượng mực và cấu hình cài đặt ROP."
-"title": "Aspose.Slides .NET&#58; Cách ẩn hoặc hiển thị chú thích mực trong tệp PDF xuất"
+"title": "Aspose.Slides .NET: Cách ẩn hoặc hiển thị chú thích mực trong tệp PDF xuất"
 "url": "/vi/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

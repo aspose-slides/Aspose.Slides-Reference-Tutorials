@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u AutoVormen in PowerPoint-presentaties kunt maken en opmaken met Aspose.Slides voor .NET. Deze handleiding behandelt het toevoegen van vormen, het opmaken van tekst en praktische toepassingen."
-"title": "AutoVormen maken en opmaken in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "AutoVormen maken en opmaken in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

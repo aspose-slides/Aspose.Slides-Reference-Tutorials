@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak vytvářet a upravovat burzovní grafy pomocí Aspose.Slides .NET s tímto komplexním průvodcem. Vylepšete své finanční prezentace efektivně."
-"title": "Zvládnutí burzovních grafů v Aspose.Slides .NET&#58; Komplexní průvodce"
+"title": "Zvládnutí burzovních grafů v Aspose.Slides .NET: Komplexní průvodce"
 "url": "/cs/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

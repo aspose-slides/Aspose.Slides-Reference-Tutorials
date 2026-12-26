@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為帶有動畫的 HTML5。本指南涵蓋設定、轉換技術和實際應用。"
-"title": "使用 Aspose.Slides for .NET&#58; 將 PowerPoint 轉換為 HTML5開發者指南"
+"title": "使用 Aspose.Slides for .NET: 將 PowerPoint 轉換為 HTML5開發者指南"
 "url": "/zh-hant/net/presentation-operations/convert-powerpoint-to-html5-aspose-slides-net/"
 "weight": 1
 ---

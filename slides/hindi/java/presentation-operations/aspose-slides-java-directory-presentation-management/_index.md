@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके निर्देशिकाओं को प्रबंधित करना और गतिशील प्रस्तुतियाँ बनाना सीखें। मज़बूत प्रस्तुति सुविधाओं के साथ अपने Java प्रोजेक्ट को बेहतर बनाएँ।"
-"title": "Aspose.Slides Java&#58; मास्टर निर्देशिका और प्रस्तुति प्रबंधन"
+"title": "Aspose.Slides Java: मास्टर निर्देशिका और प्रस्तुति प्रबंधन"
 "url": "/hi/java/presentation-operations/aspose-slides-java-directory-presentation-management/"
 "weight": 1
 ---

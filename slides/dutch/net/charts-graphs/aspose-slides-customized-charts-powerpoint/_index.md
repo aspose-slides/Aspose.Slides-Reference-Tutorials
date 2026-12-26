@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u boeiende PowerPoint-presentaties maakt met aangepaste afbeeldingsmarkeringen in lijndiagrammen met Aspose.Slides voor .NET. Verbeter uw datavisualisaties moeiteloos."
-"title": "Aangepaste PowerPoint-grafieken in .NET met Aspose.Slides&#58; afbeeldingsmarkeringen toevoegen aan lijndiagrammen"
+"title": "Aangepaste PowerPoint-grafieken in .NET met Aspose.Slides: afbeeldingsmarkeringen toevoegen aan lijndiagrammen"
 "url": "/nl/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

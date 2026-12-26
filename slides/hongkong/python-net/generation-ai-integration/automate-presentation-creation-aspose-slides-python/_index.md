@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自動化 PowerPoint 演示，包括圖像平鋪和形狀自訂。"
-"title": "使用 Python 中的 Aspose.Slides 自動建立簡報&#58;綜合指南"
+"title": "使用 Python 中的 Aspose.Slides 自動建立簡報:綜合指南"
 "url": "/zh-hant/python-net/generation-ai-integration/automate-presentation-creation-aspose-slides-python/"
 "weight": 1
 ---

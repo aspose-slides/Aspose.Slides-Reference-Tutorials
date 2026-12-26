@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自動化 PowerPoint 投影片操作。本指南涵蓋如何有效地存取投影片、建立簡報和添加文字。"
-"title": "使用 Aspose.Slides for Python 自動化 PowerPoint 簡報&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 自動化 PowerPoint 簡報:綜合指南"
 "url": "/zh-hant/python-net/batch-processing/powerpoint-automation-aspose-slides-python/"
 "weight": 1
 ---

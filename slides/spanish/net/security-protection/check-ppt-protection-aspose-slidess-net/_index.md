@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a comprobar la protección de PowerPoint con Aspose.Slides para .NET. Descubra técnicas para verificar eficazmente la protección contra escritura y apertura de archivos PPT."
-"title": "Cómo comprobar la protección de PPT con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cómo comprobar la protección de PPT con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/security-protection/check-ppt-protection-aspose-slidess-net/"
 "weight": 1
 ---

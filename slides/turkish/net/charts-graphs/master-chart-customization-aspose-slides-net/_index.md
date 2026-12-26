@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET'i kullanarak grafik başlıklarını, eksenleri, göstergeleri ve kılavuz çizgilerini nasıl gizleyeceğinizi öğrenin. İşaretleyiciler ve çizgi stilleriyle seri görünümünü özelleştirin."
-"title": "Aspose.Slides .NET&#58;te Ana Grafik Özelleştirmesi Grafik Öğelerini Gizleme ve Geliştirme"
+"title": "Aspose.Slides .NET:te Ana Grafik Özelleştirmesi Grafik Öğelerini Gizleme ve Geliştirme"
 "url": "/tr/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

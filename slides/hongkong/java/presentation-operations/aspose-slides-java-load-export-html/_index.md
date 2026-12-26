@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 有效地載入簡報並將其轉換為 HTML 格式。透過本逐步指南增強內容分發。"
-"title": "掌握 Aspose.Slides Java&#58;將簡報轉換為 HTML"
+"title": "掌握 Aspose.Slides Java:將簡報轉換為 HTML"
 "url": "/zh-hant/java/presentation-operations/aspose-slides-java-load-export-html/"
 "weight": 1
 ---

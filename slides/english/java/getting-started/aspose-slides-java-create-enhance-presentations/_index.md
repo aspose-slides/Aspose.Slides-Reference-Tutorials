@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides Java&#58; Crafting and Enhancing Presentations Effectively"
+title: "Mastering Aspose.Slides Java: Crafting and Enhancing Presentations Effectively"
 description: "Learn to create, access, and modify PowerPoint presentations using Aspose.Slides for Java with this step-by-step guide. Perfect for automating report generation or business dashboards."
 date: "2025-04-18"
 weight: 1

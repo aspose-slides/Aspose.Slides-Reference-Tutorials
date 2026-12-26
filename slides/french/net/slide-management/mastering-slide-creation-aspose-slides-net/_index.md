@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à ajouter et personnaliser efficacement du texte sur les diapositives à l'aide d'Aspose.Slides pour .NET, améliorant ainsi vos présentations tout en gagnant du temps."
-"title": "Maîtriser la création de diapositives &#58; ajouter et personnaliser du texte dans les diapositives .NET avec Aspose.Slides pour .NET"
+"title": "Maîtriser la création de diapositives: ajouter et personnaliser du texte dans les diapositives .NET avec Aspose.Slides pour .NET"
 "url": "/fr/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

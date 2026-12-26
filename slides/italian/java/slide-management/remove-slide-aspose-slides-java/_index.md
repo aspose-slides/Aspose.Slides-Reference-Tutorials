@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come rimuovere le diapositive utilizzando Aspose.Slides per Java con questa guida dettagliata. Scopri best practice, istruzioni di configurazione e suggerimenti per l'implementazione."
-"title": "Come rimuovere una diapositiva utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Come rimuovere una diapositiva utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/slide-management/remove-slide-aspose-slides-java/"
 "weight": 1
 ---

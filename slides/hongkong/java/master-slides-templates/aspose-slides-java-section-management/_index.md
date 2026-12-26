@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動化簡報部分管理，包括重新排序、刪除和新增部分。"
-"title": "掌握 Java 的 Aspose.Slides&#58;高效率的簡報部分管理"
+"title": "掌握 Java 的 Aspose.Slides:高效率的簡報部分管理"
 "url": "/zh-hant/java/master-slides-templates/aspose-slides-java-section-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Découvrez comment automatiser la manipulation de tableaux dans PowerPoint à l’aide d’Aspose.Slides pour .NET, y compris les techniques de configuration, d’accès et de modification."
-"title": "Automatisez la manipulation des tableaux PowerPoint avec Aspose.Slides pour .NET &#58; un guide complet"
+"title": "Automatisez la manipulation des tableaux PowerPoint avec Aspose.Slides pour .NET: un guide complet"
 "url": "/fr/net/tables/master-powerpoint-table-manipulation-aspose-slides-net/"
 "weight": 1
 ---

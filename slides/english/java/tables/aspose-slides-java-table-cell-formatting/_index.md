@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java&#58; Master Table Cell Formatting in PowerPoint"
+title: "Aspose.Slides Java: Master Table Cell Formatting in PowerPoint"
 description: "Enhance your PowerPoint tables with Aspose.Slides for Java. Learn to set font heights, text alignment, and vertical types programmatically."
 date: "2025-04-18"
 weight: 1

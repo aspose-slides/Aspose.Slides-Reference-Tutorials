@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Java için Aspose.Slides'ı kullanarak sunum belge özelliklerine nasıl etkili bir şekilde erişeceğinizi ve bunları nasıl değiştireceğinizi öğrenin. Java uygulamalarınızdaki görevleri otomatikleştirmek için mükemmeldir."
-"title": "Java için Aspose.Slides'ı Kullanarak Sunum Belgesi Özelliklerine Erişim ve Bunları Değiştirme&#58; Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.Slides'ı Kullanarak Sunum Belgesi Özelliklerine Erişim ve Bunları Değiştirme: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/custom-properties-metadata/aspose-slides-java-access-modify-document-properties/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Split Text into Columns using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "Split Text into Columns using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to automate text formatting in PowerPoint presentations by splitting text into columns with Aspose.Slides for Python. Enhance your presentation design efficiently."
 date: "2025-04-24"
 weight: 1

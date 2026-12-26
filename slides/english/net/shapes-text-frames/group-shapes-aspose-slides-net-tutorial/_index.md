@@ -1,5 +1,5 @@
 ---
-title: "Mastering Group Shapes in Aspose.Slides .NET&#58; A Comprehensive Tutorial"
+title: "Mastering Group Shapes in Aspose.Slides .NET: A Comprehensive Tutorial"
 description: "Learn how to create and manage group shapes in Aspose.Slides for .NET, enhancing your presentations with organized content. Ideal for developers using C# and Visual Studio."
 date: "2025-04-15"
 weight: 1

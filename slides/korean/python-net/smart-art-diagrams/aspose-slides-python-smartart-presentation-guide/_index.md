@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 파워포인트 프레젠테이션을 더욱 풍성하게 만드는 방법을 알아보세요. 이 가이드에서는 SmartArt 도형을 효율적으로 만들고, 서식을 지정하고, 최적화하는 방법을 다룹니다."
-"title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt 마스터하기&#58; 종합 가이드"
+"title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt 마스터하기: 종합 가이드"
 "url": "/ko/python-net/smart-art-diagrams/aspose-slides-python-smartart-presentation-guide/"
 "weight": 1
 ---

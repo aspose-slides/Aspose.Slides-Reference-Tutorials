@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint thành PDF tùy chỉnh bằng Aspose.Slides for Java, bao gồm cài đặt chất lượng JPEG và mức độ tuân thủ."
-"title": "Chuyển đổi PPTX sang PDF tùy chỉnh bằng Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi PPTX sang PDF tùy chỉnh bằng Aspose.Slides cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/export-conversion/convert-pptx-to-pdf-custom-options-aspose-java/"
 "weight": 1
 ---

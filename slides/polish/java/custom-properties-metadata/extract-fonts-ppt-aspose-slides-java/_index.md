@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak wydajnie wyodrębniać czcionki z prezentacji PowerPoint za pomocą Aspose.Slides for Java. Ten przewodnik obejmuje ładowanie plików, wyodrębnianie danych czcionek i praktyczne zastosowania."
-"title": "Wyodrębnij czcionki z programu PowerPoint za pomocą Aspose.Slides dla Java&#58; Przewodnik krok po kroku"
+"title": "Wyodrębnij czcionki z programu PowerPoint za pomocą Aspose.Slides dla Java: Przewodnik krok po kroku"
 "url": "/pl/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

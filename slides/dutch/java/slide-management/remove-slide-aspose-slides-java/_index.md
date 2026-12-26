@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je dia's verwijdert met Aspose.Slides voor Java met deze gedetailleerde handleiding. Ontdek best practices, installatie-instructies en implementatietips."
-"title": "Hoe een dia te verwijderen met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe een dia te verwijderen met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/slide-management/remove-slide-aspose-slides-java/"
 "weight": 1
 ---

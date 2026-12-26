@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come automatizzare la formattazione delle cornici di testo in PowerPoint utilizzando Aspose.Slides per Python. Migliora la produttività e la precisione con la nostra guida passo passo."
-"title": "Automatizza la formattazione delle cornici di testo di PowerPoint con Aspose.Slides&#58; una guida completa a Python"
+"title": "Automatizza la formattazione delle cornici di testo di PowerPoint con Aspose.Slides: una guida completa a Python"
 "url": "/it/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Set Font Fallback Rules in Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "How to Set Font Fallback Rules in Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to implement font fallback rules in Aspose.Slides for .NET to ensure your presentations display text correctly across different languages and scripts."
 date: "2025-04-16"
 weight: 1

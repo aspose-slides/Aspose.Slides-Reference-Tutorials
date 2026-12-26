@@ -1,5 +1,5 @@
 ---
-title: "Mastering Java Bubble Charts with Aspose.Slides&#58; Your Complete Guide"
+title: "Mastering Java Bubble Charts with Aspose.Slides: Your Complete Guide"
 description: "Learn to create dynamic bubble charts in Java using Aspose.Slides. A comprehensive guide for beginners and experts alike."
 date: "2025-04-17"
 weight: 1

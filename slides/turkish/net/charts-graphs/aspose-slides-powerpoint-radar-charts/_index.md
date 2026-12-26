@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında dinamik Radar grafikleri oluşturmayı öğrenin. Etkili veri görselleştirmesi için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides for .NET&#58; PowerPoint Radar Grafikleri Nasıl Oluşturulur"
+"title": "Aspose.Slides for .NET: PowerPoint Radar Grafikleri Nasıl Oluşturulur"
 "url": "/tr/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

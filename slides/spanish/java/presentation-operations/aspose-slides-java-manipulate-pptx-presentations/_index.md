@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a cargar, manipular y guardar presentaciones de PowerPoint con Aspose.Slides Java. Domine las operaciones de presentación eficientemente con nuestra guía paso a paso."
-"title": "Domine la manipulación de PowerPoint con Aspose.Slides Java&#58; Guía completa para operaciones de presentación"
+"title": "Domine la manipulación de PowerPoint con Aspose.Slides Java: Guía completa para operaciones de presentación"
 "url": "/es/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/"
 "weight": 1
 ---

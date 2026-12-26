@@ -1,5 +1,5 @@
 ---
-title: "Add Image Bullet Points in Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Add Image Bullet Points in Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to use images as bullet points with Aspose.Slides for Java. This guide covers setup, implementation, and saving presentations effectively."
 date: "2025-04-18"
 weight: 1

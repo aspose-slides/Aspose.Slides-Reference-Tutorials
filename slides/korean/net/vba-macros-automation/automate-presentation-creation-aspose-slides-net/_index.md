@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 자동화하고 시간을 절약하며 조직 전체의 일관성을 유지하는 방법을 알아보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션 생성 자동화하기&#58; 단계별 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션 생성 자동화하기: 단계별 가이드"
 "url": "/ko/net/vba-macros-automation/automate-presentation-creation-aspose-slides-net/"
 "weight": 1
 ---

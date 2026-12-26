@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides kullanarak Java sunumlarında dizinler oluşturmayı ve dikdörtgen şekiller eklemeyi öğrenin. Bu adım adım kılavuz ön koşulları, uygulamayı ve en iyi uygulamaları kapsar."
-"title": "Java&#58; Aspose.Slides Kullanarak Dizin Oluşturma ve Dikdörtgen Şekli Ekleme | Kapsamlı Kılavuz"
+"title": "Java: Aspose.Slides Kullanarak Dizin Oluşturma ve Dikdörtgen Şekli Ekleme | Kapsamlı Kılavuz"
 "url": "/tr/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

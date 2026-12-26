@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come aggiungere e formattare collegamenti ipertestuali nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java, migliorando l'interattività con passaggi chiari."
-"title": "Master Aspose.Slides per Java&#58; aggiunta di collegamenti ipertestuali nelle presentazioni"
+"title": "Master Aspose.Slides per Java: aggiunta di collegamenti ipertestuali nelle presentazioni"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

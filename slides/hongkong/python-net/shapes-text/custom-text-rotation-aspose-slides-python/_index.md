@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 自訂 PowerPoint 投影片中的文字旋轉角度。本指南涵蓋安裝、程式碼範例和實際應用。"
-"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中旋轉文字方塊&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中旋轉文字方塊:逐步指南"
 "url": "/zh-hant/python-net/shapes-text/custom-text-rotation-aspose-slides-python/"
 "weight": 1
 ---

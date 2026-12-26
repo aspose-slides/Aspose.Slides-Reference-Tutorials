@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du implementerar alternativa teckensnittsregler med Aspose.Slides för Java för att säkerställa att dina flerspråkiga presentationer visas korrekt på olika system."
-"title": "Implementera alternativa teckensnitt i Aspose.Slides Java &#5; En omfattande guide för flerspråkiga presentationer"
+"title": "Implementera alternativa teckensnitt i Aspose.Slides Java: En omfattande guide för flerspråkiga presentationer"
 "url": "/sv/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

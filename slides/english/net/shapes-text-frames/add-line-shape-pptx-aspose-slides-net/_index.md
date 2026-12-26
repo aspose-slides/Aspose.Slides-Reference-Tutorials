@@ -1,5 +1,5 @@
 ---
-title: "How to Add a Line Shape to PowerPoint Slides Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "How to Add a Line Shape to PowerPoint Slides Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to automate adding line shapes to PowerPoint slides using Aspose.Slides for .NET. Follow this guide for step-by-step instructions and tips."
 date: "2025-04-15"
 weight: 1

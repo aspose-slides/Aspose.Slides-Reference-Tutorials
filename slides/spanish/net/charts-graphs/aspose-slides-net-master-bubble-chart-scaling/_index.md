@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a escalar tamaños de burbujas de manera efectiva con Aspose.Slides para .NET, garantizando una visualización de datos precisa e impactante en sus presentaciones de PowerPoint."
-"title": "Dominar el escalado de gráficos de burbujas en Aspose.Slides para .NET&#58; una guía completa"
+"title": "Dominar el escalado de gráficos de burbujas en Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

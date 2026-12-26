@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menerapkan efek rotasi 3D yang menawan pada bentuk persegi panjang dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java, meningkatkan daya tarik visual dengan mudah."
-"title": "Menguasai Efek 3D&#58; Menerapkan Rotasi 3D ke Bentuk Menggunakan Aspose.Slides untuk Java"
+"title": "Menguasai Efek 3D: Menerapkan Rotasi 3D ke Bentuk Menggunakan Aspose.Slides untuk Java"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du klonar bilder inom samma presentation med Aspose.Slides för .NET. Den här guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Så här klonar du bilder i PowerPoint med hjälp av Aspose.Slides .NET &#5; En komplett guide"
+"title": "Så här klonar du bilder i PowerPoint med hjälp av Aspose.Slides .NET: En komplett guide"
 "url": "/sv/net/slide-management/clone-slides-aspose-slides-net-guide/"
 "weight": 1
 ---

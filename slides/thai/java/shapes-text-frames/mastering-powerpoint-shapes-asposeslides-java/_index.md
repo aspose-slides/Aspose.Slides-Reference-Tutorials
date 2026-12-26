@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "เรียนรู้วิธีใช้ Aspose.Slides สำหรับ Java เพื่อสร้างและเชื่อมต่อรูปทรงแบบไดนามิกในงานนำเสนอ PowerPoint ปรับปรุงสไลด์ของคุณด้วยวงรี สี่เหลี่ยมผืนผ้า และตัวเชื่อมต่อ"
-"title": "เรียนรู้รูปทรง PowerPoint ใน Java ด้วย Aspose.Slides&#58; สร้างและเชื่อมต่อรูปทรงสำหรับการนำเสนอแบบไดนามิก"
+"title": "เรียนรู้รูปทรง PowerPoint ใน Java ด้วย Aspose.Slides: สร้างและเชื่อมต่อรูปทรงสำหรับการนำเสนอแบบไดนามิก"
 "url": "/th/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

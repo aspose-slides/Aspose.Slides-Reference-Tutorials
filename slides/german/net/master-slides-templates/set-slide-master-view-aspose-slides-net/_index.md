@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie die Folienmasteransicht in PowerPoint-Präsentationen mit Aspose.Slides für .NET automatisieren. Optimieren Sie Ihren Workflow und sorgen Sie für Konsistenz über alle Folien hinweg."
-"title": "So legen Sie die Folienmasteransicht in PPTX mit Aspose.Slides .NET fest&#58; Eine umfassende Anleitung"
+"title": "So legen Sie die Folienmasteransicht in PPTX mit Aspose.Slides .NET fest: Eine umfassende Anleitung"
 "url": "/de/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

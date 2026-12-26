@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki grup şekillerindeki alternatif metinlere nasıl erişeceğinizi ve bunları nasıl yöneteceğinizi öğrenin. Bu kapsamlı kılavuzla erişilebilirliği artırın."
-"title": "Aspose.Slides .NET&#58;i Kullanarak Grup Şekillerindeki Alt Metne Erişim Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak Grup Şekillerindeki Alt Metne Erişim Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/access-alt-text-aspose-slides-dotnet/"
 "weight": 1
 ---

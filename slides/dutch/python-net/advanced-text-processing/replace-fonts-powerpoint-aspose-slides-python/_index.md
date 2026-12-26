@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je lettertypevervanging in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Automatiseer lettertypevervanging in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Automatiseer lettertypevervanging in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/advanced-text-processing/replace-fonts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

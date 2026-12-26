@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách quản lý hiệu quả các bài thuyết trình PowerPoint bằng Aspose.Slides for Java, từ việc tải tệp và cấu hình tùy chọn lưu cho đến xóa slide và lưu bài thuyết trình."
-"title": "Quản lý bài thuyết trình chuyên nghiệp bằng Java với Aspose.Slides&#58; Hướng dẫn đầy đủ"
+"title": "Quản lý bài thuyết trình chuyên nghiệp bằng Java với Aspose.Slides: Hướng dẫn đầy đủ"
 "url": "/vi/java/presentation-operations/master-presentation-management-aspose-slides-java/"
 "weight": 1
 ---

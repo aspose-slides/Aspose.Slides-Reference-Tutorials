@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du förbättrar dina presentationer med Aspose.Slides för Java genom att lägga till dynamisk SmartArt-grafik. Den här guiden behandlar installation, integration och anpassning."
-"title": "Implementera Aspose.Slides för Java &#5; Förbättra presentationer med SmartArt-grafik"
+"title": "Implementera Aspose.Slides för Java: Förbättra presentationer med SmartArt-grafik"
 "url": "/sv/java/smart-art-diagrams/implement-java-aspose-slides-smartart-presentations/"
 "weight": 1
 ---

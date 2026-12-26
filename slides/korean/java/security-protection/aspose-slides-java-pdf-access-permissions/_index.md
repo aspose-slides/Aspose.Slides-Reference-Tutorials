@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PDF 파일을 보호하는 방법을 알아보세요. 이 가이드에서는 암호 보호 및 접근 권한을 효과적으로 설정하는 방법을 다룹니다."
-"title": "Aspose.Slides for Java를 사용하여 PDF를 보호하는 방법&#58; 포괄적인 액세스 권한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PDF를 보호하는 방법: 포괄적인 액세스 권한 가이드"
 "url": "/ko/java/security-protection/aspose-slides-java-pdf-access-permissions/"
 "weight": 1
 ---

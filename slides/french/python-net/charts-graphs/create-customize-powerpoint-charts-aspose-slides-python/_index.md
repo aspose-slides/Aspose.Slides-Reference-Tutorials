@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à créer et personnaliser des graphiques dans PowerPoint avec Aspose.Slides pour Python. Améliorez vos présentations avec des visuels professionnels en toute simplicité."
-"title": "Maîtrisez les graphiques PowerPoint avec Aspose.Slides pour Python &#58; créez et personnalisez facilement"
+"title": "Maîtrisez les graphiques PowerPoint avec Aspose.Slides pour Python: créez et personnalisez facilement"
 "url": "/fr/python-net/charts-graphs/create-customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

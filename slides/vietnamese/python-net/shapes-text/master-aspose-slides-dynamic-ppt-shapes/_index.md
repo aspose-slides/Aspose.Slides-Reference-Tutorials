@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo và định dạng hình dạng động trên slide PowerPoint của bạn bằng Aspose.Slides for Python. Nâng cao bài thuyết trình với các đường kẻ, văn bản và hình nền tùy chỉnh."
-"title": "Làm chủ Aspose.Slides cho các hình dạng PowerPoint động&#58; Tạo và định dạng các slide trong Python"
+"title": "Làm chủ Aspose.Slides cho các hình dạng PowerPoint động: Tạo và định dạng các slide trong Python"
 "url": "/vi/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

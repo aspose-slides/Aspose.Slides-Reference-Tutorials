@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách cấu hình cài đặt chế độ xem bình thường trong Aspose.Slides .NET, bao gồm trạng thái thanh chia tách và biểu tượng phác thảo. Nâng cao khả năng quản lý bản trình bày của bạn với hướng dẫn chi tiết này."
-"title": "Cấu hình chế độ xem bình thường trong Aspose.Slides .NET&#58; Hướng dẫn toàn diện cho bài thuyết trình"
+"title": "Cấu hình chế độ xem bình thường trong Aspose.Slides .NET: Hướng dẫn toàn diện cho bài thuyết trình"
 "url": "/vi/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

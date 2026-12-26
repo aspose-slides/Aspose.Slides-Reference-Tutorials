@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách quản lý thư mục và tạo các bài thuyết trình động bằng Aspose.Slides for Java. Nâng cao các dự án Java của bạn bằng các tính năng thuyết trình mạnh mẽ."
-"title": "Aspose.Slides Java&#58; Quản lý thư mục và trình bày chính"
+"title": "Aspose.Slides Java: Quản lý thư mục và trình bày chính"
 "url": "/vi/java/presentation-operations/aspose-slides-java-directory-presentation-management/"
 "weight": 1
 ---

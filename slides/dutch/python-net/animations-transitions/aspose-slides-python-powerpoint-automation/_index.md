@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-animaties kunt automatiseren met Aspose.Slides voor Python. Deze tutorial behandelt het efficiënt laden van presentaties en het extraheren van animatie-effecten."
-"title": "Automatiseer PowerPoint-animaties met Aspose.Slides voor Python&#58; eenvoudig laden en extraheren"
+"title": "Automatiseer PowerPoint-animaties met Aspose.Slides voor Python: eenvoudig laden en extraheren"
 "url": "/nl/python-net/animations-transitions/aspose-slides-python-powerpoint-automation/"
 "weight": 1
 ---

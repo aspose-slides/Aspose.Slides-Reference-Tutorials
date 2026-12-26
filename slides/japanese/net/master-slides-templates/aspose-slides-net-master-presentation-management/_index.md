@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションの管理を自動化する方法を学びます。このガイドでは、プレゼンテーションの読み込み、変更、保存を効率的に行う方法について説明します。"
-"title": "Aspose.Slides .NET を使用したプレゼンテーション管理の総合ガイド&#58; スライドの読み込みと保存"
+"title": "Aspose.Slides .NET を使用したプレゼンテーション管理の総合ガイド: スライドの読み込みと保存"
 "url": "/ja/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

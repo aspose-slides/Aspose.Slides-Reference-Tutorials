@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te şekillere eğim efektlerinin nasıl uygulanacağını öğrenin. Slaytlarınızı geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides .NET&#58; ile PowerPoint Sunumlarını Geliştirin Şekillere Eğim Efektleri Uygulama"
+"title": "Aspose.Slides .NET: ile PowerPoint Sunumlarını Geliştirin Şekillere Eğim Efektleri Uygulama"
 "url": "/tr/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

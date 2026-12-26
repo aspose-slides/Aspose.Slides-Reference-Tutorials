@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang hình ảnh TIFF chất lượng cao bằng định dạng pixel tùy chỉnh trong Aspose.Slides cho Java. Nắm vững các kỹ thuật chuyển đổi bản trình bày."
-"title": "Chuyển đổi PPTX sang TIFF trong Java&#58; Định dạng Pixel tùy chỉnh với Aspose.Slides"
+"title": "Chuyển đổi PPTX sang TIFF trong Java: Định dạng Pixel tùy chỉnh với Aspose.Slides"
 "url": "/vi/java/export-conversion/convert-pptx-to-tiff-custom-pixel-format-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Animate Chart Series in PowerPoint Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Animate Chart Series in PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to animate chart series in PowerPoint using Aspose.Slides for .NET. This step-by-step guide covers setup, animation techniques, and practical applications."
 date: "2025-04-15"
 weight: 1

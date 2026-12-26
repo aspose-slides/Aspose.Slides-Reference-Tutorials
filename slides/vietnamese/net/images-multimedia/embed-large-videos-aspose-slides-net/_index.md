@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách nhúng liền mạch các tệp video lớn vào bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm tất cả các bước từ thiết lập đến triển khai."
-"title": "Cách nhúng video lớn vào PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách nhúng video lớn vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-multimedia/embed-large-videos-aspose-slides-net/"
 "weight": 1
 ---

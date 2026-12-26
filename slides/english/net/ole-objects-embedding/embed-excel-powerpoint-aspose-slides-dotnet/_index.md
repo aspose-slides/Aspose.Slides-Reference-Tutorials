@@ -1,5 +1,5 @@
 ---
-title: "Embed Excel in PowerPoint Using Aspose.Slides for .NET&#58; A Complete Guide to OLE Object Frames"
+title: "Embed Excel in PowerPoint Using Aspose.Slides for .NET: A Complete Guide to OLE Object Frames"
 description: "Learn how to embed and customize Excel spreadsheets as interactive OLE objects in PowerPoint using Aspose.Slides for .NET. Enhance your presentations with dynamic content."
 date: "2025-04-16"
 weight: 1

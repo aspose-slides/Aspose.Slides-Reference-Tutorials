@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile PowerPoint sunumlarında degrade stilleri nasıl işleneceğini öğrenin. Bu kılavuz kurulum, uygulama ve optimizasyon tekniklerini kapsar."
-"title": "Aspose.Slides for Java kullanarak PowerPoint'te Gradient Stili Oluşturma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java kullanarak PowerPoint'te Gradient Stili Oluşturma: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/formatting-styles/aspose-slides-java-gradient-style-rendering/"
 "weight": 1
 ---

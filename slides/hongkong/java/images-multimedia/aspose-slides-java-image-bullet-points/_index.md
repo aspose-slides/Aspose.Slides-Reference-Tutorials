@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 將圖像用作項目符號。本指南涵蓋設定、實施和有效保存簡報。"
-"title": "在 Aspose.Slides for Java 中加入圖像項目符號&#58;綜合指南"
+"title": "在 Aspose.Slides for Java 中加入圖像項目符號:綜合指南"
 "url": "/zh-hant/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

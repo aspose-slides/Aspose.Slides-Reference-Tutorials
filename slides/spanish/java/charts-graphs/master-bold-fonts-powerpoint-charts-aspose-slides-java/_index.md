@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a mejorar sus presentaciones de PowerPoint configurando fuentes en negrita en el texto de los gráficos con Aspose.Slides para Java. Siga esta guía paso a paso para mejorar el impacto visual y la claridad."
-"title": "Dominar las fuentes en negrita en gráficos de PowerPoint con Aspose.Slides Java&#58; una guía completa"
+"title": "Dominar las fuentes en negrita en gráficos de PowerPoint con Aspose.Slides Java: una guía completa"
 "url": "/es/java/charts-graphs/master-bold-fonts-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

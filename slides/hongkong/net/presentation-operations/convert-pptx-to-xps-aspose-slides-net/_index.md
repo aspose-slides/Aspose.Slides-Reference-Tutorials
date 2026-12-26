@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用強大的 Aspose.Slides for .NET 程式庫將 PowerPoint 簡報無縫轉換為 XPS 格式。輕鬆簡化您的文件轉換流程。"
-"title": "使用 Aspose.Slides .NET 將 PPTX 轉換為 XPS&#58;逐步指南"
+"title": "使用 Aspose.Slides .NET 將 PPTX 轉換為 XPS:逐步指南"
 "url": "/zh-hant/net/presentation-operations/convert-pptx-to-xps-aspose-slides-net/"
 "weight": 1
 ---

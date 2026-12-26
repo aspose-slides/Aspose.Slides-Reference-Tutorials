@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides Python kullanarak PowerPoint şekilleri içindeki metinler için dil ayarlarının nasıl otomatikleştirileceğini öğrenin. Sunumlarınızı çok dilli destekle verimli bir şekilde geliştirin."
-"title": "Aspose.Slides Python&#58;u Kullanarak PowerPoint Şekillerinde Dil Ayarlama Tam Bir Kılavuz"
+"title": "Aspose.Slides Python:u Kullanarak PowerPoint Şekillerinde Dil Ayarlama Tam Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/aspose-slides-python-language-settings-presentation-shapes/"
 "weight": 1
 ---

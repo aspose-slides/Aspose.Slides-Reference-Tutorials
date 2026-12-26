@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak programowo tworzyć i animować kształty w programie PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje tworzenie Autokształtów, stosowanie przejść Morph i zapisywanie prezentacji."
-"title": "Tworzenie i animowanie kształtów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i animowanie kształtów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/shapes-text-frames/create-animate-powerpoint-shapes-aspose-slides-net/"
 "weight": 1
 ---

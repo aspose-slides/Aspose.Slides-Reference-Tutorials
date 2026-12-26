@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides&#58; Animate PowerPoint Presentations in Python"
+title: "Master Aspose.Slides: Animate PowerPoint Presentations in Python"
 description: "Learn how to use Aspose.Slides for Python to animate and manage PowerPoint presentations programmatically. Perfect for automating updates or integrating slides into your software."
 date: "2025-04-24"
 weight: 1

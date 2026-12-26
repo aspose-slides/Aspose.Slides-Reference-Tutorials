@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak sunum görevlerinin nasıl otomatikleştirileceğini öğrenin. Slaytları okumayı, işlemeyi ve slayt animasyonlarını verimli bir şekilde keşfedin."
-"title": "Aspose.Slides for .NET ile Master Sunum Otomasyonu&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides for .NET ile Master Sunum Otomasyonu: Tam Bir Kılavuz"
 "url": "/tr/net/vba-macros-automation/mastering-presentation-automation-aspose-slides-net/"
 "weight": 1
 ---

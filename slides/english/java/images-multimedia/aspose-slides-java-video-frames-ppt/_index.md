@@ -1,5 +1,5 @@
 ---
-title: "Add Video Frames to PowerPoint Slides Using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Add Video Frames to PowerPoint Slides Using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to seamlessly add video frames to PowerPoint slides using Aspose.Slides for Java. Enhance your presentations with dynamic multimedia content."
 date: "2025-04-17"
 weight: 1

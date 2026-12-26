@@ -1,5 +1,5 @@
 ---
-title: "How to Rotate Chart Axis Titles in PowerPoint Using Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "How to Rotate Chart Axis Titles in PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to rotate chart axis titles in PowerPoint using Aspose.Slides for Java. Enhance your presentations' readability and aesthetics with this detailed step-by-step guide."
 date: "2025-04-17"
 weight: 1

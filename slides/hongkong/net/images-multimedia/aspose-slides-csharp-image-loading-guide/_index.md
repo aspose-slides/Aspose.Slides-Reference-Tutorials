@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides 和 C# 將圖像無縫整合到您的 PowerPoint 簡報中。利用視覺元素有效地增強投影片。"
-"title": "如何使用 C# 在 Aspose.Slides 中載入圖片&#58; .NET 開發人員的逐步指南"
+"title": "如何使用 C# 在 Aspose.Slides 中載入圖片: .NET 開發人員的逐步指南"
 "url": "/zh-hant/net/images-multimedia/aspose-slides-csharp-image-loading-guide/"
 "weight": 1
 ---

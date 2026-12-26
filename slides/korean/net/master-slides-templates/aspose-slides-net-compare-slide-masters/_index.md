@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 슬라이드 마스터 비교를 자동화하는 방법을 알아보세요. 단계별 가이드를 통해 프레젠테이션의 일관성을 높이고 워크플로를 간소화하세요."
-"title": "Aspose.Slides .NET을 사용하여 슬라이드 마스터 비교하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides .NET을 사용하여 슬라이드 마스터 비교하기: 완벽한 가이드"
 "url": "/ko/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

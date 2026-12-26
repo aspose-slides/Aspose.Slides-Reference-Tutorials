@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak porównywać wzorce slajdów w prezentacjach za pomocą Aspose.Slides for Java. Zapewnij spójność i jednolitość w swoich projektach PowerPoint dzięki temu szczegółowemu samouczkowi."
-"title": "Opanowanie porównywania slajdów w Javie z Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Opanowanie porównywania slajdów w Javie z Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/java/slide-management/aspose-slides-java-slide-comparison-guide/"
 "weight": 1
 ---

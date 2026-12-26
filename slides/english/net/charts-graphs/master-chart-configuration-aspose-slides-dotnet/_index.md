@@ -1,5 +1,5 @@
 ---
-title: "Master Chart Configuration in .NET with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Master Chart Configuration in .NET with Aspose.Slides: A Comprehensive Guide"
 description: "Learn to configure chart titles, axes, and legends using Aspose.Slides for .NET. This guide covers everything from basic setup to advanced customization."
 date: "2025-04-15"
 weight: 1

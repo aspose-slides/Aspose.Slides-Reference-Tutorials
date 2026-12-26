@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak edytować obiekty OLE w prezentacjach PowerPoint za pomocą Aspose.Slides .NET. Ten przewodnik obejmuje wyodrębnianie, modyfikowanie i aktualizowanie osadzonych arkuszy kalkulacyjnych Excel w slajdach."
-"title": "Edycja obiektów OLE w programie PowerPoint za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Edycja obiektów OLE w programie PowerPoint za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à créer des présentations professionnelles avec des puces de paragraphe grâce à Aspose.Slides en Java. Suivez ce guide pour utiliser efficacement les symboles et les puces numérotées."
-"title": "Maîtriser les puces de paragraphe en Java avec Aspose.Slides &#58; un guide complet pour des présentations optimisées"
+"title": "Maîtriser les puces de paragraphe en Java avec Aspose.Slides: un guide complet pour des présentations optimisées"
 "url": "/fr/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

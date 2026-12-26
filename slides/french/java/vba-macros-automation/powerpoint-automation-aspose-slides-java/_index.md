@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à automatiser vos présentations PowerPoint avec Aspose.Slides pour Java. Ce guide couvre le chargement, l'accès aux formes et l'optimisation des performances."
-"title": "Automatiser les présentations PowerPoint avec Aspose.Slides pour Java &#58; un guide complet"
+"title": "Automatiser les présentations PowerPoint avec Aspose.Slides pour Java: un guide complet"
 "url": "/fr/java/vba-macros-automation/powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

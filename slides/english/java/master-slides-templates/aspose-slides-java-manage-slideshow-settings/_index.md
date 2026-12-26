@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Java&#58; Efficiently Manage Slideshow Settings and Templates"
+title: "Master Aspose.Slides for Java: Efficiently Manage Slideshow Settings and Templates"
 description: "Learn to manage slideshow settings with Aspose.Slides in Java. Configure slide timings, clone slides, set display ranges, and save presentations effectively."
 date: "2025-04-17"
 weight: 1

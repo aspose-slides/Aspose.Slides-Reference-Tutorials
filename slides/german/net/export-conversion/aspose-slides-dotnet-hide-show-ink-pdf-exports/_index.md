@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie Freihandanmerkungen beim PDF-Export mit Aspose.Slides für .NET steuern. Erfahren Sie, wie Sie Freihandobjekte ein- und ausblenden und ROP-Einstellungen konfigurieren."
-"title": "Aspose.Slides .NET&#58; So blenden Sie Tintenanmerkungen in PDF-Exporten ein oder aus"
+"title": "Aspose.Slides .NET: So blenden Sie Tintenanmerkungen in PDF-Exporten ein oder aus"
 "url": "/de/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

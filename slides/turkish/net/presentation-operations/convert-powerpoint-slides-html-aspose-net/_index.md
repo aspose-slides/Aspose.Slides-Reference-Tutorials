@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarını HTML'ye nasıl dönüştüreceğinizi öğrenin. Bu kılavuz kurulum, özelleştirme ve pratik uygulamaları kapsar."
-"title": "PowerPoint'i Aspose.Slides for .NET Kullanarak HTML'ye Dönüştürme&#58; Adım Adım Kılavuz"
+"title": "PowerPoint'i Aspose.Slides for .NET Kullanarak HTML'ye Dönüştürme: Adım Adım Kılavuz"
 "url": "/tr/net/presentation-operations/convert-powerpoint-slides-html-aspose-net/"
 "weight": 1
 ---

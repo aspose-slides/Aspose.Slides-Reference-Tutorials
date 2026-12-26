@@ -1,5 +1,5 @@
 ---
-title: "Master SmartArt in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Master SmartArt in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn to enhance your PowerPoint presentations with Aspose.Slides for Python. This guide covers creating, formatting, and optimizing SmartArt shapes efficiently."
 date: "2025-04-23"
 weight: 1

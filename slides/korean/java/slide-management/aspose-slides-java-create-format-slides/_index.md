@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides를 사용하여 Java로 슬라이드를 만들고 서식을 지정하는 방법을 익혀보세요. 이 튜토리얼에서는 설정, 슬라이드 생성, 텍스트 서식 지정, 프레젠테이션 저장 방법을 다룹니다."
-"title": "Aspose.Slides Java 튜토리얼&#58; 프로그래밍 방식으로 슬라이드 만들기 및 서식 지정"
+"title": "Aspose.Slides Java 튜토리얼: 프로그래밍 방식으로 슬라이드 만들기 및 서식 지정"
 "url": "/ko/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

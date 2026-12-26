@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u de status van een SmartArt-afbeelding in PowerPoint-presentaties kunt omkeren met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, configuratie en stapsgewijze implementatie."
-"title": "Hoe u de SmartArt-status kunt omkeren met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u de SmartArt-status kunt omkeren met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/smart-art-diagrams/reverse-smartart-state-aspose-slides-dotnet/"
 "weight": 1
 ---

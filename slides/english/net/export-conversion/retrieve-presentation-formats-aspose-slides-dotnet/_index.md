@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Presentation File Formats Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Retrieve Presentation File Formats Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to use Aspose.Slides for .NET to identify and handle presentation file formats programmatically. This guide covers setup, implementation, and practical applications."
 date: "2025-04-15"
 weight: 1

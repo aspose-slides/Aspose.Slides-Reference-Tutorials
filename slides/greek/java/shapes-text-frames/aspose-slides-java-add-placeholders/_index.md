@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Μάθετε πώς να προσθέτετε placeholders περιεχομένου, γραφημάτων, πινάκων και κειμένου σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides. Αυτός ο οδηγός καλύπτει την εγκατάσταση, παραδείγματα κώδικα και βέλτιστες πρακτικές."
-"title": "Προσθήκη placeholders σε διαφάνειες Java με το Aspose.Slides&#58; Ένας ολοκληρωμένος οδηγός για προγραμματιστές"
+"title": "Προσθήκη placeholders σε διαφάνειες Java με το Aspose.Slides: Ένας ολοκληρωμένος οδηγός για προγραμματιστές"
 "url": "/el/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

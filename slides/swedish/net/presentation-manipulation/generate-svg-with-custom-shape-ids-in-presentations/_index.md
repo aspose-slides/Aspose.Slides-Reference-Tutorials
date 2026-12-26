@@ -1,8 +1,8 @@
 ---
-"description": "Skapa engagerande presentationer med anpassade SVG-former och ID&#58;n med Aspose.Slides för .NET. Lär dig hur du skapar interaktiva bilder steg för steg med källkodsexempel. Förbättra visuell attraktionskraft och användarinteraktion i dina presentationer."
-"linktitle": "Generera SVG med anpassade form-ID&#58;n i presentationer"
+"description": "Skapa engagerande presentationer med anpassade SVG-former och ID:n med Aspose.Slides för .NET. Lär dig hur du skapar interaktiva bilder steg för steg med källkodsexempel. Förbättra visuell attraktionskraft och användarinteraktion i dina presentationer."
+"linktitle": "Generera SVG med anpassade form-ID:n i presentationer"
 "second_title": "Aspose.Slides .NET PowerPoint-bearbetnings-API"
-"title": "Generera SVG med anpassade form-ID&#58;n i presentationer"
+"title": "Generera SVG med anpassade form-ID:n i presentationer"
 "url": "/sv/net/presentation-manipulation/generate-svg-with-custom-shape-ids-in-presentations/"
 "weight": 19
 ---

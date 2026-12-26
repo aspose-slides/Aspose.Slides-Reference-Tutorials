@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak efektywnie generować miniatury o niestandardowych rozmiarach ze slajdów prezentacji przy użyciu Aspose.Slides for Java. Otrzymasz także szczegółowe instrukcje dotyczące konfiguracji i implementacji."
-"title": "Generuj niestandardowe miniatury wymiarów w Javie za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Generuj niestandardowe miniatury wymiarów w Javie za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/java/images-multimedia/generate-thumbnails-custom-dimensions-aspose-slides-java/"
 "weight": 1
 ---

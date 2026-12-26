@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je eenvoudig hyperlinks uit PowerPoint-presentaties verwijdert met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding om je documentvoorbereiding te stroomlijnen."
-"title": "Hyperlinks uit PowerPoint verwijderen met Aspose.Slides Java&#58; een stapsgewijze handleiding"
+"title": "Hyperlinks uit PowerPoint verwijderen met Aspose.Slides Java: een stapsgewijze handleiding"
 "url": "/nl/java/presentation-operations/remove-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

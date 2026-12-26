@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a incrustar archivos de Excel en diapositivas de PowerPoint con Aspose.Slides para Python. Este tutorial le guiará en el proceso, haciendo que sus presentaciones sean interactivas y basadas en datos."
-"title": "Incrustar Excel como objeto OLE en PowerPoint con Python&#58; una guía completa"
+"title": "Incrustar Excel como objeto OLE en PowerPoint con Python: una guía completa"
 "url": "/es/python-net/ole-objects-embedding/embed-excel-ole-object-powerpoint-python/"
 "weight": 1
 ---

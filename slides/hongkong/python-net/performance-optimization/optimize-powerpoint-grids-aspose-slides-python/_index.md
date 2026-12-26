@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 調整 PowerPoint 中的網格屬性。輕鬆增強投影片的視覺吸引力和簡報流程。"
-"title": "使用 Aspose.Slides Python 優化 PowerPoint 網格&#58;逐步指南"
+"title": "使用 Aspose.Slides Python 優化 PowerPoint 網格:逐步指南"
 "url": "/zh-hant/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında şekil hizalamasını otomatikleştirmeyi öğrenin. Bu kılavuz, slayt ve grup şekillerinin verimli yönetimini kapsar."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Ana Şekil Hizalaması&#58; Geliştiricinin Kılavuzu"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Ana Şekil Hizalaması: Geliştiricinin Kılavuzu"
 "url": "/tr/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

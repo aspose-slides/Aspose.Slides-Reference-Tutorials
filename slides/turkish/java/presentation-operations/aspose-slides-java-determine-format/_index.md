@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java ile sunum dosyası formatlarını nasıl belirleyeceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Java için Aspose.Slides Kullanarak Sunum Dosyası Biçimlerini Belirleyin&#58; Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.Slides Kullanarak Sunum Dosyası Biçimlerini Belirleyin: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/presentation-operations/aspose-slides-java-determine-format/"
 "weight": 1
 ---

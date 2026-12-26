@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-16"
-"description": "Lär dig hur du effektivt hämtar och manipulerar bilder med hjälp av deras unika ID&#58;n i PowerPoint-presentationer med Aspose.Slides för .NET."
+"description": "Lär dig hur du effektivt hämtar och manipulerar bilder med hjälp av deras unika ID:n i PowerPoint-presentationer med Aspose.Slides för .NET."
 "title": "Åtkomst till bild via ID i PowerPoint med Aspose.Slides för .NET - En steg-för-steg-guide"
 "url": "/sv/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1

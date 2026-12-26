@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je taken in PowerPoint kunt automatiseren door VBA-macro's toe te voegen met Aspose.Slides en Python. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "VBA-macro's toevoegen aan PowerPoint met Aspose.Slides en Python&#58; een uitgebreide handleiding"
+"title": "VBA-macro's toevoegen aan PowerPoint met Aspose.Slides en Python: een uitgebreide handleiding"
 "url": "/nl/python-net/vba-macros/add-vba-macros-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

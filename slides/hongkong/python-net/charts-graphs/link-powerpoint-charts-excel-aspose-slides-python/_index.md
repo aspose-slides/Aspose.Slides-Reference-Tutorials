@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 PowerPoint 圖表連結到 Excel。自動更新圖表資料並輕鬆建立動態簡報。"
-"title": "使用 Aspose.Slides for Python 將 PowerPoint 圖表連結到 Excel&#58;逐步指南"
+"title": "使用 Aspose.Slides for Python 將 PowerPoint 圖表連結到 Excel:逐步指南"
 "url": "/zh-hant/python-net/charts-graphs/link-powerpoint-charts-excel-aspose-slides-python/"
 "weight": 1
 ---

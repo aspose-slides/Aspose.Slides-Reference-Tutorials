@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında dikdörtgenlerin nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Bu kılavuz, kurulum, ayarlama ve kodlama uygulamalarını kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint'te Dikdörtgen Oluşturma Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint'te Dikdörtgen Oluşturma Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

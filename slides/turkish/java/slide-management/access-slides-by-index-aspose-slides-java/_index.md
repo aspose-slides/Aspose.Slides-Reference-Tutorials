@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java için Aspose.Slides'ı kullanarak slaytlara programatik olarak nasıl erişeceğinizi ve bunları nasıl yöneteceğinizi öğrenin. Java uygulamalarınızı slayt yönetimi yetenekleriyle geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Java'da Dizinle Slaytlara Erişim&#58; Aspose.Slides Kullanarak Tam Bir Kılavuz"
+"title": "Java'da Dizinle Slaytlara Erişim: Aspose.Slides Kullanarak Tam Bir Kılavuz"
 "url": "/tr/java/slide-management/access-slides-by-index-aspose-slides-java/"
 "weight": 1
 ---

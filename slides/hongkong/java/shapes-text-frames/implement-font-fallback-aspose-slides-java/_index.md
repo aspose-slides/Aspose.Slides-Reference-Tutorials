@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 實作字型回退規則，以確保您的多語言簡報在不同系統上正確顯示。"
-"title": "在 Aspose.Slides Java 中實現字體回退&#58;多語言演示綜合指南"
+"title": "在 Aspose.Slides Java 中實現字體回退:多語言演示綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

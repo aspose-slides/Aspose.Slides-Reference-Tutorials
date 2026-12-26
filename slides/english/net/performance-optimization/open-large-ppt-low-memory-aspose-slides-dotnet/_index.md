@@ -1,5 +1,5 @@
 ---
-title: "How to Open Large PowerPoint Presentations Efficiently Using Aspose.Slides for .NET&#58; Low Memory Solution"
+title: "How to Open Large PowerPoint Presentations Efficiently Using Aspose.Slides for .NET: Low Memory Solution"
 description: "Learn how to open large PowerPoint presentations efficiently with low memory usage using Aspose.Slides for .NET. This guide covers performance optimization techniques and best practices."
 date: "2025-04-15"
 weight: 1

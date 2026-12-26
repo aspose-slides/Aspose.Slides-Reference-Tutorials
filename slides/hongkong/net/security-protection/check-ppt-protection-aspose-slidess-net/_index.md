@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 檢查 PowerPoint 保護。發現有效驗證 PPT 檔案中寫入和開啟保護的技術。"
-"title": "使用 Aspose.Slides for .NET&#58; 檢查 PPT 保護綜合指南"
+"title": "使用 Aspose.Slides for .NET: 檢查 PPT 保護綜合指南"
 "url": "/zh-hant/net/security-protection/check-ppt-protection-aspose-slidess-net/"
 "weight": 1
 ---

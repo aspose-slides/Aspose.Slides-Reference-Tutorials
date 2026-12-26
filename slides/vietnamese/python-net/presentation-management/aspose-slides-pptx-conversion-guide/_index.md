@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang PDF/A và xuất slide dưới dạng hình ảnh bằng Aspose.Slides for Python. Nâng cao hiệu quả quy trình quản lý tài liệu."
-"title": "Làm chủ chuyển đổi PowerPoint với Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ chuyển đổi PowerPoint với Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/presentation-management/aspose-slides-pptx-conversion-guide/"
 "weight": 1
 ---

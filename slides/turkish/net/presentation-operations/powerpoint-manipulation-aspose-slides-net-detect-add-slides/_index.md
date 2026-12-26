@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint dosyalarını nasıl verimli bir şekilde yöneteceğinizi öğrenin. Dosya biçimlerini algılama ve slaytları sorunsuz bir şekilde ekleme yöntemlerini keşfedin, sunum iş akışlarınızı geliştirin."
-"title": "Aspose.Slides .NET&#58; ile PowerPoint Dosya Yönetiminde Ustalaşın Biçimleri Algılayın ve Slaytları Kolayca Ekleyin"
+"title": "Aspose.Slides .NET: ile PowerPoint Dosya Yönetiminde Ustalaşın Biçimleri Algılayın ve Slaytları Kolayca Ekleyin"
 "url": "/tr/net/presentation-operations/powerpoint-manipulation-aspose-slides-net-detect-add-slides/"
 "weight": 1
 ---

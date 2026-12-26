@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come nascondere forme specifiche nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Segui questa guida passo passo per personalizzare le tue diapositive in modo dinamico."
-"title": "Come nascondere le forme in PowerPoint usando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Come nascondere le forme in PowerPoint usando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/shapes-text-frames/hide-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Add and Remove Video Captions in Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Add and Remove Video Captions in Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to add and remove video captions using Aspose.Slides for .NET. Enhance your presentations with accessible, engaging content."
 date: "2025-04-16"
 weight: 1

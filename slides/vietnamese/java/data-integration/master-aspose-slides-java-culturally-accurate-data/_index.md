@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Học cách thiết lập các nền văn hóa ưa thích và tính toán công thức bảng tính chính xác trong các bài thuyết trình bằng Aspose.Slides Java. Nâng cao các bài thuyết trình dựa trên dữ liệu của bạn bằng các phép tính chính xác về mặt văn hóa."
-"title": "Làm chủ Aspose.Slides Java để có dữ liệu chính xác về mặt văn hóa&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Aspose.Slides Java để có dữ liệu chính xác về mặt văn hóa: Hướng dẫn toàn diện"
 "url": "/vi/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

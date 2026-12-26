@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드 도형의 고품질 전체 크기 썸네일을 생성하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 구현 및 모범 사례를 다룹니다."
-"title": "Aspose.Slides for Java를 사용하여 전체 크기 슬라이드 축소판 만들기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 전체 크기 슬라이드 축소판 만들기: 완벽한 가이드"
 "url": "/ko/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

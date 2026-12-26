@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách trích xuất hiệu quả các định danh hình dạng duy nhất từ các bài thuyết trình PowerPoint bằng Java và Aspose.Slides. Thực hiện theo hướng dẫn toàn diện này để tích hợp liền mạch."
-"title": "Cách lấy ID hình dạng Office Interop trong Java bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Cách lấy ID hình dạng Office Interop trong Java bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/java/shapes-text-frames/retrieve-office-interop-shape-id-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách trích xuất văn bản từ đồ họa SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides cho Python với hướng dẫn chi tiết này."
-"title": "Trích xuất văn bản từ SmartArt trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất văn bản từ SmartArt trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/advanced-text-processing/extract-text-smartart-aspose-slides-python/"
 "weight": 1
 ---

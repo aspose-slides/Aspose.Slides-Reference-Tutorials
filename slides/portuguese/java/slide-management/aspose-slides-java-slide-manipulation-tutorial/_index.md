@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a dominar a manipulação de slides em Java usando o Aspose.Slides. Da configuração às técnicas avançadas, aprimore suas habilidades de apresentação sem esforço."
-"title": "Aspose.Slides para Java&#58; Técnicas de Manipulação de Slides"
+"title": "Aspose.Slides para Java: Técnicas de Manipulação de Slides"
 "url": "/pt/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

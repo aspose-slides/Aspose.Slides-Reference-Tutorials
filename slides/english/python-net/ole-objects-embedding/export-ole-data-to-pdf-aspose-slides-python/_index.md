@@ -1,5 +1,5 @@
 ---
-title: "Export OLE Data to PDF using Aspose.Slides in Python&#58; A Step-by-Step Guide"
+title: "Export OLE Data to PDF using Aspose.Slides in Python: A Step-by-Step Guide"
 description: "Learn how to convert PowerPoint presentations with embedded objects into PDFs while preserving details using Aspose.Slides for Python. Follow this comprehensive guide to manage OLE data effectively."
 date: "2025-04-23"
 weight: 1

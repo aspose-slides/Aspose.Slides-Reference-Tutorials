@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak efektywnie osadzać duże obrazy w prezentacjach za pomocą Aspose.Slides for Java, optymalizując wykorzystanie pamięci i poprawiając jakość prezentacji."
-"title": "Osadzanie dużych obrazów w prezentacjach przy użyciu Aspose.Slides dla Java&#58; Kompletny przewodnik"
+"title": "Osadzanie dużych obrazów w prezentacjach przy użyciu Aspose.Slides dla Java: Kompletny przewodnik"
 "url": "/pl/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

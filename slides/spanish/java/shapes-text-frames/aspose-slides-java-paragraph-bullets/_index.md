@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a crear presentaciones profesionales con viñetas de párrafo usando Aspose.Slides en Java. Siga esta guía para implementar viñetas con símbolos y numeradas de forma eficaz."
-"title": "Dominando las viñetas de párrafo en Java con Aspose.Slides&#58; una guía completa para presentaciones mejoradas"
+"title": "Dominando las viñetas de párrafo en Java con Aspose.Slides: una guía completa para presentaciones mejoradas"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

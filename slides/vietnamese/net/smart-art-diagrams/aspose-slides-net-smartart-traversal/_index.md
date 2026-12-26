@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Làm chủ Aspose.Slides cho .NET để tải và duyệt đồ họa SmartArt trong bản trình bày PowerPoint một cách hiệu quả. Tìm hiểu cách thực hiện với hướng dẫn toàn diện này."
-"title": "Aspose.Slides .NET&#58; Tải và Duyệt SmartArt trong Bài thuyết trình PowerPoint"
+"title": "Aspose.Slides .NET: Tải và Duyệt SmartArt trong Bài thuyết trình PowerPoint"
 "url": "/vi/net/smart-art-diagrams/aspose-slides-net-smartart-traversal/"
 "weight": 1
 ---

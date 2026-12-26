@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u audio in PowerPoint-dia's kunt insluiten met Aspose.Slides voor Java. Zo verbetert u de interactiviteit en professionaliteit van uw presentaties."
-"title": "Audio insluiten in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Audio insluiten in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-multimedia/embed-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

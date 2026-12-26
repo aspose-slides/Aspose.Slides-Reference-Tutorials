@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a criar apresentações profissionais com marcadores de parágrafo usando o Aspose.Slides em Java. Siga este guia para implementar marcadores numerados e com símbolos de forma eficaz."
-"title": "Dominando marcadores de parágrafo em Java usando Aspose.Slides&#58; um guia completo para apresentações aprimoradas"
+"title": "Dominando marcadores de parágrafo em Java usando Aspose.Slides: um guia completo para apresentações aprimoradas"
 "url": "/pt/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

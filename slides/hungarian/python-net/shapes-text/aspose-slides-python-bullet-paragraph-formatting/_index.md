@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides Pythonhoz készült verzióját, hogy precíz felsorolásjelek behúzásával és bekezdésformázással tedd teljessé prezentációidat. Növeld diáid professzionalizmusát még ma!"
-"title": "Aspose.Slides Python mesterképzése&#58; Diák javítása felsorolásjeles behúzással és bekezdésformázással"
+"title": "Aspose.Slides Python mesterképzése: Diák javítása felsorolásjeles behúzással és bekezdésformázással"
 "url": "/hu/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

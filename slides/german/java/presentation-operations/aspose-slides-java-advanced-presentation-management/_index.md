@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lernen Sie erweitertes Präsentationsmanagement mit Aspose.Slides für Java. Automatisieren Sie die Folienerstellung, verwalten Sie Verzeichnisse und passen Sie Text effizient an."
-"title": "Master Aspose.Slides Java&#58; Erweiterte Präsentations- und Textverwaltungstechniken"
+"title": "Master Aspose.Slides Java: Erweiterte Präsentations- und Textverwaltungstechniken"
 "url": "/de/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

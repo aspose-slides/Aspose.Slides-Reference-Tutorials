@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengekspor teks dari slide PowerPoint ke HTML secara efisien menggunakan Aspose.Slides untuk Python. Panduan ini mencakup pengaturan, implementasi, dan aplikasi praktis."
-"title": "Cara Mengekspor Teks PowerPoint ke HTML Menggunakan Aspose.Slides dan Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekspor Teks PowerPoint ke HTML Menggunakan Aspose.Slides dan Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/presentation-management/export-powerpoint-text-to-html-aspose-slides-python/"
 "weight": 1
 ---

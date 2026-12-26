@@ -1,5 +1,5 @@
 ---
-title: "Java PowerPoint&#58; Apply Inner Shadow Effect Using Aspose.Slides"
+title: "Java PowerPoint: Apply Inner Shadow Effect Using Aspose.Slides"
 description: "Learn how to apply an inner shadow effect to text in PowerPoint presentations using Aspose.Slides for Java. Boost your slides' visual appeal with this comprehensive guide."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u labelafstanden in PowerPoint-grafieken kunt aanpassen met Aspose.Slides voor Python. Verbeter de helderheid van uw diagram en de presentatiekwaliteit met deze stapsgewijze handleiding."
-"title": "PowerPoint-grafieken onder de knie krijgen&#58; de afstand van de categorie-aslabels instellen met Aspose.Slides voor Python"
+"title": "PowerPoint-grafieken onder de knie krijgen: de afstand van de categorie-aslabels instellen met Aspose.Slides voor Python"
 "url": "/nl/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

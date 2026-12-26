@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как встраивать видео в слайды PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, реализацию и конфигурацию воспроизведения с примерами кода."
-"title": "Встраивание видео в PowerPoint с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Встраивание видео в PowerPoint с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/images-multimedia/embed-video-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

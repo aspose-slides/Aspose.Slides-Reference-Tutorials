@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 建立和自訂圖表，包括將百分比顯示為資料標籤。請按照本逐步指南進行操作。"
-"title": "如何使用 Aspose.Slides .NET&#58; 建立和自訂圖表將百分比顯示為標籤"
+"title": "如何使用 Aspose.Slides .NET: 建立和自訂圖表將百分比顯示為標籤"
 "url": "/zh-hant/net/charts-graphs/create-customize-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

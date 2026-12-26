@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak skutecznie usuwać slajdy z prezentacji PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby z łatwością zautomatyzować zarządzanie slajdami."
-"title": "Usuwanie slajdu według indeksu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Usuwanie slajdu według indeksu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

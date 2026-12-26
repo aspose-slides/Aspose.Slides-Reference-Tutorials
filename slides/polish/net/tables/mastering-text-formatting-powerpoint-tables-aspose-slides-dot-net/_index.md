@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak opanować formatowanie tekstu w tabelach programu PowerPoint przy użyciu Aspose.Slides dla platformy .NET. Zwiększ czytelność i spójność projektu dzięki samouczkom krok po kroku."
-"title": "Opanuj formatowanie tekstu w tabelach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj formatowanie tekstu w tabelach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables/mastering-text-formatting-powerpoint-tables-aspose-slides-dot-net/"
 "weight": 1
 ---

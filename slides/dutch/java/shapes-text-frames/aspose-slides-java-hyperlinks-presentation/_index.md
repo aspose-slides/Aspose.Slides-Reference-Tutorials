@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u hyperlinks kunt toevoegen en opmaken in PowerPoint-presentaties met behulp van Aspose.Slides voor Java. Hiermee verbetert u de interactiviteit met duidelijke stappen."
-"title": "Master Aspose.Slides voor Java&#58; hyperlinks toevoegen in presentaties"
+"title": "Master Aspose.Slides voor Java: hyperlinks toevoegen in presentaties"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

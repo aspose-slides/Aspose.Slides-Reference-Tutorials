@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как преобразовать файлы SVG в формат EMF с помощью Aspose.Slides для Python. Следуйте этому всеобъемлющему руководству для бесперебойной конвертации и улучшения качества презентации."
-"title": "Как преобразовать SVG в EMF с помощью Aspose.Slides для Python&#58; Пошаговое руководство"
+"title": "Как преобразовать SVG в EMF с помощью Aspose.Slides для Python: Пошаговое руководство"
 "url": "/ru/python-net/images-multimedia/convert-svg-to-emf-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों में आकृतियों को गतिशील रूप से घुमाना सीखें। रचनात्मक परिवर्तनों के साथ अपनी स्लाइड्स को सहजता से बेहतर बनाएँ।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियों को घुमाएँ&#58; एक व्यापक गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियों को घुमाएँ: एक व्यापक गाइड"
 "url": "/hi/python-net/shapes-text/rotate-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

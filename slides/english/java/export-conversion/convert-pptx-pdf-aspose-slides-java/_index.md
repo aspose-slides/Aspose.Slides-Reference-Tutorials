@@ -1,5 +1,5 @@
 ---
-title: "Convert PPTX to PDF Using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Convert PPTX to PDF Using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to convert PowerPoint presentations to PDF using Aspose.Slides for Java. This guide covers setup, conversion steps, and performance tips."
 date: "2025-04-17"
 weight: 1

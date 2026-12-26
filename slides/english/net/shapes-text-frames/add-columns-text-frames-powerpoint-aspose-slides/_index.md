@@ -1,5 +1,5 @@
 ---
-title: "How to Add Columns to Text Frames in PowerPoint Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "How to Add Columns to Text Frames in PowerPoint Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to add columns to text frames in PowerPoint with ease using Aspose.Slides for .NET. This guide covers everything from setup to implementation."
 date: "2025-04-16"
 weight: 1

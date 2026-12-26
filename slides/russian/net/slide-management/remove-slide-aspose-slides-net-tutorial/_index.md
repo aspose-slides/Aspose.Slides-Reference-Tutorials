@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как программно удалять слайды из презентаций PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, реализацию кода и практические примеры использования."
-"title": "Удаление слайда в .NET с помощью Aspose.Slides&#58; Пошаговое руководство"
+"title": "Удаление слайда в .NET с помощью Aspose.Slides: Пошаговое руководство"
 "url": "/ru/net/slide-management/remove-slide-aspose-slides-net-tutorial/"
 "weight": 1
 ---

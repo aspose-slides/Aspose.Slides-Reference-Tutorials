@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Sajátítsd el az SVG képek szerkeszthető alakzatokká konvertálását az Aspose.Slides for Java segítségével. Tanulj lépésről lépésre kódpéldákkal és optimalizálási tippekkel."
-"title": "SVG konvertálása alakzatokká Aspose.Slides Java-ban&#58; Teljes körű útmutató"
+"title": "SVG konvertálása alakzatokká Aspose.Slides Java-ban: Teljes körű útmutató"
 "url": "/hu/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

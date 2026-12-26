@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Découvrez comment enrichir vos présentations PowerPoint en remplissant des formes avec des motifs personnalisés grâce à Aspose.Slides pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Remplissages de motifs principaux dans PowerPoint à l'aide d'Aspose.Slides .NET &#58; un guide complet pour les développeurs et les concepteurs"
+"title": "Remplissages de motifs principaux dans PowerPoint à l'aide d'Aspose.Slides .NET: un guide complet pour les développeurs et les concepteurs"
 "url": "/fr/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

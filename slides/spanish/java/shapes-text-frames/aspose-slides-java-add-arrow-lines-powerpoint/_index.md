@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprende a agregar y personalizar líneas con forma de flecha en presentaciones de PowerPoint con Aspose.Slides para Java. Perfecciona tus diapositivas con esta guía paso a paso."
-"title": "Cómo agregar flechas en PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Cómo agregar flechas en PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-add-arrow-lines-powerpoint/"
 "weight": 1
 ---

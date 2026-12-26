@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat tabel dan bentuk dinamis dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah kami untuk meningkatkan daya tarik visual."
-"title": "Membuat Tabel dan Bentuk di PowerPoint dengan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Tabel dan Bentuk di PowerPoint dengan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/aspose-slides-dotnet-table-shape-creation/"
 "weight": 1
 ---

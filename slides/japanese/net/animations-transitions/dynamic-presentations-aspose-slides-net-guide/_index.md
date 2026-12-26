@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使って魅力的なプレゼンテーションを作成する方法を学びましょう。このガイドでは、スライドショーの設定、アニメーション、トランジション、そしてスライドショーの最適化について解説します。"
-"title": "Aspose.Slides.NET で魅力的なプレゼンテーションを作成する&#58; アニメーションとトランジションの完全ガイド"
+"title": "Aspose.Slides.NET で魅力的なプレゼンテーションを作成する: アニメーションとトランジションの完全ガイド"
 "url": "/ja/net/animations-transitions/dynamic-presentations-aspose-slides-net-guide/"
 "weight": 1
 ---

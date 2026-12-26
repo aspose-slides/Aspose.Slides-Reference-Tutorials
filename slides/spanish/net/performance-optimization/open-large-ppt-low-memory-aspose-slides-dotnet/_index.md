@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a abrir presentaciones grandes de PowerPoint eficientemente con un bajo consumo de memoria usando Aspose.Slides para .NET. Esta guía abarca técnicas de optimización del rendimiento y prácticas recomendadas."
-"title": "Cómo abrir presentaciones grandes de PowerPoint de forma eficiente con Aspose.Slides para .NET&#58; solución para memoria baja"
+"title": "Cómo abrir presentaciones grandes de PowerPoint de forma eficiente con Aspose.Slides para .NET: solución para memoria baja"
 "url": "/es/net/performance-optimization/open-large-ppt-low-memory-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Μάθετε πώς να προσθέτετε στήλες σε πλαίσια κειμένου στο PowerPoint με ευκολία χρησιμοποιώντας το Aspose.Slides για .NET. Αυτός ο οδηγός καλύπτει τα πάντα, από την εγκατάσταση έως την υλοποίηση."
-"title": "Πώς να προσθέσετε στήλες σε πλαίσια κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να προσθέσετε στήλες σε πλαίσια κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET: Ένας πλήρης οδηγός"
 "url": "/el/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

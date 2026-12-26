@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как заполнять фигуры узорами с помощью Aspose.Slides для Python. Это всеобъемлющее руководство охватывает настройку, реализацию и практическое применение."
-"title": "Заполнение фигур узорами в Aspose.Slides для Python&#58; Полное руководство по улучшению презентаций"
+"title": "Заполнение фигур узорами в Aspose.Slides для Python: Полное руководство по улучшению презентаций"
 "url": "/ru/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

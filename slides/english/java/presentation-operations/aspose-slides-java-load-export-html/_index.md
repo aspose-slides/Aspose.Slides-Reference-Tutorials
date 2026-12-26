@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Java&#58; Convert Presentations to HTML"
+title: "Master Aspose.Slides Java: Convert Presentations to HTML"
 description: "Learn how to use Aspose.Slides for Java to efficiently load and convert presentations into HTML format. Enhance content distribution with this step-by-step guide."
 date: "2025-04-18"
 weight: 1

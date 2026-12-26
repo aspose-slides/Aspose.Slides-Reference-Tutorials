@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 設定和擷取投影片編號。透過這份綜合指南增強您的簡報管理。"
-"title": "掌握 Java 的 Aspose.Slides&#58;設定與擷取簡報中的投影片編號"
+"title": "掌握 Java 的 Aspose.Slides:設定與擷取簡報中的投影片編號"
 "url": "/zh-hant/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

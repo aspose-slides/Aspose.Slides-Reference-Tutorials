@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides .NET&#58; Efficiently Access and Manipulate Presentation Slides"
+title: "Master Aspose.Slides .NET: Efficiently Access and Manipulate Presentation Slides"
 description: "Learn how to efficiently access and manipulate slides in presentations using Aspose.Slides for .NET. This guide covers setup, key features, and performance tips."
 date: "2025-04-16"
 weight: 1

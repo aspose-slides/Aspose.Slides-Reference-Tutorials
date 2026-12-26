@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách điều chỉnh khoảng cách dòng trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Tăng khả năng đọc và tính hấp dẫn trực quan của slide với hướng dẫn từng bước này."
-"title": "Làm chủ khoảng cách dòng trong PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ khoảng cách dòng trong PowerPoint bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

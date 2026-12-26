@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengkloning slide dan mengelola presentasi secara efektif menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pengaturan, teknik kloning, dan aplikasi praktis."
-"title": "Menguasai Slide Cloning di Java dengan Aspose.Slides&#58; Panduan Lengkap untuk Manajemen Presentasi yang Efisien"
+"title": "Menguasai Slide Cloning di Java dengan Aspose.Slides: Panduan Lengkap untuk Manajemen Presentasi yang Efisien"
 "url": "/id/java/slide-management/aspose-slides-java-slide-cloning-management/"
 "weight": 1
 ---

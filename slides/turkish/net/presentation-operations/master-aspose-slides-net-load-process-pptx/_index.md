@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarını nasıl verimli bir şekilde yükleyeceğinizi, erişeceğinizi ve işleyeceğinizi öğrenin. Bu kılavuz kurulum, slayt düzenleme ve çizgi yönü hesaplamalarını kapsar."
-"title": "Aspose.Slides .NET&#58;te Ustalaşma PPTX Dosyalarını Verimli Şekilde Yükleme ve İşleme"
+"title": "Aspose.Slides .NET:te Ustalaşma PPTX Dosyalarını Verimli Şekilde Yükleme ve İşleme"
 "url": "/tr/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

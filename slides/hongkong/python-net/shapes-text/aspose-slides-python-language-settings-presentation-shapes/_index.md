@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides Python 自動化 PowerPoint 形狀內文字的語言設定。透過多語言支援有效地增強您的簡報。"
-"title": "使用 Aspose.Slides Python 在 PowerPoint 形狀中設定語言&#58;完整指南"
+"title": "使用 Aspose.Slides Python 在 PowerPoint 形狀中設定語言:完整指南"
 "url": "/zh-hant/python-net/shapes-text/aspose-slides-python-language-settings-presentation-shapes/"
 "weight": 1
 ---

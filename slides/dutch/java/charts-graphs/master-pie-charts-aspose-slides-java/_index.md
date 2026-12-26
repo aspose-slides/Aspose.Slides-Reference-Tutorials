@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je dynamische cirkeldiagrammen met aangepaste labels maakt met Aspose.Slides voor Java. Verbeter je presentatievaardigheden met onze stapsgewijze handleiding."
-"title": "Beheers cirkeldiagrammen in Java met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Beheers cirkeldiagrammen in Java met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/master-pie-charts-aspose-slides-java/"
 "weight": 1
 ---

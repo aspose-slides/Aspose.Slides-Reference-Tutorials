@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 반응형 HTML로 내보내는 방법을 알아보세요. 이 단계별 가이드를 통해 어떤 기기에서든 슬라이드가 멋지게 보이는지 확인하세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint를 반응형 HTML로 내보내기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint를 반응형 HTML로 내보내기: 종합 가이드"
 "url": "/ko/net/export-conversion/export-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

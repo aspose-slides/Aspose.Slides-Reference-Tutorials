@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak etkili metin çerçevesi özelliklerini nasıl alacağınızı öğrenin. PowerPoint sunumlarını kolayca otomatikleştirin, tutarlı biçimlendirme ve marka uyumluluğunu garantileyin."
-"title": "Master Aspose.Slides .NET&#58; PowerPoint'te Etkili Metin Çerçevesi Biçimi Verilerini Alın ve Yönetin"
+"title": "Master Aspose.Slides .NET: PowerPoint'te Etkili Metin Çerçevesi Biçimi Verilerini Alın ve Yönetin"
 "url": "/tr/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

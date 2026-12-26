@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a eliminar diapositivas de presentaciones de PowerPoint mediante programación con Aspose.Slides para .NET. Esta guía abarca la configuración, la implementación de código y casos prácticos."
-"title": "Cómo eliminar una diapositiva en .NET con Aspose.Slides&#58; guía paso a paso"
+"title": "Cómo eliminar una diapositiva en .NET con Aspose.Slides: guía paso a paso"
 "url": "/es/net/slide-management/remove-slide-aspose-slides-net-tutorial/"
 "weight": 1
 ---

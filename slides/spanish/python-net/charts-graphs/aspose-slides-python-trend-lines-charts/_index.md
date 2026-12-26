@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprende a mejorar tus presentaciones añadiendo líneas de tendencia a los gráficos con Aspose.Slides para Python. Sigue esta guía paso a paso para crear diapositivas dinámicas basadas en datos."
-"title": "Dominando Aspose.Slides para Python&#58; Cómo añadir líneas de tendencia a gráficos en presentaciones"
+"title": "Dominando Aspose.Slides para Python: Cómo añadir líneas de tendencia a gráficos en presentaciones"
 "url": "/es/python-net/charts-graphs/aspose-slides-python-trend-lines-charts/"
 "weight": 1
 ---

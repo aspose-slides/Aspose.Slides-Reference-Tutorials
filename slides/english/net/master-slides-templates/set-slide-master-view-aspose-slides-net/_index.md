@@ -1,5 +1,5 @@
 ---
-title: "How to Set Slide Master View in PPTX using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "How to Set Slide Master View in PPTX using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to automate setting the Slide Master View in PowerPoint presentations with Aspose.Slides for .NET. Streamline your workflow and ensure consistency across slides."
 date: "2025-04-15"
 weight: 1

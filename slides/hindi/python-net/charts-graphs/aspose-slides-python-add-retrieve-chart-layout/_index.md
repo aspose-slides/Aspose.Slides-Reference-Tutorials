@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "पायथन के लिए Aspose.Slides का उपयोग करके चार्ट लेआउट आयामों को प्रोग्रामेटिक रूप से जोड़ना और प्राप्त करना सीखें। गतिशील चार्ट के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Slides for Python&#58; चार्ट लेआउट आयाम जोड़ें और प्राप्त करें"
+"title": "मास्टर Aspose.Slides for Python: चार्ट लेआउट आयाम जोड़ें और प्राप्त करें"
 "url": "/hi/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

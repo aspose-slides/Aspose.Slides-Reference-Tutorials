@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何在 Aspose.Slides for Java 中有效配置文字列。本逐步指南涵蓋新增文字方塊、設定列數和間距以及儲存簡報。"
-"title": "如何在 Aspose.Slides for Java 中設定文字列&#58;逐步指南"
+"title": "如何在 Aspose.Slides for Java 中設定文字列:逐步指南"
 "url": "/zh-hant/java/shapes-text-frames/configure-text-columns-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 글꼴을 자동으로 바꾸는 방법을 알아보세요. 이 가이드에서는 단계별 지침과 코드 예제를 제공합니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 글꼴 바꾸기 자동화하기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 글꼴 바꾸기 자동화하기: 종합 가이드"
 "url": "/ko/net/shapes-text-frames/automate-font-replacement-aspose-slides-dotnet/"
 "weight": 1
 ---

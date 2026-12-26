@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Properties with Aspose.Slides in Python&#58; A Comprehensive Guide"
+title: "Master PowerPoint Properties with Aspose.Slides in Python: A Comprehensive Guide"
 description: "Learn how to manage and customize PowerPoint document properties using Aspose.Slides for Python. This guide covers reading, modifying, and saving metadata efficiently."
 date: "2025-04-23"
 weight: 1

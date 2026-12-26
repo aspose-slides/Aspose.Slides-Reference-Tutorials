@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 계량형 라이선스를 구현하는 방법을 알아보세요. API 사용량을 효과적으로 모니터링 및 관리하고, 비용을 최적화하고, 리소스 관리를 간소화하세요."
-"title": "Aspose.Slides for .NET에서 계량형 라이선스 구현하기&#58; 개발자 가이드"
+"title": "Aspose.Slides for .NET에서 계량형 라이선스 구현하기: 개발자 가이드"
 "url": "/ko/net/getting-started/metered-licensing-aspose-slides-net/"
 "weight": 1
 ---

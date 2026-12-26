@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में SmartArt आरेख बनाने और उन्हें अनुकूलित करने का तरीका जानें। यह मार्गदर्शिका व्यावहारिक अनुप्रयोगों के साथ सेटअप, अनुकूलन और आपके कार्य को सहेजने को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint SmartArt आरेखों को बेहतर बनाएँ&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint SmartArt आरेखों को बेहतर बनाएँ: एक व्यापक गाइड"
 "url": "/hi/java/smart-art-diagrams/enhance-powerpoint-smartart-aspose-slides-java/"
 "weight": 1
 ---

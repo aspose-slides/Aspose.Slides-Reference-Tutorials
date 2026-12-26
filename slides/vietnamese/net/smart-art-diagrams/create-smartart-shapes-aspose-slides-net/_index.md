@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo đồ họa SmartArt động trong PowerPoint bằng Aspose.Slides cho .NET. Nâng cao bài thuyết trình của bạn với hướng dẫn toàn diện này."
-"title": "Tạo hình dạng SmartArt trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo hình dạng SmartArt trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/smart-art-diagrams/create-smartart-shapes-aspose-slides-net/"
 "weight": 1
 ---

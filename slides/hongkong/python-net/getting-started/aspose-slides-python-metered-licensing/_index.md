@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Python 中的 Aspose.Slides 實作計量許可。追蹤 API 消耗，有效管理資源，並確保遵守授權限制。"
-"title": "在 Aspose.Slides for Python 中實現計量許可&#58;綜合指南"
+"title": "在 Aspose.Slides for Python 中實現計量許可:綜合指南"
 "url": "/zh-hant/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

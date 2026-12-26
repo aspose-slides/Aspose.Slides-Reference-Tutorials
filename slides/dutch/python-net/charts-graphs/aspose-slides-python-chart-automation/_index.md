@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je het maken van diagrammen automatiseert met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, het maken van geclusterde kolomdiagrammen, het valideren van lay-outs en het ophalen van afmetingen van een plotgebied."
-"title": "Automatiseer het maken van grafieken met Aspose.Slides in Python&#58; een complete gids voor het maken en valideren van grafieken"
+"title": "Automatiseer het maken van grafieken met Aspose.Slides in Python: een complete gids voor het maken en valideren van grafieken"
 "url": "/nl/python-net/charts-graphs/aspose-slides-python-chart-automation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Karmaşık matematiksel ifadeleri Aspose.Slides for .NET kullanarak LaTeX'e nasıl verimli bir şekilde dönüştüreceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for .NET Kullanarak Matematiksel İfadeleri LaTeX'e Aktarın&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak Matematiksel İfadeleri LaTeX'e Aktarın: Tam Bir Kılavuz"
 "url": "/tr/net/export-conversion/export-math-to-latex-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara memperbarui rumus dalam bagan menggunakan Aspose.Slides untuk Java dengan panduan langkah demi langkah ini. Tingkatkan visualisasi data dan otomatisasi pembuatan laporan."
-"title": "Cara Memperbarui Rumus dalam Bagan Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Cara Memperbarui Rumus dalam Bagan Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/charts-graphs/update-formulas-charts-aspose-slides-java/"
 "weight": 1
 ---

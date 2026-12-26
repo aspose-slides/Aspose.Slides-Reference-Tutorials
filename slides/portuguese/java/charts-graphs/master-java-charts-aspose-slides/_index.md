@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a criar e gerenciar gráficos em apresentações Java usando o Aspose.Slides. Este guia aborda configuração, criação de gráficos, gerenciamento de dados e otimização para uma visualização de dados eficaz."
-"title": "Dominando gráficos Java com Aspose.Slides&#58; um guia completo"
+"title": "Dominando gráficos Java com Aspose.Slides: um guia completo"
 "url": "/pt/java/charts-graphs/master-java-charts-aspose-slides/"
 "weight": 1
 ---

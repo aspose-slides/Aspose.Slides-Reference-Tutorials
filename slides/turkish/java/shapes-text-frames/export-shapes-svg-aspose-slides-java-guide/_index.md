@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java'yı kullanarak PowerPoint şekillerini SVG dosyalarına nasıl etkili bir şekilde aktaracağınızı öğrenin, web ve sunum projelerinizi geliştirin."
-"title": "Aspose.Slides Java&#58;yı Kullanarak Şekilleri SVG Olarak Nasıl Dışa Aktarırsınız Adım Adım Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak Şekilleri SVG Olarak Nasıl Dışa Aktarırsınız Adım Adım Kılavuz"
 "url": "/tr/java/shapes-text-frames/export-shapes-svg-aspose-slides-java-guide/"
 "weight": 1
 ---

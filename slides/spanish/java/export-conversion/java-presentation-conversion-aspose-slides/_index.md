@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a convertir presentaciones con Aspose.Slides para Java, administre recursos eficientemente y agilice su flujo de trabajo. Ideal para empresas y desarrolladores."
-"title": "Conversión de presentaciones en Java con Aspose.Slides&#58; una guía completa para la gestión eficiente de recursos"
+"title": "Conversión de presentaciones en Java con Aspose.Slides: una guía completa para la gestión eficiente de recursos"
 "url": "/es/java/export-conversion/java-presentation-conversion-aspose-slides/"
 "weight": 1
 ---

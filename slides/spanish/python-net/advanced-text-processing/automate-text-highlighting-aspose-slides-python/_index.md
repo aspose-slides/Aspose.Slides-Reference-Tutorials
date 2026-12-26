@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a automatizar el resaltado de texto en presentaciones de PowerPoint con Aspose.Slides para Python. Optimice la edición de sus presentaciones con esta guía avanzada."
-"title": "Automatizar el resaltado de texto en PowerPoint con Aspose.Slides&#58; una guía de Python"
+"title": "Automatizar el resaltado de texto en PowerPoint con Aspose.Slides: una guía de Python"
 "url": "/es/python-net/advanced-text-processing/automate-text-highlighting-aspose-slides-python/"
 "weight": 1
 ---

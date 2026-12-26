@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "जानें कि .NET के लिए Aspose.Slides का उपयोग करके PPTX प्रस्तुतियों में मीडिया फ़ाइलों को HTML में कैसे परिवर्तित किया जाए। यह मार्गदर्शिका सेटअप, कार्यान्वयन और सर्वोत्तम प्रथाओं को कवर करती है।"
-"title": ".NET के लिए Aspose.Slides का उपयोग करके PowerPoint से HTML में मीडिया निर्यात करें&#58; एक संपूर्ण गाइड"
+"title": ".NET के लिए Aspose.Slides का उपयोग करके PowerPoint से HTML में मीडिया निर्यात करें: एक संपूर्ण गाइड"
 "url": "/hi/net/presentation-operations/export-media-pptx-html-aspose-slides-net/"
 "weight": 1
 ---

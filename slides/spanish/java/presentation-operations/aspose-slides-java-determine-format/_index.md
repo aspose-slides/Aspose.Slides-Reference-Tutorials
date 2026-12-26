@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a identificar formatos de archivo de presentación con Aspose.Slides para Java. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Determinar formatos de archivos de presentación con Aspose.Slides para Java&#58; una guía completa"
+"title": "Determinar formatos de archivos de presentación con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/presentation-operations/aspose-slides-java-determine-format/"
 "weight": 1
 ---

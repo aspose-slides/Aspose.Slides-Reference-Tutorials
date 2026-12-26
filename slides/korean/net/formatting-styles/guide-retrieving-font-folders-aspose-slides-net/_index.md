@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 글꼴 디렉토리를 효과적으로 관리하고 다양한 시스템에서 일관된 프레젠테이션 렌더링을 보장하는 방법을 알아보세요."
-"title": "Aspose.Slides for .NET에서 글꼴 폴더를 검색하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET에서 글꼴 폴더를 검색하는 방법: 완벽한 가이드"
 "url": "/ko/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

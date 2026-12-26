@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何透過使用 Aspose.Slides 和 Python 新增 VBA 巨集來自動執行 PowerPoint 中的任務。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides 和 Python 將 VBA 巨集新增至 PowerPoint&#58;綜合指南"
+"title": "使用 Aspose.Slides 和 Python 將 VBA 巨集新增至 PowerPoint:綜合指南"
 "url": "/zh-hant/python-net/vba-macros/add-vba-macros-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

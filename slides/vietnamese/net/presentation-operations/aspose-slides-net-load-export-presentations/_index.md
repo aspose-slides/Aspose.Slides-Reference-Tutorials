@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Học cách sử dụng Aspose.Slides cho .NET để quản lý các bài thuyết trình với phông chữ tùy chỉnh, tạo hình thu nhỏ và xuất sang PDF/XPS. Lý tưởng để đảm bảo tính nhất quán trên nhiều nền tảng."
-"title": "Làm chủ Aspose.Slides .NET&#58; Tải và Xuất bản Bài thuyết trình Hiệu quả với Phông chữ Tùy chỉnh"
+"title": "Làm chủ Aspose.Slides .NET: Tải và Xuất bản Bài thuyết trình Hiệu quả với Phông chữ Tùy chỉnh"
 "url": "/vi/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

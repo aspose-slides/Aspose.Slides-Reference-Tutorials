@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "透過本綜合指南了解如何使用 Aspose.Slides for Python 掌握 PowerPoint 投影片佈局。輕鬆增強您的簡報效果。"
-"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 幻燈片佈局&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 幻燈片佈局:綜合指南"
 "url": "/zh-hant/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

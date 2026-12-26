@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Μάθετε πώς να αλλάζετε το μέγεθος των διαφανειών του PowerPoint σε μέγεθος A4 χρησιμοποιώντας το Aspose.Slides για Python, διατηρώντας την ακεραιότητα του περιεχομένου με οδηγίες βήμα προς βήμα."
-"title": "Αλλαγή μεγέθους διαφανειών PowerPoint σε A4 χρησιμοποιώντας το Aspose.Slides σε Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Αλλαγή μεγέθους διαφανειών PowerPoint σε A4 χρησιμοποιώντας το Aspose.Slides σε Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/presentation-management/resize-powerpoint-a4-aspose-slides-python/"
 "weight": 1
 ---

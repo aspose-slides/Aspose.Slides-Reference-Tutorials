@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki grafikleri canlandırmayı öğrenin. Bu kılavuz kurulum, grafik düzenleme ve animasyon uygulamasını kapsar."
-"title": "Aspose.Slides for .NET ile PowerPoint Grafiklerini Animasyonlu Hale Getirin&#58; Geliştirici Kılavuzu"
+"title": "Aspose.Slides for .NET ile PowerPoint Grafiklerini Animasyonlu Hale Getirin: Geliştirici Kılavuzu"
 "url": "/tr/net/charts-graphs/animate-powerpoint-charts-asposeslides-net/"
 "weight": 1
 ---

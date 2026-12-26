@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何透過使用 Aspose.Slides 新增形狀、文字和動畫來使用 Python 自動化 PowerPoint 簡報。輕鬆提升您的演講技巧。"
-"title": "使用 Python 自動化 PowerPoint&#58;使用 Aspose.Slides 製作形狀和動畫"
+"title": "使用 Python 自動化 PowerPoint:使用 Aspose.Slides 製作形狀和動畫"
 "url": "/zh-hant/python-net/animations-transitions/powerpoint-automation-python-aspose-slides/"
 "weight": 1
 ---

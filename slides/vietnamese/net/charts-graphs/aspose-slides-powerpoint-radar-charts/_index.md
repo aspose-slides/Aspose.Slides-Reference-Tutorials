@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo biểu đồ Radar động trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn từng bước này để trực quan hóa dữ liệu hiệu quả."
-"title": "Aspose.Slides cho .NET&#58; Cách tạo biểu đồ radar trên PowerPoint"
+"title": "Aspose.Slides cho .NET: Cách tạo biểu đồ radar trên PowerPoint"
 "url": "/vi/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

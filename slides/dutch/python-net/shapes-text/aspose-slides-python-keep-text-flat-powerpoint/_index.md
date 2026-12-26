@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je de tekstopmaak in PowerPoint kunt beheren met Aspose.Slides voor Python. Deze handleiding behandelt het aanpassen van de eigenschap 'keep_text_flat' om je presentaties te verbeteren."
-"title": "Aspose.Slides in Python onder de knie krijgen&#58; de eigenschap 'Keep Text Flat' voor PowerPoint-vormen en -tekst wijzigen"
+"title": "Aspose.Slides in Python onder de knie krijgen: de eigenschap 'Keep Text Flat' voor PowerPoint-vormen en -tekst wijzigen"
 "url": "/nl/python-net/shapes-text/aspose-slides-python-keep-text-flat-powerpoint/"
 "weight": 1
 ---

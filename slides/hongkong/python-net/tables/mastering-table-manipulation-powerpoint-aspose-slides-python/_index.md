@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 自動更新 PowerPoint 中的表格，從而節省簡報編輯的時間和精力。"
-"title": "使用 Aspose.Slides 和 Python 自動更新 PowerPoint 表格&#58;綜合指南"
+"title": "使用 Aspose.Slides 和 Python 自動更新 PowerPoint 表格:綜合指南"
 "url": "/zh-hant/python-net/tables/mastering-table-manipulation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

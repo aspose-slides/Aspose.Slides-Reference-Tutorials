@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में तीर के आकार की रेखाएँ कैसे जोड़ें। यह गाइड शैलियों, रंगों और अधिक के लिए अनुकूलन विकल्पों को कवर करती है।"
-"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में एरो लाइन जोड़ें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में एरो लाइन जोड़ें: एक व्यापक गाइड"
 "url": "/hi/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

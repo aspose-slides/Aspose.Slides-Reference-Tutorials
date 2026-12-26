@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как визуализировать стили градиента в презентациях PowerPoint с помощью Aspose.Slides для Java. В этом руководстве рассматриваются методы настройки, внедрения и оптимизации."
-"title": "Рендеринг градиентного стиля в PowerPoint с использованием Aspose.Slides для Java&#58; Полное руководство"
+"title": "Рендеринг градиентного стиля в PowerPoint с использованием Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/formatting-styles/aspose-slides-java-gradient-style-rendering/"
 "weight": 1
 ---

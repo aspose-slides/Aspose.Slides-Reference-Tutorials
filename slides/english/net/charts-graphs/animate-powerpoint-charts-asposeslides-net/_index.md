@@ -1,5 +1,5 @@
 ---
-title: "Master Animate PowerPoint Charts with Aspose.Slides for .NET&#58; Developer's Guide"
+title: "Master Animate PowerPoint Charts with Aspose.Slides for .NET: Developer's Guide"
 description: "Learn to animate charts in PowerPoint presentations using Aspose.Slides for .NET. This guide covers setup, chart manipulation, and animation application."
 date: "2025-04-15"
 weight: 1

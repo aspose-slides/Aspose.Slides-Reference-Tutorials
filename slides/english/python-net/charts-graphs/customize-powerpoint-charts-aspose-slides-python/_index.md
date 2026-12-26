@@ -1,5 +1,5 @@
 ---
-title: "Customize PowerPoint Charts with Aspose.Slides for Python&#58; Tailor Legends and Axes"
+title: "Customize PowerPoint Charts with Aspose.Slides for Python: Tailor Legends and Axes"
 description: "Learn how to customize chart legends and vertical axes in PowerPoint using Aspose.Slides for Python. Enhance your presentations with tailored data visualizations."
 date: "2025-04-22"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come regolare l'interlinea nelle diapositive di PowerPoint con Aspose.Slides per Python. Migliora la leggibilità e la professionalità delle tue presentazioni."
-"title": "Regolare la spaziatura delle linee in PowerPoint utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Regolare la spaziatura delle linee in PowerPoint utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

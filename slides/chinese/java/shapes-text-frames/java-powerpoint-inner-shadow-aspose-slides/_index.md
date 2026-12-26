@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "学习如何使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中为文本添加内阴影效果。这份全面的指南将提升您幻灯片的视觉吸引力。"
-"title": "Java PowerPoint&#58; 使用 Aspose.Slides 应用内阴影效果"
+"title": "Java PowerPoint: 使用 Aspose.Slides 应用内阴影效果"
 "url": "/zh/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

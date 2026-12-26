@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie Ihre Präsentationsfolien mit Aspose.Slides für Java optimieren. Mit diesem umfassenden Leitfaden können Sie Füll- und Linienformate programmgesteuert bearbeiten."
-"title": "Master-Layout-Folienformatierung in Aspose.Slides Java&#58; Zugriff auf und Ändern von Füll- und Linienformaten"
+"title": "Master-Layout-Folienformatierung in Aspose.Slides Java: Zugriff auf und Ändern von Füll- und Linienformaten"
 "url": "/de/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

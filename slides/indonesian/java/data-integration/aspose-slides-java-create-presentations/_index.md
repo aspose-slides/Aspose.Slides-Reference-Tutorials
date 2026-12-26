@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Java guna membuat presentasi yang dinamis. Panduan ini mencakup penyiapan, penyesuaian slide, dan teknik penyimpanan."
-"title": "Menguasai Aspose.Slides untuk Java&#58; Membuat Presentasi Dinamis"
+"title": "Menguasai Aspose.Slides untuk Java: Membuat Presentasi Dinamis"
 "url": "/id/java/data-integration/aspose-slides-java-create-presentations/"
 "weight": 1
 ---

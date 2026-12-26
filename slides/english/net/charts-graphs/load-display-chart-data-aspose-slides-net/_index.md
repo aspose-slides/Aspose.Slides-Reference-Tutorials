@@ -1,5 +1,5 @@
 ---
-title: "Load and Display Chart Data Using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Load and Display Chart Data Using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to programmatically load, access, and display chart data points in PowerPoint presentations using Aspose.Slides for .NET. This guide covers installation, setup, and code examples."
 date: "2025-04-15"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a automatizar la creación de presentaciones con Aspose.Slides para .NET. Esta guía explica cómo configurar, agregar formas SmartArt y guardar presentaciones con C#."
-"title": "Cómo crear y guardar presentaciones con Aspose.Slides .NET&#58; guía paso a paso"
+"title": "Cómo crear y guardar presentaciones con Aspose.Slides .NET: guía paso a paso"
 "url": "/es/net/getting-started/create-save-presentations-asposeslides-net/"
 "weight": 1
 ---

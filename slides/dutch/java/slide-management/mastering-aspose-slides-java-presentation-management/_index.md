@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u PowerPoint-presentaties efficiënt kunt beheren, aanpassen en optimaliseren met Aspose.Slides voor Java. Ontdek technieken voor het instantiëren van presentatieobjecten, het bewerken van dia's en het gebruiken van ActiveX-besturingselementen."
-"title": "Aspose.Slides Java onder de knie krijgen&#58; PowerPoint-presentaties beheren en optimaliseren"
+"title": "Aspose.Slides Java onder de knie krijgen: PowerPoint-presentaties beheren en optimaliseren"
 "url": "/nl/java/slide-management/mastering-aspose-slides-java-presentation-management/"
 "weight": 1
 ---

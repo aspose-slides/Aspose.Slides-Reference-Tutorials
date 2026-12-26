@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a acessar apresentações protegidas por senha usando o Aspose.Slides para Java. Este guia aborda configuração, implementação e aplicações práticas."
-"title": "Como abrir apresentações protegidas por senha em Java com Aspose.Slides&#58; um guia completo"
+"title": "Como abrir apresentações protegidas por senha em Java com Aspose.Slides: um guia completo"
 "url": "/pt/java/security-protection/aspose-slides-java-open-password-protected-presentations/"
 "weight": 1
 ---

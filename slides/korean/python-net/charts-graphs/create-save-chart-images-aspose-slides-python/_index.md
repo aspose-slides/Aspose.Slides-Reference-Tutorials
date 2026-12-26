@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python용 Aspose.Slides를 사용하여 차트 이미지를 프로그래밍 방식으로 생성하고 저장하는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Python에서 Aspose.Slides를 사용하여 차트 이미지를 만들고 저장하는 방법&#58; 단계별 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 차트 이미지를 만들고 저장하는 방법: 단계별 가이드"
 "url": "/ko/python-net/charts-graphs/create-save-chart-images-aspose-slides-python/"
 "weight": 1
 ---

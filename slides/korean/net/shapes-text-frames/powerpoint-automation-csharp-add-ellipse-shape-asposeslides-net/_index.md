@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 타원 모양을 추가하여 C#에서 PowerPoint 프레젠테이션을 자동화하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 워크플로를 간소화하세요."
-"title": "C# PowerPoint 자동화&#58; Aspose.Slides .NET을 사용하여 타원 모양 추가"
+"title": "C# PowerPoint 자동화: Aspose.Slides .NET을 사용하여 타원 모양 추가"
 "url": "/ko/net/shapes-text-frames/powerpoint-automation-csharp-add-ellipse-shape-asposeslides-net/"
 "weight": 1
 ---

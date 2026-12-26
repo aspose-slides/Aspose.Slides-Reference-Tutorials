@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u professionele presentatieslides maakt en configureert met Aspose.Slides voor .NET. Deze handleiding behandelt installatie, tekstopmaak en aanbevolen procedures."
-"title": "Master presentatieslides met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Master presentatieslides met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/master-slides-templates/master-presentation-slides-aspose-slides-dotnet/"
 "weight": 1
 ---

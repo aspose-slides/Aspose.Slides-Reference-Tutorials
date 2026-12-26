@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zautomatyzować porównania wzorców slajdów za pomocą Aspose.Slides dla .NET. Zwiększ spójność prezentacji i usprawnij swój przepływ pracy dzięki naszemu przewodnikowi krok po kroku."
-"title": "Porównywanie wzorców slajdów przy użyciu Aspose.Slides .NET&#58; Kompletny przewodnik"
+"title": "Porównywanie wzorców slajdów przy użyciu Aspose.Slides .NET: Kompletny przewodnik"
 "url": "/pl/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 blob 圖像無縫嵌入到 PowerPoint 簡報中，確保高效的資源管理和高品質的視覺效果。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入 Blob 圖像&#58;綜合指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入 Blob 圖像:綜合指南"
 "url": "/zh-hant/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

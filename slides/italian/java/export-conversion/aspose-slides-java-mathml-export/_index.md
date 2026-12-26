@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come creare ed esportare espressioni matematiche in formato MathML utilizzando Aspose.Slides per Java. Migliora le tue presentazioni con funzionalità matematiche dinamiche."
-"title": "Come esportare MathML con Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Come esportare MathML con Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/export-conversion/aspose-slides-java-mathml-export/"
 "weight": 1
 ---

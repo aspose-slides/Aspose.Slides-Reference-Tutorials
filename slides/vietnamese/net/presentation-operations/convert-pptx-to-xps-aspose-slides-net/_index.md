@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi liền mạch các bài thuyết trình PowerPoint sang định dạng XPS bằng thư viện Aspose.Slides for .NET mạnh mẽ. Đơn giản hóa quy trình chuyển đổi tài liệu của bạn một cách dễ dàng."
-"title": "Chuyển đổi PPTX sang XPS bằng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi PPTX sang XPS bằng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/presentation-operations/convert-pptx-to-xps-aspose-slides-net/"
 "weight": 1
 ---

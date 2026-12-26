@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for Java&#58; Step-by-Step Guide to Create & Style Presentations"
+title: "Aspose.Slides for Java: Step-by-Step Guide to Create & Style Presentations"
 description: "Learn how to create and style dynamic presentations in Java using Aspose.Slides. This guide covers everything from setup to applying visual effects."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan valósíthatsz meg egyéni SVG alakzatformázást Java nyelven az Aspose.Slides segítségével a prezentációk tervezésének pontos vezérléséhez. Fejleszd Java alkalmazásaidat ezzel az átfogó útmutatóval."
-"title": "Egyéni SVG alakzatformázás Java-ban az Aspose.Slides használatával&#58; Teljes útmutató"
+"title": "Egyéni SVG alakzatformázás Java-ban az Aspose.Slides használatával: Teljes útmutató"
 "url": "/hu/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

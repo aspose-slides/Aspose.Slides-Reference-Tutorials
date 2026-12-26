@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come migliorare le tue presentazioni PowerPoint impostando caratteri in grassetto nel testo dei grafici utilizzando Aspose.Slides per Java. Segui questa guida passo passo per migliorare l'impatto visivo e la chiarezza."
-"title": "Padroneggiare i caratteri in grassetto nei grafici di PowerPoint con Aspose.Slides Java&#58; una guida completa"
+"title": "Padroneggiare i caratteri in grassetto nei grafici di PowerPoint con Aspose.Slides Java: una guida completa"
 "url": "/it/java/charts-graphs/master-bold-fonts-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

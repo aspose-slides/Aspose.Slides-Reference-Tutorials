@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u met Aspose.Slides voor Java efficiënt grote afbeeldingen in presentaties kunt insluiten, waarmee u het geheugengebruik optimaliseert en de presentatiekwaliteit verbetert."
-"title": "Grote afbeeldingen in presentaties insluiten met Aspose.Slides voor Java&#58; een complete handleiding"
+"title": "Grote afbeeldingen in presentaties insluiten met Aspose.Slides voor Java: een complete handleiding"
 "url": "/nl/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

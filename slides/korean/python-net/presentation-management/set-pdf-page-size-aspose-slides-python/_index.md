@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 PDF 페이지 크기를 설정하는 방법을 알아보세요. 프레젠테이션을 특정 크기의 고품질 PDF로 내보내는 방법을 익혀보세요."
-"title": "Python에서 Aspose.Slides를 사용하여 PDF 페이지 크기를 설정하는 방법&#58; 완벽한 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 PDF 페이지 크기를 설정하는 방법: 완벽한 가이드"
 "url": "/ko/python-net/presentation-management/set-pdf-page-size-aspose-slides-python/"
 "weight": 1
 ---

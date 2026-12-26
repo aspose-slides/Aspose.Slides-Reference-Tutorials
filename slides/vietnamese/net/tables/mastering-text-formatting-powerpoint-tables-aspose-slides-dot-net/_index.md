@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách làm chủ định dạng văn bản trong bảng PowerPoint bằng Aspose.Slides cho .NET. Tăng cường khả năng đọc và tính nhất quán trong thiết kế với hướng dẫn từng bước."
-"title": "Làm chủ định dạng văn bản trong bảng PowerPoint với Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ định dạng văn bản trong bảng PowerPoint với Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables/mastering-text-formatting-powerpoint-tables-aspose-slides-dot-net/"
 "weight": 1
 ---

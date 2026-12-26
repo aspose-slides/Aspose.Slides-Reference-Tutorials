@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du redigerar OLE-objekt i PowerPoint-presentationer med Aspose.Slides .NET. Den här guiden beskriver hur du extraherar, modifierar och uppdaterar inbäddade Excel-kalkylblad i bilder."
-"title": "Redigera OLE-objekt i PowerPoint med hjälp av Aspose.Slides .NET &#58; En steg-för-steg-guide"
+"title": "Redigera OLE-objekt i PowerPoint med hjälp av Aspose.Slides .NET: En steg-för-steg-guide"
 "url": "/sv/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

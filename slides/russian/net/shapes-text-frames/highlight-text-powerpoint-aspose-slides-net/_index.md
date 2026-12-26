@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как выделить текст в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, примеры кода и практические приложения."
-"title": "Как выделить текст в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Как выделить текст в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/highlight-text-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

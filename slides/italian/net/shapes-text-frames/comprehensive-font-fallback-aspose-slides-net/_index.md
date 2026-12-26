@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Impara a implementare il fallback dei font in Aspose.Slides per .NET con la nostra guida completa. Garantisci un rendering coerente dei documenti su tutte le piattaforme utilizzando regole di fallback personalizzate."
-"title": "Implementazione del fallback dei font in Aspose.Slides per .NET&#58; una guida completa"
+"title": "Implementazione del fallback dei font in Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tích hợp các phương trình toán học phức tạp vào bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn toàn diện này để cải thiện slide của bạn."
-"title": "Tạo MathShapes trong PowerPoint với Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo MathShapes trong PowerPoint với Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/create-mathshapes-ppt-aspose-slides-net/"
 "weight": 1
 ---

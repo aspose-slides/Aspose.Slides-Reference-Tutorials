@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Creation and Decoration with Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Master Presentation Creation and Decoration with Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to use Aspose.Slides for Java to automate presentation creation, add shapes, and enhance slides. Perfect for developers looking to streamline workflows."
 date: "2025-04-18"
 weight: 1

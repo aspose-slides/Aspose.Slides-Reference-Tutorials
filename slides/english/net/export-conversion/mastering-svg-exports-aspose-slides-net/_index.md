@@ -1,5 +1,5 @@
 ---
-title: "Master SVG Exports with Aspose.Slides for .NET&#58; Shape and Text Formatting Guide"
+title: "Master SVG Exports with Aspose.Slides for .NET: Shape and Text Formatting Guide"
 description: "Learn how to export slides as SVG files using Aspose.Slides for .NET. This guide covers custom shape and text formatting, performance optimization, and practical applications."
 date: "2025-04-15"
 weight: 1

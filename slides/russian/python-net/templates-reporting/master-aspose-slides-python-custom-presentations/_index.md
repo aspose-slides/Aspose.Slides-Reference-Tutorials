@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как использовать Aspose.Slides для Python для автоматизации создания слайдов, настройки фонов, добавления разделов и реализации рамок масштабирования для улучшенной навигации по презентациям."
-"title": "Мастер Aspose.Slides для Python&#58; автоматизируйте и настраивайте слайды презентаций эффективно"
+"title": "Мастер Aspose.Slides для Python: автоматизируйте и настраивайте слайды презентаций эффективно"
 "url": "/ru/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

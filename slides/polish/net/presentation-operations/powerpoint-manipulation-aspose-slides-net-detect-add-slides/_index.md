@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak skutecznie zarządzać plikami PowerPoint za pomocą Aspose.Slides dla .NET. Odkryj metody wykrywania formatów plików i bezproblemowego dodawania slajdów, ulepszając przepływy pracy prezentacji."
-"title": "Opanuj zarządzanie plikami PowerPoint dzięki Aspose.Slides .NET&#58; Wykrywaj formaty i dodawaj slajdy z łatwością"
+"title": "Opanuj zarządzanie plikami PowerPoint dzięki Aspose.Slides .NET: Wykrywaj formaty i dodawaj slajdy z łatwością"
 "url": "/pl/net/presentation-operations/powerpoint-manipulation-aspose-slides-net-detect-add-slides/"
 "weight": 1
 ---

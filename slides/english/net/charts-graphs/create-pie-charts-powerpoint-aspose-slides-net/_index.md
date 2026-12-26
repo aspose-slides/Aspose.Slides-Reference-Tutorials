@@ -1,5 +1,5 @@
 ---
-title: "How to Create Pie Charts in PowerPoint Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "How to Create Pie Charts in PowerPoint Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently create pie charts in PowerPoint using Aspose.Slides for .NET. This step-by-step guide covers installation, chart creation, and data manipulation."
 date: "2025-04-15"
 weight: 1

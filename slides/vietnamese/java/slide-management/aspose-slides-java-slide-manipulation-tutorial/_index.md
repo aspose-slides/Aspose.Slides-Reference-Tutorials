@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách làm chủ thao tác slide trong Java bằng Aspose.Slides. Từ thiết lập đến các kỹ thuật nâng cao, nâng cao kỹ năng thuyết trình của bạn một cách dễ dàng."
-"title": "Aspose.Slides cho Java&#58; Kỹ thuật thao tác Slide thành thạo"
+"title": "Aspose.Slides cho Java: Kỹ thuật thao tác Slide thành thạo"
 "url": "/vi/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

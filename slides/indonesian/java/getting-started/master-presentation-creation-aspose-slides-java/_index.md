@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Java untuk mengotomatiskan pembuatan presentasi, menambahkan bentuk, dan menyempurnakan slide. Sempurna bagi pengembang yang ingin menyederhanakan alur kerja."
-"title": "Kuasai Pembuatan dan Dekorasi Presentasi dengan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Kuasai Pembuatan dan Dekorasi Presentasi dengan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/getting-started/master-presentation-creation-aspose-slides-java/"
 "weight": 1
 ---

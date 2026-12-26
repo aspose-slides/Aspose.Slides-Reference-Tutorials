@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarını GIF'lere nasıl dönüştüreceğinizi öğrenin. GIF dışa aktarmanızın kurulumu, yapılandırması ve özelleştirilmesi için bu kılavuzu izleyin."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'i GIF'e Aktarma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'i GIF'e Aktarma: Adım Adım Kılavuz"
 "url": "/tr/net/export-conversion/export-powerpoint-to-gif-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να ενημερώνετε δυναμικά εύρη δεδομένων γραφημάτων σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τη βελτιστοποίηση."
-"title": "Πώς να ορίσετε εύρος δεδομένων γραφήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να ορίσετε εύρος δεδομένων γραφήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας πλήρης οδηγός"
 "url": "/el/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

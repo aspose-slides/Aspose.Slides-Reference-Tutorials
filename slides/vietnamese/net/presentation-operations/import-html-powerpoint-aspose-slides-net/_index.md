@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tích hợp liền mạch nội dung HTML vào bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Nâng cao slide của bạn bằng phương tiện phong phú một cách dễ dàng."
-"title": "Cách nhập HTML vào PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách nhập HTML vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/presentation-operations/import-html-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

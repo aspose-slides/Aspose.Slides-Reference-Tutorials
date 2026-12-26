@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında Otomatik Şekillerin nasıl oluşturulacağını ve biçimlendirileceğini öğrenin. Bu kılavuz, şekil eklemeyi, metni biçimlendirmeyi ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for .NET ile PowerPoint'te Otomatik Şekiller Oluşturma ve Biçimlendirme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET ile PowerPoint'te Otomatik Şekiller Oluşturma ve Biçimlendirme: Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

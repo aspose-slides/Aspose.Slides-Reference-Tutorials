@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à créer des illustrations PowerPoint dynamiques et élégantes avec Aspose.Slides pour Python. Améliorez vos présentations avec des effets de texte attrayants."
-"title": "Créez de superbes présentations PowerPoint Word Art avec Aspose.Slides pour Python &#58; un guide étape par étape"
+"title": "Créez de superbes présentations PowerPoint Word Art avec Aspose.Slides pour Python: un guide étape par étape"
 "url": "/fr/python-net/shapes-text/create-powerpoint-word-art-aspose-slides-python-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 도형 정렬을 자동화하는 방법을 알아보세요. 이 가이드에서는 슬라이드 및 그룹 도형을 효율적으로 관리하는 방법을 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 모양 정렬 마스터하기&#58; 개발자 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 모양 정렬 마스터하기: 개발자 가이드"
 "url": "/ko/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

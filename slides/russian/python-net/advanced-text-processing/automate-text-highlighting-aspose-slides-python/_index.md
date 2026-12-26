@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как автоматизировать выделение текста в презентациях PowerPoint с помощью Aspose.Slides для Python. Оптимизируйте процесс редактирования презентаций с помощью этого расширенного руководства."
-"title": "Автоматизируйте выделение текста в PowerPoint с помощью Aspose.Slides&#58; Руководство по Python"
+"title": "Автоматизируйте выделение текста в PowerPoint с помощью Aspose.Slides: Руководство по Python"
 "url": "/ru/python-net/advanced-text-processing/automate-text-highlighting-aspose-slides-python/"
 "weight": 1
 ---

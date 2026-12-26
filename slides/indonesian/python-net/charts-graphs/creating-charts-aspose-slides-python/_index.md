@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara membuat dan mengonfigurasi grafik yang memukau menggunakan Aspose.Slides untuk Python. Ikuti panduan langkah demi langkah ini untuk visualisasi data yang efektif dalam presentasi."
-"title": "Membuat Bagan dalam Python dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Membuat Bagan dalam Python dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/charts-graphs/creating-charts-aspose-slides-python/"
 "weight": 1
 ---

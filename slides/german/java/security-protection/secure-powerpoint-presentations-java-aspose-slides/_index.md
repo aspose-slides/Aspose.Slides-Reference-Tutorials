@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie Ihre PowerPoint-Präsentationen mit Java und Aspose.Slides sichern, inklusive Verzeichnisverwaltung und Kennwortverschlüsselung. Ideal zum Schutz sensibler Daten."
-"title": "Sichere PowerPoint-Präsentationen in Java&#58; Verzeichnisverwaltung und Kennwortverschlüsselung mit Aspose.Slides"
+"title": "Sichere PowerPoint-Präsentationen in Java: Verzeichnisverwaltung und Kennwortverschlüsselung mit Aspose.Slides"
 "url": "/de/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

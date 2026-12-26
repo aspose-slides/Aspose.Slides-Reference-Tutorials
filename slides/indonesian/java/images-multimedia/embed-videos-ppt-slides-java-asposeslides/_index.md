@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menyematkan video ke dalam presentasi PowerPoint menggunakan Java dan Aspose.Slides. Panduan ini mencakup pembuatan direktori, teknik penyematan video, dan praktik terbaik."
-"title": "Menyisipkan Video dalam Slide PowerPoint Menggunakan Java & Aspose.Slides&#58; Panduan Lengkap"
+"title": "Menyisipkan Video dalam Slide PowerPoint Menggunakan Java & Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/images-multimedia/embed-videos-ppt-slides-java-asposeslides/"
 "weight": 1
 ---

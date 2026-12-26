@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": ".NET과 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 자동화하는 방법을 알아보세요. 이 가이드에서는 효율적인 프레젠테이션 제작을 위한 슬라이드 로딩, 애니메이션 적용, 도형 관리 방법을 다룹니다."
-"title": "Aspose.Slides를 사용하여 .NET에서 PowerPoint 자동화 마스터하기&#58; 프로그래밍 방식으로 슬라이드 로드 및 애니메이션 적용"
+"title": "Aspose.Slides를 사용하여 .NET에서 PowerPoint 자동화 마스터하기: 프로그래밍 방식으로 슬라이드 로드 및 애니메이션 적용"
 "url": "/ko/net/batch-processing/automate-powerpoint-net-aspose-slides/"
 "weight": 1
 ---

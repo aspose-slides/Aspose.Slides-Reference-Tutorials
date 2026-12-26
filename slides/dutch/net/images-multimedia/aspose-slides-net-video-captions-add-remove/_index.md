@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u videoondertitels kunt toevoegen en verwijderen met Aspose.Slides voor .NET. Verbeter uw presentaties met toegankelijke, boeiende content."
-"title": "Videobijschriften toevoegen en verwijderen in Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Videobijschriften toevoegen en verwijderen in Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

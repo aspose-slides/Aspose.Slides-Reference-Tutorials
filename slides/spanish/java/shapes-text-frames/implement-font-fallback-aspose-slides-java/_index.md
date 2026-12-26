@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a implementar reglas de reserva de fuentes usando Aspose.Slides para Java para garantizar que sus presentaciones multilingües se muestren correctamente en diferentes sistemas."
-"title": "Implementar la reserva de fuentes en Aspose.Slides Java&#58; una guía completa para presentaciones multilingües"
+"title": "Implementar la reserva de fuentes en Aspose.Slides Java: una guía completa para presentaciones multilingües"
 "url": "/es/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

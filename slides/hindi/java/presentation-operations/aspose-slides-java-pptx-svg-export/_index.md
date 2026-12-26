@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "जानें कि Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को लोड करना और उन्हें सहज वेब एकीकरण के लिए स्केलेबल वेक्टर ग्राफ़िक्स (SVG) में परिवर्तित करना कैसे सीखें। स्लाइड्स को लोड करना, निर्यात करना और कस्टम फ़ॉर्मेट करना सीखें।"
-"title": "Aspose.Slides Java ट्यूटोरियल&#58; वेब एकीकरण के लिए PPTX को SVG में बदलें"
+"title": "Aspose.Slides Java ट्यूटोरियल: वेब एकीकरण के लिए PPTX को SVG में बदलें"
 "url": "/hi/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

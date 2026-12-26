@@ -1,5 +1,5 @@
 ---
-title: "Animate Shapes in Presentations Using Aspose.Slides & Python&#58; A Step-by-Step Guide"
+title: "Animate Shapes in Presentations Using Aspose.Slides & Python: A Step-by-Step Guide"
 description: "Learn how to create and animate shapes with Faded Zoom effects in presentations using Aspose.Slides for Python. Follow this step-by-step guide to enhance your slides dynamically."
 date: "2025-04-23"
 weight: 1

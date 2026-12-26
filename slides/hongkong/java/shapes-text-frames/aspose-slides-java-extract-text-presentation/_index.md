@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "掌握使用 Aspose.Slides for Java 從 PowerPoint 簡報中擷取文字的方法。學習有效地提取評論、幻燈片文字和註釋。"
-"title": "使用 Aspose.Slides for Java 從簡報中擷取文字&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 從簡報中擷取文字:綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-extract-text-presentation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 保護您的 PDF 檔案。本指南涵蓋有效設定密碼保護和存取權限。"
-"title": "如何使用 Aspose.Slides for Java 保護 PDF&#58;全面的存取權指南"
+"title": "如何使用 Aspose.Slides for Java 保護 PDF:全面的存取權指南"
 "url": "/zh-hant/java/security-protection/aspose-slides-java-pdf-access-permissions/"
 "weight": 1
 ---

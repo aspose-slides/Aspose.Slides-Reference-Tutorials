@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile PowerPoint sunumlarında satır aralığını nasıl ayarlayacağınızı öğrenin. Bu adım adım kılavuzla slaytlarınızın okunabilirliğini ve görsel çekiciliğini artırın."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint'te Satır Aralığını Ustalaştırın Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint'te Satır Aralığını Ustalaştırın Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

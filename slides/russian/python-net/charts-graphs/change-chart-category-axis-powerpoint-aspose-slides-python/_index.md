@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как изменять оси категорий диаграмм в презентациях PowerPoint с помощью Aspose.Slides для Python. Это пошаговое руководство повышает ясность представления данных."
-"title": "Как изменить ось категорий диаграммы в PowerPoint с помощью Aspose.Slides для Python&#58; Пошаговое руководство"
+"title": "Как изменить ось категорий диаграммы в PowerPoint с помощью Aspose.Slides для Python: Пошаговое руководство"
 "url": "/ru/python-net/charts-graphs/change-chart-category-axis-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何在 Aspose.Slides for Java 中實作自訂字體回退規則，確保在具有不同字元集的簡報中實現無縫文字渲染。"
-"title": "掌握 Aspose.Slides Java 中的字體回退&#58;逐步指南"
+"title": "掌握 Aspose.Slides Java 中的字體回退:逐步指南"
 "url": "/zh-hant/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 輕鬆地將 PowerPoint 簡報從 PPT 轉換為 PPTX。本指南提供了有關設定環境和執行轉換的全面教程。"
-"title": "使用 Aspose.Slides for .NET&#58; 將 PPT 轉換為 PPTX逐步指南"
+"title": "使用 Aspose.Slides for .NET: 將 PPT 轉換為 PPTX逐步指南"
 "url": "/zh-hant/net/export-conversion/convert-ppt-to-pptx-aspose-slides-dotnet/"
 "weight": 1
 ---

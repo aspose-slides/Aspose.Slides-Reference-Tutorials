@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je verticale en horizontale tekenhulplijnen toevoegt in PowerPoint met Aspose.Slides in Python. Verbeter je presentatieontwerpen met nauwkeurige uitlijning."
-"title": "Tekenhulplijnen toevoegen in PowerPoint met Aspose.Slides & Python&#58; een stapsgewijze handleiding"
+"title": "Tekenhulplijnen toevoegen in PowerPoint met Aspose.Slides & Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/shapes-text/add-drawing-guides-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách xoay khung văn bản trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Xoay Khung Văn Bản Trong PowerPoint Sử Dụng Aspose.Slides .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Xoay Khung Văn Bản Trong PowerPoint Sử Dụng Aspose.Slides .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

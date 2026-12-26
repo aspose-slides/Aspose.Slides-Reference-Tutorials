@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a crear presentaciones dinámicas con Aspose.Slides para Java. Esta guía explica cómo configurar, personalizar las diapositivas y guardarlas en formato PPTX."
-"title": "Domine la creación de presentaciones de PowerPoint con Aspose.Slides para Java&#58; una guía paso a paso"
+"title": "Domine la creación de presentaciones de PowerPoint con Aspose.Slides para Java: una guía paso a paso"
 "url": "/es/java/getting-started/create-powerpoint-aspose-slides-java-guide/"
 "weight": 1
 ---

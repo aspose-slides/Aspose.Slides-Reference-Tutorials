@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Impara a creare presentazioni dinamiche in Java utilizzando Aspose.Slides. Questa guida copre tutto, dalla configurazione e creazione delle slide all'aggiunta di immagini."
-"title": "Padroneggia la creazione di presentazioni Java con Aspose.Slides&#58; una guida completa per gli sviluppatori"
+"title": "Padroneggia la creazione di presentazioni Java con Aspose.Slides: una guida completa per gli sviluppatori"
 "url": "/it/java/getting-started/java-presentation-creation-aspose-slides-guide/"
 "weight": 1
 ---

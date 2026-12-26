@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python ile PowerPoint'te profesyonel organizasyon şemalarının nasıl oluşturulacağını ve kaydedileceğini öğrenin. Bu kılavuz kurulum, uygulama ve sorun gidermeyi kapsar."
-"title": "Aspose.Slides for Python Kullanarak Bir Organizasyon Şeması Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak Bir Organizasyon Şeması Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/python-net/smart-art-diagrams/create-organization-chart-aspose-slides-python/"
 "weight": 1
 ---

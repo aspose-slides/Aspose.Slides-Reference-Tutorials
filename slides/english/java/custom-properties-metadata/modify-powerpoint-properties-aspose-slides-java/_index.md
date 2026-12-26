@@ -1,5 +1,5 @@
 ---
-title: "How to Modify PowerPoint Properties Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "How to Modify PowerPoint Properties Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to programmatically change PowerPoint properties using Aspose.Slides for Java, including author, title, and more. Follow this step-by-step guide for seamless metadata management."
 date: "2025-04-17"
 weight: 1

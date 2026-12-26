@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε να διαχειρίζεστε κεφαλίδες και υποσέλιδα σε διαφάνειες PowerPoint με το Aspose.Slides για Python. Βελτιώστε αποτελεσματικά τον επαγγελματισμό των παρουσιάσεών σας."
-"title": "Διαχείριση κεφαλίδων και υποσέλιδων PowerPoint σε Python χρησιμοποιώντας το Aspose.Slides&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Διαχείριση κεφαλίδων και υποσέλιδων PowerPoint σε Python χρησιμοποιώντας το Aspose.Slides: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

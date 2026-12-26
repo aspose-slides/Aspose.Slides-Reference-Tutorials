@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare e migliorare grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra la creazione di grafici, la manipolazione dei dati e le tecniche di visualizzazione."
-"title": "Crea e migliora grafici di PowerPoint con Aspose.Slides per .NET&#58; una guida completa"
+"title": "Crea e migliora grafici di PowerPoint con Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

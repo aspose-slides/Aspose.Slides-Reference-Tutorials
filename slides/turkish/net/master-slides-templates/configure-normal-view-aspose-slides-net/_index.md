@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides .NET'te normal görünüm ayarlarının nasıl yapılandırılacağını öğrenin; ayırıcı çubuk durumları ve anahat simgeleri dahil. Bu ayrıntılı kılavuzla sunum yönetiminizi geliştirin."
-"title": "Aspose.Slides .NET&#58;te Normal Görünümü Yapılandırma Sunumlar İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET:te Normal Görünümü Yapılandırma Sunumlar İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

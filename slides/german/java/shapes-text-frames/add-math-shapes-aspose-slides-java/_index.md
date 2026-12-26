@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Java mühelos mathematische Formen in PowerPoint-Folien integrieren und so Ihre Präsentationen verbessern."
-"title": "Verbessern Sie Präsentationen&#58; Fügen Sie Folien mathematische Formen hinzu, indem Sie Aspose.Slides für Java verwenden"
+"title": "Verbessern Sie Präsentationen: Fügen Sie Folien mathematische Formen hinzu, indem Sie Aspose.Slides für Java verwenden"
 "url": "/de/java/shapes-text-frames/add-math-shapes-aspose-slides-java/"
 "weight": 1
 ---

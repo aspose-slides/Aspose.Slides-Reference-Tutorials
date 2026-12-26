@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak aplikovat efekty zkosení na tvary v PowerPointu pomocí Aspose.Slides pro .NET. Postupujte podle tohoto podrobného návodu a vylepšete své snímky."
-"title": "Vylepšení prezentací v PowerPointu pomocí Aspose.Slides .NET&#58; Aplikování efektů zkosení na tvary"
+"title": "Vylepšení prezentací v PowerPointu pomocí Aspose.Slides .NET: Aplikování efektů zkosení na tvary"
 "url": "/cs/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

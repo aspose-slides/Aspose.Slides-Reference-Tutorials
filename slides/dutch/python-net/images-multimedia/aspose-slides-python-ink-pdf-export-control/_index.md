@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u inktopties kunt beheren tijdens PDF-exporten met Aspose.Slides voor Python. Deze handleiding behandelt het verbergen en weergeven van annotaties, het optimaliseren van weergave-instellingen en praktische toepassingen."
-"title": "Inkt beheren in PDF-exporten met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Inkt beheren in PDF-exporten met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/images-multimedia/aspose-slides-python-ink-pdf-export-control/"
 "weight": 1
 ---

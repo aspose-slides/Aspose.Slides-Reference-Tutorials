@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à intégrer et personnaliser des feuilles de calcul Excel en tant qu'objets OLE interactifs dans PowerPoint avec Aspose.Slides pour .NET. Améliorez vos présentations avec du contenu dynamique."
-"title": "Intégrer Excel dans PowerPoint à l'aide d'Aspose.Slides pour .NET &#58; un guide complet sur les cadres d'objets OLE"
+"title": "Intégrer Excel dans PowerPoint à l'aide d'Aspose.Slides pour .NET: un guide complet sur les cadres d'objets OLE"
 "url": "/fr/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

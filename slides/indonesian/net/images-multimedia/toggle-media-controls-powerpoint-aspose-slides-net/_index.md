@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengaktifkan kontrol media dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Tingkatkan keterlibatan audiens dan sederhanakan tayangan slide Anda."
-"title": "Menguasai Kontrol Media di PowerPoint dengan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Menguasai Kontrol Media di PowerPoint dengan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

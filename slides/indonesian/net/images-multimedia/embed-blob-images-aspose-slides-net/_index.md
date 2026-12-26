@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyematkan gambar blob ke dalam presentasi PowerPoint secara mulus dengan Aspose.Slides untuk .NET, yang memastikan manajemen sumber daya yang efisien dan visual berkualitas tinggi."
-"title": "Sematkan Gambar Blob di PowerPoint menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Sematkan Gambar Blob di PowerPoint menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

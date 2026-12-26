@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a manipular la configuración de vista normal en presentaciones con Aspose.Slides para Python. Mejore la gestión de diapositivas y la experiencia del usuario con esta guía detallada."
-"title": "Domine la vista normal en presentaciones con Aspose.Slides para Python&#58; una guía completa para el manejo de diapositivas"
+"title": "Domine la vista normal en presentaciones con Aspose.Slides para Python: una guía completa para el manejo de diapositivas"
 "url": "/es/python-net/slide-operations/master-normal-view-aspose-slides-python/"
 "weight": 1
 ---

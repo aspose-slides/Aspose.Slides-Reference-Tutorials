@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je moeiteloos percentagelabels in grafieken in PowerPoint-presentaties kunt weergeven met Aspose.Slides voor Python. Perfect voor het verbeteren van datavisualisatie."
-"title": "Hoe u percentagelabels in grafieken kunt weergeven met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Hoe u percentagelabels in grafieken kunt weergeven met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/charts-graphs/display-percentage-labels-charts-aspose-slides-python/"
 "weight": 1
 ---

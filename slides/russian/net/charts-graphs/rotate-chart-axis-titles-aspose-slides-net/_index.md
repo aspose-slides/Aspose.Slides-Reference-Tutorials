@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как вращать заголовки осей диаграммы в PowerPoint с помощью Aspose.Slides для .NET. Это руководство представляет собой пошаговое руководство с примерами кода и реальными приложениями."
-"title": "Поворот заголовков осей диаграммы в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Поворот заголовков осей диаграммы в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

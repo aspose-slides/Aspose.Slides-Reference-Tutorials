@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 從 PowerPoint 投影片中擷取文字位置。本指南涵蓋安裝、程式碼範例和實際應用。"
-"title": "使用 Python 中的 Aspose.Slides 從 PowerPoint 中提取文字位置&#58;綜合指南"
+"title": "使用 Python 中的 Aspose.Slides 從 PowerPoint 中提取文字位置:綜合指南"
 "url": "/zh-hant/python-net/advanced-text-processing/aspose-slides-text-position-extraction-powerpoint-python/"
 "weight": 1
 ---

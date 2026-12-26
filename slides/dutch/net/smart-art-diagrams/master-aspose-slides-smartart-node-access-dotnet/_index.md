@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u SmartArt-knooppunten in PowerPoint-presentaties kunt openen en bewerken met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "Master Aspose.Slides voor SmartArt Node-toegang in .NET&#58; een uitgebreide handleiding"
+"title": "Master Aspose.Slides voor SmartArt Node-toegang in .NET: een uitgebreide handleiding"
 "url": "/nl/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

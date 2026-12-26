@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tích hợp liền mạch các chuyển đổi kiểu biến hình vào bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Tăng cường các slide của bạn bằng các hình ảnh động mượt mà."
-"title": "Làm chủ chuyển đổi hình thái trong PPTX&#58; Aspose.Slides cho Hướng dẫn .NET"
+"title": "Làm chủ chuyển đổi hình thái trong PPTX: Aspose.Slides cho Hướng dẫn .NET"
 "url": "/vi/net/animations-transitions/master-morph-transitions-aspose-slides-net/"
 "weight": 1
 ---

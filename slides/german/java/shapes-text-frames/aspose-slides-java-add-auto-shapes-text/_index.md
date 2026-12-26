@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Java effizient automatische Formen und Text zu PowerPoint-Folien hinzufügen. Dieses Tutorial bietet eine Schritt-für-Schritt-Anleitung zur Automatisierung der Folienerstellung."
-"title": "Aspose.Slides Java beherrschen&#58; AutoFormen und Text zu PowerPoint-Folien hinzufügen"
+"title": "Aspose.Slides Java beherrschen: AutoFormen und Text zu PowerPoint-Folien hinzufügen"
 "url": "/de/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menyederhanakan presentasi PowerPoint Anda dengan menghapus slide master dan tata letak yang tidak digunakan menggunakan Aspose.Slides di Java. Tingkatkan kinerja, kurangi ukuran file, dan tingkatkan efisiensi berbagi."
-"title": "Optimalkan Presentasi PowerPoint dengan Aspose.Slides Java&#58; Kurangi Ukuran File dan Tingkatkan Kinerja"
+"title": "Optimalkan Presentasi PowerPoint dengan Aspose.Slides Java: Kurangi Ukuran File dan Tingkatkan Kinerja"
 "url": "/id/java/performance-optimization/optimize-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

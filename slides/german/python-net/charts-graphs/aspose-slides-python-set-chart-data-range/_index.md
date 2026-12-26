@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie Diagrammdatenbereiche in PowerPoint-Präsentationen mit Aspose.Slides für Python dynamisch aktualisieren. Diese Anleitung behandelt Einrichtung, Implementierung und Optimierung."
-"title": "So legen Sie den Diagrammdatenbereich in PowerPoint mit Aspose.Slides für Python fest&#58; Eine umfassende Anleitung"
+"title": "So legen Sie den Diagrammdatenbereich in PowerPoint mit Aspose.Slides für Python fest: Eine umfassende Anleitung"
 "url": "/de/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

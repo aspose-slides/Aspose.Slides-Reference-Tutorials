@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u aangepaste lettertypen in uw Java-presentaties kunt laden met Aspose.Slides. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures voor het verbeteren van de visuele aantrekkingskracht van uw presentatie."
-"title": "Hoe u externe lettertypen in Java laadt met Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Hoe u externe lettertypen in Java laadt met Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/java/formatting-styles/load-external-fonts-java-aspose-slides-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как создавать динамичные и стильные текстовые эффекты PowerPoint с помощью Aspose.Slides для Python. Улучшите свои презентации с помощью привлекательных текстовых эффектов."
-"title": "Создавайте потрясающие PowerPoint Word Art с помощью Aspose.Slides для Python&#58; пошаговое руководство"
+"title": "Создавайте потрясающие PowerPoint Word Art с помощью Aspose.Slides для Python: пошаговое руководство"
 "url": "/ru/python-net/shapes-text/create-powerpoint-word-art-aspose-slides-python-guide/"
 "weight": 1
 ---

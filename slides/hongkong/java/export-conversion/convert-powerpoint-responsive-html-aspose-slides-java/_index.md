@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為響應式 HTML。確保在所有裝置上無縫觀看。"
-"title": "使用 Aspose.Slides for Java 將 PowerPoint 轉換為響應式 HTML&#58;完整指南"
+"title": "使用 Aspose.Slides for Java 將 PowerPoint 轉換為響應式 HTML:完整指南"
 "url": "/zh-hant/java/export-conversion/convert-powerpoint-responsive-html-aspose-slides-java/"
 "weight": 1
 ---

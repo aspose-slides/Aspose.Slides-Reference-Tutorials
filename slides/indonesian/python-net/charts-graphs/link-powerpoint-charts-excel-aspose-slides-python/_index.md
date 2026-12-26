@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menautkan grafik PowerPoint ke Excel menggunakan Aspose.Slides untuk Python. Otomatiskan pembaruan data grafik dan buat presentasi dinamis dengan mudah."
-"title": "Menghubungkan Bagan PowerPoint ke Excel Menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Menghubungkan Bagan PowerPoint ke Excel Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/link-powerpoint-charts-excel-aspose-slides-python/"
 "weight": 1
 ---

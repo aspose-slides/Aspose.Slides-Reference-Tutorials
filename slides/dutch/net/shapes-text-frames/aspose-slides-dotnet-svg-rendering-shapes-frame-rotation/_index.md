@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u presentatievormen kunt omzetten in schaalbare vectorafbeeldingen (SVG) met behulp van Aspose.Slides .NET, waarbij de framegrootte en rotatie behouden blijven voor presentaties van hoge kwaliteit."
-"title": "Vormen renderen naar SVG in Aspose.Slides .NET&#58; handleiding voor framegrootte en rotatie"
+"title": "Vormen renderen naar SVG in Aspose.Slides .NET: handleiding voor framegrootte en rotatie"
 "url": "/nl/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

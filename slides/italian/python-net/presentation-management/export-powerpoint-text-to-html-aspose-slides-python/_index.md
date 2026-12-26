@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come esportare in modo efficiente il testo dalle diapositive di PowerPoint in HTML utilizzando Aspose.Slides per Python. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Come esportare il testo di PowerPoint in HTML utilizzando Aspose.Slides e Python&#58; una guida passo passo"
+"title": "Come esportare il testo di PowerPoint in HTML utilizzando Aspose.Slides e Python: una guida passo passo"
 "url": "/it/python-net/presentation-management/export-powerpoint-text-to-html-aspose-slides-python/"
 "weight": 1
 ---

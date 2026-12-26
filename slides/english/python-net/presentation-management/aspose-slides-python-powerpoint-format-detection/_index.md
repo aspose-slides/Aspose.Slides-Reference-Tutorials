@@ -1,5 +1,5 @@
 ---
-title: "Detect PowerPoint File Formats with Aspose.Slides in Python&#58; A Complete Guide for Presentation Management"
+title: "Detect PowerPoint File Formats with Aspose.Slides in Python: A Complete Guide for Presentation Management"
 description: "Learn how to detect PowerPoint file formats using Aspose.Slides in Python. This tutorial covers setup, implementation, and practical applications."
 date: "2025-04-23"
 weight: 1

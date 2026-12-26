@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come personalizzare le dimensioni delle diapositive nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Questa guida illustra le impostazioni per l'adattamento dei contenuti e il formato A4, oltre a suggerimenti per la configurazione."
-"title": "Come impostare le dimensioni delle diapositive in PowerPoint utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Come impostare le dimensioni delle diapositive in PowerPoint utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/formatting-styles/set-slide-sizes-aspose-slides-python/"
 "weight": 1
 ---

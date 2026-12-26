@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách xoay hình dạng trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET với hướng dẫn từng bước này. Cải thiện slide của bạn một cách dễ dàng."
-"title": "Xoay hình dạng trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xoay hình dạng trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

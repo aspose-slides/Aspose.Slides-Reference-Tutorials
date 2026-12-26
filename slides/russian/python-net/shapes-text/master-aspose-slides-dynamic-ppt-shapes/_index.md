@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как создавать и оформлять динамические фигуры на слайдах PowerPoint с помощью Aspose.Slides для Python. Улучшайте презентации с помощью пользовательских заливок, линий и текста."
-"title": "Мастер Aspose.Slides для динамических фигур PowerPoint&#58; создание и стилизация слайдов на Python"
+"title": "Мастер Aspose.Slides для динамических фигур PowerPoint: создание и стилизация слайдов на Python"
 "url": "/ru/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

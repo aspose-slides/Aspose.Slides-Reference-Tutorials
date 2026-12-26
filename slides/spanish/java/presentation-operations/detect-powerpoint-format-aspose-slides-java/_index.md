@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a detectar y gestionar diversos formatos de PowerPoint con Aspose.Slides para Java. Garantice la compatibilidad y agilice la gestión de documentos."
-"title": "Detectar formatos de PowerPoint con Aspose.Slides en Java&#58; Guía para desarrolladores"
+"title": "Detectar formatos de PowerPoint con Aspose.Slides en Java: Guía para desarrolladores"
 "url": "/es/java/presentation-operations/detect-powerpoint-format-aspose-slides-java/"
 "weight": 1
 ---

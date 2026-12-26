@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Java das Hinzufügen von Folien automatisieren, Hintergründe anpassen, Textfelder einfügen, Zoomrahmen anwenden und Präsentationen effektiv speichern."
-"title": "Meistern Sie die Präsentationserstellung in Java&#58; Aspose.Slides-Tutorial zum Hinzufügen und Anpassen von Folien"
+"title": "Meistern Sie die Präsentationserstellung in Java: Aspose.Slides-Tutorial zum Hinzufügen und Anpassen von Folien"
 "url": "/de/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

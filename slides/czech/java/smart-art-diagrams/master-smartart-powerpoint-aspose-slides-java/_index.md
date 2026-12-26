@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak vylepšit své prezentace pomocí grafiky SmartArt v Aspose.Slides pro Javu. Tato příručka se zabývá nastavením, přizpůsobením a automatizací."
-"title": "Zvládnutí SmartArt v PowerPointu&#58; automatizace prezentací pomocí Aspose.Slides v Javě"
+"title": "Zvládnutí SmartArt v PowerPointu: automatizace prezentací pomocí Aspose.Slides v Javě"
 "url": "/cs/java/smart-art-diagrams/master-smartart-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

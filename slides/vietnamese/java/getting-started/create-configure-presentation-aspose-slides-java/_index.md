@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo và cấu hình bài thuyết trình theo chương trình bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, tạo biểu đồ và các phương pháp hay nhất."
-"title": "Cách tạo và cấu hình bài thuyết trình với Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Cách tạo và cấu hình bài thuyết trình với Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/getting-started/create-configure-presentation-aspose-slides-java/"
 "weight": 1
 ---

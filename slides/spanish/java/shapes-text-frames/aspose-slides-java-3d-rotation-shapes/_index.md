@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a aplicar cautivadores efectos de rotación 3D a formas rectangulares en presentaciones de PowerPoint usando Aspose.Slides para Java, mejorando el atractivo visual sin esfuerzo."
-"title": "Dominar los efectos 3D&#58; Aplicar rotación 3D a formas con Aspose.Slides para Java"
+"title": "Dominar los efectos 3D: Aplicar rotación 3D a formas con Aspose.Slides para Java"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

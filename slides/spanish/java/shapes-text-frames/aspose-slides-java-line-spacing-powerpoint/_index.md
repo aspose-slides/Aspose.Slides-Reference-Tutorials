@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a ajustar el interlineado en presentaciones de PowerPoint con Aspose.Slides para Java. Mejore la legibilidad y el atractivo visual de sus diapositivas con esta guía paso a paso."
-"title": "Domine el interlineado en PowerPoint con Aspose.Slides Java&#58; una guía completa"
+"title": "Domine el interlineado en PowerPoint con Aspose.Slides Java: una guía completa"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

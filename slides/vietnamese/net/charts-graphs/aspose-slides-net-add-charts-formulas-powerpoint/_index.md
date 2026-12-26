@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách thêm biểu đồ động và công thức tùy chỉnh trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cách tạo, tùy chỉnh và lưu bản trình bày bằng C#."
-"title": "Aspose.Slides .NET&#58; Cách thêm biểu đồ và công thức động vào PowerPoint"
+"title": "Aspose.Slides .NET: Cách thêm biểu đồ và công thức động vào PowerPoint"
 "url": "/vi/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

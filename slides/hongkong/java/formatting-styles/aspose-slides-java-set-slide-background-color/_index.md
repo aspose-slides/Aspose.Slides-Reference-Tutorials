@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中設定投影片背景顏色。輕鬆有效率地實現簡報設計的自動化。"
-"title": "使用 Aspose.Slides Java&#58; 設定幻燈片背景顏色綜合指南"
+"title": "使用 Aspose.Slides Java: 設定幻燈片背景顏色綜合指南"
 "url": "/zh-hant/java/formatting-styles/aspose-slides-java-set-slide-background-color/"
 "weight": 1
 ---

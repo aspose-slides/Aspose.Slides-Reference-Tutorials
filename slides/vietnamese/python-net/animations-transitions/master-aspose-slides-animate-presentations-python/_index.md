@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Python để tạo hiệu ứng động và quản lý các bài thuyết trình PowerPoint theo chương trình. Hoàn hảo để tự động cập nhật hoặc tích hợp các slide vào phần mềm của bạn."
-"title": "Làm chủ Aspose.Slides&#58; Làm động các bài thuyết trình PowerPoint bằng Python"
+"title": "Làm chủ Aspose.Slides: Làm động các bài thuyết trình PowerPoint bằng Python"
 "url": "/vi/python-net/animations-transitions/master-aspose-slides-animate-presentations-python/"
 "weight": 1
 ---

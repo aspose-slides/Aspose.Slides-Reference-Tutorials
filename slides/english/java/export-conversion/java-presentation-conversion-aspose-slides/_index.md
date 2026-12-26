@@ -1,5 +1,5 @@
 ---
-title: "Java Presentation Conversion with Aspose.Slides&#58; A Comprehensive Guide to Efficient Resource Management"
+title: "Java Presentation Conversion with Aspose.Slides: A Comprehensive Guide to Efficient Resource Management"
 description: "Learn how to convert presentations using Aspose.Slides for Java, manage resources efficiently, and streamline your workflow. Ideal for businesses and developers."
 date: "2025-04-17"
 weight: 1

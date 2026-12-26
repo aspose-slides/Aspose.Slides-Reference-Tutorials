@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 FODP 파일을 PPTX 형식으로, 그리고 그 반대로 원활하게 변환하는 방법을 알아보세요. 설정, 변환 과정, 그리고 모범 사례를 완벽하게 익혀보세요."
-"title": "Aspose.Slides for Java를 사용하여 FODP를 PPTX로 변환하고 그 반대로 변환하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 FODP를 PPTX로 변환하고 그 반대로 변환하는 방법: 완벽한 가이드"
 "url": "/ko/java/export-conversion/converting-fodp-to-pptx-aspose-slides-java/"
 "weight": 1
 ---

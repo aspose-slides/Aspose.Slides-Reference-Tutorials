@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 中的 ShapeUtil 類別來編輯和操作 PowerPoint 形狀。使用自訂圖形路徑增強您的簡報。"
-"title": "使用 Aspose.Slides for Python 編輯 PowerPoint 形狀&#58; ShapeUtil 綜合指南"
+"title": "使用 Aspose.Slides for Python 編輯 PowerPoint 形狀: ShapeUtil 綜合指南"
 "url": "/zh-hant/python-net/shapes-text/edit-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

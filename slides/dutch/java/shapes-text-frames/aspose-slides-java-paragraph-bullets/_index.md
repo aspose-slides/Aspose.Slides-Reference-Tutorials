@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je professionele presentaties met alinea-opsommingstekens maakt met Aspose.Slides in Java. Volg deze handleiding om symbolen en genummerde opsommingstekens effectief te implementeren."
-"title": "Het beheersen van alinea-opsommingstekens in Java met behulp van Aspose.Slides&#58; een uitgebreide handleiding voor verbeterde presentaties"
+"title": "Het beheersen van alinea-opsommingstekens in Java met behulp van Aspose.Slides: een uitgebreide handleiding voor verbeterde presentaties"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

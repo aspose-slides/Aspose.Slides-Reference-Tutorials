@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Beheers tekstextractie uit PowerPoint-presentaties met Aspose.Slides voor Java. Leer efficiënt opmerkingen, diatekst en notities te extraheren."
-"title": "Tekst uit presentaties halen met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Tekst uit presentaties halen met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-extract-text-presentation/"
 "weight": 1
 ---

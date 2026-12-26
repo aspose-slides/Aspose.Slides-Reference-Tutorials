@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報 (PPTX) 匯出為 XAML。本逐步指南涵蓋設定、配置和實作。"
-"title": "使用 Aspose.Slides for .NET&#58; 將 PPTX 轉換為 XAML逐步指南"
+"title": "使用 Aspose.Slides for .NET: 將 PPTX 轉換為 XAML逐步指南"
 "url": "/zh-hant/net/export-conversion/export-pptx-to-xaml-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengekspor presentasi PowerPoint ke HTML responsif menggunakan Aspose.Slides untuk .NET. Pastikan slide Anda terlihat bagus di perangkat apa pun dengan panduan langkah demi langkah ini."
-"title": "Ekspor PowerPoint ke HTML Responsif Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Ekspor PowerPoint ke HTML Responsif Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/export-conversion/export-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

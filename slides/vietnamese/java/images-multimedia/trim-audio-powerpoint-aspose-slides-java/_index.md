@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách cắt clip âm thanh liền mạch trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Nâng cao nội dung đa phương tiện của bạn với hướng dẫn từng bước của chúng tôi."
-"title": "Cắt âm thanh trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cắt âm thanh trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-multimedia/trim-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

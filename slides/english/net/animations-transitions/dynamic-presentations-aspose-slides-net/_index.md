@@ -1,5 +1,5 @@
 ---
-title: "Mastering Dynamic Presentations with Aspose.Slides .NET&#58; Automating Slide Creation"
+title: "Mastering Dynamic Presentations with Aspose.Slides .NET: Automating Slide Creation"
 description: "Learn how to automate slide creation using Aspose.Slides for .NET. This guide covers setup, adding slides dynamically, and optimizing presentation workflows."
 date: "2025-04-16"
 weight: 1

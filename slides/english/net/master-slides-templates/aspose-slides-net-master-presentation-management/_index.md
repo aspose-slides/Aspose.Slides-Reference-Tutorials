@@ -1,5 +1,5 @@
 ---
-title: "Comprehensive Guide to Presentation Management with Aspose.Slides .NET&#58; Loading and Saving Slides"
+title: "Comprehensive Guide to Presentation Management with Aspose.Slides .NET: Loading and Saving Slides"
 description: "Learn how to automate PowerPoint presentation management using Aspose.Slides for .NET. This guide covers loading, modifying, and saving presentations efficiently."
 date: "2025-04-16"
 weight: 1

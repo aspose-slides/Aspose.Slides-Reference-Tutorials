@@ -1,5 +1,5 @@
 ---
-title: "How to Merge Cells in PowerPoint Tables Using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "How to Merge Cells in PowerPoint Tables Using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to merge cells in PowerPoint tables using Aspose.Slides .NET for enhanced presentation design. This guide covers setup, implementation, and best practices."
 date: "2025-04-16"
 weight: 1

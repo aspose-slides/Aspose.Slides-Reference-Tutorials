@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "포괄적인 가이드를 통해 Aspose.Slides for .NET에서 글꼴 대체 기능을 구현하는 방법을 알아보세요. 사용자 지정 대체 규칙을 사용하여 여러 플랫폼에서 일관된 문서 렌더링을 보장합니다."
-"title": "Aspose.Slides for .NET에서 글꼴 대체 구현하기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET에서 글꼴 대체 구현하기: 종합 가이드"
 "url": "/ko/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

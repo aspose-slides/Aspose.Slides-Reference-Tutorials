@@ -1,5 +1,5 @@
 ---
-title: "Dynamic Bubble Charts in .NET with Aspose.Slides&#58; A Complete Guide"
+title: "Dynamic Bubble Charts in .NET with Aspose.Slides: A Complete Guide"
 description: "Learn how to create dynamic bubble charts using Aspose.Slides for .NET. This guide covers setup, configuration, and real-world applications."
 date: "2025-04-15"
 weight: 1

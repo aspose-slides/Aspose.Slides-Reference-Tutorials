@@ -1,5 +1,5 @@
 ---
-title: "Modify PowerPoint Shapes Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Modify PowerPoint Shapes Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to modify shape adjustments in PowerPoint using Aspose.Slides for Python. This guide covers everything from setup to advanced customization."
 date: "2025-04-23"
 weight: 1

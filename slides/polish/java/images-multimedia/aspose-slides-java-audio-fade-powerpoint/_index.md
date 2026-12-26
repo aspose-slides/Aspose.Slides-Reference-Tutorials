@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak dodawać i dostosowywać czasy trwania zanikania dźwięku w prezentacjach PowerPoint przy użyciu Aspose.Slides dla Java. Ulepsz swoje slajdy za pomocą płynnych przejść."
-"title": "Opanuj efekty zanikania dźwięku w programie PowerPoint za pomocą Aspose.Slides for Java&#58; Kompleksowy przewodnik"
+"title": "Opanuj efekty zanikania dźwięku w programie PowerPoint za pomocą Aspose.Slides for Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

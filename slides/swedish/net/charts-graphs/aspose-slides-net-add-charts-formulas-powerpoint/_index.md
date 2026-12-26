@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du lägger till dynamiska diagram och anpassade formler i PowerPoint med Aspose.Slides för .NET. Den här guiden beskriver hur du skapar, anpassar och sparar presentationer med C#."
-"title": "Aspose.Slides .NET&#58; Hur man lägger till dynamiska diagram och formler i PowerPoint"
+"title": "Aspose.Slides .NET: Hur man lägger till dynamiska diagram och formler i PowerPoint"
 "url": "/sv/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

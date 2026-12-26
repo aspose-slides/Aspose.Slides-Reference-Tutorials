@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a gestionar eficientemente encabezados, pies de página, números de diapositiva y fechas en presentaciones de PowerPoint con Aspose.Slides para Java. Siga esta guía paso a paso."
-"title": "Dominando los encabezados y pies de página de PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Dominando los encabezados y pies de página de PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/headers-footers-notes/master-powerpoint-headers-footers-aspose-slides-java/"
 "weight": 1
 ---

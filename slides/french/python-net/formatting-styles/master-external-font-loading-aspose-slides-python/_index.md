@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à charger des polices externes avec Aspose.Slides pour Python. Ce guide présente les bonnes pratiques, des instructions étape par étape et des conseils de performance."
-"title": "Chargement de polices externes dans les présentations Python avec Aspose.Slides &#58; un guide complet"
+"title": "Chargement de polices externes dans les présentations Python avec Aspose.Slides: un guide complet"
 "url": "/fr/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

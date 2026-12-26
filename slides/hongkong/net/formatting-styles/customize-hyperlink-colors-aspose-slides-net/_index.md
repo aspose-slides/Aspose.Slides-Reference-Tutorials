@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自訂 PowerPoint 中的超連結顏色。使用生動、可點擊的連結增強您的簡報。"
-"title": "掌握 Aspose.Slides for .NET&#58;在 PowerPoint 中自訂超連結顏色"
+"title": "掌握 Aspose.Slides for .NET:在 PowerPoint 中自訂超連結顏色"
 "url": "/zh-hant/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

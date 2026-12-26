@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć i zarządzać kształtami grup w Aspose.Slides dla .NET, wzbogacając swoje prezentacje o uporządkowaną zawartość. Idealne dla programistów korzystających z C# i Visual Studio."
-"title": "Opanowanie kształtów grupowych w Aspose.Slides .NET&#58; Kompleksowy samouczek"
+"title": "Opanowanie kształtów grupowych w Aspose.Slides .NET: Kompleksowy samouczek"
 "url": "/pl/net/shapes-text-frames/group-shapes-aspose-slides-net-tutorial/"
 "weight": 1
 ---

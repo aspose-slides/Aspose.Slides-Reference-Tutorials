@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt verbeteren door diagramlabels toe te voegen met Aspose.Slides voor Python. Volg deze stapsgewijze handleiding om uw datavisualisatie te verbeteren."
-"title": "Hoe u grafieklabels in PowerPoint kunt weergeven met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Hoe u grafieklabels in PowerPoint kunt weergeven met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/charts-graphs/display-chart-labels-aspose-slides-python/"
 "weight": 1
 ---

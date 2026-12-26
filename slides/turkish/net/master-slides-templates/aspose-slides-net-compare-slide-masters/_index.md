@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak slayt ana karşılaştırmalarını nasıl otomatikleştireceğinizi öğrenin. Adım adım kılavuzumuzla sunum tutarlılığını artırın ve iş akışınızı kolaylaştırın."
-"title": "Aspose.Slides .NET&#58;i Kullanarak Slayt Ana Sayfalarını Karşılaştırma Tam Bir Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak Slayt Ana Sayfalarını Karşılaştırma Tam Bir Kılavuz"
 "url": "/tr/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

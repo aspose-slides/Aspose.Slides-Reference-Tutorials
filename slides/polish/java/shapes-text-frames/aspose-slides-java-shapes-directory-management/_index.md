@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak dodawać kształty i zarządzać katalogami za pomocą Aspose.Slides dla Java. Twórz prezentacje programowo z łatwością."
-"title": "Master Aspose.Slides Java&#58; Dodawanie kształtów i zarządzanie katalogami w prezentacjach"
+"title": "Master Aspose.Slides Java: Dodawanie kształtów i zarządzanie katalogami w prezentacjach"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Unique Shape IDs in .NET Using Aspose.Slides&#58; A Step-by-Step Guide"
+title: "How to Retrieve Unique Shape IDs in .NET Using Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to programmatically retrieve unique shape IDs in PowerPoint presentations using Aspose.Slides for .NET. Follow this comprehensive guide to enhance your presentation manipulation skills."
 date: "2025-04-16"
 weight: 1

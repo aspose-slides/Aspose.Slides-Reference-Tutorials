@@ -1,5 +1,5 @@
 ---
-title: "Create Engaging Presentations with Aspose.Slides for Java&#58; A Complete Guide to Formatting & Styles"
+title: "Create Engaging Presentations with Aspose.Slides for Java: A Complete Guide to Formatting & Styles"
 description: "Learn how to use Aspose.Slides for Java to create engaging presentations with custom charts and formatting. Follow this comprehensive guide for business professionals and educators."
 date: "2025-04-17"
 weight: 1

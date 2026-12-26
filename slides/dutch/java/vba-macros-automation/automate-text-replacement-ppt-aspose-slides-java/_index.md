@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u tekstvervanging in PowerPoint kunt automatiseren met Aspose.Slides voor Java. Zo verbetert u de productiviteit en zorgt u voor consistentie in alle documenten."
-"title": "Automatiseer tekstvervanging in PowerPoint met Aspose.Slides Java&#58; een complete gids"
+"title": "Automatiseer tekstvervanging in PowerPoint met Aspose.Slides Java: een complete gids"
 "url": "/nl/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

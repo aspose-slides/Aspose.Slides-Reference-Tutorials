@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να προσαρμόζετε τα μεγέθη διαφανειών σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει τις ρυθμίσεις προσαρμογής περιεχομένου και μορφής A4, μαζί με συμβουλές εγκατάστασης."
-"title": "Πώς να ορίσετε μεγέθη διαφανειών στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να ορίσετε μεγέθη διαφανειών στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας πλήρης οδηγός"
 "url": "/el/python-net/formatting-styles/set-slide-sizes-aspose-slides-python/"
 "weight": 1
 ---

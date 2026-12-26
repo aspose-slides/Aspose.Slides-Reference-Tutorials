@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak zautomatyzować ustawianie widoku wzorca slajdów w prezentacjach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET. Usprawnij swój przepływ pracy i zapewnij spójność między slajdami."
-"title": "Jak ustawić widok wzorca slajdów w PPTX za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Jak ustawić widok wzorca slajdów w PPTX za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

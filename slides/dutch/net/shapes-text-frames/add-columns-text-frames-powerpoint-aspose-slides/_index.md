@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je eenvoudig kolommen aan tekstkaders in PowerPoint toevoegt met Aspose.Slides voor .NET. Deze handleiding behandelt alles van installatie tot implementatie."
-"title": "Kolommen toevoegen aan tekstkaders in PowerPoint met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Kolommen toevoegen aan tekstkaders in PowerPoint met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

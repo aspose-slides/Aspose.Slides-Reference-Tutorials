@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara mengotomatiskan dan menyesuaikan bagan PowerPoint menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan langkah-langkah terperinci tentang pembuatan bagan, penyesuaian titik data, dan banyak lagi."
-"title": "Kuasai Kustomisasi Bagan PowerPoint dengan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah Anda"
+"title": "Kuasai Kustomisasi Bagan PowerPoint dengan Aspose.Slides untuk Python: Panduan Langkah demi Langkah Anda"
 "url": "/id/python-net/charts-graphs/powerpoint-chart-customization-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách xuất các đối tượng OLE từ bản trình bày PowerPoint sang PDF bằng Aspose.Slides for Java, đảm bảo tính toàn vẹn và độ trung thực của dữ liệu."
-"title": "Xuất đối tượng OLE từ PowerPoint sang PDF bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Xuất đối tượng OLE từ PowerPoint sang PDF bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/export-conversion/export-ole-powerpoint-pdf-java-aspose-slides/"
 "weight": 1
 ---

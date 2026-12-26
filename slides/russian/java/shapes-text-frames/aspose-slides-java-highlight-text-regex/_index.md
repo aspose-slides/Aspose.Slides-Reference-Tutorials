@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Научитесь автоматизировать выделение текста в презентациях PowerPoint с помощью Aspose.Slides Java и regex. В этом руководстве рассматриваются загрузка, компиляция шаблонов, применение выделения и сохранение файлов."
-"title": "Освоение Aspose.Slides Java&#58; Выделение текста в PowerPoint с помощью регулярных выражений"
+"title": "Освоение Aspose.Slides Java: Выделение текста в PowerPoint с помощью регулярных выражений"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

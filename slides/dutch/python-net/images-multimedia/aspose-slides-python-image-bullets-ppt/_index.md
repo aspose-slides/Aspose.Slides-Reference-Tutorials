@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je afbeeldingen met opsommingstekens aan je PowerPoint-presentaties toevoegt met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, configuratie en praktische gebruiksvoorbeelden."
-"title": "Aspose.Slides Python&#58; hoe u opsommingstekens in PowerPoint-presentaties kunt toevoegen"
+"title": "Aspose.Slides Python: hoe u opsommingstekens in PowerPoint-presentaties kunt toevoegen"
 "url": "/nl/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

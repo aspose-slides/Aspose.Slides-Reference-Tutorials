@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengakses dan memanipulasi slide secara terprogram menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk menyempurnakan aplikasi Java Anda dengan kemampuan manajemen slide."
-"title": "Mengakses Slide Berdasarkan Indeks di Java&#58; Panduan Lengkap Menggunakan Aspose.Slides"
+"title": "Mengakses Slide Berdasarkan Indeks di Java: Panduan Lengkap Menggunakan Aspose.Slides"
 "url": "/id/java/slide-management/access-slides-by-index-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tải phông chữ bên ngoài bằng Aspose.Slides for Python. Hướng dẫn này bao gồm các phương pháp hay nhất, hướng dẫn từng bước và mẹo về hiệu suất."
-"title": "Tải Phông chữ Bên ngoài trong Bài thuyết trình Python với Aspose.Slides&#58; Hướng dẫn Toàn diện"
+"title": "Tải Phông chữ Bên ngoài trong Bài thuyết trình Python với Aspose.Slides: Hướng dẫn Toàn diện"
 "url": "/vi/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

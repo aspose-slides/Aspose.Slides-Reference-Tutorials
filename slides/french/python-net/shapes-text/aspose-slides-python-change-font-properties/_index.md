@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à modifier par programmation les propriétés des polices dans vos présentations PowerPoint avec Aspose.Slides pour Python. Personnalisez efficacement les polices, les styles et les couleurs."
-"title": "Maîtriser Aspose.Slides pour Python &#58; modifier les propriétés de police PowerPoint par programmation"
+"title": "Maîtriser Aspose.Slides pour Python: modifier les propriétés de police PowerPoint par programmation"
 "url": "/fr/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

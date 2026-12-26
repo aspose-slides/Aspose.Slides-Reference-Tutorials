@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Shape Detection&#58; Find Shapes by Alternative Text Using Aspose.Slides for .NET"
+title: "Mastering Slide Shape Detection: Find Shapes by Alternative Text Using Aspose.Slides for .NET"
 description: "Learn how to automate finding specific shapes in PowerPoint presentations using alternative text with Aspose.Slides for .NET. Enhance your document management skills with our comprehensive guide."
 date: "2025-04-16"
 weight: 1

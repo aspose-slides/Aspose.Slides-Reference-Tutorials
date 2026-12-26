@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak přidávat dynamické grafy a vlastní vzorce do PowerPointu pomocí Aspose.Slides pro .NET. Tato příručka se zabývá vytvářením, úpravami a ukládáním prezentací v jazyce C#."
-"title": "Aspose.Slides .NET&#58; Jak přidat dynamické grafy a vzorce do PowerPointu"
+"title": "Aspose.Slides .NET: Jak přidat dynamické grafy a vzorce do PowerPointu"
 "url": "/cs/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

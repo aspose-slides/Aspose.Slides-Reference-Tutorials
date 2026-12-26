@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用してスライドを複製する方法を学びます。プレゼンテーションの操作を習得し、スライド管理の生産性を向上させます。"
-"title": "Aspose.Slides .NET で PowerPoint スライドを複製する&#58; スライド管理の総合ガイド"
+"title": "Aspose.Slides .NET で PowerPoint スライドを複製する: スライド管理の総合ガイド"
 "url": "/ja/net/slide-management/clone-ppt-slides-using-aspose-slides-net/"
 "weight": 1
 ---

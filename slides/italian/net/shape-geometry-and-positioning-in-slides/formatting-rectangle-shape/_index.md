@@ -2,7 +2,7 @@
 "description": "Impara a formattare forme rettangolari nelle presentazioni di PowerPoint usando Aspose.Slides per .NET. Valorizza le tue diapositive con elementi visivi dinamici."
 "linktitle": "Formattazione della forma rettangolare nelle diapositive della presentazione utilizzando Aspose.Slides"
 "second_title": "API di elaborazione PowerPoint Aspose.Slides .NET"
-"title": "Migliora le presentazioni&#58; formatta le forme rettangolari con Aspose.Slides"
+"title": "Migliora le presentazioni: formatta le forme rettangolari con Aspose.Slides"
 "url": "/it/net/shape-geometry-and-positioning-in-slides/formatting-rectangle-shape/"
 "weight": 12
 ---

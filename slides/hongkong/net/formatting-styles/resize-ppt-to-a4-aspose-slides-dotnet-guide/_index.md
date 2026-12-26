@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "透過本綜合指南了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報調整為 A4 格式。輕鬆實現文件格式自動化。"
-"title": "使用 Aspose.Slides for .NET&#58; 將 PowerPoint 大小調整為 A4逐步指南"
+"title": "使用 Aspose.Slides for .NET: 將 PowerPoint 大小調整為 A4逐步指南"
 "url": "/zh-hant/net/formatting-styles/resize-ppt-to-a4-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

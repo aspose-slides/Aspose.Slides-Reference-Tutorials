@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak skutecznie wyodrębnić dźwięk z osi czasu slajdów programu PowerPoint za pomocą Aspose.Slides dla języka Java. Zautomatyzuj swoje prezentacje z łatwością i precyzją."
-"title": "Jak wyodrębnić dźwięk z osi czasu programu PowerPoint za pomocą Aspose.Slides Java&#58; Przewodnik krok po kroku"
+"title": "Jak wyodrębnić dźwięk z osi czasu programu PowerPoint za pomocą Aspose.Slides Java: Przewodnik krok po kroku"
 "url": "/pl/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/"
 "weight": 1
 ---

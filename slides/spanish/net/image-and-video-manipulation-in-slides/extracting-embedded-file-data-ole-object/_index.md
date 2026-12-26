@@ -2,7 +2,7 @@
 "description": "Descubra todo el potencial de Aspose.Slides para .NET con nuestra guía paso a paso para extraer datos de archivos incrustados de objetos OLE. ¡Mejore sus capacidades de procesamiento de PowerPoint!"
 "linktitle": "Extracción de datos de archivos incrustados de un objeto OLE en Aspose.Slides"
 "second_title": "API de procesamiento de PowerPoint Aspose.Slides .NET"
-"title": "Aspose.Slides para .NET&#58; Tutorial de extracción de datos de objetos OLE"
+"title": "Aspose.Slides para .NET: Tutorial de extracción de datos de objetos OLE"
 "url": "/es/net/image-and-video-manipulation-in-slides/extracting-embedded-file-data-ole-object/"
 "weight": 20
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как использовать Aspose.Slides для Python для анимации и управления презентациями PowerPoint программным способом. Идеально подходит для автоматизации обновлений или интеграции слайдов в ваше программное обеспечение."
-"title": "Мастер Aspose.Slides&#58; Анимация презентаций PowerPoint на Python"
+"title": "Мастер Aspose.Slides: Анимация презентаций PowerPoint на Python"
 "url": "/ru/python-net/animations-transitions/master-aspose-slides-animate-presentations-python/"
 "weight": 1
 ---

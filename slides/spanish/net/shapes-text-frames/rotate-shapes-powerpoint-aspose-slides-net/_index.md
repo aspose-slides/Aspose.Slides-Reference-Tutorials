@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a rotar formas en presentaciones de PowerPoint con Aspose.Slides para .NET con esta guía paso a paso. Mejore sus diapositivas fácilmente."
-"title": "Girar formas en PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Girar formas en PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

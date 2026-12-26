@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 以程式設計方式變更 PowerPoint 屬性，包括作者、標題等。請按照本逐步指南進行無縫元資料管理。"
-"title": "如何使用 Aspose.Slides for Java 修改 PowerPoint 屬性&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Java 修改 PowerPoint 屬性:綜合指南"
 "url": "/zh-hant/java/custom-properties-metadata/modify-powerpoint-properties-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 프로그래밍 방식으로 프레젠테이션을 만들고 맞춤 설정하는 방법을 알아보세요. 도형 추가, 서식 지정, 작업 내용 저장을 효율적으로 익히세요."
-"title": "Aspose.Slides Java&#58; 프레젠테이션을 쉽게 만들고 사용자 정의하세요"
+"title": "Aspose.Slides Java: 프레젠테이션을 쉽게 만들고 사용자 정의하세요"
 "url": "/ko/java/getting-started/aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

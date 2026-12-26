@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan pembuatan presentasi dengan Aspose.Slides untuk .NET. Panduan ini mencakup pengaturan, penambahan bentuk SmartArt, dan penyimpanan presentasi menggunakan C#."
-"title": "Cara Membuat dan Menyimpan Presentasi Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat dan Menyimpan Presentasi Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/getting-started/create-save-presentations-asposeslides-net/"
 "weight": 1
 ---

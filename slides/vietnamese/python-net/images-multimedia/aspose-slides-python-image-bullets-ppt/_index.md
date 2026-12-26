@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách thêm hình ảnh bullet vào bài thuyết trình PowerPoint của bạn bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cài đặt, thiết lập và các trường hợp sử dụng thực tế."
-"title": "Aspose.Slides Python&#58; Cách thêm hình ảnh Bullets vào PowerPoint PPTs"
+"title": "Aspose.Slides Python: Cách thêm hình ảnh Bullets vào PowerPoint PPTs"
 "url": "/vi/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

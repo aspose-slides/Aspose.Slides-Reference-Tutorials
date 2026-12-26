@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara membuat seni kata PowerPoint yang dinamis dan bergaya menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan efek teks yang menarik."
-"title": "Buat Seni Kata PowerPoint yang Menakjubkan dengan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Buat Seni Kata PowerPoint yang Menakjubkan dengan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/shapes-text/create-powerpoint-word-art-aspose-slides-python-guide/"
 "weight": 1
 ---

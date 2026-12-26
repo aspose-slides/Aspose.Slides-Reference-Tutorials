@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों में मॉर्फ प्रकार के संक्रमणों को सहजता से एकीकृत करने का तरीका जानें। सहज एनिमेशन के साथ अपनी स्लाइड्स को बेहतर बनाएँ।"
-"title": "PPTX&#58; Aspose.Slides for .NET गाइड में मॉर्फ ट्रांजिशन में महारत हासिल करना"
+"title": "PPTX: Aspose.Slides for .NET गाइड में मॉर्फ ट्रांजिशन में महारत हासिल करना"
 "url": "/hi/net/animations-transitions/master-morph-transitions-aspose-slides-net/"
 "weight": 1
 ---

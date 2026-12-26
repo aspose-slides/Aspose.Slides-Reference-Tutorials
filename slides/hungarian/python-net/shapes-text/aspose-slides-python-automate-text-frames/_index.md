@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan automatizálhatod és testreszabhatod a diák szövegkereteit az Aspose.Slides for Python segítségével. Dobd fel prezentációidat az automatikus illesztési funkciókkal és az alakzatok testreszabásával."
-"title": "Diaszövegkeretek automatizálása Pythonban&#58; Az Aspose.Slides elsajátítása automatikus illesztéshez és testreszabáshoz"
+"title": "Diaszövegkeretek automatizálása Pythonban: Az Aspose.Slides elsajátítása automatikus illesztéshez és testreszabáshoz"
 "url": "/hu/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

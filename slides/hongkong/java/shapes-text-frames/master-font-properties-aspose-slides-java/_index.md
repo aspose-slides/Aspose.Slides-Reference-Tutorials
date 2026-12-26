@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 操作 PowerPoint 簡報中的字型屬性。本教學介紹如何變更字體、樣式和顏色以增強簡報設計。"
-"title": "使用 Aspose.Slides for Java 掌握 PPTX 中的字體屬性&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 掌握 PPTX 中的字體屬性:綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/master-font-properties-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động lặp lại các hình dạng trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, nhận dạng hình dạng và các ứng dụng thực tế."
-"title": "Tự động lặp lại hình dạng PowerPoint với Aspose.Slides .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Tự động lặp lại hình dạng PowerPoint với Aspose.Slides .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/shapes-text-frames/iterate-over-presentation-shapes-aspose-slides-net/"
 "weight": 1
 ---

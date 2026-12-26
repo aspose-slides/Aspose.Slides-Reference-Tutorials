@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u grafieken in PowerPoint kunt maken en aanpassen met Aspose.Slides voor Java. Beheers datavisualisatietechnieken voor impactvolle presentaties."
-"title": "Master Chart Creation in Java met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Master Chart Creation in Java met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/master-chart-creation-java-aspose-slides/"
 "weight": 1
 ---

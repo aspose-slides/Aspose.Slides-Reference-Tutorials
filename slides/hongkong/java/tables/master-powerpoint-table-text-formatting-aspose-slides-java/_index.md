@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動化 PowerPoint 表格文字格式化。透過此詳細教學以程式設計方式提高演示品質。"
-"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 表格文字格式&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 表格文字格式:綜合指南"
 "url": "/zh-hant/java/tables/master-powerpoint-table-text-formatting-aspose-slides-java/"
 "weight": 1
 ---

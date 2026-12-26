@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come creare immagini in miniatura delle note delle diapositive con Aspose.Slides per .NET, migliorando le tue capacità di gestione delle presentazioni."
-"title": "Generare immagini in miniatura dalle note delle diapositive utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Generare immagini in miniatura dalle note delle diapositive utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/printing-rendering/create-thumbnail-images-slide-notes-aspose-slides-net/"
 "weight": 1
 ---

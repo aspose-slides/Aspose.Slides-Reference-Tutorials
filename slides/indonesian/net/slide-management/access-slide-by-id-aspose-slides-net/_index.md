@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengambil dan memanipulasi slide secara efisien berdasarkan ID uniknya dalam presentasi PowerPoint dengan Aspose.Slides untuk .NET."
-"title": "Mengakses Slide berdasarkan ID di PowerPoint menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengakses Slide berdasarkan ID di PowerPoint menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

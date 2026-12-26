@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak automatyzować prezentacje PowerPoint za pomocą Aspose.Slides dla Pythona. Ten przewodnik obejmuje przetwarzanie wsadowe, programowe dodawanie slajdów i optymalizację przepływu pracy za pomocą szczegółowych przykładów kodu."
-"title": "Automatyzacja prezentacji PowerPoint za pomocą Aspose.Slides Python&#58; Przewodnik po przetwarzaniu wsadowym"
+"title": "Automatyzacja prezentacji PowerPoint za pomocą Aspose.Slides Python: Przewodnik po przetwarzaniu wsadowym"
 "url": "/pl/python-net/batch-processing/automate-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

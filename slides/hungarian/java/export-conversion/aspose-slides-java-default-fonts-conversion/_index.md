@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan állíthatsz be alapértelmezett betűtípusokat PowerPoint-bemutatókban az Aspose.Slides for Java segítségével, és hogyan konvertálhatod őket különböző formátumokba, például PDF-be és XPS-be ezzel az átfogó útmutatóval."
-"title": "Aspose.Slides Java elsajátítása&#58; Alapértelmezett betűtípusok beállítása és prezentációk konvertálása"
+"title": "Aspose.Slides Java elsajátítása: Alapértelmezett betűtípusok beállítása és prezentációk konvertálása"
 "url": "/hu/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

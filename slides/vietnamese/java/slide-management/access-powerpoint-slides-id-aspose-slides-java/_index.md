@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách truy cập hiệu quả vào các slide cụ thể trong bản trình bày PowerPoint bằng ID duy nhất của chúng với Aspose.Slides for Java. Đơn giản hóa các tác vụ quản lý slide của bạn."
-"title": "Truy cập các slide PowerPoint theo ID bằng cách sử dụng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Truy cập các slide PowerPoint theo ID bằng cách sử dụng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/slide-management/access-powerpoint-slides-id-aspose-slides-java/"
 "weight": 1
 ---

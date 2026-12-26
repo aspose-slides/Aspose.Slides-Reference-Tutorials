@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dengan makro VBA menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup penyiapan, penambahan modul, dan penyimpanan presentasi yang mendukung makro."
-"title": "Cara Menambahkan Makro VBA ke PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Makro VBA ke PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/vba-macros-automation/add-vbamacros-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

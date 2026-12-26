@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Java untuk membuat direktori, membuat presentasi, dan memformat bentuk seperti elips secara efisien. Sempurna untuk pengembang perangkat lunak yang mengotomatiskan pembuatan presentasi."
-"title": "Cara Membuat dan Memformat Bentuk di Java dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Cara Membuat dan Memformat Bentuk di Java dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/shapes-text-frames/create-format-shapes-aspose-slides-java/"
 "weight": 1
 ---

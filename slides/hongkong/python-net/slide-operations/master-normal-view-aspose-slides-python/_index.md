@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 操作簡報中的正常視圖設定。透過這份詳細的指南增強幻燈片管理並改善使用者體驗。"
-"title": "使用 Aspose.Slides for Python 掌握簡報中的一般檢視&#58;投影片操作綜合指南"
+"title": "使用 Aspose.Slides for Python 掌握簡報中的一般檢視:投影片操作綜合指南"
 "url": "/zh-hant/python-net/slide-operations/master-normal-view-aspose-slides-python/"
 "weight": 1
 ---

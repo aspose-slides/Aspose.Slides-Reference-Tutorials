@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트 바꾸기를 자동화하는 방법을 알아보고, 생산성을 높이고 문서 전체의 일관성을 유지하세요."
-"title": "Aspose.Slides Java를 사용하여 PowerPoint에서 텍스트 바꾸기 자동화하기&#58; 완전 가이드"
+"title": "Aspose.Slides Java를 사용하여 PowerPoint에서 텍스트 바꾸기 자동화하기: 완전 가이드"
 "url": "/ko/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

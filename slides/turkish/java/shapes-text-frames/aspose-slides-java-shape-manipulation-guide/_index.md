@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java için Aspose.Slides kullanarak dinamik PowerPoint sunumlarını programatik olarak nasıl oluşturacağınızı öğrenin. Bu kılavuz kurulum, şekil düzenleme ve erişilebilirlik özelliklerini kapsar."
-"title": "Java için Aspose.Slides'ta Ana Şekil Düzenlemesi&#58; Dinamik Sunum Oluşturmaya Yönelik Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Slides'ta Ana Şekil Düzenlemesi: Dinamik Sunum Oluşturmaya Yönelik Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-shape-manipulation-guide/"
 "weight": 1
 ---

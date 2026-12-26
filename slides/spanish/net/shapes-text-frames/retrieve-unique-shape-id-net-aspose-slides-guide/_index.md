@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a recuperar mediante programación identificadores de formas únicos en presentaciones de PowerPoint con Aspose.Slides para .NET. Siga esta guía completa para mejorar sus habilidades de manipulación de presentaciones."
-"title": "Cómo recuperar identificadores de formas únicos en .NET con Aspose.Slides&#58; guía paso a paso"
+"title": "Cómo recuperar identificadores de formas únicos en .NET con Aspose.Slides: guía paso a paso"
 "url": "/es/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

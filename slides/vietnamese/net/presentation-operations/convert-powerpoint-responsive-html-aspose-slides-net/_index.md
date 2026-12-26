@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình PowerPoint thành HTML phản hồi bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn từng bước này để tăng cường khả năng truy cập và tương tác trên nhiều thiết bị."
-"title": "Chuyển đổi PowerPoint sang HTML Responsive bằng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi PowerPoint sang HTML Responsive bằng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/presentation-operations/convert-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

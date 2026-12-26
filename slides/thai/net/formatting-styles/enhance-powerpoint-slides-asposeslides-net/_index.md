@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการปรับปรุงสไลด์ PowerPoint โดยการเพิ่มและจัดรูปแบบกรอบรูปโดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อสร้างงานนำเสนอที่ดึงดูดสายตา"
-"title": "ปรับปรุงสไลด์ PowerPoint ด้วย Aspose.Slides .NET&#58; เพิ่มและจัดรูปแบบกรอบรูป"
+"title": "ปรับปรุงสไลด์ PowerPoint ด้วย Aspose.Slides .NET: เพิ่มและจัดรูปแบบกรอบรูป"
 "url": "/th/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

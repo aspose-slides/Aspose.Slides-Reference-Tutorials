@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare, formattare e salvare forme lineari in PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche."
-"title": "Crea e formatta forme lineari in .NET con Aspose.Slides&#58; una guida completa"
+"title": "Crea e formatta forme lineari in .NET con Aspose.Slides: una guida completa"
 "url": "/it/net/shapes-text-frames/create-format-line-shapes-aspose-slides-net/"
 "weight": 1
 ---

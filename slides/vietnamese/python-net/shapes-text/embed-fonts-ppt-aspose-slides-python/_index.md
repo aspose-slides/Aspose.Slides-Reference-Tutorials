@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách nhúng phông chữ vào bản trình bày PowerPoint bằng Aspose.Slides for Python để đảm bảo phông chữ hiển thị nhất quán trên mọi thiết bị."
-"title": "Nhúng Phông chữ vào PowerPoint Sử dụng Aspose.Slides Python&#58; Hướng dẫn từng bước"
+"title": "Nhúng Phông chữ vào PowerPoint Sử dụng Aspose.Slides Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

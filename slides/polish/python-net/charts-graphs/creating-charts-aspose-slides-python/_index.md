@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak tworzyć i konfigurować oszałamiające wykresy za pomocą Aspose.Slides dla Pythona. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać skuteczną wizualizację danych w prezentacjach."
-"title": "Tworzenie wykresów w Pythonie za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Tworzenie wykresów w Pythonie za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/python-net/charts-graphs/creating-charts-aspose-slides-python/"
 "weight": 1
 ---

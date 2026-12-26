@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a actualizar dinámicamente los datos de gráficos en presentaciones de PowerPoint con Aspose.Slides .NET. Siga esta guía paso a paso para una integración perfecta."
-"title": "Cómo establecer un rango de datos en un gráfico con Aspose.Slides .NET&#58; una guía completa"
+"title": "Cómo establecer un rango de datos en un gráfico con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/charts-graphs/set-data-range-chart-aspose-slides-net/"
 "weight": 1
 ---

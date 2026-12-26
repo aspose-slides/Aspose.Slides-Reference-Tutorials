@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come visualizzare facilmente le etichette percentuali sui grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Perfetto per migliorare la visualizzazione dei dati."
-"title": "Come visualizzare le etichette percentuali sui grafici utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Come visualizzare le etichette percentuali sui grafici utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/charts-graphs/display-percentage-labels-charts-aspose-slides-python/"
 "weight": 1
 ---

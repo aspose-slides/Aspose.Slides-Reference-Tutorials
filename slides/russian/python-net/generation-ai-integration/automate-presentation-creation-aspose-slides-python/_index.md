@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как автоматизировать презентации PowerPoint с помощью Aspose.Slides для Python, включающего в себя функцию мозаики изображений и настройки форм."
-"title": "Автоматизация создания презентаций с помощью Aspose.Slides на Python&#58; Подробное руководство"
+"title": "Автоматизация создания презентаций с помощью Aspose.Slides на Python: Подробное руководство"
 "url": "/ru/python-net/generation-ai-integration/automate-presentation-creation-aspose-slides-python/"
 "weight": 1
 ---

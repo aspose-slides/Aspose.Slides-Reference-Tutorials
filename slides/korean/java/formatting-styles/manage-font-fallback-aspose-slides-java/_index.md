@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides를 사용하여 Java에서 글꼴 대체 규칙을 관리하고 여러 플랫폼에서 일관된 프레젠테이션 모양을 유지하는 방법을 알아보세요. 이 가이드에서는 설정, 규칙 생성 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Slides를 사용하여 Java에서 글꼴 대체 관리하기&#58; 완전한 가이드"
+"title": "Aspose.Slides를 사용하여 Java에서 글꼴 대체 관리하기: 완전한 가이드"
 "url": "/ko/java/formatting-styles/manage-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

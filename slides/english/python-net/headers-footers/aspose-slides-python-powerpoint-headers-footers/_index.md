@@ -1,5 +1,5 @@
 ---
-title: "Manage PowerPoint Headers and Footers in Python Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Manage PowerPoint Headers and Footers in Python Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn to manage headers and footers in PowerPoint slides with Aspose.Slides for Python. Enhance your presentations' professionalism efficiently."
 date: "2025-04-23"
 weight: 1

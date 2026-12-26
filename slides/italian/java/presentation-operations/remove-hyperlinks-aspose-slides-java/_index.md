@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come rimuovere facilmente i collegamenti ipertestuali dalle presentazioni PowerPoint utilizzando Aspose.Slides per Java. Segui questa guida passo passo per semplificare la preparazione dei tuoi documenti."
-"title": "Come rimuovere i collegamenti ipertestuali da PowerPoint utilizzando Aspose.Slides Java&#58; una guida passo passo"
+"title": "Come rimuovere i collegamenti ipertestuali da PowerPoint utilizzando Aspose.Slides Java: una guida passo passo"
 "url": "/it/java/presentation-operations/remove-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

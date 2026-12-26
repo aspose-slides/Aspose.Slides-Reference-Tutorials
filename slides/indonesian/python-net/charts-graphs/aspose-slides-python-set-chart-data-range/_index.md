@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara memperbarui rentang data bagan secara dinamis dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, penerapan, dan pengoptimalan."
-"title": "Cara Mengatur Rentang Data Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Mengatur Rentang Data Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

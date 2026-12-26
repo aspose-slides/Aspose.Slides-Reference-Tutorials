@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak tworzyć i formatować Autokształty w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje dodawanie kształtów, formatowanie tekstu i praktyczne zastosowania."
-"title": "Tworzenie i formatowanie autokształtów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie i formatowanie autokształtów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

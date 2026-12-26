@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo các bài thuyết trình hấp dẫn bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập trình chiếu, hoạt ảnh, chuyển tiếp và tối ưu hóa trình chiếu của bạn."
-"title": "Tạo bài thuyết trình hấp dẫn với Aspose.Slides.NET&#58; Hướng dẫn đầy đủ về hoạt ảnh và chuyển tiếp"
+"title": "Tạo bài thuyết trình hấp dẫn với Aspose.Slides.NET: Hướng dẫn đầy đủ về hoạt ảnh và chuyển tiếp"
 "url": "/vi/net/animations-transitions/dynamic-presentations-aspose-slides-net-guide/"
 "weight": 1
 ---

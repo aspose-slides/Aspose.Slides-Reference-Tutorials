@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將簡報中的複雜數學表達式轉換為 LaTeX 格式。透過這個詳細的教程簡化您的學術和技術寫作工作流程。"
-"title": "使用 Aspose.Slides for Python 將數學表達式匯出為 LaTeX&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 將數學表達式匯出為 LaTeX:綜合指南"
 "url": "/zh-hant/python-net/math-equations/export-math-paragraphs-latex-asposeslides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "इस विस्तृत Java ट्यूटोरियल के साथ शक्तिशाली Aspose.Slides लाइब्रेरी का उपयोग करके PowerPoint प्रस्तुतियों में पैराग्राफ़ को केंद्र-संरेखित करना सीखें। आसानी से टेक्स्ट संरेखण में महारत हासिल करें!"
-"title": "जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में पैराग्राफ को केंद्र में संरेखित करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में पैराग्राफ को केंद्र में संरेखित करें: एक व्यापक गाइड"
 "url": "/hi/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

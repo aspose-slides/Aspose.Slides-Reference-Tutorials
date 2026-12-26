@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách nhúng video vào slide PowerPoint bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm thiết lập, triển khai và cấu hình phát lại với các ví dụ về mã."
-"title": "Nhúng Video vào PowerPoint Sử dụng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Nhúng Video vào PowerPoint Sử dụng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-multimedia/embed-video-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

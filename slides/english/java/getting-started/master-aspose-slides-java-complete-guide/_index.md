@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for Java&#58; Mastering Presentation Creation and Slide Management in Java Applications"
+title: "Aspose.Slides for Java: Mastering Presentation Creation and Slide Management in Java Applications"
 description: "Learn how to master Aspose.Slides for Java, from setting up presentations to adding images and shapes. Perfect for Java developers seeking robust presentation management solutions."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come collegare i grafici di PowerPoint a Excel utilizzando Aspose.Slides per Python. Automatizza gli aggiornamenti dei dati dei grafici e crea presentazioni dinamiche con facilità."
-"title": "Collegare grafici di PowerPoint a Excel utilizzando Aspose.Slides per Python&#58; una guida passo passo"
+"title": "Collegare grafici di PowerPoint a Excel utilizzando Aspose.Slides per Python: una guida passo passo"
 "url": "/it/python-net/charts-graphs/link-powerpoint-charts-excel-aspose-slides-python/"
 "weight": 1
 ---

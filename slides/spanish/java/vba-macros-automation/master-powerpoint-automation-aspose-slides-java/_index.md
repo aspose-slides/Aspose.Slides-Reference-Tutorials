@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a automatizar presentaciones de PowerPoint con Aspose.Slides Java, desde cargar y editar gráficos SmartArt hasta guardar su trabajo eficientemente. Ideal para desarrolladores que buscan soluciones de presentación robustas."
-"title": "Automatización de PowerPoint simplificada&#58; Domine Aspose.Slides Java para una gestión fluida de presentaciones"
+"title": "Automatización de PowerPoint simplificada: Domine Aspose.Slides Java para una gestión fluida de presentaciones"
 "url": "/es/java/vba-macros-automation/master-powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

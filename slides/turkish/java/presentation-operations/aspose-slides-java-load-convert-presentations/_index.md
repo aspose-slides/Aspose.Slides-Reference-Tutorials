@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak sunumları nasıl verimli bir şekilde yükleyeceğinizi ve dönüştüreceğinizi öğrenin. Sunum görevlerini otomatikleştirerek iş akışınızı kolaylaştırın."
-"title": "Master Presentation Management&#58; Java için Aspose.Slides ile Sunuları Yükleyin ve Dönüştürün"
+"title": "Master Presentation Management: Java için Aspose.Slides ile Sunuları Yükleyin ve Dönüştürün"
 "url": "/tr/java/presentation-operations/aspose-slides-java-load-convert-presentations/"
 "weight": 1
 ---

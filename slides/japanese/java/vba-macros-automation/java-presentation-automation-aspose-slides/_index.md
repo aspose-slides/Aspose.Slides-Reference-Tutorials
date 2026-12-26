@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides を使ってJavaでPowerPointプレゼンテーションを自動化する方法を学びましょう。図形を効率的に追加・書式設定することで、時間を節約し、プレゼンテーションの質を高めることができます。"
-"title": "Javaプレゼンテーション自動化&#58; PowerPointの図形と書式設定のためのAspose.Slidesの習得"
+"title": "Javaプレゼンテーション自動化: PowerPointの図形と書式設定のためのAspose.Slidesの習得"
 "url": "/ja/java/vba-macros-automation/java-presentation-automation-aspose-slides/"
 "weight": 1
 ---

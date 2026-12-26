@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo hình thu nhỏ chính xác trong các slide PowerPoint bằng Aspose.Slides for Python. Hoàn hảo cho các bài thuyết trình tự động và tóm tắt trực quan."
-"title": "Tạo hình thu nhỏ PowerPoint Shape bằng Aspose.Slides trong Python&#58; Hướng dẫn từng bước"
+"title": "Tạo hình thu nhỏ PowerPoint Shape bằng Aspose.Slides trong Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/shapes-text/create-powerpoint-shape-thumbnails-aspose-slides-python-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je de opmaak van PowerPoint-tabeltekst kunt automatiseren met Aspose.Slides voor Java. Verbeter de presentatiekwaliteit programmatisch met deze gedetailleerde tutorial."
-"title": "Beheers de opmaak van PowerPoint-tabellen met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers de opmaak van PowerPoint-tabellen met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/tables/master-powerpoint-table-text-formatting-aspose-slides-java/"
 "weight": 1
 ---

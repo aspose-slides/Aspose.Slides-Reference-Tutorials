@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides .NET&#58; Mastering Directory & Hyperlink Functionality in Presentations"
+title: "Aspose.Slides .NET: Mastering Directory & Hyperlink Functionality in Presentations"
 description: "Learn how to automate PowerPoint presentations with Aspose.Slides for .NET, including directory setup and hyperlink management."
 date: "2025-04-16"
 weight: 1

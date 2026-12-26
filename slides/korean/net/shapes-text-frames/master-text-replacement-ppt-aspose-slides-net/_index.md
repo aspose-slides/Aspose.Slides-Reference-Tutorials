@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 텍스트 바꾸기를 효율적으로 관리하는 방법을 알아보세요. 특히 변경 사항 추적을 위한 콜백 구현에 중점을 둡니다."
-"title": "Aspose.Slides .NET을 사용한 PowerPoint의 텍스트 바꾸기 마스터하기&#58; 추적을 위한 콜백 사용에 대한 완벽한 가이드"
+"title": "Aspose.Slides .NET을 사용한 PowerPoint의 텍스트 바꾸기 마스터하기: 추적을 위한 콜백 사용에 대한 완벽한 가이드"
 "url": "/ko/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

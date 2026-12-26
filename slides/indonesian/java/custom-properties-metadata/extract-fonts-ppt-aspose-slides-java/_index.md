@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengekstrak font secara efisien dari presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pemuatan file, ekstraksi data font, dan aplikasi praktis."
-"title": "Ekstrak Font dari PowerPoint Menggunakan Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Ekstrak Font dari PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

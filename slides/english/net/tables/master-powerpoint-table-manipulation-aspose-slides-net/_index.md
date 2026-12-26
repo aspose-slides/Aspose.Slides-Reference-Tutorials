@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Table Manipulation with Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Automate PowerPoint Table Manipulation with Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to automate table manipulation in PowerPoint using Aspose.Slides for .NET, including setup, access, and modification techniques."
 date: "2025-04-16"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u mediabediening in PowerPoint-presentaties kunt in- of uitschakelen met Aspose.Slides voor .NET. Vergroot de betrokkenheid van uw publiek en stroomlijn uw diavoorstellingen."
-"title": "Mediabediening in PowerPoint onder de knie krijgen met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Mediabediening in PowerPoint onder de knie krijgen met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

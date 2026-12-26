@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u presentatietaken kunt automatiseren met Aspose.Slides voor .NET. Ontdek hoe u dia's efficiënt kunt lezen, verwerken en animaties kunt maken."
-"title": "Beheers presentatieautomatisering met Aspose.Slides voor .NET&#58; een complete gids"
+"title": "Beheers presentatieautomatisering met Aspose.Slides voor .NET: een complete gids"
 "url": "/nl/net/vba-macros-automation/mastering-presentation-automation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Automation with Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "Master PowerPoint Automation with Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to automate PowerPoint presentations using Aspose.Slides for Java. This guide covers setup, loading PPTX files, and efficient resource management."
 date: "2025-04-17"
 weight: 1

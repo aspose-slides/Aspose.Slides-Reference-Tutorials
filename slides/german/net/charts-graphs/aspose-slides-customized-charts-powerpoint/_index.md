@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET ansprechende PowerPoint-Präsentationen mit benutzerdefinierten Bildmarkierungen in Liniendiagrammen erstellen. Verbessern Sie mühelos Ihre Datenvisualisierungen."
-"title": "Angepasste PowerPoint-Diagramme in .NET mit Aspose.Slides&#58; Bildmarkierungen zu Liniendiagrammen hinzufügen"
+"title": "Angepasste PowerPoint-Diagramme in .NET mit Aspose.Slides: Bildmarkierungen zu Liniendiagrammen hinzufügen"
 "url": "/de/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à créer des miniatures de formes précises dans vos diapositives PowerPoint avec Aspose.Slides pour Python. Idéal pour les présentations automatisées et les résumés visuels."
-"title": "Générer des miniatures de formes PowerPoint avec Aspose.Slides en Python &#58; un guide étape par étape"
+"title": "Générer des miniatures de formes PowerPoint avec Aspose.Slides en Python: un guide étape par étape"
 "url": "/fr/python-net/shapes-text/create-powerpoint-shape-thumbnails-aspose-slides-python-guide/"
 "weight": 1
 ---

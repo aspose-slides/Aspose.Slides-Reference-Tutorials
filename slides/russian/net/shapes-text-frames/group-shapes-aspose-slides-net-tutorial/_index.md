@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать и управлять групповыми фигурами в Aspose.Slides для .NET, улучшая свои презентации с помощью организованного контента. Идеально подходит для разработчиков, использующих C# и Visual Studio."
-"title": "Освоение групповых фигур в Aspose.Slides .NET&#58; Комплексное руководство"
+"title": "Освоение групповых фигур в Aspose.Slides .NET: Комплексное руководство"
 "url": "/ru/net/shapes-text-frames/group-shapes-aspose-slides-net-tutorial/"
 "weight": 1
 ---

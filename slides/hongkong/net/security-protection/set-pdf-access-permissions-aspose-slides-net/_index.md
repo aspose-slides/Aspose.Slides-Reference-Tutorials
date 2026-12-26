@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 為 PowerPoint 簡報建立的 PDF 設定存取權和密碼保護。輕鬆保護您的文件。"
-"title": "在 Aspose.Slides for .NET&#58; 中設定 PDF 存取權保護您的文件"
+"title": "在 Aspose.Slides for .NET: 中設定 PDF 存取權保護您的文件"
 "url": "/zh-hant/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

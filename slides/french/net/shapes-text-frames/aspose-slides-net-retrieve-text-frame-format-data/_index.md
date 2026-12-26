@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à récupérer des propriétés de bloc de texte efficaces avec Aspose.Slides pour .NET. Automatisez facilement vos présentations PowerPoint, en garantissant une mise en forme cohérente et le respect de votre marque."
-"title": "Maîtrisez Aspose.Slides .NET &#58; récupérez et gérez efficacement les données de format de cadre de texte dans PowerPoint"
+"title": "Maîtrisez Aspose.Slides .NET: récupérez et gérez efficacement les données de format de cadre de texte dans PowerPoint"
 "url": "/fr/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

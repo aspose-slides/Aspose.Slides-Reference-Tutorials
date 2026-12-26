@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "PowerPoint slaytlarından OLE nesnelerini çıkarmak, gömülü dosyalarla iş akışınızı optimize etmek ve sunum yönetimini geliştirmek için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin."
-"title": "Aspose.Slides Java&#58; PowerPoint Sunumlarından OLE Nesnelerini Ayıklayın ve Yönetin"
+"title": "Aspose.Slides Java: PowerPoint Sunumlarından OLE Nesnelerini Ayıklayın ve Yönetin"
 "url": "/tr/java/ole-objects-embedding/aspose-slides-java-extract-ole-objects/"
 "weight": 1
 ---

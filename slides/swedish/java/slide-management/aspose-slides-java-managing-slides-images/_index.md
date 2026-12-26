@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du hanterar bilder och diabilder i PowerPoint-presentationer med Aspose.Slides för Java. Den här omfattande guiden beskriver hur man initierar, lägger till, formaterar och sparar diabilder."
-"title": "Bemästra Aspose.Slides Java &#50; Hantera bilder och bilder effektivt"
+"title": "Bemästra Aspose.Slides Java: Hantera bilder och bilder effektivt"
 "url": "/sv/java/slide-management/aspose-slides-java-managing-slides-images/"
 "weight": 1
 ---

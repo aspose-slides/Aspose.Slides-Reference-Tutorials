@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Aspose.Slides cho Python, có tính năng ghép ảnh và tùy chỉnh hình dạng."
-"title": "Tự động tạo bài thuyết trình với Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Tự động tạo bài thuyết trình với Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/generation-ai-integration/automate-presentation-creation-aspose-slides-python/"
 "weight": 1
 ---

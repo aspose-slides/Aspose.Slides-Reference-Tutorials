@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint のハイパーリンクの色をカスタマイズする方法を学びましょう。鮮やかなクリック可能なリンクでプレゼンテーションの魅力を高めましょう。"
-"title": "Master Aspose.Slides for .NET&#58; PowerPoint のハイパーリンクの色をカスタマイズする"
+"title": "Master Aspose.Slides for .NET: PowerPoint のハイパーリンクの色をカスタマイズする"
 "url": "/ja/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何透過使用強大的 Aspose.Slides .NET 程式庫修改 SmartArt 圖形來自動化和簡化您的 PowerPoint 簡報。"
-"title": "使用 Aspose.Slides .NET 自動修改 PowerPoint SmartArt&#58;完整指南"
+"title": "使用 Aspose.Slides .NET 自動修改 PowerPoint SmartArt:完整指南"
 "url": "/zh-hant/net/smart-art-diagrams/master-powerpoint-smartart-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zautomatyzować wyrównywanie kształtów w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje efektywne zarządzanie slajdami i kształtami grup."
-"title": "Wyrównanie kształtu głównego w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET&#58; Podręcznik programisty"
+"title": "Wyrównanie kształtu głównego w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET: Podręcznik programisty"
 "url": "/pl/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

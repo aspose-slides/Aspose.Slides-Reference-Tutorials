@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat bagan Radar dinamis dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini untuk visualisasi data yang efektif."
-"title": "Aspose.Slides untuk .NET&#58; Cara Membuat Grafik Radar PowerPoint"
+"title": "Aspose.Slides untuk .NET: Cara Membuat Grafik Radar PowerPoint"
 "url": "/id/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

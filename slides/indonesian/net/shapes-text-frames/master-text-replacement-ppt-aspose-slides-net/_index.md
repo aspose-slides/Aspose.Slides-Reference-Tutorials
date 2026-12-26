@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengelola penggantian teks dalam presentasi PowerPoint secara efisien menggunakan Aspose.Slides untuk .NET, dengan fokus pada implementasi panggilan balik untuk melacak perubahan."
-"title": "Master Text Replacement di PowerPoint dengan Aspose.Slides .NET&#58; Panduan Lengkap untuk Menggunakan Callback untuk Pelacakan"
+"title": "Master Text Replacement di PowerPoint dengan Aspose.Slides .NET: Panduan Lengkap untuk Menggunakan Callback untuk Pelacakan"
 "url": "/id/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

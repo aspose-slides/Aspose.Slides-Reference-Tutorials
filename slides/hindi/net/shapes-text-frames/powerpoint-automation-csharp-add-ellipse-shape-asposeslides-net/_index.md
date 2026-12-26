@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "जानें कि Aspose.Slides for .NET का उपयोग करके दीर्घवृत्त आकार जोड़कर C# में PowerPoint प्रस्तुतियों को स्वचालित कैसे करें। इस व्यापक गाइड के साथ अपने वर्कफ़्लो को सुव्यवस्थित करें।"
-"title": "C# PowerPoint Automation&#58; Aspose.Slides .NET का उपयोग करके दीर्घवृत्त आकार जोड़ें"
+"title": "C# PowerPoint Automation: Aspose.Slides .NET का उपयोग करके दीर्घवृत्त आकार जोड़ें"
 "url": "/hi/net/shapes-text-frames/powerpoint-automation-csharp-add-ellipse-shape-asposeslides-net/"
 "weight": 1
 ---

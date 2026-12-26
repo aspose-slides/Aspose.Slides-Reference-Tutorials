@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u PowerPoint-presentaties kunt maken, openen en wijzigen met Aspose.Slides voor Java met deze stapsgewijze handleiding. Perfect voor het automatiseren van rapportgeneratie of zakelijke dashboards."
-"title": "Aspose.Slides Java onder de knie krijgen&#58; presentaties effectief maken en verbeteren"
+"title": "Aspose.Slides Java onder de knie krijgen: presentaties effectief maken en verbeteren"
 "url": "/nl/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

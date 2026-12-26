@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à intégrer facilement des images aux cellules d'un tableau PowerPoint avec Aspose.Slides et Python. Améliorez vos présentations avec des visuels dynamiques."
-"title": "Ajouter des images aux tableaux PowerPoint avec Aspose.Slides et Python &#58; un guide étape par étape"
+"title": "Ajouter des images aux tableaux PowerPoint avec Aspose.Slides et Python: un guide étape par étape"
 "url": "/fr/python-net/tables/add-images-tables-aspose-slides-python/"
 "weight": 1
 ---

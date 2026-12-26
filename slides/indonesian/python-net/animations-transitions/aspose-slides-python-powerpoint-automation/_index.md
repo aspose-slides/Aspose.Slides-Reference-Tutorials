@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengotomatiskan animasi PowerPoint menggunakan Aspose.Slides untuk Python. Tutorial ini mencakup pemuatan presentasi dan ekstraksi efek animasi secara efisien."
-"title": "Otomatiskan Animasi PowerPoint dengan Aspose.Slides untuk Python&#58; Muat dan Ekstrak dengan Mudah"
+"title": "Otomatiskan Animasi PowerPoint dengan Aspose.Slides untuk Python: Muat dan Ekstrak dengan Mudah"
 "url": "/id/python-net/animations-transitions/aspose-slides-python-powerpoint-automation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u diagroottes instelt met de functie 'Scale Fit' in Aspose.Slides voor Java. Deze handleiding behandelt integratie, aanpassing en praktische toepassingen."
-"title": "Het beheersen van diagrootte en schaalaanpassing in Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Het beheersen van diagrootte en schaalaanpassing in Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/master-slides-templates/aspose-slides-java-scale-fit-slide-size/"
 "weight": 1
 ---

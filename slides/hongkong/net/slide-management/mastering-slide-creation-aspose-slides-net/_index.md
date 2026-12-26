@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在投影片上有效地新增和自訂文本，從而節省時間並增強您的簡報。"
-"title": "掌握投影片創作&#58;使用 Aspose.Slides for .NET 在 .NET 投影片中新增和自訂文本"
+"title": "掌握投影片創作:使用 Aspose.Slides for .NET 在 .NET 投影片中新增和自訂文本"
 "url": "/zh-hant/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

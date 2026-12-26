@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 오디오 클립을 매끄럽게 다듬는 방법을 알아보세요. 단계별 가이드를 통해 멀티미디어 콘텐츠를 더욱 풍부하게 만들어 보세요."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 오디오 트리밍하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 오디오 트리밍하기: 종합 가이드"
 "url": "/ko/java/images-multimedia/trim-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

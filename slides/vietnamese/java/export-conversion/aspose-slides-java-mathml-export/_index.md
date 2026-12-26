@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo và xuất biểu thức toán học dưới dạng MathML bằng Aspose.Slides for Java. Nâng cao bài thuyết trình của bạn bằng các tính năng toán học động."
-"title": "Cách xuất MathML bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách xuất MathML bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/export-conversion/aspose-slides-java-mathml-export/"
 "weight": 1
 ---

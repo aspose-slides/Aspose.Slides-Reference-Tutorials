@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Kuasai pembuatan dan pemformatan slide di Java menggunakan Aspose.Slides. Tutorial ini mencakup penyiapan, pembuatan slide, pemformatan teks, dan penyimpanan presentasi."
-"title": "Tutorial Java Aspose.Slides&#58; Membuat & Memformat Slide Secara Terprogram"
+"title": "Tutorial Java Aspose.Slides: Membuat & Memformat Slide Secara Terprogram"
 "url": "/id/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

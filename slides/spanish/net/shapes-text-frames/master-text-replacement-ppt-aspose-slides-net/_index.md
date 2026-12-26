@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a administrar de manera eficiente los reemplazos de texto en presentaciones de PowerPoint usando Aspose.Slides para .NET, con un enfoque en la implementación de devolución de llamada para el seguimiento de cambios."
-"title": "Reemplazo de texto maestro en PowerPoint con Aspose.Slides .NET&#58; una guía completa para usar devoluciones de llamada para el seguimiento"
+"title": "Reemplazo de texto maestro en PowerPoint con Aspose.Slides .NET: una guía completa para usar devoluciones de llamada para el seguimiento"
 "url": "/es/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tạo nghệ thuật chữ PowerPoint năng động và phong cách bằng Aspose.Slides for Python. Nâng cao bài thuyết trình của bạn bằng các hiệu ứng văn bản hấp dẫn."
-"title": "Tạo Word Art PowerPoint tuyệt đẹp với Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Tạo Word Art PowerPoint tuyệt đẹp với Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/shapes-text/create-powerpoint-word-art-aspose-slides-python-guide/"
 "weight": 1
 ---

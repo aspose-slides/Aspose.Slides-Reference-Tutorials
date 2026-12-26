@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak ustawić domyślne czcionki w prezentacjach PowerPoint za pomocą Aspose.Slides for Java i przekonwertować je do różnych formatów, takich jak PDF i XPS, korzystając z tego kompleksowego przewodnika."
-"title": "Opanowanie Aspose.Slides Java&#58; Ustawianie domyślnych czcionek i konwertowanie prezentacji"
+"title": "Opanowanie Aspose.Slides Java: Ustawianie domyślnych czcionek i konwertowanie prezentacji"
 "url": "/pl/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

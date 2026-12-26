@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng C# bằng cách thêm hình elip bằng Aspose.Slides cho .NET. Hợp lý hóa quy trình làm việc của bạn với hướng dẫn toàn diện này."
-"title": "Tự động hóa PowerPoint C#&#58; Thêm hình elip bằng Aspose.Slides .NET"
+"title": "Tự động hóa PowerPoint C#: Thêm hình elip bằng Aspose.Slides .NET"
 "url": "/vi/net/shapes-text-frames/powerpoint-automation-csharp-add-ellipse-shape-asposeslides-net/"
 "weight": 1
 ---

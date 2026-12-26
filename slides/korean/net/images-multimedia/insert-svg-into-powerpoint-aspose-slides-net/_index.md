@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 확장 가능한 벡터 그래픽(SVG)을 원활하게 통합하는 방법을 알아보세요. 고품질의 확장 가능한 이미지로 시각적인 매력을 더하세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 SVG를 삽입하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 SVG를 삽입하는 방법: 완벽한 가이드"
 "url": "/ko/net/images-multimedia/insert-svg-into-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

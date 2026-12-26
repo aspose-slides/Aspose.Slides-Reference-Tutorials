@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python के साथ अपने PowerPoint प्रेजेंटेशन को बेहतर बनाना सीखें। यह गाइड SmartArt आकृतियों को कुशलतापूर्वक बनाने, फ़ॉर्मेट करने और अनुकूलित करने के बारे में बताती है।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/python-net/smart-art-diagrams/aspose-slides-python-smartart-presentation-guide/"
 "weight": 1
 ---

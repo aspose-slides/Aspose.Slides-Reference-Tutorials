@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách nhúng phông chữ tùy chỉnh vào tệp HTML từ bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Đảm bảo kiểu chữ nhất quán và nâng cao bản trình bày web của bạn."
-"title": "Nhúng Phông chữ Tùy chỉnh vào HTML Sử dụng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Nhúng Phông chữ Tùy chỉnh vào HTML Sử dụng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

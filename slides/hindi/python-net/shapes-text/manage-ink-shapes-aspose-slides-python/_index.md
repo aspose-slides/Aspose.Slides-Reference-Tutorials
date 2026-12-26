@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python के साथ PowerPoint प्रस्तुतियों में स्याही आकृतियों के अनुकूलन को स्वचालित करने का तरीका जानें। अपनी स्लाइड्स की दृश्य अपील और जुड़ाव को बढ़ाएँ।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में इंक आकृतियों को प्रबंधित करें&#58; एक व्यापक गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में इंक आकृतियों को प्रबंधित करें: एक व्यापक गाइड"
 "url": "/hi/python-net/shapes-text/manage-ink-shapes-aspose-slides-python/"
 "weight": 1
 ---

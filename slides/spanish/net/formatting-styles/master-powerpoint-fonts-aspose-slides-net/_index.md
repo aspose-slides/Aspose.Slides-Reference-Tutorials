@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a mejorar sus presentaciones de PowerPoint dominando la modificación de fuentes con Aspose.Slides para .NET. Siga esta guía para mejorar la legibilidad y la interacción."
-"title": "Dominar las fuentes de PowerPoint&#58; una guía completa para modificar párrafos con Aspose.Slides .NET"
+"title": "Dominar las fuentes de PowerPoint: una guía completa para modificar párrafos con Aspose.Slides .NET"
 "url": "/es/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

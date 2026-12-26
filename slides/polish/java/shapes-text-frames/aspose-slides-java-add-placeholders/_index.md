@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak dodawać treści, wykresy, tabele i symbole zastępcze tekstu do slajdów Java przy użyciu Aspose.Slides. Ten przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki."
-"title": "Dodawanie symboli zastępczych do slajdów Java za pomocą Aspose.Slides&#58; Kompleksowy przewodnik dla programistów"
+"title": "Dodawanie symboli zastępczych do slajdów Java za pomocą Aspose.Slides: Kompleksowy przewodnik dla programistów"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

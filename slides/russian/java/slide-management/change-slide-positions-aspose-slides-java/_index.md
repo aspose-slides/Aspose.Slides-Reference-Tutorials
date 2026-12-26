@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как реорганизовать слайды PowerPoint с помощью Aspose.Slides для Java. Это руководство охватывает настройку, реализацию кода и практические приложения."
-"title": "Изменение положения слайдов с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Изменение положения слайдов с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/slide-management/change-slide-positions-aspose-slides-java/"
 "weight": 1
 ---

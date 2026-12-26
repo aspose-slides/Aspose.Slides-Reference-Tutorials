@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как легко отображать процентные метки на диаграммах в презентациях PowerPoint с помощью Aspose.Slides для Python. Идеально подходит для улучшения визуализации данных."
-"title": "Как отображать процентные метки на диаграммах с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Как отображать процентные метки на диаграммах с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/charts-graphs/display-percentage-labels-charts-aspose-slides-python/"
 "weight": 1
 ---

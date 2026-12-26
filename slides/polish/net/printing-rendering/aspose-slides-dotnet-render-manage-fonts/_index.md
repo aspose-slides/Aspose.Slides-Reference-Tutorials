@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak używać Aspose.Slides dla .NET do renderowania slajdów PowerPoint jako obrazów i łatwego zarządzania osadzonymi czcionkami. Ulepsz swoje aplikacje C# już dziś."
-"title": "Aspose.Slides dla .NET&#58; Renderuj slajdy programu PowerPoint i zarządzaj czcionkami w sposób efektywny"
+"title": "Aspose.Slides dla .NET: Renderuj slajdy programu PowerPoint i zarządzaj czcionkami w sposób efektywny"
 "url": "/pl/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

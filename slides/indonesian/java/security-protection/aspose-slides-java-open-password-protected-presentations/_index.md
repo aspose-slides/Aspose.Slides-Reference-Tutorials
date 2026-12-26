@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengakses presentasi yang dilindungi kata sandi menggunakan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Membuka Presentasi yang Dilindungi Kata Sandi di Java dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Cara Membuka Presentasi yang Dilindungi Kata Sandi di Java dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/security-protection/aspose-slides-java-open-password-protected-presentations/"
 "weight": 1
 ---

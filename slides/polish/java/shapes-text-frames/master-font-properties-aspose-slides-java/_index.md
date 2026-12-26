@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak manipulować właściwościami czcionek w prezentacjach PowerPoint za pomocą Aspose.Slides for Java. Ten samouczek obejmuje zmianę czcionek, stylów i kolorów w celu ulepszenia projektu prezentacji."
-"title": "Właściwości czcionki głównej w PPTX przy użyciu Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Właściwości czcionki głównej w PPTX przy użyciu Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/shapes-text-frames/master-font-properties-aspose-slides-java/"
 "weight": 1
 ---

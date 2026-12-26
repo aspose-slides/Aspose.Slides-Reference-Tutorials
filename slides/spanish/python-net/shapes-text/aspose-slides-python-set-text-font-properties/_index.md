@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a usar Aspose.Slides para Python para configurar propiedades de fuente de texto como negrita, cursiva y color en presentaciones de PowerPoint. Mejore sus diapositivas con estas potentes técnicas de personalización."
-"title": "Domine Aspose.Slides para Python&#58; Cómo configurar las propiedades de fuente de texto en presentaciones de PowerPoint"
+"title": "Domine Aspose.Slides para Python: Cómo configurar las propiedades de fuente de texto en presentaciones de PowerPoint"
 "url": "/es/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

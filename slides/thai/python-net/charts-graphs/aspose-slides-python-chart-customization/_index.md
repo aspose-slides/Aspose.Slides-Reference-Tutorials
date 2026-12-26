@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "เรียนรู้วิธีปรับแต่งแผนภูมิ PowerPoint ของคุณด้วยการซ่อนองค์ประกอบที่ไม่จำเป็นและปรับแต่งรูปแบบชุดข้อมูลโดยใช้ Aspose.Slides สำหรับ Python เพิ่มความชัดเจนและความสวยงามให้กับงานนำเสนอของคุณ"
-"title": "ปรับปรุงแผนภูมิ PowerPoint ด้วย Python&#58; ซ่อนข้อมูลและสไตล์ซีรีส์โดยใช้ Aspose.Slides"
+"title": "ปรับปรุงแผนภูมิ PowerPoint ด้วย Python: ซ่อนข้อมูลและสไตล์ซีรีส์โดยใช้ Aspose.Slides"
 "url": "/th/python-net/charts-graphs/aspose-slides-python-chart-customization/"
 "weight": 1
 ---

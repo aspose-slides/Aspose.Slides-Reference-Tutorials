@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come creare layout di diapositiva personalizzati in Python utilizzando Aspose.Slides. Arricchisci le tue presentazioni con segnaposto, grafici e tabelle in modo efficiente."
-"title": "Come creare layout di diapositiva personalizzati con Aspose.Slides per Python&#58; una guida passo passo"
+"title": "Come creare layout di diapositiva personalizzati con Aspose.Slides per Python: una guida passo passo"
 "url": "/it/python-net/formatting-styles/aspose-slides-python-custom-slide-layouts/"
 "weight": 1
 ---

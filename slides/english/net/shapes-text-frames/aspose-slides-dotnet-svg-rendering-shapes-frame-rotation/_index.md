@@ -1,5 +1,5 @@
 ---
-title: "Render Shapes to SVG in Aspose.Slides .NET&#58; Frame Size and Rotation Guide"
+title: "Render Shapes to SVG in Aspose.Slides .NET: Frame Size and Rotation Guide"
 description: "Learn how to convert presentation shapes into scalable vector graphics (SVG) using Aspose.Slides .NET, maintaining frame size and rotation for high-quality presentations."
 date: "2025-04-15"
 weight: 1

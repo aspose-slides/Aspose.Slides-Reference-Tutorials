@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "PowerPoint sunumlarında SmartArt şekillerini Aspose.Slides for Java ile nasıl etkili bir şekilde düzenleyeceğinizi öğrenin. Bu kılavuz, sunumları sorunsuz bir şekilde yüklemeyi, değiştirmeyi ve kaydetmeyi kapsar."
-"title": "Aspose.Slides&#58;ı Kullanarak Java'da SmartArt Düzenleme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Java'da SmartArt Düzenleme Kapsamlı Bir Kılavuz"
 "url": "/tr/java/smart-art-diagrams/edit-smartart-java-aspose-slides/"
 "weight": 1
 ---

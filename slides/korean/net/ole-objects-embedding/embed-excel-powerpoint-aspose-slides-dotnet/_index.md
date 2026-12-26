@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 Excel 스프레드시트를 PowerPoint에 대화형 OLE 개체로 포함하고 사용자 지정하는 방법을 알아보세요. 동적 콘텐츠로 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 Excel 삽입하기&#58; OLE 개체 프레임에 대한 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 Excel 삽입하기: OLE 개체 프레임에 대한 완벽한 가이드"
 "url": "/ko/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

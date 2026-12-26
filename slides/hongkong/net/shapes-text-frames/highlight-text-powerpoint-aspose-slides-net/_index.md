@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中反白顯示文字。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 中反白顯示文字&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 中反白顯示文字:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/highlight-text-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

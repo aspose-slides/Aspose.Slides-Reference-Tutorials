@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak SVG görsellerini düzenlenebilir şekillere dönüştürme konusunda uzmanlaşın. Kod örnekleri ve optimizasyon ipuçlarıyla adım adım öğrenin."
-"title": "Aspose.Slides Java&#58;da SVG'yi Şekillere Dönüştürme Tam Kılavuz"
+"title": "Aspose.Slides Java:da SVG'yi Şekillere Dönüştürme Tam Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

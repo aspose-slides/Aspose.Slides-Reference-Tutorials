@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "透過本全面的逐步指南，了解如何使用 Aspose.Slides for .NET 從 PowerPoint 簡報中高效提取嵌入的影片。"
-"title": "如何使用 Aspose.Slides for .NET 從 PowerPoint 中提取嵌入的視訊&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for .NET 從 PowerPoint 中提取嵌入的視訊:逐步指南"
 "url": "/zh-hant/net/images-multimedia/extract-embedded-videos-aspose-slides-net/"
 "weight": 1
 ---

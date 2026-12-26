@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak parola korumalı sunumlara nasıl erişeceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides&#58; ile Java'da Şifre Korumalı Sunumlar Nasıl Açılır? Tam Kılavuz"
+"title": "Aspose.Slides: ile Java'da Şifre Korumalı Sunumlar Nasıl Açılır? Tam Kılavuz"
 "url": "/tr/java/security-protection/aspose-slides-java-open-password-protected-presentations/"
 "weight": 1
 ---

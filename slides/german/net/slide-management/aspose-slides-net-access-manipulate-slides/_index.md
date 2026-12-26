@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET effizient auf Folien in Präsentationen zugreifen und diese bearbeiten. Dieser Leitfaden behandelt die Einrichtung, wichtige Funktionen und Leistungstipps."
-"title": "Master Aspose.Slides .NET&#58; Effizienter Zugriff auf und Bearbeitung von Präsentationsfolien"
+"title": "Master Aspose.Slides .NET: Effizienter Zugriff auf und Bearbeitung von Präsentationsfolien"
 "url": "/de/net/slide-management/aspose-slides-net-access-manipulate-slides/"
 "weight": 1
 ---

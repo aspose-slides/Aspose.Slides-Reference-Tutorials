@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je het maken en opmaken van tabellen in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Automatiseer het maken van tabellen in PowerPoint met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Automatiseer het maken van tabellen in PowerPoint met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/tables/automate-table-creation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

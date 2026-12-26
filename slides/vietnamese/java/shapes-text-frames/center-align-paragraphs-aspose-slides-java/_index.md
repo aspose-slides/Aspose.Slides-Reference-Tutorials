@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách căn giữa các đoạn văn trong bài thuyết trình PowerPoint bằng thư viện Aspose.Slides mạnh mẽ với hướng dẫn Java chi tiết này. Làm chủ việc căn chỉnh văn bản một cách dễ dàng!"
-"title": "Căn giữa đoạn văn trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Căn giữa đoạn văn trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

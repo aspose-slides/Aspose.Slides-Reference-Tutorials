@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je tekst in tekstvakken, knopbijschriften en afbeeldingen in PowerPoint kunt aanpassen met Aspose.Slides in Python. Verbeter je presentaties met interactieve elementen."
-"title": "Master Aspose.Slides voor Python&#58; wijzig eenvoudig PowerPoint ActiveX-besturingselementen"
+"title": "Master Aspose.Slides voor Python: wijzig eenvoudig PowerPoint ActiveX-besturingselementen"
 "url": "/nl/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

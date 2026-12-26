@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 멋진 차트를 만들고 구성하는 방법을 알아보세요. 프레젠테이션에서 효과적인 데이터 시각화를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Slides를 사용하여 Python으로 차트 만들기&#58; 종합 가이드"
+"title": "Aspose.Slides를 사용하여 Python으로 차트 만들기: 종합 가이드"
 "url": "/ko/python-net/charts-graphs/creating-charts-aspose-slides-python/"
 "weight": 1
 ---

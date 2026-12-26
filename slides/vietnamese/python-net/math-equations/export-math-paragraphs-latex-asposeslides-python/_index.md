@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi các biểu thức toán học phức tạp từ bài thuyết trình sang định dạng LaTeX bằng Aspose.Slides for Python. Hợp lý hóa quy trình viết học thuật và kỹ thuật của bạn với hướng dẫn chi tiết này."
-"title": "Xuất biểu thức toán học sang LaTeX bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Xuất biểu thức toán học sang LaTeX bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/math-equations/export-math-paragraphs-latex-asposeslides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tự động định dạng văn bản trong bản trình bày PowerPoint bằng cách chia văn bản thành các cột với Aspose.Slides for Python. Nâng cao hiệu quả thiết kế bản trình bày của bạn."
-"title": "Chia văn bản thành các cột bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Chia văn bản thành các cột bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/advanced-text-processing/split-text-columns-aspose-slides-python/"
 "weight": 1
 ---

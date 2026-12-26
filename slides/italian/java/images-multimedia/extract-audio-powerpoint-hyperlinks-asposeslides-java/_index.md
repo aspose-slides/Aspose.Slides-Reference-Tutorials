@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come estrarre l'audio dai collegamenti ipertestuali nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Questa guida illustra la configurazione, l'estrazione e la gestione delle risorse."
-"title": "Estrarre l'audio dai collegamenti ipertestuali di PowerPoint utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Estrarre l'audio dai collegamenti ipertestuali di PowerPoint utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/"
 "weight": 1
 ---

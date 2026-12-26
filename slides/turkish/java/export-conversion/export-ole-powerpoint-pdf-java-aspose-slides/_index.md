@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java ile PowerPoint sunumlarındaki OLE nesnelerini PDF'lere nasıl aktaracağınızı öğrenin; böylece veri bütünlüğünü ve doğruluğunu koruyun."
-"title": "Aspose.Slides Java&#58;yı kullanarak OLE Nesnelerini PowerPoint'ten PDF'e Aktarın Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java:yı kullanarak OLE Nesnelerini PowerPoint'ten PDF'e Aktarın Kapsamlı Bir Kılavuz"
 "url": "/tr/java/export-conversion/export-ole-powerpoint-pdf-java-aspose-slides/"
 "weight": 1
 ---

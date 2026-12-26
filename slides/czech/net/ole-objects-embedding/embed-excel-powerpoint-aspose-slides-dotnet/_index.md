@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak vkládat a upravovat excelovské tabulky jako interaktivní objekty OLE v PowerPointu pomocí Aspose.Slides pro .NET. Vylepšete své prezentace dynamickým obsahem."
-"title": "Vložení Excelu do PowerPointu pomocí Aspose.Slides pro .NET&#58; Kompletní průvodce rámci objektů OLE"
+"title": "Vložení Excelu do PowerPointu pomocí Aspose.Slides pro .NET: Kompletní průvodce rámci objektů OLE"
 "url": "/cs/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

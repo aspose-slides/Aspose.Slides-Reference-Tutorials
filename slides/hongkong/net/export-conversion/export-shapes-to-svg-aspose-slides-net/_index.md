@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 投影片中的形狀匯出為高品質的 SVG 格式。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides .NET 將 PowerPoint 形狀匯出為 SVG&#58;完整指南"
+"title": "使用 Aspose.Slides .NET 將 PowerPoint 形狀匯出為 SVG:完整指南"
 "url": "/zh-hant/net/export-conversion/export-shapes-to-svg-aspose-slides-net/"
 "weight": 1
 ---

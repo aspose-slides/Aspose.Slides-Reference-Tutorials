@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u kop- en voetteksten in PowerPoint-dia's beheert met Aspose.Slides voor Python. Verbeter de professionaliteit van uw presentaties efficiënt."
-"title": "PowerPoint-kopteksten en -voetteksten beheren in Python met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "PowerPoint-kopteksten en -voetteksten beheren in Python met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

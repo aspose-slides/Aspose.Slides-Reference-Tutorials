@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengekstrak video tertanam dari presentasi PowerPoint secara efisien menggunakan Aspose.Slides for .NET dengan panduan langkah demi langkah yang komprehensif ini."
-"title": "Cara Mengekstrak Video Tertanam dari PowerPoint menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Video Tertanam dari PowerPoint menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-multimedia/extract-embedded-videos-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a manipular nodos SmartArt en presentaciones de PowerPoint con Aspose.Slides para Python. Mejore sus habilidades de visualización y presentación de datos sin esfuerzo."
-"title": "Dominar los nodos SmartArt en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Dominar los nodos SmartArt en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

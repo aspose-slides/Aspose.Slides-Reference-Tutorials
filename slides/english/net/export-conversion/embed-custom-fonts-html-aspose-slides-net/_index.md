@@ -1,5 +1,5 @@
 ---
-title: "Embed Custom Fonts in HTML Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Embed Custom Fonts in HTML Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to embed custom fonts in HTML files from PowerPoint presentations using Aspose.Slides for .NET. Ensure consistent typography and enhance your web presentations."
 date: "2025-04-16"
 weight: 1

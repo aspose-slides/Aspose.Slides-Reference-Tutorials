@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как автоматизировать презентации PowerPoint с помощью Java с Aspose.Slides. Эффективно добавляйте и форматируйте фигуры, экономя время и повышая качество презентации."
-"title": "Автоматизация презентаций Java&#58; освоение Aspose.Slides для фигур и форматирования PowerPoint"
+"title": "Автоматизация презентаций Java: освоение Aspose.Slides для фигур и форматирования PowerPoint"
 "url": "/ru/java/vba-macros-automation/java-presentation-automation-aspose-slides/"
 "weight": 1
 ---

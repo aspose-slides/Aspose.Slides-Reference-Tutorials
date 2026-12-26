@@ -1,5 +1,5 @@
 ---
-title: "How to Set a Data Range in a Chart Using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "How to Set a Data Range in a Chart Using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to dynamically update chart data in PowerPoint presentations with Aspose.Slides .NET. Follow this step-by-step guide for seamless integration."
 date: "2025-04-15"
 weight: 1

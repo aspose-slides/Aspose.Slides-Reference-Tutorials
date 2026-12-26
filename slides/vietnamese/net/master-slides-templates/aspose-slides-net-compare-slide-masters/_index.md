@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động so sánh slide master bằng Aspose.Slides for .NET. Tăng cường tính nhất quán của bản trình bày và hợp lý hóa quy trình làm việc của bạn với hướng dẫn từng bước của chúng tôi."
-"title": "So sánh Slide Master sử dụng Aspose.Slides .NET&#58; Hướng dẫn đầy đủ"
+"title": "So sánh Slide Master sử dụng Aspose.Slides .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

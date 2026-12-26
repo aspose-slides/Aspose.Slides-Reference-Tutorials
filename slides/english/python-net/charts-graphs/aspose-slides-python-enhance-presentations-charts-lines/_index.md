@@ -1,5 +1,5 @@
 ---
-title: "Enhance PowerPoint Presentations&#58; Add Charts and Custom Lines Using Aspose.Slides Python"
+title: "Enhance PowerPoint Presentations: Add Charts and Custom Lines Using Aspose.Slides Python"
 description: "Learn how to enhance your PowerPoint presentations with charts and custom lines using Aspose.Slides for Python. Follow this step-by-step guide for effective presentation improvements."
 date: "2025-04-22"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menambahkan segmen ke bentuk geometri menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup instalasi, contoh kode, dan praktik terbaik."
-"title": "Cara Menambahkan Segmen ke Bentuk Geometri di Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Segmen ke Bentuk Geometri di Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/add-segments-geometry-shapes-aspose-slides-net/"
 "weight": 1
 ---

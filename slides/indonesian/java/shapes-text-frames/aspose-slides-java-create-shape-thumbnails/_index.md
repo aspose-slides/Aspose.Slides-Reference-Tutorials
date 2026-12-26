@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat gambar mini bentuk dari slide PowerPoint menggunakan Aspose.Slides untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Membuat Thumbnail Bentuk di Java dengan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Thumbnail Bentuk di Java dengan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-create-shape-thumbnails/"
 "weight": 1
 ---

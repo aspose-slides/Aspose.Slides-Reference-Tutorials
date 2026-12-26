@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python का उपयोग करके PowerPoint दस्तावेज़ गुणों को प्रबंधित और अनुकूलित करना सीखें। यह मार्गदर्शिका मेटाडेटा को कुशलतापूर्वक पढ़ने, संशोधित करने और सहेजने को कवर करती है।"
-"title": "पायथन में Aspose.Slides के साथ पावरपॉइंट गुणधर्मों में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "पायथन में Aspose.Slides के साथ पावरपॉइंट गुणधर्मों में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/python-net/custom-properties/master-powerpoint-properties-aspose-slides-python/"
 "weight": 1
 ---

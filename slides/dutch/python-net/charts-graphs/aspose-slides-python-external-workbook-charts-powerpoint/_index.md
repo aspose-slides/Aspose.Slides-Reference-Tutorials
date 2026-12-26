@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe u Excel-gegevens kunt integreren in uw PowerPoint-presentaties met Aspose.Slides voor Python. Maak dynamische grafieken gekoppeld aan externe werkmappen en verbeter uw datapresentatie."
-"title": "Maak externe werkmapgrafieken in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Maak externe werkmapgrafieken in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/charts-graphs/aspose-slides-python-external-workbook-charts-powerpoint/"
 "weight": 1
 ---

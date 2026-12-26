@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "इस व्यापक गाइड के साथ Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों को A4 प्रारूप में आकार देने का तरीका जानें। अपने दस्तावेज़ स्वरूपण को सहजता से स्वचालित करें।"
-"title": ".NET के लिए Aspose.Slides का उपयोग करके PowerPoint का आकार A4 में बदलें&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": ".NET के लिए Aspose.Slides का उपयोग करके PowerPoint का आकार A4 में बदलें: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/formatting-styles/resize-ppt-to-a4-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

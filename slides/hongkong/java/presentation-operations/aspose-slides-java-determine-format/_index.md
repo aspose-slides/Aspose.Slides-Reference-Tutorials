@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 識別示範檔案格式。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides for Java 確定示範文件格式&#58;完整指南"
+"title": "使用 Aspose.Slides for Java 確定示範文件格式:完整指南"
 "url": "/zh-hant/java/presentation-operations/aspose-slides-java-determine-format/"
 "weight": 1
 ---

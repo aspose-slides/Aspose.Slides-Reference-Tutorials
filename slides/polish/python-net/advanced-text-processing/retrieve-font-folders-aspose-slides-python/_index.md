@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak zarządzać katalogami czcionek i je lokalizować za pomocą Aspose.Slides dla Pythona. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak odzyskać foldery czcionek w Pythonie za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Jak odzyskać foldery czcionek w Pythonie za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/python-net/advanced-text-processing/retrieve-font-folders-aspose-slides-python/"
 "weight": 1
 ---

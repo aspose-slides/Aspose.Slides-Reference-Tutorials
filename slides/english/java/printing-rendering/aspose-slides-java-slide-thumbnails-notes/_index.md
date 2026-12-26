@@ -1,5 +1,5 @@
 ---
-title: "Create Slide Thumbnails with Notes Using Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "Create Slide Thumbnails with Notes Using Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to generate slide thumbnails with notes using Aspose.Slides for Java. This guide covers setup, configuration, and practical applications."
 date: "2025-04-17"
 weight: 1

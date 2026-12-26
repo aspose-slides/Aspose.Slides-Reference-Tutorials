@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à automatiser la mise en forme des blocs de texte dans PowerPoint avec Aspose.Slides pour Python. Améliorez votre productivité et votre précision grâce à notre guide étape par étape."
-"title": "Automatisez la mise en forme des cadres de texte PowerPoint avec Aspose.Slides &#58; un guide Python complet"
+"title": "Automatisez la mise en forme des cadres de texte PowerPoint avec Aspose.Slides: un guide Python complet"
 "url": "/fr/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

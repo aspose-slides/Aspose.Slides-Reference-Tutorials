@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как эффективно сравнивать мастер-слайды между презентациями PowerPoint с помощью Aspose.Slides для Python. Оптимизируйте управление документами с помощью этого всеобъемлющего руководства."
-"title": "Сравнение мастер-слайдов в Python с использованием Aspose.Slides&#58; Полное руководство"
+"title": "Сравнение мастер-слайдов в Python с использованием Aspose.Slides: Полное руководство"
 "url": "/ru/python-net/formatting-styles/master-slide-comparison-aspose-slides-python-guide/"
 "weight": 1
 ---

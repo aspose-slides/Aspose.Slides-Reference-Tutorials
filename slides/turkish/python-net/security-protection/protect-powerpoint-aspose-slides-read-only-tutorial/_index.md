@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides ile Python'da PowerPoint sunumlarınızı salt okunur yapmayı öğrenin. Belgeleri etkili bir şekilde güvenceye alın ve yetkisiz düzenlemeleri önleyin."
-"title": "PowerPoint Sunumlarını Koruyun&#58; Aspose.Slides Salt Okunur Eğitimi Python"
+"title": "PowerPoint Sunumlarını Koruyun: Aspose.Slides Salt Okunur Eğitimi Python"
 "url": "/tr/python-net/security-protection/protect-powerpoint-aspose-slides-read-only-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come manipolare i nodi SmartArt nelle presentazioni di PowerPoint con Aspose.Slides per Python. Migliora le tue capacità di visualizzazione e presentazione dei dati senza sforzo."
-"title": "Padroneggiare i nodi SmartArt in PowerPoint usando Aspose.Slides per Python&#58; una guida completa"
+"title": "Padroneggiare i nodi SmartArt in PowerPoint usando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

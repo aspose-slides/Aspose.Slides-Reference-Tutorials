@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách xuất slide PowerPoint sang tệp SVG chất lượng cao bằng Aspose.Slides for Python. Hướng dẫn từng bước này bao gồm cài đặt, thiết lập và ứng dụng thực tế."
-"title": "Cách xuất slide PowerPoint sang SVG bằng Python&#58; Hướng dẫn đầy đủ với Aspose.Slides"
+"title": "Cách xuất slide PowerPoint sang SVG bằng Python: Hướng dẫn đầy đủ với Aspose.Slides"
 "url": "/vi/python-net/import-export/export-powerpoint-slides-svg-python/"
 "weight": 1
 ---

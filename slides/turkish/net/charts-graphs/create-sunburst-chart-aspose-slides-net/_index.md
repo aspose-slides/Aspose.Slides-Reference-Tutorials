@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Bu kapsamlı kılavuzla Aspose.Slides'ı kullanarak hiyerarşik veri görselleştirmesi için dinamik sunburst grafiklerinin nasıl oluşturulacağını öğrenin."
-"title": "Aspose.Slides&#58;ı Kullanarak .NET'te Bir Sunburst Grafiği Nasıl Oluşturulur Adım Adım Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak .NET'te Bir Sunburst Grafiği Nasıl Oluşturulur Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/create-sunburst-chart-aspose-slides-net/"
 "weight": 1
 ---

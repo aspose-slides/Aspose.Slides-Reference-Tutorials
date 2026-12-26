@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ प्रेजेंटेशन फ़ाइल फ़ॉर्मेट की पहचान करना सीखें। यह गाइड सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुति फ़ाइल स्वरूप निर्धारित करें&#58; एक संपूर्ण मार्गदर्शिका"
+"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुति फ़ाइल स्वरूप निर्धारित करें: एक संपूर्ण मार्गदर्शिका"
 "url": "/hi/java/presentation-operations/aspose-slides-java-determine-format/"
 "weight": 1
 ---

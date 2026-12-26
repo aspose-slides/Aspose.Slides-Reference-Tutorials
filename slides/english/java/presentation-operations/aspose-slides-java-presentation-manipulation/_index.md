@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Java for PowerPoint Management&#58; Load, Edit, and Save Presentations Effortlessly"
+title: "Master Aspose.Slides Java for PowerPoint Management: Load, Edit, and Save Presentations Effortlessly"
 description: "Learn how to use Aspose.Slides with Java to automate presentation management. Easily load, manipulate, and save PowerPoint files."
 date: "2025-04-17"
 weight: 1

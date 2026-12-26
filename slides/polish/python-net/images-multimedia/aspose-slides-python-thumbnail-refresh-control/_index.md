@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak kontrolować odświeżanie miniatur w prezentacjach programu PowerPoint za pomocą Aspose.Slides dla języka Python, optymalizując wydajność i wykorzystanie zasobów."
-"title": "Mistrz Aspose.Slides Python&#58; skutecznie kontroluje odświeżanie miniatur w prezentacjach PowerPoint"
+"title": "Mistrz Aspose.Slides Python: skutecznie kontroluje odświeżanie miniatur w prezentacjach PowerPoint"
 "url": "/pl/python-net/images-multimedia/aspose-slides-python-thumbnail-refresh-control/"
 "weight": 1
 ---

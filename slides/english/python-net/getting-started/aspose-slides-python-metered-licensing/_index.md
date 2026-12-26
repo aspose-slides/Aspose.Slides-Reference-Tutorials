@@ -1,5 +1,5 @@
 ---
-title: "Implementing Metered Licensing in Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Implementing Metered Licensing in Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to implement metered licensing with Aspose.Slides in Python. Track API consumption, manage resources efficiently, and ensure compliance with license limits."
 date: "2025-04-22"
 weight: 1

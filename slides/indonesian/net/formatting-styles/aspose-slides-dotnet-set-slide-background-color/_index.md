@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengubah latar belakang slide dalam presentasi PowerPoint dengan Aspose.Slides for .NET. Ikuti panduan ini untuk meningkatkan daya tarik visual slide Anda secara efisien."
-"title": "Cara Mengatur Warna Latar Belakang Slide di PowerPoint menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Warna Latar Belakang Slide di PowerPoint menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/formatting-styles/aspose-slides-dotnet-set-slide-background-color/"
 "weight": 1
 ---

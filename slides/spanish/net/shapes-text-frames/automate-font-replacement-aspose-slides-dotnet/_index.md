@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar el reemplazo de fuentes en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía proporciona instrucciones paso a paso y ejemplos de código."
-"title": "Automatizar el reemplazo de fuentes en PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Automatizar el reemplazo de fuentes en PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/shapes-text-frames/automate-font-replacement-aspose-slides-dotnet/"
 "weight": 1
 ---

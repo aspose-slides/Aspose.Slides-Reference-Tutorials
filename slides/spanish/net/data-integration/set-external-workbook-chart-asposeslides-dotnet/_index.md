@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a mejorar sus presentaciones vinculando datos externos de Excel con Aspose.Slides para .NET. Esta guía le guiará en la configuración e implementación de gráficos dinámicos."
-"title": "Cómo configurar un libro de trabajo externo para un gráfico en Aspose.Slides .NET&#58; guía paso a paso"
+"title": "Cómo configurar un libro de trabajo externo para un gráfico en Aspose.Slides .NET: guía paso a paso"
 "url": "/es/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

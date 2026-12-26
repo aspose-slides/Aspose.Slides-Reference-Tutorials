@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách áp dụng hiệu ứng xoay 3D hấp dẫn cho hình chữ nhật trong bản trình bày PowerPoint bằng Aspose.Slides for Java, tăng cường sức hấp dẫn trực quan một cách dễ dàng."
-"title": "Làm chủ hiệu ứng 3D&#58; Áp dụng xoay 3D cho hình dạng bằng Aspose.Slides cho Java"
+"title": "Làm chủ hiệu ứng 3D: Áp dụng xoay 3D cho hình dạng bằng Aspose.Slides cho Java"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

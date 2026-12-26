@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как задать интервал сетки в презентациях PowerPoint с помощью Aspose.Slides для Java. В этом руководстве рассматриваются советы по настройке, внедрению и оптимизации."
-"title": "Мастер интервалов сетки в PowerPoint с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Мастер интервалов сетки в PowerPoint с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-grid-spacing-presentation/"
 "weight": 1
 ---

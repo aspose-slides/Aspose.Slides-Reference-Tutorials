@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang đồ họa vector có thể mở rộng (SVG) bằng Aspose.Slides cho .NET. Khám phá hướng dẫn từng bước và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi PowerPoint sang SVG bằng Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PowerPoint sang SVG bằng Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/export-conversion/convert-powerpoint-to-svg-aspose-slides-net/"
 "weight": 1
 ---

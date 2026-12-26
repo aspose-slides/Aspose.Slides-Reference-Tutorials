@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Apprenez à créer des graphiques en anneau avec Python et Aspose.Slides. Ce guide étape par étape couvre la configuration, la personnalisation et les bonnes pratiques pour améliorer vos présentations."
-"title": "Comment créer des graphiques en anneau en Python avec Aspose.Slides &#58; un guide étape par étape"
+"title": "Comment créer des graphiques en anneau en Python avec Aspose.Slides: un guide étape par étape"
 "url": "/fr/python-net/charts-graphs/python-aspose-slides-doughnut-chart-tutorial/"
 "weight": 1
 ---

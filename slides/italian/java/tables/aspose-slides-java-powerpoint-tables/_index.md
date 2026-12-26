@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come creare e personalizzare in modo efficiente le tabelle di PowerPoint utilizzando Aspose.Slides per Java. Questa guida passo passo ti aiuterà a migliorare le tue presentazioni a livello di programmazione."
-"title": "Come creare e personalizzare tabelle di PowerPoint con Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Come creare e personalizzare tabelle di PowerPoint con Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/tables/aspose-slides-java-powerpoint-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je programmatisch toegang krijgt tot onderliggende knooppunten in SmartArt met Aspose.Slides voor Java. Verbeter je vaardigheden in presentatieautomatisering en data-extractie."
-"title": "Toegang tot SmartArt-onderliggende knooppunten met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "Toegang tot SmartArt-onderliggende knooppunten met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

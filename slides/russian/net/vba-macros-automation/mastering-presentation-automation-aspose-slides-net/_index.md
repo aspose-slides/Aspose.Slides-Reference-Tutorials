@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как автоматизировать задачи презентации с помощью Aspose.Slides для .NET. Изучите эффективное чтение, обработку слайдов и анимацию слайдов."
-"title": "Мастер автоматизации презентаций с Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Мастер автоматизации презентаций с Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/vba-macros-automation/mastering-presentation-automation-aspose-slides-net/"
 "weight": 1
 ---

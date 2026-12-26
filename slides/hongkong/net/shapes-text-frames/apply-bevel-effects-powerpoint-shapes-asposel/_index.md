@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將斜面效果套用至 PowerPoint 中的形狀。請按照本逐步指南來增強您的幻燈片。"
-"title": "使用 Aspose.Slides .NET&#58; 增強 PowerPoint 簡報將斜面效果套用至形狀"
+"title": "使用 Aspose.Slides .NET: 增強 PowerPoint 簡報將斜面效果套用至形狀"
 "url": "/zh-hant/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

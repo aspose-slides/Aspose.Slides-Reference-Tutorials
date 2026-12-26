@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Slayt oluşturmayı otomatikleştirmek, arka planları özelleştirmek, bölümler eklemek ve gelişmiş sunum gezintisi için yakınlaştırma çerçeveleri uygulamak amacıyla Aspose.Slides for Python'ı nasıl kullanacağınızı öğrenin."
-"title": "Python için Aspose.Slides'ı Ustalaştırın&#58; Sunum Slaytlarını Verimli Şekilde Otomatikleştirin ve Özelleştirin"
+"title": "Python için Aspose.Slides'ı Ustalaştırın: Sunum Slaytlarını Verimli Şekilde Otomatikleştirin ve Özelleştirin"
 "url": "/tr/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

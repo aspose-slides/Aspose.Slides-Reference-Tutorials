@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 有效地更新和讀取演示元資料。透過自動化作者、標題等來簡化您的工作流程。"
-"title": "使用 Aspose.Slides Java 掌握簡報元資料&#58;更新與讀取 PowerPoint 屬性"
+"title": "使用 Aspose.Slides Java 掌握簡報元資料:更新與讀取 PowerPoint 屬性"
 "url": "/zh-hant/java/custom-properties-metadata/aspose-slides-java-update-read-metadata/"
 "weight": 1
 ---

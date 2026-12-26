@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarını özelleştirilmiş PDF'lere nasıl dönüştüreceğinizi, JPEG kalitesini ve uyumluluk seviyelerini nasıl ayarlayacağınızı öğrenin."
-"title": "PPTX'i Aspose.Slides for Java Kullanarak Özel PDF'lere Dönüştürün&#58; Eksiksiz Bir Kılavuz"
+"title": "PPTX'i Aspose.Slides for Java Kullanarak Özel PDF'lere Dönüştürün: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/export-conversion/convert-pptx-to-pdf-custom-options-aspose-java/"
 "weight": 1
 ---

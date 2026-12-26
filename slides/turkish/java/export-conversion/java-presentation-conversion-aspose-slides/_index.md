@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak sunumları nasıl dönüştüreceğinizi, kaynakları verimli bir şekilde nasıl yöneteceğinizi ve iş akışınızı nasıl kolaylaştıracağınızı öğrenin. İşletmeler ve geliştiriciler için idealdir."
-"title": "Aspose.Slides ile Java Sunum Dönüştürme&#58; Verimli Kaynak Yönetimine Yönelik Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides ile Java Sunum Dönüştürme: Verimli Kaynak Yönetimine Yönelik Kapsamlı Bir Kılavuz"
 "url": "/tr/java/export-conversion/java-presentation-conversion-aspose-slides/"
 "weight": 1
 ---

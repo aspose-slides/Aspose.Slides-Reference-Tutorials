@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tải và chuyển đổi các bài thuyết trình PowerPoint thành đồ họa vector có thể mở rộng (SVG) để tích hợp liền mạch vào web. Làm chủ việc tải, xuất và định dạng slide tùy chỉnh."
-"title": "Hướng dẫn sử dụng Java Aspose.Slides&#58; Chuyển đổi PPTX sang SVG để tích hợp Web"
+"title": "Hướng dẫn sử dụng Java Aspose.Slides: Chuyển đổi PPTX sang SVG để tích hợp Web"
 "url": "/vi/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

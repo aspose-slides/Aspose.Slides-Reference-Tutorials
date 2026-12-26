@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีฝังวิดีโอ YouTube ลงในงานนำเสนอ PowerPoint ของคุณได้อย่างราบรื่นโดยใช้ Aspose.Slides สำหรับ .NET เพิ่มการมีส่วนร่วมและการโต้ตอบด้วยคู่มือทีละขั้นตอนนี้"
-"title": "ฝังวิดีโอ YouTube ลงใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ฝังวิดีโอ YouTube ลงใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/images-multimedia/embed-youtube-videos-powerpoint-aspose-slides/"
 "weight": 1
 ---

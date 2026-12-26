@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как с легкостью интегрировать математические фигуры в слайды PowerPoint с помощью Aspose.Slides для Java, улучшая свои презентации."
-"title": "Улучшение презентаций&#58; добавляйте математические фигуры на слайды с помощью Aspose.Slides для Java"
+"title": "Улучшение презентаций: добавляйте математические фигуры на слайды с помощью Aspose.Slides для Java"
 "url": "/ru/java/shapes-text-frames/add-math-shapes-aspose-slides-java/"
 "weight": 1
 ---

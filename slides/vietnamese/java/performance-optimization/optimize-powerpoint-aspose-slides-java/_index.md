@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sắp xếp hợp lý các bài thuyết trình PowerPoint của bạn bằng cách xóa các slide master và layout không sử dụng bằng Aspose.Slides trong Java. Nâng cao hiệu suất, giảm kích thước tệp và cải thiện hiệu quả chia sẻ."
-"title": "Tối ưu hóa bài thuyết trình PowerPoint với Aspose.Slides Java&#58; Giảm kích thước tệp và cải thiện hiệu suất"
+"title": "Tối ưu hóa bài thuyết trình PowerPoint với Aspose.Slides Java: Giảm kích thước tệp và cải thiện hiệu suất"
 "url": "/vi/java/performance-optimization/optimize-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

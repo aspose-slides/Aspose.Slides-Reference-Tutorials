@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Μάθετε πώς να προσθέτετε κουκκίδες εικόνας στις παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τη ρύθμιση και πρακτικές περιπτώσεις χρήσης."
-"title": "Aspose.Slides Python&#58; Πώς να προσθέσετε κουκκίδες εικόνας σε αρχεία PPT του PowerPoint"
+"title": "Aspose.Slides Python: Πώς να προσθέσετε κουκκίδες εικόνας σε αρχεία PPT του PowerPoint"
 "url": "/el/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

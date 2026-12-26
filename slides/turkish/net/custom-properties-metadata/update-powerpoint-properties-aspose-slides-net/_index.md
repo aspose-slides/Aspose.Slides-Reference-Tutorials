@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint özelliklerini nasıl etkili bir şekilde güncelleyeceğinizi öğrenin. Sunumlar arasında tutarlı meta verilerle iş akışınızı kolaylaştırın."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint Özellikleri Nasıl Güncellenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint Özellikleri Nasıl Güncellenir: Adım Adım Kılavuz"
 "url": "/tr/net/custom-properties-metadata/update-powerpoint-properties-aspose-slides-net/"
 "weight": 1
 ---

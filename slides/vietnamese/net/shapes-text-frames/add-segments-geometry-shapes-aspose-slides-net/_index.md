@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thêm phân đoạn vào hình dạng hình học bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cài đặt, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Cách Thêm Phân Đoạn Vào Hình Dạng Hình Học Trong Aspose.Slides Cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Phân Đoạn Vào Hình Dạng Hình Học Trong Aspose.Slides Cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/shapes-text-frames/add-segments-geometry-shapes-aspose-slides-net/"
 "weight": 1
 ---

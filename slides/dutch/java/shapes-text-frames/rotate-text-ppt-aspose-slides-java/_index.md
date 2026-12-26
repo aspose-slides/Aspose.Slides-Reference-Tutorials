@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je tekst in PowerPoint-dia's roteert met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding om je presentaties creatief te verbeteren."
-"title": "Tekst roteren in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Tekst roteren in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/rotate-text-ppt-aspose-slides-java/"
 "weight": 1
 ---

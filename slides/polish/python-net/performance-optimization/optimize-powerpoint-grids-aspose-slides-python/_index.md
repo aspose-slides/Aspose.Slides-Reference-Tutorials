@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak dostosować właściwości siatki w programie PowerPoint za pomocą Aspose.Slides dla języka Python. Bez wysiłku popraw atrakcyjność wizualną slajdów i płynność prezentacji."
-"title": "Optymalizacja siatek programu PowerPoint za pomocą Aspose.Slides Python&#58; Przewodnik krok po kroku"
+"title": "Optymalizacja siatek programu PowerPoint za pomocą Aspose.Slides Python: Przewodnik krok po kroku"
 "url": "/pl/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

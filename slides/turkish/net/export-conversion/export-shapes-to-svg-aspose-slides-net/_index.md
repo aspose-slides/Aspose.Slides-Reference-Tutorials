@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint slaytlarından şekilleri yüksek kaliteli SVG formatına nasıl aktaracağınızı öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint Şekillerini SVG'ye Aktarın Tam Bir Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint Şekillerini SVG'ye Aktarın Tam Bir Kılavuz"
 "url": "/tr/net/export-conversion/export-shapes-to-svg-aspose-slides-net/"
 "weight": 1
 ---

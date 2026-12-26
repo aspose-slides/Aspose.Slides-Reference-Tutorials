@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中呈現漸層樣式。本指南涵蓋設定、實作和最佳化技術。"
-"title": "使用 Aspose.Slides for Java 在 PowerPoint 中實現漸層樣式渲染&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 在 PowerPoint 中實現漸層樣式渲染:綜合指南"
 "url": "/zh-hant/java/formatting-styles/aspose-slides-java-gradient-style-rendering/"
 "weight": 1
 ---

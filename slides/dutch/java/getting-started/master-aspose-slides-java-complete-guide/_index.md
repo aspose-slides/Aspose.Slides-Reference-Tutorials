@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer Aspose.Slides voor Java onder de knie te krijgen, van het opzetten van presentaties tot het toevoegen van afbeeldingen en vormen. Perfect voor Java-ontwikkelaars die op zoek zijn naar robuuste oplossingen voor presentatiebeheer."
-"title": "Aspose.Slides voor Java&#58; het onder de knie krijgen van het maken van presentaties en het beheren van dia's in Java-toepassingen"
+"title": "Aspose.Slides voor Java: het onder de knie krijgen van het maken van presentaties en het beheren van dia's in Java-toepassingen"
 "url": "/nl/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

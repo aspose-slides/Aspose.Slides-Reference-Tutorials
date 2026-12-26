@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare grafici dinamici a raggiera per la visualizzazione gerarchica dei dati utilizzando Aspose.Slides con questa guida completa."
-"title": "Come creare un grafico a raggiera in .NET utilizzando Aspose.Slides&#58; una guida passo passo"
+"title": "Come creare un grafico a raggiera in .NET utilizzando Aspose.Slides: una guida passo passo"
 "url": "/it/net/charts-graphs/create-sunburst-chart-aspose-slides-net/"
 "weight": 1
 ---

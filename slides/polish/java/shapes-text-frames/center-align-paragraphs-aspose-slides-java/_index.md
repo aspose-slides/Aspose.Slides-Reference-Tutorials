@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak wyśrodkować akapity w prezentacjach PowerPoint, korzystając z potężnej biblioteki Aspose.Slides, dzięki temu szczegółowemu samouczkowi Java. Opanuj wyrównywanie tekstu bez wysiłku!"
-"title": "Wyśrodkuj akapity w programie PowerPoint za pomocą Aspose.Slides for Java&#58; Kompleksowy przewodnik"
+"title": "Wyśrodkuj akapity w programie PowerPoint za pomocą Aspose.Slides for Java: Kompleksowy przewodnik"
 "url": "/pl/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

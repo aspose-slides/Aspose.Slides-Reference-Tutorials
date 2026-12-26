@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a crear y configurar diapositivas profesionales para presentaciones con Aspose.Slides para .NET. Esta guía abarca la configuración, el formato de texto y las prácticas recomendadas."
-"title": "Diapositivas de presentación maestras con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Diapositivas de presentación maestras con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/master-slides-templates/master-presentation-slides-aspose-slides-dotnet/"
 "weight": 1
 ---

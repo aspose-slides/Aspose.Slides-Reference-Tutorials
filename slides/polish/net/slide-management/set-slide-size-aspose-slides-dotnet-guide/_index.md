@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak ustawić rozmiar slajdu w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik zawiera instrukcje krok po kroku i praktyczne zastosowania."
-"title": "Jak ustawić rozmiar slajdu za pomocą Aspose.Slides dla .NET&#58; Kompletny przewodnik"
+"title": "Jak ustawić rozmiar slajdu za pomocą Aspose.Slides dla .NET: Kompletny przewodnik"
 "url": "/pl/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

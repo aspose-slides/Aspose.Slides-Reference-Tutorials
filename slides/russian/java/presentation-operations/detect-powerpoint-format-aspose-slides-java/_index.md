@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как обнаруживать и управлять различными форматами PowerPoint с помощью Aspose.Slides для Java. Обеспечьте совместимость и оптимизируйте процессы обработки документов."
-"title": "Определение форматов PowerPoint с помощью Aspose.Slides в Java&#58; Руководство разработчика"
+"title": "Определение форматов PowerPoint с помощью Aspose.Slides в Java: Руководство разработчика"
 "url": "/ru/java/presentation-operations/detect-powerpoint-format-aspose-slides-java/"
 "weight": 1
 ---

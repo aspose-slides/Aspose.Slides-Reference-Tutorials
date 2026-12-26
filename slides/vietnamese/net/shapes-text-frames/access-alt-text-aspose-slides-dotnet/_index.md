@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách truy cập và quản lý văn bản thay thế trong các hình dạng nhóm trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Nâng cao khả năng truy cập với hướng dẫn toàn diện này."
-"title": "Truy cập Văn bản thay thế trong Hình dạng nhóm bằng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Truy cập Văn bản thay thế trong Hình dạng nhóm bằng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/access-alt-text-aspose-slides-dotnet/"
 "weight": 1
 ---

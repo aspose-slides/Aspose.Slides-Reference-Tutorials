@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je wachtwoordbeveiligde PowerPoint-presentaties opent met Aspose.Slides voor Python. Volg deze handleiding voor stapsgewijze instructies en praktische toepassingen."
-"title": "Ontgrendel wachtwoordbeveiligde PPT's met Aspose.Slides in Python&#58; een stapsgewijze handleiding"
+"title": "Ontgrendel wachtwoordbeveiligde PPT's met Aspose.Slides in Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/security-protection/aspose-slides-python-open-password-protected-ppt/"
 "weight": 1
 ---

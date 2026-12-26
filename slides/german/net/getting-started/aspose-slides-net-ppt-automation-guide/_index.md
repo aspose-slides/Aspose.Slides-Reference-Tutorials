@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für .NET automatisieren. Dieses Tutorial führt Sie durch das effiziente Erstellen, Anpassen und Speichern von Folien."
-"title": "Meistern Sie die PowerPoint-Automatisierung&#58; Erstellen und passen Sie Präsentationen mit Aspose.Slides für .NET an"
+"title": "Meistern Sie die PowerPoint-Automatisierung: Erstellen und passen Sie Präsentationen mit Aspose.Slides für .NET an"
 "url": "/de/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

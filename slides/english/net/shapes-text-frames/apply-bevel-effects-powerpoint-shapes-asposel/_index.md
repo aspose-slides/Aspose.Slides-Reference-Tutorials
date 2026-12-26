@@ -1,5 +1,5 @@
 ---
-title: "Enhance PowerPoint Presentations with Aspose.Slides .NET&#58; Applying Bevel Effects to Shapes"
+title: "Enhance PowerPoint Presentations with Aspose.Slides .NET: Applying Bevel Effects to Shapes"
 description: "Learn how to apply bevel effects to shapes in PowerPoint using Aspose.Slides for .NET. Follow this step-by-step guide to enhance your slides."
 date: "2025-04-15"
 weight: 1

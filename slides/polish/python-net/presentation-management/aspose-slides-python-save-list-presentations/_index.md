@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak zapisywać prezentacje Aspose.Slides i pliki list w katalogu za pomocą Pythona. Popraw swoje umiejętności zarządzania prezentacjami."
-"title": "Aspose.Slides Python&#58; Jak skutecznie zapisywać i wyświetlać prezentacje"
+"title": "Aspose.Slides Python: Jak skutecznie zapisywać i wyświetlać prezentacje"
 "url": "/pl/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

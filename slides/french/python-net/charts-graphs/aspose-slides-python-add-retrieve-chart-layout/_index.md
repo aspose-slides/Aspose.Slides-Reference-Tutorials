@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Apprenez à ajouter et récupérer par programmation des dimensions de mise en page de graphiques avec Aspose.Slides pour Python. Améliorez vos présentations avec des graphiques dynamiques."
-"title": "Maîtriser Aspose.Slides pour Python &#58; Ajouter et récupérer les dimensions de la disposition des graphiques"
+"title": "Maîtriser Aspose.Slides pour Python: Ajouter et récupérer les dimensions de la disposition des graphiques"
 "url": "/fr/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

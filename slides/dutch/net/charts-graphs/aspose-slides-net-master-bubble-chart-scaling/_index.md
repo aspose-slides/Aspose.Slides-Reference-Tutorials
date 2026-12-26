@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u de grootte van bellen effectief kunt schalen met Aspose.Slides voor .NET, zodat u nauwkeurige en krachtige datavisualisaties in uw PowerPoint-presentaties krijgt."
-"title": "Het beheersen van het schalen van bubbeldiagrammen in Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Het beheersen van het schalen van bubbeldiagrammen in Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

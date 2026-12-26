@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides .NET 將示範形狀轉換為可縮放向量圖形 (SVG)，並保持框架大小和旋轉以實現高品質的簡報。"
-"title": "在 Aspose.Slides .NET 中將形狀渲染為 SVG&#58;框架尺寸和旋轉指南"
+"title": "在 Aspose.Slides .NET 中將形狀渲染為 SVG:框架尺寸和旋轉指南"
 "url": "/zh-hant/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

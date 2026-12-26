@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara membuat dan menyesuaikan presentasi secara terprogram dengan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, manajemen slide, penyesuaian bentuk, pemformatan teks, dan penyimpanan file."
-"title": "Menguasai Pembuatan Presentasi di Java menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Menguasai Pembuatan Presentasi di Java menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/getting-started/master-presentation-creation-java-aspose-slides/"
 "weight": 1
 ---

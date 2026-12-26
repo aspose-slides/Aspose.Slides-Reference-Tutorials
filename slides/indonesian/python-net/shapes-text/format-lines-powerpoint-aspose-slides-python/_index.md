@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara memformat garis dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Tingkatkan daya tarik visual slide Anda dengan gaya garis yang dapat disesuaikan."
-"title": "Menguasai Pemformatan Baris di PowerPoint dengan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Menguasai Pemformatan Baris di PowerPoint dengan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

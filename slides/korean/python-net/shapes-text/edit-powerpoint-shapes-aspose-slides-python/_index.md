@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python의 ShapeUtil 클래스를 사용하여 PowerPoint 도형을 편집하고 조작하는 방법을 알아보세요. 사용자 지정 그래픽 경로로 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Python용 Aspose.Slides를 사용하여 PowerPoint 도형 편집&#58; ShapeUtil에 대한 포괄적인 가이드"
+"title": "Python용 Aspose.Slides를 사용하여 PowerPoint 도형 편집: ShapeUtil에 대한 포괄적인 가이드"
 "url": "/ko/python-net/shapes-text/edit-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

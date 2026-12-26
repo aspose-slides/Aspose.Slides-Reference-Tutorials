@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengelola file PowerPoint secara efisien menggunakan Aspose.Slides for .NET. Temukan metode untuk mendeteksi format file dan menambahkan slide dengan mudah, sehingga alur kerja presentasi Anda menjadi lebih baik."
-"title": "Kuasai Manajemen File PowerPoint dengan Aspose.Slides .NET&#58; Deteksi Format dan Tambahkan Slide dengan Mudah"
+"title": "Kuasai Manajemen File PowerPoint dengan Aspose.Slides .NET: Deteksi Format dan Tambahkan Slide dengan Mudah"
 "url": "/id/net/presentation-operations/powerpoint-manipulation-aspose-slides-net-detect-add-slides/"
 "weight": 1
 ---

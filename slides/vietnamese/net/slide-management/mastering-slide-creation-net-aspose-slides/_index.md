@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo bài thuyết trình động theo chương trình bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, tạo slide và định dạng nâng cao."
-"title": "Làm chủ việc tạo Slide trong .NET với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc tạo Slide trong .NET với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/net/slide-management/mastering-slide-creation-net-aspose-slides/"
 "weight": 1
 ---

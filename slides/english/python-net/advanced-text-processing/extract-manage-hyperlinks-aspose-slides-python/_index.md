@@ -1,5 +1,5 @@
 ---
-title: "Extract & Manage Hyperlinks in PowerPoint with Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Extract & Manage Hyperlinks in PowerPoint with Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to extract and manage hyperlinks in PowerPoint presentations using Aspose.Slides for Python. Ensure link integrity and enhance document management."
 date: "2025-04-23"
 weight: 1

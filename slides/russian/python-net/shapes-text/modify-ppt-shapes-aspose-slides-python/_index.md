@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-23"
-"description": "Узнайте, как изменять настройки формы в PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает все&#58; от настройки до расширенной настройки."
+"description": "Узнайте, как изменять настройки формы в PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает все: от настройки до расширенной настройки."
 "title": "Изменение фигур PowerPoint с помощью Aspose.Slides для Python. Подробное руководство"
 "url": "/ru/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menyesuaikan ukuran slide dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup pengaturan konten dan format A4, beserta kiat pengaturan."
-"title": "Cara Mengatur Ukuran Slide di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Mengatur Ukuran Slide di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/formatting-styles/set-slide-sizes-aspose-slides-python/"
 "weight": 1
 ---

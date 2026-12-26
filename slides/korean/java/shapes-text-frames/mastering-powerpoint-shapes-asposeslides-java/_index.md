@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 동적 도형을 만들고 연결하는 방법을 알아보세요. 타원, 사각형, 연결선을 사용하여 슬라이드를 더욱 돋보이게 만들어 보세요."
-"title": "Aspose.Slides를 사용하여 Java에서 PowerPoint 도형 마스터하기&#58; 동적 프레젠테이션을 위한 도형 만들기 및 연결"
+"title": "Aspose.Slides를 사용하여 Java에서 PowerPoint 도형 마스터하기: 동적 프레젠테이션을 위한 도형 만들기 및 연결"
 "url": "/ko/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

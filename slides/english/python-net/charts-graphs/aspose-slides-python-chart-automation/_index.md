@@ -1,5 +1,5 @@
 ---
-title: "Automate Chart Creation with Aspose.Slides in Python&#58; A Complete Guide to Creating and Validating Charts"
+title: "Automate Chart Creation with Aspose.Slides in Python: A Complete Guide to Creating and Validating Charts"
 description: "Learn how to automate chart creation using Aspose.Slides for Python. This guide covers installation, creating clustered column charts, validating layouts, and retrieving plot area dimensions."
 date: "2025-04-22"
 weight: 1

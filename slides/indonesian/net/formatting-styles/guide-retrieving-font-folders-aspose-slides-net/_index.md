@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengelola direktori font secara efektif dengan Aspose.Slides untuk .NET, yang memastikan penyajian presentasi yang konsisten di berbagai sistem."
-"title": "Cara Mengambil Folder Font di Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengambil Folder Font di Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

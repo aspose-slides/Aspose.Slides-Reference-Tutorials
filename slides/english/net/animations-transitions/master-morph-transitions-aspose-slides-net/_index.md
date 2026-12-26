@@ -1,5 +1,5 @@
 ---
-title: "Mastering Morph Transitions in PPTX&#58; Aspose.Slides for .NET Guide"
+title: "Mastering Morph Transitions in PPTX: Aspose.Slides for .NET Guide"
 description: "Learn how to seamlessly integrate morph type transitions into PowerPoint presentations using Aspose.Slides for .NET. Enhance your slides with smooth animations."
 date: "2025-04-16"
 weight: 1

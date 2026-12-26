@@ -1,5 +1,5 @@
 ---
-title: "Customized PowerPoint Charts in .NET using Aspose.Slides&#58; Add Image Markers to Line Charts"
+title: "Customized PowerPoint Charts in .NET using Aspose.Slides: Add Image Markers to Line Charts"
 description: "Learn how to create engaging PowerPoint presentations with customized image markers in line charts using Aspose.Slides for .NET. Elevate your data visualizations effortlessly."
 date: "2025-04-15"
 weight: 1

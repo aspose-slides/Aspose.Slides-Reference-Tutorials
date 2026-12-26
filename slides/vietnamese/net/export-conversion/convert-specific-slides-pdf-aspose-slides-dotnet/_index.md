@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi các slide cụ thể từ bản trình bày thành PDF bằng Aspose.Slides cho .NET. Làm theo hướng dẫn chi tiết của chúng tôi và tăng cường chia sẻ có chọn lọc."
-"title": "Chuyển đổi các slide cụ thể sang PDF bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi các slide cụ thể sang PDF bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/export-conversion/convert-specific-slides-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

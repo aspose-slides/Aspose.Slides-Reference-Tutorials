@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 차트 레이블을 손쉽게 사용자 지정하는 방법을 알아보세요. 이 포괄적인 가이드는 설정부터 고급 사용자 지정까지 모든 것을 다룹니다."
-"title": "Aspose.Slides .NET을 사용하여 PowerPoint 차트 레이블 사용자 지정하기&#58; 종합 가이드"
+"title": "Aspose.Slides .NET을 사용하여 PowerPoint 차트 레이블 사용자 지정하기: 종합 가이드"
 "url": "/ko/net/charts-graphs/customize-chart-labels-aspose-slides-net/"
 "weight": 1
 ---

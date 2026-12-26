@@ -1,5 +1,5 @@
 ---
-title: "Create Sketched Shapes in .NET with Aspose.Slides&#58; A Step-by-Step Guide"
+title: "Create Sketched Shapes in .NET with Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to transform standard shapes into sketched doodles using Aspose.Slides for .NET. This guide covers setup, implementation, and saving techniques."
 date: "2025-04-16"
 weight: 1

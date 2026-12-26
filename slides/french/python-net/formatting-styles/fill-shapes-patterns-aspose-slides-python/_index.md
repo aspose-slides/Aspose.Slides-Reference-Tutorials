@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à remplir des formes avec des motifs grâce à Aspose.Slides pour Python. Ce guide complet couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Remplir des formes avec des motifs dans Aspose.Slides pour Python &#58; un guide complet pour améliorer vos présentations"
+"title": "Remplir des formes avec des motifs dans Aspose.Slides pour Python: un guide complet pour améliorer vos présentations"
 "url": "/fr/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

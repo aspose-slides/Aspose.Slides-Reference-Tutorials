@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je vormen vult met patronen met Aspose.Slides voor Python. Deze uitgebreide gids behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Vormen vullen met patronen in Aspose.Slides voor Python&#58; een complete gids voor het verbeteren van presentaties"
+"title": "Vormen vullen met patronen in Aspose.Slides voor Python: een complete gids voor het verbeteren van presentaties"
 "url": "/nl/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

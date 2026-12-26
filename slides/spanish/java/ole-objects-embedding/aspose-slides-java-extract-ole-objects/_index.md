@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a utilizar Aspose.Slides para Java para extraer objetos OLE de diapositivas de PowerPoint, optimizar su flujo de trabajo con archivos incrustados y mejorar la gestión de presentaciones."
-"title": "Aspose.Slides Java&#58; Extraer y administrar objetos OLE de presentaciones de PowerPoint"
+"title": "Aspose.Slides Java: Extraer y administrar objetos OLE de presentaciones de PowerPoint"
 "url": "/es/java/ole-objects-embedding/aspose-slides-java-extract-ole-objects/"
 "weight": 1
 ---

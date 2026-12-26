@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengontrol penyegaran gambar mini dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python, mengoptimalkan kinerja dan penggunaan sumber daya."
-"title": "Master Aspose.Slides Python&#58; Kontrol Penyegaran Gambar Mini Secara Efisien dalam Presentasi PowerPoint"
+"title": "Master Aspose.Slides Python: Kontrol Penyegaran Gambar Mini Secara Efisien dalam Presentasi PowerPoint"
 "url": "/id/python-net/images-multimedia/aspose-slides-python-thumbnail-refresh-control/"
 "weight": 1
 ---

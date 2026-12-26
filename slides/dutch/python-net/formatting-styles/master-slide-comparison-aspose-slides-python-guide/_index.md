@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u efficiënt masterslides tussen PowerPoint-presentaties kunt vergelijken met Aspose.Slides voor Python. Stroomlijn uw documentbeheer met deze uitgebreide handleiding."
-"title": "Vergelijking van hoofddia's in Python met behulp van Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Vergelijking van hoofddia's in Python met behulp van Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/formatting-styles/master-slide-comparison-aspose-slides-python-guide/"
 "weight": 1
 ---

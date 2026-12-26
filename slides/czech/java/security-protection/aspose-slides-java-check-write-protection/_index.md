@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Naučte se, jak pomocí nástroje Aspose.Slides pro Javu zkontrolovat, zda jsou prezentace v PowerPointu chráněny proti zápisu nebo zda vyžadují heslo. Zajistěte zabezpečení dokumentů pomocí podrobných návodů."
-"title": "Aspose.Slides Java&#58; Jak zkontrolovat ochranu prezentace proti zápisu a zabezpečení heslem"
+"title": "Aspose.Slides Java: Jak zkontrolovat ochranu prezentace proti zápisu a zabezpečení heslem"
 "url": "/cs/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

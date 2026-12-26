@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menyesuaikan warna rangkaian diagram pai dalam Python dengan Aspose.Slides. Tingkatkan keterampilan visualisasi data Anda dan buat presentasi Anda menonjol."
-"title": "Cara Mengubah Warna Seri Diagram Lingkaran di Python Menggunakan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengubah Warna Seri Diagram Lingkaran di Python Menggunakan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/aspose-slides-python-change-pie-chart-series-colors/"
 "weight": 1
 ---

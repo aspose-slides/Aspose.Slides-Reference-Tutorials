@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides Java ve regex ile PowerPoint sunumlarında metin vurgulamanın otomatikleştirilmesini öğrenin. Bu kılavuz, yükleme, desenleri derleme, vurgulamaları uygulama ve dosyaları kaydetme konularını kapsar."
-"title": "Aspose.Slides Java&#58;da Regex Kullanarak PowerPoint'te Metni Vurgulamada Ustalaşma"
+"title": "Aspose.Slides Java:da Regex Kullanarak PowerPoint'te Metni Vurgulamada Ustalaşma"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

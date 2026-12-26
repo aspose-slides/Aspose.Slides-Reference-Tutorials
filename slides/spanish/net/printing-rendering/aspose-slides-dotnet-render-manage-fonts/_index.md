@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a usar Aspose.Slides para .NET para renderizar diapositivas de PowerPoint como imágenes y administrar fuentes incrustadas fácilmente. Mejore sus aplicaciones de C# hoy mismo."
-"title": "Aspose.Slides para .NET&#58; renderiza diapositivas de PowerPoint y administra fuentes de manera eficaz"
+"title": "Aspose.Slides para .NET: renderiza diapositivas de PowerPoint y administra fuentes de manera eficaz"
 "url": "/es/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

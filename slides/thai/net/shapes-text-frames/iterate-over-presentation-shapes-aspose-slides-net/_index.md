@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการสร้างระบบอัตโนมัติในการวนซ้ำรูปร่างในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การระบุรูปร่าง และการใช้งานจริง"
-"title": "การทำให้การวนซ้ำรูปร่างของ PowerPoint เป็นอัตโนมัติด้วย Aspose.Slides .NET&#58; คู่มือสำหรับนักพัฒนา"
+"title": "การทำให้การวนซ้ำรูปร่างของ PowerPoint เป็นอัตโนมัติด้วย Aspose.Slides .NET: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/shapes-text-frames/iterate-over-presentation-shapes-aspose-slides-net/"
 "weight": 1
 ---

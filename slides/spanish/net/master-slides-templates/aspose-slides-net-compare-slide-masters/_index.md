@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar la comparación de patrones de diapositivas con Aspose.Slides para .NET. Mejore la consistencia de sus presentaciones y agilice su flujo de trabajo con nuestra guía paso a paso."
-"title": "Comparación de patrones de diapositivas con Aspose.Slides .NET&#58; una guía completa"
+"title": "Comparación de patrones de diapositivas con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

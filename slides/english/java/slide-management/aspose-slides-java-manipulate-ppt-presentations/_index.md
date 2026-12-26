@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Java&#58; Automate PowerPoint Manipulation and SmartArt Editing"
+title: "Master Aspose.Slides for Java: Automate PowerPoint Manipulation and SmartArt Editing"
 description: "Learn how to automate and enhance PowerPoint presentations using Aspose.Slides for Java. This guide covers loading slides, accessing elements, manipulating SmartArt, and extracting text."
 date: "2025-04-18"
 weight: 1

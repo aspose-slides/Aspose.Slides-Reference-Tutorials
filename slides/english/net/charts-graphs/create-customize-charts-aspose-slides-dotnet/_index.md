@@ -1,5 +1,5 @@
 ---
-title: "How to Create & Customize Charts with Aspose.Slides .NET&#58; Display Percentages as Labels"
+title: "How to Create & Customize Charts with Aspose.Slides .NET: Display Percentages as Labels"
 description: "Learn how to create and customize charts using Aspose.Slides for .NET, including displaying percentages as data labels. Follow this step-by-step guide."
 date: "2025-04-15"
 weight: 1

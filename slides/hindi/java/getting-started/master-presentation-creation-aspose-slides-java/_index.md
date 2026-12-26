@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "प्रस्तुति निर्माण को स्वचालित करने, आकृतियाँ जोड़ने और स्लाइड्स को बेहतर बनाने के लिए Aspose.Slides for Java का उपयोग करना सीखें। वर्कफ़्लो को सुव्यवस्थित करने की चाह रखने वाले डेवलपर्स के लिए बिल्कुल सही।"
-"title": "Aspose.Slides Java&#58; के साथ मास्टर प्रेजेंटेशन निर्माण और सजावट एक व्यापक गाइड"
+"title": "Aspose.Slides Java: के साथ मास्टर प्रेजेंटेशन निर्माण और सजावट एक व्यापक गाइड"
 "url": "/hi/java/getting-started/master-presentation-creation-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à automatiser le remplacement des polices dans vos présentations PowerPoint avec Aspose.Slides pour Python. Ce guide couvre la configuration, des exemples de code et des applications pratiques."
-"title": "Automatiser le remplacement des polices dans PowerPoint à l'aide d'Aspose.Slides pour Python &#58; un guide complet"
+"title": "Automatiser le remplacement des polices dans PowerPoint à l'aide d'Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/advanced-text-processing/replace-fonts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menambahkan dan memangkas video dengan mudah dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga aplikasi praktis."
-"title": "Cara Menambahkan dan Memangkas Video di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan dan Memangkas Video di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-multimedia/add-trim-videos-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

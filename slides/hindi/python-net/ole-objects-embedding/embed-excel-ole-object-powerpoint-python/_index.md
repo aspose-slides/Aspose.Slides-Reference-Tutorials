@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड में Excel फ़ाइलों को कैसे एम्बेड किया जाए। यह ट्यूटोरियल आपको इस प्रक्रिया के माध्यम से मार्गदर्शन करता है, जिससे आपकी प्रस्तुतियाँ डेटा-संचालित और इंटरैक्टिव बन जाती हैं।"
-"title": "पायथन का उपयोग करके PowerPoint में Excel को OLE ऑब्जेक्ट के रूप में एम्बेड करें&#58; एक व्यापक गाइड"
+"title": "पायथन का उपयोग करके PowerPoint में Excel को OLE ऑब्जेक्ट के रूप में एम्बेड करें: एक व्यापक गाइड"
 "url": "/hi/python-net/ole-objects-embedding/embed-excel-ole-object-powerpoint-python/"
 "weight": 1
 ---

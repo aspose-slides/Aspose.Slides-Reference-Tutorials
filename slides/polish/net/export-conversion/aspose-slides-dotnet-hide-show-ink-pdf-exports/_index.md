@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak kontrolować adnotacje atramentowe podczas eksportu PDF przy użyciu Aspose.Slides dla .NET. Opanuj ukrywanie/pokazywanie obiektów atramentowych i konfigurowanie ustawień ROP."
-"title": "Aspose.Slides .NET&#58; Jak ukryć lub wyświetlić adnotacje atramentowe w eksportowanych plikach PDF"
+"title": "Aspose.Slides .NET: Jak ukryć lub wyświetlić adnotacje atramentowe w eksportowanych plikach PDF"
 "url": "/pl/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

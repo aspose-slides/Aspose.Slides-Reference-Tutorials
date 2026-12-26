@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 在圖表文字中設定粗體字體來增強您的 PowerPoint 簡報。請按照本逐步指南來提高視覺衝擊力和清晰度。"
-"title": "使用 Aspose.Slides Java 掌握 PowerPoint 圖表中的粗體字型&#58;綜合指南"
+"title": "使用 Aspose.Slides Java 掌握 PowerPoint 圖表中的粗體字型:綜合指南"
 "url": "/zh-hant/java/charts-graphs/master-bold-fonts-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

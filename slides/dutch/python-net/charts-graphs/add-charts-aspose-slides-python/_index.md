@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u uw presentaties kunt verbeteren met dynamische grafieken met Aspose.Slides voor Python. Volg onze uitgebreide handleiding om naadloos grafieken toe te voegen en aan te passen."
-"title": "Hoe u diagrammen aan dia's toevoegt met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Hoe u diagrammen aan dia's toevoegt met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/charts-graphs/add-charts-aspose-slides-python/"
 "weight": 1
 ---

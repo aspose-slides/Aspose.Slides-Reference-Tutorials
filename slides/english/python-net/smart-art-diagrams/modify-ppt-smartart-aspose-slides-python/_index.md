@@ -1,5 +1,5 @@
 ---
-title: "Modify PowerPoint SmartArt with Aspose.Slides & Python&#58; A Comprehensive Guide"
+title: "Modify PowerPoint SmartArt with Aspose.Slides & Python: A Comprehensive Guide"
 description: "Learn how to efficiently access and modify SmartArt in PowerPoint presentations using Aspose.Slides for Python. Enhance your presentation skills with this step-by-step guide."
 date: "2025-04-23"
 weight: 1

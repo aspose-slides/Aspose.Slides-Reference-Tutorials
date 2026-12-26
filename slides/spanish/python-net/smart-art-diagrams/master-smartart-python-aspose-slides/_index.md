@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a crear y manipular gráficos SmartArt dinámicos en presentaciones de PowerPoint con Aspose.Slides para Python. Mejore sus habilidades de presentación sin esfuerzo."
-"title": "Domina SmartArt en Python&#58; Crea presentaciones dinámicas con Aspose.Slides"
+"title": "Domina SmartArt en Python: Crea presentaciones dinámicas con Aspose.Slides"
 "url": "/es/python-net/smart-art-diagrams/master-smartart-python-aspose-slides/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Export Mathematical Expressions to LaTeX Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Export Mathematical Expressions to LaTeX Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to convert complex math expressions from presentations into LaTeX format using Aspose.Slides for Python. Streamline your academic and technical writing workflow with this detailed tutorial."
 date: "2025-04-23"
 weight: 1

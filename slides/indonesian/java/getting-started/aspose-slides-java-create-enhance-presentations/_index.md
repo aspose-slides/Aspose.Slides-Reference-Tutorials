@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara membuat, mengakses, dan memodifikasi presentasi PowerPoint menggunakan Aspose.Slides untuk Java dengan panduan langkah demi langkah ini. Sempurna untuk mengotomatiskan pembuatan laporan atau dasbor bisnis."
-"title": "Menguasai Aspose.Slides Java&#58; Membuat dan Meningkatkan Presentasi Secara Efektif"
+"title": "Menguasai Aspose.Slides Java: Membuat dan Meningkatkan Presentasi Secara Efektif"
 "url": "/id/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

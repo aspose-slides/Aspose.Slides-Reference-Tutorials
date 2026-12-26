@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come verificare le password di protezione in scrittura e apertura per le presentazioni PowerPoint utilizzando Aspose.Slides con questa guida passo passo. Migliora la sicurezza dei documenti senza sforzo."
-"title": "Come controllare le password di PowerPoint usando Aspose.Slides in Python&#58; una guida completa"
+"title": "Come controllare le password di PowerPoint usando Aspose.Slides in Python: una guida completa"
 "url": "/it/python-net/security-protection/aspose-slides-python-check-powerpoint-passwords/"
 "weight": 1
 ---

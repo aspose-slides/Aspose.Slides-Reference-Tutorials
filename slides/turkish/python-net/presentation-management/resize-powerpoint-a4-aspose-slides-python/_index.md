@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python'ı kullanarak PowerPoint slaytlarının A4 boyutuna nasıl yeniden boyutlandırılacağını öğrenin ve adım adım talimatlarla içerik bütünlüğünü koruyun."
-"title": "Aspose.Slides'ı Python'da Kullanarak PowerPoint Slaytlarını A4 Boyutuna Yeniden Boyutlandırma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides'ı Python'da Kullanarak PowerPoint Slaytlarını A4 Boyutuna Yeniden Boyutlandırma: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/presentation-management/resize-powerpoint-a4-aspose-slides-python/"
 "weight": 1
 ---

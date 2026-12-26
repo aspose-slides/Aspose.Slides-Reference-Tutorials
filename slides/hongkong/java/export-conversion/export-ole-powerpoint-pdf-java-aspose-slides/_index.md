@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報中的 OLE 物件匯出為 PDF，同時保留資料完整性和保真度。"
-"title": "使用 Aspose.Slides Java&#58; 將 OLE 物件從 PowerPoint 匯出為 PDF綜合指南"
+"title": "使用 Aspose.Slides Java: 將 OLE 物件從 PowerPoint 匯出為 PDF綜合指南"
 "url": "/zh-hant/java/export-conversion/export-ole-powerpoint-pdf-java-aspose-slides/"
 "weight": 1
 ---

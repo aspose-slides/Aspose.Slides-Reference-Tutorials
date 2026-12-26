@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyematkan video ke dalam slide PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup penyiapan, penerapan, dan konfigurasi pemutaran dengan contoh kode."
-"title": "Sematkan Video di PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Sematkan Video di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-multimedia/embed-video-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

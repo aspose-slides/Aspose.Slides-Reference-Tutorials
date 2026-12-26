@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u grafiektitels, assen, legenda's en rasterlijnen kunt verbergen met Aspose.Slides voor .NET. Pas het uiterlijk van series aan met markeringen en lijnstijlen."
-"title": "Master Chart Customization in Aspose.Slides .NET&#58; grafiekelementen verbergen en verbeteren"
+"title": "Master Chart Customization in Aspose.Slides .NET: grafiekelementen verbergen en verbeteren"
 "url": "/nl/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

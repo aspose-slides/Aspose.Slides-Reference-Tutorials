@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo biểu đồ hình tròn hiệu quả trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn từng bước này bao gồm cài đặt, tạo biểu đồ và thao tác dữ liệu."
-"title": "Cách tạo biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/create-pie-charts-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

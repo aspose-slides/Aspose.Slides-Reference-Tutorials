@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python Textschrifteigenschaften wie Fett, Kursiv und Farbe in PowerPoint-Präsentationen festlegen. Optimieren Sie Ihre Folien mit diesen leistungsstarken Anpassungstechniken."
-"title": "Master Aspose.Slides für Python&#58; So legen Sie Textschrifteigenschaften in PowerPoint-Präsentationen fest"
+"title": "Master Aspose.Slides für Python: So legen Sie Textschrifteigenschaften in PowerPoint-Präsentationen fest"
 "url": "/de/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

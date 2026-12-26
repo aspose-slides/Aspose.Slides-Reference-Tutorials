@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java&#58; Create and Customize Presentations Easily"
+title: "Aspose.Slides Java: Create and Customize Presentations Easily"
 description: "Learn how to create and customize presentations programmatically with Aspose.Slides for Java. Master adding shapes, formatting, and saving your work efficiently."
 date: "2025-04-17"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare, gestire e salvare presentazioni a livello di codice utilizzando Aspose.Slides per .NET. Semplifica i flussi di lavoro dei tuoi progetti .NET con questa guida dettagliata."
-"title": "Come creare presentazioni con Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come creare presentazioni con Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/getting-started/creating-presentations-aspose-slides-dotnet/"
 "weight": 1
 ---

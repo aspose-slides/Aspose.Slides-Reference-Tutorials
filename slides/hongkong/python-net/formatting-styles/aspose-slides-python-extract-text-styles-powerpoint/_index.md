@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 從 PowerPoint 簡報中擷取文字樣式。自動化您的文件工作流程並增強演示處理能力。"
-"title": "使用 Aspose.Slides for Python 從 PowerPoint 擷取文字樣式&#58;完整指南"
+"title": "使用 Aspose.Slides for Python 從 PowerPoint 擷取文字樣式:完整指南"
 "url": "/zh-hant/python-net/formatting-styles/aspose-slides-python-extract-text-styles-powerpoint/"
 "weight": 1
 ---

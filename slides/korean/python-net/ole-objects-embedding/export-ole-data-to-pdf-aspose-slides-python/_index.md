@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 내장된 객체가 있는 PowerPoint 프레젠테이션을 세부 정보를 유지하면서 PDF로 변환하는 방법을 알아보세요. 이 종합 가이드를 따라 OLE 데이터를 효과적으로 관리하세요."
-"title": "Python에서 Aspose.Slides를 사용하여 OLE 데이터를 PDF로 내보내기&#58; 단계별 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 OLE 데이터를 PDF로 내보내기: 단계별 가이드"
 "url": "/ko/python-net/ole-objects-embedding/export-ole-data-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

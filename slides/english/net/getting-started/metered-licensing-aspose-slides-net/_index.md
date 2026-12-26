@@ -1,5 +1,5 @@
 ---
-title: "Implementing Metered Licensing in Aspose.Slides for .NET&#58; A Developer's Guide"
+title: "Implementing Metered Licensing in Aspose.Slides for .NET: A Developer's Guide"
 description: "Learn how to implement metered licensing with Aspose.Slides for .NET. Monitor and manage API usage effectively, optimize costs, and streamline resource management."
 date: "2025-04-15"
 weight: 1

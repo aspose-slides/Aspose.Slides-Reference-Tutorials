@@ -1,5 +1,5 @@
 ---
-title: "Center Align Paragraphs in PowerPoint Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Center Align Paragraphs in PowerPoint Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to center-align paragraphs in PowerPoint presentations using the powerful Aspose.Slides library with this detailed Java tutorial. Master text alignment effortlessly!"
 date: "2025-04-18"
 weight: 1

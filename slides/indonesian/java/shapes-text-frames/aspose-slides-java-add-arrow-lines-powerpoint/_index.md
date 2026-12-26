@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menambahkan dan menyesuaikan garis berbentuk panah dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Sempurnakan slide Anda dengan panduan langkah demi langkah ini."
-"title": "Menambahkan Garis Panah di PowerPoint Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Menambahkan Garis Panah di PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-add-arrow-lines-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo hình thu nhỏ từ các slide PowerPoint bằng Aspose.Slides for Java. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách tạo hình thu nhỏ hình dạng trong Java bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Cách tạo hình thu nhỏ hình dạng trong Java bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-create-shape-thumbnails/"
 "weight": 1
 ---

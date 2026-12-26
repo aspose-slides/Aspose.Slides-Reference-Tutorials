@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du effektivt hanterar textersättningar i PowerPoint-presentationer med Aspose.Slides för .NET, med fokus på callback-implementering för att spåra ändringar."
-"title": "Ersättning av huvudtext i PowerPoint med Aspose.Slides .NET &#5; En komplett guide till att använda återanrop för spårning"
+"title": "Ersättning av huvudtext i PowerPoint med Aspose.Slides .NET: En komplett guide till att använda återanrop för spårning"
 "url": "/sv/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

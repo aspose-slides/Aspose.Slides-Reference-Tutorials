@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "学习如何使用 Aspose.Slides 在 Java 中掌握幻灯片操作。从设置到高级技巧，轻松提升您的演示技巧。"
-"title": "Aspose.Slides for Java&#58; 掌握幻灯片操作技巧"
+"title": "Aspose.Slides for Java: 掌握幻灯片操作技巧"
 "url": "/zh/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

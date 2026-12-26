@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ trong PowerPoint bằng Aspose.Slides for Java. Nắm vững các kỹ thuật trực quan hóa dữ liệu để có bài thuyết trình có sức ảnh hưởng."
-"title": "Tạo biểu đồ chính trong Java với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu đồ chính trong Java với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/master-chart-creation-java-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python ile PowerPoint slaytlarındaki satır aralığını nasıl ayarlayacağınızı öğrenin. Sunumlarınızdaki okunabilirliği ve profesyonelliği artırın."
-"title": "Aspose.Slides for Python kullanarak PowerPoint'te Satır Aralığını Ayarlama&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python kullanarak PowerPoint'te Satır Aralığını Ayarlama: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

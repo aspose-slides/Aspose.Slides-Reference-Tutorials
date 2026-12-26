@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak parola korumalı PowerPoint sunumlarını nasıl açacağınızı öğrenin. Adım adım talimatlar ve pratik uygulamalar için bu kılavuzu izleyin."
-"title": "Aspose.Slides ile Python'da Parola Korumalı PPT'lerin Kilidini Açın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ile Python'da Parola Korumalı PPT'lerin Kilidini Açın: Adım Adım Kılavuz"
 "url": "/tr/python-net/security-protection/aspose-slides-python-open-password-protected-ppt/"
 "weight": 1
 ---

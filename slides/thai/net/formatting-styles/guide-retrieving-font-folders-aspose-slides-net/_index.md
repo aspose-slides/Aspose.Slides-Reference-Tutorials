@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการจัดการไดเร็กทอรีแบบอักษรอย่างมีประสิทธิผลด้วย Aspose.Slides สำหรับ .NET เพื่อให้แน่ใจว่าการแสดงผลการนำเสนอมีความสอดคล้องกันในระบบต่างๆ"
-"title": "วิธีการดึงโฟลเดอร์ฟอนต์ใน Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการดึงโฟลเดอร์ฟอนต์ใน Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

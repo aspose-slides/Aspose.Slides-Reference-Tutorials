@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je automatisch aangepaste prompttekst aan PowerPoint-dia's kunt toevoegen met Aspose.Slides voor Java. Stroomlijn je presentatie-updates met deze uitgebreide handleiding."
-"title": "Aangepaste prompttekst toevoegen aan PowerPoint-dia's met Aspose.Slides Java&#58; een stapsgewijze handleiding"
+"title": "Aangepaste prompttekst toevoegen aan PowerPoint-dia's met Aspose.Slides Java: een stapsgewijze handleiding"
 "url": "/nl/java/shapes-text-frames/add-custom-prompt-text-to-slides-aspose-slides-java/"
 "weight": 1
 ---

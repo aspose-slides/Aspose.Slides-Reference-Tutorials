@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में आयताकार आकृतियों पर आकर्षक 3D रोटेशन प्रभाव लागू करना सीखें, जिससे दृश्य अपील आसानी से बढ़ जाती है।"
-"title": "3D प्रभाव में महारत हासिल करना&#58; Java के लिए Aspose.Slides का उपयोग करके आकृतियों पर 3D रोटेशन लागू करें"
+"title": "3D प्रभाव में महारत हासिल करना: Java के लिए Aspose.Slides का उपयोग करके आकृतियों पर 3D रोटेशन लागू करें"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

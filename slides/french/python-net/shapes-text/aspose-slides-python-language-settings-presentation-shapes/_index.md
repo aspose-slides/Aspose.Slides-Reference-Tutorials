@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à automatiser les paramètres de langue du texte dans les formes PowerPoint avec Aspose.Slides Python. Améliorez efficacement vos présentations grâce à une prise en charge multilingue."
-"title": "Définir la langue dans les formes PowerPoint à l'aide d'Aspose.Slides Python &#58; un guide complet"
+"title": "Définir la langue dans les formes PowerPoint à l'aide d'Aspose.Slides Python: un guide complet"
 "url": "/fr/python-net/shapes-text/aspose-slides-python-language-settings-presentation-shapes/"
 "weight": 1
 ---

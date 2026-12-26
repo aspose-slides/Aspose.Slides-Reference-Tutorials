@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengamankan dokumen PDF dengan izin akses menggunakan Aspose.Slides di Python. Kontrol perlindungan kata sandi dan pembatasan pencetakan secara efektif."
-"title": "Cara Mengatur Izin Akses PDF Menggunakan Aspose.Slides di Python&#58; Panduan Lengkap"
+"title": "Cara Mengatur Izin Akses PDF Menggunakan Aspose.Slides di Python: Panduan Lengkap"
 "url": "/id/python-net/security-protection/set-pdf-access-permissions-aspose-slides-python/"
 "weight": 1
 ---

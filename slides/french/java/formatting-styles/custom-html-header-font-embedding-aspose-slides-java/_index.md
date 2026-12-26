@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à préserver la cohérence de votre marque en personnalisant les en-têtes HTML et en intégrant des polices avec Aspose.Slides pour Java. Suivez ce tutoriel étape par étape."
-"title": "Intégration d'en-têtes HTML et de polices personnalisées en Java avec Aspose.Slides &#58; un guide complet"
+"title": "Intégration d'en-têtes HTML et de polices personnalisées en Java avec Aspose.Slides: un guide complet"
 "url": "/fr/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Creation in Java with Aspose.Slides&#58; A Step-by-Step Guide"
+title: "Master Presentation Creation in Java with Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to create, customize, and manage PowerPoint presentations programmatically using Aspose.Slides for Java. This guide covers everything from setup to advanced features."
 date: "2025-04-17"
 weight: 1

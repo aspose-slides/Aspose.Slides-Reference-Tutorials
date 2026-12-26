@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come tagliare senza problemi le clip audio nelle presentazioni PowerPoint utilizzando Aspose.Slides per Java. Migliora i tuoi contenuti multimediali con la nostra guida passo passo."
-"title": "Come tagliare l'audio in PowerPoint usando Aspose.Slides per Java&#58; una guida completa"
+"title": "Come tagliare l'audio in PowerPoint usando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/images-multimedia/trim-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -2,7 +2,7 @@
 "description": "¡Mejora tus diapositivas con Aspose.Slides para .NET! Aprende a aplicar atractivos efectos de bisel con esta guía paso a paso."
 "linktitle": "Cómo aplicar efectos de bisel a formas en diapositivas de presentaciones con Aspose.Slides"
 "second_title": "API de procesamiento de PowerPoint Aspose.Slides .NET"
-"title": "Dominando los efectos de bisel en Aspose.Slides&#58; tutorial paso a paso"
+"title": "Dominando los efectos de bisel en Aspose.Slides: tutorial paso a paso"
 "url": "/es/net/shape-effects-and-manipulation-in-slides/applying-bevel-effects-shapes/"
 "weight": 24
 ---

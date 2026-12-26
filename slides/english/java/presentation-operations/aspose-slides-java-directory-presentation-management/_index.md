@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java&#58; Master Directory & Presentation Management"
+title: "Aspose.Slides Java: Master Directory & Presentation Management"
 description: "Learn how to manage directories and create dynamic presentations using Aspose.Slides for Java. Enhance your Java projects with robust presentation features."
 date: "2025-04-17"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python için Aspose.Slides'ı kullanarak grafiklere çeşitli trend çizgileri ekleyerek sunumlarınızı nasıl geliştireceğinizi öğrenin. Dinamik, veri odaklı slaytlar oluşturmak için bu adım adım kılavuzu izleyin."
-"title": "Python için Aspose.Slides'ı Ustalaştırma&#58; Sunumlardaki Grafiklere Trend Çizgileri Ekleme"
+"title": "Python için Aspose.Slides'ı Ustalaştırma: Sunumlardaki Grafiklere Trend Çizgileri Ekleme"
 "url": "/tr/python-net/charts-graphs/aspose-slides-python-trend-lines-charts/"
 "weight": 1
 ---

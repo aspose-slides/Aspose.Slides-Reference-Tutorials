@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides Java&#58; Highlight Text in PowerPoint Using Regex"
+title: "Mastering Aspose.Slides Java: Highlight Text in PowerPoint Using Regex"
 description: "Learn to automate text highlighting in PowerPoint presentations with Aspose.Slides Java and regex. This guide covers loading, compiling patterns, applying highlights, and saving files."
 date: "2025-04-18"
 weight: 1

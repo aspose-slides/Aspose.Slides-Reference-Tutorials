@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naucz się implementować zapasowe czcionki w Aspose.Slides dla .NET dzięki naszemu kompleksowemu przewodnikowi. Zapewnij spójne renderowanie dokumentów na różnych platformach, korzystając z niestandardowych reguł zapasowych."
-"title": "Implementacja funkcji Font Fallback w Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Implementacja funkcji Font Fallback w Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

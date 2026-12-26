@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je lijnen in PowerPoint-presentaties opmaakt met Aspose.Slides voor Python. Verfraai de visuele aantrekkingskracht van je dia's met aanpasbare lijnstijlen."
-"title": "Lijnopmaak in PowerPoint onder de knie krijgen met Aspose.Slides voor Python&#58; een complete gids"
+"title": "Lijnopmaak in PowerPoint onder de knie krijgen met Aspose.Slides voor Python: een complete gids"
 "url": "/nl/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan automatizálhatod a szövegkiemelést PowerPoint-bemutatókban az Aspose.Slides Java és reguláris kifejezések segítségével. Ez az útmutató a fájlok betöltését, minták fordítását, kiemelések alkalmazását és mentését tárgyalja."
-"title": "Aspose.Slides Java elsajátítása&#58; Szöveg kiemelése PowerPointban reguláris kifejezések használatával"
+"title": "Aspose.Slides Java elsajátítása: Szöveg kiemelése PowerPointban reguláris kifejezések használatával"
 "url": "/hu/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

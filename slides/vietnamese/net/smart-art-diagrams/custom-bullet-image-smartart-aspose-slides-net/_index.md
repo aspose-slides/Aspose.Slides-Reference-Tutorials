@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng cách thiết lập hình ảnh dấu đầu dòng tùy chỉnh trong đồ họa SmartArt bằng Aspose.Slides cho .NET."
-"title": "Hình ảnh Bullet tùy chỉnh trong SmartArt sử dụng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Hình ảnh Bullet tùy chỉnh trong SmartArt sử dụng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/smart-art-diagrams/custom-bullet-image-smartart-aspose-slides-net/"
 "weight": 1
 ---

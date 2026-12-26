@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat presentasi dinamis di Java menggunakan Aspose.Slides. Panduan ini mencakup semuanya mulai dari pengaturan dan pembuatan slide hingga penataannya dengan gambar."
-"title": "Kuasai Pembuatan Presentasi Java dengan Aspose.Slides&#58; Panduan Lengkap untuk Pengembang"
+"title": "Kuasai Pembuatan Presentasi Java dengan Aspose.Slides: Panduan Lengkap untuk Pengembang"
 "url": "/id/java/getting-started/java-presentation-creation-aspose-slides-guide/"
 "weight": 1
 ---

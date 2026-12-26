@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak dynamicznie dostosowywać punkty wypunktowania w slajdach programu PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Dostosuj punkty wypunktowania w slajdach za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku, jak pobrać i wyświetlić efektywne dane wypełnienia"
+"title": "Dostosuj punkty wypunktowania w slajdach za pomocą Aspose.Slides .NET: Przewodnik krok po kroku, jak pobrać i wyświetlić efektywne dane wypełnienia"
 "url": "/pl/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

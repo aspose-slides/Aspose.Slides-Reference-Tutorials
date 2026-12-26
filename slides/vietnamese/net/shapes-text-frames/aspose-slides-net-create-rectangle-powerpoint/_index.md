@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo và tùy chỉnh hình chữ nhật trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm các thực hành cài đặt, thiết lập và mã hóa."
-"title": "Tạo hình chữ nhật trong PowerPoint bằng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo hình chữ nhật trong PowerPoint bằng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách quản lý tùy chọn mực trong quá trình xuất PDF bằng Aspose.Slides for Python. Hướng dẫn này bao gồm ẩn và hiển thị chú thích, tối ưu hóa cài đặt kết xuất và các ứng dụng thực tế."
-"title": "Kiểm soát Mực trong Xuất PDF Sử dụng Aspose.Slides cho Python&#58; Hướng dẫn Toàn diện"
+"title": "Kiểm soát Mực trong Xuất PDF Sử dụng Aspose.Slides cho Python: Hướng dẫn Toàn diện"
 "url": "/vi/python-net/images-multimedia/aspose-slides-python-ink-pdf-export-control/"
 "weight": 1
 ---

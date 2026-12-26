@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarında slayt geçişlerini nasıl uygulayacağınızı ve özelleştireceğinizi öğrenin. Sunum dinamiklerini geliştirmek isteyen geliştiriciler için mükemmeldir."
-"title": "Python için Aspose.Slides Kullanarak Ana Slayt Geçişleri&#58; Eksiksiz Bir Kılavuz"
+"title": "Python için Aspose.Slides Kullanarak Ana Slayt Geçişleri: Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/animations-transitions/mastering-slide-transitions-aspose-slides-python/"
 "weight": 1
 ---

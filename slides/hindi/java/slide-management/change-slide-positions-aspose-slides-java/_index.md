@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड्स को पुनर्गठित करना सीखें। यह मार्गदर्शिका सेटअप, कोड कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Slides for Java के साथ स्लाइड की स्थिति बदलें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java के साथ स्लाइड की स्थिति बदलें: एक व्यापक गाइड"
 "url": "/hi/java/slide-management/change-slide-positions-aspose-slides-java/"
 "weight": 1
 ---

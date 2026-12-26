@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "透過本逐步指南了解如何在 Aspose.Slides for Java 中實作和擷取巨集超連結。立即增強您的簡報的互動性。"
-"title": "在 Aspose.Slides for Java 中實作和擷取巨集超連結&#58;綜合指南"
+"title": "在 Aspose.Slides for Java 中實作和擷取巨集超連結:綜合指南"
 "url": "/zh-hant/java/vba-macros-automation/implement-retrieve-macro-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

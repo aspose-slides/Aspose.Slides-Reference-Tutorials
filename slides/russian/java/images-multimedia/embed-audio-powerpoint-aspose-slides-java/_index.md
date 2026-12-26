@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как встраивать аудио в слайды PowerPoint с помощью Aspose.Slides для Java, повышая интерактивность и профессионализм ваших презентаций."
-"title": "Встраивание аудио в PowerPoint с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Встраивание аудио в PowerPoint с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/images-multimedia/embed-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

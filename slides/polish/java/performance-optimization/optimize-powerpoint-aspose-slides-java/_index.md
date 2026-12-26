@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak usprawnić prezentacje PowerPoint, usuwając nieużywane slajdy wzorcowe i układowe za pomocą Aspose.Slides w Javie. Zwiększ wydajność, zmniejsz rozmiar pliku i popraw efektywność udostępniania."
-"title": "Optymalizacja prezentacji PowerPoint za pomocą Aspose.Slides Java&#58; Zmniejsz rozmiar pliku i popraw wydajność"
+"title": "Optymalizacja prezentacji PowerPoint za pomocą Aspose.Slides Java: Zmniejsz rozmiar pliku i popraw wydajność"
 "url": "/pl/java/performance-optimization/optimize-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come implementare e recuperare collegamenti ipertestuali macro in Aspose.Slides per Java con questa guida passo passo. Migliora l'interattività delle tue presentazioni oggi stesso."
-"title": "Implementare e recuperare collegamenti ipertestuali macro in Aspose.Slides per Java&#58; una guida completa"
+"title": "Implementare e recuperare collegamenti ipertestuali macro in Aspose.Slides per Java: una guida completa"
 "url": "/it/java/vba-macros-automation/implement-retrieve-macro-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

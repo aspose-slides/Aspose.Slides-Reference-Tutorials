@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak ukryć tytuły wykresów, osie, legendy i linie siatki za pomocą Aspose.Slides dla .NET. Dostosuj wygląd serii za pomocą znaczników i stylów linii."
-"title": "Dostosowywanie głównego wykresu w Aspose.Slides .NET&#58; Ukrywanie i ulepszanie elementów wykresu"
+"title": "Dostosowywanie głównego wykresu w Aspose.Slides .NET: Ukrywanie i ulepszanie elementów wykresu"
 "url": "/pl/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Python 中的 Aspose.Slides 函式庫有效率地將 PowerPoint 簡報轉換為 Markdown。按照本綜合指南可將其無縫整合到您的專案中。"
-"title": "如何使用 Aspose.Slides for Python 將 PowerPoint 轉換為 Markdown&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Python 將 PowerPoint 轉換為 Markdown:逐步指南"
 "url": "/zh-hant/python-net/presentation-management/convert-ppt-to-markdown-aspose-slides-python/"
 "weight": 1
 ---

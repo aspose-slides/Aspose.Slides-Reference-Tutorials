@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u efficiënt cirkeldiagrammen maakt in PowerPoint met Aspose.Slides voor .NET. Deze stapsgewijze handleiding behandelt de installatie, het maken van diagrammen en het bewerken van gegevens."
-"title": "Hoe u cirkeldiagrammen in PowerPoint maakt met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u cirkeldiagrammen in PowerPoint maakt met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/create-pie-charts-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

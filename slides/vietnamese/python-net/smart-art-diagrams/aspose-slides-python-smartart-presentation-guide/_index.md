@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Học cách nâng cao bài thuyết trình PowerPoint của bạn bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cách tạo, định dạng và tối ưu hóa hình dạng SmartArt một cách hiệu quả."
-"title": "Làm chủ SmartArt trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ SmartArt trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/smart-art-diagrams/aspose-slides-python-smartart-presentation-guide/"
 "weight": 1
 ---

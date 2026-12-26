@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड आकृतियों के उच्च-गुणवत्ता वाले पूर्ण-आकार के थंबनेल बनाने का तरीका जानें। यह मार्गदर्शिका सेटअप, कोड कार्यान्वयन और सर्वोत्तम अभ्यासों को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके पूर्ण आकार के स्लाइड थंबनेल बनाएं&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके पूर्ण आकार के स्लाइड थंबनेल बनाएं: एक संपूर्ण गाइड"
 "url": "/hi/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

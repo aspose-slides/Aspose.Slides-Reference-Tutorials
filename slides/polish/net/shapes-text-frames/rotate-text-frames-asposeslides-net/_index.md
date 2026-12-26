@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak obracać ramki tekstowe w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Obracanie ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Obracanie ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

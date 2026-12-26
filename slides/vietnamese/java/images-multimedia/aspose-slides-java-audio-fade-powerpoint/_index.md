@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thêm và tùy chỉnh thời lượng âm thanh mờ dần trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Tăng cường các slide của bạn bằng các hiệu ứng chuyển tiếp mượt mà."
-"title": "Làm chủ hiệu ứng âm thanh mờ dần trong PowerPoint với Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hiệu ứng âm thanh mờ dần trong PowerPoint với Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

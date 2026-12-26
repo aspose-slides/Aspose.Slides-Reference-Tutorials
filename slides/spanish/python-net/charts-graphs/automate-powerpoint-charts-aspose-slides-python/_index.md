@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a automatizar y mejorar la manipulación de gráficos en presentaciones de PowerPoint con Aspose.Slides para Python. Optimice su flujo de trabajo de visualización de datos sin esfuerzo."
-"title": "Automatizar gráficos de PowerPoint con Aspose.Slides en Python&#58; una guía completa"
+"title": "Automatizar gráficos de PowerPoint con Aspose.Slides en Python: una guía completa"
 "url": "/es/python-net/charts-graphs/automate-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 將 Excel 資料整合到您的 PowerPoint 簡報中。建立連結到外部工作簿的動態圖表並提升資料呈現效果。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中建立外部工作簿圖表&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中建立外部工作簿圖表:綜合指南"
 "url": "/zh-hant/python-net/charts-graphs/aspose-slides-python-external-workbook-charts-powerpoint/"
 "weight": 1
 ---

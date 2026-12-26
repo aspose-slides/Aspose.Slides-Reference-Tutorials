@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a exportar expresiones matemáticas como MathML con Aspose.Slides para .NET. Esta guía abarca la configuración, la implementación del código y las aplicaciones prácticas."
-"title": "Cómo exportar MathML desde presentaciones con Aspose.Slides .NET&#58; guía paso a paso"
+"title": "Cómo exportar MathML desde presentaciones con Aspose.Slides .NET: guía paso a paso"
 "url": "/es/net/export-conversion/export-mathml-asposeslides-net-guide/"
 "weight": 1
 ---

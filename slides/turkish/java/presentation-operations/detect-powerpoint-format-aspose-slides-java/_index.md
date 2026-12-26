@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak çeşitli PowerPoint formatlarını nasıl algılayıp yöneteceğinizi öğrenin. Uyumluluğu sağlayın ve belge işleme süreçlerinizi kolaylaştırın."
-"title": "Java&#58;da Aspose.Slides ile PowerPoint Formatlarını Algılama Geliştiricinin Kılavuzu"
+"title": "Java:da Aspose.Slides ile PowerPoint Formatlarını Algılama Geliştiricinin Kılavuzu"
 "url": "/tr/java/presentation-operations/detect-powerpoint-format-aspose-slides-java/"
 "weight": 1
 ---

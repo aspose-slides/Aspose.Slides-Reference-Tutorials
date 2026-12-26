@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang HTML bằng Aspose.Slides for Python, với tùy chọn nhúng hình ảnh. Hoàn hảo để tăng cường khả năng truy cập web và chia sẻ slide trực tuyến."
-"title": "Chuyển đổi PowerPoint sang HTML bằng Aspose.Slides cho Python&#58; Có hoặc không có hình ảnh nhúng"
+"title": "Chuyển đổi PowerPoint sang HTML bằng Aspose.Slides cho Python: Có hoặc không có hình ảnh nhúng"
 "url": "/vi/python-net/presentation-management/convert-powerpoint-html-aspose-slides-python/"
 "weight": 1
 ---

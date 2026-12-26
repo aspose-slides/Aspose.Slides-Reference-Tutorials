@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách bảo mật bài thuyết trình PowerPoint của bạn bằng Java và Aspose.Slides, bao gồm quản lý thư mục và mã hóa mật khẩu. Lý tưởng để bảo vệ dữ liệu nhạy cảm."
-"title": "Bảo mật bài thuyết trình PowerPoint trong Java&#58; Quản lý thư mục và mã hóa mật khẩu với Aspose.Slides"
+"title": "Bảo mật bài thuyết trình PowerPoint trong Java: Quản lý thư mục và mã hóa mật khẩu với Aspose.Slides"
 "url": "/vi/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 사용자 지정 문서 속성을 효율적으로 관리하고 PowerPoint 프레젠테이션을 개선하는 방법을 알아보세요. 원활한 통합 및 관리를 위한 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Slides for .NET에서 사용자 정의 문서 속성 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET에서 사용자 정의 문서 속성 마스터하기: 종합 가이드"
 "url": "/ko/net/custom-properties-metadata/mastering-custom-properties-aspose-slides-net/"
 "weight": 1
 ---

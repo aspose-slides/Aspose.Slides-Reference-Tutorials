@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Изучите расширенное управление презентациями с Aspose.Slides для Java. Автоматизируйте создание слайдов, управляйте каталогами и эффективно настраивайте текст."
-"title": "Мастер Aspose.Slides Java&#58; Продвинутые методы презентации и управления текстом"
+"title": "Мастер Aspose.Slides Java: Продвинутые методы презентации и управления текстом"
 "url": "/ru/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

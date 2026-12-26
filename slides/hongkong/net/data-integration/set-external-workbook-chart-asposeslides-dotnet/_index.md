@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何透過將外部 Excel 資料與 Aspose.Slides for .NET 連結來增強簡報。本指南將指導您設定、配置和實施動態圖表。"
-"title": "如何在 Aspose.Slides .NET 中為圖表設定外部工作簿&#58;逐步指南"
+"title": "如何在 Aspose.Slides .NET 中為圖表設定外部工作簿:逐步指南"
 "url": "/zh-hant/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

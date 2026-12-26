@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u animatie-effecten uit PowerPoint-presentaties kunt laden en ophalen met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Hoe Aspose.Slides voor .NET te gebruiken&#58; Animatie-effecten laden en ophalen in PowerPoint-presentaties"
+"title": "Hoe Aspose.Slides voor .NET te gebruiken: Animatie-effecten laden en ophalen in PowerPoint-presentaties"
 "url": "/nl/net/animations-transitions/implement-aspose-slides-net-load-retrieve-animation-effects/"
 "weight": 1
 ---

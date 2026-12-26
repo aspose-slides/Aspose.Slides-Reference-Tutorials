@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-notities naadloos naar HTML kunt converteren met Aspose.Slides voor .NET. Hiermee verbetert u de toegankelijkheid van documenten en het publiceren op internet."
-"title": "Converteer PowerPoint-notities naar HTML met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Converteer PowerPoint-notities naar HTML met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/presentation-operations/render-powerpoint-notes-html-aspose-slides-net/"
 "weight": 1
 ---

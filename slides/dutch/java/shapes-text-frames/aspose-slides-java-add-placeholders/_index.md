@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u tijdelijke aanduidingen voor inhoud, grafieken, tabellen en tekst toevoegt aan Java-dia's met Aspose.Slides. Deze handleiding behandelt de installatie, codevoorbeelden en best practices."
-"title": "Voeg tijdelijke aanduidingen toe aan Java-dia's met Aspose.Slides&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Voeg tijdelijke aanduidingen toe aan Java-dia's met Aspose.Slides: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

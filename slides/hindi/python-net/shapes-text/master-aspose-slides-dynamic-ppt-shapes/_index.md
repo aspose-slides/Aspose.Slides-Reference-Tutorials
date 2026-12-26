@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python का उपयोग करके अपने PowerPoint स्लाइड पर गतिशील आकृतियाँ बनाना और उन्हें स्टाइल करना सीखें। कस्टम फ़िल, लाइन और टेक्स्ट के साथ प्रेजेंटेशन को बेहतर बनाएँ।"
-"title": "गतिशील पावरपॉइंट आकृतियों के लिए मास्टर Aspose.Slides&#58; पायथन में स्लाइड बनाएं और स्टाइल करें"
+"title": "गतिशील पावरपॉइंट आकृतियों के लिए मास्टर Aspose.Slides: पायथन में स्लाइड बनाएं और स्टाइल करें"
 "url": "/hi/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Load External Fonts in Java Using Aspose.Slides&#58; A Step-by-Step Guide"
+title: "How to Load External Fonts in Java Using Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to load custom fonts into your Java presentations using Aspose.Slides. This guide covers setup, implementation, and best practices for enhancing your presentation's visual appeal."
 date: "2025-04-18"
 weight: 1

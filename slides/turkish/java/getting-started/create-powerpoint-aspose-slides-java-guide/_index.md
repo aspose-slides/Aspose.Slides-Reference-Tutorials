@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java için Aspose.Slides kullanarak dinamik sunumlar oluşturmayı öğrenin. Bu kılavuz, kurulumu, slayt özelleştirmesini ve PPTX formatında kaydetmeyi kapsar."
-"title": "Aspose.Slides for Java ile PowerPoint Oluşturmada Ustalaşın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Java ile PowerPoint Oluşturmada Ustalaşın: Adım Adım Kılavuz"
 "url": "/tr/java/getting-started/create-powerpoint-aspose-slides-java-guide/"
 "weight": 1
 ---

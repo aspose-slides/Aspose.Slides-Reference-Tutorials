@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Automation&#58; Create and Customize Presentations using Aspose.Slides for .NET"
+title: "Master PowerPoint Automation: Create and Customize Presentations using Aspose.Slides for .NET"
 description: "Learn how to automate PowerPoint presentations with Aspose.Slides for .NET. This tutorial guides you through creating, customizing, and saving slides efficiently."
 date: "2025-04-15"
 weight: 1

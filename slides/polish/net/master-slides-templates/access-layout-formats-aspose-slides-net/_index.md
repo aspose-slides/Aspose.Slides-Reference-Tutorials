@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak skutecznie uzyskiwać dostęp i manipulować slajdami układu za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje formaty wypełnienia, formaty linii i zawiera praktyczne przykłady."
-"title": "Dostęp do formatów układu w .NET za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Dostęp do formatów układu w .NET za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/net/master-slides-templates/access-layout-formats-aspose-slides-net/"
 "weight": 1
 ---

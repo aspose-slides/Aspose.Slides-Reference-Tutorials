@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come incorporare i font nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python per garantire una visualizzazione coerente dei font su tutti i dispositivi."
-"title": "Incorporare i font in PowerPoint utilizzando Aspose.Slides Python&#58; una guida passo passo"
+"title": "Incorporare i font in PowerPoint utilizzando Aspose.Slides Python: una guida passo passo"
 "url": "/it/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

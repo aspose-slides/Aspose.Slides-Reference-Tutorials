@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как создавать и настраивать потрясающие диаграммы с помощью Aspose.Slides для Python. Следуйте этому пошаговому руководству для эффективной визуализации данных в презентациях."
-"title": "Создание диаграмм на Python с помощью Aspose.Slides&#58; Подробное руководство"
+"title": "Создание диаграмм на Python с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/python-net/charts-graphs/creating-charts-aspose-slides-python/"
 "weight": 1
 ---

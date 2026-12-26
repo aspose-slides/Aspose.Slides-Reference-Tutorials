@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie Diagrammdaten in PowerPoint-Präsentationen mit Aspose.Slides .NET dynamisch aktualisieren. Folgen Sie dieser Schritt-für-Schritt-Anleitung für eine nahtlose Integration."
-"title": "So legen Sie mit Aspose.Slides .NET einen Datenbereich in einem Diagramm fest&#58; Eine umfassende Anleitung"
+"title": "So legen Sie mit Aspose.Slides .NET einen Datenbereich in einem Diagramm fest: Eine umfassende Anleitung"
 "url": "/de/net/charts-graphs/set-data-range-chart-aspose-slides-net/"
 "weight": 1
 ---

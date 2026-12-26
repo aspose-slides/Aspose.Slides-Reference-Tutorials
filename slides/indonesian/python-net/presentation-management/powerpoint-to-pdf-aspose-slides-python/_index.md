@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke PDF yang sesuai menggunakan Aspose.Slides untuk Python, memastikan aksesibilitas dan penyimpanan jangka panjang."
-"title": "Kuasai Konversi PowerPoint ke PDF dengan Aspose.Slides untuk Python&#58; Pastikan Kepatuhan dan Aksesibilitas"
+"title": "Kuasai Konversi PowerPoint ke PDF dengan Aspose.Slides untuk Python: Pastikan Kepatuhan dan Aksesibilitas"
 "url": "/id/python-net/presentation-management/powerpoint-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

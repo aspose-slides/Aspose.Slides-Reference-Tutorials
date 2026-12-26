@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động hóa và sửa đổi hình dạng PowerPoint bằng Aspose.Slides cho .NET. Làm chủ nghệ thuật tự động hóa bản trình bày với hướng dẫn chuyên sâu này."
-"title": "Tự động hóa các hình dạng PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa các hình dạng PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/shapes-text-frames/automate-powerpoint-shapes-aspose-slides-net/"
 "weight": 1
 ---

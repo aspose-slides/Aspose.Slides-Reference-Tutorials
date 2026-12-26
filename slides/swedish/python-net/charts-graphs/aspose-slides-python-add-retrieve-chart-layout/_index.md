@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Lär dig hur du programmatiskt lägger till och hämtar diagramlayoutdimensioner med Aspose.Slides för Python. Förbättra dina presentationer med dynamiska diagram."
-"title": "Behärska Aspose.Slides för Python &#5; Lägg till och hämta diagramlayoutdimensioner"
+"title": "Behärska Aspose.Slides för Python: Lägg till och hämta diagramlayoutdimensioner"
 "url": "/sv/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách lưu bài thuyết trình PowerPoint một cách an toàn mà không cần siêu liên kết JavaScript bằng Aspose.Slides cho .NET, đảm bảo chia sẻ tài liệu an toàn."
-"title": "Bảo mật bài thuyết trình PowerPoint&#58; Xóa liên kết JavaScript bằng Aspose.Slides cho .NET"
+"title": "Bảo mật bài thuyết trình PowerPoint: Xóa liên kết JavaScript bằng Aspose.Slides cho .NET"
 "url": "/vi/net/presentation-operations/save-pptx-no-javascript-links-aspose-slides-net/"
 "weight": 1
 ---

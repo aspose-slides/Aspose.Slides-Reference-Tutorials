@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用中斷令牌在 Aspose.Slides for Java 中優雅地處理中斷。透過我們的綜合指南優化效能並改善使用者體驗。"
-"title": "Aspose.Slides Java&#58;實作中斷令牌以實現優雅的任務管理"
+"title": "Aspose.Slides Java:實作中斷令牌以實現優雅的任務管理"
 "url": "/zh-hant/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

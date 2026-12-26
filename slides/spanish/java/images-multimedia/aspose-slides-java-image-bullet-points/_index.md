@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a usar imágenes como viñetas con Aspose.Slides para Java. Esta guía explica cómo configurar, implementar y guardar presentaciones eficazmente."
-"title": "Agregar viñetas de imágenes en Aspose.Slides para Java&#58; una guía completa"
+"title": "Agregar viñetas de imágenes en Aspose.Slides para Java: una guía completa"
 "url": "/es/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

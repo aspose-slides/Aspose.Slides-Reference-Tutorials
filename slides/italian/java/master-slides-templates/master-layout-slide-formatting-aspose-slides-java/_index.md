@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Impara a migliorare le diapositive delle tue presentazioni utilizzando Aspose.Slides per Java. Accedi e modifica i formati di riempimento e linea in modo programmatico con questa guida completa."
-"title": "Formattazione delle diapositive del layout principale in Aspose.Slides Java&#58; accesso e modifica dei formati di riempimento e linea"
+"title": "Formattazione delle diapositive del layout principale in Aspose.Slides Java: accesso e modifica dei formati di riempimento e linea"
 "url": "/it/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

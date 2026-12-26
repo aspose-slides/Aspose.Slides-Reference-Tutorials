@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyorot teks dalam presentasi PowerPoint dengan Aspose.Slides for .NET. Panduan ini mencakup pengaturan, contoh kode, dan aplikasi praktis."
-"title": "Cara Menyorot Teks di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyorot Teks di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/highlight-text-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

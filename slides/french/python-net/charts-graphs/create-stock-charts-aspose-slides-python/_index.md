@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à créer des graphiques boursiers efficaces avec la bibliothèque Aspose.Slides pour Python. Ce guide couvre l'installation, la personnalisation des graphiques et les applications pratiques."
-"title": "Créez des graphiques boursiers en Python avec Aspose.Slides &#58; un guide étape par étape"
+"title": "Créez des graphiques boursiers en Python avec Aspose.Slides: un guide étape par étape"
 "url": "/fr/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

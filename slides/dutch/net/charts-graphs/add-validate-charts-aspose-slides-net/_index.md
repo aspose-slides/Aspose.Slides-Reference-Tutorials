@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u grafieken toevoegt en valideert in uw PowerPoint-presentaties met Aspose.Slides voor .NET. Leer dynamische grafiekintegratie met deze stapsgewijze handleiding."
-"title": "Grafieken toevoegen en valideren in PowerPoint met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Grafieken toevoegen en valideren in PowerPoint met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

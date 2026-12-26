@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a rotar los títulos de los ejes de los gráficos en PowerPoint con Aspose.Slides para Java. Mejore la legibilidad y la estética de sus presentaciones con esta detallada guía paso a paso."
-"title": "Cómo rotar los títulos de los ejes de un gráfico en PowerPoint con Aspose Slides para Java&#58; guía paso a paso"
+"title": "Cómo rotar los títulos de los ejes de un gráfico en PowerPoint con Aspose Slides para Java: guía paso a paso"
 "url": "/es/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak programově vytvářet dynamické prezentace pomocí Aspose.Slides pro .NET. Tato příručka se zabývá nastavením, vytvářením snímků a pokročilým formátováním."
-"title": "Zvládnutí tvorby slidů v .NET s Aspose.Slides&#58; Komplexní průvodce"
+"title": "Zvládnutí tvorby slidů v .NET s Aspose.Slides: Komplexní průvodce"
 "url": "/cs/net/slide-management/mastering-slide-creation-net-aspose-slides/"
 "weight": 1
 ---

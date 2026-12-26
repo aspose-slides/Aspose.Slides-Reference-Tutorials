@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak łączyć i dodawać kształty dynamicznie za pomocą Aspose.Slides dla .NET. Ulepsz swoje prezentacje dzięki precyzyjnym połączeniom kształtów."
-"title": "Łączenie kształtów w Aspose.Slides .NET&#58; Dynamiczne techniki prezentacji"
+"title": "Łączenie kształtów w Aspose.Slides .NET: Dynamiczne techniki prezentacji"
 "url": "/pl/net/shapes-text-frames/dynamic-presentations-aspose-slides-net-connect-shapes/"
 "weight": 1
 ---

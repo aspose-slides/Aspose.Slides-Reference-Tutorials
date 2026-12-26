@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u presentaties efficiënt laadt en converteert met Aspose.Slides voor Java. Stroomlijn uw workflow door presentatietaken te automatiseren."
-"title": "Master presentatiebeheer&#58; presentaties laden en converteren met Aspose.Slides voor Java"
+"title": "Master presentatiebeheer: presentaties laden en converteren met Aspose.Slides voor Java"
 "url": "/nl/java/presentation-operations/aspose-slides-java-load-convert-presentations/"
 "weight": 1
 ---

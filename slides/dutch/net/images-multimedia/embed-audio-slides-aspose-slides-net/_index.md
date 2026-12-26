@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u naadloos audio in PowerPoint-dia's kunt insluiten met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Audio in dia's insluiten met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Audio in dia's insluiten met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-multimedia/embed-audio-slides-aspose-slides-net/"
 "weight": 1
 ---

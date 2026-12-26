@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को नोट्स के साथ उच्च-गुणवत्ता वाली TIFF छवियों में परिवर्तित करना सीखें। इष्टतम रूपांतरण सेटिंग्स और समस्या निवारण युक्तियों के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Slides for Java का उपयोग करके नोट्स के साथ PowerPoint को TIFF में बदलें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके नोट्स के साथ PowerPoint को TIFF में बदलें: एक व्यापक गाइड"
 "url": "/hi/java/export-conversion/convert-powerpoint-to-tiff-notes-aspose-slides-java/"
 "weight": 1
 ---

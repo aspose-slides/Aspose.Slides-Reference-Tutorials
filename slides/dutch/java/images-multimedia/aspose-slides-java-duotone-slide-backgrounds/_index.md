@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je Aspose.Slides voor Java gebruikt om aangepaste afbeeldingen en stijlvolle duotooneffecten als dia-achtergrond toe te voegen. Perfectioneer je presentatievaardigheden met deze uitgebreide gids."
-"title": "Master Aspose.Slides Java&#58; verbeter dia's met duotone achtergrondeffecten"
+"title": "Master Aspose.Slides Java: verbeter dia's met duotone achtergrondeffecten"
 "url": "/nl/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

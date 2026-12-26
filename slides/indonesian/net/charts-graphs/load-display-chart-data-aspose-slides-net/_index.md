@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara memuat, mengakses, dan menampilkan titik data bagan secara terprogram dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup contoh instalasi, penyiapan, dan kode."
-"title": "Memuat dan Menampilkan Data Bagan Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Memuat dan Menampilkan Data Bagan Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/load-display-chart-data-aspose-slides-net/"
 "weight": 1
 ---

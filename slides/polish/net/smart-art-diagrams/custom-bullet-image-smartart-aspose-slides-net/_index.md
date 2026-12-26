@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak ulepszyć prezentacje programu PowerPoint, ustawiając niestandardowe obrazy punktorów w grafikach SmartArt przy użyciu Aspose.Slides dla platformy .NET."
-"title": "Niestandardowy obraz punktora w SmartArt przy użyciu Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Niestandardowy obraz punktora w SmartArt przy użyciu Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/smart-art-diagrams/custom-bullet-image-smartart-aspose-slides-net/"
 "weight": 1
 ---

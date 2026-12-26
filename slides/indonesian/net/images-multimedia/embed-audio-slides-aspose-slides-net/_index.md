@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyematkan audio ke slide PowerPoint dengan mudah menggunakan Aspose.Slides for .NET. Panduan ini mencakup instalasi, implementasi, dan aplikasi praktis."
-"title": "Menyisipkan Audio dalam Slide Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menyisipkan Audio dalam Slide Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-multimedia/embed-audio-slides-aspose-slides-net/"
 "weight": 1
 ---

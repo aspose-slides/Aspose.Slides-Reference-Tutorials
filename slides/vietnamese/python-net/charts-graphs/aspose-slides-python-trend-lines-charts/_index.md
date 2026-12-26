@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình của bạn bằng cách thêm nhiều đường xu hướng khác nhau vào biểu đồ bằng Aspose.Slides for Python. Làm theo hướng dẫn từng bước này để tạo các slide động, dựa trên dữ liệu."
-"title": "Làm chủ Aspose.Slides cho Python&#58; Thêm Đường xu hướng vào Biểu đồ trong Bài thuyết trình"
+"title": "Làm chủ Aspose.Slides cho Python: Thêm Đường xu hướng vào Biểu đồ trong Bài thuyết trình"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-trend-lines-charts/"
 "weight": 1
 ---

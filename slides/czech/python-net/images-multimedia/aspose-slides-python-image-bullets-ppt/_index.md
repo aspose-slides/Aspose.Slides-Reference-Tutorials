@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Naučte se, jak přidávat obrázkové odrážky do prezentací v PowerPointu pomocí Aspose.Slides pro Python. Tato příručka se zabývá instalací, nastavením a praktickými případy použití."
-"title": "Aspose.Slides Python&#58; Jak přidat odrážky obrázků do prezentací PowerPoint"
+"title": "Aspose.Slides Python: Jak přidat odrážky obrázků do prezentací PowerPoint"
 "url": "/cs/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

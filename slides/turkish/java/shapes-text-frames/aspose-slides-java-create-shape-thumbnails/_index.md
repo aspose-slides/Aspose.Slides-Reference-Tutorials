@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint slaytlarından şekil küçük resimlerinin nasıl oluşturulacağını öğrenin. Bu adım adım kılavuz, kurulumu, uygulamayı ve pratik uygulamaları kapsar."
-"title": "Java'da Aspose.Slides ile Şekil Küçük Resimleri Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Java'da Aspose.Slides ile Şekil Küçük Resimleri Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-create-shape-thumbnails/"
 "weight": 1
 ---

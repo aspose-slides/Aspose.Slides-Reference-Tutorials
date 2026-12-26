@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java Tutorial&#58; Setup, Slide Formatting & Document Management"
+title: "Aspose.Slides Java Tutorial: Setup, Slide Formatting & Document Management"
 description: "Learn how to set up Aspose.Slides for Java to manage document directories, initialize presentations, and format slides efficiently. Streamline your presentation creation process."
 date: "2025-04-18"
 weight: 1

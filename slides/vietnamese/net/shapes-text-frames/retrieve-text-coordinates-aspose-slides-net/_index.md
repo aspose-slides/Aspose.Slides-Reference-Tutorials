@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng cách lấy tọa độ phần văn bản với Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách Lấy Tọa Độ Phần Văn Bản Sử Dụng Aspose.Slides .NET&#58; Hướng Dẫn Toàn Diện"
+"title": "Cách Lấy Tọa Độ Phần Văn Bản Sử Dụng Aspose.Slides .NET: Hướng Dẫn Toàn Diện"
 "url": "/vi/net/shapes-text-frames/retrieve-text-coordinates-aspose-slides-net/"
 "weight": 1
 ---

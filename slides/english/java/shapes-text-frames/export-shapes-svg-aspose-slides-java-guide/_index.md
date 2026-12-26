@@ -1,5 +1,5 @@
 ---
-title: "How to Export Shapes as SVG Using Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "How to Export Shapes as SVG Using Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to efficiently export PowerPoint shapes into SVG files using Aspose.Slides for Java, enhancing your web and presentation projects."
 date: "2025-04-17"
 weight: 1

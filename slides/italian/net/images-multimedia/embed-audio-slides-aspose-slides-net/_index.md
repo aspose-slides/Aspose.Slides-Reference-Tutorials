@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come integrare perfettamente l'audio nelle diapositive di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra installazione, implementazione e applicazioni pratiche."
-"title": "Incorporare l'audio nelle diapositive utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Incorporare l'audio nelle diapositive utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/images-multimedia/embed-audio-slides-aspose-slides-net/"
 "weight": 1
 ---

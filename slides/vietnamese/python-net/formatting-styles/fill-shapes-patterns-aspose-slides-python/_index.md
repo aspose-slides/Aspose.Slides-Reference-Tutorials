@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tô hình dạng bằng các mẫu bằng Aspose.Slides cho Python. Hướng dẫn toàn diện này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Điền hình dạng bằng các mẫu trong Aspose.Slides cho Python&#58; Hướng dẫn đầy đủ để cải thiện bài thuyết trình"
+"title": "Điền hình dạng bằng các mẫu trong Aspose.Slides cho Python: Hướng dẫn đầy đủ để cải thiện bài thuyết trình"
 "url": "/vi/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

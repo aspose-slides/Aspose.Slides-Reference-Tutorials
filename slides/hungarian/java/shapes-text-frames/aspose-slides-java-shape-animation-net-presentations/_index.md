@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan hozhatsz létre és animálhatsz alakzatokat .NET prezentációkban az Aspose.Slides for Java használatával. Ez az útmutató mindent lefed a beállítástól a haladó animációkig."
-"title": "Aspose.Slides elsajátítása Java-ban&#58; Alakzatok létrehozása és animálása .NET prezentációkban"
+"title": "Aspose.Slides elsajátítása Java-ban: Alakzatok létrehozása és animálása .NET prezentációkban"
 "url": "/hu/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

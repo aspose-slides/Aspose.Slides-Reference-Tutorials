@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u tabellen in PowerPoint-presentaties kunt maken en opmaken met Aspose.Slides voor Java. Deze handleiding behandelt alles van installatie tot geavanceerde tabelmanipulatie."
-"title": "Tabellen maken en opmaken in PowerPoint met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "Tabellen maken en opmaken in PowerPoint met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/tables/create-format-tables-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "学习如何使用 Aspose.Slides 在 Java 演示文稿中创建目录并添加矩形形状。本分步指南涵盖先决条件、实现方法和最佳实践。"
-"title": "Java&#58; 使用 Aspose.Slides 创建目录并添加矩形形状 | 综合指南"
+"title": "Java: 使用 Aspose.Slides 创建目录并添加矩形形状 | 综合指南"
 "url": "/zh/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

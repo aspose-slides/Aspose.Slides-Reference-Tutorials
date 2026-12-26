@@ -1,5 +1,5 @@
 ---
-title: "PowerPoint Automation with Aspose.Slides for .NET&#58; Create Dynamic Slides Programmatically"
+title: "PowerPoint Automation with Aspose.Slides for .NET: Create Dynamic Slides Programmatically"
 description: "Master PowerPoint automation using Aspose.Slides for .NET. Learn how to create, customize, and save dynamic slides with text and shapes in your presentations."
 date: "2025-04-16"
 weight: 1

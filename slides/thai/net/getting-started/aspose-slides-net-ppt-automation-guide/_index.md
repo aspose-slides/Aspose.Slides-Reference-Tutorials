@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการสร้างการนำเสนอ PowerPoint อัตโนมัติด้วย Aspose.Slides สำหรับ .NET บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการสร้าง ปรับแต่ง และบันทึกสไลด์อย่างมีประสิทธิภาพ"
-"title": "เชี่ยวชาญการสร้าง PowerPoint แบบอัตโนมัติ&#58; สร้างและปรับแต่งการนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET"
+"title": "เชี่ยวชาญการสร้าง PowerPoint แบบอัตโนมัติ: สร้างและปรับแต่งการนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET"
 "url": "/th/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

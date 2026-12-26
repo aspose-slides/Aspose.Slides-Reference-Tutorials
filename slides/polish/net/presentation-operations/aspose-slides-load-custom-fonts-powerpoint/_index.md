@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zachować spójność marki, ładując niestandardowe czcionki w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem, aby skutecznie zintegrować określone ustawienia czcionek."
-"title": "Wczytaj prezentacje PowerPoint z niestandardowymi czcionkami za pomocą Aspose.Slides dla .NET&#58; Kompletny przewodnik"
+"title": "Wczytaj prezentacje PowerPoint z niestandardowymi czcionkami za pomocą Aspose.Slides dla .NET: Kompletny przewodnik"
 "url": "/pl/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

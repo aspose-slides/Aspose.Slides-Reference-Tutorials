@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Java PowerPoint-Präsentationen laden und in skalierbare Vektorgrafiken (SVG) konvertieren, um eine nahtlose Webintegration zu gewährleisten. Meistern Sie das Laden, Exportieren und die individuelle Formatierung von Folien."
-"title": "Aspose.Slides Java-Tutorial&#58; Konvertieren Sie PPTX in SVG für die Webintegration"
+"title": "Aspose.Slides Java-Tutorial: Konvertieren Sie PPTX in SVG für die Webintegration"
 "url": "/de/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

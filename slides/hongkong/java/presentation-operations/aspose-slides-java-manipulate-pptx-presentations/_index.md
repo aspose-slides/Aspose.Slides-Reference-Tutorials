@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "學習使用 Aspose.Slides Java 載入、操作和儲存 PowerPoint 簡報。透過我們的逐步指南有效地掌握簡報操作。"
-"title": "使用 Aspose.Slides Java 掌握 PowerPoint 操作&#58;簡報操作綜合指南"
+"title": "使用 Aspose.Slides Java 掌握 PowerPoint 操作:簡報操作綜合指南"
 "url": "/zh-hant/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/"
 "weight": 1
 ---

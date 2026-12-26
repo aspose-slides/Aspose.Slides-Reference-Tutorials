@@ -1,5 +1,5 @@
 ---
-title: "Rotate Shapes in PowerPoint Using Aspose.Slides for .NET&#58; A Complete Guide"
+title: "Rotate Shapes in PowerPoint Using Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to rotate shapes in PowerPoint presentations using Aspose.Slides for .NET with this step-by-step guide. Enhance your slides effortlessly."
 date: "2025-04-16"
 weight: 1

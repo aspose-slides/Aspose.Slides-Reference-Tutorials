@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menyesuaikan spasi baris dalam presentasi PowerPoint dengan Aspose.Slides untuk Java. Tingkatkan keterbacaan dan daya tarik visual slide Anda dengan panduan langkah demi langkah ini."
-"title": "Menguasai Spasi Baris di PowerPoint menggunakan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Menguasai Spasi Baris di PowerPoint menggunakan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

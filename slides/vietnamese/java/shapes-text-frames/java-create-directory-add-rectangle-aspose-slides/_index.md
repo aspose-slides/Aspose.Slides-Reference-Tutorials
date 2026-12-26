@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo thư mục và thêm hình chữ nhật vào bài thuyết trình Java bằng Aspose.Slides. Hướng dẫn từng bước này bao gồm các điều kiện tiên quyết, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Java&#58; Tạo thư mục & Thêm hình chữ nhật bằng Aspose.Slides | Hướng dẫn toàn diện"
+"title": "Java: Tạo thư mục & Thêm hình chữ nhật bằng Aspose.Slides | Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak harici yazı tiplerini yükleyerek sunumlarınızı nasıl geliştireceğinizi öğrenin. Bu kılavuz kurulum, entegrasyon ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for .NET Kullanarak Sunumlara Harici Yazı Tipleri Nasıl Yüklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak Sunumlara Harici Yazı Tipleri Nasıl Yüklenir: Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/load-external-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

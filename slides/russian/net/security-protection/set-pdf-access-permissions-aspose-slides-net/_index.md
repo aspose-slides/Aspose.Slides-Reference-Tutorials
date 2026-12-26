@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как установить разрешения доступа и защиту паролем для PDF-файлов, созданных из презентаций PowerPoint с помощью Aspose.Slides для .NET. Защитите свои документы с легкостью."
-"title": "Установите разрешения на доступ к PDF-файлам в Aspose.Slides для .NET&#58; Защитите свои документы"
+"title": "Установите разрешения на доступ к PDF-файлам в Aspose.Slides для .NET: Защитите свои документы"
 "url": "/ru/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

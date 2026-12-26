@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как автоматизировать выравнивание фигур в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает эффективное управление слайдами и групповыми фигурами."
-"title": "Мастер выравнивания фигур в PowerPoint с использованием Aspose.Slides для .NET&#58; Руководство разработчика"
+"title": "Мастер выравнивания фигур в PowerPoint с использованием Aspose.Slides для .NET: Руководство разработчика"
 "url": "/ru/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

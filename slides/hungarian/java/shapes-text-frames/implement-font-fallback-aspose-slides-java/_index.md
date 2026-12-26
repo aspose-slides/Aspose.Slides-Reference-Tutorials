@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan valósíthatsz meg betűtípus-tartalék szabályokat az Aspose.Slides for Java használatával, hogy többnyelvű prezentációid helyesen jelenjenek meg a különböző rendszereken."
-"title": "Betűtípus-tartalék implementálása az Aspose.Slides Java-ban&#58; Átfogó útmutató többnyelvű prezentációkhoz"
+"title": "Betűtípus-tartalék implementálása az Aspose.Slides Java-ban: Átfogó útmutató többnyelvű prezentációkhoz"
 "url": "/hu/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

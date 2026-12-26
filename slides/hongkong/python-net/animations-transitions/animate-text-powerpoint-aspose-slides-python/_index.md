@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中為文字製作動畫，並透過動態效果增強您的簡報。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中為文字製作動畫&#58;逐步指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中為文字製作動畫:逐步指南"
 "url": "/zh-hant/python-net/animations-transitions/animate-text-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

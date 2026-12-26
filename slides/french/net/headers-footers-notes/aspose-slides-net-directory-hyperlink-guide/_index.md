@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Découvrez comment automatiser les présentations PowerPoint avec Aspose.Slides pour .NET, y compris la configuration des répertoires et la gestion des hyperliens."
-"title": "Aspose.Slides .NET &#58; Maîtriser les fonctionnalités de répertoire et d'hyperlien dans les présentations"
+"title": "Aspose.Slides .NET: Maîtriser les fonctionnalités de répertoire et d'hyperlien dans les présentations"
 "url": "/fr/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

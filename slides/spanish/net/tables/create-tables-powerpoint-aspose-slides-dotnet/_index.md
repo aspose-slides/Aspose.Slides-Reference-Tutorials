@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a crear y personalizar tablas en presentaciones de PowerPoint usando Aspose.Slides para .NET con esta guía paso a paso."
-"title": "Cómo crear tablas en PowerPoint con Aspose.Slides para .NET&#58; guía completa"
+"title": "Cómo crear tablas en PowerPoint con Aspose.Slides para .NET: guía completa"
 "url": "/es/net/tables/create-tables-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

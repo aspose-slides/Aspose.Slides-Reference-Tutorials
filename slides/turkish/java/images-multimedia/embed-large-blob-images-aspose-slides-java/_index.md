@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java'yı kullanarak büyük görselleri sunumlara etkili bir şekilde nasıl yerleştireceğinizi, bellek kullanımını nasıl optimize edeceğinizi ve sunum kalitenizi nasıl artıracağınızı öğrenin."
-"title": "Aspose.Slides for Java Kullanarak Sunulara Büyük Resimler Gömün&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak Sunulara Büyük Resimler Gömün: Tam Bir Kılavuz"
 "url": "/tr/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

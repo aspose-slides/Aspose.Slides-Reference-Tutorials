@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Python để thiết lập các thuộc tính phông chữ văn bản như in đậm, in nghiêng và màu sắc trong bản trình bày PowerPoint. Cải thiện các slide của bạn bằng các kỹ thuật tùy chỉnh mạnh mẽ này."
-"title": "Master Aspose.Slides cho Python&#58; Cách thiết lập thuộc tính phông chữ văn bản trong bản trình bày PowerPoint"
+"title": "Master Aspose.Slides cho Python: Cách thiết lập thuộc tính phông chữ văn bản trong bản trình bày PowerPoint"
 "url": "/vi/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

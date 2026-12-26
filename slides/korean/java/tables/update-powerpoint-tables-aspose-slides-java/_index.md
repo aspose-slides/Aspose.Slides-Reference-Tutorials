@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 표를 프로그래밍 방식으로 업데이트하는 방법을 알아보세요. 이 가이드에서는 프레젠테이션 로드, 슬라이드 및 표 접근, 콘텐츠 업데이트, 변경 사항의 효율적인 저장 방법을 다룹니다."
-"title": "Java에서 Aspose.Slides를 사용하여 PowerPoint 표 업데이트하기&#58; 포괄적인 가이드"
+"title": "Java에서 Aspose.Slides를 사용하여 PowerPoint 표 업데이트하기: 포괄적인 가이드"
 "url": "/ko/java/tables/update-powerpoint-tables-aspose-slides-java/"
 "weight": 1
 ---

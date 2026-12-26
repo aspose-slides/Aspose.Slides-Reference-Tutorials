@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je mediabediening inschakelt tijdens de diavoorstelling met Aspose.Slides voor Java. Verbeter moeiteloos de interactiviteit en gebruikerservaring van je presentaties."
-"title": "Mediabediening inschakelen in de diavoorstellingsmodus met Aspose.Slides voor Java&#58; een complete handleiding"
+"title": "Mediabediening inschakelen in de diavoorstellingsmodus met Aspose.Slides voor Java: een complete handleiding"
 "url": "/nl/java/images-multimedia/enable-media-controls-slideshow-aspose-slides-java/"
 "weight": 1
 ---

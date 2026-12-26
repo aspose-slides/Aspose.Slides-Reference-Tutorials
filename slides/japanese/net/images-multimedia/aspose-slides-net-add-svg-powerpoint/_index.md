@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、高品質でスケーラブルなベクターグラフィック（SVG）をPowerPointプレゼンテーションにシームレスに追加する方法を学びましょう。このステップバイステップガイドでは、インストール、実装、最適化について解説します。"
-"title": "Aspose.Slides .NET チュートリアル&#58; PowerPoint プレゼンテーションへの SVG の追加"
+"title": "Aspose.Slides .NET チュートリアル: PowerPoint プレゼンテーションへの SVG の追加"
 "url": "/ja/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

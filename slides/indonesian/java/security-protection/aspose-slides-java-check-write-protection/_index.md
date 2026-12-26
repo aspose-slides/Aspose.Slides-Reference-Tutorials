@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Java untuk memeriksa apakah presentasi PowerPoint dilindungi hak cipta atau memerlukan kata sandi. Pastikan keamanan dokumen dengan panduan langkah demi langkah."
-"title": "Aspose.Slides Java&#58; Cara Memeriksa Proteksi Penulisan Presentasi dan Keamanan Kata Sandi"
+"title": "Aspose.Slides Java: Cara Memeriksa Proteksi Penulisan Presentasi dan Keamanan Kata Sandi"
 "url": "/id/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

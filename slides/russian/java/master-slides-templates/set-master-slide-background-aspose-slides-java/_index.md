@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как задать цвет фона главного слайда в презентациях PowerPoint с помощью Aspose.Slides для Java. Это руководство охватывает интеграцию, реализацию и лучшие практики."
-"title": "Установка фона главного слайда с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Установка фона главного слайда с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/master-slides-templates/set-master-slide-background-aspose-slides-java/"
 "weight": 1
 ---

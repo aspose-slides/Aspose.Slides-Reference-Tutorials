@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 표 텍스트 서식을 자동화하는 방법을 알아보세요. 이 자세한 튜토리얼을 통해 프로그래밍 방식으로 프레젠테이션 품질을 향상시켜 보세요."
-"title": "Aspose.Slides for Java를 활용한 PowerPoint 표 텍스트 서식 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 활용한 PowerPoint 표 텍스트 서식 마스터하기: 종합 가이드"
 "url": "/ko/java/tables/master-powerpoint-table-text-formatting-aspose-slides-java/"
 "weight": 1
 ---

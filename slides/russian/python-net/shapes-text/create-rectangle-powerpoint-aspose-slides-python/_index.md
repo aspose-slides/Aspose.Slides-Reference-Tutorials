@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как автоматизировать создание прямоугольников в презентациях PowerPoint с помощью Aspose.Slides для Python. Улучшайте свои слайд-шоу без усилий."
-"title": "Создание прямоугольника в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Создание прямоугольника в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/shapes-text/create-rectangle-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

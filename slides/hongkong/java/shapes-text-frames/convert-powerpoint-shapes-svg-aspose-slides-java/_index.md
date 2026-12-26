@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 形狀轉換為可縮放向量圖形 (SVG)。按照本逐步指南，透過高效的 SVG 轉換來增強您的 Java 專案。"
-"title": "使用 Aspose.Slides Java&#58; 將 PowerPoint 形狀轉換為 SVG完整指南"
+"title": "使用 Aspose.Slides Java: 將 PowerPoint 形狀轉換為 SVG完整指南"
 "url": "/zh-hant/java/shapes-text-frames/convert-powerpoint-shapes-svg-aspose-slides-java/"
 "weight": 1
 ---

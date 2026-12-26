@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách quản lý các quy tắc dự phòng phông chữ trong Java với Aspose.Slides để có giao diện trình bày nhất quán trên nhiều nền tảng. Hướng dẫn này bao gồm thiết lập, tạo quy tắc và ứng dụng thực tế."
-"title": "Quản lý Font Fall-Back trong Java bằng Aspose.Slides&#58; Hướng dẫn đầy đủ"
+"title": "Quản lý Font Fall-Back trong Java bằng Aspose.Slides: Hướng dẫn đầy đủ"
 "url": "/vi/java/formatting-styles/manage-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

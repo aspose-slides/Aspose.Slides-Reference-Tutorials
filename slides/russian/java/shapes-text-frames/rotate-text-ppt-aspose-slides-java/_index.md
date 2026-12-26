@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как вращать текст в слайдах PowerPoint с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству, чтобы улучшить свои презентации творчески."
-"title": "Поворот текста в PowerPoint с помощью Aspose.Slides для Java&#58; Подробное руководство"
+"title": "Поворот текста в PowerPoint с помощью Aspose.Slides для Java: Подробное руководство"
 "url": "/ru/java/shapes-text-frames/rotate-text-ppt-aspose-slides-java/"
 "weight": 1
 ---

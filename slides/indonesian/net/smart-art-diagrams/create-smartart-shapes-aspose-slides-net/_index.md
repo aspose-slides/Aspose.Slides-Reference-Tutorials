@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat grafik SmartArt yang dinamis di PowerPoint menggunakan Aspose.Slides for .NET. Sempurnakan presentasi Anda dengan panduan lengkap ini."
-"title": "Membuat Bentuk SmartArt di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Bentuk SmartArt di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smart-art-diagrams/create-smartart-shapes-aspose-slides-net/"
 "weight": 1
 ---

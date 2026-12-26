@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak používat Aspose.Slides pro .NET k vykreslování snímků PowerPointu jako obrázků a snadné správě vložených písem. Vylepšete své C# aplikace ještě dnes."
-"title": "Aspose.Slides pro .NET&#58; Efektivní vykreslování slidů v PowerPointu a správa písem"
+"title": "Aspose.Slides pro .NET: Efektivní vykreslování slidů v PowerPointu a správa písem"
 "url": "/cs/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

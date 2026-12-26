@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Μάθετε πώς να μετατρέπετε απρόσκοπτα παρουσιάσεις PowerPoint σε μορφή XPS χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Slides για .NET. Βελτιστοποιήστε τη διαδικασία μετατροπής εγγράφων σας χωρίς κόπο."
-"title": "Μετατροπή PPTX σε XPS με το Aspose.Slides .NET™&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Μετατροπή PPTX σε XPS με το Aspose.Slides .NET™: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/net/presentation-operations/convert-pptx-to-xps-aspose-slides-net/"
 "weight": 1
 ---

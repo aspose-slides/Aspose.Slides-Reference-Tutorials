@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET effizient Text auf Folien hinzufügen und anpassen und so Ihre Präsentationen verbessern und gleichzeitig Zeit sparen."
-"title": "Folienerstellung meistern&#58; Text in .NET-Folien hinzufügen und anpassen mit Aspose.Slides für .NET"
+"title": "Folienerstellung meistern: Text in .NET-Folien hinzufügen und anpassen mit Aspose.Slides für .NET"
 "url": "/de/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

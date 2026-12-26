@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động thay thế văn bản trong PowerPoint bằng Aspose.Slides for Java, nâng cao năng suất và đảm bảo tính nhất quán trên các tài liệu."
-"title": "Tự động thay thế văn bản trong PowerPoint với Aspose.Slides Java&#58; Hướng dẫn đầy đủ"
+"title": "Tự động thay thế văn bản trong PowerPoint với Aspose.Slides Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

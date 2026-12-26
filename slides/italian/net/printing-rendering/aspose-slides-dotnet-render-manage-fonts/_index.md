@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come utilizzare Aspose.Slides per .NET per visualizzare le diapositive di PowerPoint come immagini e gestire facilmente i font incorporati. Migliora le tue applicazioni C# oggi stesso."
-"title": "Aspose.Slides per .NET&#58; rendering di diapositive di PowerPoint e gestione efficace dei caratteri"
+"title": "Aspose.Slides per .NET: rendering di diapositive di PowerPoint e gestione efficace dei caratteri"
 "url": "/it/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint tabloları oluşturmayı öğrenin. Bu adım adım kılavuz süreci basitleştirerek sunumlarınızda tutarlılık sağlar."
-"title": "Aspose.Slides ve Python Kullanarak PowerPoint Tabloları Oluşturun&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ve Python Kullanarak PowerPoint Tabloları Oluşturun: Adım Adım Kılavuz"
 "url": "/tr/python-net/tables/create-powerpoint-tables-aspose-slides-python/"
 "weight": 1
 ---

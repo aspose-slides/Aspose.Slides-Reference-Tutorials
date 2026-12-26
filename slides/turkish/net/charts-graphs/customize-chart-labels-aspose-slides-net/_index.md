@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarınızdaki grafik etiketlerini zahmetsizce nasıl özelleştireceğinizi öğrenin. Bu kapsamlı kılavuz, kurulumdan gelişmiş özelleştirmeye kadar her şeyi kapsar."
-"title": "Aspose.Slides .NET&#58; Kullanarak PowerPoint Grafik Etiketlerini Özelleştirin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET: Kullanarak PowerPoint Grafik Etiketlerini Özelleştirin Kapsamlı Bir Kılavuz"
 "url": "/tr/net/charts-graphs/customize-chart-labels-aspose-slides-net/"
 "weight": 1
 ---

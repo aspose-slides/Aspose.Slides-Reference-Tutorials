@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีโหลดและดึงเอฟเฟ็กต์แอนิเมชันจากงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า ตัวอย่างโค้ด และการใช้งานจริง"
-"title": "วิธีใช้ Aspose.Slides สำหรับ .NET&#58; โหลดและดึงเอฟเฟ็กต์แอนิเมชันในงานนำเสนอ PowerPoint"
+"title": "วิธีใช้ Aspose.Slides สำหรับ .NET: โหลดและดึงเอฟเฟ็กต์แอนิเมชันในงานนำเสนอ PowerPoint"
 "url": "/th/net/animations-transitions/implement-aspose-slides-net-load-retrieve-animation-effects/"
 "weight": 1
 ---

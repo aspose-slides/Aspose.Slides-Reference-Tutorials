@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprende a centrar párrafos en presentaciones de PowerPoint con la potente biblioteca Aspose.Slides en este detallado tutorial de Java. ¡Domina la alineación de texto sin esfuerzo!"
-"title": "Centrar párrafos en PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Centrar párrafos en PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

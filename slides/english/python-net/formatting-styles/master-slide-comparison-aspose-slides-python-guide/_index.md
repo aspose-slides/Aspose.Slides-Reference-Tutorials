@@ -1,5 +1,5 @@
 ---
-title: "Master Slide Comparison in Python Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Master Slide Comparison in Python Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to efficiently compare master slides between PowerPoint presentations using Aspose.Slides for Python. Streamline your document management with this comprehensive guide."
 date: "2025-04-23"
 weight: 1

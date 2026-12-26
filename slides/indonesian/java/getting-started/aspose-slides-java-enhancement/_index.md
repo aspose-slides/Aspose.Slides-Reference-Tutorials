@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menyempurnakan aplikasi Java Anda dengan membuat presentasi dinamis menggunakan Aspose.Slides untuk Java. Kuasai kustomisasi slide, pengaturan bagian, dan fungsi zoom."
-"title": "Tingkatkan Aplikasi Java dengan Aspose.Slides&#58; Buat dan Sesuaikan Presentasi"
+"title": "Tingkatkan Aplikasi Java dengan Aspose.Slides: Buat dan Sesuaikan Presentasi"
 "url": "/id/java/getting-started/aspose-slides-java-enhancement/"
 "weight": 1
 ---

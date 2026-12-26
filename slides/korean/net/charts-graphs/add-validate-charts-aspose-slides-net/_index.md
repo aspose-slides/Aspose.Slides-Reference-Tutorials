@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 차트를 추가하고 유효성을 검사하는 방법을 알아보세요. 이 단계별 가이드를 통해 동적 차트 통합을 완벽하게 익히세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 차트 추가 및 검증하기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 차트 추가 및 검증하기: 종합 가이드"
 "url": "/ko/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

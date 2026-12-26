@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du lägger till och formaterar hyperlänkar i PowerPoint-presentationer med Aspose.Slides för Java, vilket förbättrar interaktiviteten med tydliga steg."
-"title": "Bemästra Aspose.Slides för Java &#5; Lägga till hyperlänkar i presentationer"
+"title": "Bemästra Aspose.Slides för Java: Lägga till hyperlänkar i presentationer"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

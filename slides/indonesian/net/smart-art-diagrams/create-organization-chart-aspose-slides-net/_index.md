@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat bagan organisasi secara efisien dengan Aspose.Slides untuk .NET. Panduan ini mencakup pengaturan, penambahan SmartArt, dan penyesuaian tata letak dalam C#."
-"title": "Membuat Bagan Organisasi Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Bagan Organisasi Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/smart-art-diagrams/create-organization-chart-aspose-slides-net/"
 "weight": 1
 ---

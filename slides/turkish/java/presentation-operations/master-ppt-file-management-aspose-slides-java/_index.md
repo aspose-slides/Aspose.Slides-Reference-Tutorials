@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint dosyalarını nasıl verimli bir şekilde yöneteceğinizi öğrenin. Sunumları güvenceye alın, performansı optimize edin ve çeşitli formatları kolaylıkla işleyin."
-"title": "Java için Aspose.Slides ile PPT Dosya Yönetiminde Ustalaşın&#58; Güvenlik ve Performans Optimizasyonu"
+"title": "Java için Aspose.Slides ile PPT Dosya Yönetiminde Ustalaşın: Güvenlik ve Performans Optimizasyonu"
 "url": "/tr/java/presentation-operations/master-ppt-file-management-aspose-slides-java/"
 "weight": 1
 ---

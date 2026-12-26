@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как редактировать объекты OLE в презентациях PowerPoint с помощью Aspose.Slides .NET. В этом руководстве рассматривается извлечение, изменение и обновление встроенных электронных таблиц Excel в слайдах."
-"title": "Редактирование объектов OLE в PowerPoint с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Редактирование объектов OLE в PowerPoint с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

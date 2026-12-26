@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara membuat diagram donat dengan Python dan Aspose.Slides. Panduan langkah demi langkah ini mencakup penyiapan, penyesuaian, dan praktik terbaik untuk menyempurnakan presentasi Anda."
-"title": "Cara Membuat Diagram Donat di Python Menggunakan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Diagram Donat di Python Menggunakan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/python-aspose-slides-doughnut-chart-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come creare presentazioni PowerPoint dinamiche a livello di codice utilizzando Aspose.Slides per Java. Questa guida illustra le funzionalità di configurazione, manipolazione delle forme e accessibilità."
-"title": "Padroneggia la manipolazione delle forme in Aspose.Slides per Java&#58; una guida completa alla creazione di presentazioni dinamiche"
+"title": "Padroneggia la manipolazione delle forme in Aspose.Slides per Java: una guida completa alla creazione di presentazioni dinamiche"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-shape-manipulation-guide/"
 "weight": 1
 ---

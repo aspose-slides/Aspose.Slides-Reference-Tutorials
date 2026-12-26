@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड से टेक्स्ट की स्थिति कैसे निकालें। यह गाइड इंस्टॉलेशन, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "पायथन में Aspose.Slides का उपयोग करके PowerPoint से टेक्स्ट की स्थिति निकालें&#58; एक व्यापक गाइड"
+"title": "पायथन में Aspose.Slides का उपयोग करके PowerPoint से टेक्स्ट की स्थिति निकालें: एक व्यापक गाइड"
 "url": "/hi/python-net/advanced-text-processing/aspose-slides-text-position-extraction-powerpoint-python/"
 "weight": 1
 ---

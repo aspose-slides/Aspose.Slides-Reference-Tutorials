@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengubah bentuk standar menjadi sketsa coretan menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup teknik penyiapan, penerapan, dan penyimpanan."
-"title": "Membuat Bentuk Sketsa di .NET dengan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Bentuk Sketsa di .NET dengan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

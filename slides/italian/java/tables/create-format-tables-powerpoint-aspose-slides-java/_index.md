@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come creare e formattare tabelle nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Questa guida copre tutto, dalla configurazione alla manipolazione avanzata delle tabelle."
-"title": "Creare e formattare tabelle in PowerPoint utilizzando Aspose.Slides Java&#58; una guida completa"
+"title": "Creare e formattare tabelle in PowerPoint utilizzando Aspose.Slides Java: una guida completa"
 "url": "/it/java/tables/create-format-tables-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

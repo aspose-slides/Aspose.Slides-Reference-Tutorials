@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak generować wysokiej jakości pełnowymiarowe miniatury kształtów slajdów programu PowerPoint przy użyciu Aspose.Slides for Java. Ten przewodnik obejmuje konfigurację, implementację kodu i najlepsze praktyki."
-"title": "Tworzenie pełnowymiarowych miniatur slajdów przy użyciu Aspose.Slides for Java&#58; Kompletny przewodnik"
+"title": "Tworzenie pełnowymiarowych miniatur slajdów przy użyciu Aspose.Slides for Java: Kompletny przewodnik"
 "url": "/pl/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

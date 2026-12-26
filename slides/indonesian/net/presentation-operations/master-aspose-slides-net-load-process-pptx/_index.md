@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara memuat, mengakses, dan memproses presentasi PowerPoint secara efisien menggunakan Aspose.Slides for .NET. Panduan ini mencakup pengaturan, manipulasi slide, dan perhitungan arah garis."
-"title": "Menguasai Aspose.Slides .NET&#58; Memuat dan Memproses File PPTX Secara Efisien"
+"title": "Menguasai Aspose.Slides .NET: Memuat dan Memproses File PPTX Secara Efisien"
 "url": "/id/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

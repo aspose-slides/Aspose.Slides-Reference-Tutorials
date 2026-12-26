@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為 HTML。本指南涵蓋安裝、客製化和實際應用。"
-"title": "使用 Aspose.Slides for .NET&#58; 將 PowerPoint 轉換為 HTML逐步指南"
+"title": "使用 Aspose.Slides for .NET: 將 PowerPoint 轉換為 HTML逐步指南"
 "url": "/zh-hant/net/presentation-operations/convert-powerpoint-slides-html-aspose-net/"
 "weight": 1
 ---

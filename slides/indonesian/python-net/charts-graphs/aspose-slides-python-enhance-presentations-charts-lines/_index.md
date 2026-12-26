@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan bagan dan garis khusus menggunakan Aspose.Slides untuk Python. Ikuti panduan langkah demi langkah ini untuk penyempurnaan presentasi yang efektif."
-"title": "Meningkatkan Presentasi PowerPoint&#58; Menambahkan Bagan dan Garis Kustom Menggunakan Aspose.Slides Python"
+"title": "Meningkatkan Presentasi PowerPoint: Menambahkan Bagan dan Garis Kustom Menggunakan Aspose.Slides Python"
 "url": "/id/python-net/charts-graphs/aspose-slides-python-enhance-presentations-charts-lines/"
 "weight": 1
 ---

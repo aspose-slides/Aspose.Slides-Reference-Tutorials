@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 사용자 지정 차트와 서식을 적용하여 매력적인 프레젠테이션을 만드는 방법을 알아보세요. 비즈니스 전문가와 교육자를 위한 이 종합 가이드를 참고하세요."
-"title": "Aspose.Slides for Java를 사용하여 매력적인 프레젠테이션 만들기&#58; 서식 및 스타일에 대한 완벽한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 매력적인 프레젠테이션 만들기: 서식 및 스타일에 대한 완벽한 가이드"
 "url": "/ko/java/formatting-styles/aspose-slides-java-engaging-presentations-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarınıza resim madde işaretleri eklemeyi öğrenin. Bu kılavuz, kurulum, ayarlama ve pratik kullanım durumlarını kapsar."
-"title": "Aspose.Slides Python&#58; PowerPoint PPT'lerine Resim Madde İşaretleri Nasıl Eklenir"
+"title": "Aspose.Slides Python: PowerPoint PPT'lerine Resim Madde İşaretleri Nasıl Eklenir"
 "url": "/tr/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

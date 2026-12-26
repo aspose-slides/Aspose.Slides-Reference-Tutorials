@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à gérer efficacement les interruptions dans Aspose.Slides pour Java grâce aux jetons d'interruption. Optimisez les performances et améliorez l'expérience utilisateur grâce à notre guide complet."
-"title": "Aspose.Slides Java &#58; implémentation de jetons d'interruption pour une gestion fluide des tâches"
+"title": "Aspose.Slides Java: implémentation de jetons d'interruption pour une gestion fluide des tâches"
 "url": "/fr/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

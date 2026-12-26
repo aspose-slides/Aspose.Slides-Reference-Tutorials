@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python'da Aspose.Slides ile pasta grafik serisi renklerini nasıl özelleştireceğinizi öğrenin. Veri görselleştirme becerilerinizi geliştirin ve sunumlarınızı öne çıkarın."
-"title": "Aspose.Slides&#58;ı Kullanarak Python'da Pasta Grafik Serisi Renkleri Nasıl Değiştirilir Adım Adım Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Python'da Pasta Grafik Serisi Renkleri Nasıl Değiştirilir Adım Adım Kılavuz"
 "url": "/tr/python-net/charts-graphs/aspose-slides-python-change-pie-chart-series-colors/"
 "weight": 1
 ---

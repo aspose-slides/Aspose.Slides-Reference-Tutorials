@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách bật điều khiển phương tiện trong chế độ trình chiếu với Aspose.Slides for Java. Nâng cao tính tương tác và trải nghiệm người dùng của bài thuyết trình một cách dễ dàng."
-"title": "Cách bật điều khiển phương tiện trong chế độ trình chiếu bằng Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Cách bật điều khiển phương tiện trong chế độ trình chiếu bằng Aspose.Slides cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/images-multimedia/enable-media-controls-slideshow-aspose-slides-java/"
 "weight": 1
 ---

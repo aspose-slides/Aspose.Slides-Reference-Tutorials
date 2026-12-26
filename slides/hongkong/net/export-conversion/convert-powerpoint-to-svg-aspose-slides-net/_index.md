@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為可縮放向量圖形 (SVG)。了解逐步說明和最佳實踐。"
-"title": "使用 Aspose.Slides .NET 將 PowerPoint 轉換為 SVG&#58;綜合指南"
+"title": "使用 Aspose.Slides .NET 將 PowerPoint 轉換為 SVG:綜合指南"
 "url": "/zh-hant/net/export-conversion/convert-powerpoint-to-svg-aspose-slides-net/"
 "weight": 1
 ---

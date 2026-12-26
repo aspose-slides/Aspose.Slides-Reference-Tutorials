@@ -1,5 +1,5 @@
 ---
-title: "Creating Engaging Presentations with Aspose.Slides.NET&#58; A Complete Guide to Animations & Transitions"
+title: "Creating Engaging Presentations with Aspose.Slides.NET: A Complete Guide to Animations & Transitions"
 description: "Learn how to create captivating presentations using Aspose.Slides for .NET. This guide covers slide show setup, animations, transitions, and optimizing your slideshows."
 date: "2025-04-15"
 weight: 1

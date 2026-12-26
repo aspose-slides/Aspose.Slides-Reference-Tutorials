@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi ghi chú PowerPoint sang HTML một cách liền mạch bằng Aspose.Slides cho .NET, nâng cao khả năng truy cập tài liệu và xuất bản trên web."
-"title": "Chuyển đổi Ghi chú PowerPoint sang HTML bằng Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi Ghi chú PowerPoint sang HTML bằng Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/presentation-operations/render-powerpoint-notes-html-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Create Line Charts with Image Markers Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "Create Line Charts with Image Markers Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to create and customize line charts with image markers in PowerPoint presentations using Aspose.Slides for Python. Enhance your data visualization skills effortlessly."
 date: "2025-04-22"
 weight: 1

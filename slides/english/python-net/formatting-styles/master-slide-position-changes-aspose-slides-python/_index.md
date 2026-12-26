@@ -1,5 +1,5 @@
 ---
-title: "Change Slide Positions in PowerPoint Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "Change Slide Positions in PowerPoint Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to automate slide reordering in PowerPoint presentations using Aspose.Slides for Python. This guide covers setup, implementation, and practical applications."
 date: "2025-04-23"
 weight: 1

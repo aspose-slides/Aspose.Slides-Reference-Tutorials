@@ -1,5 +1,5 @@
 ---
-title: "Access Slides by Index in Java&#58; A Complete Guide Using Aspose.Slides"
+title: "Access Slides by Index in Java: A Complete Guide Using Aspose.Slides"
 description: "Learn how to access and manipulate slides programmatically using Aspose.Slides for Java. Follow this step-by-step guide to enhance your Java applications with slide management capabilities."
 date: "2025-04-18"
 weight: 1

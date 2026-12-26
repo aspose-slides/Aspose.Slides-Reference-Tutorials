@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να βελτιώσετε τις παρουσιάσεις σας στο PowerPoint εφαρμόζοντας κλικ σε υπερσυνδέσμους μακροεντολών χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και την αντιμετώπιση προβλημάτων."
-"title": "Πώς να εφαρμόσετε το Set Macro Hyperlink Click στο Aspose.Slides χρησιμοποιώντας Python®&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Πώς να εφαρμόσετε το Set Macro Hyperlink Click στο Aspose.Slides χρησιμοποιώντας Python®: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/python-net/vba-macros/implement-set-macro-hyperlink-asposeslides-python/"
 "weight": 1
 ---

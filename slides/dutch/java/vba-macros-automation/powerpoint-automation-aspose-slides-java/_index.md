@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Java. Deze handleiding behandelt het laden en openen van vormen en het optimaliseren van de prestaties."
-"title": "PowerPoint-presentaties automatiseren met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "PowerPoint-presentaties automatiseren met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/vba-macros-automation/powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

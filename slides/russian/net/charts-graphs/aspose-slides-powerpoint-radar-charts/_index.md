@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать динамические диаграммы Radar в презентациях PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому пошаговому руководству для эффективной визуализации данных."
-"title": "Aspose.Slides for .NET&#58; Как создать радиальные диаграммы PowerPoint"
+"title": "Aspose.Slides for .NET: Как создать радиальные диаграммы PowerPoint"
 "url": "/ru/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

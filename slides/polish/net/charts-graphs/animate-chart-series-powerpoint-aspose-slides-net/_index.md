@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak animować serie wykresów w programie PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, techniki animacji i praktyczne zastosowania."
-"title": "Animuj serie wykresów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Animuj serie wykresów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/animate-chart-series-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

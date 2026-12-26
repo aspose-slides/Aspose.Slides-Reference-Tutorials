@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menyematkan font khusus ke dalam HTML menggunakan Aspose.Slides untuk Java. Panduan ini membahas langkah-langkah untuk mempertahankan estetika presentasi dengan mengecualikan font default seperti Arial."
-"title": "Cara Menanamkan Font dalam HTML Menggunakan Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menanamkan Font dalam HTML Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/export-conversion/embed-fonts-html-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Python 中的 Aspose.Slides 保護具有存取權限的 PDF 文件。有效控制密碼保護和列印限制。"
-"title": "如何在 Python 中使用 Aspose.Slides 設定 PDF 存取權&#58;綜合指南"
+"title": "如何在 Python 中使用 Aspose.Slides 設定 PDF 存取權:綜合指南"
 "url": "/zh-hant/python-net/security-protection/set-pdf-access-permissions-aspose-slides-python/"
 "weight": 1
 ---

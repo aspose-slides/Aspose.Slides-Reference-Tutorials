@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Μάθετε πώς να μετατρέπετε εύκολα παρουσιάσεις PowerPoint από PPT σε PPTX χρησιμοποιώντας το Aspose.Slides για .NET. Αυτός ο οδηγός παρέχει ένα ολοκληρωμένο σεμινάριο σχετικά με τη ρύθμιση του περιβάλλοντός σας και την εκτέλεση της μετατροπής."
-"title": "Μετατροπή PPT σε PPTX με το Aspose.Slides για .NET™&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Μετατροπή PPT σε PPTX με το Aspose.Slides για .NET™: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/net/export-conversion/convert-ppt-to-pptx-aspose-slides-dotnet/"
 "weight": 1
 ---

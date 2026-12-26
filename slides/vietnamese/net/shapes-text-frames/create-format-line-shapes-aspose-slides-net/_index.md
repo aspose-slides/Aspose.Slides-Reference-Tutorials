@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo, định dạng và lưu hình dạng đường trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Tạo và định dạng hình dạng đường thẳng trong .NET với Aspose.Slides&#58; Hướng dẫn đầy đủ"
+"title": "Tạo và định dạng hình dạng đường thẳng trong .NET với Aspose.Slides: Hướng dẫn đầy đủ"
 "url": "/vi/net/shapes-text-frames/create-format-line-shapes-aspose-slides-net/"
 "weight": 1
 ---

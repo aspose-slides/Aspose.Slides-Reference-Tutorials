@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Découvrez comment ajouter des effets de fondu audio dynamiques en entrée et en sortie dans vos présentations PowerPoint avec Aspose.Slides pour Python. Ce guide couvre toutes les étapes, de la configuration à la mise en œuvre."
-"title": "Améliorez vos présentations PowerPoint &#58; ajoutez un fondu audio en entrée/sortie avec Aspose.Slides pour Python"
+"title": "Améliorez vos présentations PowerPoint: ajoutez un fondu audio en entrée/sortie avec Aspose.Slides pour Python"
 "url": "/fr/python-net/images-multimedia/add-audio-fade-python-powerpoint-asposeslides/"
 "weight": 1
 ---

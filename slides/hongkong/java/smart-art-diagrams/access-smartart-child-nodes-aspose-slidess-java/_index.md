@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 以程式設計方式存取 SmartArt 中的子節點。增強您的簡報自動化和資料提取技能。"
-"title": "使用 Aspose.Slides for Java 存取 SmartArt 子節點&#58;逐步指南"
+"title": "使用 Aspose.Slides for Java 存取 SmartArt 子節點:逐步指南"
 "url": "/zh-hant/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

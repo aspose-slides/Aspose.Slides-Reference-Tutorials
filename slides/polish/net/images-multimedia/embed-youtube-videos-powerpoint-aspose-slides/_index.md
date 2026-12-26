@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak bezproblemowo osadzać filmy z YouTube w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Zwiększ zaangażowanie i interaktywność dzięki temu przewodnikowi krok po kroku."
-"title": "Osadzanie filmów z YouTube w programie PowerPoint za pomocą Aspose.Slides dla .NET&#58; Kompletny przewodnik"
+"title": "Osadzanie filmów z YouTube w programie PowerPoint za pomocą Aspose.Slides dla .NET: Kompletny przewodnik"
 "url": "/pl/net/images-multimedia/embed-youtube-videos-powerpoint-aspose-slides/"
 "weight": 1
 ---

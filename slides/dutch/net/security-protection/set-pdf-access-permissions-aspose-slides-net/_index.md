@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u toegangsrechten en wachtwoordbeveiliging instelt voor PDF's die zijn gemaakt van PowerPoint-presentaties met Aspose.Slides voor .NET. Beveilig uw documenten eenvoudig."
-"title": "Stel PDF-toegangsrechten in Aspose.Slides voor .NET in&#58; beveilig uw documenten"
+"title": "Stel PDF-toegangsrechten in Aspose.Slides voor .NET in: beveilig uw documenten"
 "url": "/nl/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

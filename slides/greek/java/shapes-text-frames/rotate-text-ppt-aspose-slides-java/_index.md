@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Μάθετε πώς να περιστρέφετε κείμενο σε διαφάνειες PowerPoint με το Aspose.Slides για Java. Ακολουθήστε αυτόν τον οδηγό βήμα προς βήμα για να βελτιώσετε δημιουργικά τις παρουσιάσεις σας."
-"title": "Περιστροφή κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java&#58; Ένας πλήρης οδηγός"
+"title": "Περιστροφή κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/shapes-text-frames/rotate-text-ppt-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中新增圖像項目符號。本指南涵蓋安裝、設定和實際用例。"
-"title": "Aspose.Slides Python&#58;如何在 PowerPoint PPT 中加入圖片項目符號"
+"title": "Aspose.Slides Python:如何在 PowerPoint PPT 中加入圖片項目符號"
 "url": "/zh-hant/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

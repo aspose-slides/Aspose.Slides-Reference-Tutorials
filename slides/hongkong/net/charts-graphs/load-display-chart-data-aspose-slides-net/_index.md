@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式在 PowerPoint 簡報中載入、存取和顯示圖表資料點。本指南涵蓋安裝、設定和程式碼範例。"
-"title": "使用 Aspose.Slides .NET&#58; 載入和顯示圖表資料綜合指南"
+"title": "使用 Aspose.Slides .NET: 載入和顯示圖表資料綜合指南"
 "url": "/zh-hant/net/charts-graphs/load-display-chart-data-aspose-slides-net/"
 "weight": 1
 ---

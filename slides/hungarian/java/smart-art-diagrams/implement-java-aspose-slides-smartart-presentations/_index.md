@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Ismerd meg, hogyan teheted még jobbá prezentációidat az Aspose.Slides for Java segítségével dinamikus SmartArt grafikák hozzáadásával. Ez az útmutató a beállítást, az integrációt és a testreszabást ismerteti."
-"title": "Az Aspose.Slides implementálása Java-hoz&#50; Prezentációk javítása SmartArt grafikákkal"
+"title": "Az Aspose.Slides implementálása Java-hoz: Prezentációk javítása SmartArt grafikákkal"
 "url": "/hu/java/smart-art-diagrams/implement-java-aspose-slides-smartart-presentations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как эффективно клонировать слайды между презентациями с помощью Aspose.Slides для Python. Это пошаговое руководство охватывает настройку, методы клонирования и лучшие практики."
-"title": "Как клонировать слайды PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Как клонировать слайды PowerPoint с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/slide-operations/clone-powerpoint-slides-aspose-python-guide/"
 "weight": 1
 ---

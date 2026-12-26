@@ -1,5 +1,5 @@
 ---
-title: "How to Clone Slides Across Sections Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "How to Clone Slides Across Sections Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to efficiently clone slides between sections in a presentation using Aspose.Slides for Python. Follow this step-by-step guide to enhance your presentation management skills."
 date: "2025-04-23"
 weight: 1

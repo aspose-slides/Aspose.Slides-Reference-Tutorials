@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo bài thuyết trình chuyên nghiệp với các dấu đầu dòng đoạn văn bằng Aspose.Slides trong Java. Thực hiện theo hướng dẫn này để triển khai các dấu đầu dòng ký hiệu và được đánh số hiệu quả."
-"title": "Làm chủ dấu đầu dòng đoạn văn trong Java bằng Aspose.Slides&#58; Hướng dẫn toàn diện để nâng cao bài thuyết trình"
+"title": "Làm chủ dấu đầu dòng đoạn văn trong Java bằng Aspose.Slides: Hướng dẫn toàn diện để nâng cao bài thuyết trình"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

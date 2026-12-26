@@ -1,5 +1,5 @@
 ---
-title: "Mastering Custom Document Properties in Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Mastering Custom Document Properties in Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to efficiently manage custom document properties with Aspose.Slides for .NET, enhancing your PowerPoint presentations. Follow this step-by-step guide for seamless integration and management."
 date: "2025-04-15"
 weight: 1

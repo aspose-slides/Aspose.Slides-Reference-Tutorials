@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Table Updates with Aspose.Slides and Python&#58; A Comprehensive Guide"
+title: "Automate PowerPoint Table Updates with Aspose.Slides and Python: A Comprehensive Guide"
 description: "Learn how to automate table updates in PowerPoint using Aspose.Slides for Python, saving time and effort on presentation edits."
 date: "2025-04-24"
 weight: 1

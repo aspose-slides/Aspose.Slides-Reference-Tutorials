@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a integrar fácilmente contenido HTML en presentaciones de PowerPoint con Aspose.Slides para .NET. Mejore sus diapositivas con contenido multimedia enriquecido sin esfuerzo."
-"title": "Cómo importar HTML a PowerPoint con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo importar HTML a PowerPoint con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/presentation-operations/import-html-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách nhúng phông chữ tùy chỉnh vào HTML bằng Aspose.Slides for Java. Hướng dẫn này bao gồm các bước để duy trì tính thẩm mỹ của bản trình bày bằng cách loại trừ các phông chữ mặc định như Arial."
-"title": "Cách nhúng phông chữ vào HTML bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách nhúng phông chữ vào HTML bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/export-conversion/embed-fonts-html-aspose-slides-java/"
 "weight": 1
 ---

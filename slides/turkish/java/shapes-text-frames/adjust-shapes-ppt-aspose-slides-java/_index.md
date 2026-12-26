@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki dikdörtgen ve ok şekillerini nasıl kolayca ayarlayacağınızı öğrenin. Slaytlarınızı profesyonel özelleştirmelerle zahmetsizce geliştirin."
-"title": "Aspose.Slides for Java Kullanarak PowerPoint'te Şekilleri Ayarlama&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak PowerPoint'te Şekilleri Ayarlama: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/"
 "weight": 1
 ---

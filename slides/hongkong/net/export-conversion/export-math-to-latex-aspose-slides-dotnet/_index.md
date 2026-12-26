@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將複雜的數學表達式有效轉換為 LaTeX。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides for .NET 將數學運算式匯出為 LaTeX&#58;完整指南"
+"title": "使用 Aspose.Slides for .NET 將數學運算式匯出為 LaTeX:完整指南"
 "url": "/zh-hant/net/export-conversion/export-math-to-latex-aspose-slides-dotnet/"
 "weight": 1
 ---

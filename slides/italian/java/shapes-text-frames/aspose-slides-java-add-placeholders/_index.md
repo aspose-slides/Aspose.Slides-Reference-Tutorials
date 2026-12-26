@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come aggiungere segnaposto di contenuto, grafici, tabelle e testo alle diapositive Java utilizzando Aspose.Slides. Questa guida illustra la configurazione, esempi di codice e le best practice."
-"title": "Aggiungi segnaposto alle diapositive Java con Aspose.Slides&#58; una guida completa per gli sviluppatori"
+"title": "Aggiungi segnaposto alle diapositive Java con Aspose.Slides: una guida completa per gli sviluppatori"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

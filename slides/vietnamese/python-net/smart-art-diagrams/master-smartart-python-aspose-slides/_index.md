@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Học cách tạo và thao tác đồ họa SmartArt động trong bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Nâng cao kỹ năng thuyết trình của bạn một cách dễ dàng."
-"title": "Làm chủ SmartArt trong Python&#58; Tạo bài thuyết trình động với Aspose.Slides"
+"title": "Làm chủ SmartArt trong Python: Tạo bài thuyết trình động với Aspose.Slides"
 "url": "/vi/python-net/smart-art-diagrams/master-smartart-python-aspose-slides/"
 "weight": 1
 ---

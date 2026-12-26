@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PPT-bestanden kunt converteren naar hoogwaardige TIFF-afbeeldingen met behulp van Aspose.Slides .NET, inclusief aangepaste formaten en geavanceerde instellingen."
-"title": "PowerPoint converteren naar TIFF met aangepaste grootte met Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "PowerPoint converteren naar TIFF met aangepaste grootte met Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/export-conversion/aspose-slides-convert-ppt-tiff-custom-size/"
 "weight": 1
 ---

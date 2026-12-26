@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à manipuler les nœuds SmartArt dans vos présentations PowerPoint avec Aspose.Slides pour Python. Améliorez facilement vos compétences en visualisation et présentation de données."
-"title": "Maîtriser les nœuds SmartArt dans PowerPoint avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Maîtriser les nœuds SmartArt dans PowerPoint avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

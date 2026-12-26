@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a configurar el espaciado de la cuadrícula en presentaciones de PowerPoint con Aspose.Slides para Java. Esta guía incluye consejos de configuración, implementación y optimización."
-"title": "Domine el espaciado de cuadrícula en PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Domine el espaciado de cuadrícula en PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-grid-spacing-presentation/"
 "weight": 1
 ---

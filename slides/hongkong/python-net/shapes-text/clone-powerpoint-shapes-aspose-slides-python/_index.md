@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 複製 PowerPoint 形狀。本指南涵蓋安裝、設定和實際範例，以增強您的簡報工作流程。"
-"title": "使用 Python 中的 Aspose.Slides 克隆 PowerPoint 形狀&#58;綜合指南"
+"title": "使用 Python 中的 Aspose.Slides 克隆 PowerPoint 形狀:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/clone-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

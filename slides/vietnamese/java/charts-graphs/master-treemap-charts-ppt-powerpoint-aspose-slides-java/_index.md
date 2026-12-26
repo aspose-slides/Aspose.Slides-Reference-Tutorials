@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Học cách tạo và tùy chỉnh biểu đồ TreeMap trong PowerPoint với Aspose.Slides for Java. Nâng cao bài thuyết trình của bạn bằng các kỹ thuật trực quan hóa dữ liệu tiên tiến."
-"title": "Master TreeMap Charts trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Master TreeMap Charts trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/master-treemap-charts-ppt-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

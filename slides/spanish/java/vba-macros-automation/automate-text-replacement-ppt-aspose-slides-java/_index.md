@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a automatizar el reemplazo de texto en PowerPoint usando Aspose.Slides para Java, mejorando la productividad y garantizando la coherencia en todos los documentos."
-"title": "Automatizar el reemplazo de texto en PowerPoint con Aspose.Slides Java&#58; una guía completa"
+"title": "Automatizar el reemplazo de texto en PowerPoint con Aspose.Slides Java: una guía completa"
 "url": "/es/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

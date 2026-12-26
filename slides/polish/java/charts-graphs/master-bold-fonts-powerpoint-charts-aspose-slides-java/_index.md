@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak ulepszyć swoje prezentacje PowerPoint, ustawiając pogrubione czcionki w tekście wykresu za pomocą Aspose.Slides dla Java. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby poprawić efekt wizualny i przejrzystość."
-"title": "Opanowanie pogrubionych czcionek w wykresach programu PowerPoint za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Opanowanie pogrubionych czcionek w wykresach programu PowerPoint za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/charts-graphs/master-bold-fonts-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

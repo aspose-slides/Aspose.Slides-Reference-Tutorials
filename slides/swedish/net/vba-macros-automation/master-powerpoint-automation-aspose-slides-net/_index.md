@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Bemästra PowerPoint-automatisering med Aspose.Slides för .NET. Lär dig hur du skapar, anpassar och sparar dynamiska bilder med text och former i dina presentationer."
-"title": "PowerPoint-automation med Aspose.Slides för .NET &#5; Skapa dynamiska bilder programmatiskt"
+"title": "PowerPoint-automation med Aspose.Slides för .NET: Skapa dynamiska bilder programmatiskt"
 "url": "/sv/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

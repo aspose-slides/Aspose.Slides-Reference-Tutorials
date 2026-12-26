@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a integrar imágenes SVG sin problemas en presentaciones de PowerPoint con Java y Aspose.Slides. Mejore sus diapositivas con gráficos vectoriales escalables sin esfuerzo."
-"title": "Cómo agregar SVG a PPTX en Java con Aspose.Slides&#58; guía paso a paso"
+"title": "Cómo agregar SVG a PPTX en Java con Aspose.Slides: guía paso a paso"
 "url": "/es/java/images-multimedia/java-svg-pptx-aspose-slides-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a agregar segmentos a formas geométricas con Aspose.Slides para .NET. Esta guía explica la instalación, ejemplos de código y las prácticas recomendadas."
-"title": "Cómo agregar segmentos a formas geométricas en Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo agregar segmentos a formas geométricas en Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/shapes-text-frames/add-segments-geometry-shapes-aspose-slides-net/"
 "weight": 1
 ---

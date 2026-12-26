@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách cập nhật và đọc siêu dữ liệu trình bày hiệu quả bằng Aspose.Slides for Java. Hợp lý hóa quy trình làm việc của bạn bằng cách tự động hóa tác giả, tiêu đề và nhiều hơn nữa."
-"title": "Master Presentation Metadata với Aspose.Slides Java&#58; Cập nhật và Đọc Thuộc tính PowerPoint"
+"title": "Master Presentation Metadata với Aspose.Slides Java: Cập nhật và Đọc Thuộc tính PowerPoint"
 "url": "/vi/java/custom-properties-metadata/aspose-slides-java-update-read-metadata/"
 "weight": 1
 ---

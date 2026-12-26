@@ -1,5 +1,5 @@
 ---
-title: "How to Add and Trim Videos in PowerPoint Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "How to Add and Trim Videos in PowerPoint Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly add and trim videos in PowerPoint presentations using Aspose.Slides for .NET. This guide covers everything from setup to practical applications."
 date: "2025-04-16"
 weight: 1

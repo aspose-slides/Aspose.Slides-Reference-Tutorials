@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Java'da Aspose.Slides'ı kullanarak kullanılmayan ana ve düzen slaytlarını kaldırarak PowerPoint sunumlarınızı nasıl kolaylaştıracağınızı öğrenin. Performansı artırın, dosya boyutunu küçültün ve paylaşım verimliliğini iyileştirin."
-"title": "Aspose.Slides Java ile PowerPoint Sunumlarını Optimize Edin&#58; Dosya Boyutunu Azaltın ve Performansı İyileştirin"
+"title": "Aspose.Slides Java ile PowerPoint Sunumlarını Optimize Edin: Dosya Boyutunu Azaltın ve Performansı İyileştirin"
 "url": "/tr/java/performance-optimization/optimize-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint'e ok şeklinde çizgiler eklemeyi öğrenin. Bu kılavuz, stiller, renkler ve daha fazlası için özelleştirme seçeneklerini kapsar."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'e Ok Çizgisi Ekleme&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'e Ok Çizgisi Ekleme: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

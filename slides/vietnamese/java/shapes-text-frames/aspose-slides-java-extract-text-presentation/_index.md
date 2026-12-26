@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Làm chủ việc trích xuất văn bản từ các bài thuyết trình PowerPoint với Aspose.Slides for Java. Học cách trích xuất bình luận, văn bản slide và ghi chú hiệu quả."
-"title": "Trích xuất văn bản từ bài thuyết trình bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất văn bản từ bài thuyết trình bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-extract-text-presentation/"
 "weight": 1
 ---

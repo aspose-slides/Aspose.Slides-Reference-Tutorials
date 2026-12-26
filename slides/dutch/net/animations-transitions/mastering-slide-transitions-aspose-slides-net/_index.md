@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u programmatisch dynamische diaovergangen kunt toepassen in PowerPoint-presentaties met Aspose.Slides voor .NET. Hiermee verbetert u de visuele aantrekkingskracht en consistentie."
-"title": "Dia-overgangen in PowerPoint onder de knie krijgen met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Dia-overgangen in PowerPoint onder de knie krijgen met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/animations-transitions/mastering-slide-transitions-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari manajemen presentasi tingkat lanjut dengan Aspose.Slides untuk Java. Otomatiskan pembuatan slide, kelola direktori, dan sesuaikan teks secara efisien."
-"title": "Kuasai Aspose.Slides Java&#58; Teknik Presentasi dan Manajemen Teks Tingkat Lanjut"
+"title": "Kuasai Aspose.Slides Java: Teknik Presentasi dan Manajemen Teks Tingkat Lanjut"
 "url": "/id/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

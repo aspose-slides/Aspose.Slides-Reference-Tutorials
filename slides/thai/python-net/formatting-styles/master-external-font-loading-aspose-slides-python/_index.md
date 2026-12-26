@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "เรียนรู้วิธีโหลดฟอนต์ภายนอกโดยใช้ Aspose.Slides สำหรับ Python คู่มือนี้ครอบคลุมแนวทางปฏิบัติที่ดีที่สุด คำแนะนำทีละขั้นตอน และเคล็ดลับประสิทธิภาพ"
-"title": "การโหลดฟอนต์ภายนอกในงานนำเสนอ Python ด้วย Aspose.Slides&#58; คำแนะนำที่ครอบคลุม"
+"title": "การโหลดฟอนต์ภายนอกในงานนำเสนอ Python ด้วย Aspose.Slides: คำแนะนำที่ครอบคลุม"
 "url": "/th/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

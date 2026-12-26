@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengekspor presentasi PowerPoint sebagai PDF yang sesuai menggunakan Aspose.Slides untuk .NET. Pastikan integritas dan aksesibilitas dokumen di berbagai platform."
-"title": "Ekspor PowerPoint ke PDF dengan Aspose.Slides untuk .NET&#58; Panduan Kepatuhan yang Komprehensif"
+"title": "Ekspor PowerPoint ke PDF dengan Aspose.Slides untuk .NET: Panduan Kepatuhan yang Komprehensif"
 "url": "/id/net/export-conversion/export-powerpoint-to-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

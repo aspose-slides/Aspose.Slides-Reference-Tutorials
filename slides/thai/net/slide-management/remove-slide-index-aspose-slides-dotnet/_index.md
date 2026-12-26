@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการลบสไลด์ออกจากงานนำเสนอ PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อจัดการสไลด์โดยอัตโนมัติอย่างง่ายดาย"
-"title": "ลบสไลด์ตามดัชนีใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "ลบสไลด์ตามดัชนีใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

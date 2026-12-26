@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je elementen van grafiekreeksen in PowerPoint-presentaties kunt animeren met Aspose.Slides voor Python. Verbeter je datavisualisaties en betrek je publiek effectief."
-"title": "PowerPoint-grafiekserie animeren met Python&#58; een handleiding met Aspose.Slides"
+"title": "PowerPoint-grafiekserie animeren met Python: een handleiding met Aspose.Slides"
 "url": "/nl/python-net/charts-graphs/animate-chart-series-python-aspose-slides-tutorial/"
 "weight": 1
 ---

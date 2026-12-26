@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報匯出為相容的 PDF。確保文件的完整性和跨平台的可存取性。"
-"title": "使用 Aspose.Slides for .NET&#58; 將 PowerPoint 匯出為 PDF全面的合規指南"
+"title": "使用 Aspose.Slides for .NET: 將 PowerPoint 匯出為 PDF全面的合規指南"
 "url": "/zh-hant/net/export-conversion/export-powerpoint-to-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

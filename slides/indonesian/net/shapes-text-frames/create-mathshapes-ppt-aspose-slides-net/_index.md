@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengintegrasikan persamaan matematika yang rumit ke dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan lengkap ini untuk menyempurnakan slide Anda."
-"title": "Membuat MathShapes di PowerPoint dengan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat MathShapes di PowerPoint dengan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/create-mathshapes-ppt-aspose-slides-net/"
 "weight": 1
 ---

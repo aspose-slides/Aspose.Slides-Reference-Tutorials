@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 有效地儲存簡報和擷取影像。透過強大的自動化演示管理增強您的工作流程。"
-"title": "使用 Aspose.Slides for .NET&#58; 掌握簡報管理從 PowerPoint 檔案中儲存和擷取影像"
+"title": "使用 Aspose.Slides for .NET: 掌握簡報管理從 PowerPoint 檔案中儲存和擷取影像"
 "url": "/zh-hant/net/master-slides-templates/aspose-slides-net-save-extract-images/"
 "weight": 1
 ---

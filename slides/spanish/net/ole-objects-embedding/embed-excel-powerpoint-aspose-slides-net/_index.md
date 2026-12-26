@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a integrar fácilmente hojas de cálculo de Excel en presentaciones de PowerPoint con Aspose.Slides para .NET. Siga esta guía detallada para mejorar sus presentaciones."
-"title": "Incrustar Excel en PowerPoint con Aspose.Slides para .NET&#58; una guía paso a paso"
+"title": "Incrustar Excel en PowerPoint con Aspose.Slides para .NET: una guía paso a paso"
 "url": "/es/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Shape Iteration with Aspose.Slides .NET&#58; A Developer's Guide"
+title: "Automate PowerPoint Shape Iteration with Aspose.Slides .NET: A Developer's Guide"
 description: "Learn how to automate the iteration of shapes in PowerPoint presentations using Aspose.Slides for .NET. This guide covers setup, shape identification, and practical applications."
 date: "2025-04-16"
 weight: 1

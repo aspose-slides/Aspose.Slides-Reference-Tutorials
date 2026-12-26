@@ -1,5 +1,5 @@
 ---
-title: "Embed Videos in PowerPoint Using Aspose.Slides for .NET&#58; A Complete Guide"
+title: "Embed Videos in PowerPoint Using Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to seamlessly embed videos into your PowerPoint presentations using Aspose.Slides for .NET, enhancing engagement and interactivity."
 date: "2025-04-16"
 weight: 1

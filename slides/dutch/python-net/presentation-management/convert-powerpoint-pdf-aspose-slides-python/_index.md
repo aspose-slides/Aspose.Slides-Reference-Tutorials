@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-presentaties naadloos naar pdf's converteert met Aspose.Slides voor Python. Volg onze stapsgewijze handleiding met codevoorbeelden en praktische toepassingen."
-"title": "PowerPoint naar PDF converteren met Aspose.Slides voor Python&#58; een complete gids"
+"title": "PowerPoint naar PDF converteren met Aspose.Slides voor Python: een complete gids"
 "url": "/nl/python-net/presentation-management/convert-powerpoint-pdf-aspose-slides-python/"
 "weight": 1
 ---

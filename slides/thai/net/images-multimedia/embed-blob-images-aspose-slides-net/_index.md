@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีฝังภาพบล็อบลงในงานนำเสนอ PowerPoint ได้อย่างราบรื่นด้วย Aspose.Slides สำหรับ .NET รับประกันการจัดการทรัพยากรที่มีประสิทธิภาพและภาพที่มีคุณภาพสูง"
-"title": "ฝังภาพ Blob ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "ฝังภาพ Blob ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tải và lấy hiệu ứng hoạt hình từ bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Cách sử dụng Aspose.Slides cho .NET&#58; Tải và Lấy hiệu ứng hoạt hình trong bản trình bày PowerPoint"
+"title": "Cách sử dụng Aspose.Slides cho .NET: Tải và Lấy hiệu ứng hoạt hình trong bản trình bày PowerPoint"
 "url": "/vi/net/animations-transitions/implement-aspose-slides-net-load-retrieve-animation-effects/"
 "weight": 1
 ---

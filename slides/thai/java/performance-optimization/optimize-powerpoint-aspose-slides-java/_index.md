@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "เรียนรู้วิธีปรับปรุงการนำเสนอ PowerPoint ของคุณโดยลบสไลด์ต้นแบบและสไลด์เค้าโครงที่ไม่ได้ใช้โดยใช้ Aspose.Slides ใน Java ปรับปรุงประสิทธิภาพ ลดขนาดไฟล์ และปรับปรุงประสิทธิภาพการแชร์"
-"title": "เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ด้วย Aspose.Slides Java&#58; ลดขนาดไฟล์และปรับปรุงประสิทธิภาพ"
+"title": "เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ด้วย Aspose.Slides Java: ลดขนาดไฟล์และปรับปรุงประสิทธิภาพ"
 "url": "/th/java/performance-optimization/optimize-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

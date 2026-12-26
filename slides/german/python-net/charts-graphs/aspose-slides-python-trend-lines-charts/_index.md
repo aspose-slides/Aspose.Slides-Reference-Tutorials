@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie Ihre Präsentationen verbessern, indem Sie mit Aspose.Slides für Python verschiedene Trendlinien zu Diagrammen hinzufügen. Folgen Sie dieser Schritt-für-Schritt-Anleitung, um dynamische, datenbasierte Folien zu erstellen."
-"title": "Aspose.Slides für Python meistern&#58; Trendlinien zu Diagrammen in Präsentationen hinzufügen"
+"title": "Aspose.Slides für Python meistern: Trendlinien zu Diagrammen in Präsentationen hinzufügen"
 "url": "/de/python-net/charts-graphs/aspose-slides-python-trend-lines-charts/"
 "weight": 1
 ---

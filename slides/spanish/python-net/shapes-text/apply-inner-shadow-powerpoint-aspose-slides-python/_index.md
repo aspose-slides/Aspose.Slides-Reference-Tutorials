@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprende a aplicar un efecto de sombra interior a los cuadros de texto en PowerPoint con Aspose.Slides para Python. Mejora tus presentaciones de forma fácil y profesional."
-"title": "Aplicar sombra interna en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Aplicar sombra interna en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

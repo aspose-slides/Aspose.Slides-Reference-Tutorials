@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come automatizzare la creazione di rettangoli nelle presentazioni PowerPoint con Aspose.Slides per Python. Migliora le tue presentazioni senza sforzo."
-"title": "Creare un rettangolo in PowerPoint usando Aspose.Slides per Python&#58; una guida completa"
+"title": "Creare un rettangolo in PowerPoint usando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/shapes-text/create-rectangle-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat dan mengelola diagram dalam presentasi Java menggunakan Aspose.Slides. Panduan ini mencakup penyiapan, pembuatan diagram, pengelolaan data, dan pengoptimalan untuk visualisasi data yang efektif."
-"title": "Menguasai Grafik Java dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Menguasai Grafik Java dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/charts-graphs/master-java-charts-aspose-slides/"
 "weight": 1
 ---

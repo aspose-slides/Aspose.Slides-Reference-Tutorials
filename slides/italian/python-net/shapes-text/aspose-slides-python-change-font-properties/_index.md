@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come modificare programmaticamente le proprietà dei font nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Personalizza font, stili e colori in modo efficace."
-"title": "Master Aspose.Slides per Python&#58; modifica le proprietà del carattere di PowerPoint a livello di programmazione"
+"title": "Master Aspose.Slides per Python: modifica le proprietà del carattere di PowerPoint a livello di programmazione"
 "url": "/it/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

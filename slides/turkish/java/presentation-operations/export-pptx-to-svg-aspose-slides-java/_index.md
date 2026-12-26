@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint slaytlarını hassas biçimlendirmeyle özel SVG'ler olarak nasıl dışa aktaracağınızı öğrenin. Bu kılavuz kurulum, özelleştirme ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Java Kullanarak PowerPoint PPTX'i Özel SVG'ye Aktarın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak PowerPoint PPTX'i Özel SVG'ye Aktarın: Adım Adım Kılavuz"
 "url": "/tr/java/presentation-operations/export-pptx-to-svg-aspose-slides-java/"
 "weight": 1
 ---

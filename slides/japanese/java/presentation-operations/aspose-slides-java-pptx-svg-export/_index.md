@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションを読み込み、スケーラブル ベクター グラフィックス (SVG) に変換し、シームレスな Web 統合を実現する方法を学びます。スライドの読み込み、エクスポート、カスタム書式設定をマスターしましょう。"
-"title": "Aspose.Slides Java チュートリアル&#58; Web 統合用に PPTX を SVG に変換する"
+"title": "Aspose.Slides Java チュートリアル: Web 統合用に PPTX を SVG に変換する"
 "url": "/ja/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

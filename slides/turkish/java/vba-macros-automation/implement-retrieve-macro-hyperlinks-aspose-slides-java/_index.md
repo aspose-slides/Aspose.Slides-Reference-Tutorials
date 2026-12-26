@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Bu adım adım kılavuzla Aspose.Slides for Java'da makro köprülerini nasıl uygulayacağınızı ve alacağınızı öğrenin. Sunumlarınızın etkileşimini bugün artırın."
-"title": "Java için Aspose.Slides'ta Makro Bağlantılarını Uygulama ve Alma&#58; Kapsamlı Bir Kılavuz"
+"title": "Java için Aspose.Slides'ta Makro Bağlantılarını Uygulama ve Alma: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/vba-macros-automation/implement-retrieve-macro-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

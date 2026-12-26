@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u het laden van afbeeldingen in Aspose.Slides voor .NET-presentaties kunt aanpassen, zodat de visuele integriteit en prestaties worden gewaarborgd. Ontdek best practices voor effectief afbeeldingenbeheer."
-"title": "Aangepaste afbeeldingen laden met Aspose.Slides voor .NET&#58; uitgebreide handleiding voor het beheren van presentatieafbeeldingen"
+"title": "Aangepaste afbeeldingen laden met Aspose.Slides voor .NET: uitgebreide handleiding voor het beheren van presentatieafbeeldingen"
 "url": "/nl/net/images-multimedia/custom-image-loading-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

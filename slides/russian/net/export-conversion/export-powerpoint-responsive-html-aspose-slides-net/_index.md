@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как экспортировать презентации PowerPoint в адаптивный HTML с помощью Aspose.Slides для .NET. Убедитесь, что ваши слайды отлично выглядят на любом устройстве с помощью этого пошагового руководства."
-"title": "Экспорт PowerPoint в адаптивный HTML с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Экспорт PowerPoint в адаптивный HTML с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/export-conversion/export-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

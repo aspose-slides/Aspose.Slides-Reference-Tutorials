@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Beheers het programmatisch maken en aanpassen van PowerPoint-tabellen met Aspose.Slides voor Python. Automatiseer moeiteloos presentatieontwerp."
-"title": "PPTX-tabellen maken in Python met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "PPTX-tabellen maken in Python met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/tables/aspose-slides-python-create-pptx-tables/"
 "weight": 1
 ---

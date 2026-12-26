@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je samengestelde vormen maakt met Aspose.Slides voor .NET. Deze stapsgewijze handleiding behandelt de installatie, code-implementatie en praktische toepassingen."
-"title": "Samengestelde vormen maken in .NET met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Samengestelde vormen maken in .NET met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/net/shapes-text-frames/create-composite-shapes-aspose-slides-net/"
 "weight": 1
 ---

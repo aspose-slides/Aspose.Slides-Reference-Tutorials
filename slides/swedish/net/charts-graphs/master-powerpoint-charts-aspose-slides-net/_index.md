@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du skapar dynamiska PowerPoint-diagram med Aspose.Slides för .NET. Den här guiden täcker allt från installation till anpassning."
-"title": "Bemästra PowerPoint-diagram med Aspose.Slides .NET &#5; En omfattande guide"
+"title": "Bemästra PowerPoint-diagram med Aspose.Slides .NET: En omfattande guide"
 "url": "/sv/net/charts-graphs/master-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

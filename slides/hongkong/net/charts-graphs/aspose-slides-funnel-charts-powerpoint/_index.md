@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立和自訂漏斗圖。利用動態資料視覺化增強您的簡報效果。"
-"title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立漏斗圖&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立漏斗圖:逐步指南"
 "url": "/zh-hant/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

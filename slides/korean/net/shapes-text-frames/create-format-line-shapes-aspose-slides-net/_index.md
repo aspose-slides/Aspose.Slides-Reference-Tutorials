@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 선 모양을 만들고, 서식을 지정하고, 저장하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Slides를 사용하여 .NET에서 선 모양 만들기 및 서식 지정하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides를 사용하여 .NET에서 선 모양 만들기 및 서식 지정하기: 완벽한 가이드"
 "url": "/ko/net/shapes-text-frames/create-format-line-shapes-aspose-slides-net/"
 "weight": 1
 ---

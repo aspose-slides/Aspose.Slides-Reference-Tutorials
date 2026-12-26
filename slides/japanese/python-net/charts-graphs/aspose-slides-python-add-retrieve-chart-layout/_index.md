@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python を使用して、プログラムでグラフレイアウトのディメンションを追加および取得する方法を学びます。動的なグラフでプレゼンテーションを強化します。"
-"title": "Master Aspose.Slides for Python&#58; チャートレイアウトディメンションの追加と取得"
+"title": "Master Aspose.Slides for Python: チャートレイアウトディメンションの追加と取得"
 "url": "/ja/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

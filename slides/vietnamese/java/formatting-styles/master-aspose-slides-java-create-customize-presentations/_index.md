@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Học cách tự động tạo bài thuyết trình với Aspose.Slides for Java. Hướng dẫn này bao gồm cách tạo, tùy chỉnh và lưu bài thuyết trình hiệu quả."
-"title": "Master Aspose.Slides for Java&#58; Tạo và tùy chỉnh bài thuyết trình PowerPoint"
+"title": "Master Aspose.Slides for Java: Tạo và tùy chỉnh bài thuyết trình PowerPoint"
 "url": "/vi/java/formatting-styles/master-aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

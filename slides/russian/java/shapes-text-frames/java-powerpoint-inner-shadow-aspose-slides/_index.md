@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как применить эффект внутренней тени к тексту в презентациях PowerPoint с помощью Aspose.Slides для Java. Повысьте визуальную привлекательность своих слайдов с помощью этого всеобъемлющего руководства."
-"title": "Java PowerPoint&#58; Применение эффекта внутренней тени с помощью Aspose.Slides"
+"title": "Java PowerPoint: Применение эффекта внутренней тени с помощью Aspose.Slides"
 "url": "/ru/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

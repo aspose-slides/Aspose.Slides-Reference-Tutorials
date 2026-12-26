@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自動自訂 PowerPoint 簡報中的墨水形狀。增強投影片的視覺吸引力和吸引力。"
-"title": "使用 Aspose.Slides for Python 管理 PowerPoint 中的墨水形狀&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 管理 PowerPoint 中的墨水形狀:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/manage-ink-shapes-aspose-slides-python/"
 "weight": 1
 ---

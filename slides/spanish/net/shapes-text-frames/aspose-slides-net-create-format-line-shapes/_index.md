@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear, formatear y guardar formas de línea usando Aspose.Slides para .NET con este completo tutorial."
-"title": "Cómo crear y dar formato a formas de línea en Aspose.Slides .NET&#58; guía paso a paso"
+"title": "Cómo crear y dar formato a formas de línea en Aspose.Slides .NET: guía paso a paso"
 "url": "/es/net/shapes-text-frames/aspose-slides-net-create-format-line-shapes/"
 "weight": 1
 ---

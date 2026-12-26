@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengatur dan mengambil nomor slide menggunakan Aspose.Slides untuk Java. Tingkatkan pengelolaan presentasi Anda dengan panduan lengkap ini."
-"title": "Master Aspose.Slides untuk Java&#58; Mengatur dan Mengambil Nomor Slide dalam Presentasi"
+"title": "Master Aspose.Slides untuk Java: Mengatur dan Mengambil Nomor Slide dalam Presentasi"
 "url": "/id/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

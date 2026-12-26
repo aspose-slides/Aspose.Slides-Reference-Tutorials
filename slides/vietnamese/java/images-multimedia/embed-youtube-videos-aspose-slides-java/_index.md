@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách nhúng video YouTube vào bài thuyết trình PowerPoint của bạn một cách liền mạch bằng Aspose.Slides for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến tối ưu hóa."
-"title": "Nhúng video YouTube vào PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Nhúng video YouTube vào PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/images-multimedia/embed-youtube-videos-aspose-slides-java/"
 "weight": 1
 ---

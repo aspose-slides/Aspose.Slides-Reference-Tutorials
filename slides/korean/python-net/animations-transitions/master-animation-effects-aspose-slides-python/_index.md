@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Python용 Aspose.Slides를 사용하여 애니메이션 효과를 활용하여 역동적인 프레젠테이션을 만드는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Slides를 활용한 Python 애니메이션 효과 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides를 활용한 Python 애니메이션 효과 마스터하기: 종합 가이드"
 "url": "/ko/python-net/animations-transitions/master-animation-effects-aspose-slides-python/"
 "weight": 1
 ---

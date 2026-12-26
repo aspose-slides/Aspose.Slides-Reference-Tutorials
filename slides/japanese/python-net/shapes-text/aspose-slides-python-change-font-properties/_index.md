@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションのフォントプロパティをプログラムで変更する方法を学びます。フォント、スタイル、色を効果的にカスタマイズします。"
-"title": "Master Aspose.Slides for Python&#58; PowerPoint のフォント プロパティをプログラムで変更する"
+"title": "Master Aspose.Slides for Python: PowerPoint のフォント プロパティをプログラムで変更する"
 "url": "/ja/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

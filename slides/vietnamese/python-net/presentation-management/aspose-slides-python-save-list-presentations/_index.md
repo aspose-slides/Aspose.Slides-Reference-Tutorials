@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách lưu bài thuyết trình Aspose.Slides và liệt kê các tệp trong thư mục bằng Python. Nâng cao kỹ năng quản lý bài thuyết trình của bạn."
-"title": "Aspose.Slides Python&#58; Cách lưu và liệt kê các bài thuyết trình hiệu quả"
+"title": "Aspose.Slides Python: Cách lưu và liệt kê các bài thuyết trình hiệu quả"
 "url": "/vi/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

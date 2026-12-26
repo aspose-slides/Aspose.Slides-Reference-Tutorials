@@ -1,5 +1,5 @@
 ---
-title: "How to Retrieve Font Folders in Aspose.Slides for .NET&#58; A Complete Guide"
+title: "How to Retrieve Font Folders in Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to manage font directories effectively with Aspose.Slides for .NET, ensuring consistent presentation rendering across different systems."
 date: "2025-04-16"
 weight: 1

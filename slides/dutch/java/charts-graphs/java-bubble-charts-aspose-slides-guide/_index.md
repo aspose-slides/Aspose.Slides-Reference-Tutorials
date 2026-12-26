@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer dynamische bellendiagrammen maken in Java met Aspose.Slides. Een uitgebreide handleiding voor zowel beginners als experts."
-"title": "Java Bubble Charts onder de knie krijgen met Aspose.Slides&#58; uw complete gids"
+"title": "Java Bubble Charts onder de knie krijgen met Aspose.Slides: uw complete gids"
 "url": "/nl/java/charts-graphs/java-bubble-charts-aspose-slides-guide/"
 "weight": 1
 ---

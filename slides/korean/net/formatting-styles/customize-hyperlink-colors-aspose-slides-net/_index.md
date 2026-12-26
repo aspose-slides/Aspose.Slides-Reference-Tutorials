@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 하이퍼링크 색상을 사용자 지정하는 방법을 알아보세요. 생동감 넘치고 클릭하기 쉬운 링크로 프레젠테이션을 더욱 돋보이게 하세요."
-"title": "Aspose.Slides for .NET 마스터하기&#58; PowerPoint에서 하이퍼링크 색상 사용자 지정"
+"title": "Aspose.Slides for .NET 마스터하기: PowerPoint에서 하이퍼링크 색상 사용자 지정"
 "url": "/ko/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

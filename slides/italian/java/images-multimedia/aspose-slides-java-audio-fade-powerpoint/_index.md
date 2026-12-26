@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come aggiungere e personalizzare la durata delle dissolvenze audio nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Migliora le tue diapositive con transizioni fluide."
-"title": "Come padroneggiare gli effetti di dissolvenza audio in PowerPoint con Aspose.Slides per Java&#58; una guida completa"
+"title": "Come padroneggiare gli effetti di dissolvenza audio in PowerPoint con Aspose.Slides per Java: una guida completa"
 "url": "/it/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

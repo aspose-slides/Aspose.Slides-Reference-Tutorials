@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint में टेक्स्ट प्रतिस्थापन को स्वचालित करने, उत्पादकता बढ़ाने और दस्तावेजों में एकरूपता सुनिश्चित करने का तरीका जानें।"
-"title": "Aspose.Slides Java&#58; के साथ PowerPoint में टेक्स्ट प्रतिस्थापन को स्वचालित करें एक संपूर्ण गाइड"
+"title": "Aspose.Slides Java: के साथ PowerPoint में टेक्स्ट प्रतिस्थापन को स्वचालित करें एक संपूर्ण गाइड"
 "url": "/hi/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

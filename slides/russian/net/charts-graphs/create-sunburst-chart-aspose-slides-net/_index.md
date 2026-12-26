@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать динамические диаграммы «солнечные лучи» для иерархической визуализации данных с помощью Aspose.Slides с помощью этого подробного руководства."
-"title": "Как создать диаграмму Sunburst в .NET с помощью Aspose.Slides&#58; Пошаговое руководство"
+"title": "Как создать диаграмму Sunburst в .NET с помощью Aspose.Slides: Пошаговое руководство"
 "url": "/ru/net/charts-graphs/create-sunburst-chart-aspose-slides-net/"
 "weight": 1
 ---

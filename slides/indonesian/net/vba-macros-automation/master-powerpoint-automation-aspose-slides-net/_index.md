@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Kuasai otomatisasi PowerPoint menggunakan Aspose.Slides untuk .NET. Pelajari cara membuat, menyesuaikan, dan menyimpan slide dinamis dengan teks dan bentuk dalam presentasi Anda."
-"title": "Otomatisasi PowerPoint dengan Aspose.Slides untuk .NET&#58; Buat Slide Dinamis Secara Terprogram"
+"title": "Otomatisasi PowerPoint dengan Aspose.Slides untuk .NET: Buat Slide Dinamis Secara Terprogram"
 "url": "/id/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

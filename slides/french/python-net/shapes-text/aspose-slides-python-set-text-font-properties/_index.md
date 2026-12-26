@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à utiliser Aspose.Slides pour Python pour définir les propriétés de police du texte, comme le gras, l'italique et la couleur, dans vos présentations PowerPoint. Améliorez vos diapositives grâce à ces puissantes techniques de personnalisation."
-"title": "Maîtriser Aspose.Slides pour Python &#58; Comment définir les propriétés de police de texte dans les présentations PowerPoint"
+"title": "Maîtriser Aspose.Slides pour Python: Comment définir les propriétés de police de texte dans les présentations PowerPoint"
 "url": "/fr/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

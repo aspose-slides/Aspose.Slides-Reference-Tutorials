@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak sunum slaytlarınızı geliştirmeyi öğrenin. Bu kapsamlı kılavuzla dolgu ve satır biçimlerine programatik olarak erişin, bunları değiştirin."
-"title": "Aspose.Slides'da Ana Düzen Slayt Biçimlendirmesi Java&#58; Dolgu ve Çizgi Biçimlerine Erişim ve Değiştirme"
+"title": "Aspose.Slides'da Ana Düzen Slayt Biçimlendirmesi Java: Dolgu ve Çizgi Biçimlerine Erişim ve Değiştirme"
 "url": "/tr/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

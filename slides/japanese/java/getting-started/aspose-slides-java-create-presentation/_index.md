@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java を使用して、スライドの追加を自動化し、背景をカスタマイズし、テキスト ボックスを挿入し、ズーム フレームを適用し、プレゼンテーションを効果的に保存する方法を学習します。"
-"title": "Javaでプレゼンテーション作成をマスターする&#58; Aspose.Slidesチュートリアル：スライドの追加とカスタマイズ"
+"title": "Javaでプレゼンテーション作成をマスターする: Aspose.Slidesチュートリアル：スライドの追加とカスタマイズ"
 "url": "/ja/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

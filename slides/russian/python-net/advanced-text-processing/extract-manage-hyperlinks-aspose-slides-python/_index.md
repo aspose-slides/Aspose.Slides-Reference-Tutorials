@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как извлекать и управлять гиперссылками в презентациях PowerPoint с помощью Aspose.Slides для Python. Обеспечьте целостность ссылок и улучшите управление документами."
-"title": "Извлечение и управление гиперссылками в PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Извлечение и управление гиперссылками в PowerPoint с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/advanced-text-processing/extract-manage-hyperlinks-aspose-slides-python/"
 "weight": 1
 ---

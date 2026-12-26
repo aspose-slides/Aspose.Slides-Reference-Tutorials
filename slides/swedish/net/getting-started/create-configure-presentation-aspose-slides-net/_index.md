@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du skapar och konfigurerar PowerPoint-presentationer med Aspose.Slides för .NET. Automatisera skapandet av bilder, anpassa bakgrunder och lägg till avancerade funktioner som SummaryZoomFrames."
-"title": "Skapa och konfigurera presentationer med Aspose.Slides .NET &#5; En omfattande guide"
+"title": "Skapa och konfigurera presentationer med Aspose.Slides .NET: En omfattande guide"
 "url": "/sv/net/getting-started/create-configure-presentation-aspose-slides-net/"
 "weight": 1
 ---

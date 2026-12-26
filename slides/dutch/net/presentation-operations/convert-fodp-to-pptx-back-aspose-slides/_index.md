@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u moeiteloos kunt converteren tussen FODP- en PPTX-bestandsformaten met Aspose.Slides voor .NET. Perfect voor ontwikkelaars en professionals die op zoek zijn naar efficiënte oplossingen voor presentatiebeheer."
-"title": "Converteer FODP naar PPTX en terug met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Converteer FODP naar PPTX en terug met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/presentation-operations/convert-fodp-to-pptx-back-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何在 Aspose.Slides .NET 中配置普通視圖設置，包括分隔條狀態和輪廓圖示。透過這份詳細的指南來增強您的簡報管理。"
-"title": "在 Aspose.Slides .NET 中配置普通視圖&#58;簡報綜合指南"
+"title": "在 Aspose.Slides .NET 中配置普通視圖:簡報綜合指南"
 "url": "/zh-hant/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

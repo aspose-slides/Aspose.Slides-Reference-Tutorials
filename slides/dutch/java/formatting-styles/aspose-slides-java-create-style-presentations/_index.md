@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je dynamische presentaties in Java kunt maken en stylen met Aspose.Slides. Deze handleiding behandelt alles van de installatie tot het toepassen van visuele effecten."
-"title": "Aspose.Slides voor Java&#58; stapsgewijze handleiding voor het maken en stylen van presentaties"
+"title": "Aspose.Slides voor Java: stapsgewijze handleiding voor het maken en stylen van presentaties"
 "url": "/nl/java/formatting-styles/aspose-slides-java-create-style-presentations/"
 "weight": 1
 ---

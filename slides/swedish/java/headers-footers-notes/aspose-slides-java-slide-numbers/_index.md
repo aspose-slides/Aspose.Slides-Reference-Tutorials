@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig hur du ställer in och hämtar bildnummer med Aspose.Slides för Java. Förbättra din presentationshantering med den här omfattande guiden."
-"title": "Behärska Aspose.Slides för Java &#5; Ställ in och hämta bildnummer i presentationer"
+"title": "Behärska Aspose.Slides för Java: Ställ in och hämta bildnummer i presentationer"
 "url": "/sv/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

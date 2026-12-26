@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig automatisera PowerPoint-uppgifter med Aspose.Slides.NET. Skapa enkelt kataloger, presentationer och lägg till former med skuggeffekter."
-"title": "Automatisera PowerPoint-skapandet med Aspose.Slides .NET &#5; Kataloger, presentationer och former med skuggor"
+"title": "Automatisera PowerPoint-skapandet med Aspose.Slides .NET: Kataloger, presentationer och former med skuggor"
 "url": "/sv/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

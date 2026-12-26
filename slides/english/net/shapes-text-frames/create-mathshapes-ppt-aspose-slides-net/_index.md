@@ -1,5 +1,5 @@
 ---
-title: "Create MathShapes in PowerPoint with Aspose.Slides .NET&#58; Step-by-Step Guide"
+title: "Create MathShapes in PowerPoint with Aspose.Slides .NET: Step-by-Step Guide"
 description: "Learn how to integrate complex mathematical equations into PowerPoint presentations using Aspose.Slides for .NET. Follow this comprehensive guide to enhance your slides."
 date: "2025-04-16"
 weight: 1

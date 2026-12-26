@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Μάθετε πώς να αυτοματοποιήσετε τη μορφοποίηση πλαισίων κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Βελτιώστε την παραγωγικότητα και την ακρίβεια με τον αναλυτικό οδηγό μας."
-"title": "Αυτοματοποιήστε τη μορφοποίηση πλαισίων κειμένου PowerPoint με το Aspose.Slides™&#58; Ένας ολοκληρωμένος οδηγός Python"
+"title": "Αυτοματοποιήστε τη μορφοποίηση πλαισίων κειμένου PowerPoint με το Aspose.Slides™: Ένας ολοκληρωμένος οδηγός Python"
 "url": "/el/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

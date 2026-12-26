@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 的唯一 ID 高效存取 PowerPoint 簡報中的特定投影片。簡化幻燈片管理任務。"
-"title": "使用 Aspose.Slides Java 透過 ID 存取 PowerPoint 投影片&#58;綜合指南"
+"title": "使用 Aspose.Slides Java 透過 ID 存取 PowerPoint 投影片:綜合指南"
 "url": "/zh-hant/java/slide-management/access-powerpoint-slides-id-aspose-slides-java/"
 "weight": 1
 ---

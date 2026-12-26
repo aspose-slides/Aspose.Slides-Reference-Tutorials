@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों में डायनामिक टेबल बनाना और फ़ॉर्मेट करना सीखें। स्पष्ट, आकर्षक डेटा प्रस्तुति के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint में डायनामिक टेबल्स में महारत हासिल करें&#58; चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint में डायनामिक टेबल्स में महारत हासिल करें: चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/tables/create-dynamic-tables-ppt-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a actualizar dinámicamente los rangos de datos de gráficos en presentaciones de PowerPoint con Aspose.Slides para Python. Esta guía abarca la configuración, la implementación y la optimización."
-"title": "Cómo configurar el rango de datos de un gráfico en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Cómo configurar el rango de datos de un gráfico en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

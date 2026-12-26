@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Học cách tải, thao tác và lưu bản trình bày PowerPoint bằng Aspose.Slides Java. Nắm vững các thao tác trình bày hiệu quả với hướng dẫn từng bước của chúng tôi."
-"title": "Làm chủ thao tác PowerPoint với Aspose.Slides Java&#58; Hướng dẫn toàn diện cho các thao tác trình bày"
+"title": "Làm chủ thao tác PowerPoint với Aspose.Slides Java: Hướng dẫn toàn diện cho các thao tác trình bày"
 "url": "/vi/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/"
 "weight": 1
 ---

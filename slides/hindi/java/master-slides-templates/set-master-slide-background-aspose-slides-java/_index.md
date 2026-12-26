@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में मास्टर स्लाइड पृष्ठभूमि रंग सेट करना सीखें। यह मार्गदर्शिका एकीकरण, कार्यान्वयन और सर्वोत्तम प्रथाओं को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके मास्टर स्लाइड पृष्ठभूमि सेट करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके मास्टर स्लाइड पृष्ठभूमि सेट करें: एक व्यापक गाइड"
 "url": "/hi/java/master-slides-templates/set-master-slide-background-aspose-slides-java/"
 "weight": 1
 ---

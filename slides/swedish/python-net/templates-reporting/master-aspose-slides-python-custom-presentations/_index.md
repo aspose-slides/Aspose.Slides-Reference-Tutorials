@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hur du använder Aspose.Slides för Python för att automatisera skapandet av bilder, anpassa bakgrunder, lägga till avsnitt och implementera zoomramar för förbättrad presentationsnavigering."
-"title": "Bemästra Aspose.Slides för Python &#50; Automatisera och anpassa presentationsbilder effektivt"
+"title": "Bemästra Aspose.Slides för Python: Automatisera och anpassa presentationsbilder effektivt"
 "url": "/sv/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

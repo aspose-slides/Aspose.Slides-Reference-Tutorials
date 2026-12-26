@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как изменить размер слайдов PowerPoint до формата A4 с помощью Aspose.Slides для Python, сохранив целостность контента с помощью пошаговых инструкций."
-"title": "Изменение размера слайдов PowerPoint до формата A4 с помощью Aspose.Slides в Python&#58; Подробное руководство"
+"title": "Изменение размера слайдов PowerPoint до формата A4 с помощью Aspose.Slides в Python: Подробное руководство"
 "url": "/ru/python-net/presentation-management/resize-powerpoint-a4-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как выравнивать абзацы по центру в презентациях PowerPoint с помощью мощной библиотеки Aspose.Slides с этим подробным руководством Java. Освойте выравнивание текста без усилий!"
-"title": "Выравнивание абзацев по центру в PowerPoint с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Выравнивание абзацев по центру в PowerPoint с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

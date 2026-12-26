@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách triển khai cấp phép theo định mức với Aspose.Slides cho .NET. Theo dõi và quản lý việc sử dụng API hiệu quả, tối ưu hóa chi phí và hợp lý hóa việc quản lý tài nguyên."
-"title": "Triển khai cấp phép theo mét trong Aspose.Slides cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Triển khai cấp phép theo mét trong Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/getting-started/metered-licensing-aspose-slides-net/"
 "weight": 1
 ---

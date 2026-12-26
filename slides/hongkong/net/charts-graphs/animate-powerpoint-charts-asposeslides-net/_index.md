@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "學習使用 Aspose.Slides for .NET 在 PowerPoint 簡報中製作動畫圖表。本指南涵蓋設定、圖表操作和動畫應用程式。"
-"title": "掌握使用 Aspose.Slides for .NET&#58; 製作動畫 PowerPoint 圖表開發者指南"
+"title": "掌握使用 Aspose.Slides for .NET: 製作動畫 PowerPoint 圖表開發者指南"
 "url": "/zh-hant/net/charts-graphs/animate-powerpoint-charts-asposeslides-net/"
 "weight": 1
 ---

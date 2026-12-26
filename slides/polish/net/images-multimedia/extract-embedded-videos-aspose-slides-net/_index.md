@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak efektywnie wyodrębniać osadzone filmy z prezentacji programu PowerPoint za pomocą Aspose.Slides dla platformy .NET, korzystając z tego kompleksowego przewodnika krok po kroku."
-"title": "Jak wyodrębnić osadzone filmy z programu PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Jak wyodrębnić osadzone filmy z programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-multimedia/extract-embedded-videos-aspose-slides-net/"
 "weight": 1
 ---

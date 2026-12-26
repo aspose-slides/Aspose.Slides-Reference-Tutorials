@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak wyodrębnić dźwięk z hiperłączy w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java. Ten przewodnik obejmuje konfigurację, wyodrębnianie i zarządzanie zasobami."
-"title": "Wyodrębnij dźwięk z hiperłączy programu PowerPoint za pomocą Aspose.Slides dla Java&#58; Kompletny przewodnik"
+"title": "Wyodrębnij dźwięk z hiperłączy programu PowerPoint za pomocą Aspose.Slides dla Java: Kompletny przewodnik"
 "url": "/pl/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/"
 "weight": 1
 ---

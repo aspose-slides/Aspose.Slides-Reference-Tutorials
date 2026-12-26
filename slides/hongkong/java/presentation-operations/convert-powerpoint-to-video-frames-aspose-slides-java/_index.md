@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 輕鬆地將 PowerPoint 簡報轉換為影片影格。本詳細指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides Java&#58; 將 PowerPoint 轉換為視訊幀綜合指南"
+"title": "使用 Aspose.Slides Java: 將 PowerPoint 轉換為視訊幀綜合指南"
 "url": "/zh-hant/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

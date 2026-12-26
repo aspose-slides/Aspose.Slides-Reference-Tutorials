@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как реализовать измеренное лицензирование с помощью Aspose.Slides в Python. Отслеживайте потребление API, эффективно управляйте ресурсами и обеспечьте соблюдение ограничений лицензии."
-"title": "Реализация измеренного лицензирования в Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Реализация измеренного лицензирования в Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

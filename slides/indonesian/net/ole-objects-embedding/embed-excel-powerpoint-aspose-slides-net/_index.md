@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyematkan lembar kerja Excel ke dalam presentasi PowerPoint dengan mudah menggunakan Aspose.Slides for .NET. Ikuti panduan terperinci ini untuk menyempurnakan tayangan slide Anda."
-"title": "Sematkan Excel di PowerPoint menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Sematkan Excel di PowerPoint menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

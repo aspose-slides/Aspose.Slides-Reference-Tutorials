@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 조직도를 효율적으로 만드는 방법을 알아보세요. 이 가이드에서는 C#에서 SmartArt를 설정하고, 추가하고, 레이아웃을 사용자 지정하는 방법을 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 조직도 만들기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 조직도 만들기: 종합 가이드"
 "url": "/ko/net/smart-art-diagrams/create-organization-chart-aspose-slides-net/"
 "weight": 1
 ---

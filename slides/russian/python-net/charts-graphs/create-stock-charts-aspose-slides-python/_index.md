@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как создавать эффективные биржевые диаграммы с помощью библиотеки Aspose.Slides для Python. Это руководство охватывает установку, настройку диаграмм и практическое применение."
-"title": "Создание биржевых диаграмм на Python с помощью Aspose.Slides&#58; Пошаговое руководство"
+"title": "Создание биржевых диаграмм на Python с помощью Aspose.Slides: Пошаговое руководство"
 "url": "/ru/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

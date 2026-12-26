@@ -1,8 +1,8 @@
 ---
 "description": "Enrichissez vos présentations avec des vidéos intégrées grâce à Aspose.Slides pour .NET. Suivez notre guide étape par étape pour une intégration fluide."
-"linktitle": "Aspose.Slides &#58; Ajout de vidéos intégrées dans les présentations .NET"
+"linktitle": "Aspose.Slides: Ajout de vidéos intégrées dans les présentations .NET"
 "second_title": "API de traitement PowerPoint Aspose.Slides .NET"
-"title": "Aspose.Slides &#58; Ajout de vidéos intégrées dans les présentations .NET"
+"title": "Aspose.Slides: Ajout de vidéos intégrées dans les présentations .NET"
 "url": "/fr/net/image-and-video-manipulation-in-slides/adding-embedded-video-frame/"
 "weight": 19
 ---

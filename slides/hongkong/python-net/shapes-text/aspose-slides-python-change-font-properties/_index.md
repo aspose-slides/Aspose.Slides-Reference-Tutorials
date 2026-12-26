@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 以程式設計方式變更 PowerPoint 簡報中的字型屬性。有效地自訂字體、樣式和顏色。"
-"title": "掌握 Python 的 Aspose.Slides&#58;以程式設計方式變更 PowerPoint 字型屬性"
+"title": "掌握 Python 的 Aspose.Slides:以程式設計方式變更 PowerPoint 字型屬性"
 "url": "/zh-hant/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

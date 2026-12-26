@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 확장 가능한 벡터 그래픽(SVG)으로 로드하고 변환하여 웹에 원활하게 통합하는 방법을 알아보세요. 슬라이드 로드, 내보내기 및 사용자 지정 서식 지정을 완벽하게 익히세요."
-"title": "Aspose.Slides Java 튜토리얼&#58; 웹 통합을 위해 PPTX를 SVG로 변환"
+"title": "Aspose.Slides Java 튜토리얼: 웹 통합을 위해 PPTX를 SVG로 변환"
 "url": "/ko/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

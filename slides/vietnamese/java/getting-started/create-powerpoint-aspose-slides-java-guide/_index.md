@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo bài thuyết trình động bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, tùy chỉnh slide và lưu ở định dạng PPTX."
-"title": "Làm chủ việc tạo PowerPoint với Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Làm chủ việc tạo PowerPoint với Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/getting-started/create-powerpoint-aspose-slides-java-guide/"
 "weight": 1
 ---

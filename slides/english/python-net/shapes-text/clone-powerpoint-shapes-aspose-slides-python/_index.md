@@ -1,5 +1,5 @@
 ---
-title: "Clone PowerPoint Shapes with Aspose.Slides in Python&#58; A Comprehensive Guide"
+title: "Clone PowerPoint Shapes with Aspose.Slides in Python: A Comprehensive Guide"
 description: "Learn how to clone PowerPoint shapes using Aspose.Slides for Python. This guide covers installation, setup, and practical examples to enhance your presentation workflows."
 date: "2025-04-23"
 weight: 1

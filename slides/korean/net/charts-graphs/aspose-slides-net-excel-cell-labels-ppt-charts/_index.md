@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 Excel 셀 값을 PowerPoint 차트에 동적 레이블로 통합하는 방법을 알아보세요. 단계별 안내를 통해 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.Slides for .NET&#58; PowerPoint 차트의 Excel 셀 레이블 | 단계별 가이드"
+"title": "Aspose.Slides for .NET: PowerPoint 차트의 Excel 셀 레이블 | 단계별 가이드"
 "url": "/ko/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

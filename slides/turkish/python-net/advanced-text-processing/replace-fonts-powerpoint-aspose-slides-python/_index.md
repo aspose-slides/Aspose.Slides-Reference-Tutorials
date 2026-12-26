@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarında yazı tipi değiştirmeyi nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Yazı Tipi Değiştirmeyi Otomatikleştirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Yazı Tipi Değiştirmeyi Otomatikleştirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/advanced-text-processing/replace-fonts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

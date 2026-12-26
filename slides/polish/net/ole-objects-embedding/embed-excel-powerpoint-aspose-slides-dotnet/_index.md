@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak osadzać i dostosowywać arkusze kalkulacyjne programu Excel jako interaktywne obiekty OLE w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET. Ulepsz swoje prezentacje za pomocą dynamicznej zawartości."
-"title": "Osadź program Excel w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompletny przewodnik po ramkach obiektów OLE"
+"title": "Osadź program Excel w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompletny przewodnik po ramkach obiektów OLE"
 "url": "/pl/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

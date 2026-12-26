@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Save Presentations Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "How to Create and Save Presentations Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to automate presentation creation with Aspose.Slides for .NET. This guide covers setting up, adding SmartArt shapes, and saving presentations using C#."
 date: "2025-04-15"
 weight: 1

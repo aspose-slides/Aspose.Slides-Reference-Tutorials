@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tự động định dạng khung văn bản trong PowerPoint bằng Aspose.Slides for Python. Nâng cao năng suất và độ chính xác với hướng dẫn từng bước của chúng tôi."
-"title": "Tự động định dạng khung văn bản PowerPoint với Aspose.Slides&#58; Hướng dẫn Python toàn diện"
+"title": "Tự động định dạng khung văn bản PowerPoint với Aspose.Slides: Hướng dẫn Python toàn diện"
 "url": "/vi/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

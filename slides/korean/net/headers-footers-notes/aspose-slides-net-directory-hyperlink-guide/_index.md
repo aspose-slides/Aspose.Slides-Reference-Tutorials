@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 디렉터리 설정 및 하이퍼링크 관리를 포함하여 PowerPoint 프레젠테이션을 자동화하는 방법을 알아보세요."
-"title": "Aspose.Slides .NET&#58; 프레젠테이션에서 디렉토리 및 하이퍼링크 기능 마스터하기"
+"title": "Aspose.Slides .NET: 프레젠테이션에서 디렉토리 및 하이퍼링크 기능 마스터하기"
 "url": "/ko/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

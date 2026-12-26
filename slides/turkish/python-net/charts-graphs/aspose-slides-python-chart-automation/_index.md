@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python için Aspose.Slides kullanarak grafik oluşturmayı otomatikleştirmeyi öğrenin. Bu kılavuz, kurulumu, kümelenmiş sütun grafikleri oluşturmayı, düzenleri doğrulamayı ve çizim alanı boyutlarını almayı kapsar."
-"title": "Python'da Aspose.Slides ile Grafik Oluşturmayı Otomatikleştirin&#58; Grafik Oluşturma ve Doğrulama İçin Eksiksiz Bir Kılavuz"
+"title": "Python'da Aspose.Slides ile Grafik Oluşturmayı Otomatikleştirin: Grafik Oluşturma ve Doğrulama İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/charts-graphs/aspose-slides-python-chart-automation/"
 "weight": 1
 ---

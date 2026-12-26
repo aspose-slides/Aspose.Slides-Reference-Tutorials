@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat diagram lingkaran dinamis dengan label yang disesuaikan menggunakan Aspose.Slides untuk Java. Tingkatkan keterampilan presentasi Anda dengan panduan langkah demi langkah kami."
-"title": "Menguasai Diagram Lingkaran di Java Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Menguasai Diagram Lingkaran di Java Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/charts-graphs/master-pie-charts-aspose-slides-java/"
 "weight": 1
 ---

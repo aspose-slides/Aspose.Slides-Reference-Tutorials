@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi ghi chú slide PowerPoint thành PDF dễ dàng bằng Aspose.Slides for Java. Đơn giản hóa quy trình làm việc của bạn với hướng dẫn từng bước này."
-"title": "Chuyển đổi ghi chú PowerPoint sang PDF bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi ghi chú PowerPoint sang PDF bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/export-conversion/convert-ppt-notes-to-pdf-aspose-slides-java/"
 "weight": 1
 ---

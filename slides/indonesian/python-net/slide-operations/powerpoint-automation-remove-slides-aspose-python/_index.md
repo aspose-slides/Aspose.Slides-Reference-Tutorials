@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengotomatiskan penghapusan slide dalam presentasi PowerPoint menggunakan pustaka Aspose.Slides dalam Python. Sederhanakan proses penyuntingan Anda secara efisien."
-"title": "Otomatiskan Penghapusan Slide PowerPoint dengan Aspose.Slides di Python&#58; Panduan Langkah demi Langkah"
+"title": "Otomatiskan Penghapusan Slide PowerPoint dengan Aspose.Slides di Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/slide-operations/powerpoint-automation-remove-slides-aspose-python/"
 "weight": 1
 ---

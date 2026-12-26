@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Yazı tipi tutarlılığını sağlamak ve yüksek kaliteli slayt görüntülerini JPEG formatında dışa aktarmak için Aspose.Slides for .NET'i etkili bir şekilde nasıl kullanacağınızı öğrenin."
-"title": "Aspose.Slides .NET&#58; Yazı Tipi Değiştirme ve Slayt Görüntüsü Dışa Aktarma Tekniklerinde Ustalaşma"
+"title": "Aspose.Slides .NET: Yazı Tipi Değiştirme ve Slayt Görüntüsü Dışa Aktarma Tekniklerinde Ustalaşma"
 "url": "/tr/net/export-conversion/aspose-slides-net-font-substitution-slide-export/"
 "weight": 1
 ---

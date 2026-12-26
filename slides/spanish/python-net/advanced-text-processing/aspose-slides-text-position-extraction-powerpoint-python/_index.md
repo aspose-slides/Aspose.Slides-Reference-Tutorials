@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a extraer la posición del texto de las diapositivas de PowerPoint con Aspose.Slides para Python. Esta guía abarca la instalación, ejemplos de código y aplicaciones prácticas."
-"title": "Extraer posiciones de texto de PowerPoint con Aspose.Slides en Python&#58; una guía completa"
+"title": "Extraer posiciones de texto de PowerPoint con Aspose.Slides en Python: una guía completa"
 "url": "/es/python-net/advanced-text-processing/aspose-slides-text-position-extraction-powerpoint-python/"
 "weight": 1
 ---

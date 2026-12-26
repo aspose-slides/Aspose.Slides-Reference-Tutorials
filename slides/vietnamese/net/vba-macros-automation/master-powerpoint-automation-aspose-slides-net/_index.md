@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Làm chủ tự động hóa PowerPoint bằng Aspose.Slides cho .NET. Tìm hiểu cách tạo, tùy chỉnh và lưu các slide động có văn bản và hình dạng trong bài thuyết trình của bạn."
-"title": "Tự động hóa PowerPoint với Aspose.Slides cho .NET&#58; Tạo Slide động theo chương trình"
+"title": "Tự động hóa PowerPoint với Aspose.Slides cho .NET: Tạo Slide động theo chương trình"
 "url": "/vi/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

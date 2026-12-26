@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tự động cập nhật bảng trong PowerPoint bằng Aspose.Slides cho Python, tiết kiệm thời gian và công sức chỉnh sửa bản trình bày."
-"title": "Tự động cập nhật bảng PowerPoint với Aspose.Slides và Python&#58; Hướng dẫn toàn diện"
+"title": "Tự động cập nhật bảng PowerPoint với Aspose.Slides và Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/tables/mastering-table-manipulation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

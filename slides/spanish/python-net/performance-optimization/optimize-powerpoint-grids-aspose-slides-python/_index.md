@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a ajustar las propiedades de la cuadrícula en PowerPoint con Aspose.Slides para Python. Mejora el atractivo visual y la fluidez de tus diapositivas sin esfuerzo."
-"title": "Optimizar cuadrículas de PowerPoint con Aspose.Slides Python&#58; guía paso a paso"
+"title": "Optimizar cuadrículas de PowerPoint con Aspose.Slides Python: guía paso a paso"
 "url": "/es/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

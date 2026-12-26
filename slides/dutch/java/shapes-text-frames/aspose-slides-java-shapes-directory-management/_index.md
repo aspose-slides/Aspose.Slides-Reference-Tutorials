@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je vormen toevoegt en mappen beheert met Aspose.Slides voor Java. Maak eenvoudig presentaties via een programma."
-"title": "Master Aspose.Slides Java&#58; vormen toevoegen en mappen beheren in presentaties"
+"title": "Master Aspose.Slides Java: vormen toevoegen en mappen beheren in presentaties"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

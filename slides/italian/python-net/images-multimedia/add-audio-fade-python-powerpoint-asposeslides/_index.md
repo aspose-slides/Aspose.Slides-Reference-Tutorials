@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come aggiungere effetti audio dinamici in dissolvenza in entrata e in uscita nelle presentazioni PowerPoint utilizzando Aspose.Slides per Python. Questa guida copre tutto, dalla configurazione all'implementazione."
-"title": "Migliora le presentazioni di PowerPoint&#58; aggiungi dissolvenze audio in entrata e in uscita utilizzando Aspose.Slides per Python"
+"title": "Migliora le presentazioni di PowerPoint: aggiungi dissolvenze audio in entrata e in uscita utilizzando Aspose.Slides per Python"
 "url": "/it/python-net/images-multimedia/add-audio-fade-python-powerpoint-asposeslides/"
 "weight": 1
 ---

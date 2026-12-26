@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak zautomatyzować wyróżnianie tekstu w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Usprawnij proces edycji prezentacji dzięki temu zaawansowanemu przewodnikowi."
-"title": "Zautomatyzuj podświetlanie tekstu w programie PowerPoint za pomocą Aspose.Slides&#58; Przewodnik po języku Python"
+"title": "Zautomatyzuj podświetlanie tekstu w programie PowerPoint za pomocą Aspose.Slides: Przewodnik po języku Python"
 "url": "/pl/python-net/advanced-text-processing/automate-text-highlighting-aspose-slides-python/"
 "weight": 1
 ---

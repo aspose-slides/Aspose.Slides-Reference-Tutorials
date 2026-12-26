@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du förbättrar presentationer programmatiskt med Aspose.Slides för .NET, med fokus på att lägga till bilder och zooma in sektioner."
-"title": "Dynamiska presentationer med Aspose.Slides&#5; Lägga till bilder och zooma i .NET"
+"title": "Dynamiska presentationer med Aspose.Slides: Lägga till bilder och zooma i .NET"
 "url": "/sv/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a acceder programáticamente a nodos secundarios en SmartArt con Aspose.Slides para Java. Mejore sus habilidades de automatización de presentaciones y extracción de datos."
-"title": "Acceda a nodos secundarios de SmartArt con Aspose.Slides para Java&#58; guía paso a paso"
+"title": "Acceda a nodos secundarios de SmartArt con Aspose.Slides para Java: guía paso a paso"
 "url": "/es/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

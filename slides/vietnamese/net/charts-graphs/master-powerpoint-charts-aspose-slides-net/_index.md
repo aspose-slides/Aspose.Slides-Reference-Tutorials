@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo biểu đồ PowerPoint động bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến tùy chỉnh."
-"title": "Làm chủ biểu đồ PowerPoint với Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ biểu đồ PowerPoint với Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/master-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

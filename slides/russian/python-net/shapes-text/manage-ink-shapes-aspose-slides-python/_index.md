@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как автоматизировать настройку форм рукописного ввода в презентациях PowerPoint с помощью Aspose.Slides для Python. Улучшите визуальную привлекательность и вовлеченность ваших слайдов."
-"title": "Управление рукописными фигурами в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Управление рукописными фигурами в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/shapes-text/manage-ink-shapes-aspose-slides-python/"
 "weight": 1
 ---

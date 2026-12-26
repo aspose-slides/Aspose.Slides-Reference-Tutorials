@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come creare grafici a ciambella con Python e Aspose.Slides. Questa guida passo passo illustra la configurazione, la personalizzazione e le best practice per migliorare le tue presentazioni."
-"title": "Come creare grafici ad anello in Python usando Aspose.Slides&#58; una guida passo passo"
+"title": "Come creare grafici ad anello in Python usando Aspose.Slides: una guida passo passo"
 "url": "/it/python-net/charts-graphs/python-aspose-slides-doughnut-chart-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a utilizar Aspose.Slides para Java para automatizar la adición de diapositivas, personalizar fondos, insertar cuadros de texto, aplicar marcos de zoom y guardar presentaciones de manera efectiva."
-"title": "Tutorial para crear presentaciones en Java con Aspose.Slides&#58; cómo agregar y personalizar diapositivas"
+"title": "Tutorial para crear presentaciones en Java con Aspose.Slides: cómo agregar y personalizar diapositivas"
 "url": "/es/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

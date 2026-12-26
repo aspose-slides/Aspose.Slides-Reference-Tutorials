@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengubah bentuk presentasi menjadi grafik vektor yang dapat diskalakan (SVG) menggunakan Aspose.Slides .NET, mempertahankan ukuran bingkai dan rotasi untuk presentasi berkualitas tinggi."
-"title": "Render Bentuk ke SVG di Aspose.Slides .NET&#58; Panduan Ukuran Bingkai dan Rotasi"
+"title": "Render Bentuk ke SVG di Aspose.Slides .NET: Panduan Ukuran Bingkai dan Rotasi"
 "url": "/id/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

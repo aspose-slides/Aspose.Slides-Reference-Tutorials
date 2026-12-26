@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a crear y manipular SmartArt en PowerPoint con Aspose.Slides para .NET. Esta guía abarca la configuración, las técnicas de codificación y las aplicaciones prácticas para mejorar sus presentaciones."
-"title": "Domine la creación y manipulación de SmartArt con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Domine la creación y manipulación de SmartArt con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/smart-art-diagrams/aspose-slides-smartart-creation-manipulation/"
 "weight": 1
 ---

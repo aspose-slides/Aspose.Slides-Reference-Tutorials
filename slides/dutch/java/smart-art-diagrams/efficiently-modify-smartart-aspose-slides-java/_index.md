@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u SmartArt in PowerPoint-presentaties programmatisch kunt aanpassen met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, toegang tot dia's en het aanpassen van SmartArt-eigenschappen."
-"title": "Master Aspose.Slides voor Java&#58; SmartArt efficiënt aanpassen in PowerPoint-presentaties"
+"title": "Master Aspose.Slides voor Java: SmartArt efficiënt aanpassen in PowerPoint-presentaties"
 "url": "/nl/java/smart-art-diagrams/efficiently-modify-smartart-aspose-slides-java/"
 "weight": 1
 ---

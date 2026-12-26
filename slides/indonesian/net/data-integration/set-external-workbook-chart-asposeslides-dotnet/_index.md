@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyempurnakan presentasi dengan menghubungkan data Excel eksternal dengan Aspose.Slides for .NET. Panduan ini memandu Anda dalam menyiapkan, mengonfigurasi, dan menerapkan diagram dinamis."
-"title": "Cara Mengatur Buku Kerja Eksternal untuk Bagan di Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengatur Buku Kerja Eksternal untuk Bagan di Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

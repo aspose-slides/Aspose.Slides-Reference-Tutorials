@@ -1,5 +1,5 @@
 ---
-title: "Create PPTX Tables in Python Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Create PPTX Tables in Python Using Aspose.Slides: A Comprehensive Guide"
 description: "Master creating and customizing PowerPoint tables programmatically with Aspose.Slides for Python. Automate presentation design effortlessly."
 date: "2025-04-24"
 weight: 1

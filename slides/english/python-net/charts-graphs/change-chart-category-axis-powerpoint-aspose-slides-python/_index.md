@@ -1,5 +1,5 @@
 ---
-title: "How to Change the Chart Category Axis in PowerPoint Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "How to Change the Chart Category Axis in PowerPoint Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to modify chart category axes in PowerPoint presentations using Aspose.Slides for Python. This step-by-step guide enhances data presentation clarity."
 date: "2025-04-22"
 weight: 1

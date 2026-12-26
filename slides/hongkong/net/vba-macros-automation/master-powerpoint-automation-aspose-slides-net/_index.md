@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "掌握使用 Aspose.Slides for .NET 實現 PowerPoint 自動化。了解如何在簡報中建立、自訂和儲存帶有文字和形狀的動態投影片。"
-"title": "使用 Aspose.Slides for .NET 實現 PowerPoint 自動化&#58;以程式設計方式建立動態投影片"
+"title": "使用 Aspose.Slides for .NET 實現 PowerPoint 自動化:以程式設計方式建立動態投影片"
 "url": "/zh-hant/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

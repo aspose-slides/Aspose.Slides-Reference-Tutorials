@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo bố cục slide tùy chỉnh trong Python bằng Aspose.Slides. Cải thiện bài thuyết trình của bạn bằng các chỗ giữ chỗ, biểu đồ và bảng một cách hiệu quả."
-"title": "Cách tạo bố cục slide tùy chỉnh với Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Cách tạo bố cục slide tùy chỉnh với Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/formatting-styles/aspose-slides-python-custom-slide-layouts/"
 "weight": 1
 ---

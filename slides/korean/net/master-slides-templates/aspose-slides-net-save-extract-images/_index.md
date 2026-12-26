@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 프레젠테이션을 효율적으로 저장하고 이미지를 추출하는 방법을 알아보세요. 강력하고 자동화된 프레젠테이션 관리 기능으로 워크플로우를 개선하세요."
-"title": "Aspose.Slides for .NET을 사용하여 프레젠테이션 관리 마스터하기&#58; PowerPoint 파일에서 이미지 저장 및 추출"
+"title": "Aspose.Slides for .NET을 사용하여 프레젠테이션 관리 마스터하기: PowerPoint 파일에서 이미지 저장 및 추출"
 "url": "/ko/net/master-slides-templates/aspose-slides-net-save-extract-images/"
 "weight": 1
 ---

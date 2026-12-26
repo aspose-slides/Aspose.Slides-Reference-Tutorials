@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come trasformare forme standard in schizzi abbozzati utilizzando Aspose.Slides per .NET. Questa guida illustra le tecniche di configurazione, implementazione e salvataggio."
-"title": "Crea forme abbozzate in .NET con Aspose.Slides&#58; una guida passo passo"
+"title": "Crea forme abbozzate in .NET con Aspose.Slides: una guida passo passo"
 "url": "/it/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du lägger till former och hanterar kataloger med Aspose.Slides för Java. Skapa presentationer programmatiskt med lätthet."
-"title": "Behärska Aspose.Slides Java &#50; Lägg till former och hantera kataloger i presentationer"
+"title": "Behärska Aspose.Slides Java: Lägg till former och hantera kataloger i presentationer"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

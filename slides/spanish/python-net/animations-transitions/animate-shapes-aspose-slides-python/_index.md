@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a crear y animar formas con efectos de zoom difuminado en presentaciones con Aspose.Slides para Python. Siga esta guía paso a paso para mejorar sus diapositivas dinámicamente."
-"title": "Animar formas en presentaciones con Aspose.Slides y Python&#58; guía paso a paso"
+"title": "Animar formas en presentaciones con Aspose.Slides y Python: guía paso a paso"
 "url": "/es/python-net/animations-transitions/animate-shapes-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Làm chủ việc chuyển đổi hình ảnh SVG thành hình dạng có thể chỉnh sửa bằng Aspose.Slides for Java. Tìm hiểu từng bước với các ví dụ về mã và mẹo tối ưu hóa."
-"title": "Chuyển đổi SVG sang Hình dạng trong Aspose.Slides Java&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi SVG sang Hình dạng trong Aspose.Slides Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

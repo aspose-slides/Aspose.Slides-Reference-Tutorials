@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PDF's efficiënt kunt converteren naar PowerPoint-presentaties met Aspose.Slides voor .NET. Deze handleiding behandelt tips voor installatie, implementatie en prestaties."
-"title": "Een PDF importeren in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een PDF importeren in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/presentation-operations/import-pdf-into-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

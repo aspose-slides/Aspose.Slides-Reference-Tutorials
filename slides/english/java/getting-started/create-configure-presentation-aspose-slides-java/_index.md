@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Configure Presentations with Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "How to Create and Configure Presentations with Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to create and configure presentations programmatically using Aspose.Slides for Java. This guide covers setup, chart creation, and best practices."
 date: "2025-04-17"
 weight: 1

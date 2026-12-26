@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak dağılım grafikleriyle sunumlarınızı nasıl geliştireceğinizi öğrenin. Grafikleri etkili bir şekilde oluşturmak ve özelleştirmek için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Slides .NET&#58;i Kullanarak Sunulara Dağılım Grafikleri Ekleme Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak Sunulara Dağılım Grafikleri Ekleme Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/aspose-slides-net-scatter-charts-presentation-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách quản lý hiệu quả việc thay thế văn bản trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET, tập trung vào việc triển khai lệnh gọi lại để theo dõi các thay đổi."
-"title": "Thay thế văn bản chính trong PowerPoint với Aspose.Slides .NET&#58; Hướng dẫn đầy đủ về cách sử dụng Callback để theo dõi"
+"title": "Thay thế văn bản chính trong PowerPoint với Aspose.Slides .NET: Hướng dẫn đầy đủ về cách sử dụng Callback để theo dõi"
 "url": "/vi/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

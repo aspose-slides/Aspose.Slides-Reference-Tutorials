@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u lijnvormen kunt maken, opmaken en opslaan met Aspose.Slides voor .NET met deze uitgebreide tutorial."
-"title": "Lijnvormen maken en opmaken in Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "Lijnvormen maken en opmaken in Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/aspose-slides-net-create-format-line-shapes/"
 "weight": 1
 ---

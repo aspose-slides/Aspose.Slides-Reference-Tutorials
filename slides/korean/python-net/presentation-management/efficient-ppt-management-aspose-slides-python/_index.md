@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "최소한의 메모리 사용량으로 Python용 Aspose.Slides를 사용하여 대용량 PowerPoint 프레젠테이션을 효율적으로 관리하고 수정하는 방법을 알아보세요."
-"title": "대규모 파워포인트 프레젠테이션 마스터하기&#58; Python용 Aspose.Slides"
+"title": "대규모 파워포인트 프레젠테이션 마스터하기: Python용 Aspose.Slides"
 "url": "/ko/python-net/presentation-management/efficient-ppt-management-aspose-slides-python/"
 "weight": 1
 ---

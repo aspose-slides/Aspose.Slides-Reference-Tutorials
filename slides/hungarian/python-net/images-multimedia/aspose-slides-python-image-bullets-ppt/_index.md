@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan adhatsz hozzá képes felsorolásjeleket PowerPoint-bemutatóidhoz az Aspose.Slides Pythonhoz való használatával. Ez az útmutató a telepítést, a beállítást és a gyakorlati használati eseteket ismerteti."
-"title": "Aspose.Slides Python-ban&#58; Hogyan adhatunk hozzá képfelsorolásokat PowerPoint PPT-kben"
+"title": "Aspose.Slides Python-ban: Hogyan adhatunk hozzá képfelsorolásokat PowerPoint PPT-kben"
 "url": "/hu/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

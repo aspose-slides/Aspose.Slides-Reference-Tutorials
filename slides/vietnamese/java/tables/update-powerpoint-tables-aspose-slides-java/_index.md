@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách cập nhật bảng PowerPoint theo chương trình bằng Aspose.Slides for Java. Hướng dẫn này bao gồm tải bài thuyết trình, truy cập slide và bảng, cập nhật nội dung và lưu thay đổi hiệu quả."
-"title": "Cập nhật bảng PowerPoint bằng Aspose.Slides trong Java&#58; Hướng dẫn toàn diện"
+"title": "Cập nhật bảng PowerPoint bằng Aspose.Slides trong Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables/update-powerpoint-tables-aspose-slides-java/"
 "weight": 1
 ---

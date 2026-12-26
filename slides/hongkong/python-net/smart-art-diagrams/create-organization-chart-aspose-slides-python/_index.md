@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中建立和儲存專業組織架構圖。本指南涵蓋設定、實施和故障排除。"
-"title": "如何使用 Aspose.Slides for Python 建立組織結構圖&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Python 建立組織結構圖:逐步指南"
 "url": "/zh-hant/python-net/smart-art-diagrams/create-organization-chart-aspose-slides-python/"
 "weight": 1
 ---

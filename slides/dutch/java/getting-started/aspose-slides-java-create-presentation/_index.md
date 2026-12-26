@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u Aspose.Slides voor Java kunt gebruiken om automatisch dia's toe te voegen, achtergronden aan te passen, tekstvakken in te voegen, zoomkaders toe te passen en presentaties effectief op te slaan."
-"title": "Masterpresentatiecreatie in Java&#58; Aspose.Slides-zelfstudie voor het toevoegen en aanpassen van dia's"
+"title": "Masterpresentatiecreatie in Java: Aspose.Slides-zelfstudie voor het toevoegen en aanpassen van dia's"
 "url": "/nl/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

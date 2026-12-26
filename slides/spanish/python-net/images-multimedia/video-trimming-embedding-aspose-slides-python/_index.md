@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a recortar e incrustar videos en presentaciones de PowerPoint sin problemas con la potente biblioteca Aspose.Slides para Python. Mejora tus diapositivas con contenido de video dinámico sin esfuerzo."
-"title": "Recortar e incrustar vídeos en PowerPoint con Aspose.Slides Python&#58; una guía completa"
+"title": "Recortar e incrustar vídeos en PowerPoint con Aspose.Slides Python: una guía completa"
 "url": "/es/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

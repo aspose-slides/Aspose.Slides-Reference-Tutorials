@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u aangepaste lettertypen in HTML-bestanden van PowerPoint-presentaties kunt insluiten met Aspose.Slides voor .NET. Zorg voor consistente typografie en verbeter uw webpresentaties."
-"title": "Aangepaste lettertypen in HTML insluiten met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Aangepaste lettertypen in HTML insluiten met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan automatizálhatod a szövegcserét PowerPoint-bemutatókban az Aspose.Slides for Python használatával. Frissítsd hatékonyan a diákat egyéni betűstílusok alkalmazásával."
-"title": "PowerPoint szövegcsere automatizálása&#58; Keresés és csere az Aspose.Slides segítségével Pythonhoz"
+"title": "PowerPoint szövegcsere automatizálása: Keresés és csere az Aspose.Slides segítségével Pythonhoz"
 "url": "/hu/python-net/advanced-text-processing/powerpoint-automation-text-replace-aspose-slides-python/"
 "weight": 1
 ---

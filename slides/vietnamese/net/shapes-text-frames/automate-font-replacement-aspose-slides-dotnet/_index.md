@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động thay thế phông chữ trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và ví dụ về mã."
-"title": "Tự động thay thế phông chữ trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động thay thế phông chữ trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/shapes-text-frames/automate-font-replacement-aspose-slides-dotnet/"
 "weight": 1
 ---

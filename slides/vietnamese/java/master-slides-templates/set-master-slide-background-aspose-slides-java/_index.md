@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách đặt màu nền slide chính trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm tích hợp, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Đặt nền Slide Master bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Đặt nền Slide Master bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/master-slides-templates/set-master-slide-background-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách xóa slide khỏi bản trình bày PowerPoint theo chương trình bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm thiết lập, triển khai mã và các trường hợp sử dụng thực tế."
-"title": "Xóa Slide trong .NET bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Xóa Slide trong .NET bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/net/slide-management/remove-slide-aspose-slides-net-tutorial/"
 "weight": 1
 ---

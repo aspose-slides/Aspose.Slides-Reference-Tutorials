@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u dynamische grafieken en aangepaste formules toevoegt aan PowerPoint met Aspose.Slides voor .NET. Deze handleiding behandelt het maken, aanpassen en opslaan van presentaties met C#."
-"title": "Aspose.Slides .NET&#58; Dynamische grafieken en formules toevoegen in PowerPoint"
+"title": "Aspose.Slides .NET: Dynamische grafieken en formules toevoegen in PowerPoint"
 "url": "/nl/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

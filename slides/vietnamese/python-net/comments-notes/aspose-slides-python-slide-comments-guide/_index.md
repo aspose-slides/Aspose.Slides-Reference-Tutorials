@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách thêm và hiển thị chú thích trang chiếu trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Tăng cường cộng tác và hợp lý hóa phản hồi trực tiếp trong trang chiếu của bạn."
-"title": "Cách Thêm và Hiển thị Bình luận trên Slide PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Cách Thêm và Hiển thị Bình luận trên Slide PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/comments-notes/aspose-slides-python-slide-comments-guide/"
 "weight": 1
 ---

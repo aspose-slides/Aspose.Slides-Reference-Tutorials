@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "जानें कि Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों में गतिशील रडार चार्ट कैसे बनाएं। प्रभावी डेटा विज़ुअलाइज़ेशन के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Slides for .NET&#58; पावरपॉइंट रडार चार्ट कैसे बनाएं"
+"title": "Aspose.Slides for .NET: पावरपॉइंट रडार चार्ट कैसे बनाएं"
 "url": "/hi/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

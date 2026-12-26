@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint với Aspose.Slides Java, từ việc tải và chỉnh sửa đồ họa SmartArt đến việc lưu công việc của bạn một cách hiệu quả. Hoàn hảo cho các nhà phát triển đang tìm kiếm các giải pháp thuyết trình mạnh mẽ."
-"title": "Tự động hóa PowerPoint dễ dàng&#58; Làm chủ Aspose.Slides Java để quản lý bài thuyết trình liền mạch"
+"title": "Tự động hóa PowerPoint dễ dàng: Làm chủ Aspose.Slides Java để quản lý bài thuyết trình liền mạch"
 "url": "/vi/java/vba-macros-automation/master-powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

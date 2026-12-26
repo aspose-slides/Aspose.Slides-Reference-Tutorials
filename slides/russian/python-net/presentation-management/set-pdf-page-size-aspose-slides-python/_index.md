@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как задать размер страницы PDF с помощью Aspose.Slides для Python. Освойте экспорт презентаций в виде высококачественных PDF-файлов с определенными размерами."
-"title": "Как установить размер страницы PDF с помощью Aspose.Slides в Python&#58; Полное руководство"
+"title": "Как установить размер страницы PDF с помощью Aspose.Slides в Python: Полное руководство"
 "url": "/ru/python-net/presentation-management/set-pdf-page-size-aspose-slides-python/"
 "weight": 1
 ---

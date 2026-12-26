@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как управлять обновлением миниатюр в презентациях PowerPoint с помощью Aspose.Slides для Python, оптимизируя производительность и использование ресурсов."
-"title": "Мастер Aspose.Slides Python&#58; эффективное управление обновлением миниатюр в презентациях PowerPoint"
+"title": "Мастер Aspose.Slides Python: эффективное управление обновлением миниатюр в презентациях PowerPoint"
 "url": "/ru/python-net/images-multimedia/aspose-slides-python-thumbnail-refresh-control/"
 "weight": 1
 ---

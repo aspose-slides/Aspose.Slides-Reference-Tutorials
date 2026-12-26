@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a criar gráficos de rosca com Python e Aspose.Slides. Este guia passo a passo aborda configuração, personalização e práticas recomendadas para aprimorar suas apresentações."
-"title": "Como criar gráficos de rosca em Python usando Aspose.Slides&#58; um guia passo a passo"
+"title": "Como criar gráficos de rosca em Python usando Aspose.Slides: um guia passo a passo"
 "url": "/pt/python-net/charts-graphs/python-aspose-slides-doughnut-chart-tutorial/"
 "weight": 1
 ---

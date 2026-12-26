@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "學習使用 Aspose.Slides Java 在簡報中設定首選文化並準確計算電子表格公式。透過文化上準確的計算來增強您的數據驅動的演示。"
-"title": "掌握 Aspose.Slides Java 以獲取文化準確數據&#58;綜合指南"
+"title": "掌握 Aspose.Slides Java 以獲取文化準確數據:綜合指南"
 "url": "/zh-hant/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

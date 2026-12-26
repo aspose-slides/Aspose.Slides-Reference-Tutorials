@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 將變形類型轉換無縫整合到 PowerPoint 簡報中。使用流暢的動畫增強您的幻燈片。"
-"title": "掌握 PPTX 中的變形過渡&#58; Aspose.Slides for .NET指南"
+"title": "掌握 PPTX 中的變形過渡: Aspose.Slides for .NET指南"
 "url": "/zh-hant/net/animations-transitions/master-morph-transitions-aspose-slides-net/"
 "weight": 1
 ---

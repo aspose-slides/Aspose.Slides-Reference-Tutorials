@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 將自訂字體嵌入 HTML。本指南介紹透過排除 Arial 等預設字體來保持簡報美觀的步驟。"
-"title": "如何使用 Aspose.Slides for Java 在 HTML 中嵌入字體&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Java 在 HTML 中嵌入字體:逐步指南"
 "url": "/zh-hant/java/export-conversion/embed-fonts-html-aspose-slides-java/"
 "weight": 1
 ---

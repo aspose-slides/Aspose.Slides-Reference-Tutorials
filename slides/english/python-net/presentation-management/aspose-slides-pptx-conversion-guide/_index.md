@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Conversion with Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Master PowerPoint Conversion with Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to convert PowerPoint presentations to PDF/A and export slides as images using Aspose.Slides for Python. Enhance document management workflows efficiently."
 date: "2025-04-23"
 weight: 1

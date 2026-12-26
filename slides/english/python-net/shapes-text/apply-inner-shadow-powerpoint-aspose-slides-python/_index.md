@@ -1,5 +1,5 @@
 ---
-title: "Apply Inner Shadow in PowerPoint using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Apply Inner Shadow in PowerPoint using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to apply an inner shadow effect to text boxes in PowerPoint with Aspose.Slides for Python. Enhance your presentations easily and professionally."
 date: "2025-04-24"
 weight: 1

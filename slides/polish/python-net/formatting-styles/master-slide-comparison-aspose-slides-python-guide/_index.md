@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak skutecznie porównywać slajdy wzorcowe między prezentacjami PowerPoint za pomocą Aspose.Slides dla Pythona. Usprawnij zarządzanie dokumentami dzięki temu kompleksowemu przewodnikowi."
-"title": "Porównanie slajdów głównych w Pythonie przy użyciu Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Porównanie slajdów głównych w Pythonie przy użyciu Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/python-net/formatting-styles/master-slide-comparison-aspose-slides-python-guide/"
 "weight": 1
 ---

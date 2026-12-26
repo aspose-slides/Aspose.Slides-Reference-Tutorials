@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarından fontları etkili bir şekilde nasıl çıkaracağınızı öğrenin. Bu kılavuz, dosyaları yüklemeyi, font verilerini çıkarmayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Java Kullanarak PowerPoint'ten Yazı Tiplerini Çıkarma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak PowerPoint'ten Yazı Tiplerini Çıkarma: Adım Adım Kılavuz"
 "url": "/tr/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

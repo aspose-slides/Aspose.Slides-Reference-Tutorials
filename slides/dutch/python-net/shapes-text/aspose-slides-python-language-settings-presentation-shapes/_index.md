@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe u taalinstellingen voor tekst in PowerPoint-vormen kunt automatiseren met Aspose.Slides Python. Verbeter uw presentaties efficiënt met meertalige ondersteuning."
-"title": "Taal instellen in PowerPoint-vormen met Aspose.Slides Python&#58; een complete gids"
+"title": "Taal instellen in PowerPoint-vormen met Aspose.Slides Python: een complete gids"
 "url": "/nl/python-net/shapes-text/aspose-slides-python-language-settings-presentation-shapes/"
 "weight": 1
 ---

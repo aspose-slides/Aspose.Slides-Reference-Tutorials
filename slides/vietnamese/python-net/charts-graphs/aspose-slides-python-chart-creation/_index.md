@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động tạo biểu đồ trong PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, biểu đồ hình tròn và tích hợp bảng tính."
-"title": "Cách tạo biểu đồ trong slide PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo biểu đồ trong slide PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-chart-creation/"
 "weight": 1
 ---

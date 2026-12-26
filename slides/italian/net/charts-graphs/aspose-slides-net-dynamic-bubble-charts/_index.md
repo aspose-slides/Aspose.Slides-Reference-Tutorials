@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare grafici a bolle dinamici utilizzando Aspose.Slides per .NET. Questa guida illustra l'installazione, la configurazione e le applicazioni pratiche."
-"title": "Grafici a bolle dinamici in .NET con Aspose.Slides&#58; una guida completa"
+"title": "Grafici a bolle dinamici in .NET con Aspose.Slides: una guida completa"
 "url": "/it/net/charts-graphs/aspose-slides-net-dynamic-bubble-charts/"
 "weight": 1
 ---

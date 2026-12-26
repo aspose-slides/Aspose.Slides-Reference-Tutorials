@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come esportare forme dalle diapositive di PowerPoint in formato SVG di alta qualità utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Esportare forme di PowerPoint in SVG utilizzando Aspose.Slides .NET&#58; una guida completa"
+"title": "Esportare forme di PowerPoint in SVG utilizzando Aspose.Slides .NET: una guida completa"
 "url": "/it/net/export-conversion/export-shapes-to-svg-aspose-slides-net/"
 "weight": 1
 ---

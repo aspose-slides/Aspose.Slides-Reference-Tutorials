@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak skutecznie konwertować złożone wyrażenia matematyczne do LaTeX za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Eksportowanie wyrażeń matematycznych do LaTeX za pomocą Aspose.Slides dla .NET&#58; Kompletny przewodnik"
+"title": "Eksportowanie wyrażeń matematycznych do LaTeX za pomocą Aspose.Slides dla .NET: Kompletny przewodnik"
 "url": "/pl/net/export-conversion/export-math-to-latex-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как легко встроить аудио в слайды PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает установку, реализацию и практическое применение."
-"title": "Встраивание аудио в слайды с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Встраивание аудио в слайды с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/images-multimedia/embed-audio-slides-aspose-slides-net/"
 "weight": 1
 ---

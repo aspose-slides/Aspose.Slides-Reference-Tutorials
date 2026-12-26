@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a automatizar la adición de texto de aviso personalizado a las diapositivas de PowerPoint con Aspose.Slides para Java. Optimice las actualizaciones de sus presentaciones con esta guía completa."
-"title": "Cómo agregar texto de aviso personalizado a diapositivas de PowerPoint con Aspose.Slides Java&#58; guía paso a paso"
+"title": "Cómo agregar texto de aviso personalizado a diapositivas de PowerPoint con Aspose.Slides Java: guía paso a paso"
 "url": "/es/java/shapes-text-frames/add-custom-prompt-text-to-slides-aspose-slides-java/"
 "weight": 1
 ---

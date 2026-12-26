@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a automatizar el resaltado de texto en presentaciones de PowerPoint con Aspose.Slides Java y expresiones regulares. Esta guía explica cómo cargar, compilar patrones, aplicar resaltados y guardar archivos."
-"title": "Dominando Aspose.Slides Java&#58; Resaltar texto en PowerPoint usando expresiones regulares"
+"title": "Dominando Aspose.Slides Java: Resaltar texto en PowerPoint usando expresiones regulares"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

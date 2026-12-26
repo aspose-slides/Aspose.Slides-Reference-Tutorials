@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "PPTX sunumlarındaki medya dosyalarının Aspose.Slides for .NET kullanarak HTML'ye nasıl dönüştürüleceğini öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'ten HTML'ye Medya Aktarımı&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'ten HTML'ye Medya Aktarımı: Tam Bir Kılavuz"
 "url": "/tr/net/presentation-operations/export-media-pptx-html-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo biểu đồ hình tròn động bằng Aspose.Slides cho .NET. Làm theo hướng dẫn này để biết hướng dẫn từng bước, bao gồm thiết lập và các tính năng nâng cao."
-"title": "Hướng dẫn từng bước&#58; Tạo biểu đồ hình tròn với Aspose.Slides .NET | Biểu đồ & Đồ thị"
+"title": "Hướng dẫn từng bước: Tạo biểu đồ hình tròn với Aspose.Slides .NET | Biểu đồ & Đồ thị"
 "url": "/vi/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

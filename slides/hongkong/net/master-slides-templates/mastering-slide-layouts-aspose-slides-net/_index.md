@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式管理簡報中的投影片版面。本指南涵蓋檢索和新增版面配置幻燈片，有效優化您的工作流程。"
-"title": "使用 Aspose.Slides .NET 掌握幻燈片佈局&#58;開發人員完整指南"
+"title": "使用 Aspose.Slides .NET 掌握幻燈片佈局:開發人員完整指南"
 "url": "/zh-hant/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

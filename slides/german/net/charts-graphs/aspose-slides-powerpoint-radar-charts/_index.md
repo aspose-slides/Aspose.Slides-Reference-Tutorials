@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET dynamische Radardiagramme in PowerPoint-Präsentationen erstellen. Folgen Sie dieser Schritt-für-Schritt-Anleitung für eine effektive Datenvisualisierung."
-"title": "Aspose.Slides für .NET&#58; So erstellen Sie PowerPoint-Radardiagramme"
+"title": "Aspose.Slides für .NET: So erstellen Sie PowerPoint-Radardiagramme"
 "url": "/de/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

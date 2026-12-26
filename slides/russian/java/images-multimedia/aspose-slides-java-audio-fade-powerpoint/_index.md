@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как добавлять и настраивать длительность затухания звука в презентациях PowerPoint с помощью Aspose.Slides для Java. Улучшите свои слайды с помощью плавных переходов."
-"title": "Мастер эффектов затухания звука в PowerPoint с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Мастер эффектов затухания звука в PowerPoint с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

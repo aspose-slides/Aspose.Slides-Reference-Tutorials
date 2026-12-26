@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Μάθετε πώς να εμφανίζετε εύκολα ετικέτες ποσοστών σε γραφήματα σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Ιδανικό για τη βελτίωση της οπτικοποίησης δεδομένων."
-"title": "Πώς να εμφανίσετε ετικέτες ποσοστού σε γραφήματα χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Πώς να εμφανίσετε ετικέτες ποσοστού σε γραφήματα χρησιμοποιώντας το Aspose.Slides για Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/charts-graphs/display-percentage-labels-charts-aspose-slides-python/"
 "weight": 1
 ---

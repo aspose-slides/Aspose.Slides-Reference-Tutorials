@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak efektivně spravovat nahrazování textu v prezentacích PowerPointu pomocí Aspose.Slides pro .NET, se zaměřením na implementaci zpětného volání pro sledování změn."
-"title": "Nahrazení hlavního textu v PowerPointu pomocí Aspose.Slides .NET&#58; Kompletní průvodce používáním zpětných volání pro sledování"
+"title": "Nahrazení hlavního textu v PowerPointu pomocí Aspose.Slides .NET: Kompletní průvodce používáním zpětných volání pro sledování"
 "url": "/cs/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

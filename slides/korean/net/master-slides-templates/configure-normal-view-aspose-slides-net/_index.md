@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides .NET에서 분할 막대 상태 및 윤곽선 아이콘을 포함한 일반 보기 설정을 구성하는 방법을 알아보세요. 이 자세한 가이드를 통해 프레젠테이션 관리를 더욱 효율적으로 개선하세요."
-"title": "Aspose.Slides .NET에서 일반 뷰 구성하기&#58; 프레젠테이션을 위한 종합 가이드"
+"title": "Aspose.Slides .NET에서 일반 뷰 구성하기: 프레젠테이션을 위한 종합 가이드"
 "url": "/ko/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

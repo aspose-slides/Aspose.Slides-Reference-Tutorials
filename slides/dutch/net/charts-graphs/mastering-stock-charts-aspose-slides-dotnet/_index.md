@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u aandelengrafieken maakt en aanpast met Aspose.Slides .NET met deze uitgebreide handleiding. Verbeter uw financiële presentaties effectief."
-"title": "Aandelengrafieken onder de knie krijgen in Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Aandelengrafieken onder de knie krijgen in Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

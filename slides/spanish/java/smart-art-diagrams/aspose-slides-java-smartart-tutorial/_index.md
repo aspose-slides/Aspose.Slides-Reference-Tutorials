@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a crear y personalizar gráficos SmartArt con Aspose.Slides para Java. Esta guía explica cómo configurar, personalizar y guardar sus presentaciones."
-"title": "Domine Aspose.Slides Java&#58; cree y personalice SmartArt en presentaciones"
+"title": "Domine Aspose.Slides Java: cree y personalice SmartArt en presentaciones"
 "url": "/es/java/smart-art-diagrams/aspose-slides-java-smartart-tutorial/"
 "weight": 1
 ---

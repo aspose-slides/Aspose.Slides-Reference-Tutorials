@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách truy cập và thao tác hiệu quả các slide theo chỉ mục trong bài thuyết trình của bạn bằng Aspose.Slides for Java. Hợp lý hóa quy trình làm việc của bạn với hướng dẫn chi tiết này."
-"title": "Truy cập Slides theo Index Sử dụng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Truy cập Slides theo Index Sử dụng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/slide-management/access-slide-by-index-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как задать размеры слайдов с помощью функции Scale Fit в Aspose.Slides для Java. Это руководство охватывает интеграцию, настройку и практические приложения."
-"title": "Освоение размера слайда и масштабирования в Aspose.Slides для Java&#58; Полное руководство"
+"title": "Освоение размера слайда и масштабирования в Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/master-slides-templates/aspose-slides-java-scale-fit-slide-size/"
 "weight": 1
 ---

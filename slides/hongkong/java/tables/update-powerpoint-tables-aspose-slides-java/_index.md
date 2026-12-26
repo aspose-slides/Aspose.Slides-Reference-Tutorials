@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 以程式設計方式更新 PowerPoint 表格。本指南涵蓋如何載入簡報、存取投影片和表格、更新內容以及有效地儲存變更。"
-"title": "使用 Java 中的 Aspose.Slides 更新 PowerPoint 表格&#58;綜合指南"
+"title": "使用 Java 中的 Aspose.Slides 更新 PowerPoint 表格:綜合指南"
 "url": "/zh-hant/java/tables/update-powerpoint-tables-aspose-slides-java/"
 "weight": 1
 ---

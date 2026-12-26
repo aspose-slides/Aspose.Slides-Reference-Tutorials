@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-presentaties converteert naar schaalbare vectorafbeeldingen (SVG) met Aspose.Slides voor .NET. Ontdek stapsgewijze instructies en aanbevolen procedures."
-"title": "PowerPoint converteren naar SVG met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "PowerPoint converteren naar SVG met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/export-conversion/convert-powerpoint-to-svg-aspose-slides-net/"
 "weight": 1
 ---

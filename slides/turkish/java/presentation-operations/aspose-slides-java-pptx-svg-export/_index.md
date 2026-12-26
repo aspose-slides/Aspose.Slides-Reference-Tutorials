@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Sorunsuz web entegrasyonu için PowerPoint sunumlarını ölçeklenebilir vektör grafiklerine (SVG) yüklemek ve dönüştürmek için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin. Slaytları yükleme, dışa aktarma ve özel biçimlendirme konusunda uzmanlaşın."
-"title": "Aspose.Slides Java Eğitimi&#58; Web Entegrasyonu için PPTX'i SVG'ye Dönüştürme"
+"title": "Aspose.Slides Java Eğitimi: Web Entegrasyonu için PPTX'i SVG'ye Dönüştürme"
 "url": "/tr/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

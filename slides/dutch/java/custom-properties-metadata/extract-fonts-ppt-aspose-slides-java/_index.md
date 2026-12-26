@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je efficiënt lettertypen uit PowerPoint-presentaties kunt extraheren met Aspose.Slides voor Java. Deze handleiding behandelt het laden van bestanden, het extraheren van lettertypegegevens en praktische toepassingen."
-"title": "Lettertypen uit PowerPoint extraheren met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "Lettertypen uit PowerPoint extraheren met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как задать цвета фона слайдов в презентациях PowerPoint с помощью Aspose.Slides для Java. Автоматизируйте дизайн презентаций с легкостью и эффективностью."
-"title": "Установка цвета фона слайда с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Установка цвета фона слайда с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/formatting-styles/aspose-slides-java-set-slide-background-color/"
 "weight": 1
 ---

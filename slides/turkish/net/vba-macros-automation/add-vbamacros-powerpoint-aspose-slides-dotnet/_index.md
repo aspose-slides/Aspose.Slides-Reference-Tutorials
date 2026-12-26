@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak VBA makrolarıyla PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, kurulumu, modülleri eklemeyi ve makro etkin sunumunuzu kaydetmeyi kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PowerPoint'e VBA Makroları Nasıl Eklenir Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PowerPoint'e VBA Makroları Nasıl Eklenir Adım Adım Kılavuz"
 "url": "/tr/net/vba-macros-automation/add-vbamacros-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

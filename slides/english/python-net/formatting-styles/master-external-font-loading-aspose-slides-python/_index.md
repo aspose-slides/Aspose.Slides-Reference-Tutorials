@@ -1,5 +1,5 @@
 ---
-title: "Loading External Fonts in Python Presentations with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Loading External Fonts in Python Presentations with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to load external fonts using Aspose.Slides for Python. This guide covers best practices, step-by-step instructions, and performance tips."
 date: "2025-04-24"
 weight: 1

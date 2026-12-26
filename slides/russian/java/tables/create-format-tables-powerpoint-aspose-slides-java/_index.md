@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
-"description": "Узнайте, как создавать и форматировать таблицы в презентациях PowerPoint с помощью Aspose.Slides для Java. Это руководство охватывает все&#58; от настройки до расширенной обработки таблиц."
-"title": "Создание и форматирование таблиц в PowerPoint с помощью Aspose.Slides Java&#58; Подробное руководство"
+"description": "Узнайте, как создавать и форматировать таблицы в презентациях PowerPoint с помощью Aspose.Slides для Java. Это руководство охватывает все: от настройки до расширенной обработки таблиц."
+"title": "Создание и форматирование таблиц в PowerPoint с помощью Aspose.Slides Java: Подробное руководство"
 "url": "/ru/java/tables/create-format-tables-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

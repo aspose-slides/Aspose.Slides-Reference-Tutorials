@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 .NET 和 Aspose.Slides 自動化 PowerPoint 簡報。本指南涵蓋如何載入、製作投影片動畫以及管理形狀以實現高效的簡報建立。"
-"title": "使用 Aspose.Slides&#58; 掌握 .NET 中的 PowerPoint 自動化透過程式載入並製作投影片動畫"
+"title": "使用 Aspose.Slides: 掌握 .NET 中的 PowerPoint 自動化透過程式載入並製作投影片動畫"
 "url": "/zh-hant/net/batch-processing/automate-powerpoint-net-aspose-slides/"
 "weight": 1
 ---

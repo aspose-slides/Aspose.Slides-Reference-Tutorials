@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "PythonでAspose.Slidesを使ってPowerPointファイル形式を検出する方法を学びましょう。このチュートリアルでは、セットアップ、実装、そして実践的な応用例を解説します。"
-"title": "PythonでAspose.Slidesを使ってPowerPointファイル形式を検出する&#58; プレゼンテーション管理の完全ガイド"
+"title": "PythonでAspose.Slidesを使ってPowerPointファイル形式を検出する: プレゼンテーション管理の完全ガイド"
 "url": "/ja/python-net/presentation-management/aspose-slides-python-powerpoint-format-detection/"
 "weight": 1
 ---

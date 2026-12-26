@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách sắp xếp lại các slide PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Thay đổi vị trí Slide bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thay đổi vị trí Slide bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/slide-management/change-slide-positions-aspose-slides-java/"
 "weight": 1
 ---

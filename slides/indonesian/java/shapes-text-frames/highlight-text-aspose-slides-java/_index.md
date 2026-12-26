@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengotomatiskan penyorotan teks dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk menyempurnakan slide Anda dengan mudah."
-"title": "Menyorot Teks di Slide PowerPoint Menggunakan Aspose.Slides Java&#58; Panduan Langkah demi Langkah"
+"title": "Menyorot Teks di Slide PowerPoint Menggunakan Aspose.Slides Java: Panduan Langkah demi Langkah"
 "url": "/id/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

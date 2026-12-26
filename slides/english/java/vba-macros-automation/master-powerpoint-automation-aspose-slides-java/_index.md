@@ -1,5 +1,5 @@
 ---
-title: "PowerPoint Automation Made Easy&#58; Master Aspose.Slides Java for Seamless Presentation Management"
+title: "PowerPoint Automation Made Easy: Master Aspose.Slides Java for Seamless Presentation Management"
 description: "Learn how to automate PowerPoint presentations with Aspose.Slides Java, from loading and editing SmartArt graphics to saving your work efficiently. Perfect for developers seeking robust presentation solutions."
 date: "2025-04-18"
 weight: 1

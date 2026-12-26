@@ -1,5 +1,5 @@
 ---
-title: "Rotate Text in PowerPoint using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Rotate Text in PowerPoint using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to rotate text in PowerPoint slides with Aspose.Slides for Java. Follow this step-by-step guide to enhance your presentations creatively."
 date: "2025-04-18"
 weight: 1

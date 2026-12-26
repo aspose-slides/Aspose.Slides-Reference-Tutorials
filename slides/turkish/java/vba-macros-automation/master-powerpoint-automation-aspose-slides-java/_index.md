@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides Java ile PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin; SmartArt grafiklerini yükleme ve düzenlemeden işinizi verimli bir şekilde kaydetmeye kadar. Sağlam sunum çözümleri arayan geliştiriciler için mükemmel."
-"title": "PowerPoint Otomasyonu Kolaylaştırıldı&#58; Kusursuz Sunum Yönetimi için Aspose.Slides Java'da Ustalaşın"
+"title": "PowerPoint Otomasyonu Kolaylaştırıldı: Kusursuz Sunum Yönetimi için Aspose.Slides Java'da Ustalaşın"
 "url": "/tr/java/vba-macros-automation/master-powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

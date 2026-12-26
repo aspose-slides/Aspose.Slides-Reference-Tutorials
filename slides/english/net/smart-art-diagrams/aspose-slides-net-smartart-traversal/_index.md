@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides .NET&#58; Load and Traverse SmartArt in PowerPoint Presentations"
+title: "Aspose.Slides .NET: Load and Traverse SmartArt in PowerPoint Presentations"
 description: "Master Aspose.Slides for .NET to load and traverse SmartArt graphics in PowerPoint presentations efficiently. Learn how with this comprehensive guide."
 date: "2025-04-16"
 weight: 1

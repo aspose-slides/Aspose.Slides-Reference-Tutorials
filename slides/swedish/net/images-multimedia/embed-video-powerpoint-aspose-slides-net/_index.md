@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du bäddar in videor i PowerPoint-bilder med hjälp av Aspose.Slides för .NET. Den här guiden täcker installation, implementering och uppspelningskonfiguration med kodexempel."
-"title": "Bädda in video i PowerPoint med hjälp av Aspose.Slides .NET &#58; En steg-för-steg-guide"
+"title": "Bädda in video i PowerPoint med hjälp av Aspose.Slides .NET: En steg-för-steg-guide"
 "url": "/sv/net/images-multimedia/embed-video-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

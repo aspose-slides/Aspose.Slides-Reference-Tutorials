@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak ulepszyć swoje prezentacje, ładując zewnętrzne czcionki za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, integrację i praktyczne zastosowania."
-"title": "Jak ładować zewnętrzne czcionki w prezentacjach za pomocą Aspose.Slides dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak ładować zewnętrzne czcionki w prezentacjach za pomocą Aspose.Slides dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/load-external-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

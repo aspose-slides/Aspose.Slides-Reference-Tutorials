@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 블롭 이미지를 원활하게 포함하는 방법을 알아보고, 효율적인 리소스 관리와 고품질 시각적 효과를 확보하세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 Blob 이미지 삽입하기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 Blob 이미지 삽입하기: 종합 가이드"
 "url": "/ko/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak używać Aspose.Slides for Java do automatyzacji tworzenia prezentacji, dodawania kształtów i ulepszania slajdów. Idealne dla programistów, którzy chcą usprawnić przepływy pracy."
-"title": "Poznaj podstawy tworzenia i dekorowania prezentacji za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Poznaj podstawy tworzenia i dekorowania prezentacji za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/getting-started/master-presentation-creation-aspose-slides-java/"
 "weight": 1
 ---

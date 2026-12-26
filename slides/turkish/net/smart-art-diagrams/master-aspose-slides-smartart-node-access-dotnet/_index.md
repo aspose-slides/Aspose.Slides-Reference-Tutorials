@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki SmartArt düğümlerine nasıl erişeceğinizi ve bunları nasıl yöneteceğinizi öğrenin. Bu kılavuz kurulumu, kod örneklerini ve en iyi uygulamaları kapsar."
-"title": ".NET&#58;te SmartArt Node Access için Master Aspose.Slides Kapsamlı Bir Kılavuz"
+"title": ".NET:te SmartArt Node Access için Master Aspose.Slides Kapsamlı Bir Kılavuz"
 "url": "/tr/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

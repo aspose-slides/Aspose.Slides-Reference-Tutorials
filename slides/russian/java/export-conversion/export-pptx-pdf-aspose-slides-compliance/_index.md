@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как преобразовать презентации PowerPoint в совместимые форматы PDF с помощью Aspose.Slides для Java. Убедитесь, что ваши документы соответствуют стандартам PDF/A-1a, A1b и PDF/UA."
-"title": "Как экспортировать PPTX в PDF с помощью Aspose.Slides для Java&#58; Достичь соответствия A1a, A1b и UA"
+"title": "Как экспортировать PPTX в PDF с помощью Aspose.Slides для Java: Достичь соответствия A1a, A1b и UA"
 "url": "/ru/java/export-conversion/export-pptx-pdf-aspose-slides-compliance/"
 "weight": 1
 ---

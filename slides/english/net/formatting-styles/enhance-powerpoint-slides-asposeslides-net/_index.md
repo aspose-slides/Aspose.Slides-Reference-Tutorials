@@ -1,5 +1,5 @@
 ---
-title: "Enhance PowerPoint Slides with Aspose.Slides .NET&#58; Add and Format Picture Frames"
+title: "Enhance PowerPoint Slides with Aspose.Slides .NET: Add and Format Picture Frames"
 description: "Learn how to enhance PowerPoint slides by adding and formatting picture frames using Aspose.Slides for .NET. Follow this step-by-step guide for a visually appealing presentation."
 date: "2025-04-16"
 weight: 1

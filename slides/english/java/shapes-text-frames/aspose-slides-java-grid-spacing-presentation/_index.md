@@ -1,5 +1,5 @@
 ---
-title: "Master Grid Spacing in PowerPoint with Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Master Grid Spacing in PowerPoint with Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to set grid spacing in PowerPoint presentations using Aspose.Slides for Java. This guide covers setup, implementation, and optimization tips."
 date: "2025-04-17"
 weight: 1

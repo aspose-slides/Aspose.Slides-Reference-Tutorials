@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как динамически вращать фигуры в презентациях PowerPoint с помощью Aspose.Slides для Python. Улучшайте свои слайды с помощью креативных преобразований без усилий."
-"title": "Поворот фигур в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Поворот фигур в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/shapes-text/rotate-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

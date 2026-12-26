@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie Ihre PowerPoint-Diagramme mit Aspose.Slides für Java anpassen und verbessern. Ändern Sie Kategorieachsentypen, konfigurieren Sie Einheiten und speichern Sie ganz einfach."
-"title": "PowerPoint-Diagramme in Java meistern&#58; Aspose.Slides für dynamische Präsentationsverbesserungen"
+"title": "PowerPoint-Diagramme in Java meistern: Aspose.Slides für dynamische Präsentationsverbesserungen"
 "url": "/de/java/charts-graphs/master-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

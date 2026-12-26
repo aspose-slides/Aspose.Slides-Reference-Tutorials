@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中新增和自訂佔位符文本，以增強互動性和品牌效應。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中自訂佔位符文字&#58;完整指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中自訂佔位符文字:完整指南"
 "url": "/zh-hant/python-net/shapes-text/custom-placeholder-text-aspose-slides-python/"
 "weight": 1
 ---

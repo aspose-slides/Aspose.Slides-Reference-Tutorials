@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menyematkan bingkai video di slide PowerPoint dengan Aspose.Slides for Python. Panduan ini mencakup semua langkah, dari penyiapan hingga penerapan."
-"title": "Cara Memasukkan Bingkai Video ke dalam Slide PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Memasukkan Bingkai Video ke dalam Slide PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/images-multimedia/embed-video-aspose-slides-python/"
 "weight": 1
 ---

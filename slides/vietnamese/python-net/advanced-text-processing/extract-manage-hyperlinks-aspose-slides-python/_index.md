@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách trích xuất và quản lý siêu liên kết trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Đảm bảo tính toàn vẹn của liên kết và nâng cao khả năng quản lý tài liệu."
-"title": "Trích xuất và quản lý siêu liên kết trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất và quản lý siêu liên kết trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/advanced-text-processing/extract-manage-hyperlinks-aspose-slides-python/"
 "weight": 1
 ---

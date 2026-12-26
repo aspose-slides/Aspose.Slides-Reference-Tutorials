@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak eksportować obiekty OLE z prezentacji programu PowerPoint do plików PDF za pomocą Aspose.Slides for Java, zachowując integralność i wierność danych."
-"title": "Eksportuj obiekty OLE z programu PowerPoint do pliku PDF za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Eksportuj obiekty OLE z programu PowerPoint do pliku PDF za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/export-conversion/export-ole-powerpoint-pdf-java-aspose-slides/"
 "weight": 1
 ---

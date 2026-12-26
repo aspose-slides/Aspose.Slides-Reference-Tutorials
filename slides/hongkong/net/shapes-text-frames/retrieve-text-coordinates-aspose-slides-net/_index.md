@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何透過使用 Aspose.Slides for .NET 擷取文字部分座標來自動化 PowerPoint 簡報。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Slides .NET&#58; 擷取文字部分座標綜合指南"
+"title": "如何使用 Aspose.Slides .NET: 擷取文字部分座標綜合指南"
 "url": "/zh-hant/net/shapes-text-frames/retrieve-text-coordinates-aspose-slides-net/"
 "weight": 1
 ---

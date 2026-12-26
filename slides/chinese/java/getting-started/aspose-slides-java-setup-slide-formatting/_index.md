@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何设置 Aspose.Slides for Java 来管理文档目录、初始化演示文稿并高效设置幻灯片格式。简化您的演示文稿创建流程。"
-"title": "Aspose.Slides Java教程&#58;设置、幻灯片格式和文档管理"
+"title": "Aspose.Slides Java教程:设置、幻灯片格式和文档管理"
 "url": "/zh/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

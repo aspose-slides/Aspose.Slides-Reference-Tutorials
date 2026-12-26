@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-presentaties maakt en configureert met Aspose.Slides voor .NET. Automatiseer het maken van dia's, pas achtergronden aan en voeg geavanceerde functies toe zoals SummaryZoomFrames."
-"title": "Presentaties maken en configureren met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Presentaties maken en configureren met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/getting-started/create-configure-presentation-aspose-slides-net/"
 "weight": 1
 ---

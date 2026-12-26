@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengotomatiskan pengklonan bentuk antar slide dalam presentasi PowerPoint secara efisien menggunakan Aspose.Slides untuk Java. Sederhanakan alur kerja Anda dan tingkatkan produktivitas dengan panduan langkah demi langkah kami."
-"title": "Mengotomatiskan Pengklonan Bentuk di PowerPoint dengan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Mengotomatiskan Pengklonan Bentuk di PowerPoint dengan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/"
 "weight": 1
 ---

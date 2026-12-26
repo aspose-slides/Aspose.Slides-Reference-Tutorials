@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengonfigurasi kolom teks secara efisien di Aspose.Slides untuk Java. Panduan langkah demi langkah ini mencakup penambahan bingkai teks, pengaturan jumlah dan spasi kolom, serta penyimpanan presentasi."
-"title": "Cara Mengonfigurasi Kolom Teks di Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengonfigurasi Kolom Teks di Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/shapes-text-frames/configure-text-columns-aspose-slides-java/"
 "weight": 1
 ---

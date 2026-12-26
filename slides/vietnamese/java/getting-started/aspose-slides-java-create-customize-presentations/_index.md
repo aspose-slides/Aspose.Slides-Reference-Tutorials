@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo và tùy chỉnh bài thuyết trình theo chương trình với Aspose.Slides for Java. Làm chủ việc thêm hình dạng, định dạng và lưu công việc của bạn một cách hiệu quả."
-"title": "Aspose.Slides Java&#58; Tạo và tùy chỉnh bài thuyết trình dễ dàng"
+"title": "Aspose.Slides Java: Tạo và tùy chỉnh bài thuyết trình dễ dàng"
 "url": "/vi/java/getting-started/aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

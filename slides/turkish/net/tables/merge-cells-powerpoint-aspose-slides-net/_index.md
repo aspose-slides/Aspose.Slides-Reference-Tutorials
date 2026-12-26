@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Gelişmiş sunum tasarımı için Aspose.Slides .NET kullanarak PowerPoint tablolarındaki hücreleri birleştirmeyi öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Slides .NET&#58; Kullanarak PowerPoint Tablolarındaki Hücreleri Birleştirme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET: Kullanarak PowerPoint Tablolarındaki Hücreleri Birleştirme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/tables/merge-cells-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

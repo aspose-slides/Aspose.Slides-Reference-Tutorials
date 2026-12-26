@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में तीर के आकार की रेखाएँ जोड़ना और उन्हें कस्टमाइज़ करना सीखें। इस चरण-दर-चरण मार्गदर्शिका के साथ अपनी स्लाइड्स को बेहतर बनाएँ।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint में एरो लाइन्स जोड़ें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint में एरो लाइन्स जोड़ें: एक संपूर्ण गाइड"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-add-arrow-lines-powerpoint/"
 "weight": 1
 ---

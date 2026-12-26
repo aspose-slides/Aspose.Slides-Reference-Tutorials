@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u opsommingstekens in PowerPoint-dia's dynamisch kunt aanpassen met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Pas opsommingstekens in dia's aan met Aspose.Slides .NET&#58; een stapsgewijze handleiding voor het ophalen en weergeven van effectieve vulgegevens"
+"title": "Pas opsommingstekens in dia's aan met Aspose.Slides .NET: een stapsgewijze handleiding voor het ophalen en weergeven van effectieve vulgegevens"
 "url": "/nl/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

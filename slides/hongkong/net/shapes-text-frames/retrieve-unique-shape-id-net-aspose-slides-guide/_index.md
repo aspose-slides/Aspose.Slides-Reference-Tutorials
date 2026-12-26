@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式擷取 PowerPoint 簡報中的唯一形狀 ID。遵循本綜合指南可以提升您的簡報處理技巧。"
-"title": "如何使用 Aspose.Slides 在 .NET 中擷取唯一形狀 ID&#58;逐步指南"
+"title": "如何使用 Aspose.Slides 在 .NET 中擷取唯一形狀 ID:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

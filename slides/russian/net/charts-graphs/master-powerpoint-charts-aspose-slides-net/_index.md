@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать динамические диаграммы PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает все, от настройки до настройки."
-"title": "Мастер диаграмм PowerPoint с Aspose.Slides .NET&#58; Полное руководство"
+"title": "Мастер диаграмм PowerPoint с Aspose.Slides .NET: Полное руководство"
 "url": "/ru/net/charts-graphs/master-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

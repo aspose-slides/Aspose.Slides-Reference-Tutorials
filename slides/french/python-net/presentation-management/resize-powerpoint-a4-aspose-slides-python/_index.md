@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à redimensionner les diapositives PowerPoint au format A4 à l'aide d'Aspose.Slides pour Python, en préservant l'intégrité du contenu avec des instructions étape par étape."
-"title": "Redimensionner des diapositives PowerPoint au format A4 avec Aspose.Slides en Python &#58; un guide complet"
+"title": "Redimensionner des diapositives PowerPoint au format A4 avec Aspose.Slides en Python: un guide complet"
 "url": "/fr/python-net/presentation-management/resize-powerpoint-a4-aspose-slides-python/"
 "weight": 1
 ---

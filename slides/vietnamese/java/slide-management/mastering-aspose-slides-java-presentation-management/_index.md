@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách quản lý, sửa đổi và tối ưu hóa hiệu quả các bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Khám phá các kỹ thuật để khởi tạo các đối tượng Presentation, thao tác slide và truy cập các điều khiển ActiveX."
-"title": "Làm chủ Aspose.Slides Java&#58; Quản lý và tối ưu hóa các bài thuyết trình PowerPoint"
+"title": "Làm chủ Aspose.Slides Java: Quản lý và tối ưu hóa các bài thuyết trình PowerPoint"
 "url": "/vi/java/slide-management/mastering-aspose-slides-java-presentation-management/"
 "weight": 1
 ---

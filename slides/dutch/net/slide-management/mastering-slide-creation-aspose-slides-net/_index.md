@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u op efficiënte wijze tekst aan dia's kunt toevoegen en aanpassen met Aspose.Slides voor .NET. Zo verbetert u uw presentaties en bespaart u tijd."
-"title": "Het maken van dia's onder de knie krijgen&#58; tekst toevoegen en aanpassen in .NET-dia's met Aspose.Slides voor .NET"
+"title": "Het maken van dia's onder de knie krijgen: tekst toevoegen en aanpassen in .NET-dia's met Aspose.Slides voor .NET"
 "url": "/nl/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

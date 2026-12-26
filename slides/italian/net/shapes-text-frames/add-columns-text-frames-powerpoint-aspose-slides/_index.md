@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come aggiungere colonne alle cornici di testo in PowerPoint con facilità utilizzando Aspose.Slides per .NET. Questa guida copre tutto, dalla configurazione all'implementazione."
-"title": "Come aggiungere colonne alle cornici di testo in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come aggiungere colonne alle cornici di testo in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

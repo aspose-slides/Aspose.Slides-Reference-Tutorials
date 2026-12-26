@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Embedded Videos from PowerPoint using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Extract Embedded Videos from PowerPoint using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently extract embedded videos from PowerPoint presentations using Aspose.Slides for .NET with this comprehensive, step-by-step guide."
 date: "2025-04-16"
 weight: 1

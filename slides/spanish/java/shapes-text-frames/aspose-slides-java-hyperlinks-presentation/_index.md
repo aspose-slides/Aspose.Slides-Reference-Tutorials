@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a agregar y formatear hipervínculos en presentaciones de PowerPoint usando Aspose.Slides para Java, mejorando la interactividad con pasos claros."
-"title": "Domine Aspose.Slides para Java&#58; Cómo añadir hipervínculos en presentaciones"
+"title": "Domine Aspose.Slides para Java: Cómo añadir hipervínculos en presentaciones"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

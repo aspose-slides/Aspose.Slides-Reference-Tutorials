@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 動態重新排序 PowerPoint 投影片中的形狀。透過本綜合指南掌握形狀操作。"
-"title": "使用 Aspose.Slides for .NET&#58; 在 PowerPoint 中重新排序形狀逐步指南"
+"title": "使用 Aspose.Slides for .NET: 在 PowerPoint 中重新排序形狀逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/reorder-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

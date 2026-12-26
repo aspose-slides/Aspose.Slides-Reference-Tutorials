@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a habilitar los controles multimedia durante la presentación con Aspose.Slides para Java. Mejore la interactividad y la experiencia de usuario de sus presentaciones sin esfuerzo."
-"title": "Cómo habilitar controles multimedia en modo presentación de diapositivas con Aspose.Slides para Java&#58; una guía completa"
+"title": "Cómo habilitar controles multimedia en modo presentación de diapositivas con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/images-multimedia/enable-media-controls-slideshow-aspose-slides-java/"
 "weight": 1
 ---

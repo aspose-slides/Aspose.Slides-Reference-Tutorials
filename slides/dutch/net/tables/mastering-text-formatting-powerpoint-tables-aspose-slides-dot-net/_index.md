@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u de tekstopmaak in PowerPoint-tabellen onder de knie krijgt met Aspose.Slides voor .NET. Verbeter de leesbaarheid en consistentie in het ontwerp met stapsgewijze tutorials."
-"title": "Beheers tekstopmaak in PowerPoint-tabellen met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Beheers tekstopmaak in PowerPoint-tabellen met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables/mastering-text-formatting-powerpoint-tables-aspose-slides-dot-net/"
 "weight": 1
 ---

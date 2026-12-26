@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "जावा में Aspose.Slides के साथ स्लाइड शो सेटिंग प्रबंधित करना सीखें। स्लाइड टाइमिंग कॉन्फ़िगर करें, स्लाइड क्लोन करें, डिस्प्ले रेंज सेट करें और प्रस्तुतियाँ प्रभावी ढंग से सहेजें।"
-"title": "मास्टर Aspose.Slides for Java&#58; स्लाइड शो सेटिंग्स और टेम्पलेट्स को कुशलतापूर्वक प्रबंधित करें"
+"title": "मास्टर Aspose.Slides for Java: स्लाइड शो सेटिंग्स और टेम्पलेट्स को कुशलतापूर्वक प्रबंधित करें"
 "url": "/hi/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides और C# का उपयोग करके अपने PowerPoint प्रेजेंटेशन में छवियों को सहजता से एकीकृत करना सीखें। दृश्य तत्वों के साथ स्लाइड्स को प्रभावी ढंग से बेहतर बनाएँ।"
-"title": "C#&#58; के साथ Aspose.Slides में इमेज कैसे लोड करें .NET डेवलपर्स के लिए चरण-दर-चरण मार्गदर्शिका"
+"title": "C#: के साथ Aspose.Slides में इमेज कैसे लोड करें .NET डेवलपर्स के लिए चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/images-multimedia/aspose-slides-csharp-image-loading-guide/"
 "weight": 1
 ---

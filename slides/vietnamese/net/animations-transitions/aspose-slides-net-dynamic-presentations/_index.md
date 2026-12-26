@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình theo chương trình bằng Aspose.Slides cho .NET, tập trung vào việc thêm slide và thu phóng phần."
-"title": "Trình bày động với Aspose.Slides&#58; Thêm slide & Phóng to trong .NET"
+"title": "Trình bày động với Aspose.Slides: Thêm slide & Phóng to trong .NET"
 "url": "/vi/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

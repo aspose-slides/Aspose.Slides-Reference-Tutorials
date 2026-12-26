@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ PowerPoint स्लाइड में टेक्स्ट को घुमाना सीखें। अपनी प्रस्तुतियों को रचनात्मक रूप से बेहतर बनाने के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint में टेक्स्ट घुमाएँ&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint में टेक्स्ट घुमाएँ: एक व्यापक गाइड"
 "url": "/hi/java/shapes-text-frames/rotate-text-ppt-aspose-slides-java/"
 "weight": 1
 ---

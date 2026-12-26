@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "เรียนรู้วิธีการเปลี่ยนคุณสมบัติแบบอักษรในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python ปรับแต่งแบบอักษร สไตล์ และสีอย่างมีประสิทธิภาพ"
-"title": "การควบคุม Aspose.Slides สำหรับ Python&#58; เปลี่ยนคุณสมบัติฟอนต์ PowerPoint ด้วยโปรแกรม"
+"title": "การควบคุม Aspose.Slides สำหรับ Python: เปลี่ยนคุณสมบัติฟอนต์ PowerPoint ด้วยโปรแกรม"
 "url": "/th/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

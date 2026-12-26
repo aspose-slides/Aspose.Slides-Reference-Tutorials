@@ -1,5 +1,5 @@
 ---
-title: "Access PowerPoint Metadata Using Aspose.Slides for .NET&#58; A Developer's Guide"
+title: "Access PowerPoint Metadata Using Aspose.Slides for .NET: A Developer's Guide"
 description: "Learn how to access and manage PowerPoint metadata with Aspose.Slides for .NET. This guide provides step-by-step instructions and code examples for extracting presentation properties."
 date: "2025-04-15"
 weight: 1

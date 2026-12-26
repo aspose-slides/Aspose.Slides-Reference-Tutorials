@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe u tijdelijke tekst kunt toevoegen en aanpassen in PowerPoint-presentaties met Aspose.Slides voor Python. Hiermee verbetert u de interactiviteit en branding."
-"title": "Aangepaste tijdelijke tekst in PowerPoint met Aspose.Slides voor Python&#58; een complete gids"
+"title": "Aangepaste tijdelijke tekst in PowerPoint met Aspose.Slides voor Python: een complete gids"
 "url": "/nl/python-net/shapes-text/custom-placeholder-text-aspose-slides-python/"
 "weight": 1
 ---

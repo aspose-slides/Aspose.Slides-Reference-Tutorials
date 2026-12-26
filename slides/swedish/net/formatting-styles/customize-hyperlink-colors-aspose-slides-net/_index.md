@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du anpassar hyperlänkfärger i PowerPoint med Aspose.Slides för .NET. Förbättra dina presentationer med livfulla, klickbara länkar."
-"title": "Master Aspose.Slides för .NET &#50; Anpassa hyperlänkfärger i PowerPoint"
+"title": "Master Aspose.Slides för .NET: Anpassa hyperlänkfärger i PowerPoint"
 "url": "/sv/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 在圖表中新增各種趨勢線來增強您的簡報。請依照本逐步指南建立動態、資料驅動的投影片。"
-"title": "掌握 Python 的 Aspose.Slides&#58;在簡報的圖表中加入趨勢線"
+"title": "掌握 Python 的 Aspose.Slides:在簡報的圖表中加入趨勢線"
 "url": "/zh-hant/python-net/charts-graphs/aspose-slides-python-trend-lines-charts/"
 "weight": 1
 ---

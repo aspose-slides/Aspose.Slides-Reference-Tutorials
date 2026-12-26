@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak blokować i odblokowywać proporcje kształtów tabel w prezentacjach programu PowerPoint za pomocą Aspose.Slides for .NET, zapewniając spójny wygląd wszystkich slajdów."
-"title": "Blokowanie współczynnika proporcji w tabelach programu PowerPoint za pomocą Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Blokowanie współczynnika proporcji w tabelach programu PowerPoint za pomocą Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/tables/lock-aspect-ratio-powerpoint-tables-aspose-slides-net/"
 "weight": 1
 ---

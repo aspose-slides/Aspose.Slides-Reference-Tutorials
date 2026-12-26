@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak osadzać filmy w slajdach programu PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i odtwarzanie z przykładami kodu."
-"title": "Osadzanie wideo w programie PowerPoint za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Osadzanie wideo w programie PowerPoint za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-multimedia/embed-video-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

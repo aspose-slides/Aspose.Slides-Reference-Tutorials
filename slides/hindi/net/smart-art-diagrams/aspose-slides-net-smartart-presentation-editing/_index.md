@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "जानें कि Aspose.Slides for .NET का उपयोग करके PowerPoint में SmartArt आरेखों को स्वचालित रूप से संपादित कैसे करें। यह मार्गदर्शिका आसानी से प्रस्तुतियों को लोड करना, संशोधित करना और सहेजना सिखाती है।"
-"title": "मास्टर Aspose.Slides .NET&#58; PowerPoint प्रस्तुतियों में स्मार्टआर्ट को संपादित और हेरफेर करें"
+"title": "मास्टर Aspose.Slides .NET: PowerPoint प्रस्तुतियों में स्मार्टआर्ट को संपादित और हेरफेर करें"
 "url": "/hi/net/smart-art-diagrams/aspose-slides-net-smartart-presentation-editing/"
 "weight": 1
 ---

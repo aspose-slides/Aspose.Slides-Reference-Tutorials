@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengotomatiskan pemformatan bingkai teks di PowerPoint menggunakan Aspose.Slides untuk Python. Tingkatkan produktivitas dan ketepatan dengan panduan langkah demi langkah kami."
-"title": "Otomatiskan Pemformatan Bingkai Teks PowerPoint dengan Aspose.Slides&#58; Panduan Python yang Komprehensif"
+"title": "Otomatiskan Pemformatan Bingkai Teks PowerPoint dengan Aspose.Slides: Panduan Python yang Komprehensif"
 "url": "/id/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

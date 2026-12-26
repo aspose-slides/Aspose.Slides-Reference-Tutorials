@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как легко добавлять видеокадры в слайды PowerPoint с помощью Aspose.Slides для Java. Улучшите свои презентации с помощью динамического мультимедийного контента."
-"title": "Добавление видеокадров в слайды PowerPoint с помощью Aspose.Slides Java&#58; Подробное руководство"
+"title": "Добавление видеокадров в слайды PowerPoint с помощью Aspose.Slides Java: Подробное руководство"
 "url": "/ru/java/images-multimedia/aspose-slides-java-video-frames-ppt/"
 "weight": 1
 ---

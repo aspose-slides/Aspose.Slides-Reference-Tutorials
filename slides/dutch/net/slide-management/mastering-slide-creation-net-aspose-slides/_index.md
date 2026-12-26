@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u programmatisch dynamische presentaties maakt met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, het maken van dia's en geavanceerde opmaak."
-"title": "Het beheersen van het maken van dia's in .NET met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Het beheersen van het maken van dia's in .NET met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/net/slide-management/mastering-slide-creation-net-aspose-slides/"
 "weight": 1
 ---

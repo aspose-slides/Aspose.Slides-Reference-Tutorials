@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak dodawać punkty graficzne do prezentacji PowerPoint za pomocą Aspose.Slides dla Pythona. Ten przewodnik obejmuje instalację, konfigurację i praktyczne przypadki użycia."
-"title": "Aspose.Slides Python&#58; Jak dodawać punkty graficzne w prezentacjach PowerPoint PPT"
+"title": "Aspose.Slides Python: Jak dodawać punkty graficzne w prezentacjach PowerPoint PPT"
 "url": "/pl/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

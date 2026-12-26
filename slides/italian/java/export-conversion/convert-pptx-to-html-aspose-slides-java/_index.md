@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come convertire le presentazioni PowerPoint (PPTX) in HTML con Aspose.Slides per Java, migliorandone l'accessibilità e la portata. Questa guida passo passo illustra installazione, configurazione e implementazione."
-"title": "Come convertire PPTX in HTML utilizzando Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Come convertire PPTX in HTML utilizzando Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/export-conversion/convert-pptx-to-html-aspose-slides-java/"
 "weight": 1
 ---

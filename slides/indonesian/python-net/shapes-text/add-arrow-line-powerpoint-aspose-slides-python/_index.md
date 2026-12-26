@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menambahkan garis berbentuk panah di PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup opsi penyesuaian untuk gaya, warna, dan banyak lagi."
-"title": "Menambahkan Garis Panah ke PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Menambahkan Garis Panah ke PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

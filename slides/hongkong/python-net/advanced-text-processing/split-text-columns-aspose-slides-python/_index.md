@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何透過使用 Aspose.Slides for Python 將文字拆分成列來自動化 PowerPoint 簡報中的文字格式化。有效地增強您的演示設計。"
-"title": "使用 Aspose.Slides for Python 將文字拆分為列&#58;逐步指南"
+"title": "使用 Aspose.Slides for Python 將文字拆分為列:逐步指南"
 "url": "/zh-hant/python-net/advanced-text-processing/split-text-columns-aspose-slides-python/"
 "weight": 1
 ---

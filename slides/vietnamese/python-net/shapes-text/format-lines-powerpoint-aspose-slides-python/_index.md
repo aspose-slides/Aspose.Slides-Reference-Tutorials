@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách định dạng các dòng trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Tăng cường sức hấp dẫn trực quan cho các slide của bạn bằng các kiểu dòng có thể tùy chỉnh."
-"title": "Làm chủ định dạng dòng trong PowerPoint với Aspose.Slides cho Python&#58; Hướng dẫn đầy đủ"
+"title": "Làm chủ định dạng dòng trong PowerPoint với Aspose.Slides cho Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

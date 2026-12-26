@@ -1,5 +1,5 @@
 ---
-title: "Automate Font Replacement in PowerPoint Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Automate Font Replacement in PowerPoint Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to automate font replacement in PowerPoint presentations using Aspose.Slides for .NET. This guide provides step-by-step instructions and code examples."
 date: "2025-04-16"
 weight: 1

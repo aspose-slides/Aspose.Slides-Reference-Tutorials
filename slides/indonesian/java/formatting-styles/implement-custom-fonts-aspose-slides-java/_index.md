@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menyempurnakan presentasi Anda dengan font khusus menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pemuatan font dari memori dan direktori, memastikan konsistensi merek dan fleksibilitas desain."
-"title": "Cara Menerapkan Font Kustom di Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menerapkan Font Kustom di Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/formatting-styles/implement-custom-fonts-aspose-slides-java/"
 "weight": 1
 ---

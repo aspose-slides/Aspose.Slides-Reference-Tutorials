@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come recuperare a livello di codice gli ID univoci delle forme nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Segui questa guida completa per migliorare le tue capacità di manipolazione delle presentazioni."
-"title": "Come recuperare ID di forma univoci in .NET utilizzando Aspose.Slides&#58; una guida passo passo"
+"title": "Come recuperare ID di forma univoci in .NET utilizzando Aspose.Slides: una guida passo passo"
 "url": "/it/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

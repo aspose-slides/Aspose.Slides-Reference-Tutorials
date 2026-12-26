@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak bezproblemowo przycinać klipy audio w prezentacjach PowerPoint za pomocą Aspose.Slides dla Java. Ulepsz swoją zawartość multimedialną dzięki naszemu przewodnikowi krok po kroku."
-"title": "Przycinanie dźwięku w programie PowerPoint za pomocą Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Przycinanie dźwięku w programie PowerPoint za pomocą Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-multimedia/trim-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

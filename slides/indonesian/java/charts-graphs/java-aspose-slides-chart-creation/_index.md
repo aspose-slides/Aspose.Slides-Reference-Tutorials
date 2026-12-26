@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat dan menyesuaikan diagram dalam presentasi Java menggunakan Aspose.Slides. Panduan ini mencakup semuanya mulai dari menyiapkan lingkungan hingga menyimpan presentasi Anda."
-"title": "Pembuatan Bagan Utama di Java dengan Aspose.Slides&#58; Panduan Lengkap untuk Pengembang"
+"title": "Pembuatan Bagan Utama di Java dengan Aspose.Slides: Panduan Lengkap untuk Pengembang"
 "url": "/id/java/charts-graphs/java-aspose-slides-chart-creation/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Comparing Slide Masters Using Aspose.Slides .NET&#58; A Complete Guide"
+title: "Comparing Slide Masters Using Aspose.Slides .NET: A Complete Guide"
 description: "Learn how to automate slide master comparisons using Aspose.Slides for .NET. Enhance presentation consistency and streamline your workflow with our step-by-step guide."
 date: "2025-04-16"
 weight: 1

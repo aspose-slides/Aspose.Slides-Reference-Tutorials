@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как преобразовать презентации PowerPoint (PPTX) в формат XPS с помощью Aspose.Slides .NET, гарантируя высокое качество выходных данных и настраиваемые параметры."
-"title": "Конвертируйте PPTX в XPS с помощью Aspose.Slides .NET&#58; Полное руководство для профессионалов"
+"title": "Конвертируйте PPTX в XPS с помощью Aspose.Slides .NET: Полное руководство для профессионалов"
 "url": "/ru/net/export-conversion/convert-pptx-to-xps-aspose-slides-net/"
 "weight": 1
 ---

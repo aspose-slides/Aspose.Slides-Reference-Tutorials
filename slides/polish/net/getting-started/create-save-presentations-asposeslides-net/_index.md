@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak zautomatyzować tworzenie prezentacji za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, dodawanie kształtów SmartArt i zapisywanie prezentacji za pomocą C#."
-"title": "Jak tworzyć i zapisywać prezentacje za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć i zapisywać prezentacje za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/getting-started/create-save-presentations-asposeslides-net/"
 "weight": 1
 ---

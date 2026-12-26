@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak dodawać i usuwać napisy do filmów za pomocą Aspose.Slides dla .NET. Ulepsz swoje prezentacje dzięki dostępnej, angażującej treści."
-"title": "Dodawanie i usuwanie napisów wideo w Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Dodawanie i usuwanie napisów wideo w Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

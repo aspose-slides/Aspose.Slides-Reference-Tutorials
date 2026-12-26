@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment enrichir vos présentations avec des graphiques en nuage de points grâce à Aspose.Slides pour .NET. Suivez ce guide complet pour créer et personnaliser efficacement des graphiques."
-"title": "Ajouter des graphiques en nuage de points aux présentations à l'aide d'Aspose.Slides .NET &#58; un guide étape par étape"
+"title": "Ajouter des graphiques en nuage de points aux présentations à l'aide d'Aspose.Slides .NET: un guide étape par étape"
 "url": "/fr/net/charts-graphs/aspose-slides-net-scatter-charts-presentation-guide/"
 "weight": 1
 ---

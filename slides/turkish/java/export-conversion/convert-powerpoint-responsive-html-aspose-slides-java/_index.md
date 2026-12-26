@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "PowerPoint sunumlarınızı Aspose.Slides for Java ile duyarlı HTML'ye nasıl dönüştüreceğinizi öğrenin. Tüm cihazlarda sorunsuz görüntüleme sağlayın."
-"title": "Aspose.Slides for Java'yı kullanarak PowerPoint'i Duyarlı HTML'ye dönüştürün&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides for Java'yı kullanarak PowerPoint'i Duyarlı HTML'ye dönüştürün: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/export-conversion/convert-powerpoint-responsive-html-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a administrar directorios de fuentes de manera efectiva con Aspose.Slides para .NET, garantizando una representación consistente de las presentaciones en diferentes sistemas."
-"title": "Cómo recuperar carpetas de fuentes en Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cómo recuperar carpetas de fuentes en Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Apprenez à créer et personnaliser des graphiques en courbes avec des marqueurs d'image dans vos présentations PowerPoint grâce à Aspose.Slides pour Python. Améliorez facilement vos compétences en visualisation de données."
-"title": "Créer des graphiques linéaires avec des marqueurs d'image à l'aide d'Aspose.Slides pour Python &#58; un guide étape par étape"
+"title": "Créer des graphiques linéaires avec des marqueurs d'image à l'aide d'Aspose.Slides pour Python: un guide étape par étape"
 "url": "/fr/python-net/charts-graphs/create-line-charts-image-markers-aspose-slides-python/"
 "weight": 1
 ---

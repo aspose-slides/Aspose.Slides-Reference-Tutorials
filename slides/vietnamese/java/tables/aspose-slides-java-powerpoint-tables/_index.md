@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo và tùy chỉnh bảng PowerPoint hiệu quả bằng Aspose.Slides for Java. Hướng dẫn từng bước này sẽ giúp bạn nâng cao bài thuyết trình của mình theo chương trình."
-"title": "Cách tạo và tùy chỉnh bảng PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách tạo và tùy chỉnh bảng PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/tables/aspose-slides-java-powerpoint-tables/"
 "weight": 1
 ---

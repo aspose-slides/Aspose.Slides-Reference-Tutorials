@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a incrustar y personalizar hojas de cálculo de Excel como objetos OLE interactivos en PowerPoint con Aspose.Slides para .NET. Mejore sus presentaciones con contenido dinámico."
-"title": "Incrustar Excel en PowerPoint con Aspose.Slides para .NET&#58; una guía completa sobre marcos de objetos OLE"
+"title": "Incrustar Excel en PowerPoint con Aspose.Slides para .NET: una guía completa sobre marcos de objetos OLE"
 "url": "/es/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

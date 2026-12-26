@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Научитесь создавать и настраивать диаграммы TreeMap в PowerPoint с помощью Aspose.Slides для Java. Улучшите свои презентации с помощью передовых методов визуализации данных."
-"title": "Мастер диаграмм TreeMap в PowerPoint с использованием Aspose.Slides для Java&#58; Полное руководство"
+"title": "Мастер диаграмм TreeMap в PowerPoint с использованием Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/charts-graphs/master-treemap-charts-ppt-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je specifieke dia's uit een presentatie naar een PDF converteert met Aspose.Slides voor .NET. Volg onze gedetailleerde handleiding en verbeter selectief delen."
-"title": "Specifieke dia's naar PDF converteren met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Specifieke dia's naar PDF converteren met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/export-conversion/convert-specific-slides-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

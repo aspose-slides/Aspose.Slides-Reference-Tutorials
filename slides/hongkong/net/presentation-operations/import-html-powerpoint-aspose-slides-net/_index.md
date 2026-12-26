@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 將 HTML 內容無縫整合到 PowerPoint 簡報中。輕鬆利用豐富的媒體增強您的投影片。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 將 HTML 匯入 PowerPoint逐步指南"
+"title": "如何使用 Aspose.Slides for .NET: 將 HTML 匯入 PowerPoint逐步指南"
 "url": "/zh-hant/net/presentation-operations/import-html-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

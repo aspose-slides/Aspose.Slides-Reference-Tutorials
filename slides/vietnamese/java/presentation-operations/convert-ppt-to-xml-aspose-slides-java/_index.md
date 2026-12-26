@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang định dạng XML bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, các bước chuyển đổi và ứng dụng thực tế."
-"title": "Chuyển đổi PowerPoint sang XML bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PowerPoint sang XML bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/presentation-operations/convert-ppt-to-xml-aspose-slides-java/"
 "weight": 1
 ---

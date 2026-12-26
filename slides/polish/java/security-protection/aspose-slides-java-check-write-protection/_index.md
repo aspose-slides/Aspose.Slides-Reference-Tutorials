@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak używać Aspose.Slides for Java, aby sprawdzić, czy prezentacje PowerPoint są chronione przed zapisem lub wymagają hasła. Zapewnij bezpieczeństwo dokumentów dzięki przewodnikom krok po kroku."
-"title": "Aspose.Slides Java&#58; Jak sprawdzić ochronę zapisu prezentacji i bezpieczeństwo hasła"
+"title": "Aspose.Slides Java: Jak sprawdzić ochronę zapisu prezentacji i bezpieczeństwo hasła"
 "url": "/pl/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

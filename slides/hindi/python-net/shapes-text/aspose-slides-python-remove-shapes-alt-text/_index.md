@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python के साथ वैकल्पिक टेक्स्ट का उपयोग करके PowerPoint स्लाइड से आकृतियों को गतिशील रूप से हटाने का तरीका जानें। अपनी प्रस्तुतियों को कुशलतापूर्वक सुव्यवस्थित करें।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके Alt Text द्वारा आकृतियों को कैसे हटाएं&#58; एक संपूर्ण गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके Alt Text द्वारा आकृतियों को कैसे हटाएं: एक संपूर्ण गाइड"
 "url": "/hi/python-net/shapes-text/aspose-slides-python-remove-shapes-alt-text/"
 "weight": 1
 ---

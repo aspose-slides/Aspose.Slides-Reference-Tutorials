@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak automatizovat zarovnání tvarů v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Tato příručka se zabývá efektivní správou tvarů snímků a skupin."
-"title": "Zarovnání hlavních tvarů v PowerPointu pomocí Aspose.Slides pro .NET&#58; Průvodce pro vývojáře"
+"title": "Zarovnání hlavních tvarů v PowerPointu pomocí Aspose.Slides pro .NET: Průvodce pro vývojáře"
 "url": "/cs/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

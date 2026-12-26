@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 動態更新 PowerPoint 簡報中的圖表資料範圍。本指南涵蓋設定、實作和最佳化。"
-"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中設定圖表資料範圍&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中設定圖表資料範圍:綜合指南"
 "url": "/zh-hant/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

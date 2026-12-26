@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中建立和增強圖表。本指南涵蓋圖表建立、資料處理和視覺化技術。"
-"title": "使用 Aspose.Slides for .NET&#58; 建立和增強 PowerPoint 圖表完整指南"
+"title": "使用 Aspose.Slides for .NET: 建立和增強 PowerPoint 圖表完整指南"
 "url": "/zh-hant/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

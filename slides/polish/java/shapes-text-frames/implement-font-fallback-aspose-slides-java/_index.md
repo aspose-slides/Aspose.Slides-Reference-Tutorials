@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak wdrożyć reguły zapasowe czcionek za pomocą Aspose.Slides dla Java, aby mieć pewność, że Twoje prezentacje wielojęzyczne będą prawidłowo wyświetlane w różnych systemach."
-"title": "Implementacja czcionki zapasowej w Aspose.Slides Java&#58; Kompleksowy przewodnik po prezentacjach wielojęzycznych"
+"title": "Implementacja czcionki zapasowej w Aspose.Slides Java: Kompleksowy przewodnik po prezentacjach wielojęzycznych"
 "url": "/pl/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

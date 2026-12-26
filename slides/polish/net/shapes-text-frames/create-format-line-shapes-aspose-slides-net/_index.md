@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć, formatować i zapisywać kształty linii w programie PowerPoint przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania."
-"title": "Tworzenie i formatowanie kształtów linii w .NET za pomocą Aspose.Slides&#58; Kompletny przewodnik"
+"title": "Tworzenie i formatowanie kształtów linii w .NET za pomocą Aspose.Slides: Kompletny przewodnik"
 "url": "/pl/net/shapes-text-frames/create-format-line-shapes-aspose-slides-net/"
 "weight": 1
 ---

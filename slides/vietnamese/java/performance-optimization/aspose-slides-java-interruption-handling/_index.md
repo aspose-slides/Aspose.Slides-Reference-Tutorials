@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách xử lý gián đoạn một cách khéo léo trong Aspose.Slides for Java bằng cách sử dụng mã thông báo gián đoạn. Tối ưu hóa hiệu suất và cải thiện trải nghiệm người dùng với hướng dẫn toàn diện của chúng tôi."
-"title": "Aspose.Slides Java&#58; Triển khai mã thông báo ngắt quãng để quản lý tác vụ một cách nhẹ nhàng"
+"title": "Aspose.Slides Java: Triển khai mã thông báo ngắt quãng để quản lý tác vụ một cách nhẹ nhàng"
 "url": "/vi/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

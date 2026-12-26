@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách nhúng âm thanh vào slide PowerPoint bằng Aspose.Slides for Java, nâng cao tính tương tác và tính chuyên nghiệp của bài thuyết trình."
-"title": "Nhúng âm thanh vào PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Nhúng âm thanh vào PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-multimedia/embed-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

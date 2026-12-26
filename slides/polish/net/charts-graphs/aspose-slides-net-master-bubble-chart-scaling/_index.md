@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak skutecznie skalować rozmiary bąbelków za pomocą Aspose.Slides dla platformy .NET, aby zapewnić dokładną i efektowną wizualizację danych w prezentacjach PowerPoint."
-"title": "Opanowanie skalowania wykresów bąbelkowych w Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie skalowania wykresów bąbelkowych w Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

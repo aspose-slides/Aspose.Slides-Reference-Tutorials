@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 提取和管理 PowerPoint 簡報中的超連結。確保連結完整性並增強文件管理。"
-"title": "使用 Aspose.Slides for Python 提取和管理 PowerPoint 中的超連結&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 提取和管理 PowerPoint 中的超連結:綜合指南"
 "url": "/zh-hant/python-net/advanced-text-processing/extract-manage-hyperlinks-aspose-slides-python/"
 "weight": 1
 ---

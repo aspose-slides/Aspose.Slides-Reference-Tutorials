@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中嵌入字體，以確保在所有裝置上顯示一致的字體。"
-"title": "使用 Aspose.Slides Python 在 PowerPoint 中嵌入字體&#58;逐步指南"
+"title": "使用 Aspose.Slides Python 在 PowerPoint 中嵌入字體:逐步指南"
 "url": "/zh-hant/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

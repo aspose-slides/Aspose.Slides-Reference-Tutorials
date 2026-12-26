@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come applicare effetti di rotazione 3D alle forme nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Implementazione della rotazione 3D in PowerPoint utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Implementazione della rotazione 3D in PowerPoint utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/animations-transitions/3d-rotation-aspose-slides-python-tutorial/"
 "weight": 1
 ---

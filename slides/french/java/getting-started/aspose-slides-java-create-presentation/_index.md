@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à utiliser Aspose.Slides pour Java pour automatiser l'ajout de diapositives, personnaliser les arrière-plans, insérer des zones de texte, appliquer des cadres de zoom et enregistrer efficacement les présentations."
-"title": "Création de présentations Master en Java &#58; Tutoriel Aspose.Slides pour l'ajout et la personnalisation de diapositives"
+"title": "Création de présentations Master en Java: Tutoriel Aspose.Slides pour l'ajout et la personnalisation de diapositives"
 "url": "/fr/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

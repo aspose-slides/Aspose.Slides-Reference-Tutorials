@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak automatyzować prezentacje PowerPoint za pomocą Aspose.Slides for Java. Ten przewodnik obejmuje manipulację tabelami i tekstem, zapewniając wydajną obsługę plików PPTX."
-"title": "Aspose.Slides dla Java&#58; Opanuj manipulację tabelami PPTX i tekstem w prezentacjach PowerPoint"
+"title": "Aspose.Slides dla Java: Opanuj manipulację tabelami PPTX i tekstem w prezentacjach PowerPoint"
 "url": "/pl/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/"
 "weight": 1
 ---

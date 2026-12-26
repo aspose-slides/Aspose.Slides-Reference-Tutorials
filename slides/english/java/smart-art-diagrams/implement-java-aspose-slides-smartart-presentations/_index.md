@@ -1,5 +1,5 @@
 ---
-title: "Implement Aspose.Slides for Java&#58; Enhance Presentations with SmartArt Graphics"
+title: "Implement Aspose.Slides for Java: Enhance Presentations with SmartArt Graphics"
 description: "Learn how to enhance your presentations using Aspose.Slides for Java by adding dynamic SmartArt graphics. This guide covers setup, integration, and customization."
 date: "2025-04-18"
 weight: 1

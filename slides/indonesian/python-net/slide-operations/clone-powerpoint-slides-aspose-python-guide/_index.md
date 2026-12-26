@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengkloning slide antar presentasi secara efisien menggunakan Aspose.Slides untuk Python. Panduan langkah demi langkah ini mencakup penyiapan, teknik pengkloningan, dan praktik terbaik."
-"title": "Cara Mengkloning Slide PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Mengkloning Slide PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/slide-operations/clone-powerpoint-slides-aspose-python-guide/"
 "weight": 1
 ---

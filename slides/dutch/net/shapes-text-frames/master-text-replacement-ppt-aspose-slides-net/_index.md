@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u tekstvervangingen in PowerPoint-presentaties efficiënt kunt beheren met Aspose.Slides voor .NET, met de nadruk op de implementatie van callbacks voor het bijhouden van wijzigingen."
-"title": "Meester in het vervangen van tekst in PowerPoint met Aspose.Slides .NET&#58; een complete gids voor het gebruik van callbacks voor tracking"
+"title": "Meester in het vervangen van tekst in PowerPoint met Aspose.Slides .NET: een complete gids voor het gebruik van callbacks voor tracking"
 "url": "/nl/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

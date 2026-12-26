@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te çizgi şekillerinin nasıl oluşturulacağını, biçimlendirileceğini ve kaydedileceğini öğrenin. Bu kılavuz kurulum, kod örnekleri ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides&#58; ile .NET'te Çizgi Şekilleri Oluşturun ve Biçimlendirin&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides: ile .NET'te Çizgi Şekilleri Oluşturun ve Biçimlendirin: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/shapes-text-frames/create-format-line-shapes-aspose-slides-net/"
 "weight": 1
 ---

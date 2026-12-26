@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie Beschriftungsabstände in PowerPoint-Diagrammen mit Aspose.Slides für Python anpassen. Verbessern Sie die Übersichtlichkeit und Präsentationsqualität Ihrer Diagramme mit dieser Schritt-für-Schritt-Anleitung."
-"title": "Erstellen Sie PowerPoint-Diagramme&#58; Legen Sie den Abstand der Kategorieachsenbeschriftung mit Aspose.Slides für Python fest"
+"title": "Erstellen Sie PowerPoint-Diagramme: Legen Sie den Abstand der Kategorieachsenbeschriftung mit Aspose.Slides für Python fest"
 "url": "/de/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

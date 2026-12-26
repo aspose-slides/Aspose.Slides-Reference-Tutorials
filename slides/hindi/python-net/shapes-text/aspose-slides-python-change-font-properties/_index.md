@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python का उपयोग करके PowerPoint प्रस्तुतियों में फ़ॉन्ट गुणों को प्रोग्रामेटिक रूप से बदलना सीखें। फ़ॉन्ट, शैलियाँ और रंग प्रभावी ढंग से अनुकूलित करें।"
-"title": "मास्टर Aspose.Slides for Python&#58; PowerPoint फ़ॉन्ट गुणधर्मों को प्रोग्रामेटिक रूप से बदलें"
+"title": "मास्टर Aspose.Slides for Python: PowerPoint फ़ॉन्ट गुणधर्मों को प्रोग्रामेटिक रूप से बदलें"
 "url": "/hi/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

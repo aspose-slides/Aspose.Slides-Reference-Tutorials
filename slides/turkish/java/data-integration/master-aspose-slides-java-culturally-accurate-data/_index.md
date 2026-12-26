@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides Java kullanarak sunumlarda tercih edilen kültürleri ayarlamayı ve elektronik tablo formüllerini doğru bir şekilde hesaplamayı öğrenin. Veri odaklı sunumlarınızı kültürel açıdan doğru hesaplamalarla geliştirin."
-"title": "Kültürel Olarak Doğru Veriler İçin Aspose.Slides Java'da Ustalaşma&#58; Kapsamlı Bir Kılavuz"
+"title": "Kültürel Olarak Doğru Veriler İçin Aspose.Slides Java'da Ustalaşma: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

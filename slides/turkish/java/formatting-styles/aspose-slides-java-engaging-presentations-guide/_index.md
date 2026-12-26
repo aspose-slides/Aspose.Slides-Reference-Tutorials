@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Özel grafikler ve biçimlendirmeyle ilgi çekici sunumlar oluşturmak için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin. İş profesyonelleri ve eğitimciler için bu kapsamlı kılavuzu izleyin."
-"title": "Java için Aspose.Slides ile İlgi Çekici Sunumlar Oluşturun&#58; Biçimlendirme ve Stiller İçin Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.Slides ile İlgi Çekici Sunumlar Oluşturun: Biçimlendirme ve Stiller İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/java/formatting-styles/aspose-slides-java-engaging-presentations-guide/"
 "weight": 1
 ---

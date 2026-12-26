@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 有效地將形狀標記為裝飾性。使用穩定的設計元素增強您的簡報效果。"
-"title": "如何在 Aspose.Slides for Python 中將形狀標記為裝飾性&#58;綜合指南"
+"title": "如何在 Aspose.Slides for Python 中將形狀標記為裝飾性:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/aspose-slides-python-mark-shape-decorative/"
 "weight": 1
 ---

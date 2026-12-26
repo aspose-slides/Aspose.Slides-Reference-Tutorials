@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak opanować manipulację slajdami w Javie za pomocą Aspose.Slides. Od konfiguracji po zaawansowane techniki, bez wysiłku rozwijaj swoje umiejętności prezentacyjne."
-"title": "Aspose.Slides dla Java&#58; Opanuj techniki manipulacji slajdami"
+"title": "Aspose.Slides dla Java: Opanuj techniki manipulacji slajdami"
 "url": "/pl/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à implémenter des polices de secours dans Aspose.Slides pour .NET grâce à notre guide complet. Assurez un rendu cohérent des documents sur toutes les plateformes grâce à des règles de secours personnalisées."
-"title": "Implémentation de la fonction de repli des polices dans Aspose.Slides pour .NET &#58; un guide complet"
+"title": "Implémentation de la fonction de repli des polices dans Aspose.Slides pour .NET: un guide complet"
 "url": "/fr/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

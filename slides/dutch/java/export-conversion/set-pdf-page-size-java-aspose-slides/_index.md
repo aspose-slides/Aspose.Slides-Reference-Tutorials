@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u aangepaste PDF-paginaformaten voor presentaties instelt met Aspose.Slides voor Java. Zorg ervoor dat uw documenten voldoen aan specifieke opmaakvereisten met deze stapsgewijze handleiding."
-"title": "PDF-paginaformaat instellen in Java met Aspose.Slides&#58; een complete handleiding"
+"title": "PDF-paginaformaat instellen in Java met Aspose.Slides: een complete handleiding"
 "url": "/nl/java/export-conversion/set-pdf-page-size-java-aspose-slides/"
 "weight": 1
 ---

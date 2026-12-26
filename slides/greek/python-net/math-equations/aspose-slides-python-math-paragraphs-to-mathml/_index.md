@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να χρησιμοποιείτε το Aspose.Slides για Python για να δημιουργείτε μαθηματικές παραγράφους και να τις εξάγετε αποτελεσματικά ως MathML. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές."
-"title": "Εξαγωγή Μαθηματικών Παραγράφων σε MathML χρησιμοποιώντας Aspose.Slides σε Python&#58; Ένας Πλήρης Οδηγός"
+"title": "Εξαγωγή Μαθηματικών Παραγράφων σε MathML χρησιμοποιώντας Aspose.Slides σε Python: Ένας Πλήρης Οδηγός"
 "url": "/el/python-net/math-equations/aspose-slides-python-math-paragraphs-to-mathml/"
 "weight": 1
 ---

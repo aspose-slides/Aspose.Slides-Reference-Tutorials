@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengubah ukuran slide PowerPoint ke ukuran A4 menggunakan Aspose.Slides untuk Python, menjaga integritas konten dengan petunjuk langkah demi langkah."
-"title": "Mengubah Ukuran Slide PowerPoint ke A4 Menggunakan Aspose.Slides di Python&#58; Panduan Lengkap"
+"title": "Mengubah Ukuran Slide PowerPoint ke A4 Menggunakan Aspose.Slides di Python: Panduan Lengkap"
 "url": "/id/python-net/presentation-management/resize-powerpoint-a4-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách trích xuất phông chữ hiệu quả từ bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm tải tệp, trích xuất dữ liệu phông chữ và các ứng dụng thực tế."
-"title": "Trích xuất phông chữ từ PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Trích xuất phông chữ từ PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

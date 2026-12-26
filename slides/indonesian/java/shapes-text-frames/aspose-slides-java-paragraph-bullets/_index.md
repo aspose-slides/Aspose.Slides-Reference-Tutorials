@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara membuat presentasi profesional dengan poin-poin paragraf menggunakan Aspose.Slides di Java. Ikuti panduan ini untuk menerapkan simbol dan poin-poin bernomor secara efektif."
-"title": "Menguasai Poin-Poin Paragraf di Java Menggunakan Aspose.Slides&#58; Panduan Lengkap untuk Presentasi yang Lebih Baik"
+"title": "Menguasai Poin-Poin Paragraf di Java Menggunakan Aspose.Slides: Panduan Lengkap untuk Presentasi yang Lebih Baik"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

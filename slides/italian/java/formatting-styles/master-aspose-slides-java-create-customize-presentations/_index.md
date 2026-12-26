@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Impara ad automatizzare la creazione di presentazioni con Aspose.Slides per Java. Questa guida illustra come creare, personalizzare e salvare le presentazioni in modo efficiente."
-"title": "Master Aspose.Slides per Java&#58; crea e personalizza presentazioni PowerPoint"
+"title": "Master Aspose.Slides per Java: crea e personalizza presentazioni PowerPoint"
 "url": "/it/java/formatting-styles/master-aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

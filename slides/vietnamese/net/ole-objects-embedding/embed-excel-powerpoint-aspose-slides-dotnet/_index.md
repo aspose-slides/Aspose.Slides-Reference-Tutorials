@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách nhúng và tùy chỉnh bảng tính Excel dưới dạng đối tượng OLE tương tác trong PowerPoint bằng Aspose.Slides for .NET. Nâng cao bài thuyết trình của bạn bằng nội dung động."
-"title": "Nhúng Excel vào PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ về Khung đối tượng OLE"
+"title": "Nhúng Excel vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ về Khung đối tượng OLE"
 "url": "/vi/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

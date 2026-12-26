@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarında başlıkları, alt bilgileri, slayt numaralarını ve tarihleri etkili bir şekilde nasıl yöneteceğinizi öğrenin. Bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides for Java ile PowerPoint Başlıkları ve Altbilgilerinde Ustalaşma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java ile PowerPoint Başlıkları ve Altbilgilerinde Ustalaşma: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/headers-footers-notes/master-powerpoint-headers-footers-aspose-slides-java/"
 "weight": 1
 ---

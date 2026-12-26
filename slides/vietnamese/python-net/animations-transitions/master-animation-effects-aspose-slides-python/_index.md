@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Học cách tạo bài thuyết trình động bằng hiệu ứng hoạt hình với Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Làm chủ hiệu ứng hoạt hình trong Python với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hiệu ứng hoạt hình trong Python với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/animations-transitions/master-animation-effects-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarını notlar ve yorumlar bozulmadan etkileşimli HTML5'e nasıl dönüştüreceğinizi öğrenin. Eğitimciler, pazarlamacılar ve teknoloji meraklıları için mükemmeldir."
-"title": "Kapsamlı Kılavuz&#58; Aspose.Slides'ı Python'da Kullanarak PowerPoint'i HTML5'e Dönüştürme"
+"title": "Kapsamlı Kılavuz: Aspose.Slides'ı Python'da Kullanarak PowerPoint'i HTML5'e Dönüştürme"
 "url": "/tr/python-net/presentation-management/convert-powerpoint-html5-aspose-slides-python/"
 "weight": 1
 ---

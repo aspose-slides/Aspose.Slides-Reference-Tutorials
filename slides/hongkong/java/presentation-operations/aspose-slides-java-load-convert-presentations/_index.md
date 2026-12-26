@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 有效地載入和轉換簡報。透過自動化演示任務來簡化您的工作流程。"
-"title": "掌握簡報管理&#58;使用 Aspose.Slides for Java 載入和轉換簡報"
+"title": "掌握簡報管理:使用 Aspose.Slides for Java 載入和轉換簡報"
 "url": "/zh-hant/java/presentation-operations/aspose-slides-java-load-convert-presentations/"
 "weight": 1
 ---

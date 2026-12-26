@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как автоматизировать презентации PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает пакетную обработку, добавление слайдов программным способом и оптимизацию рабочего процесса с подробными примерами кода."
-"title": "Автоматизируйте презентации PowerPoint с помощью Aspose.Slides Python&#58; Руководство по пакетной обработке"
+"title": "Автоматизируйте презентации PowerPoint с помощью Aspose.Slides Python: Руководство по пакетной обработке"
 "url": "/ru/python-net/batch-processing/automate-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

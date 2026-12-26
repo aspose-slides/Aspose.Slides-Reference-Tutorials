@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการแปลงสเปรดชีต Excel เป็นงานนำเสนอ PowerPoint คุณภาพสูงโดยใช้ Aspose.Cells และ Aspose.Slides สำหรับ .NET ปรับปรุงกระบวนการผสานรวมข้อมูลของคุณวันนี้"
-"title": "การแปลง Excel เป็น PowerPoint&#58; Aspose.Slides & Cells สำหรับการบูรณาการ .NET"
+"title": "การแปลง Excel เป็น PowerPoint: Aspose.Slides & Cells สำหรับการบูรณาการ .NET"
 "url": "/th/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

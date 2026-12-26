@@ -1,5 +1,5 @@
 ---
-title: "How to Set PDF Page Size Using Aspose.Slides in Python&#58; A Complete Guide"
+title: "How to Set PDF Page Size Using Aspose.Slides in Python: A Complete Guide"
 description: "Learn how to set PDF page size with Aspose.Slides for Python. Master exporting presentations as high-quality PDFs with specific dimensions."
 date: "2025-04-23"
 weight: 1

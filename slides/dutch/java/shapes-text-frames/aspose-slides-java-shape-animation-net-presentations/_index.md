@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je vormen in .NET-presentaties kunt maken en animeren met Aspose.Slides voor Java. Deze handleiding behandelt alles, van installatie tot geavanceerde animaties."
-"title": "Aspose.Slides voor Java onder de knie krijgen&#58; vormen maken en animeren in .NET-presentaties"
+"title": "Aspose.Slides voor Java onder de knie krijgen: vormen maken en animeren in .NET-presentaties"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

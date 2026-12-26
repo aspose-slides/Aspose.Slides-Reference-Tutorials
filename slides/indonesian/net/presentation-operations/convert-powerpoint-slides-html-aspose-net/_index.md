@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke HTML menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup instalasi, penyesuaian, dan aplikasi praktis."
-"title": "Mengonversi PowerPoint ke HTML Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengonversi PowerPoint ke HTML Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/presentation-operations/convert-powerpoint-slides-html-aspose-net/"
 "weight": 1
 ---

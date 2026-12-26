@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je presentaties automatisch kunt maken met Aspose.Slides voor Java. Deze handleiding behandelt het efficiënt maken, aanpassen en opslaan van presentaties."
-"title": "Master Aspose.Slides voor Java&#58; PowerPoint-presentaties maken en aanpassen"
+"title": "Master Aspose.Slides voor Java: PowerPoint-presentaties maken en aanpassen"
 "url": "/nl/java/formatting-styles/master-aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

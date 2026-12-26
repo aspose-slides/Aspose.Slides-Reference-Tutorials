@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak notlarla slayt küçük resimlerinin nasıl oluşturulacağını öğrenin. Bu kılavuz kurulum, yapılandırma ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides Java&#58;yı Kullanarak Notlarla Slayt Küçük Resimleri Oluşturun Adım Adım Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak Notlarla Slayt Küçük Resimleri Oluşturun Adım Adım Kılavuz"
 "url": "/tr/java/printing-rendering/aspose-slides-java-slide-thumbnails-notes/"
 "weight": 1
 ---

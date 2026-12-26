@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 프로그래밍 방식으로 슬라이드를 만들고, 서식을 지정하고, 구성하는 방법을 알아보세요. 이 가이드에서는 설정부터 고급 텍스트 서식 지정까지 모든 것을 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 슬라이드를 만들고 구성하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 슬라이드를 만들고 구성하는 방법: 완벽한 가이드"
 "url": "/ko/net/getting-started/create-slides-aspose-net/"
 "weight": 1
 ---

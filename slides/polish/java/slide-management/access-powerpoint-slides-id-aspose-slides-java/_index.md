@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak skutecznie uzyskiwać dostęp do określonych slajdów w prezentacji PowerPoint, używając ich unikalnych identyfikatorów za pomocą Aspose.Slides for Java. Usprawnij zadania związane z zarządzaniem slajdami."
-"title": "Dostęp do slajdów programu PowerPoint według identyfikatora za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Dostęp do slajdów programu PowerPoint według identyfikatora za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/slide-management/access-powerpoint-slides-id-aspose-slides-java/"
 "weight": 1
 ---

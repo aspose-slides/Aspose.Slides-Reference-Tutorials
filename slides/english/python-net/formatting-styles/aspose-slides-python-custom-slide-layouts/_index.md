@@ -1,5 +1,5 @@
 ---
-title: "How to Create Custom Slide Layouts with Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "How to Create Custom Slide Layouts with Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to create custom slide layouts in Python using Aspose.Slides. Enhance your presentations with placeholders, charts, and tables efficiently."
 date: "2025-04-23"
 weight: 1

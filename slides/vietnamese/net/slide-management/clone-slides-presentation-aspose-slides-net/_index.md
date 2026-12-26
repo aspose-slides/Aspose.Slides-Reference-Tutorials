@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách sao chép hiệu quả các slide trong các phần của bài thuyết trình bằng Aspose.Slides cho .NET, giúp tiết kiệm thời gian và giảm lỗi."
-"title": "Sao chép các slide trong bài thuyết trình bằng Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Sao chép các slide trong bài thuyết trình bằng Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/slide-management/clone-slides-presentation-aspose-slides-net/"
 "weight": 1
 ---

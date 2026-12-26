@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 슬라이드 추가를 자동화하고, 배경을 사용자 정의하고, 텍스트 상자를 삽입하고, 확대/축소 프레임을 적용하고, 프레젠테이션을 효과적으로 저장하는 방법을 알아보세요."
-"title": "Java에서 마스터 프레젠테이션 만들기&#58; Aspose.Slides 슬라이드 추가 및 사용자 지정 튜토리얼"
+"title": "Java에서 마스터 프레젠테이션 만들기: Aspose.Slides 슬라이드 추가 및 사용자 지정 튜토리얼"
 "url": "/ko/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

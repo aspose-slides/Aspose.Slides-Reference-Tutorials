@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengotomatiskan pembuatan presentasi dengan Aspose.Slides untuk Java. Panduan ini membahas cara membuat, menyesuaikan, dan menyimpan presentasi secara efisien."
-"title": "Kuasai Aspose.Slides untuk Java&#58; Buat dan Kustomisasi Presentasi PowerPoint"
+"title": "Kuasai Aspose.Slides untuk Java: Buat dan Kustomisasi Presentasi PowerPoint"
 "url": "/id/java/formatting-styles/master-aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

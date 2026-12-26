@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách xoay văn bản biểu đồ bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, tùy chỉnh và các biện pháp thực hành tốt nhất để nâng cao bài thuyết trình của bạn."
-"title": "Xoay Văn bản Biểu đồ trong Java với Aspose.Slides&#58; Hướng dẫn Toàn diện"
+"title": "Xoay Văn bản Biểu đồ trong Java với Aspose.Slides: Hướng dẫn Toàn diện"
 "url": "/vi/java/charts-graphs/rotate-chart-texts-aspose-slides-java/"
 "weight": 1
 ---

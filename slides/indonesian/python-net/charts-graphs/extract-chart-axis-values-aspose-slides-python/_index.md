@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara mengekstrak nilai sumbu vertikal dan horizontal dari bagan dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Ikuti tutorial langkah demi langkah ini."
-"title": "Cara Mengekstrak Nilai Sumbu Bagan Menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekstrak Nilai Sumbu Bagan Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/extract-chart-axis-values-aspose-slides-python/"
 "weight": 1
 ---

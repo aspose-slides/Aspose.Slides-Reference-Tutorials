@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à adapter efficacement la taille des bulles avec Aspose.Slides pour .NET, garantissant une visualisation précise et percutante des données dans vos présentations PowerPoint."
-"title": "Maîtriser la mise à l'échelle des graphiques à bulles dans Aspose.Slides pour .NET &#58; un guide complet"
+"title": "Maîtriser la mise à l'échelle des graphiques à bulles dans Aspose.Slides pour .NET: un guide complet"
 "url": "/fr/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

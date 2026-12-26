@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách làm nổi bật văn bản trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Cách Làm Nổi Bật Văn Bản Trong PowerPoint Sử Dụng Aspose.Slides Cho .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Làm Nổi Bật Văn Bản Trong PowerPoint Sử Dụng Aspose.Slides Cho .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/shapes-text-frames/highlight-text-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

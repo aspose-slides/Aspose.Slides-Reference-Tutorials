@@ -1,5 +1,5 @@
 ---
-title: "Export Media from PowerPoint to HTML Using Aspose.Slides for .NET&#58; A Complete Guide"
+title: "Export Media from PowerPoint to HTML Using Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to convert media files in PPTX presentations to HTML using Aspose.Slides for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-15"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak używać Aspose.Slides for Java, aby dodawać niestandardowe obrazy i stylowe efekty duotone jako tła slajdów. Doskonal swoje umiejętności prezentacyjne dzięki temu kompleksowemu przewodnikowi."
-"title": "Master Aspose.Slides Java&#58; Ulepsz slajdy za pomocą efektów tła w formacie duotone"
+"title": "Master Aspose.Slides Java: Ulepsz slajdy za pomocą efektów tła w formacie duotone"
 "url": "/pl/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

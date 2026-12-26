@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u diagramgegevenspunten programmatisch kunt laden, openen en weergeven in PowerPoint-presentaties met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, configuratie en codevoorbeelden."
-"title": "Grafiekgegevens laden en weergeven met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Grafiekgegevens laden en weergeven met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/load-display-chart-data-aspose-slides-net/"
 "weight": 1
 ---

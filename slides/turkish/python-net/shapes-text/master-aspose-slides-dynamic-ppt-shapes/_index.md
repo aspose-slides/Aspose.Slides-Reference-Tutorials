@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint slaytlarınızda dinamik şekiller oluşturmayı ve biçimlendirmeyi öğrenin. Özel dolgular, çizgiler ve metinlerle sunumlarınızı geliştirin."
-"title": "Dinamik PowerPoint Şekilleri için Aspose.Slides Ustası&#58; Python'da Slaytlar Oluşturun ve Stillendirin"
+"title": "Dinamik PowerPoint Şekilleri için Aspose.Slides Ustası: Python'da Slaytlar Oluşturun ve Stillendirin"
 "url": "/tr/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

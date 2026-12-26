@@ -1,5 +1,5 @@
 ---
-title: "Master Image Manipulation in Java using Aspose.Slides&#58; A Complete Guide"
+title: "Master Image Manipulation in Java using Aspose.Slides: A Complete Guide"
 description: "Learn how to add and manipulate images in presentations with Aspose.Slides for Java. This guide covers everything from setup to saving your work."
 date: "2025-04-17"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Step-by-Step Guide&#58; Create Doughnut Chart with Aspose.Slides .NET | Charts & Graphs"
+title: "Step-by-Step Guide: Create Doughnut Chart with Aspose.Slides .NET | Charts & Graphs"
 description: "Learn how to create dynamic doughnut charts using Aspose.Slides for .NET. Follow this guide for step-by-step instructions, including setup and advanced features."
 date: "2025-04-15"
 weight: 1

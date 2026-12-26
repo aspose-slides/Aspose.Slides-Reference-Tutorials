@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách triển khai các quy tắc dự phòng phông chữ bằng Aspose.Slides for Java để đảm bảo bài thuyết trình đa ngôn ngữ của bạn hiển thị chính xác trên các hệ thống khác nhau."
-"title": "Triển khai Font Fallback trong Aspose.Slides Java&#58; Hướng dẫn toàn diện cho các bài thuyết trình đa ngôn ngữ"
+"title": "Triển khai Font Fallback trong Aspose.Slides Java: Hướng dẫn toàn diện cho các bài thuyết trình đa ngôn ngữ"
 "url": "/vi/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

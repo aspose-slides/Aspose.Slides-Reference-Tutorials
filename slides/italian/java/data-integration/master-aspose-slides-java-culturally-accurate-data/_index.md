@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Impara a impostare le culture preferite e a calcolare con precisione le formule dei fogli di calcolo nelle presentazioni utilizzando Aspose.Slides Java. Migliora le tue presentazioni basate sui dati con calcoli culturalmente accurati."
-"title": "Padroneggiare Aspose.Slides Java per dati culturalmente accurati&#58; una guida completa"
+"title": "Padroneggiare Aspose.Slides Java per dati culturalmente accurati: una guida completa"
 "url": "/it/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à personnaliser les couleurs des hyperliens dans PowerPoint avec Aspose.Slides pour .NET. Améliorez vos présentations avec des liens dynamiques et cliquables."
-"title": "Maîtrisez Aspose.Slides pour .NET &#58; Personnalisez les couleurs des hyperliens dans PowerPoint"
+"title": "Maîtrisez Aspose.Slides pour .NET: Personnalisez les couleurs des hyperliens dans PowerPoint"
 "url": "/fr/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

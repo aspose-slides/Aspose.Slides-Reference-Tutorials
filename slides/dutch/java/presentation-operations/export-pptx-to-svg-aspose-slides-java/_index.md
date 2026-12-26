@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je PowerPoint-dia's exporteert als aangepaste SVG's met nauwkeurige opmaak met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, aanpassing en praktische toepassingen."
-"title": "PowerPoint PPTX exporteren naar aangepaste SVG met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "PowerPoint PPTX exporteren naar aangepaste SVG met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/presentation-operations/export-pptx-to-svg-aspose-slides-java/"
 "weight": 1
 ---

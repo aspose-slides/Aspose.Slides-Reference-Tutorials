@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come proteggere i documenti PDF con autorizzazioni di accesso utilizzando Aspose.Slides in Python. Gestisci efficacemente la protezione tramite password e le restrizioni di stampa."
-"title": "Come impostare i permessi di accesso ai PDF usando Aspose.Slides in Python&#58; una guida completa"
+"title": "Come impostare i permessi di accesso ai PDF usando Aspose.Slides in Python: una guida completa"
 "url": "/it/python-net/security-protection/set-pdf-access-permissions-aspose-slides-python/"
 "weight": 1
 ---

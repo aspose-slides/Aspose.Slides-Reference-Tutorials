@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak używać Aspose.Slides dla .NET, aby zintegrować wartości komórek Excela jako dynamiczne etykiety na wykresach PowerPoint. Ulepsz swoje prezentacje dzięki wskazówkom krok po kroku."
-"title": "Aspose.Slides dla .NET&#58; Etykiety komórek Excel na wykresach PowerPoint | Przewodnik krok po kroku"
+"title": "Aspose.Slides dla .NET: Etykiety komórek Excel na wykresach PowerPoint | Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

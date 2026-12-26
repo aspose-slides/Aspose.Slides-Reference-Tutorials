@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "เรียนรู้วิธีการสร้างและกำหนดรูปแบบรูปทรงแบบไดนามิกบนสไลด์ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ Python ปรับปรุงการนำเสนอด้วยการเติมเส้นและข้อความแบบกำหนดเอง"
-"title": "เรียนรู้ Aspose.Slides สำหรับรูปทรง PowerPoint แบบไดนามิก&#58; สร้างและปรับแต่งสไลด์ใน Python"
+"title": "เรียนรู้ Aspose.Slides สำหรับรูปทรง PowerPoint แบบไดนามิก: สร้างและปรับแต่งสไลด์ใน Python"
 "url": "/th/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

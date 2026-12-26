@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "เรียนรู้วิธีการเข้าถึงการนำเสนอที่ป้องกันด้วยรหัสผ่านโดยใช้ Aspose.Slides สำหรับ Java คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "วิธีเปิดงานนำเสนอที่ป้องกันด้วยรหัสผ่านใน Java ด้วย Aspose.Slides&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีเปิดงานนำเสนอที่ป้องกันด้วยรหัสผ่านใน Java ด้วย Aspose.Slides: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/security-protection/aspose-slides-java-open-password-protected-presentations/"
 "weight": 1
 ---

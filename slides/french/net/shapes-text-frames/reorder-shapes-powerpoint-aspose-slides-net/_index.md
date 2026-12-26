@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à réorganiser dynamiquement les formes dans vos diapositives PowerPoint avec Aspose.Slides pour .NET. Maîtrisez la manipulation des formes grâce à ce guide complet."
-"title": "Réorganiser les formes dans PowerPoint à l'aide d'Aspose.Slides pour .NET &#58; un guide étape par étape"
+"title": "Réorganiser les formes dans PowerPoint à l'aide d'Aspose.Slides pour .NET: un guide étape par étape"
 "url": "/fr/net/shapes-text-frames/reorder-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

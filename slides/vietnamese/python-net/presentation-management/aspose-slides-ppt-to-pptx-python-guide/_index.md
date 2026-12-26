@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi liền mạch các bài thuyết trình PowerPoint từ định dạng .ppt sang .pptx bằng Aspose.Slides for Python. Làm theo hướng dẫn từng bước này để chuyển đổi tệp dễ dàng."
-"title": "Chuyển đổi PPT sang PPTX trong Python bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PPT sang PPTX trong Python bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/presentation-management/aspose-slides-ppt-to-pptx-python-guide/"
 "weight": 1
 ---

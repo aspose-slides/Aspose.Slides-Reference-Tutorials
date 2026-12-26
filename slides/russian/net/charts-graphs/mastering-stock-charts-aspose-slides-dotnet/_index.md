@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать и настраивать биржевые диаграммы с помощью Aspose.Slides .NET с помощью этого всеобъемлющего руководства. Эффективно улучшайте свои финансовые презентации."
-"title": "Освоение биржевых диаграмм в Aspose.Slides .NET&#58; Полное руководство"
+"title": "Освоение биржевых диаграмм в Aspose.Slides .NET: Полное руководство"
 "url": "/ru/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

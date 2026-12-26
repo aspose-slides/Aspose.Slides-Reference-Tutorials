@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как управлять свойствами шрифтов в презентациях PowerPoint с помощью Aspose.Slides для Java. В этом руководстве рассматривается изменение шрифтов, стилей и цветов для улучшения дизайна презентаций."
-"title": "Освойте свойства шрифтов в PPTX с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Освойте свойства шрифтов в PPTX с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/shapes-text-frames/master-font-properties-aspose-slides-java/"
 "weight": 1
 ---

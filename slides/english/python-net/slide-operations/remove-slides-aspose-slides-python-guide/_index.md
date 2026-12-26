@@ -1,5 +1,5 @@
 ---
-title: "How to Remove Slides Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "How to Remove Slides Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to programmatically remove slides from PowerPoint presentations using Aspose.Slides for Python. This comprehensive guide covers installation, implementation, and practical applications."
 date: "2025-04-23"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการเรียกค้น ID รูปร่างเฉพาะในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคู่มือที่ครอบคลุมนี้เพื่อพัฒนาทักษะการจัดการงานนำเสนอของคุณ"
-"title": "วิธีการดึง ID รูปร่างที่ไม่ซ้ำกันใน .NET โดยใช้ Aspose.Slides&#58; คำแนะนำทีละขั้นตอน"
+"title": "วิธีการดึง ID รูปร่างที่ไม่ซ้ำกันใน .NET โดยใช้ Aspose.Slides: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

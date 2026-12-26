@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides with Python kullanarak PowerPoint'te TextBox metinlerini, düğme başlıklarını ve görselleri nasıl değiştireceğinizi öğrenin. Sunumlarınızı etkileşimli öğelerle geliştirin."
-"title": "Python için Aspose.Slides'ı Ustalaştırın&#58; PowerPoint ActiveX Denetimlerini Kolayca Değiştirin"
+"title": "Python için Aspose.Slides'ı Ustalaştırın: PowerPoint ActiveX Denetimlerini Kolayca Değiştirin"
 "url": "/tr/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

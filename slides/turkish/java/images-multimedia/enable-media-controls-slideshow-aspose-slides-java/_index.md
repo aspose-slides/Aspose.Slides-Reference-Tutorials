@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java ile slayt gösterisi modunda medya kontrollerinin nasıl etkinleştirileceğini öğrenin. Sunumlarınızın etkileşimini ve kullanıcı deneyimini zahmetsizce geliştirin."
-"title": "Aspose.Slides for Java Kullanarak Slayt Gösterisi Modunda Medya Kontrollerini Etkinleştirme&#58; Tam Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak Slayt Gösterisi Modunda Medya Kontrollerini Etkinleştirme: Tam Kılavuz"
 "url": "/tr/java/images-multimedia/enable-media-controls-slideshow-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как анимировать диаграммы PowerPoint с помощью Aspose.Slides для .NET. В этом руководстве рассматривается загрузка презентаций, применение анимации и оптимизация производительности."
-"title": "Анимация диаграмм PowerPoint с помощью Aspose.Slides .NET&#58; пошаговое руководство"
+"title": "Анимация диаграмм PowerPoint с помощью Aspose.Slides .NET: пошаговое руководство"
 "url": "/ru/net/charts-graphs/animate-ppt-charts-aspose-slides-net/"
 "weight": 1
 ---

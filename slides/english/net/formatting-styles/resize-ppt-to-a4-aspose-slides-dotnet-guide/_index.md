@@ -1,5 +1,5 @@
 ---
-title: "Resize PowerPoint to A4 Using Aspose.Slides for .NET&#58; Step-by-Step Guide"
+title: "Resize PowerPoint to A4 Using Aspose.Slides for .NET: Step-by-Step Guide"
 description: "Learn how to resize PowerPoint presentations to A4 format using Aspose.Slides for .NET with this comprehensive guide. Automate your document formatting effortlessly."
 date: "2025-04-16"
 weight: 1

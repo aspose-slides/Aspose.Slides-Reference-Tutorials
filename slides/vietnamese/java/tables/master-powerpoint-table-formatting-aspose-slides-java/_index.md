@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Học cách làm chủ định dạng bảng trong bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này cung cấp hướng dẫn từng bước và ví dụ mã để truy xuất và sửa đổi các thuộc tính bảng theo chương trình."
-"title": "Làm chủ định dạng bảng PowerPoint với Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ định dạng bảng PowerPoint với Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables/master-powerpoint-table-formatting-aspose-slides-java/"
 "weight": 1
 ---

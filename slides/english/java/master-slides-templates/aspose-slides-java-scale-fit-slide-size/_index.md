@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Size and Scale Fit in Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Mastering Slide Size and Scale Fit in Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to set slide sizes using the Scale Fit feature in Aspose.Slides for Java. This guide covers integration, customization, and practical applications."
 date: "2025-04-18"
 weight: 1

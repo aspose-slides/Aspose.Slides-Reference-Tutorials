@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menyematkan video YouTube ke dalam presentasi PowerPoint Anda dengan mudah menggunakan Aspose.Slides untuk Java. Panduan ini mencakup semuanya mulai dari pengaturan hingga pengoptimalan."
-"title": "Sematkan Video YouTube di PowerPoint Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Sematkan Video YouTube di PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/images-multimedia/embed-youtube-videos-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come gestire in modo efficiente le proprietà personalizzate dei documenti con Aspose.Slides per .NET, migliorando le tue presentazioni PowerPoint. Segui questa guida passo passo per un'integrazione e una gestione senza interruzioni."
-"title": "Padroneggiare le proprietà personalizzate dei documenti in Aspose.Slides per .NET&#58; una guida completa"
+"title": "Padroneggiare le proprietà personalizzate dei documenti in Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/custom-properties-metadata/mastering-custom-properties-aspose-slides-net/"
 "weight": 1
 ---

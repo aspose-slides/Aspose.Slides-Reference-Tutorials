@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come incorporare file Excel nelle diapositive di PowerPoint utilizzando Aspose.Slides per Python. Questo tutorial ti guiderà passo passo, rendendo le tue presentazioni interattive e basate sui dati."
-"title": "Incorporare Excel come oggetto OLE in PowerPoint utilizzando Python&#58; una guida completa"
+"title": "Incorporare Excel come oggetto OLE in PowerPoint utilizzando Python: una guida completa"
 "url": "/it/python-net/ole-objects-embedding/embed-excel-ole-object-powerpoint-python/"
 "weight": 1
 ---

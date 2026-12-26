@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara menerapkan lisensi terukur dengan Aspose.Slides di Python. Lacak penggunaan API, kelola sumber daya secara efisien, dan pastikan kepatuhan terhadap batasan lisensi."
-"title": "Menerapkan Lisensi Terukur di Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Menerapkan Lisensi Terukur di Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

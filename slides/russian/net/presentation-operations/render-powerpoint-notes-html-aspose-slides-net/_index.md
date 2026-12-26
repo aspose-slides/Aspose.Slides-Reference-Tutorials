@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как легко преобразовывать заметки PowerPoint в HTML с помощью Aspose.Slides для .NET, улучшая доступность документов и веб-публикацию."
-"title": "Преобразование заметок PowerPoint в HTML с помощью Aspose.Slides .NET&#58; Полное руководство"
+"title": "Преобразование заметок PowerPoint в HTML с помощью Aspose.Slides .NET: Полное руководство"
 "url": "/ru/net/presentation-operations/render-powerpoint-notes-html-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Python&#58; Enhance Slides with Bullet Indentation and Paragraph Formatting"
+title: "Master Aspose.Slides Python: Enhance Slides with Bullet Indentation and Paragraph Formatting"
 description: "Learn how to use Aspose.Slides for Python to enhance your presentations with precise bullet indentation and paragraph formatting. Boost the professionalism of your slides today."
 date: "2025-04-24"
 weight: 1

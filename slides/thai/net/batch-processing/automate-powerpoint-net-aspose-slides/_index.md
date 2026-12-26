@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการสร้างการนำเสนอ PowerPoint อัตโนมัติด้วย .NET และ Aspose.Slides คู่มือนี้ครอบคลุมถึงการโหลด การสร้างภาพเคลื่อนไหวบนสไลด์ และการจัดการรูปร่างเพื่อสร้างการนำเสนอที่มีประสิทธิภาพ"
-"title": "เรียนรู้การสร้าง PowerPoint แบบอัตโนมัติใน .NET โดยใช้ Aspose.Slides&#58; โหลดและเคลื่อนไหวสไลด์ตามโปรแกรม"
+"title": "เรียนรู้การสร้าง PowerPoint แบบอัตโนมัติใน .NET โดยใช้ Aspose.Slides: โหลดและเคลื่อนไหวสไลด์ตามโปรแกรม"
 "url": "/th/net/batch-processing/automate-powerpoint-net-aspose-slides/"
 "weight": 1
 ---

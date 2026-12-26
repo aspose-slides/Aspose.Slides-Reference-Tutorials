@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "이 포괄적인 단계별 가이드를 통해 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 내장된 비디오를 효율적으로 추출하는 방법을 알아보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 내장 비디오를 추출하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 내장 비디오를 추출하는 방법: 단계별 가이드"
 "url": "/ko/net/images-multimedia/extract-embedded-videos-aspose-slides-net/"
 "weight": 1
 ---

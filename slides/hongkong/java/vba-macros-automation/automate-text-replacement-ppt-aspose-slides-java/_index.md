@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動取代 PowerPoint 中的文本，從而提高工作效率並確保跨文件的一致性。"
-"title": "使用 Aspose.Slides Java 自動取代 PowerPoint 中的文字&#58;完整指南"
+"title": "使用 Aspose.Slides Java 自動取代 PowerPoint 中的文字:完整指南"
 "url": "/zh-hant/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

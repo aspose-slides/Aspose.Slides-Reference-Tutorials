@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara memutar bingkai teks dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Memutar Bingkai Teks di PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Memutar Bingkai Teks di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

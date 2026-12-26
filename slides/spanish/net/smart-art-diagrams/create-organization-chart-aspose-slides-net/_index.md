@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a crear organigramas de forma eficiente con Aspose.Slides para .NET. Esta guía explica cómo configurar, añadir SmartArt y personalizar diseños en C#."
-"title": "Cree organigramas con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cree organigramas con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/smart-art-diagrams/create-organization-chart-aspose-slides-net/"
 "weight": 1
 ---

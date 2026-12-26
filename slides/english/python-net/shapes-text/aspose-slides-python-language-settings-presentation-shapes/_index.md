@@ -1,5 +1,5 @@
 ---
-title: "Set Language in PowerPoint Shapes Using Aspose.Slides Python&#58; A Complete Guide"
+title: "Set Language in PowerPoint Shapes Using Aspose.Slides Python: A Complete Guide"
 description: "Learn how to automate language settings for text within PowerPoint shapes using Aspose.Slides Python. Enhance your presentations with multilingual support efficiently."
 date: "2025-04-24"
 weight: 1

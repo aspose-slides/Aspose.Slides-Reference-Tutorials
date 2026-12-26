@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında benzersiz şekil kimliklerini programatik olarak nasıl alacağınızı öğrenin. Sunum düzenleme becerilerinizi geliştirmek için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Slides&#58;ı Kullanarak .NET'te Benzersiz Şekil Kimlikleri Nasıl Alınır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak .NET'te Benzersiz Şekil Kimlikleri Nasıl Alınır: Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

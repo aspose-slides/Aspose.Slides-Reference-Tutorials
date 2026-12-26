@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile PDF dışa aktarma sırasında mürekkep seçeneklerinin nasıl yönetileceğini öğrenin. Bu kılavuz, açıklamaları gizleme ve görüntüleme, işleme ayarlarını optimize etme ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Python Kullanarak PDF Dışa Aktarımlarında Ink Kontrolü&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PDF Dışa Aktarımlarında Ink Kontrolü: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/images-multimedia/aspose-slides-python-ink-pdf-export-control/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak HTML içeriğini PowerPoint sunumlarına sorunsuz bir şekilde nasıl entegre edeceğinizi öğrenin. Slaytlarınızı zengin medya ile zahmetsizce geliştirin."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'e HTML Nasıl Aktarılır&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'e HTML Nasıl Aktarılır: Adım Adım Kılavuz"
 "url": "/tr/net/presentation-operations/import-html-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

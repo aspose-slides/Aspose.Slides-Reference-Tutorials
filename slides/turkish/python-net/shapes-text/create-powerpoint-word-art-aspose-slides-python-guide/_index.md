@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Python için Aspose.Slides'ı kullanarak dinamik ve şık PowerPoint kelime sanatı oluşturmayı öğrenin. Sunumlarınızı ilgi çekici metin efektleriyle geliştirin."
-"title": "Aspose.Slides for Python ile Çarpıcı PowerPoint Word Art'ları Oluşturun&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python ile Çarpıcı PowerPoint Word Art'ları Oluşturun: Adım Adım Kılavuz"
 "url": "/tr/python-net/shapes-text/create-powerpoint-word-art-aspose-slides-python-guide/"
 "weight": 1
 ---

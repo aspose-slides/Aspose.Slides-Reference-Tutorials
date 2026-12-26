@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint slayt şekillerinin yüksek kaliteli tam boyutlu küçük resimlerini nasıl oluşturacağınızı öğrenin. Bu kılavuz kurulum, kod uygulaması ve en iyi uygulamaları kapsar."
-"title": "Java için Aspose.Slides Kullanarak Tam Boyutlu Slayt Küçük Resimleri Oluşturun&#58; Eksiksiz Bir Kılavuz"
+"title": "Java için Aspose.Slides Kullanarak Tam Boyutlu Slayt Küçük Resimleri Oluşturun: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

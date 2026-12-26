@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je eenvoudig rechthoekige en pijlvormige vormen in PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor Java. Verbeter je dia's moeiteloos met professionele aanpassingen."
-"title": "Vormen aanpassen in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Vormen aanpassen in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/"
 "weight": 1
 ---

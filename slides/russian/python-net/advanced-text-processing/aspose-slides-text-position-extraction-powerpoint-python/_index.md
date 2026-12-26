@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как извлекать текстовые позиции из слайдов PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматриваются установка, примеры кода и практические приложения."
-"title": "Извлечение текстовых позиций из PowerPoint с помощью Aspose.Slides в Python&#58; Полное руководство"
+"title": "Извлечение текстовых позиций из PowerPoint с помощью Aspose.Slides в Python: Полное руководство"
 "url": "/ru/python-net/advanced-text-processing/aspose-slides-text-position-extraction-powerpoint-python/"
 "weight": 1
 ---

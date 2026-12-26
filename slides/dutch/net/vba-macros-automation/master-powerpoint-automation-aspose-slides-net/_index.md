@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Beheers PowerPoint-automatisering met Aspose.Slides voor .NET. Leer hoe u dynamische dia's met tekst en vormen in uw presentaties kunt maken, aanpassen en opslaan."
-"title": "PowerPoint-automatisering met Aspose.Slides voor .NET&#58; maak programmatisch dynamische dia's"
+"title": "PowerPoint-automatisering met Aspose.Slides voor .NET: maak programmatisch dynamische dia's"
 "url": "/nl/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

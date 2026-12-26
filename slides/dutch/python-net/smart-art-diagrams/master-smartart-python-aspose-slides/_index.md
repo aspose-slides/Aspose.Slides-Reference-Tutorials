@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer dynamische SmartArt-afbeeldingen maken en bewerken in PowerPoint-presentaties met Aspose.Slides voor Python. Verbeter uw presentatievaardigheden moeiteloos."
-"title": "Leer SmartArt in Python&#58; maak dynamische presentaties met Aspose.Slides"
+"title": "Leer SmartArt in Python: maak dynamische presentaties met Aspose.Slides"
 "url": "/nl/python-net/smart-art-diagrams/master-smartart-python-aspose-slides/"
 "weight": 1
 ---

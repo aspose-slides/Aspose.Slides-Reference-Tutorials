@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 자동화하는 방법을 알아보세요. 이 튜토리얼은 슬라이드를 효율적으로 만들고, 사용자 지정하고, 저장하는 방법을 안내합니다."
-"title": "PowerPoint 자동화 마스터하기&#58; Aspose.Slides for .NET을 사용하여 프레젠테이션을 만들고 사용자 지정하세요"
+"title": "PowerPoint 자동화 마스터하기: Aspose.Slides for .NET을 사용하여 프레젠테이션을 만들고 사용자 지정하세요"
 "url": "/ko/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

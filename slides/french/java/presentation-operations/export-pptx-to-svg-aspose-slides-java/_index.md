@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Découvrez comment exporter des diapositives PowerPoint au format SVG personnalisé avec une mise en forme précise grâce à Aspose.Slides pour Java. Ce guide couvre la configuration, la personnalisation et les applications pratiques."
-"title": "Exporter un fichier PowerPoint PPTX vers un fichier SVG personnalisé à l'aide d'Aspose.Slides pour Java &#58; un guide étape par étape"
+"title": "Exporter un fichier PowerPoint PPTX vers un fichier SVG personnalisé à l'aide d'Aspose.Slides pour Java: un guide étape par étape"
 "url": "/fr/java/presentation-operations/export-pptx-to-svg-aspose-slides-java/"
 "weight": 1
 ---

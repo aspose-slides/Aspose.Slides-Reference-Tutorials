@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a agregar líneas con forma de flecha en PowerPoint con Aspose.Slides para Python. Esta guía explica las opciones de personalización de estilos, colores y más."
-"title": "Cómo agregar una línea de flecha a PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Cómo agregar una línea de flecha a PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

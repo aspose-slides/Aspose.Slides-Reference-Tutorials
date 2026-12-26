@@ -1,5 +1,5 @@
 ---
-title: "Automate Shape Cloning in PowerPoint with Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Automate Shape Cloning in PowerPoint with Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to efficiently automate shape cloning between slides in PowerPoint presentations using Aspose.Slides for Java. Streamline your workflow and enhance productivity with our step-by-step guide."
 date: "2025-04-17"
 weight: 1

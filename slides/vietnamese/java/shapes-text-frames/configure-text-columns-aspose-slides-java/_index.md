@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách cấu hình hiệu quả các cột văn bản trong Aspose.Slides for Java. Hướng dẫn từng bước này bao gồm cách thêm khung văn bản, thiết lập số lượng cột và khoảng cách, và lưu bản trình bày."
-"title": "Cách cấu hình cột văn bản trong Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách cấu hình cột văn bản trong Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/shapes-text-frames/configure-text-columns-aspose-slides-java/"
 "weight": 1
 ---

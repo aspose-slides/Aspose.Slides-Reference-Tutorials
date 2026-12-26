@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je PowerPoint-presentaties moeiteloos kunt omzetten naar videoframes met Aspose.Slides voor Java. Deze gedetailleerde handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "PowerPoint converteren naar videoframes met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "PowerPoint converteren naar videoframes met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

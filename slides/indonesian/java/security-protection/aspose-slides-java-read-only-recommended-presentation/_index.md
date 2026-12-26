@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara melindungi presentasi PowerPoint Anda dengan menyetelnya sebagai 'Read-Only Recommended' menggunakan Aspose.Slides untuk Java. Tingkatkan keamanan presentasi sambil tetap menjaga aksesibilitas."
-"title": "Tetapkan Rekomendasi Hanya Baca PowerPoint dengan Aspose.Slides Java&#58; Amankan Presentasi Anda dengan Mudah"
+"title": "Tetapkan Rekomendasi Hanya Baca PowerPoint dengan Aspose.Slides Java: Amankan Presentasi Anda dengan Mudah"
 "url": "/id/java/security-protection/aspose-slides-java-read-only-recommended-presentation/"
 "weight": 1
 ---

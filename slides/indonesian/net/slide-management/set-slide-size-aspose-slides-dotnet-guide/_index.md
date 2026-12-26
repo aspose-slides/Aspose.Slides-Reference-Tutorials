@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengatur ukuran slide dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini menyediakan petunjuk langkah demi langkah dan aplikasi praktis."
-"title": "Cara Mengatur Ukuran Slide dengan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Ukuran Slide dengan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

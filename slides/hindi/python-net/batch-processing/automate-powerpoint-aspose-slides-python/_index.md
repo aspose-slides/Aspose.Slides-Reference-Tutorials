@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को कैसे स्वचालित किया जाए। यह मार्गदर्शिका बैच प्रोसेसिंग, प्रोग्रामेटिक रूप से स्लाइड जोड़ने और विस्तृत कोड उदाहरणों के साथ आपके वर्कफ़्लो को अनुकूलित करने को कवर करती है।"
-"title": "Aspose.Slides Python&#58; का उपयोग करके PowerPoint प्रस्तुतियों को स्वचालित करें बैच प्रोसेसिंग गाइड"
+"title": "Aspose.Slides Python: का उपयोग करके PowerPoint प्रस्तुतियों को स्वचालित करें बैच प्रोसेसिंग गाइड"
 "url": "/hi/python-net/batch-processing/automate-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

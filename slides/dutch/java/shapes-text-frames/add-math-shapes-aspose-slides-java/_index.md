@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Ontdek hoe u moeiteloos wiskundige vormen in PowerPoint-dia's kunt integreren met Aspose.Slides voor Java, waarmee u uw presentaties nog beter kunt maken."
-"title": "Verbeter presentaties&#58; voeg wiskundige vormen toe aan dia's met Aspose.Slides voor Java"
+"title": "Verbeter presentaties: voeg wiskundige vormen toe aan dia's met Aspose.Slides voor Java"
 "url": "/nl/java/shapes-text-frames/add-math-shapes-aspose-slides-java/"
 "weight": 1
 ---

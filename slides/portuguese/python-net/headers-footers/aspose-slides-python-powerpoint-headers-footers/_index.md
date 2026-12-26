@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a gerenciar cabeçalhos e rodapés em slides do PowerPoint com o Aspose.Slides para Python. Aumente o profissionalismo das suas apresentações com eficiência."
-"title": "Gerenciar cabeçalhos e rodapés do PowerPoint em Python usando Aspose.Slides&#58; um guia completo"
+"title": "Gerenciar cabeçalhos e rodapés do PowerPoint em Python usando Aspose.Slides: um guia completo"
 "url": "/pt/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

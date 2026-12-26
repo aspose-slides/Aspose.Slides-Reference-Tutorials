@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 SmartArt 圖形中設定自訂項目符號影像來增強您的 PowerPoint 簡報。"
-"title": "使用 Aspose.Slides for .NET 在 SmartArt 中自訂項目符號圖像&#58;綜合指南"
+"title": "使用 Aspose.Slides for .NET 在 SmartArt 中自訂項目符號圖像:綜合指南"
 "url": "/zh-hant/net/smart-art-diagrams/custom-bullet-image-smartart-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как легко настроить прямоугольники и формы стрелок в презентациях PowerPoint с помощью Aspose.Slides для Java. Улучшите свои слайды с помощью профессиональных настроек без усилий."
-"title": "Настройка фигур в PowerPoint с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Настройка фигур в PowerPoint с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/"
 "weight": 1
 ---

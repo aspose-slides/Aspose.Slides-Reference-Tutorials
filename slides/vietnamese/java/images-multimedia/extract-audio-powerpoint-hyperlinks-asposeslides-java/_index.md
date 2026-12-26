@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách trích xuất âm thanh từ siêu liên kết trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, trích xuất và quản lý tài nguyên."
-"title": "Trích xuất âm thanh từ siêu liên kết PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Trích xuất âm thanh từ siêu liên kết PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/"
 "weight": 1
 ---

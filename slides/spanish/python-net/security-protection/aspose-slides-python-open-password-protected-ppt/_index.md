@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a abrir presentaciones de PowerPoint protegidas con contraseña usando Aspose.Slides para Python. Sigue esta guía para obtener instrucciones paso a paso y aplicaciones prácticas."
-"title": "Desbloquear PowerPoints protegidos con contraseña con Aspose.Slides en Python&#58; guía paso a paso"
+"title": "Desbloquear PowerPoints protegidos con contraseña con Aspose.Slides en Python: guía paso a paso"
 "url": "/es/python-net/security-protection/aspose-slides-python-open-password-protected-ppt/"
 "weight": 1
 ---

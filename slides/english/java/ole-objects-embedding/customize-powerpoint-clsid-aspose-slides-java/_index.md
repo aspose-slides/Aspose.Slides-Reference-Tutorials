@@ -1,5 +1,5 @@
 ---
-title: "How to Set a Custom CLSID in PowerPoint Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "How to Set a Custom CLSID in PowerPoint Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to customize PowerPoint presentations by setting a custom CLSID with Aspose.Slides for Java. Follow this guide to enhance presentation management and integration."
 date: "2025-04-17"
 weight: 1

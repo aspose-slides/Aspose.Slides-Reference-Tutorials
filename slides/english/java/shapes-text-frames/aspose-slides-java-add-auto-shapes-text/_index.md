@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides Java&#58; Adding AutoShapes and Text to PowerPoint Slides"
+title: "Mastering Aspose.Slides Java: Adding AutoShapes and Text to PowerPoint Slides"
 description: "Learn how to efficiently add auto shapes and text to PowerPoint slides using Aspose.Slides for Java. This tutorial provides step-by-step guidance on automating slide creation."
 date: "2025-04-18"
 weight: 1

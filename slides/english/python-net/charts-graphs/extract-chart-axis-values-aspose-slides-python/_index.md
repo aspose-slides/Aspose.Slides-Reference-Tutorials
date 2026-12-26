@@ -1,5 +1,5 @@
 ---
-title: "How to Extract Chart Axis Values Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "How to Extract Chart Axis Values Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to extract vertical and horizontal axis values from charts in PowerPoint presentations using Aspose.Slides for Python. Follow this step-by-step tutorial."
 date: "2025-04-22"
 weight: 1

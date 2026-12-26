@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Làm chủ nghệ thuật tạo và tùy chỉnh hình dạng trong bài thuyết trình bằng Aspose.Slides for Java. Tìm hiểu cách thêm hình dạng mới, cấu hình đường dẫn hình học và lưu tác phẩm của bạn một cách hiệu quả."
-"title": "Tạo hình dạng với Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ về thiết kế bài thuyết trình tùy chỉnh"
+"title": "Tạo hình dạng với Aspose.Slides cho Java: Hướng dẫn đầy đủ về thiết kế bài thuyết trình tùy chỉnh"
 "url": "/vi/java/shapes-text-frames/create-shapes-aspose-slides-java-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u het klonen van dia's tussen presentaties kunt automatiseren met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Dia's klonen in .NET met Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Dia's klonen in .NET met Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/net/slide-management/slide-cloning-aspose-slides-net-guide/"
 "weight": 1
 ---

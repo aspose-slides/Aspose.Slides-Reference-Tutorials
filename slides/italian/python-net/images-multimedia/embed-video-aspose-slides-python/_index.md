@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come incorporare perfettamente fotogrammi video nelle diapositive di PowerPoint con Aspose.Slides per Python. Questa guida illustra tutti i passaggi, dalla configurazione all'implementazione."
-"title": "Come incorporare fotogrammi video nelle diapositive di PowerPoint utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Come incorporare fotogrammi video nelle diapositive di PowerPoint utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/images-multimedia/embed-video-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak efektywnie pobierać i modyfikować slajdy według ich unikatowych identyfikatorów w prezentacjach PowerPoint za pomocą Aspose.Slides dla platformy .NET."
-"title": "Dostęp do slajdu według identyfikatora w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Dostęp do slajdu według identyfikatora w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

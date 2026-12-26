@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как освоить Aspose.Slides для Java, от настройки презентаций до добавления изображений и фигур. Идеально подходит для разработчиков Java, ищущих надежные решения для управления презентациями."
-"title": "Aspose.Slides for Java&#58; Мастерство создания презентаций и управления слайдами в приложениях Java"
+"title": "Aspose.Slides for Java: Мастерство создания презентаций и управления слайдами в приложениях Java"
 "url": "/ru/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

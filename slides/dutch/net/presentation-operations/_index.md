@@ -1,6 +1,6 @@
 ---
 "description": "Leer hoe u PowerPoint-bestanden kunt laden, opslaan en converteren tussen formaten (PPT, PPTX, PDF, HTML) met deze Aspose.Slides voor .NET-zelfstudies."
-"title": "PowerPoint-bestandsbewerkingen&#58; tutorials met Aspose.Slides voor .NET"
+"title": "PowerPoint-bestandsbewerkingen: tutorials met Aspose.Slides voor .NET"
 "url": "/nl/net/presentation-operations/"
 "weight": 2
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan menguasai modifikasi font menggunakan Aspose.Slides for .NET. Ikuti panduan ini untuk meningkatkan keterbacaan dan interaksi."
-"title": "Menguasai Font PowerPoint&#58; Panduan Lengkap untuk Memodifikasi Paragraf dengan Aspose.Slides .NET"
+"title": "Menguasai Font PowerPoint: Panduan Lengkap untuk Memodifikasi Paragraf dengan Aspose.Slides .NET"
 "url": "/id/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

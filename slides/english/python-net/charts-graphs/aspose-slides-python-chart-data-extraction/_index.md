@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Chart Data Extraction with Aspose.Slides in Python&#58; A Comprehensive Guide"
+title: "Automate PowerPoint Chart Data Extraction with Aspose.Slides in Python: A Comprehensive Guide"
 description: "Learn how to automate chart data extraction from PowerPoint presentations using Aspose.Slides for Python. Enhance productivity and streamline your workflow."
 date: "2025-04-22"
 weight: 1

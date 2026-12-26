@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как динамически удалять фигуры из слайдов PowerPoint с помощью альтернативного текста с Aspose.Slides для Python. Эффективно оптимизируйте свои презентации."
-"title": "Как удалить фигуры с помощью альтернативного текста с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Как удалить фигуры с помощью альтернативного текста с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/shapes-text/aspose-slides-python-remove-shapes-alt-text/"
 "weight": 1
 ---

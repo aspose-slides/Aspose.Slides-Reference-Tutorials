@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u efficiënt toegang krijgt tot specifieke dia's in een PowerPoint-presentatie met behulp van hun unieke ID's met Aspose.Slides voor Java. Stroomlijn uw taken voor diabeheer."
-"title": "Toegang tot PowerPoint-dia's via ID met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "Toegang tot PowerPoint-dia's via ID met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/slide-management/access-powerpoint-slides-id-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中建立動態雷達圖。請按照本逐步指南實現有效的資料視覺化。"
-"title": "Aspose.Slides for .NET&#58;如何建立 PowerPoint 雷達圖"
+"title": "Aspose.Slides for .NET:如何建立 PowerPoint 雷達圖"
 "url": "/zh-hant/net/charts-graphs/aspose-slides-powerpoint-radar-charts/"
 "weight": 1
 ---

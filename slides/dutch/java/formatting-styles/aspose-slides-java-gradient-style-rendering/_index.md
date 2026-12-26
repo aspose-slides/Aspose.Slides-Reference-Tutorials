@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je gradiëntstijlen in PowerPoint-presentaties kunt weergeven met Aspose.Slides voor Java. Deze handleiding behandelt installatie-, implementatie- en optimalisatietechnieken."
-"title": "Verloopstijlrendering in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Verloopstijlrendering in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting-styles/aspose-slides-java-gradient-style-rendering/"
 "weight": 1
 ---

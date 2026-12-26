@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u SmartArt-afbeeldingen in PowerPoint kunt toevoegen en aanpassen met Aspose.Slides .NET. Stroomlijn uw presentatieworkflow met onze stapsgewijze handleiding."
-"title": "Master Aspose.Slides .NET&#58; SmartArt eenvoudig toevoegen en aanpassen in PowerPoint"
+"title": "Master Aspose.Slides .NET: SmartArt eenvoudig toevoegen en aanpassen in PowerPoint"
 "url": "/nl/net/smart-art-diagrams/aspose-slides-net-smartart-powerpoint/"
 "weight": 1
 ---

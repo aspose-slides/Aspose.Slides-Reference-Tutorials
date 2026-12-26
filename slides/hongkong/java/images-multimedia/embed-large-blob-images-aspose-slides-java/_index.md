@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將大圖像有效地嵌入到簡報中，優化記憶體使用並提高簡報品質。"
-"title": "使用 Aspose.Slides for Java 在簡報中嵌入大圖像&#58;完整指南"
+"title": "使用 Aspose.Slides for Java 在簡報中嵌入大圖像:完整指南"
 "url": "/zh-hant/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

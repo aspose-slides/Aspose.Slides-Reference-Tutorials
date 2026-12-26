@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo và quản lý biểu đồ trong bài thuyết trình Java bằng Aspose.Slides. Hướng dẫn này bao gồm thiết lập, tạo biểu đồ, quản lý dữ liệu và tối ưu hóa để trực quan hóa dữ liệu hiệu quả."
-"title": "Làm chủ biểu đồ Java với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ biểu đồ Java với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/master-java-charts-aspose-slides/"
 "weight": 1
 ---

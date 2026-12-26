@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u de beeldverhouding van tabelvormen in PowerPoint-presentaties kunt vergrendelen of ontgrendelen met Aspose.Slides voor .NET, zodat u een consistent ontwerp voor al uw dia's hebt."
-"title": "Beeldverhouding in PowerPoint-tabellen vergrendelen met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Beeldverhouding in PowerPoint-tabellen vergrendelen met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables/lock-aspect-ratio-powerpoint-tables-aspose-slides-net/"
 "weight": 1
 ---

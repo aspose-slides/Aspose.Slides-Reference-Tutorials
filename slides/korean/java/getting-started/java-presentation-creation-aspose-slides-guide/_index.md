@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides를 사용하여 Java로 동적 프레젠테이션을 만드는 방법을 알아보세요. 이 가이드에서는 슬라이드 설정 및 생성부터 이미지 스타일링까지 모든 것을 다룹니다."
-"title": "Aspose.Slides를 활용한 Java 프레젠테이션 제작 마스터하기&#58; 개발자를 위한 종합 가이드"
+"title": "Aspose.Slides를 활용한 Java 프레젠테이션 제작 마스터하기: 개발자를 위한 종합 가이드"
 "url": "/ko/java/getting-started/java-presentation-creation-aspose-slides-guide/"
 "weight": 1
 ---

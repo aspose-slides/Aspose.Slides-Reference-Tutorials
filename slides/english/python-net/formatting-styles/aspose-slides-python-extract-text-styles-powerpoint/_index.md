@@ -1,5 +1,5 @@
 ---
-title: "Extract Text Styles from PowerPoint with Aspose.Slides for Python&#58; A Complete Guide"
+title: "Extract Text Styles from PowerPoint with Aspose.Slides for Python: A Complete Guide"
 description: "Learn how to extract text styles from PowerPoint presentations using Aspose.Slides for Python. Automate your document workflows and enhance presentation processing capabilities."
 date: "2025-04-24"
 weight: 1

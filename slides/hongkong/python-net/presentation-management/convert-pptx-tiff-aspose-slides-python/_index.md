@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Python 中的 Aspose.Slides 將 PowerPoint 簡報 (PPTX) 轉換為高品質的 TIFF 影像。本指南包括設定、配置和程式碼範例。"
-"title": "使用 Python 中的 Aspose.Slides 將 PPTX 轉換為 TIFF&#58;逐步指南"
+"title": "使用 Python 中的 Aspose.Slides 將 PPTX 轉換為 TIFF:逐步指南"
 "url": "/zh-hant/python-net/presentation-management/convert-pptx-tiff-aspose-slides-python/"
 "weight": 1
 ---

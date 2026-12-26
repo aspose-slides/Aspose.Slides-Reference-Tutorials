@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u Aspose.Slides voor Java instelt om documentmappen te beheren, presentaties te initialiseren en dia's efficiënt op te maken. Stroomlijn uw presentatiecreatieproces."
-"title": "Aspose.Slides Java Tutorial&#58; installatie, dia-opmaak en documentbeheer"
+"title": "Aspose.Slides Java Tutorial: installatie, dia-opmaak en documentbeheer"
 "url": "/nl/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

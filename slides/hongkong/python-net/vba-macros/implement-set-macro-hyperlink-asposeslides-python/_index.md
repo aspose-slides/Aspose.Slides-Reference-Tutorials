@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何透過使用 Aspose.Slides for Python 實現巨集超連結點擊來增強您的 PowerPoint 簡報。本指南涵蓋設定、實施和故障排除。"
-"title": "如何使用 Python 在 Aspose.Slides 中實現設定宏超連結點擊&#58;逐步指南"
+"title": "如何使用 Python 在 Aspose.Slides 中實現設定宏超連結點擊:逐步指南"
 "url": "/zh-hant/python-net/vba-macros/implement-set-macro-hyperlink-asposeslides-python/"
 "weight": 1
 ---

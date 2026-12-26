@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 從 PowerPoint 簡報中的超連結中提取音訊。本指南涵蓋設定、提取和資源管理。"
-"title": "使用 Aspose.Slides for Java 從 PowerPoint 超連結中提取音訊&#58;完整指南"
+"title": "使用 Aspose.Slides for Java 從 PowerPoint 超連結中提取音訊:完整指南"
 "url": "/zh-hant/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come impostare le dimensioni delle diapositive utilizzando la funzione Adatta scala in Aspose.Slides per Java. Questa guida illustra integrazione, personalizzazione e applicazioni pratiche."
-"title": "Padroneggiare le dimensioni delle diapositive e l'adattamento alla scala in Aspose.Slides per Java&#58; una guida completa"
+"title": "Padroneggiare le dimensioni delle diapositive e l'adattamento alla scala in Aspose.Slides per Java: una guida completa"
 "url": "/it/java/master-slides-templates/aspose-slides-java-scale-fit-slide-size/"
 "weight": 1
 ---

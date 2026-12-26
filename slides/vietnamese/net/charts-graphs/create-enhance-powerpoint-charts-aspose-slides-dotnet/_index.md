@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo và cải thiện biểu đồ trong bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cách tạo biểu đồ, thao tác dữ liệu và kỹ thuật trực quan hóa."
-"title": "Tạo và cải thiện biểu đồ PowerPoint với Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tạo và cải thiện biểu đồ PowerPoint với Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как автоматизировать форматирование текста в презентациях PowerPoint, разделив текст на столбцы с помощью Aspose.Slides для Python. Эффективно улучшите дизайн презентации."
-"title": "Разделите текст на столбцы с помощью Aspose.Slides для Python&#58; Пошаговое руководство"
+"title": "Разделите текст на столбцы с помощью Aspose.Slides для Python: Пошаговое руководство"
 "url": "/ru/python-net/advanced-text-processing/split-text-columns-aspose-slides-python/"
 "weight": 1
 ---

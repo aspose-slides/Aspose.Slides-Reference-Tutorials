@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan alkalmazhatsz belső árnyék effektust a PowerPoint-bemutatók szövegére az Aspose.Slides for Java segítségével. Növeld diáid vizuális vonzerejét ezzel az átfogó útmutatóval."
-"title": "Java PowerPoint&#58; Belső árnyék effektus alkalmazása az Aspose.Slides segítségével"
+"title": "Java PowerPoint: Belső árnyék effektus alkalmazása az Aspose.Slides segítségével"
 "url": "/hu/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

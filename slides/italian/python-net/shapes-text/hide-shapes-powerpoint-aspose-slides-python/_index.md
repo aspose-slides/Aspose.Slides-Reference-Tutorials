@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come nascondere le forme nelle diapositive di PowerPoint utilizzando Aspose.Slides per Python. Questa guida illustra come caricare presentazioni, gestire le forme e controllare la visibilità con testo alternativo."
-"title": "Nascondere le forme in PowerPoint usando Aspose.Slides per Python&#58; una guida completa"
+"title": "Nascondere le forme in PowerPoint usando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/shapes-text/hide-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

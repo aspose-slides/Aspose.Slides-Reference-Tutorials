@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je dynamische en stijlvolle PowerPoint-woordkunst maakt met Aspose.Slides voor Python. Verbeter je presentaties met boeiende teksteffecten."
-"title": "Maak verbluffende PowerPoint-woordkunst met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Maak verbluffende PowerPoint-woordkunst met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/shapes-text/create-powerpoint-word-art-aspose-slides-python-guide/"
 "weight": 1
 ---

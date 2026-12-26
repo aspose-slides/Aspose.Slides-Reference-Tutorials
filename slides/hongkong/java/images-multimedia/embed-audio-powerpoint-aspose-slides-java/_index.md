@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將音訊嵌入到 PowerPoint 投影片中，增強簡報的互動性和專業性。"
-"title": "使用 Aspose.Slides for Java 在 PowerPoint 中嵌入音訊&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 在 PowerPoint 中嵌入音訊:綜合指南"
 "url": "/zh-hant/java/images-multimedia/embed-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

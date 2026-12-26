@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara membuat presentasi dinamis menggunakan efek animasi dengan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Kuasai Efek Animasi dalam Python dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Kuasai Efek Animasi dalam Python dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/animations-transitions/master-animation-effects-aspose-slides-python/"
 "weight": 1
 ---

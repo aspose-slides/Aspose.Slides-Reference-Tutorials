@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo, định dạng và cấu hình slide theo chương trình với Aspose.Slides cho .NET. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến định dạng văn bản nâng cao."
-"title": "Cách tạo và cấu hình Slides bằng Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách tạo và cấu hình Slides bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/getting-started/create-slides-aspose-net/"
 "weight": 1
 ---

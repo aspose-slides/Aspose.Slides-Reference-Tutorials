@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides 反轉圖表中負值的填滿色彩來增強您的 .NET 簡報。"
-"title": "使用 Aspose.Slides&#58; 反轉 .NET 圖表中的填滿色彩開發者指南"
+"title": "使用 Aspose.Slides: 反轉 .NET 圖表中的填滿色彩開發者指南"
 "url": "/zh-hant/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как автоматизировать настройку вида образца слайдов в презентациях PowerPoint с помощью Aspose.Slides для .NET. Оптимизируйте свой рабочий процесс и обеспечьте единообразие слайдов."
-"title": "Как настроить вид мастера слайдов в PPTX с помощью Aspose.Slides .NET&#58; Подробное руководство"
+"title": "Как настроить вид мастера слайдов в PPTX с помощью Aspose.Slides .NET: Подробное руководство"
 "url": "/ru/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Presentations with Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Automate PowerPoint Presentations with Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to automate PowerPoint presentations using Aspose.Slides for Java. This guide covers loading, modifying, and saving slides programmatically."
 date: "2025-04-18"
 weight: 1

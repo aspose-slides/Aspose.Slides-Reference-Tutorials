@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengelola properti dokumen kustom secara efisien dengan Aspose.Slides for .NET, untuk menyempurnakan presentasi PowerPoint Anda. Ikuti panduan langkah demi langkah ini untuk integrasi dan pengelolaan yang lancar."
-"title": "Menguasai Properti Dokumen Kustom di Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Properti Dokumen Kustom di Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/custom-properties-metadata/mastering-custom-properties-aspose-slides-net/"
 "weight": 1
 ---

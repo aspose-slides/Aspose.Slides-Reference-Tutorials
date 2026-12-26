@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak dynamicky upravovat odrážky v slidech PowerPointu pomocí Aspose.Slides pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
-"title": "Přizpůsobení odrážek ve slidech pomocí Aspose.Slides .NET&#58; Podrobný návod k načtení a zobrazení efektivních dat výplně"
+"title": "Přizpůsobení odrážek ve slidech pomocí Aspose.Slides .NET: Podrobný návod k načtení a zobrazení efektivních dat výplně"
 "url": "/cs/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

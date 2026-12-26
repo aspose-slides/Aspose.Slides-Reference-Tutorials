@@ -1,5 +1,5 @@
 ---
-title: "Enhance Java Applications with Aspose.Slides&#58; Create and Customize Presentations"
+title: "Enhance Java Applications with Aspose.Slides: Create and Customize Presentations"
 description: "Learn how to enhance your Java applications by creating dynamic presentations using Aspose.Slides for Java. Master slide customization, section organization, and zoom functionality."
 date: "2025-04-17"
 weight: 1

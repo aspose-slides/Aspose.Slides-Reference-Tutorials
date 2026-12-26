@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 投影片呈現為圖片並輕鬆管理嵌入字體。立即增強您的 C# 應用程式。"
-"title": "Aspose.Slides for .NET&#58;渲染 PowerPoint 投影片並有效管理字體"
+"title": "Aspose.Slides for .NET:渲染 PowerPoint 投影片並有效管理字體"
 "url": "/zh-hant/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara membuat dan menyesuaikan grafik SmartArt menggunakan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, penyesuaian, dan penyimpanan presentasi Anda."
-"title": "Kuasai Aspose.Slides Java&#58; Buat & Kustomisasi SmartArt dalam Presentasi"
+"title": "Kuasai Aspose.Slides Java: Buat & Kustomisasi SmartArt dalam Presentasi"
 "url": "/id/java/smart-art-diagrams/aspose-slides-java-smartart-tutorial/"
 "weight": 1
 ---

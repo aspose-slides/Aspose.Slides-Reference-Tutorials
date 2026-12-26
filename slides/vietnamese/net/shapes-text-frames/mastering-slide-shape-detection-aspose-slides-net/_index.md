@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động tìm hình dạng cụ thể trong bản trình bày PowerPoint bằng văn bản thay thế với Aspose.Slides cho .NET. Nâng cao kỹ năng quản lý tài liệu của bạn với hướng dẫn toàn diện của chúng tôi."
-"title": "Làm chủ Phát hiện Hình dạng Slide&#58; Tìm Hình dạng theo Văn bản Thay thế Sử dụng Aspose.Slides cho .NET"
+"title": "Làm chủ Phát hiện Hình dạng Slide: Tìm Hình dạng theo Văn bản Thay thế Sử dụng Aspose.Slides cho .NET"
 "url": "/vi/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

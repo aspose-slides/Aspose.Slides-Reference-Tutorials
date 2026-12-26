@@ -1,5 +1,5 @@
 ---
-title: "How to Check PowerPoint Passwords Using Aspose.Slides in Python&#58; A Comprehensive Guide"
+title: "How to Check PowerPoint Passwords Using Aspose.Slides in Python: A Comprehensive Guide"
 description: "Learn how to verify write and open protection passwords for PowerPoint presentations using Aspose.Slides with this step-by-step guide. Enhance document security effortlessly."
 date: "2025-04-23"
 weight: 1

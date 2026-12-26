@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как использовать Aspose.Slides для Java, чтобы проверить, защищены ли презентации PowerPoint от записи или требуют ли пароли. Обеспечьте безопасность документов с помощью пошаговых руководств."
-"title": "Aspose.Slides Java&#58; Как проверить защиту презентации от записи и безопасность пароля"
+"title": "Aspose.Slides Java: Как проверить защиту презентации от записи и безопасность пароля"
 "url": "/ru/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

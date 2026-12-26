@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как автоматизировать и улучшить презентации PowerPoint с помощью Aspose.Slides для Java. Это руководство охватывает загрузку слайдов, доступ к элементам, управление SmartArt и извлечение текста."
-"title": "Мастер Aspose.Slides для Java&#58; автоматизация работы с PowerPoint и редактирование SmartArt"
+"title": "Мастер Aspose.Slides для Java: автоматизация работы с PowerPoint и редактирование SmartArt"
 "url": "/ru/java/slide-management/aspose-slides-java-manipulate-ppt-presentations/"
 "weight": 1
 ---

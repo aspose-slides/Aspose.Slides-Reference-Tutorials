@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Python bằng cách thêm hình dạng, văn bản và hoạt ảnh bằng Aspose.Slides. Nâng cao kỹ năng thuyết trình của bạn một cách dễ dàng."
-"title": "Tự động hóa PowerPoint với Python&#58; Hình dạng & Hoạt ảnh Sử dụng Aspose.Slides"
+"title": "Tự động hóa PowerPoint với Python: Hình dạng & Hoạt ảnh Sử dụng Aspose.Slides"
 "url": "/vi/python-net/animations-transitions/powerpoint-automation-python-aspose-slides/"
 "weight": 1
 ---

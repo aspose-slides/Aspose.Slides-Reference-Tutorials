@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengelola dan menemukan direktori font dengan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis."
-"title": "Cara Mengambil Folder Font di Python Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Cara Mengambil Folder Font di Python Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/advanced-text-processing/retrieve-font-folders-aspose-slides-python/"
 "weight": 1
 ---

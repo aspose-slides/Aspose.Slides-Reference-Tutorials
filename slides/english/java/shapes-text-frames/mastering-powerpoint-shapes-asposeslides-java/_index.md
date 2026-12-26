@@ -1,5 +1,5 @@
 ---
-title: "Mastering PowerPoint Shapes in Java with Aspose.Slides&#58; Create and Connect Shapes for Dynamic Presentations"
+title: "Mastering PowerPoint Shapes in Java with Aspose.Slides: Create and Connect Shapes for Dynamic Presentations"
 description: "Learn how to use Aspose.Slides for Java to create and connect dynamic shapes in PowerPoint presentations. Enhance your slides with ellipses, rectangles, and connectors."
 date: "2025-04-17"
 weight: 1

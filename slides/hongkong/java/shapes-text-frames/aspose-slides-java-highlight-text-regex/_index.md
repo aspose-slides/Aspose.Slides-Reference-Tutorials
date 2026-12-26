@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "學習使用 Aspose.Slides Java 和正規表示式自動反白 PowerPoint 簡報中的文字。本指南涵蓋載入、編譯模式、套用高亮和儲存檔案。"
-"title": "掌握 Aspose.Slides Java&#58;使用正規表示式在 PowerPoint 中突出顯示文本"
+"title": "掌握 Aspose.Slides Java:使用正規表示式在 PowerPoint 中突出顯示文本"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

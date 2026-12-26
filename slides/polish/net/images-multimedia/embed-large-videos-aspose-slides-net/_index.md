@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak bezproblemowo osadzać duże pliki wideo w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje wszystkie kroki od konfiguracji do wdrożenia."
-"title": "Jak osadzać duże filmy w programie PowerPoint za pomocą Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Jak osadzać duże filmy w programie PowerPoint za pomocą Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-multimedia/embed-large-videos-aspose-slides-net/"
 "weight": 1
 ---

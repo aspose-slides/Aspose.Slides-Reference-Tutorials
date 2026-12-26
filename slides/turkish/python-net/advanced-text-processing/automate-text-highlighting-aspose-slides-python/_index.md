@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarında metin vurgulamanın nasıl otomatikleştirileceğini öğrenin. Bu gelişmiş kılavuzla sunum düzenleme sürecinizi kolaylaştırın."
-"title": "Aspose.Slides&#58; ile PowerPoint'te Metin Vurgulamayı Otomatikleştirin&#58; Bir Python Kılavuzu"
+"title": "Aspose.Slides: ile PowerPoint'te Metin Vurgulamayı Otomatikleştirin: Bir Python Kılavuzu"
 "url": "/tr/python-net/advanced-text-processing/automate-text-highlighting-aspose-slides-python/"
 "weight": 1
 ---

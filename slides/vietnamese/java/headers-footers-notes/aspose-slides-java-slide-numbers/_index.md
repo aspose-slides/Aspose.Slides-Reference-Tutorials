@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách thiết lập và lấy số trang chiếu bằng Aspose.Slides for Java. Nâng cao khả năng quản lý bài thuyết trình của bạn với hướng dẫn toàn diện này."
-"title": "Master Aspose.Slides for Java&#58; Thiết lập và Lấy Số Trang Trình Bày trong Bài Thuyết Trình"
+"title": "Master Aspose.Slides for Java: Thiết lập và Lấy Số Trang Trình Bày trong Bài Thuyết Trình"
 "url": "/vi/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

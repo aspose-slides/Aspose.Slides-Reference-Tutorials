@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u de diagrootte in PowerPoint-presentaties instelt met Aspose.Slides voor .NET. Deze handleiding biedt stapsgewijze instructies en praktische toepassingen."
-"title": "Diagrootte instellen met Aspose.Slides voor .NET&#58; een complete handleiding"
+"title": "Diagrootte instellen met Aspose.Slides voor .NET: een complete handleiding"
 "url": "/nl/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

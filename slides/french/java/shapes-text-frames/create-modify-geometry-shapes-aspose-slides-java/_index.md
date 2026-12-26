@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à créer et modifier des formes géométriques dans des présentations PowerPoint avec Aspose.Slides pour Java. Suivez ce guide étape par étape pour optimiser vos applications Java."
-"title": "Maîtriser les formes géométriques en Java avec Aspose.Slides &#58; un guide complet"
+"title": "Maîtriser les formes géométriques en Java avec Aspose.Slides: un guide complet"
 "url": "/fr/java/shapes-text-frames/create-modify-geometry-shapes-aspose-slides-java/"
 "weight": 1
 ---

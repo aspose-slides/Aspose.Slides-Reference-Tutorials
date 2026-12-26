@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come proteggere le tue presentazioni PowerPoint utilizzando Java e Aspose.Slides, inclusa la gestione delle directory e la crittografia delle password. Ideale per proteggere i dati sensibili."
-"title": "Presentazioni PowerPoint sicure in Java&#58; gestione delle directory e crittografia delle password con Aspose.Slides"
+"title": "Presentazioni PowerPoint sicure in Java: gestione delle directory e crittografia delle password con Aspose.Slides"
 "url": "/it/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

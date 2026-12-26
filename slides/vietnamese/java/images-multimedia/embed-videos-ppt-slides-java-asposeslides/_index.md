@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách nhúng video vào bài thuyết trình PowerPoint bằng Java và Aspose.Slides. Hướng dẫn này bao gồm cách tạo thư mục, kỹ thuật nhúng video và các phương pháp hay nhất."
-"title": "Nhúng Video vào Slides PowerPoint bằng Java & Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Nhúng Video vào Slides PowerPoint bằng Java & Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/images-multimedia/embed-videos-ppt-slides-java-asposeslides/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Python&#58; How to Save and List Presentations Effectively"
+title: "Aspose.Slides Python: How to Save and List Presentations Effectively"
 description: "Learn how to save Aspose.Slides presentations and list files in a directory with Python. Boost your presentation management skills."
 date: "2025-04-24"
 weight: 1

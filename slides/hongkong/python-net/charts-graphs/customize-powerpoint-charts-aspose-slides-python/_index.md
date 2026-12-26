@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中自訂圖表圖例和垂直軸。使用客製化的資料視覺化增強您的簡報。"
-"title": "使用 Aspose.Slides for Python 自訂 PowerPoint 圖表&#58;裁縫傳奇和斧頭"
+"title": "使用 Aspose.Slides for Python 自訂 PowerPoint 圖表:裁縫傳奇和斧頭"
 "url": "/zh-hant/python-net/charts-graphs/customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come creare e personalizzare grafici nelle presentazioni Java utilizzando Aspose.Slides. Questa guida copre tutto, dalla configurazione dell'ambiente al salvataggio della presentazione."
-"title": "Creazione di grafici master in Java con Aspose.Slides&#58; una guida completa per gli sviluppatori"
+"title": "Creazione di grafici master in Java con Aspose.Slides: una guida completa per gli sviluppatori"
 "url": "/it/java/charts-graphs/java-aspose-slides-chart-creation/"
 "weight": 1
 ---

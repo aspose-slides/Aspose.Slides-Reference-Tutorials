@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Học cách tạo và định dạng các bảng động trong bài thuyết trình PowerPoint với Aspose.Slides for Java. Thực hiện theo hướng dẫn từng bước này để có bài thuyết trình dữ liệu rõ ràng, hấp dẫn về mặt hình ảnh."
-"title": "Làm chủ bảng động trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Làm chủ bảng động trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/tables/create-dynamic-tables-ppt-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo biểu đồ chứng khoán hiệu quả bằng thư viện Aspose.Slides cho Python. Hướng dẫn này bao gồm cài đặt, tùy chỉnh biểu đồ và ứng dụng thực tế."
-"title": "Tạo biểu đồ chứng khoán trong Python với Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Tạo biểu đồ chứng khoán trong Python với Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

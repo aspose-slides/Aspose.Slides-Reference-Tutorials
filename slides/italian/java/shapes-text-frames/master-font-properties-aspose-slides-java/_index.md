@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come manipolare le proprietà dei font nelle presentazioni di PowerPoint con Aspose.Slides per Java. Questo tutorial illustra come modificare font, stili e colori per migliorare il design delle presentazioni."
-"title": "Proprietà dei font master in PPTX utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Proprietà dei font master in PPTX utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/shapes-text-frames/master-font-properties-aspose-slides-java/"
 "weight": 1
 ---

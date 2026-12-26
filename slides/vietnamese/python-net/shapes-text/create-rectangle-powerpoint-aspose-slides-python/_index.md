@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động tạo hình chữ nhật trong bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Cải thiện trình chiếu của bạn một cách dễ dàng."
-"title": "Tạo hình chữ nhật trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Tạo hình chữ nhật trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/create-rectangle-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

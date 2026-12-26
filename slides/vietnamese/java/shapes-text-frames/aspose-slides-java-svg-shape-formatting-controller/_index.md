@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách triển khai định dạng hình dạng SVG tùy chỉnh trong Java bằng Aspose.Slides để kiểm soát chính xác thiết kế bản trình bày. Nâng cao ứng dụng Java của bạn bằng hướng dẫn toàn diện này."
-"title": "Định dạng hình dạng SVG tùy chỉnh trong Java bằng Aspose.Slides&#58; Hướng dẫn đầy đủ"
+"title": "Định dạng hình dạng SVG tùy chỉnh trong Java bằng Aspose.Slides: Hướng dẫn đầy đủ"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

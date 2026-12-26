@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tích hợp liền mạch hình ảnh EMF, bao gồm các định dạng nén, vào bài thuyết trình PowerPoint của bạn bằng Aspose.Slides for .NET. Nâng cao bài thuyết trình kỹ thuật số của bạn bằng hình ảnh chất lượng cao."
-"title": "Cách thêm hình ảnh EMF vào PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm hình ảnh EMF vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-multimedia/add-emf-images-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

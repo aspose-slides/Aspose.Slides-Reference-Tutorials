@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak klonować slajdy i skutecznie zarządzać prezentacjami za pomocą Aspose.Slides for Java. Ten przewodnik obejmuje konfigurację, techniki klonowania i praktyczne zastosowania."
-"title": "Opanowanie klonowania slajdów w Javie z Aspose.Slides&#58; Kompleksowy przewodnik po efektywnym zarządzaniu prezentacjami"
+"title": "Opanowanie klonowania slajdów w Javie z Aspose.Slides: Kompleksowy przewodnik po efektywnym zarządzaniu prezentacjami"
 "url": "/pl/java/slide-management/aspose-slides-java-slide-cloning-management/"
 "weight": 1
 ---

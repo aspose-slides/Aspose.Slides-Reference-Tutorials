@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
-"description": "Узнайте, как получить доступ и управлять эффектами анимации фигур в презентациях PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает все&#58; от настройки до практических приложений."
-"title": "Доступ к эффектам анимации фигур в Python с помощью Aspose.Slides&#58; Подробное руководство"
+"description": "Узнайте, как получить доступ и управлять эффектами анимации фигур в презентациях PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает все: от настройки до практических приложений."
+"title": "Доступ к эффектам анимации фигур в Python с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/python-net/animations-transitions/mastering-aspose-slides-access-shape-animation-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 設定 PDF 頁面大小。掌握將簡報匯出為具有特定尺寸的高品質 PDF 的方法。"
-"title": "如何在 Python 中使用 Aspose.Slides 設定 PDF 頁面大小&#58;完整指南"
+"title": "如何在 Python 中使用 Aspose.Slides 設定 PDF 頁面大小:完整指南"
 "url": "/zh-hant/python-net/presentation-management/set-pdf-page-size-aspose-slides-python/"
 "weight": 1
 ---

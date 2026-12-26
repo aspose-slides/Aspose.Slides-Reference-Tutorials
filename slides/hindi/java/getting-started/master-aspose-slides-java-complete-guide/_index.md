@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "प्रेजेंटेशन सेट अप करने से लेकर इमेज और शेप जोड़ने तक, Java के लिए Aspose.Slides में महारत हासिल करना सीखें। मज़बूत प्रेजेंटेशन प्रबंधन समाधान चाहने वाले Java डेवलपर्स के लिए बिल्कुल सही।"
-"title": "Aspose.Slides for Java&#58; Java अनुप्रयोगों में प्रस्तुतिकरण निर्माण और स्लाइड प्रबंधन में महारत हासिल करना"
+"title": "Aspose.Slides for Java: Java अनुप्रयोगों में प्रस्तुतिकरण निर्माण और स्लाइड प्रबंधन में महारत हासिल करना"
 "url": "/hi/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

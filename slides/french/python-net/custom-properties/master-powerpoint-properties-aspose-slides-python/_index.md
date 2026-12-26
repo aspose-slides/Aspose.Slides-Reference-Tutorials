@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à gérer et personnaliser les propriétés de vos documents PowerPoint avec Aspose.Slides pour Python. Ce guide explique comment lire, modifier et enregistrer efficacement les métadonnées."
-"title": "Maîtriser les propriétés PowerPoint avec Aspose.Slides en Python &#58; un guide complet"
+"title": "Maîtriser les propriétés PowerPoint avec Aspose.Slides en Python: un guide complet"
 "url": "/fr/python-net/custom-properties/master-powerpoint-properties-aspose-slides-python/"
 "weight": 1
 ---

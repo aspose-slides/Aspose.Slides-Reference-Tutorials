@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come automatizzare PowerPoint individuando le forme utilizzando il testo alternativo con Aspose.Slides per Python. Migliora le tue presentazioni in modo efficiente."
-"title": "Automatizza PowerPoint&#58; individua e manipola le forme nelle diapositive utilizzando Aspose.Slides per Python"
+"title": "Automatizza PowerPoint: individua e manipola le forme nelle diapositive utilizzando Aspose.Slides per Python"
 "url": "/it/python-net/shapes-text/automate-powerpoint-locate-shapes-aspose-slides/"
 "weight": 1
 ---

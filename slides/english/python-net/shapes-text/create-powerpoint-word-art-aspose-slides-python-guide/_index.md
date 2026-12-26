@@ -1,5 +1,5 @@
 ---
-title: "Create Stunning PowerPoint Word Art with Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "Create Stunning PowerPoint Word Art with Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to create dynamic and stylish PowerPoint word art using Aspose.Slides for Python. Enhance your presentations with engaging text effects."
 date: "2025-04-24"
 weight: 1

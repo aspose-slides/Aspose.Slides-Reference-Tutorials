@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-presentaties converteert naar interactieve HTML5 met notities en opmerkingen, met Aspose.Slides voor Python. Perfect voor docenten, marketeers en technologieliefhebbers."
-"title": "Uitgebreide handleiding&#58; PowerPoint converteren naar HTML5 met Aspose.Slides in Python"
+"title": "Uitgebreide handleiding: PowerPoint converteren naar HTML5 met Aspose.Slides in Python"
 "url": "/nl/python-net/presentation-management/convert-powerpoint-html5-aspose-slides-python/"
 "weight": 1
 ---

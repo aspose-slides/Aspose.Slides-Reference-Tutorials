@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a combinar celdas en tablas de PowerPoint con Aspose.Slides .NET para mejorar el diseño de presentaciones. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo combinar celdas en tablas de PowerPoint con Aspose.Slides .NET&#58; una guía completa"
+"title": "Cómo combinar celdas en tablas de PowerPoint con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/tables/merge-cells-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

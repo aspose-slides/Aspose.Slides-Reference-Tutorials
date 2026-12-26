@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как автоматизировать выделение текста в презентациях PowerPoint с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству, чтобы улучшить слайды без усилий."
-"title": "Выделение текста на слайдах PowerPoint с помощью Aspose.Slides Java&#58; Пошаговое руководство"
+"title": "Выделение текста на слайдах PowerPoint с помощью Aspose.Slides Java: Пошаговое руководство"
 "url": "/ru/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

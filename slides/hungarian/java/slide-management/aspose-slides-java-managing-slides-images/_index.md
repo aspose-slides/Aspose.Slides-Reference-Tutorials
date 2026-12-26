@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan kezelheted a diákat és képeket PowerPoint-bemutatókban az Aspose.Slides for Java segítségével. Ez az átfogó útmutató a diák inicializálását, hozzáadását, formázását és mentését ismerteti."
-"title": "Aspose.Slides Java elsajátítása&#58; Diák és képek hatékony kezelése"
+"title": "Aspose.Slides Java elsajátítása: Diák és képek hatékony kezelése"
 "url": "/hu/java/slide-management/aspose-slides-java-managing-slides-images/"
 "weight": 1
 ---

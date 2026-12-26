@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig hur du kopplar ihop former med hjälp av kopplingar i Aspose.Slides för Java, vilket förbättrar dina PowerPoint-presentationer programmatiskt."
-"title": "Bemästra Aspose.Slides Java&#5; Koppla samman former i PowerPoint effektivt"
+"title": "Bemästra Aspose.Slides Java: Koppla samman former i PowerPoint effektivt"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

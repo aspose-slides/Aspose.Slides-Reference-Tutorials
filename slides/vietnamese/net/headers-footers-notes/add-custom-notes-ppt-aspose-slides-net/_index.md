@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thêm ghi chú tùy chỉnh vào slide PowerPoint bằng Aspose.Slides cho .NET, nâng cao bài thuyết trình của bạn bằng chú thích được cá nhân hóa."
-"title": "Thêm ghi chú tùy chỉnh vào slide PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm ghi chú tùy chỉnh vào slide PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/headers-footers-notes/add-custom-notes-ppt-aspose-slides-net/"
 "weight": 1
 ---

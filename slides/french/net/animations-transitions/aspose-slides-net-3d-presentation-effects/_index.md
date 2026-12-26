@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment intégrer et utiliser Aspose.Slides pour .NET pour ajouter de superbes effets de rotation 3D dans vos présentations, améliorant ainsi l'attrait visuel et l'engagement."
-"title": "Maîtrisez les effets de présentation 3D avec Aspose.Slides .NET &#58; améliorez vos diapositives avec de superbes rotations 3D"
+"title": "Maîtrisez les effets de présentation 3D avec Aspose.Slides .NET: améliorez vos diapositives avec de superbes rotations 3D"
 "url": "/fr/net/animations-transitions/aspose-slides-net-3d-presentation-effects/"
 "weight": 1
 ---

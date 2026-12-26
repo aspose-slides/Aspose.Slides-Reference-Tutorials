@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zastosować efekt wewnętrznego cienia do tekstu w prezentacjach PowerPoint za pomocą Aspose.Slides dla Java. Zwiększ atrakcyjność wizualną swoich slajdów dzięki temu kompleksowemu przewodnikowi."
-"title": "Java PowerPoint&#58; Zastosuj efekt cienia wewnętrznego za pomocą Aspose.Slides"
+"title": "Java PowerPoint: Zastosuj efekt cienia wewnętrznego za pomocą Aspose.Slides"
 "url": "/pl/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

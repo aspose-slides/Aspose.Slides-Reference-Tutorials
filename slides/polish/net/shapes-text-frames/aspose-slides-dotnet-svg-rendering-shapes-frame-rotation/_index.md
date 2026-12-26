@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak konwertować kształty prezentacji na skalowalną grafikę wektorową (SVG) za pomocą Aspose.Slides .NET, zachowując przy tym rozmiar ramki i obrót, co pozwala na tworzenie prezentacji o wysokiej jakości."
-"title": "Renderowanie kształtów do formatu SVG w Aspose.Slides .NET&#58; Przewodnik po rozmiarze i obrocie ramki"
+"title": "Renderowanie kształtów do formatu SVG w Aspose.Slides .NET: Przewodnik po rozmiarze i obrocie ramki"
 "url": "/pl/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

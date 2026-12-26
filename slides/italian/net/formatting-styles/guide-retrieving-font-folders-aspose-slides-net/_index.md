@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come gestire in modo efficace le directory dei font con Aspose.Slides per .NET, assicurando un rendering coerente delle presentazioni su sistemi diversi."
-"title": "Come recuperare le cartelle dei font in Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come recuperare le cartelle dei font in Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

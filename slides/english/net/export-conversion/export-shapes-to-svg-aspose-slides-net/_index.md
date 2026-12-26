@@ -1,5 +1,5 @@
 ---
-title: "Export PowerPoint Shapes to SVG Using Aspose.Slides .NET&#58; A Complete Guide"
+title: "Export PowerPoint Shapes to SVG Using Aspose.Slides .NET: A Complete Guide"
 description: "Learn how to export shapes from PowerPoint slides into high-quality SVG format using Aspose.Slides for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-15"
 weight: 1

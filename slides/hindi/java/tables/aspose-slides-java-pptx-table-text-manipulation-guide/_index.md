@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों को स्वचालित करने का तरीका जानें। यह गाइड टेबल और टेक्स्ट मैनिपुलेशन को कवर करता है, जिससे कुशल PPTX फ़ाइल हैंडलिंग सुनिश्चित होती है।"
-"title": "Aspose.Slides for Java&#58; मास्टर PPTX टेबल और पावरपॉइंट प्रेजेंटेशन में टेक्स्ट मैनिपुलेशन"
+"title": "Aspose.Slides for Java: मास्टर PPTX टेबल और पावरपॉइंट प्रेजेंटेशन में टेक्स्ट मैनिपुलेशन"
 "url": "/hi/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/"
 "weight": 1
 ---

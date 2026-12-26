@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python के लिए Aspose.Slides के साथ PDF पेज का आकार सेट करना सीखें। विशिष्ट आयामों के साथ उच्च-गुणवत्ता वाले PDF के रूप में प्रस्तुतियाँ निर्यात करना सीखें।"
-"title": "पायथन में Aspose.Slides का उपयोग करके पीडीएफ पेज का आकार कैसे सेट करें&#58; एक संपूर्ण गाइड"
+"title": "पायथन में Aspose.Slides का उपयोग करके पीडीएफ पेज का आकार कैसे सेट करें: एक संपूर्ण गाइड"
 "url": "/hi/python-net/presentation-management/set-pdf-page-size-aspose-slides-python/"
 "weight": 1
 ---

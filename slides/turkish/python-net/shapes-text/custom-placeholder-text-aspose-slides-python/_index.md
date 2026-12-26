@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python ile PowerPoint sunumlarına yer tutucu metin eklemeyi ve özelleştirmeyi öğrenerek etkileşimi ve markalamayı geliştirin."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Özel Yer Tutucu Metni&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Özel Yer Tutucu Metni: Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/custom-placeholder-text-aspose-slides-python/"
 "weight": 1
 ---

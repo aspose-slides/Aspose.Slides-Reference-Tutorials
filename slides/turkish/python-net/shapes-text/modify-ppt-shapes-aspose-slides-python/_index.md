@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint'te şekil ayarlamalarını nasıl değiştireceğinizi öğrenin. Bu kılavuz kurulumdan gelişmiş özelleştirmeye kadar her şeyi kapsar."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint Şekillerini Değiştirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint Şekillerini Değiştirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1
 ---

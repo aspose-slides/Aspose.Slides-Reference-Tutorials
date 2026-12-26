@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for .NET&#58; How to Create PowerPoint Radar Charts"
+title: "Aspose.Slides for .NET: How to Create PowerPoint Radar Charts"
 description: "Learn how to create dynamic Radar charts in PowerPoint presentations using Aspose.Slides for .NET. Follow this step-by-step guide for effective data visualization."
 date: "2025-04-15"
 weight: 1

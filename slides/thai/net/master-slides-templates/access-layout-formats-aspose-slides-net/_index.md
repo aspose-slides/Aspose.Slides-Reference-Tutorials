@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการเข้าถึงและจัดการสไลด์เค้าโครงอย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงรูปแบบการเติม รูปแบบบรรทัด และให้ตัวอย่างในทางปฏิบัติ"
-"title": "การเข้าถึงรูปแบบเค้าโครงใน .NET ด้วย Aspose.Slides&#58; คู่มือฉบับสมบูรณ์"
+"title": "การเข้าถึงรูปแบบเค้าโครงใน .NET ด้วย Aspose.Slides: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/master-slides-templates/access-layout-formats-aspose-slides-net/"
 "weight": 1
 ---

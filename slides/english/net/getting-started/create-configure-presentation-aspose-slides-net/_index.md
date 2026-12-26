@@ -1,5 +1,5 @@
 ---
-title: "Create and Configure Presentations with Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Create and Configure Presentations with Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to create and configure PowerPoint presentations using Aspose.Slides for .NET. Automate slide creation, customize backgrounds, and add advanced features like SummaryZoomFrames."
 date: "2025-04-15"
 weight: 1

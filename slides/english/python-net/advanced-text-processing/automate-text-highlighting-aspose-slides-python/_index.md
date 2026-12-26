@@ -1,5 +1,5 @@
 ---
-title: "Automate Text Highlighting in PowerPoint with Aspose.Slides&#58; A Python Guide"
+title: "Automate Text Highlighting in PowerPoint with Aspose.Slides: A Python Guide"
 description: "Learn how to automate text highlighting in PowerPoint presentations using Aspose.Slides for Python. Streamline your presentation editing process with this advanced guide."
 date: "2025-04-24"
 weight: 1

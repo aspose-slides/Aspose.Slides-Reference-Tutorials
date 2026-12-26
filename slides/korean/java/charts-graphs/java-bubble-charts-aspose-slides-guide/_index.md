@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides를 사용하여 Java로 동적 버블 차트를 만드는 방법을 알아보세요. 초보자와 전문가 모두를 위한 종합 가이드입니다."
-"title": "Aspose.Slides를 활용한 Java 버블 차트 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides를 활용한 Java 버블 차트 마스터하기: 완벽한 가이드"
 "url": "/ko/java/charts-graphs/java-bubble-charts-aspose-slides-guide/"
 "weight": 1
 ---

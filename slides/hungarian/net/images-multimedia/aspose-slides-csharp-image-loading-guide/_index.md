@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan integrálhatsz zökkenőmentesen képeket PowerPoint-bemutatóidba az Aspose.Slides és a C# segítségével. A diákat hatékonyan gazdagíthatod vizuális elemekkel."
-"title": "Képek betöltése az Aspose.Slides-ba C#-vel&#58; Lépésről lépésre útmutató .NET fejlesztőknek"
+"title": "Képek betöltése az Aspose.Slides-ba C#-vel: Lépésről lépésre útmutató .NET fejlesztőknek"
 "url": "/hu/net/images-multimedia/aspose-slides-csharp-image-loading-guide/"
 "weight": 1
 ---

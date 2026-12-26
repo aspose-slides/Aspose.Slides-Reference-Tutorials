@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u de rasterafstand in PowerPoint-presentaties instelt met Aspose.Slides voor Java. Deze handleiding behandelt tips voor installatie, implementatie en optimalisatie."
-"title": "Beheers de rasterafstand in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers de rasterafstand in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-grid-spacing-presentation/"
 "weight": 1
 ---

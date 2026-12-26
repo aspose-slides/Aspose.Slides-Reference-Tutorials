@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中設定網格間距。本指南涵蓋設定、實作和優化技巧。"
-"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 中的網格間距&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 中的網格間距:綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-grid-spacing-presentation/"
 "weight": 1
 ---

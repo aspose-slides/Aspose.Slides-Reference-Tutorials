@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je diagroottes in PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor Python. Deze handleiding behandelt de instellingen voor de inhoudsaanpassing en het A4-formaat, plus installatietips."
-"title": "Diagroottes instellen in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Diagroottes instellen in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/formatting-styles/set-slide-sizes-aspose-slides-python/"
 "weight": 1
 ---

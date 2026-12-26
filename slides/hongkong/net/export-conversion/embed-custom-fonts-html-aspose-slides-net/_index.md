@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報的 HTML 檔案中嵌入自訂字體。確保一致的排版並增強您的網頁演示。"
-"title": "使用 Aspose.Slides for .NET 在 HTML 中嵌入自訂字體&#58;逐步指南"
+"title": "使用 Aspose.Slides for .NET 在 HTML 中嵌入自訂字體:逐步指南"
 "url": "/zh-hant/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

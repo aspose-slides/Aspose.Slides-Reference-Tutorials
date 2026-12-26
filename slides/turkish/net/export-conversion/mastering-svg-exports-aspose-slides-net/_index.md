@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak slaytları SVG dosyaları olarak nasıl dışa aktaracağınızı öğrenin. Bu kılavuz özel şekil ve metin biçimlendirme, performans optimizasyonu ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for .NET ile Master SVG İhracatları&#58; Şekil ve Metin Biçimlendirme Kılavuzu"
+"title": "Aspose.Slides for .NET ile Master SVG İhracatları: Şekil ve Metin Biçimlendirme Kılavuzu"
 "url": "/tr/net/export-conversion/mastering-svg-exports-aspose-slides-net/"
 "weight": 1
 ---

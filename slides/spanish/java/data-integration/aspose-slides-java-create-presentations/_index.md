@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a usar Aspose.Slides para Java para crear presentaciones dinámicas. Esta guía explica la configuración, la personalización de diapositivas y las técnicas de guardado."
-"title": "Dominando Aspose.Slides para Java&#58; Creando presentaciones dinámicas"
+"title": "Dominando Aspose.Slides para Java: Creando presentaciones dinámicas"
 "url": "/es/java/data-integration/aspose-slides-java-create-presentations/"
 "weight": 1
 ---

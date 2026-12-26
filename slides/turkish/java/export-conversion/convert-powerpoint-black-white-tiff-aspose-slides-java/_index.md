@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "PowerPoint sunumlarını Aspose.Slides for Java ile siyah beyaz TIFF görüntülerine nasıl dönüştüreceğinizi öğrenin. Sunum işleme yeteneklerinizi geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides for Java kullanarak PowerPoint'i Siyah Beyaz TIFF'e dönüştürün&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides for Java kullanarak PowerPoint'i Siyah Beyaz TIFF'e dönüştürün: Eksiksiz Bir Kılavuz"
 "url": "/tr/java/export-conversion/convert-powerpoint-black-white-tiff-aspose-slides-java/"
 "weight": 1
 ---

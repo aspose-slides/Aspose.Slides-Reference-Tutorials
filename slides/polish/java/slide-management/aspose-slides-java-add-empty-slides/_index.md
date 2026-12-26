@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak skutecznie dodawać wiele pustych slajdów do prezentacji za pomocą Aspose.Slides for Java. Usprawnij zarządzanie slajdami i zwiększ produktywność."
-"title": "Jak dodać wiele pustych slajdów za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Jak dodać wiele pustych slajdów za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/slide-management/aspose-slides-java-add-empty-slides/"
 "weight": 1
 ---

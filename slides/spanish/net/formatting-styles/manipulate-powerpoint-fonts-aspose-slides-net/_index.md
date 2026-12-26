@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a cambiar dinámicamente las propiedades de fuente en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía abarca la configuración, ejemplos de código y prácticas recomendadas."
-"title": "Cómo manipular las propiedades de fuente de PowerPoint con Aspose.Slides .NET&#58; guía completa"
+"title": "Cómo manipular las propiedades de fuente de PowerPoint con Aspose.Slides .NET: guía completa"
 "url": "/es/net/formatting-styles/manipulate-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

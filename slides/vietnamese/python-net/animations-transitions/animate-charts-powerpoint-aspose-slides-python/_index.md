@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tạo hiệu ứng động cho biểu đồ trong bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cách tải slide, tạo hiệu ứng động cho các thành phần biểu đồ và lưu tác phẩm của bạn."
-"title": "Cách tạo hiệu ứng động cho biểu đồ trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn đầy đủ"
+"title": "Cách tạo hiệu ứng động cho biểu đồ trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/animations-transitions/animate-charts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके स्लाइड नंबर सेट करना और प्राप्त करना सीखें। इस व्यापक गाइड के साथ अपने प्रेजेंटेशन प्रबंधन को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Slides for Java&#58; प्रस्तुतियों में स्लाइड संख्याएँ सेट करें और पुनः प्राप्त करें"
+"title": "मास्टर Aspose.Slides for Java: प्रस्तुतियों में स्लाइड संख्याएँ सेट करें और पुनः प्राप्त करें"
 "url": "/hi/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

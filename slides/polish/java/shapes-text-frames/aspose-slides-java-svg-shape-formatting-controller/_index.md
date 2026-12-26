@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak zaimplementować niestandardowe formatowanie kształtów SVG w Javie za pomocą Aspose.Slides, aby uzyskać precyzyjną kontrolę nad projektem prezentacji. Ulepsz swoje aplikacje Java dzięki temu kompleksowemu przewodnikowi."
-"title": "Niestandardowe formatowanie kształtów SVG w Javie przy użyciu Aspose.Slides&#58; — kompletny przewodnik"
+"title": "Niestandardowe formatowanie kształtów SVG w Javie przy użyciu Aspose.Slides: — kompletny przewodnik"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

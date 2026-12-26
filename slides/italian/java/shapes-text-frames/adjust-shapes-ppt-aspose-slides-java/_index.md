@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come modificare facilmente le forme di rettangoli e frecce nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Migliora le tue diapositive con personalizzazioni professionali senza sforzo."
-"title": "Regolare le forme in PowerPoint utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Regolare le forme in PowerPoint utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/"
 "weight": 1
 ---

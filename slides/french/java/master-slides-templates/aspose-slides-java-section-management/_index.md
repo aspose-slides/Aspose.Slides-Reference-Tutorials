@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Découvrez comment automatiser la gestion des sections de présentation avec Aspose.Slides pour Java, couvrant la réorganisation, la suppression et l'ajout de sections."
-"title": "Maîtrisez Aspose.Slides pour Java &#58; gestion efficace des sections de présentation"
+"title": "Maîtrisez Aspose.Slides pour Java: gestion efficace des sections de présentation"
 "url": "/fr/java/master-slides-templates/aspose-slides-java-section-management/"
 "weight": 1
 ---

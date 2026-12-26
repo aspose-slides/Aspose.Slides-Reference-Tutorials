@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint slayt zaman çizelgelerinden sesi etkili bir şekilde nasıl çıkaracağınızı öğrenin. Sunumlarınızı kolaylıkla ve hassasiyetle otomatikleştirin."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint Zaman Çizelgelerinden Ses Nasıl Çıkarılır Adım Adım Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint Zaman Çizelgelerinden Ses Nasıl Çıkarılır Adım Adım Kılavuz"
 "url": "/tr/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/"
 "weight": 1
 ---

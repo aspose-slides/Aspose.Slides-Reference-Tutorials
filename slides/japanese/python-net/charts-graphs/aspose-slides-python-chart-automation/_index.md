@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python を使用してグラフ作成を自動化する方法を学びましょう。このガイドでは、インストール、集合縦棒グラフの作成、レイアウトの検証、プロットエリアの寸法の取得について説明します。"
-"title": "PythonでAspose.Slidesを使ってチャート作成を自動化する&#58; チャートの作成と検証の完全ガイド"
+"title": "PythonでAspose.Slidesを使ってチャート作成を自動化する: チャートの作成と検証の完全ガイド"
 "url": "/ja/python-net/charts-graphs/aspose-slides-python-chart-automation/"
 "weight": 1
 ---

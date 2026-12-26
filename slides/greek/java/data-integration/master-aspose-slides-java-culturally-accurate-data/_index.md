@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Μάθετε να ορίζετε προτιμώμενες κουλτούρες και να υπολογίζετε με ακρίβεια τους τύπους υπολογιστικών φύλλων σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides Java. Βελτιώστε τις παρουσιάσεις σας που βασίζονται σε δεδομένα με υπολογισμούς με πολιτισμική ακρίβεια."
-"title": "Mastering Aspose.Slides Java για Πολιτισμικά Ακριβή Δεδομένα&#58; Ένας Πλήρης Οδηγός"
+"title": "Mastering Aspose.Slides Java για Πολιτισμικά Ακριβή Δεδομένα: Ένας Πλήρης Οδηγός"
 "url": "/el/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

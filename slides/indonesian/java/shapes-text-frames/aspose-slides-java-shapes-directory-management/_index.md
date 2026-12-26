@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menambahkan bentuk dan mengelola direktori menggunakan Aspose.Slides untuk Java. Buat presentasi secara terprogram dengan mudah."
-"title": "Master Aspose.Slides Java&#58; Tambahkan Bentuk & Kelola Direktori dalam Presentasi"
+"title": "Master Aspose.Slides Java: Tambahkan Bentuk & Kelola Direktori dalam Presentasi"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

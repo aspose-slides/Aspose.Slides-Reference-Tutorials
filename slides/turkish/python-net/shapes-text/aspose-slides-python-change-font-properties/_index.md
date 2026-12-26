@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki yazı tipi özelliklerini programlı olarak nasıl değiştireceğinizi öğrenin. Yazı tiplerini, stilleri ve renkleri etkili bir şekilde özelleştirin."
-"title": "Python için Aspose.Slides'ı Ustalaştırın&#58; PowerPoint Yazı Tipi Özelliklerini Programatik Olarak Değiştirin"
+"title": "Python için Aspose.Slides'ı Ustalaştırın: PowerPoint Yazı Tipi Özelliklerini Programatik Olarak Değiştirin"
 "url": "/tr/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

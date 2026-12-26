@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 為 PowerPoint 簡報中的圖表系列元素製作動畫。增強您的數據視覺效果並有效地吸引您的受眾。"
-"title": "使用 Python 為 PowerPoint 圖表系列製作動畫&#58; Aspose.Slides 指南"
+"title": "使用 Python 為 PowerPoint 圖表系列製作動畫: Aspose.Slides 指南"
 "url": "/zh-hant/python-net/charts-graphs/animate-chart-series-python-aspose-slides-tutorial/"
 "weight": 1
 ---

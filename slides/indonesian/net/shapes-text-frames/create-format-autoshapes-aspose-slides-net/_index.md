@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat dan memformat BentukOtomatis dalam presentasi PowerPoint menggunakan Aspose.Slides untuk .NET. Panduan ini membahas tentang penambahan bentuk, pemformatan teks, dan aplikasi praktis."
-"title": "Membuat dan Memformat BentukOtomatis di PowerPoint dengan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat dan Memformat BentukOtomatis di PowerPoint dengan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

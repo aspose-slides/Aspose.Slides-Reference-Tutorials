@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как редактировать и манипулировать фигурами PowerPoint с помощью класса ShapeUtil в Aspose.Slides для Python. Улучшите свои презентации с помощью пользовательских графических путей."
-"title": "Редактируйте фигуры PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство по ShapeUtil"
+"title": "Редактируйте фигуры PowerPoint с помощью Aspose.Slides для Python: Полное руководство по ShapeUtil"
 "url": "/ru/python-net/shapes-text/edit-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du roterar textramar i PowerPoint-presentationer med Aspose.Slides för .NET. Den här guiden behandlar installation, implementering och bästa praxis."
-"title": "Rotera textramar i PowerPoint med hjälp av Aspose.Slides .NET &#58; En steg-för-steg-guide"
+"title": "Rotera textramar i PowerPoint med hjälp av Aspose.Slides .NET: En steg-för-steg-guide"
 "url": "/sv/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

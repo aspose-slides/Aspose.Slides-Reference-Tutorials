@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 管理 PowerPoint 簡報中的投影片和圖片。本綜合指南涵蓋初始化、新增、格式化和儲存投影片。"
-"title": "掌握 Aspose.Slides Java&#58;有效管理投影片與影像"
+"title": "掌握 Aspose.Slides Java:有效管理投影片與影像"
 "url": "/zh-hant/java/slide-management/aspose-slides-java-managing-slides-images/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengotomatiskan penggantian teks di PowerPoint menggunakan Aspose.Slides untuk Java, meningkatkan produktivitas dan memastikan konsistensi di seluruh dokumen."
-"title": "Otomatiskan Penggantian Teks di PowerPoint dengan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Otomatiskan Penggantian Teks di PowerPoint dengan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

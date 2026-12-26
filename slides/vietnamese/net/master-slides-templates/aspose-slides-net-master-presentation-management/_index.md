@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động hóa quản lý bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm tải, sửa đổi và lưu bản trình bày hiệu quả."
-"title": "Hướng dẫn toàn diện về quản lý bài thuyết trình với Aspose.Slides .NET&#58; Tải và lưu slide"
+"title": "Hướng dẫn toàn diện về quản lý bài thuyết trình với Aspose.Slides .NET: Tải và lưu slide"
 "url": "/vi/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

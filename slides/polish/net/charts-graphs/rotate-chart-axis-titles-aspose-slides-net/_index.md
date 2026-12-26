@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak obracać tytuły osi wykresu w programie PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik zawiera samouczek krok po kroku z przykładami kodu i aplikacjami w świecie rzeczywistym."
-"title": "Obróć tytuły osi wykresu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Obróć tytuły osi wykresu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

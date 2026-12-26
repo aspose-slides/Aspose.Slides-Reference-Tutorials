@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menyimpan presentasi Aspose.Slides dan membuat daftar file dalam direktori dengan Python. Tingkatkan keterampilan manajemen presentasi Anda."
-"title": "Aspose.Slides Python&#58; Cara Menyimpan dan Mencantumkan Presentasi Secara Efektif"
+"title": "Aspose.Slides Python: Cara Menyimpan dan Mencantumkan Presentasi Secara Efektif"
 "url": "/id/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

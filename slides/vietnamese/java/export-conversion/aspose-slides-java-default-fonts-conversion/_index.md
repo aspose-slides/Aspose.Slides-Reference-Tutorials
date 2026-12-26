@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách đặt phông chữ mặc định trong bản trình bày PowerPoint bằng Aspose.Slides for Java và chuyển đổi chúng sang nhiều định dạng khác nhau như PDF và XPS với hướng dẫn toàn diện này."
-"title": "Làm chủ Aspose.Slides Java&#58; Thiết lập phông chữ mặc định và chuyển đổi bài thuyết trình"
+"title": "Làm chủ Aspose.Slides Java: Thiết lập phông chữ mặc định và chuyển đổi bài thuyết trình"
 "url": "/vi/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

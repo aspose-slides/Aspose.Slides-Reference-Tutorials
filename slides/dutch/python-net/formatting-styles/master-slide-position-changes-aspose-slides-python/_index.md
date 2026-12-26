@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je de volgorde van dia's in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Diaposities wijzigen in PowerPoint met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Diaposities wijzigen in PowerPoint met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/formatting-styles/master-slide-position-changes-aspose-slides-python/"
 "weight": 1
 ---

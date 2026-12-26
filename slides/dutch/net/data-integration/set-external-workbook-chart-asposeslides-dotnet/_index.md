@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u presentaties kunt verbeteren door externe Excel-gegevens te koppelen aan Aspose.Slides voor .NET. Deze handleiding begeleidt u bij het instellen, configureren en implementeren van dynamische grafieken."
-"title": "Een externe werkmap instellen voor een grafiek in Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "Een externe werkmap instellen voor een grafiek in Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

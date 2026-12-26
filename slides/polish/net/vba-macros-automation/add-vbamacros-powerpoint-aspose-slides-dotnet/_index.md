@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak automatyzować prezentacje PowerPoint za pomocą makr VBA przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, dodawanie modułów i zapisywanie prezentacji z włączonymi makrami."
-"title": "Jak dodać makra VBA do programu PowerPoint za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać makra VBA do programu PowerPoint za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/vba-macros-automation/add-vbamacros-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

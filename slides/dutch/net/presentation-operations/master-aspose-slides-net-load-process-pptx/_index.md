@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-presentaties efficiënt kunt laden, openen en verwerken met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, diabewerking en de berekening van de lijnrichting."
-"title": "Aspose.Slides .NET onder de knie krijgen&#58; PPTX-bestanden efficiënt laden en verwerken"
+"title": "Aspose.Slides .NET onder de knie krijgen: PPTX-bestanden efficiënt laden en verwerken"
 "url": "/nl/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

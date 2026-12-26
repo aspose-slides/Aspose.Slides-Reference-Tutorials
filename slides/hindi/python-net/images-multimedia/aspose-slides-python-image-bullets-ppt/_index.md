@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "जानें कि Aspose.Slides for Python का उपयोग करके अपने PowerPoint प्रेजेंटेशन में इमेज बुलेट कैसे जोड़ें। यह गाइड इंस्टॉलेशन, सेटअप और व्यावहारिक उपयोग के मामलों को कवर करती है।"
-"title": "Aspose.Slides Python&#58; PowerPoint PPTs में इमेज बुलेट्स कैसे जोड़ें"
+"title": "Aspose.Slides Python: PowerPoint PPTs में इमेज बुलेट्स कैसे जोड़ें"
 "url": "/hi/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du använder en inre skuggeffekt på text i PowerPoint-presentationer med Aspose.Slides för Java. Förbättra dina bilders visuella attraktionskraft med den här omfattande guiden."
-"title": "Java PowerPoint&#55; Använda inre skuggeffekt med Aspose.Slides"
+"title": "Java PowerPoint: Använda inre skuggeffekt med Aspose.Slides"
 "url": "/sv/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

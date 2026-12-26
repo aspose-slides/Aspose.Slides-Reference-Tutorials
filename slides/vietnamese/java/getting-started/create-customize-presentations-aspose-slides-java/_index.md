@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo, tùy chỉnh và tự động hóa các bài thuyết trình hiệu quả bằng Aspose.Slides for Java. Bắt đầu với thiết lập, hình dạng, hiệu ứng văn bản và nhiều hơn nữa."
-"title": "Tạo và tùy chỉnh bài thuyết trình bằng Aspose.Slides cho Java&#58; Hướng dẫn cho người mới bắt đầu"
+"title": "Tạo và tùy chỉnh bài thuyết trình bằng Aspose.Slides cho Java: Hướng dẫn cho người mới bắt đầu"
 "url": "/vi/java/getting-started/create-customize-presentations-aspose-slides-java/"
 "weight": 1
 ---

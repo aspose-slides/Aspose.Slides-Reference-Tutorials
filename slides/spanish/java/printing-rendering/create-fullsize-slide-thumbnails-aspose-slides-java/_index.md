@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a generar miniaturas de alta calidad y tamaño completo de formas de diapositivas de PowerPoint con Aspose.Slides para Java. Esta guía abarca la configuración, la implementación de código y las prácticas recomendadas."
-"title": "Cree miniaturas de diapositivas de tamaño completo con Aspose.Slides para Java&#58; una guía completa"
+"title": "Cree miniaturas de diapositivas de tamaño completo con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

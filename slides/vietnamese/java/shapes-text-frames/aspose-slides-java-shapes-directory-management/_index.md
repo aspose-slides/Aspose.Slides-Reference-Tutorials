@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thêm hình dạng và quản lý thư mục bằng Aspose.Slides for Java. Tạo bài thuyết trình theo chương trình một cách dễ dàng."
-"title": "Làm chủ Aspose.Slides Java&#58; Thêm hình dạng và quản lý thư mục trong bài thuyết trình"
+"title": "Làm chủ Aspose.Slides Java: Thêm hình dạng và quản lý thư mục trong bài thuyết trình"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

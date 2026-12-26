@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come aggiungere linee a forma di freccia in PowerPoint utilizzando Aspose.Slides per Python. Questa guida illustra le opzioni di personalizzazione per stili, colori e altro ancora."
-"title": "Aggiungere una linea di freccia a PowerPoint utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Aggiungere una linea di freccia a PowerPoint utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come automatizzare l'evidenziazione del testo nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Segui questa guida passo passo per migliorare le tue diapositive senza sforzo."
-"title": "Evidenziare il testo nelle diapositive di PowerPoint utilizzando Aspose.Slides Java&#58; una guida passo passo"
+"title": "Evidenziare il testo nelle diapositive di PowerPoint utilizzando Aspose.Slides Java: una guida passo passo"
 "url": "/it/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

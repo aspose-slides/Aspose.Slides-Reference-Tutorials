@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menerapkan efek bayangan bagian dalam pada teks dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Tingkatkan daya tarik visual slide Anda dengan panduan lengkap ini."
-"title": "Java PowerPoint&#58; Terapkan Efek Bayangan Dalam Menggunakan Aspose.Slides"
+"title": "Java PowerPoint: Terapkan Efek Bayangan Dalam Menggunakan Aspose.Slides"
 "url": "/id/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

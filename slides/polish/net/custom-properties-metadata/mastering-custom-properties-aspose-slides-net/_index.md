@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak skutecznie zarządzać niestandardowymi właściwościami dokumentu za pomocą Aspose.Slides dla .NET, ulepszając swoje prezentacje PowerPoint. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zapewnić bezproblemową integrację i zarządzanie."
-"title": "Opanowanie niestandardowych właściwości dokumentu w Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie niestandardowych właściwości dokumentu w Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/custom-properties-metadata/mastering-custom-properties-aspose-slides-net/"
 "weight": 1
 ---

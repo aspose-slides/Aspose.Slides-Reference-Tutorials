@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 텍스트를 추출하는 방법을 마스터하세요. 주석, 슬라이드 텍스트, 메모를 효율적으로 추출하는 방법을 배우세요."
-"title": "Aspose.Slides for Java를 사용하여 프레젠테이션에서 텍스트 추출하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 사용하여 프레젠테이션에서 텍스트 추출하기: 종합 가이드"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-extract-text-presentation/"
 "weight": 1
 ---

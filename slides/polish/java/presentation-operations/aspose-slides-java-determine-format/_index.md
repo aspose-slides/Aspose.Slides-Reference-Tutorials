@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak identyfikować formaty plików prezentacji za pomocą Aspose.Slides dla Java. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Określ formaty plików prezentacji za pomocą Aspose.Slides dla Java&#58; Kompletny przewodnik"
+"title": "Określ formaty plików prezentacji za pomocą Aspose.Slides dla Java: Kompletny przewodnik"
 "url": "/pl/java/presentation-operations/aspose-slides-java-determine-format/"
 "weight": 1
 ---

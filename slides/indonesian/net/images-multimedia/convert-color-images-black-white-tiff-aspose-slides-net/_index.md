@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi gambar berwarna ke berkas TIFF hitam-putih menggunakan Aspose.Slides for .NET. Ikuti tutorial langkah demi langkah ini untuk menyempurnakan pemrosesan gambar dalam proyek Anda."
-"title": "Mengubah Gambar Berwarna ke TIFF Hitam & Putih Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Mengubah Gambar Berwarna ke TIFF Hitam & Putih Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-multimedia/convert-color-images-black-white-tiff-aspose-slides-net/"
 "weight": 1
 ---

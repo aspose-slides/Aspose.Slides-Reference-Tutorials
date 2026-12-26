@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumları arasındaki ana slaytları etkili bir şekilde nasıl karşılaştıracağınızı öğrenin. Bu kapsamlı kılavuzla belge yönetiminizi kolaylaştırın."
-"title": "Aspose.Slides&#58;ı Kullanarak Python'da Ana Slayt Karşılaştırması Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Python'da Ana Slayt Karşılaştırması Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/master-slide-comparison-aspose-slides-python-guide/"
 "weight": 1
 ---

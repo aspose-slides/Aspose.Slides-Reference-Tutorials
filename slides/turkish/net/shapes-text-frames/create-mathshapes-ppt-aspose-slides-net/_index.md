@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak karmaşık matematiksel denklemleri PowerPoint sunumlarına nasıl entegre edeceğinizi öğrenin. Slaytlarınızı geliştirmek için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Slides .NET&#58; ile PowerPoint'te MathShapes Oluşturma Adım Adım Kılavuzu"
+"title": "Aspose.Slides .NET: ile PowerPoint'te MathShapes Oluşturma Adım Adım Kılavuzu"
 "url": "/tr/net/shapes-text-frames/create-mathshapes-ppt-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a automatizar el reemplazo de texto en presentaciones de PowerPoint con Aspose.Slides para Python. Actualice las diapositivas eficientemente mientras aplica estilos de fuente personalizados."
-"title": "Automatizar el reemplazo de texto en PowerPoint&#58; Buscar y reemplazar con Aspose.Slides para Python"
+"title": "Automatizar el reemplazo de texto en PowerPoint: Buscar y reemplazar con Aspose.Slides para Python"
 "url": "/es/python-net/advanced-text-processing/powerpoint-automation-text-replace-aspose-slides-python/"
 "weight": 1
 ---

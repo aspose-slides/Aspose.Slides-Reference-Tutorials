@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u uw presentaties kunt verbeteren met aangepaste lettertypen met Aspose.Slides voor Java. Deze handleiding behandelt het laden van lettertypen uit het geheugen en mappen, waardoor merkconsistentie en ontwerpflexibiliteit worden gegarandeerd."
-"title": "Hoe u aangepaste lettertypen implementeert in Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Hoe u aangepaste lettertypen implementeert in Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting-styles/implement-custom-fonts-aspose-slides-java/"
 "weight": 1
 ---

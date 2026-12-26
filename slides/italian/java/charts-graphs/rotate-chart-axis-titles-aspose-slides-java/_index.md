@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come ruotare i titoli degli assi dei grafici in PowerPoint utilizzando Aspose.Slides per Java. Migliora la leggibilità e l'estetica delle tue presentazioni con questa guida dettagliata passo passo."
-"title": "Come ruotare i titoli degli assi dei grafici in PowerPoint utilizzando Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Come ruotare i titoli degli assi dei grafici in PowerPoint utilizzando Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/"
 "weight": 1
 ---

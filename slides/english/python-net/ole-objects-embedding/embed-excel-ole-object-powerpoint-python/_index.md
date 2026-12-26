@@ -1,5 +1,5 @@
 ---
-title: "Embed Excel as OLE Object in PowerPoint Using Python&#58; A Comprehensive Guide"
+title: "Embed Excel as OLE Object in PowerPoint Using Python: A Comprehensive Guide"
 description: "Learn how to embed Excel files into PowerPoint slides using Aspose.Slides for Python. This tutorial guides you through the process, making your presentations data-driven and interactive."
 date: "2025-04-23"
 weight: 1

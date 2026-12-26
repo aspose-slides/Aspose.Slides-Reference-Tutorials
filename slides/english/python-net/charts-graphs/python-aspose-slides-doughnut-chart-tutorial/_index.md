@@ -1,5 +1,5 @@
 ---
-title: "How to Create Doughnut Charts in Python Using Aspose.Slides&#58; A Step-by-Step Guide"
+title: "How to Create Doughnut Charts in Python Using Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to create doughnut charts with Python and Aspose.Slides. This step-by-step guide covers setup, customization, and best practices for enhancing your presentations."
 date: "2025-04-22"
 weight: 1

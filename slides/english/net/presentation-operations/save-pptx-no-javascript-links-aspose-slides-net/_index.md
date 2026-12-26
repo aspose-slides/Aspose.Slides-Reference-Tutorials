@@ -1,5 +1,5 @@
 ---
-title: "Secure PowerPoint Presentations&#58; Removing JavaScript Links with Aspose.Slides for .NET"
+title: "Secure PowerPoint Presentations: Removing JavaScript Links with Aspose.Slides for .NET"
 description: "Learn how to securely save PowerPoint presentations without JavaScript hyperlinks using Aspose.Slides for .NET, ensuring safe document sharing."
 date: "2025-04-15"
 weight: 1

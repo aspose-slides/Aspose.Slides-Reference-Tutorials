@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du skapar och anpassar rektanglar i PowerPoint-presentationer med Aspose.Slides för .NET. Den här guiden behandlar installation, konfiguration och kodning."
-"title": "Skapa rektangel i PowerPoint med hjälp av Aspose.Slides .NET &#58; En steg-för-steg-guide"
+"title": "Skapa rektangel i PowerPoint med hjälp av Aspose.Slides .NET: En steg-för-steg-guide"
 "url": "/sv/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

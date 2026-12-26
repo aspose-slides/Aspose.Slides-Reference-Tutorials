@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u efficiënt PowerPoint-tabellen kunt maken en aanpassen met Aspose.Slides voor Java. Deze stapsgewijze handleiding helpt u uw presentaties programmatisch te verbeteren."
-"title": "PowerPoint-tabellen maken en aanpassen met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "PowerPoint-tabellen maken en aanpassen met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/tables/aspose-slides-java-powerpoint-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te dinamik grafikler ve özel formüller eklemeyi öğrenin. Bu kılavuz, C# ile sunumlar oluşturmayı, özelleştirmeyi ve kaydetmeyi kapsar."
-"title": "Aspose.Slides .NET&#58; PowerPoint'te Dinamik Grafikler ve Formüller Nasıl Eklenir"
+"title": "Aspose.Slides .NET: PowerPoint'te Dinamik Grafikler ve Formüller Nasıl Eklenir"
 "url": "/tr/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

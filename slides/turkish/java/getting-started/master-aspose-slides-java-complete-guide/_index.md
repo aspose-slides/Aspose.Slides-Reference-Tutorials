@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Sunumları ayarlamaktan resim ve şekil eklemeye kadar Java için Aspose.Slides'ı nasıl ustalaşacağınızı öğrenin. Sağlam sunum yönetimi çözümleri arayan Java geliştiricileri için mükemmeldir."
-"title": "Java için Aspose.Slides&#58; Java Uygulamalarında Sunum Oluşturma ve Slayt Yönetiminde Ustalaşma"
+"title": "Java için Aspose.Slides: Java Uygulamalarında Sunum Oluşturma ve Slayt Yönetiminde Ustalaşma"
 "url": "/tr/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

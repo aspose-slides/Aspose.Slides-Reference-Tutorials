@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo và định dạng AutoShape trong bản trình bày PowerPoint bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm cách thêm hình dạng, định dạng văn bản và các ứng dụng thực tế."
-"title": "Tạo và định dạng AutoShape trong PowerPoint với Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tạo và định dạng AutoShape trong PowerPoint với Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

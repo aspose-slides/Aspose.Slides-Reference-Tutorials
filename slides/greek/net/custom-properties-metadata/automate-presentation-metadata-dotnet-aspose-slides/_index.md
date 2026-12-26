@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Μάθετε πώς να αυτοματοποιείτε την ενημέρωση μεταδεδομένων σε παρουσιάσεις PowerPoint χρησιμοποιώντας .NET και Aspose.Slides. Βελτιστοποιήστε τη ροή εργασίας σας με συνεπείς ιδιότητες εγγράφου."
-"title": "Αυτοματοποιήστε τα μεταδεδομένα του PowerPoint με .NET & Aspose.Slides&#58; Οδηγός βήμα προς βήμα"
+"title": "Αυτοματοποιήστε τα μεταδεδομένα του PowerPoint με .NET & Aspose.Slides: Οδηγός βήμα προς βήμα"
 "url": "/el/net/custom-properties-metadata/automate-presentation-metadata-dotnet-aspose-slides/"
 "weight": 1
 ---

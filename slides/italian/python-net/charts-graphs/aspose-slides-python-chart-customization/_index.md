@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come ottimizzare i grafici di PowerPoint nascondendo gli elementi non necessari e personalizzando gli stili delle serie con Aspose.Slides per Python. Migliora la chiarezza e l'estetica delle tue presentazioni."
-"title": "Migliora i grafici di PowerPoint con Python&#58; nascondi le informazioni e assegna uno stile alle serie usando Aspose.Slides"
+"title": "Migliora i grafici di PowerPoint con Python: nascondi le informazioni e assegna uno stile alle serie usando Aspose.Slides"
 "url": "/it/python-net/charts-graphs/aspose-slides-python-chart-customization/"
 "weight": 1
 ---

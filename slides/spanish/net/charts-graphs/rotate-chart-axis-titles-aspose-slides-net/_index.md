@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a rotar los títulos de los ejes de los gráficos en PowerPoint con Aspose.Slides para .NET. Esta guía ofrece un tutorial paso a paso con ejemplos de código y aplicaciones prácticas."
-"title": "Girar los títulos de los ejes de un gráfico en PowerPoint con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Girar los títulos de los ejes de un gráfico en PowerPoint con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

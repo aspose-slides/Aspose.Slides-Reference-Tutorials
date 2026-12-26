@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u de beveiliging van PowerPoint kunt controleren met Aspose.Slides voor .NET. Ontdek technieken om de schrijf- en openbeveiliging in PPT-bestanden efficiënt te controleren."
-"title": "Controleer PPT-beveiliging met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Controleer PPT-beveiliging met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/security-protection/check-ppt-protection-aspose-slidess-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je grote videobestanden naadloos in PowerPoint-presentaties kunt insluiten met Aspose.Slides voor .NET. Deze handleiding behandelt alle stappen, van installatie tot implementatie."
-"title": "Hoe u grote video's in PowerPoint kunt insluiten met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u grote video's in PowerPoint kunt insluiten met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-multimedia/embed-large-videos-aspose-slides-net/"
 "weight": 1
 ---

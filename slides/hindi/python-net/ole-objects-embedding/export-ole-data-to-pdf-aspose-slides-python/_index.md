@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि एम्बेडेड ऑब्जेक्ट्स वाले PowerPoint प्रेजेंटेशन को PDF में कैसे कन्वर्ट करें, जबकि विवरणों को सुरक्षित रखें, इसके लिए Python के लिए Aspose.Slides का उपयोग करें। OLE डेटा को प्रभावी ढंग से प्रबंधित करने के लिए इस व्यापक गाइड का पालन करें।"
-"title": "पायथन में Aspose.Slides का उपयोग करके OLE डेटा को PDF में निर्यात करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "पायथन में Aspose.Slides का उपयोग करके OLE डेटा को PDF में निर्यात करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/python-net/ole-objects-embedding/export-ole-data-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar presentaciones de PowerPoint con Aspose.Slides para .NET. Mejore sus habilidades para cargar, guardar y manipular formas SmartArt."
-"title": "Domine la automatización de PowerPoint .NET con Aspose.Slides&#58; una guía completa"
+"title": "Domine la automatización de PowerPoint .NET con Aspose.Slides: una guía completa"
 "url": "/es/net/vba-macros-automation/master-net-powerpoint-automation-aspose-slides/"
 "weight": 1
 ---

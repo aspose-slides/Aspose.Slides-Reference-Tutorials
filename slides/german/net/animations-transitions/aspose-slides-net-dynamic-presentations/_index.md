@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie Präsentationen programmgesteuert mit Aspose.Slides für .NET verbessern können, wobei der Schwerpunkt auf dem Hinzufügen von Folien und dem Zoomen von Abschnitten liegt."
-"title": "Dynamische Präsentationen mit Aspose.Slides&#58; Hinzufügen von Folien und Zoom in .NET"
+"title": "Dynamische Präsentationen mit Aspose.Slides: Hinzufügen von Folien und Zoom in .NET"
 "url": "/de/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

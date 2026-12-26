@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 굵게, 기울임꼴, 색상 등의 텍스트 글꼴 속성을 설정하는 방법을 알아보세요. 강력한 사용자 지정 기술로 슬라이드를 더욱 돋보이게 하세요."
-"title": "Python용 Aspose.Slides 마스터하기&#58; PowerPoint 프레젠테이션에서 텍스트 글꼴 속성을 설정하는 방법"
+"title": "Python용 Aspose.Slides 마스터하기: PowerPoint 프레젠테이션에서 텍스트 글꼴 속성을 설정하는 방법"
 "url": "/ko/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je lettertypemappen beheert en vindt met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe lettertypemappen in Python op te halen met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Hoe lettertypemappen in Python op te halen met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/advanced-text-processing/retrieve-font-folders-aspose-slides-python/"
 "weight": 1
 ---

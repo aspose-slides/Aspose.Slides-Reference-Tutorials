@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du roterar diagramaxeltitlar i PowerPoint med Aspose.Slides för .NET. Den här guiden ger en steg-för-steg-handledning med kodexempel och verkliga tillämpningar."
-"title": "Rotera diagramaxeltitlar i PowerPoint med hjälp av Aspose.Slides för .NET &#5; En steg-för-steg-guide"
+"title": "Rotera diagramaxeltitlar i PowerPoint med hjälp av Aspose.Slides för .NET: En steg-för-steg-guide"
 "url": "/sv/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

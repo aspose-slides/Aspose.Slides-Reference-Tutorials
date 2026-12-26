@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Creation with Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Master Presentation Creation with Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to create and customize presentations using Aspose.Slides for Python. This guide covers slide backgrounds, sections, and zoom frames."
 date: "2025-04-23"
 weight: 1

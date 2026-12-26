@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, tải tệp PPTX và quản lý tài nguyên hiệu quả."
-"title": "Làm chủ tự động hóa PowerPoint với Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Làm chủ tự động hóa PowerPoint với Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/getting-started/mastering-presentation-loading-aspose-slides-java/"
 "weight": 1
 ---

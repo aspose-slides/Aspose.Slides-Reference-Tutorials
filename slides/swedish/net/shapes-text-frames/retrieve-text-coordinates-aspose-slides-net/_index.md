@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du automatiserar PowerPoint-presentationer genom att hämta textkoordinater med Aspose.Slides för .NET. Den här guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Hur man hämtar koordinater för textdelar med hjälp av Aspose.Slides .NET &#5; En omfattande guide"
+"title": "Hur man hämtar koordinater för textdelar med hjälp av Aspose.Slides .NET: En omfattande guide"
 "url": "/sv/net/shapes-text-frames/retrieve-text-coordinates-aspose-slides-net/"
 "weight": 1
 ---

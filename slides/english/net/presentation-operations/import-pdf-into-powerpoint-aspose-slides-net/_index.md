@@ -1,5 +1,5 @@
 ---
-title: "How to Import a PDF into PowerPoint Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Import a PDF into PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently convert PDFs into PowerPoint presentations using Aspose.Slides for .NET. This guide covers setup, implementation, and performance tips."
 date: "2025-04-15"
 weight: 1

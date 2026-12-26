@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint với macro VBA bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, thêm mô-đun và lưu bài thuyết trình hỗ trợ macro của bạn."
-"title": "Cách Thêm Macro VBA Vào PowerPoint Sử Dụng Aspose.Slides .NET&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Macro VBA Vào PowerPoint Sử Dụng Aspose.Slides .NET: Hướng Dẫn Từng Bước"
 "url": "/vi/net/vba-macros-automation/add-vbamacros-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

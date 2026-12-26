@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在簡報中有效新增多個空白投影片。簡化幻燈片管理並提高工作效率。"
-"title": "如何使用 Aspose.Slides Java&#58; 新增多個空白幻燈片綜合指南"
+"title": "如何使用 Aspose.Slides Java: 新增多個空白幻燈片綜合指南"
 "url": "/zh-hant/java/slide-management/aspose-slides-java-add-empty-slides/"
 "weight": 1
 ---

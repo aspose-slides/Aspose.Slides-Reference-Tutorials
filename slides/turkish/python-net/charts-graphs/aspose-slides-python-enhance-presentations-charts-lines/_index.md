@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarınızı grafikler ve özel çizgilerle nasıl geliştireceğinizi öğrenin. Etkili sunum iyileştirmeleri için bu adım adım kılavuzu izleyin."
-"title": "PowerPoint Sunumlarını Geliştirin&#58; Aspose.Slides Python Kullanarak Grafikler ve Özel Çizgiler Ekleyin"
+"title": "PowerPoint Sunumlarını Geliştirin: Aspose.Slides Python Kullanarak Grafikler ve Özel Çizgiler Ekleyin"
 "url": "/tr/python-net/charts-graphs/aspose-slides-python-enhance-presentations-charts-lines/"
 "weight": 1
 ---

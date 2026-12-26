@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u afbeeldingen naadloos kunt integreren in uw PowerPoint-presentaties met Aspose.Slides en C#. Verrijk dia's effectief met visuele elementen."
-"title": "Afbeeldingen laden in Aspose.Slides met C#&#58; een stapsgewijze handleiding voor .NET-ontwikkelaars"
+"title": "Afbeeldingen laden in Aspose.Slides met C#: een stapsgewijze handleiding voor .NET-ontwikkelaars"
 "url": "/nl/net/images-multimedia/aspose-slides-csharp-image-loading-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à accéder par programmation aux nœuds enfants dans SmartArt avec Aspose.Slides pour Java. Améliorez vos compétences en automatisation de présentations et en extraction de données."
-"title": "Accéder aux nœuds enfants SmartArt avec Aspose.Slides pour Java &#58; un guide étape par étape"
+"title": "Accéder aux nœuds enfants SmartArt avec Aspose.Slides pour Java: un guide étape par étape"
 "url": "/fr/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

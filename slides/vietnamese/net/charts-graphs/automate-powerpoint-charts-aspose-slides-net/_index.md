@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động hóa thao tác biểu đồ PowerPoint bằng Aspose.Slides cho .NET, tiết kiệm thời gian và giảm lỗi trong bài thuyết trình."
-"title": "Tự động hóa biểu đồ PowerPoint bằng Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa biểu đồ PowerPoint bằng Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/automate-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

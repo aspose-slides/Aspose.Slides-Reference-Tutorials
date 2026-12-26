@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naucz się animować wykresy w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, manipulację wykresami i aplikację animacji."
-"title": "Opanuj animację wykresów PowerPoint za pomocą Aspose.Slides dla .NET&#58; Podręcznik programisty"
+"title": "Opanuj animację wykresów PowerPoint za pomocą Aspose.Slides dla .NET: Podręcznik programisty"
 "url": "/pl/net/charts-graphs/animate-powerpoint-charts-asposeslides-net/"
 "weight": 1
 ---

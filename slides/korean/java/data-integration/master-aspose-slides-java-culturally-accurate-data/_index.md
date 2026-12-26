@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides Java를 사용하여 선호하는 문화를 설정하고 프레젠테이션에서 스프레드시트 수식을 정확하게 계산하는 방법을 알아보세요. 문화적으로 정확한 계산으로 데이터 기반 프레젠테이션을 더욱 향상시켜 보세요."
-"title": "문화적으로 정확한 데이터를 위한 Aspose.Slides Java 마스터링&#58; 종합 가이드"
+"title": "문화적으로 정확한 데이터를 위한 Aspose.Slides Java 마스터링: 종합 가이드"
 "url": "/ko/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak zintegrować i używać Aspose.Slides for .NET, aby dodawać do prezentacji niesamowite efekty obrotu 3D, zwiększając atrakcyjność wizualną i zaangażowanie użytkowników."
-"title": "Opanuj efekty prezentacji 3D dzięki Aspose.Slides .NET&#58; Ulepsz swoje slajdy dzięki oszałamiającym obrotom 3D"
+"title": "Opanuj efekty prezentacji 3D dzięki Aspose.Slides .NET: Ulepsz swoje slajdy dzięki oszałamiającym obrotom 3D"
 "url": "/pl/net/animations-transitions/aspose-slides-net-3d-presentation-effects/"
 "weight": 1
 ---

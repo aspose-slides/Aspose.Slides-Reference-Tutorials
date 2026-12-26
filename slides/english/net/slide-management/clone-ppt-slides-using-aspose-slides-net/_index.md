@@ -1,5 +1,5 @@
 ---
-title: "Clone PowerPoint Slides with Aspose.Slides .NET&#58; A Comprehensive Guide for Slide Management"
+title: "Clone PowerPoint Slides with Aspose.Slides .NET: A Comprehensive Guide for Slide Management"
 description: "Learn how to clone slides using Aspose.Slides for .NET. Master presentation manipulation and improve productivity in slide management."
 date: "2025-04-16"
 weight: 1

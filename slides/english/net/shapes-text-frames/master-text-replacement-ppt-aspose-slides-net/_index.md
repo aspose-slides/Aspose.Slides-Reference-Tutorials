@@ -1,5 +1,5 @@
 ---
-title: "Master Text Replacement in PowerPoint with Aspose.Slides .NET&#58; A Complete Guide to Using Callbacks for Tracking"
+title: "Master Text Replacement in PowerPoint with Aspose.Slides .NET: A Complete Guide to Using Callbacks for Tracking"
 description: "Learn how to efficiently manage text replacements in PowerPoint presentations using Aspose.Slides for .NET, with a focus on callback implementation for tracking changes."
 date: "2025-04-16"
 weight: 1

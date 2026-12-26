@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके प्रोग्रामेटिक रूप से गतिशील PowerPoint प्रस्तुतियाँ बनाना सीखें। यह मार्गदर्शिका सेटअप, आकार में बदलाव और पहुँच-योग्यता सुविधाओं को कवर करती है।"
-"title": "Aspose.Slides for Java में मास्टर शेप मैनिपुलेशन&#58; डायनामिक प्रेजेंटेशन क्रिएशन के लिए एक व्यापक गाइड"
+"title": "Aspose.Slides for Java में मास्टर शेप मैनिपुलेशन: डायनामिक प्रेजेंटेशन क्रिएशन के लिए एक व्यापक गाइड"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-shape-manipulation-guide/"
 "weight": 1
 ---

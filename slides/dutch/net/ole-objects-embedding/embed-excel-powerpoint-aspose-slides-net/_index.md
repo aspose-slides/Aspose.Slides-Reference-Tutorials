@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u Excel-spreadsheets naadloos in PowerPoint-presentaties kunt integreren met Aspose.Slides voor .NET. Volg deze gedetailleerde handleiding om uw diavoorstellingen te verbeteren."
-"title": "Excel insluiten in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Excel insluiten in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

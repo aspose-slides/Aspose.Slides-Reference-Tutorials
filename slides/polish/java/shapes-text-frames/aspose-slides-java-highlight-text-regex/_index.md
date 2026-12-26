@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naucz się automatyzować wyróżnianie tekstu w prezentacjach PowerPoint za pomocą Aspose.Slides Java i regex. Ten przewodnik obejmuje ładowanie, kompilowanie wzorców, stosowanie wyróżnień i zapisywanie plików."
-"title": "Opanowanie Aspose.Slides Java&#58; Podświetlanie tekstu w programie PowerPoint za pomocą wyrażeń regularnych"
+"title": "Opanowanie Aspose.Slides Java: Podświetlanie tekstu w programie PowerPoint za pomocą wyrażeń regularnych"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

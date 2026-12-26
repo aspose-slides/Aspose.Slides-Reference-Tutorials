@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động hóa và sắp xếp hợp lý các bài thuyết trình PowerPoint của bạn bằng cách sửa đổi đồ họa SmartArt bằng thư viện Aspose.Slides .NET mạnh mẽ."
-"title": "Tự động hóa việc sửa đổi PowerPoint SmartArt với Aspose.Slides .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tự động hóa việc sửa đổi PowerPoint SmartArt với Aspose.Slides .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/smart-art-diagrams/master-powerpoint-smartart-aspose-slides-net/"
 "weight": 1
 ---

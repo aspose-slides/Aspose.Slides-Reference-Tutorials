@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Cells 和 Aspose.Slides for .NET 將 Excel 電子表格轉換為高品質的 PowerPoint 簡報。立即簡化您的資料整合流程。"
-"title": "Excel 到 PowerPoint 轉換&#58; Aspose.Slides & Cells for .NET集成"
+"title": "Excel 到 PowerPoint 轉換: Aspose.Slides & Cells for .NET集成"
 "url": "/zh-hant/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

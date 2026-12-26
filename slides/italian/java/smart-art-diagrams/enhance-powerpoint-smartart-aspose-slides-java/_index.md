@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come creare e personalizzare diagrammi SmartArt nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Questa guida illustra la configurazione, la personalizzazione e il salvataggio del lavoro con applicazioni pratiche."
-"title": "Migliorare i diagrammi SmartArt di PowerPoint utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Migliorare i diagrammi SmartArt di PowerPoint utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/smart-art-diagrams/enhance-powerpoint-smartart-aspose-slides-java/"
 "weight": 1
 ---

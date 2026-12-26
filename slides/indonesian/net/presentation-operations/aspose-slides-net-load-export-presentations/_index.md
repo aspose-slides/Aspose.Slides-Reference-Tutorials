@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menggunakan Aspose.Slides for .NET untuk mengelola presentasi dengan font khusus, membuat gambar mini, dan mengekspor ke PDF/XPS. Ideal untuk memastikan konsistensi di seluruh platform."
-"title": "Kuasai Aspose.Slides .NET&#58; Muat dan Ekspor Presentasi Secara Efisien dengan Font Kustom"
+"title": "Kuasai Aspose.Slides .NET: Muat dan Ekspor Presentasi Secara Efisien dengan Font Kustom"
 "url": "/id/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách sao chép slide và quản lý bài thuyết trình hiệu quả bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, kỹ thuật sao chép và ứng dụng thực tế."
-"title": "Làm chủ Slide Cloning trong Java với Aspose.Slides&#58; Hướng dẫn toàn diện để quản lý bài thuyết trình hiệu quả"
+"title": "Làm chủ Slide Cloning trong Java với Aspose.Slides: Hướng dẫn toàn diện để quản lý bài thuyết trình hiệu quả"
 "url": "/vi/java/slide-management/aspose-slides-java-slide-cloning-management/"
 "weight": 1
 ---

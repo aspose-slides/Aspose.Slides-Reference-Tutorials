@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Μάθετε πώς να μετατρέπετε παρουσιάσεις PowerPoint σε μορφή XML με το Aspose.Slides για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, τα βήματα μετατροπής και τις πρακτικές εφαρμογές."
-"title": "Μετατροπή PowerPoint σε XML χρησιμοποιώντας το Aspose.Slides για Java&#58; Ένας πλήρης οδηγός"
+"title": "Μετατροπή PowerPoint σε XML χρησιμοποιώντας το Aspose.Slides για Java: Ένας πλήρης οδηγός"
 "url": "/el/java/presentation-operations/convert-ppt-to-xml-aspose-slides-java/"
 "weight": 1
 ---

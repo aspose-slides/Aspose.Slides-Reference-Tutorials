@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à maîtriser la mise en page de diapositives PowerPoint avec Aspose.Slides pour Python grâce à ce guide complet. Améliorez vos présentations sans effort."
-"title": "Maîtriser les présentations PowerPoint avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Maîtriser les présentations PowerPoint avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

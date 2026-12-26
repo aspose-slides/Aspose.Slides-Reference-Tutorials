@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile Excel elektronik tablolarını PowerPoint sunumlarına sorunsuz bir şekilde nasıl yerleştireceğinizi öğrenin. Slayt gösterilerinizi geliştirmek için bu ayrıntılı kılavuzu izleyin."
-"title": "Aspose.Slides for .NET kullanarak Excel'i PowerPoint'e yerleştirin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET kullanarak Excel'i PowerPoint'e yerleştirin: Adım Adım Kılavuz"
 "url": "/tr/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

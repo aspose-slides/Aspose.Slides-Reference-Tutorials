@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 建立數學表達式並將其匯出為 MathML。使用動態數學功能增強您的簡報。"
-"title": "如何使用 Aspose.Slides for Java 匯出 MathML&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Java 匯出 MathML:逐步指南"
 "url": "/zh-hant/java/export-conversion/aspose-slides-java-mathml-export/"
 "weight": 1
 ---

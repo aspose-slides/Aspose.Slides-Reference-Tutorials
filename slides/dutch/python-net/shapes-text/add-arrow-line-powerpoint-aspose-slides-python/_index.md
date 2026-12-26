@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je pijlvormige lijnen toevoegt in PowerPoint met Aspose.Slides voor Python. Deze handleiding behandelt aanpassingsopties voor stijlen, kleuren en meer."
-"title": "Pijllijn toevoegen aan PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Pijllijn toevoegen aan PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

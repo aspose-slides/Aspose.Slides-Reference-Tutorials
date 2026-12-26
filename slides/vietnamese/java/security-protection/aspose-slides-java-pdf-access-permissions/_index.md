@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách bảo mật tệp PDF của bạn bằng Aspose.Slides for Java. Hướng dẫn này bao gồm cách thiết lập bảo vệ bằng mật khẩu và quyền truy cập hiệu quả."
-"title": "Cách bảo mật tệp PDF bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện về quyền truy cập"
+"title": "Cách bảo mật tệp PDF bằng Aspose.Slides cho Java: Hướng dẫn toàn diện về quyền truy cập"
 "url": "/vi/java/security-protection/aspose-slides-java-pdf-access-permissions/"
 "weight": 1
 ---

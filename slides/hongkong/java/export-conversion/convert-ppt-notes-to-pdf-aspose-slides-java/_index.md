@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 輕鬆地將 PowerPoint 投影片註解轉換為 PDF。透過本逐步指南簡化您的工作流程。"
-"title": "使用 Aspose.Slides Java&#58; 將 PowerPoint 筆記轉換為 PDF綜合指南"
+"title": "使用 Aspose.Slides Java: 將 PowerPoint 筆記轉換為 PDF綜合指南"
 "url": "/zh-hant/java/export-conversion/convert-ppt-notes-to-pdf-aspose-slides-java/"
 "weight": 1
 ---

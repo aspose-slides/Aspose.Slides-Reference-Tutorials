@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Học cách tự động hóa và nâng cao quy trình tạo bài thuyết trình của bạn bằng Aspose.Slides for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập thư mục đến lưu bài thuyết trình."
-"title": "Làm chủ việc tạo Slide với Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc tạo Slide với Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/slide-management/mastering-slide-creation-aspose-slides-java/"
 "weight": 1
 ---

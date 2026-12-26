@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python을 사용하여 차트에 다양한 추세선을 추가하여 프레젠테이션을 더욱 풍성하게 만드는 방법을 알아보세요. 이 단계별 가이드를 따라 데이터 기반의 역동적인 슬라이드를 만들어 보세요."
-"title": "Python용 Aspose.Slides 마스터하기&#58; 프레젠테이션 차트에 추세선 추가하기"
+"title": "Python용 Aspose.Slides 마스터하기: 프레젠테이션 차트에 추세선 추가하기"
 "url": "/ko/python-net/charts-graphs/aspose-slides-python-trend-lines-charts/"
 "weight": 1
 ---

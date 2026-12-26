@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides का उपयोग करके जावा में स्लाइड मैनिपुलेशन में महारत हासिल करना सीखें। सेटअप से लेकर उन्नत तकनीकों तक, अपने प्रेजेंटेशन कौशल को सहजता से बढ़ाएँ।"
-"title": "Aspose.Slides for Java&#58; मास्टर स्लाइड मैनिपुलेशन तकनीक"
+"title": "Aspose.Slides for Java: मास्टर स्लाइड मैनिपुलेशन तकनीक"
 "url": "/hi/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

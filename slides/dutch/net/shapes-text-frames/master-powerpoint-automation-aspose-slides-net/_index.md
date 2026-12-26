@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u PowerPoint-taken kunt automatiseren met Aspose.Slides .NET. Maak eenvoudig mappen, presentaties en voeg vormen met schaduweffecten toe."
-"title": "Automatiseer PowerPoint-creatie met Aspose.Slides .NET&#58; mappen, presentaties en vormen met schaduwen"
+"title": "Automatiseer PowerPoint-creatie met Aspose.Slides .NET: mappen, presentaties en vormen met schaduwen"
 "url": "/nl/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

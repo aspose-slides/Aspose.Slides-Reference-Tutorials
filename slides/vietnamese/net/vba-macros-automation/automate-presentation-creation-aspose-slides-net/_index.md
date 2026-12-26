@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET, tiết kiệm thời gian và đảm bảo tính nhất quán trong toàn tổ chức của bạn."
-"title": "Tự động tạo bản trình bày PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Tự động tạo bản trình bày PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/vba-macros-automation/automate-presentation-creation-aspose-slides-net/"
 "weight": 1
 ---

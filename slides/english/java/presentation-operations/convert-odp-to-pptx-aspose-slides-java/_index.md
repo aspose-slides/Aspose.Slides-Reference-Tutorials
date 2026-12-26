@@ -1,5 +1,5 @@
 ---
-title: "Convert ODP to PPTX with Aspose.Slides Java&#58; Step-by-Step Guide for Developers"
+title: "Convert ODP to PPTX with Aspose.Slides Java: Step-by-Step Guide for Developers"
 description: "Learn how to convert OpenDocument Presentation files (.odp) into PowerPoint presentations (.pptx) using Aspose.Slides for Java. This guide provides a comprehensive walkthrough and practical tips for developers."
 date: "2025-04-17"
 weight: 1

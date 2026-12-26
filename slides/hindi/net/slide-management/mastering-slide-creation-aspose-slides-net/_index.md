@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": ".NET के लिए Aspose.Slides का उपयोग करके स्लाइडों पर कुशलतापूर्वक पाठ जोड़ना और अनुकूलित करना सीखें, समय की बचत करते हुए अपनी प्रस्तुतियों को बेहतर बनाएं।"
-"title": "स्लाइड निर्माण में महारत हासिल करें&#58; Aspose.Slides for .NET के साथ .NET स्लाइड में टेक्स्ट जोड़ें और अनुकूलित करें"
+"title": "स्लाइड निर्माण में महारत हासिल करें: Aspose.Slides for .NET के साथ .NET स्लाइड में टेक्स्ट जोड़ें और अनुकूलित करें"
 "url": "/hi/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

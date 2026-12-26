@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengkloning bentuk antar slide dalam presentasi PowerPoint secara efisien menggunakan Aspose.Slides for .NET. Sederhanakan alur kerja Anda dengan panduan pengembang terperinci ini."
-"title": "Menguasai Pengklonan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Pengembang"
+"title": "Menguasai Pengklonan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Pengembang"
 "url": "/id/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

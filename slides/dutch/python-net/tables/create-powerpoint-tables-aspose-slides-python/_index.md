@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je PowerPoint-tabellen maakt met Aspose.Slides voor Python. Deze stapsgewijze handleiding vereenvoudigt het proces en zorgt voor consistentie in je presentaties."
-"title": "PowerPoint-tabellen maken met Aspose.Slides en Python&#58; een stapsgewijze handleiding"
+"title": "PowerPoint-tabellen maken met Aspose.Slides en Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/tables/create-powerpoint-tables-aspose-slides-python/"
 "weight": 1
 ---

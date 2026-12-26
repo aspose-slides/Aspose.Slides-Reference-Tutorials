@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je Aspose.Slides voor Java gebruikt om mappen te creëren, presentaties te instantiëren en vormen zoals ellipsen efficiënt op te maken. Perfect voor softwareontwikkelaars die het maken van presentaties willen automatiseren."
-"title": "Vormen maken en opmaken in Java met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Vormen maken en opmaken in Java met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/create-format-shapes-aspose-slides-java/"
 "weight": 1
 ---

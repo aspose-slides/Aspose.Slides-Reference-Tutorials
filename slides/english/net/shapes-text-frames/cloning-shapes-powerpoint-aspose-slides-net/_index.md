@@ -1,5 +1,5 @@
 ---
-title: "Master Shape Cloning in PowerPoint Using Aspose.Slides for .NET&#58; A Developer's Guide"
+title: "Master Shape Cloning in PowerPoint Using Aspose.Slides for .NET: A Developer's Guide"
 description: "Learn how to efficiently clone shapes between slides in PowerPoint presentations using Aspose.Slides for .NET. Streamline your workflow with this detailed developer guide."
 date: "2025-04-15"
 weight: 1

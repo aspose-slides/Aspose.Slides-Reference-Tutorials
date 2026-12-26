@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar la alineación de formas en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía explica la gestión eficiente de formas de diapositivas y grupos."
-"title": "Alineación de formas maestras en PowerPoint con Aspose.Slides para .NET&#58; Guía para desarrolladores"
+"title": "Alineación de formas maestras en PowerPoint con Aspose.Slides para .NET: Guía para desarrolladores"
 "url": "/es/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

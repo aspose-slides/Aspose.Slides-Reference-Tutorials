@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u de iteratie van vormen in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, vormidentificatie en praktische toepassingen."
-"title": "Automatiseer PowerPoint-vormiteratie met Aspose.Slides .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Automatiseer PowerPoint-vormiteratie met Aspose.Slides .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/shapes-text-frames/iterate-over-presentation-shapes-aspose-slides-net/"
 "weight": 1
 ---

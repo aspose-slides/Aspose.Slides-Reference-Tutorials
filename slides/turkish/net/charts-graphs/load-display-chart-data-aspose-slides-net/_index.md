@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında grafik veri noktalarını programlı olarak yüklemeyi, erişmeyi ve görüntülemeyi öğrenin. Bu kılavuz, kurulum, ayar ve kod örneklerini kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak Grafik Verilerini Yükleme ve Görüntüleme Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak Grafik Verilerini Yükleme ve Görüntüleme Kapsamlı Bir Kılavuz"
 "url": "/tr/net/charts-graphs/load-display-chart-data-aspose-slides-net/"
 "weight": 1
 ---

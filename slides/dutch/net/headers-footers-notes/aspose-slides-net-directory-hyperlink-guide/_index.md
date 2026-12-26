@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor .NET, inclusief directory-instelling en hyperlinkbeheer."
-"title": "Aspose.Slides .NET&#58; de functionaliteit van directory's en hyperlinks in presentaties beheersen"
+"title": "Aspose.Slides .NET: de functionaliteit van directory's en hyperlinks in presentaties beheersen"
 "url": "/nl/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

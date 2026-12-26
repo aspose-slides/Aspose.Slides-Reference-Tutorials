@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak efektywnie klonować kształty między slajdami prezentacji PowerPoint za pomocą Aspose.Slides for .NET. Usprawnij swój przepływ pracy dzięki temu szczegółowemu przewodnikowi dla programistów."
-"title": "Klonowanie kształtu głównego w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET&#58; Podręcznik programisty"
+"title": "Klonowanie kształtu głównego w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET: Podręcznik programisty"
 "url": "/pl/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

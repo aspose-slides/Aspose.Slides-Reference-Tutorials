@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come personalizzare gli angoli di rotazione del testo nelle diapositive di PowerPoint utilizzando Aspose.Slides per Python. Questa guida include installazione, esempi di codice e applicazioni pratiche."
-"title": "Come ruotare le cornici di testo in PowerPoint usando Aspose.Slides per Python&#58; una guida passo passo"
+"title": "Come ruotare le cornici di testo in PowerPoint usando Aspose.Slides per Python: una guida passo passo"
 "url": "/it/python-net/shapes-text/custom-text-rotation-aspose-slides-python/"
 "weight": 1
 ---

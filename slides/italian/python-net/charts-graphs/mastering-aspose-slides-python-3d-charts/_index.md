@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come creare e personalizzare grafici 3D utilizzando Aspose.Slides con Python. Questo tutorial tratta la configurazione, la personalizzazione dei grafici, la gestione dei dati e altro ancora."
-"title": "Padroneggiare Aspose.Slides in Python&#58; creare e personalizzare grafici 3D per presentazioni dinamiche"
+"title": "Padroneggiare Aspose.Slides in Python: creare e personalizzare grafici 3D per presentazioni dinamiche"
 "url": "/it/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

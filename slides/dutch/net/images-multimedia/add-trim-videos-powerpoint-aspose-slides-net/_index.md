@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je naadloos video's kunt toevoegen en bijsnijden in PowerPoint-presentaties met Aspose.Slides voor .NET. Deze handleiding behandelt alles van installatie tot praktische toepassingen."
-"title": "Video's toevoegen en bijsnijden in PowerPoint met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Video's toevoegen en bijsnijden in PowerPoint met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/images-multimedia/add-trim-videos-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

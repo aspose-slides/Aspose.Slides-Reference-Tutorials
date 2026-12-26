@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak nastavit výchozí písma v prezentacích PowerPointu pomocí Aspose.Slides pro Javu a jak je pomocí tohoto komplexního průvodce převést do různých formátů, jako jsou PDF a XPS."
-"title": "Zvládnutí Aspose.Slides v Javě&#58; Nastavení výchozích písem a převod prezentací"
+"title": "Zvládnutí Aspose.Slides v Javě: Nastavení výchozích písem a převod prezentací"
 "url": "/cs/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

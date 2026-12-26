@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách nhúng hình ảnh liền mạch vào các ô bảng trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Cải thiện các slide của bạn bằng hướng dẫn đơn giản này."
-"title": "Cách nhúng hình ảnh vào ô bảng PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách nhúng hình ảnh vào ô bảng PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/tables/embedding-images-in-table-cells-aspose-slides-net/"
 "weight": 1
 ---

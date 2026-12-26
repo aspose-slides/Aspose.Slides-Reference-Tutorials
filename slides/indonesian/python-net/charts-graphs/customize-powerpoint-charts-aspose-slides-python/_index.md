@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara menyesuaikan legenda bagan dan sumbu vertikal di PowerPoint menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan visualisasi data yang disesuaikan."
-"title": "Sesuaikan Bagan PowerPoint dengan Aspose.Slides untuk Python&#58; Sesuaikan Legenda dan Sumbu"
+"title": "Sesuaikan Bagan PowerPoint dengan Aspose.Slides untuk Python: Sesuaikan Legenda dan Sumbu"
 "url": "/id/python-net/charts-graphs/customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

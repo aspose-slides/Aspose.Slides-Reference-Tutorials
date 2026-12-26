@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du automatiserar PowerPoint-diagramhantering med Aspose.Slides för .NET, vilket sparar tid och minskar fel i presentationer."
-"title": "Automatisera PowerPoint-diagram med Aspose.Slides .NET &#5; En omfattande guide"
+"title": "Automatisera PowerPoint-diagram med Aspose.Slides .NET: En omfattande guide"
 "url": "/sv/net/charts-graphs/automate-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

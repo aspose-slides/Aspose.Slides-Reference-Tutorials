@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как автоматизировать создание слайдов и манипуляцию формами с помощью Aspose.Slides для Java. Оптимизируйте свои презентации с помощью мощных примеров кода Java."
-"title": "Aspose.Slides for Java&#58; Добавление и изменение фигур в слайдах PowerPoint"
+"title": "Aspose.Slides for Java: Добавление и изменение фигур в слайдах PowerPoint"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "透過我們的綜合指南學習如何在 Aspose.Slides for .NET 中實現字體回退。使用自訂後備規則確保跨平台的文件渲染一致。"
-"title": "在 Aspose.Slides for .NET 中實作字體回退&#58;綜合指南"
+"title": "在 Aspose.Slides for .NET 中實作字體回退:綜合指南"
 "url": "/zh-hant/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

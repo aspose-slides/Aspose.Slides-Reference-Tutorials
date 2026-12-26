@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 슬라이드 배경을 변경하는 방법을 알아보세요. 이 가이드를 따라 슬라이드의 시각적 효과를 효율적으로 높여 보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 슬라이드 배경색을 설정하는 방법&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 슬라이드 배경색을 설정하는 방법: 종합 가이드"
 "url": "/ko/net/formatting-styles/aspose-slides-dotnet-set-slide-background-color/"
 "weight": 1
 ---

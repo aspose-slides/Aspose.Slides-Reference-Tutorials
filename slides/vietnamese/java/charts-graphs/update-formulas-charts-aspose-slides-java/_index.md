@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách cập nhật công thức trong biểu đồ bằng Aspose.Slides for Java với hướng dẫn từng bước này. Nâng cao khả năng trực quan hóa dữ liệu và tự động tạo báo cáo."
-"title": "Cách cập nhật công thức trong biểu đồ bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách cập nhật công thức trong biểu đồ bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/update-formulas-charts-aspose-slides-java/"
 "weight": 1
 ---

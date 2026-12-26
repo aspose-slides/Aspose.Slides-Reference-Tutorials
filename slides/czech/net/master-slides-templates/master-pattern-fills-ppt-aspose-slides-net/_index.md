@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak vylepšit své prezentace v PowerPointu vyplněním tvarů vlastními vzory pomocí Aspose.Slides pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
-"title": "Výplně vzorů v PowerPointu pomocí Aspose.Slides .NET&#58; Komplexní průvodce pro vývojáře a designéry"
+"title": "Výplně vzorů v PowerPointu pomocí Aspose.Slides .NET: Komplexní průvodce pro vývojáře a designéry"
 "url": "/cs/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

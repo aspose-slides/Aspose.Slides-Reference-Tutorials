@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách kết nối và thêm hình dạng động bằng Aspose.Slides cho .NET. Nâng cao bài thuyết trình của bạn bằng các kết nối hình dạng chính xác."
-"title": "Kết nối các hình dạng trong Aspose.Slides .NET&#58; Kỹ thuật trình bày động"
+"title": "Kết nối các hình dạng trong Aspose.Slides .NET: Kỹ thuật trình bày động"
 "url": "/vi/net/shapes-text-frames/dynamic-presentations-aspose-slides-net-connect-shapes/"
 "weight": 1
 ---

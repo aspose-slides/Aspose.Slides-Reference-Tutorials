@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je complexe wiskundige uitdrukkingen uit presentaties naar LaTeX-formaat converteert met Aspose.Slides voor Python. Stroomlijn je academische en technische schrijfworkflow met deze gedetailleerde tutorial."
-"title": "Exporteer wiskundige uitdrukkingen naar LaTeX met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Exporteer wiskundige uitdrukkingen naar LaTeX met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/math-equations/export-math-paragraphs-latex-asposeslides-python/"
 "weight": 1
 ---

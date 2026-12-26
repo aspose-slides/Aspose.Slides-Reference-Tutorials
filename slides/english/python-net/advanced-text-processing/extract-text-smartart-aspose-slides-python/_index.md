@@ -1,5 +1,5 @@
 ---
-title: "Extract Text from SmartArt in PowerPoint using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Extract Text from SmartArt in PowerPoint using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to extract text from SmartArt graphics in PowerPoint presentations using Aspose.Slides for Python with this detailed guide."
 date: "2025-04-24"
 weight: 1

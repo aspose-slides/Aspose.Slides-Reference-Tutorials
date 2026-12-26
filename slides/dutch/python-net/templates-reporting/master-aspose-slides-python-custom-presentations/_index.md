@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u Aspose.Slides voor Python kunt gebruiken om automatisch dia's te maken, achtergronden aan te passen, secties toe te voegen en zoomkaders te implementeren voor verbeterde navigatie in uw presentatie."
-"title": "Master Aspose.Slides voor Python&#58; automatiseer en pas presentatieslides efficiënt aan"
+"title": "Master Aspose.Slides voor Python: automatiseer en pas presentatieslides efficiënt aan"
 "url": "/nl/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

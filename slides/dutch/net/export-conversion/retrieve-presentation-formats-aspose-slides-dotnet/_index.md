@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u Aspose.Slides voor .NET kunt gebruiken om presentatiebestandsformaten programmatisch te identificeren en te verwerken. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Presentatiebestandsindelingen ophalen met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Presentatiebestandsindelingen ophalen met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/export-conversion/retrieve-presentation-formats-aspose-slides-dotnet/"
 "weight": 1
 ---

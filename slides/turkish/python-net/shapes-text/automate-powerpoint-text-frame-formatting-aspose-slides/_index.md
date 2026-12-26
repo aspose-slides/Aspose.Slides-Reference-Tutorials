@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint'te metin çerçevesi biçimlendirmesini nasıl otomatikleştireceğinizi öğrenin. Adım adım kılavuzumuzla üretkenliği ve hassasiyeti artırın."
-"title": "Aspose.Slides ile PowerPoint Metin Çerçevesi Biçimlendirmesini Otomatikleştirin&#58; Kapsamlı Bir Python Kılavuzu"
+"title": "Aspose.Slides ile PowerPoint Metin Çerçevesi Biçimlendirmesini Otomatikleştirin: Kapsamlı Bir Python Kılavuzu"
 "url": "/tr/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET, bao gồm thiết lập thư mục và quản lý siêu liên kết."
-"title": "Aspose.Slides .NET&#58; Làm chủ chức năng thư mục và siêu liên kết trong bài thuyết trình"
+"title": "Aspose.Slides .NET: Làm chủ chức năng thư mục và siêu liên kết trong bài thuyết trình"
 "url": "/vi/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

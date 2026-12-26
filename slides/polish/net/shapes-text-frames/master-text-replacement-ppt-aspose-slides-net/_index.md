@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak efektywnie zarządzać zamianami tekstu w prezentacjach programu PowerPoint przy użyciu Aspose.Slides for .NET, ze szczególnym uwzględnieniem implementacji wywołań zwrotnych w celu śledzenia zmian."
-"title": "Zastępowanie tekstu głównego w programie PowerPoint za pomocą Aspose.Slides .NET&#58; Kompletny przewodnik po korzystaniu z wywołań zwrotnych do śledzenia"
+"title": "Zastępowanie tekstu głównego w programie PowerPoint za pomocą Aspose.Slides .NET: Kompletny przewodnik po korzystaniu z wywołań zwrotnych do śledzenia"
 "url": "/pl/net/shapes-text-frames/master-text-replacement-ppt-aspose-slides-net/"
 "weight": 1
 ---

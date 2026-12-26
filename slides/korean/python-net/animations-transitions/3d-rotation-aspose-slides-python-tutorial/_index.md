@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션의 도형에 3D 회전 효과를 적용하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 3D 회전 구현하기&#58; 종합 가이드"
+"title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 3D 회전 구현하기: 종합 가이드"
 "url": "/ko/python-net/animations-transitions/3d-rotation-aspose-slides-python-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να τροποποιείτε τις προσαρμογές σχήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει τα πάντα, από την εγκατάσταση έως την προηγμένη προσαρμογή."
-"title": "Τροποποίηση σχημάτων PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Τροποποίηση σχημάτων PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1
 ---

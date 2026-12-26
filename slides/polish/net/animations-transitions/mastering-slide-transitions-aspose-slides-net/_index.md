@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak programowo stosować dynamiczne przejścia slajdów w prezentacjach programu PowerPoint za pomocą Aspose.Slides for .NET, zwiększając atrakcyjność wizualną i spójność."
-"title": "Opanowanie przejść slajdów w programie PowerPoint za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie przejść slajdów w programie PowerPoint za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/animations-transitions/mastering-slide-transitions-aspose-slides-net/"
 "weight": 1
 ---

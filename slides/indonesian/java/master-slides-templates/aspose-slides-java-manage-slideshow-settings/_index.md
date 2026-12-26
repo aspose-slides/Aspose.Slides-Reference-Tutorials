@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengelola pengaturan tayangan slide dengan Aspose.Slides di Java. Konfigurasikan pengaturan waktu slide, klon slide, atur rentang tampilan, dan simpan presentasi secara efektif."
-"title": "Kuasai Aspose.Slides untuk Java&#58; Kelola Pengaturan dan Template Slideshow Secara Efisien"
+"title": "Kuasai Aspose.Slides untuk Java: Kelola Pengaturan dan Template Slideshow Secara Efisien"
 "url": "/id/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

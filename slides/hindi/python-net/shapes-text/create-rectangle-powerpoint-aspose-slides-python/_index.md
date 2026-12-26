@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि Aspose.Slides for Python के साथ PowerPoint प्रस्तुतियों में आयतों के निर्माण को स्वचालित कैसे करें। अपने स्लाइडशो को सहजता से बेहतर बनाएँ।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में एक आयत बनाएं&#58; एक व्यापक गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में एक आयत बनाएं: एक व्यापक गाइड"
 "url": "/hi/python-net/shapes-text/create-rectangle-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

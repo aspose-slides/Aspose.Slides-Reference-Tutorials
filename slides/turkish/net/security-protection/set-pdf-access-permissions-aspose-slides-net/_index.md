@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarından oluşturulan PDF'ler için erişim izinlerini ve parola korumasını nasıl ayarlayacağınızı öğrenin. Belgelerinizi kolaylıkla güvenceye alın."
-"title": "Aspose.Slides for .NET'te PDF Erişim İzinlerini Ayarlayın&#58; Belgelerinizi Güvende Tutun"
+"title": "Aspose.Slides for .NET'te PDF Erişim İzinlerini Ayarlayın: Belgelerinizi Güvende Tutun"
 "url": "/tr/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

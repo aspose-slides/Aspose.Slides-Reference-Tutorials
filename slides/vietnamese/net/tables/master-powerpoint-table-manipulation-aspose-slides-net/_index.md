@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động hóa thao tác bảng trong PowerPoint bằng Aspose.Slides cho .NET, bao gồm các kỹ thuật thiết lập, truy cập và sửa đổi."
-"title": "Tự động hóa thao tác bảng PowerPoint với Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa thao tác bảng PowerPoint với Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables/master-powerpoint-table-manipulation-aspose-slides-net/"
 "weight": 1
 ---

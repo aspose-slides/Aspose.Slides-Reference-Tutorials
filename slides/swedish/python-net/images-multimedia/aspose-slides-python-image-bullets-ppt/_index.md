@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Lär dig hur du lägger till bildpunkter i dina PowerPoint-presentationer med Aspose.Slides för Python. Den här guiden täcker installation, konfiguration och praktiska användningsområden."
-"title": "Aspose.Slides Python&#56; Hur man lägger till bildpunkter i PowerPoint-filer"
+"title": "Aspose.Slides Python: Hur man lägger till bildpunkter i PowerPoint-filer"
 "url": "/sv/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

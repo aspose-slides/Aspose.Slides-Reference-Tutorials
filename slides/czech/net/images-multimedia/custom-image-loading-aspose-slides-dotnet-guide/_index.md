@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak přizpůsobit načítání obrázků v Aspose.Slides pro prezentace v .NET a zajistit tak vizuální integritu a výkon. Objevte osvědčené postupy pro efektivní správu obrázků."
-"title": "Načítání vlastních obrázků pomocí Aspose.Slides pro .NET&#58; Komplexní průvodce správou obrázků v prezentacích"
+"title": "Načítání vlastních obrázků pomocí Aspose.Slides pro .NET: Komplexní průvodce správou obrázků v prezentacích"
 "url": "/cs/net/images-multimedia/custom-image-loading-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

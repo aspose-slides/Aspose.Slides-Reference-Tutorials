@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 無縫修剪 PowerPoint 簡報中的音訊剪輯。透過我們的逐步指南增強您的多媒體內容。"
-"title": "使用 Aspose.Slides for Java 在 PowerPoint 中修剪音訊&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 在 PowerPoint 中修剪音訊:綜合指南"
 "url": "/zh-hant/java/images-multimedia/trim-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

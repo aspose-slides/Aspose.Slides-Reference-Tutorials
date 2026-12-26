@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 有效管理、修改和最佳化 PowerPoint 簡報。探索實例化簡報物件、操作投影片和存取 ActiveX 控制項的技術。"
-"title": "掌握 Aspose.Slides Java&#58;管理與最佳化 PowerPoint 簡報"
+"title": "掌握 Aspose.Slides Java:管理與最佳化 PowerPoint 簡報"
 "url": "/zh-hant/java/slide-management/mastering-aspose-slides-java-presentation-management/"
 "weight": 1
 ---

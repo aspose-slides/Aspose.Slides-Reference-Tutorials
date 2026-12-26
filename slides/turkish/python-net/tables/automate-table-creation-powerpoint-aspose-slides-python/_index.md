@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarında tablo oluşturma ve biçimlendirmeyi nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Python'ı kullanarak PowerPoint'te Tablo Oluşturmayı Otomatikleştirin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python'ı kullanarak PowerPoint'te Tablo Oluşturmayı Otomatikleştirin: Adım Adım Kılavuz"
 "url": "/tr/python-net/tables/automate-table-creation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

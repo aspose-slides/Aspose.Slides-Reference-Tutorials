@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java ile sunum oluşturmayı otomatikleştirmeyi öğrenin. Bu kılavuz, sunumları etkili bir şekilde oluşturmayı, özelleştirmeyi ve kaydetmeyi kapsar."
-"title": "Master Aspose.Slides for Java&#58; PowerPoint Sunumları Oluşturun ve Özelleştirin"
+"title": "Master Aspose.Slides for Java: PowerPoint Sunumları Oluşturun ve Özelleştirin"
 "url": "/tr/java/formatting-styles/master-aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

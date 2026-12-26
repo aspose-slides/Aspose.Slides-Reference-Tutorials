@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come mantenere la coerenza del brand personalizzando le intestazioni HTML e incorporando i font utilizzando Aspose.Slides per Java. Segui questo tutorial passo passo."
-"title": "Intestazione HTML personalizzata e incorporamento di font in Java con Aspose.Slides&#58; una guida completa"
+"title": "Intestazione HTML personalizzata e incorporamento di font in Java con Aspose.Slides: una guida completa"
 "url": "/it/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

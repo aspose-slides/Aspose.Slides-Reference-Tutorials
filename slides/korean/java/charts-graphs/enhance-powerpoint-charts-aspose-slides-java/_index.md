@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 글꼴 크기를 조정하고 축 값을 구성하여 PowerPoint 차트를 개선하는 방법을 알아보세요. 프레젠테이션의 가독성과 데이터 표현력을 향상시켜 보세요."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint 차트 개선&#58; 글꼴 및 축 사용자 지정"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint 차트 개선: 글꼴 및 축 사용자 지정"
 "url": "/ko/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

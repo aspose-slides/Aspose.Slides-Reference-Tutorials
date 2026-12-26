@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a transformar formas estándar en dibujos esbozados con Aspose.Slides para .NET. Esta guía explica la configuración, la implementación y las técnicas de guardado."
-"title": "Cree formas esbozadas en .NET con Aspose.Slides&#58; una guía paso a paso"
+"title": "Cree formas esbozadas en .NET con Aspose.Slides: una guía paso a paso"
 "url": "/es/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

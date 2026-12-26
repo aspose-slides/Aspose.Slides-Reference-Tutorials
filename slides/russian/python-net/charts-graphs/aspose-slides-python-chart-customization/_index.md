@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как оптимизировать диаграммы PowerPoint, скрывая ненужные элементы и настраивая стили серий с помощью Aspose.Slides для Python. Повысьте ясность и эстетичность своих презентаций."
-"title": "Улучшение диаграмм PowerPoint с помощью Python&#58; Скрытие информации и стилей серий с помощью Aspose.Slides"
+"title": "Улучшение диаграмм PowerPoint с помощью Python: Скрытие информации и стилей серий с помощью Aspose.Slides"
 "url": "/ru/python-net/charts-graphs/aspose-slides-python-chart-customization/"
 "weight": 1
 ---

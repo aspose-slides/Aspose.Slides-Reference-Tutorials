@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中的投影片之間有效地複製形狀。透過這份詳細的開發人員指南簡化您的工作流程。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中掌握形狀複製&#58;開發者指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中掌握形狀複製:開發者指南"
 "url": "/zh-hant/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

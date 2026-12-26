@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션 관리를 자동화하는 방법을 알아보세요. 이 가이드에서는 프레젠테이션을 효율적으로 로드, 수정 및 저장하는 방법을 다룹니다."
-"title": "Aspose.Slides .NET을 활용한 프레젠테이션 관리 종합 가이드&#58; 슬라이드 로딩 및 저장"
+"title": "Aspose.Slides .NET을 활용한 프레젠테이션 관리 종합 가이드: 슬라이드 로딩 및 저장"
 "url": "/ko/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

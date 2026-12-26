@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как преобразовать фигуры PowerPoint в масштабируемую векторную графику (SVG) с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству, чтобы улучшить свои проекты Java с помощью эффективного преобразования SVG."
-"title": "Преобразование фигур PowerPoint в SVG с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Преобразование фигур PowerPoint в SVG с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/shapes-text-frames/convert-powerpoint-shapes-svg-aspose-slides-java/"
 "weight": 1
 ---

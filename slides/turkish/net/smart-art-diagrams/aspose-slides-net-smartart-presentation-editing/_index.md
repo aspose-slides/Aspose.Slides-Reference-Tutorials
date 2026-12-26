@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te SmartArt diyagramlarını düzenlemeyi otomatikleştirmeyi öğrenin. Bu kılavuz, sunumları kolayca yüklemeyi, değiştirmeyi ve kaydetmeyi kapsar."
-"title": "Master Aspose.Slides .NET&#58; PowerPoint Sunumlarında SmartArt'ı Düzenleyin ve Değiştirin"
+"title": "Master Aspose.Slides .NET: PowerPoint Sunumlarında SmartArt'ı Düzenleyin ve Değiştirin"
 "url": "/tr/net/smart-art-diagrams/aspose-slides-net-smartart-presentation-editing/"
 "weight": 1
 ---

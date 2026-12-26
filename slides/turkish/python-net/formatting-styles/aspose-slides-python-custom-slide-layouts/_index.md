@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides kullanarak Python'da özel slayt düzenlerinin nasıl oluşturulacağını öğrenin. Sunumlarınızı yer tutucular, grafikler ve tablolarla etkili bir şekilde geliştirin."
-"title": "Aspose.Slides for Python ile Özel Slayt Düzenleri Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python ile Özel Slayt Düzenleri Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/python-net/formatting-styles/aspose-slides-python-custom-slide-layouts/"
 "weight": 1
 ---

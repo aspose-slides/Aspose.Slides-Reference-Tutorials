@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使って、カスタムフォントを使用したプレゼンテーションの管理、サムネイルの生成、PDF/XPS へのエクスポートを行う方法を学びます。プラットフォーム間の一貫性を保つのに最適です。"
-"title": "マスター Aspose.Slides .NET&#58; カスタムフォントを使用したプレゼンテーションの効率的な読み込みとエクスポート"
+"title": "マスター Aspose.Slides .NET: カスタムフォントを使用したプレゼンテーションの効率的な読み込みとエクスポート"
 "url": "/ja/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

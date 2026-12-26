@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "PowerPoint sunumlarını programatik olarak canlandırmak ve yönetmek için Python için Aspose.Slides'ı nasıl kullanacağınızı öğrenin. Güncellemeleri otomatikleştirmek veya slaytları yazılımınıza entegre etmek için mükemmeldir."
-"title": "Python'da Aspose.Slides&#58; Animasyonlu PowerPoint Sunumları Ustası"
+"title": "Python'da Aspose.Slides: Animasyonlu PowerPoint Sunumları Ustası"
 "url": "/tr/python-net/animations-transitions/master-aspose-slides-animate-presentations-python/"
 "weight": 1
 ---

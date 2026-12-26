@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u rechthoeken in PowerPoint-presentaties kunt maken en aanpassen met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, configuratie en codering."
-"title": "Rechthoek maken in PowerPoint met Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "Rechthoek maken in PowerPoint met Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

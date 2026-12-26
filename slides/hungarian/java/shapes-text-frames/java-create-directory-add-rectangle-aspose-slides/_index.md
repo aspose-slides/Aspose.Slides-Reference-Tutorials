@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan hozhatsz létre könyvtárakat és adhatsz hozzá téglalap alakzatokat Java prezentációkban az Aspose.Slides segítségével. Ez a lépésről lépésre haladó útmutató bemutatja az előfeltételeket, a megvalósítást és a bevált gyakorlatokat."
-"title": "Java&#5; Könyvtár létrehozása és téglalap alakzat hozzáadása az Aspose.Slides használatával | Átfogó útmutató"
+"title": "Java: Könyvtár létrehozása és téglalap alakzat hozzáadása az Aspose.Slides használatával | Átfogó útmutató"
 "url": "/hu/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

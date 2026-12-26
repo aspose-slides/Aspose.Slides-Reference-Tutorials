@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara membuat dan menata bentuk dinamis pada slide PowerPoint Anda menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi dengan isian, garis, dan teks khusus."
-"title": "Kuasai Aspose.Slides untuk Bentuk PowerPoint Dinamis&#58; Buat dan Tata Gaya Slide dalam Python"
+"title": "Kuasai Aspose.Slides untuk Bentuk PowerPoint Dinamis: Buat dan Tata Gaya Slide dalam Python"
 "url": "/id/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

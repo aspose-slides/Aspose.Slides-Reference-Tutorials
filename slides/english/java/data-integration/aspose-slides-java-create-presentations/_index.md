@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides for Java&#58; Create Dynamic Presentations"
+title: "Mastering Aspose.Slides for Java: Create Dynamic Presentations"
 description: "Learn how to use Aspose.Slides for Java to create dynamic presentations. This guide covers setup, slide customization, and saving techniques."
 date: "2025-04-18"
 weight: 1

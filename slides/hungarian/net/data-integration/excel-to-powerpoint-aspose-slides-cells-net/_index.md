@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan konvertálhatsz Excel-táblázatokat kiváló minőségű PowerPoint-bemutatókká az Aspose.Cells és az Aspose.Slides for .NET segítségével. Egyszerűsítsd az adatintegrációs folyamatodat még ma!"
-"title": "Excelből PowerPointba konvertálás&#58; Aspose.Slides & Cells .NET integrációhoz"
+"title": "Excelből PowerPointba konvertálás: Aspose.Slides & Cells .NET integrációhoz"
 "url": "/hu/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

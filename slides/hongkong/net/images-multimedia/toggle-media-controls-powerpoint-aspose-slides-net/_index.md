@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中切換媒體控制項。增強觀眾參與度並簡化幻燈片放映。"
-"title": "使用 Aspose.Slides .NET 掌握 PowerPoint 中的媒體控制&#58;綜合指南"
+"title": "使用 Aspose.Slides .NET 掌握 PowerPoint 中的媒體控制:綜合指南"
 "url": "/zh-hant/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

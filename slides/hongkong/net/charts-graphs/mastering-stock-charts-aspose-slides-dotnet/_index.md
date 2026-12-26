@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "透過本綜合指南了解如何使用 Aspose.Slides .NET 建立和自訂股票圖表。有效地增強您的財務演示。"
-"title": "掌握 Aspose.Slides .NET 中的股票圖表&#58;綜合指南"
+"title": "掌握 Aspose.Slides .NET 中的股票圖表:綜合指南"
 "url": "/zh-hant/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

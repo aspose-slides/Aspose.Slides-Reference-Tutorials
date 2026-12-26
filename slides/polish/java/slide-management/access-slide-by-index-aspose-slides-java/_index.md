@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak skutecznie uzyskiwać dostęp i manipulować slajdami według indeksu w prezentacjach, używając Aspose.Slides dla Java. Usprawnij swój przepływ pracy dzięki temu szczegółowemu przewodnikowi."
-"title": "Dostęp do slajdów według indeksu przy użyciu Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Dostęp do slajdów według indeksu przy użyciu Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/slide-management/access-slide-by-index-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "कस्टम चार्ट और फ़ॉर्मेटिंग के साथ आकर्षक प्रेजेंटेशन बनाने के लिए Aspose.Slides for Java का उपयोग करना सीखें। व्यावसायिक पेशेवरों और शिक्षकों के लिए इस व्यापक गाइड का पालन करें।"
-"title": "Aspose.Slides for Java के साथ आकर्षक प्रस्तुतियाँ बनाएँ&#58; स्वरूपण और शैलियों के लिए एक संपूर्ण मार्गदर्शिका"
+"title": "Aspose.Slides for Java के साथ आकर्षक प्रस्तुतियाँ बनाएँ: स्वरूपण और शैलियों के लिए एक संपूर्ण मार्गदर्शिका"
 "url": "/hi/java/formatting-styles/aspose-slides-java-engaging-presentations-guide/"
 "weight": 1
 ---

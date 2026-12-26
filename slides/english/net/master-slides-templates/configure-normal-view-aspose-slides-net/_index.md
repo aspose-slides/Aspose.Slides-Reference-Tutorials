@@ -1,5 +1,5 @@
 ---
-title: "Configuring Normal View in Aspose.Slides .NET&#58; A Comprehensive Guide for Presentations"
+title: "Configuring Normal View in Aspose.Slides .NET: A Comprehensive Guide for Presentations"
 description: "Learn how to configure normal view settings in Aspose.Slides .NET, including splitter bar states and outline icons. Enhance your presentation management with this detailed guide."
 date: "2025-04-16"
 weight: 1

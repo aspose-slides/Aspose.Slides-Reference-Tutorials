@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a extraer fuentes de presentaciones de PowerPoint de forma eficiente con Aspose.Slides para Java. Esta guía explica cómo cargar archivos, extraer datos de fuentes y ofrece aplicaciones prácticas."
-"title": "Extraer fuentes de PowerPoint con Aspose.Slides para Java&#58; guía paso a paso"
+"title": "Extraer fuentes de PowerPoint con Aspose.Slides para Java: guía paso a paso"
 "url": "/es/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

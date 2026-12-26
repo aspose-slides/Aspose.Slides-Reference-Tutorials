@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan teheted teljessé prezentációs diáidat az Aspose.Slides for Java segítségével. Ezzel az átfogó útmutatóval programozottan érheted el és módosíthatod a kitöltési és vonalformátumokat."
-"title": "Fő elrendezés dia formázása az Aspose.Slides Java-ban&#58; Hozzáférés és kitöltés- és vonalformátumok módosítása"
+"title": "Fő elrendezés dia formázása az Aspose.Slides Java-ban: Hozzáférés és kitöltés- és vonalformátumok módosítása"
 "url": "/hu/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

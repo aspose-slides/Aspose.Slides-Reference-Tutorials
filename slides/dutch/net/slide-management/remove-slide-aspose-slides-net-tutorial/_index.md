@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u dia's programmatisch uit PowerPoint-presentaties verwijdert met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, code-implementatie en praktische use cases."
-"title": "Een dia verwijderen in .NET met behulp van Aspose.Slides&#58; stapsgewijze handleiding"
+"title": "Een dia verwijderen in .NET met behulp van Aspose.Slides: stapsgewijze handleiding"
 "url": "/nl/net/slide-management/remove-slide-aspose-slides-net-tutorial/"
 "weight": 1
 ---

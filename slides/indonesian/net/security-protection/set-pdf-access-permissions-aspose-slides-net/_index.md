@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengatur izin akses dan perlindungan kata sandi untuk PDF yang dibuat dari presentasi PowerPoint menggunakan Aspose.Slides for .NET. Amankan dokumen Anda dengan mudah."
-"title": "Tetapkan Izin Akses PDF di Aspose.Slides untuk .NET&#58; Amankan Dokumen Anda"
+"title": "Tetapkan Izin Akses PDF di Aspose.Slides untuk .NET: Amankan Dokumen Anda"
 "url": "/id/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

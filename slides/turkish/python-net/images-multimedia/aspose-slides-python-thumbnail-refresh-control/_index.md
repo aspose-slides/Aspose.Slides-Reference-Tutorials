@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python'ı kullanarak PowerPoint sunumlarındaki küçük resim yenilemelerini nasıl kontrol edeceğinizi, performansı ve kaynak kullanımını nasıl optimize edeceğinizi öğrenin."
-"title": "Master Aspose.Slides Python&#58; PowerPoint Sunumlarında Küçük Resim Yenilemeyi Verimli Şekilde Kontrol Edin"
+"title": "Master Aspose.Slides Python: PowerPoint Sunumlarında Küçük Resim Yenilemeyi Verimli Şekilde Kontrol Edin"
 "url": "/tr/python-net/images-multimedia/aspose-slides-python-thumbnail-refresh-control/"
 "weight": 1
 ---

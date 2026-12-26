@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách nhúng hình ảnh blob vào bản trình bày PowerPoint một cách liền mạch với Aspose.Slides cho .NET, đảm bảo quản lý tài nguyên hiệu quả và hình ảnh chất lượng cao."
-"title": "Nhúng hình ảnh Blob vào PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Nhúng hình ảnh Blob vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

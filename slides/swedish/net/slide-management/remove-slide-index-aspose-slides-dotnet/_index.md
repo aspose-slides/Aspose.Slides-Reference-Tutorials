@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du effektivt tar bort bilder från PowerPoint-presentationer med Aspose.Slides för .NET. Följ vår steg-för-steg-guide för att enkelt automatisera bildhanteringen."
-"title": "Ta bort en bild efter index i PowerPoint med hjälp av Aspose.Slides för .NET &#5; En steg-för-steg-guide"
+"title": "Ta bort en bild efter index i PowerPoint med hjälp av Aspose.Slides för .NET: En steg-för-steg-guide"
 "url": "/sv/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

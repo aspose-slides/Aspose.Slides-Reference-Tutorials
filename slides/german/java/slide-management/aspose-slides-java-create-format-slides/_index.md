@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Meistern Sie das Erstellen und Formatieren von Folien in Java mit Aspose.Slides. Dieses Tutorial behandelt die Einrichtung, Folienerstellung, Textformatierung und das Speichern von Präsentationen."
-"title": "Aspose.Slides Java-Tutorial&#58; Folien programmgesteuert erstellen und formatieren"
+"title": "Aspose.Slides Java-Tutorial: Folien programmgesteuert erstellen und formatieren"
 "url": "/de/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

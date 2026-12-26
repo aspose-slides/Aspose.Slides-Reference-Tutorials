@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Naučte se, jak používat Aspose.Slides pro Javu k načítání a převodu prezentací PowerPointu do škálovatelné vektorové grafiky (SVG) pro bezproblémovou webovou integraci. Zvládněte načítání, export a vlastní formátování snímků."
-"title": "Tutoriál k Aspose.Slides v Javě&#58; Převod PPTX do SVG pro webovou integraci"
+"title": "Tutoriál k Aspose.Slides v Javě: Převod PPTX do SVG pro webovou integraci"
 "url": "/cs/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

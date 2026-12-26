@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat, mengelola, dan menyimpan presentasi secara terprogram menggunakan Aspose.Slides for .NET. Sederhanakan alur kerja proyek .NET Anda dengan panduan terperinci ini."
-"title": "Cara Membuat Presentasi dengan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Membuat Presentasi dengan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/creating-presentations-aspose-slides-dotnet/"
 "weight": 1
 ---

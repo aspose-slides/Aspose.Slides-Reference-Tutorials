@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Animations with Aspose.Slides for Python&#58; Load and Extract Easily"
+title: "Automate PowerPoint Animations with Aspose.Slides for Python: Load and Extract Easily"
 description: "Learn how to automate PowerPoint animations using Aspose.Slides for Python. This tutorial covers loading presentations and extracting animation effects efficiently."
 date: "2025-04-23"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Научитесь создавать, получать доступ и изменять презентации PowerPoint с помощью Aspose.Slides для Java с помощью этого пошагового руководства. Идеально подходит для автоматизации создания отчетов или бизнес-панелей."
-"title": "Освоение Aspose.Slides Java&#58; Эффективное создание и улучшение презентаций"
+"title": "Освоение Aspose.Slides Java: Эффективное создание и улучшение презентаций"
 "url": "/ru/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

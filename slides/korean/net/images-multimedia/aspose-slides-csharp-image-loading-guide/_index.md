@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides와 C#을 사용하여 PowerPoint 프레젠테이션에 이미지를 매끄럽게 통합하는 방법을 알아보세요. 시각적 요소를 효과적으로 활용하여 슬라이드를 더욱 돋보이게 하세요."
-"title": "C#을 사용하여 Aspose.Slides에 이미지를 로드하는 방법&#58; .NET 개발자를 위한 단계별 가이드"
+"title": "C#을 사용하여 Aspose.Slides에 이미지를 로드하는 방법: .NET 개발자를 위한 단계별 가이드"
 "url": "/ko/net/images-multimedia/aspose-slides-csharp-image-loading-guide/"
 "weight": 1
 ---

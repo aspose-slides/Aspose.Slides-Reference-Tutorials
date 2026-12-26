@@ -1,5 +1,5 @@
 ---
-title: "How to Create Funnel Charts in PowerPoint Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Create Funnel Charts in PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to create and customize funnel charts in PowerPoint using Aspose.Slides for .NET. Enhance your presentations with dynamic data visualization."
 date: "2025-04-15"
 weight: 1

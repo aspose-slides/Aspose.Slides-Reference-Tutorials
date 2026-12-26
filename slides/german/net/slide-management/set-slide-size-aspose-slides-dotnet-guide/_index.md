@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie die Foliengröße in PowerPoint-Präsentationen mit Aspose.Slides für .NET anpassen. Diese Anleitung bietet Schritt-für-Schritt-Anleitungen und praktische Anwendungen."
-"title": "So legen Sie die Foliengröße mit Aspose.Slides für .NET fest&#58; Eine vollständige Anleitung"
+"title": "So legen Sie die Foliengröße mit Aspose.Slides für .NET fest: Eine vollständige Anleitung"
 "url": "/de/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

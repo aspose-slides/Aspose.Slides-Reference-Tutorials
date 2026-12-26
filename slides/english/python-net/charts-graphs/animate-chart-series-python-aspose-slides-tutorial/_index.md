@@ -1,5 +1,5 @@
 ---
-title: "Animate PowerPoint Chart Series Using Python&#58; A Guide with Aspose.Slides"
+title: "Animate PowerPoint Chart Series Using Python: A Guide with Aspose.Slides"
 description: "Learn how to animate chart series elements in PowerPoint presentations using Aspose.Slides for Python. Enhance your data visuals and engage your audience effectively."
 date: "2025-04-22"
 weight: 1

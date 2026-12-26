@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Học cách quản lý tiêu đề và chân trang trong slide PowerPoint bằng Aspose.Slides for Python. Nâng cao tính chuyên nghiệp của bài thuyết trình một cách hiệu quả."
-"title": "Quản lý tiêu đề và chân trang PowerPoint trong Python bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Quản lý tiêu đề và chân trang PowerPoint trong Python bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PDF 匯出期間管理墨水選項。本指南涵蓋隱藏和顯示註釋、優化渲染設定和實際應用。"
-"title": "使用 Aspose.Slides for Python 控制 PDF 匯出中的墨水&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 控制 PDF 匯出中的墨水:綜合指南"
 "url": "/zh-hant/python-net/images-multimedia/aspose-slides-python-ink-pdf-export-control/"
 "weight": 1
 ---

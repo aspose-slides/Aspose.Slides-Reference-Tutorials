@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 적은 메모리 사용량으로 대용량 PowerPoint 프레젠테이션을 효율적으로 여는 방법을 알아보세요. 이 가이드에서는 성능 최적화 기술과 모범 사례를 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 대용량 PowerPoint 프레젠테이션을 효율적으로 여는 방법&#58; 메모리 부족 솔루션"
+"title": "Aspose.Slides for .NET을 사용하여 대용량 PowerPoint 프레젠테이션을 효율적으로 여는 방법: 메모리 부족 솔루션"
 "url": "/ko/net/performance-optimization/open-large-ppt-low-memory-aspose-slides-dotnet/"
 "weight": 1
 ---

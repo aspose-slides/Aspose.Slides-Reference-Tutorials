@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer Aspose.Slides voor .NET om SmartArt-afbeeldingen in PowerPoint-presentaties efficiënt te laden en te bewerken. Leer hoe met deze uitgebreide handleiding."
-"title": "Aspose.Slides .NET&#58; SmartArt laden en doorkruisen in PowerPoint-presentaties"
+"title": "Aspose.Slides .NET: SmartArt laden en doorkruisen in PowerPoint-presentaties"
 "url": "/nl/net/smart-art-diagrams/aspose-slides-net-smartart-traversal/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć i ulepszać wykresy w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje tworzenie wykresów, manipulację danymi i techniki wizualizacji."
-"title": "Tworzenie i ulepszanie wykresów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompletny przewodnik"
+"title": "Tworzenie i ulepszanie wykresów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompletny przewodnik"
 "url": "/pl/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

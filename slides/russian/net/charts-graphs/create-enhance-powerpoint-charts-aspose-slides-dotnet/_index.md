@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать и улучшать диаграммы в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает создание диаграмм, обработку данных и методы визуализации."
-"title": "Создавайте и улучшайте диаграммы PowerPoint с помощью Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Создавайте и улучшайте диаграммы PowerPoint с помощью Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

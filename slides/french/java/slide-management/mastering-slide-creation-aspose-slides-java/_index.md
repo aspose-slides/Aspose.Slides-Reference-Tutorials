@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à automatiser et à optimiser votre processus de création de présentations avec Aspose.Slides pour Java. Ce guide couvre tout, de la configuration des répertoires à l'enregistrement des présentations."
-"title": "Maîtriser la création de diapositives avec Aspose.Slides pour Java &#58; un guide complet"
+"title": "Maîtriser la création de diapositives avec Aspose.Slides pour Java: un guide complet"
 "url": "/fr/java/slide-management/mastering-slide-creation-aspose-slides-java/"
 "weight": 1
 ---

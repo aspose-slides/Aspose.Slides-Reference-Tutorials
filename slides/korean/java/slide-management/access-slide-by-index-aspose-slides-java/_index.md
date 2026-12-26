@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 프레젠테이션에서 인덱스별로 슬라이드에 효율적으로 액세스하고 조작하는 방법을 알아보세요. 이 자세한 가이드를 통해 워크플로우를 간소화하세요."
-"title": "Aspose.Slides for Java를 사용하여 인덱스로 슬라이드에 액세스하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 사용하여 인덱스로 슬라이드에 액세스하기: 종합 가이드"
 "url": "/ko/java/slide-management/access-slide-by-index-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python için Aspose.Slides'ı kullanarak sunumlarda Faded Zoom efektleriyle şekilleri nasıl oluşturacağınızı ve canlandıracağınızı öğrenin. Slaytlarınızı dinamik olarak geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides ve Python Kullanarak Sunumlarda Şekilleri Canlandırın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ve Python Kullanarak Sunumlarda Şekilleri Canlandırın: Adım Adım Kılavuz"
 "url": "/tr/python-net/animations-transitions/animate-shapes-aspose-slides-python/"
 "weight": 1
 ---

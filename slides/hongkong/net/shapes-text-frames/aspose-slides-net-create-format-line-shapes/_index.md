@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "透過本綜合教學學習如何使用 Aspose.Slides for .NET 建立、格式化和儲存線條形狀。"
-"title": "如何在 Aspose.Slides .NET 中建立和格式化線條形狀&#58;逐步指南"
+"title": "如何在 Aspose.Slides .NET 中建立和格式化線條形狀:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/aspose-slides-net-create-format-line-shapes/"
 "weight": 1
 ---

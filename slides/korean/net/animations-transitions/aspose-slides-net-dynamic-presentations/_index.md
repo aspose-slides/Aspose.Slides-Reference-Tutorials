@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 프레젠테이션을 프로그래밍 방식으로 향상시키는 방법을 알아보세요. 특히 슬라이드 추가와 섹션 확대/축소에 중점을 둡니다."
-"title": "Aspose.Slides를 활용한 동적 프레젠테이션&#58; .NET에서 슬라이드 추가 및 확대/축소"
+"title": "Aspose.Slides를 활용한 동적 프레젠테이션: .NET에서 슬라이드 추가 및 확대/축소"
 "url": "/ko/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

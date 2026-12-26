@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Java 和 Aspose.Slides 從 PowerPoint 簡報中有效提取唯一的形狀識別碼。請按照此綜合指南實現無縫整合。"
-"title": "如何使用 Aspose.Slides 在 Java 中擷取 Office Interop 形狀 ID&#58;逐步指南"
+"title": "如何使用 Aspose.Slides 在 Java 中擷取 Office Interop 形狀 ID:逐步指南"
 "url": "/zh-hant/java/shapes-text-frames/retrieve-office-interop-shape-id-aspose-slides-java/"
 "weight": 1
 ---

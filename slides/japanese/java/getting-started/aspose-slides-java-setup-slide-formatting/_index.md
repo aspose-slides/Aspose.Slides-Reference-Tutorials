@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java を設定して、ドキュメントディレクトリの管理、プレゼンテーションの初期化、スライドの効率的なフォーマットを行う方法を学びましょう。プレゼンテーション作成プロセスを効率化します。"
-"title": "Aspose.Slides Java チュートリアル&#58; セットアップ、スライドの書式設定、ドキュメント管理"
+"title": "Aspose.Slides Java チュートリアル: セットアップ、スライドの書式設定、ドキュメント管理"
 "url": "/ja/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

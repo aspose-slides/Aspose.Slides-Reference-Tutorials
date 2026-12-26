@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Zvládněte vytváření a formátování snímků v Javě pomocí Aspose.Slides. Tento tutoriál se zabývá nastavením, vytvářením snímků, formátováním textu a ukládáním prezentací."
-"title": "Výukový program Aspose.Slides v Javě&#58; Programové vytváření a formátování snímků"
+"title": "Výukový program Aspose.Slides v Javě: Programové vytváření a formátování snímků"
 "url": "/cs/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

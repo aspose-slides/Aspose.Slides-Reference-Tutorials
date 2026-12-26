@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "تعرّف على كيفية أتمتة عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. يغطي هذا الدليل معالجة الجداول والنصوص، مما يضمن معالجة فعّالة لملفات PPTX."
-"title": "Aspose.Slides لـ Java&#58; إتقان معالجة جداول PPTX والنصوص في عروض PowerPoint التقديمية"
+"title": "Aspose.Slides لـ Java: إتقان معالجة جداول PPTX والنصوص في عروض PowerPoint التقديمية"
 "url": "/ar/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/"
 "weight": 1
 ---

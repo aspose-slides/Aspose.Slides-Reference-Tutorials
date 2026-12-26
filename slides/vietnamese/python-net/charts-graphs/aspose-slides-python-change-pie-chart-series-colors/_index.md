@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tùy chỉnh màu chuỗi biểu đồ hình tròn trong Python với Aspose.Slides. Nâng cao kỹ năng trực quan hóa dữ liệu và làm cho bài thuyết trình của bạn nổi bật."
-"title": "Cách thay đổi màu chuỗi biểu đồ hình tròn trong Python bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Cách thay đổi màu chuỗi biểu đồ hình tròn trong Python bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-change-pie-chart-series-colors/"
 "weight": 1
 ---

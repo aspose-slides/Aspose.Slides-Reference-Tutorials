@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ अपने PowerPoint टेबल को बेहतर बनाएँ। प्रोग्रामेटिक रूप से फ़ॉन्ट की ऊँचाई, टेक्स्ट संरेखण और वर्टिकल प्रकार सेट करना सीखें।"
-"title": "Aspose.Slides PowerPoint में Java&#58; मास्टर टेबल सेल फ़ॉर्मेटिंग"
+"title": "Aspose.Slides PowerPoint में Java: मास्टर टेबल सेल फ़ॉर्मेटिंग"
 "url": "/hi/java/tables/aspose-slides-java-table-cell-formatting/"
 "weight": 1
 ---

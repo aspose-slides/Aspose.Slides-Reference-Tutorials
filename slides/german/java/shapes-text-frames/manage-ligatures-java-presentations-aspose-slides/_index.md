@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Meistern Sie die Ligaturenverwaltung in Java-Präsentationen mit Aspose.Slides für Java. Erfahren Sie, wie Sie Schriftligaturen beim Exportieren als HTML aktivieren oder deaktivieren."
-"title": "Ligaturen in Java-Präsentationen verwalten&#58; Ein Leitfaden zu Aspose.Slides"
+"title": "Ligaturen in Java-Präsentationen verwalten: Ein Leitfaden zu Aspose.Slides"
 "url": "/de/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

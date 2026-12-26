@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie die Verwaltung von PowerPoint-Präsentationen mit Aspose.Slides für .NET automatisieren. Diese Anleitung beschreibt das effiziente Laden, Ändern und Speichern von Präsentationen."
-"title": "Umfassender Leitfaden zur Präsentationsverwaltung mit Aspose.Slides .NET&#58; Laden und Speichern von Folien"
+"title": "Umfassender Leitfaden zur Präsentationsverwaltung mit Aspose.Slides .NET: Laden und Speichern von Folien"
 "url": "/de/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

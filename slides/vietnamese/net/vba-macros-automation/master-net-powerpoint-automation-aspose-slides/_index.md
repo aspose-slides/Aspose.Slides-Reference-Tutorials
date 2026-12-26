@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Nâng cao kỹ năng tải, lưu và thao tác các hình dạng SmartArt."
-"title": "Làm chủ tự động hóa PowerPoint .NET với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ tự động hóa PowerPoint .NET với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/net/vba-macros-automation/master-net-powerpoint-automation-aspose-slides/"
 "weight": 1
 ---

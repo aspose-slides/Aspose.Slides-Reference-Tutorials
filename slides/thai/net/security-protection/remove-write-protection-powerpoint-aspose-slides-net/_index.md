@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการลบการป้องกันการเขียนออกจากงานนำเสนอ PowerPoint ได้อย่างง่ายดายโดยใช้ Aspose.Slides สำหรับ .NET ปรับปรุงความสามารถในการแก้ไขของคุณด้วยคู่มือทีละขั้นตอนของเรา"
-"title": "ปลดล็อกการนำเสนอ PowerPoint ของคุณ&#58; ลบการป้องกันการเขียนโดยใช้ Aspose.Slides สำหรับ .NET"
+"title": "ปลดล็อกการนำเสนอ PowerPoint ของคุณ: ลบการป้องกันการเขียนโดยใช้ Aspose.Slides สำหรับ .NET"
 "url": "/th/net/security-protection/remove-write-protection-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

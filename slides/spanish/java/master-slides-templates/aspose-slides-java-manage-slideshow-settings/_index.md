@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a administrar la configuración de presentaciones con Aspose.Slides en Java. Configure la duración de las diapositivas, clone diapositivas, establezca rangos de visualización y guarde presentaciones de forma eficaz."
-"title": "Domine Aspose.Slides para Java&#58; administre eficientemente la configuración y las plantillas de presentaciones"
+"title": "Domine Aspose.Slides para Java: administre eficientemente la configuración y las plantillas de presentaciones"
 "url": "/es/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

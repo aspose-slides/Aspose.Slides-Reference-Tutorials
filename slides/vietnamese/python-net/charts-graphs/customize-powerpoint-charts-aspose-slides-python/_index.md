@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tùy chỉnh chú giải biểu đồ và trục dọc trong PowerPoint bằng Aspose.Slides for Python. Nâng cao bài thuyết trình của bạn bằng hình ảnh dữ liệu được tùy chỉnh."
-"title": "Tùy chỉnh biểu đồ PowerPoint với Aspose.Slides cho Python&#58; Tailor Legend và Axes"
+"title": "Tùy chỉnh biểu đồ PowerPoint với Aspose.Slides cho Python: Tailor Legend và Axes"
 "url": "/vi/python-net/charts-graphs/customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

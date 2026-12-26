@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come estrarre i valori degli assi verticali e orizzontali dai grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Segui questo tutorial passo passo."
-"title": "Come estrarre i valori degli assi del grafico utilizzando Aspose.Slides per Python&#58; una guida passo passo"
+"title": "Come estrarre i valori degli assi del grafico utilizzando Aspose.Slides per Python: una guida passo passo"
 "url": "/it/python-net/charts-graphs/extract-chart-axis-values-aspose-slides-python/"
 "weight": 1
 ---

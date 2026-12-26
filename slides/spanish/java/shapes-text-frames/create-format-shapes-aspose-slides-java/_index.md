@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a usar Aspose.Slides para Java para crear directorios, instanciar presentaciones y dar formato a formas como elipses de forma eficiente. Ideal para desarrolladores de software que automatizan la creación de presentaciones."
-"title": "Cómo crear y formatear formas en Java con Aspose.Slides&#58; una guía completa"
+"title": "Cómo crear y formatear formas en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/shapes-text-frames/create-format-shapes-aspose-slides-java/"
 "weight": 1
 ---

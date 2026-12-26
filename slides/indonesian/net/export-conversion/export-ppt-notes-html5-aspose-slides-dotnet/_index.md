@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengekspor presentasi dan catatan dari PowerPoint ke HTML5 menggunakan Aspose.Slides untuk .NET. Kuasai langkah-langkah untuk meningkatkan aksesibilitas di seluruh platform."
-"title": "Ekspor Catatan PowerPoint ke HTML5 dengan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Ekspor Catatan PowerPoint ke HTML5 dengan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/export-conversion/export-ppt-notes-html5-aspose-slides-dotnet/"
 "weight": 1
 ---

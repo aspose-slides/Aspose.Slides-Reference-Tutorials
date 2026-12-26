@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как добавлять динамические диаграммы и пользовательские формулы в PowerPoint с помощью Aspose.Slides для .NET. В этом руководстве рассматривается создание, настройка и сохранение презентаций с помощью C#."
-"title": "Aspose.Slides .NET&#58; Как добавлять динамические диаграммы и формулы в PowerPoint"
+"title": "Aspose.Slides .NET: Как добавлять динамические диаграммы и формулы в PowerPoint"
 "url": "/ru/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengekstrak audio dari hyperlink dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, ekstraksi, dan manajemen sumber daya."
-"title": "Ekstrak Audio dari Hyperlink PowerPoint Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Ekstrak Audio dari Hyperlink PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides'ı kullanarak grafiklerdeki negatif değerlerin dolgu renklerini tersine çevirerek .NET sunularınızı nasıl geliştirebileceğinizi öğrenin."
-"title": "Aspose.Slides&#58; ile .NET Grafiklerinde Dolgu Rengini Ters Çevirme&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Aspose.Slides: ile .NET Grafiklerinde Dolgu Rengini Ters Çevirme: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

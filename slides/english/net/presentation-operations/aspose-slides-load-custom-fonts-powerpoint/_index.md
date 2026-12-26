@@ -1,5 +1,5 @@
 ---
-title: "Load PowerPoint Presentations with Custom Fonts Using Aspose.Slides for .NET&#58; A Complete Guide"
+title: "Load PowerPoint Presentations with Custom Fonts Using Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to maintain brand consistency by loading custom fonts in PowerPoint presentations using Aspose.Slides for .NET. Follow this guide to integrate specific font settings effectively."
 date: "2025-04-16"
 weight: 1

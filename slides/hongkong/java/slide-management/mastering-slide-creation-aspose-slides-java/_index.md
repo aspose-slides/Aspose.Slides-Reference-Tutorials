@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "學習使用 Aspose.Slides for Java 自動化和增強簡報建立過程。本指南涵蓋了從設定目錄到儲存簡報的所有內容。"
-"title": "掌握使用 Aspose.Slides for Java 進行投影片建立&#58;綜合指南"
+"title": "掌握使用 Aspose.Slides for Java 進行投影片建立:綜合指南"
 "url": "/zh-hant/java/slide-management/mastering-slide-creation-aspose-slides-java/"
 "weight": 1
 ---

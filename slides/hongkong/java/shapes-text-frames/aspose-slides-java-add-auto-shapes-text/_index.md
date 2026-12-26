@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 有效率地為 PowerPoint 投影片新增自動形狀和文字。本教程提供了有關自動建立投影片的逐步指導。"
-"title": "掌握 Aspose.Slides Java&#58;向 PowerPoint 投影片新增自選圖形和文字"
+"title": "掌握 Aspose.Slides Java:向 PowerPoint 投影片新增自選圖形和文字"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

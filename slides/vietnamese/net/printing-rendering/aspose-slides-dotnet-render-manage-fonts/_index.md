@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides cho .NET để hiển thị slide PowerPoint dưới dạng hình ảnh và quản lý phông chữ nhúng dễ dàng. Nâng cao ứng dụng C# của bạn ngay hôm nay."
-"title": "Aspose.Slides cho .NET&#58; Hiển thị Slide PowerPoint và Quản lý Phông chữ Hiệu quả"
+"title": "Aspose.Slides cho .NET: Hiển thị Slide PowerPoint và Quản lý Phông chữ Hiệu quả"
 "url": "/vi/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

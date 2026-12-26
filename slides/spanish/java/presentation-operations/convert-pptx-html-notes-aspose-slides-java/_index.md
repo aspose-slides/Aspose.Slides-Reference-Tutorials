@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a convertir presentaciones de PowerPoint a formatos HTML compatibles con la web, conservando las notas del orador con Aspose.Slides para Java. Siga esta guía paso a paso para una integración perfecta."
-"title": "Convertir PPTX a HTML con notas del orador usando Aspose.Slides para Java&#58; una guía completa"
+"title": "Convertir PPTX a HTML con notas del orador usando Aspose.Slides para Java: una guía completa"
 "url": "/es/java/presentation-operations/convert-pptx-html-notes-aspose-slides-java/"
 "weight": 1
 ---

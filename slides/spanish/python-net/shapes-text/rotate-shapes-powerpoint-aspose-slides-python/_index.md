@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a rotar formas dinámicamente en presentaciones de PowerPoint con Aspose.Slides para Python. Mejora tus diapositivas con transformaciones creativas sin esfuerzo."
-"title": "Girar formas en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Girar formas en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/shapes-text/rotate-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

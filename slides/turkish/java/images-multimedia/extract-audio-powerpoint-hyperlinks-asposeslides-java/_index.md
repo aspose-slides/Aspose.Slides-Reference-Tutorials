@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki köprülerden ses çıkarmayı öğrenin. Bu kılavuz kurulum, çıkarma ve kaynak yönetimini kapsar."
-"title": "Aspose.Slides for Java Kullanarak PowerPoint Köprülerinden Ses Çıkarma&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak PowerPoint Köprülerinden Ses Çıkarma: Tam Bir Kılavuz"
 "url": "/tr/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन में Aspose.Slides का उपयोग करके PowerPoint फ़ाइल स्वरूपों का पता कैसे लगाया जाए। यह ट्यूटोरियल सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करता है।"
-"title": "पायथन में Aspose.Slides के साथ PowerPoint फ़ाइल स्वरूपों का पता लगाएं&#58; प्रस्तुति प्रबंधन के लिए एक संपूर्ण गाइड"
+"title": "पायथन में Aspose.Slides के साथ PowerPoint फ़ाइल स्वरूपों का पता लगाएं: प्रस्तुति प्रबंधन के लिए एक संपूर्ण गाइड"
 "url": "/hi/python-net/presentation-management/aspose-slides-python-powerpoint-format-detection/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как автоматизировать и изменять фигуры PowerPoint с помощью Aspose.Slides для .NET. Освойте искусство автоматизации презентаций с помощью этого подробного руководства."
-"title": "Автоматизация фигур PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Автоматизация фигур PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/shapes-text-frames/automate-powerpoint-shapes-aspose-slides-net/"
 "weight": 1
 ---

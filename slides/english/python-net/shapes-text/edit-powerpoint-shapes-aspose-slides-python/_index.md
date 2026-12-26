@@ -1,5 +1,5 @@
 ---
-title: "Edit PowerPoint Shapes with Aspose.Slides for Python&#58; A Comprehensive Guide to ShapeUtil"
+title: "Edit PowerPoint Shapes with Aspose.Slides for Python: A Comprehensive Guide to ShapeUtil"
 description: "Learn how to edit and manipulate PowerPoint shapes using the ShapeUtil class in Aspose.Slides for Python. Enhance your presentations with custom graphics paths."
 date: "2025-04-23"
 weight: 1

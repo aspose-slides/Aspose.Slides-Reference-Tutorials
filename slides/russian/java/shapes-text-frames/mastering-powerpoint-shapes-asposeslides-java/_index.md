@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как использовать Aspose.Slides для Java для создания и соединения динамических фигур в презентациях PowerPoint. Улучшите свои слайды с помощью эллипсов, прямоугольников и соединителей."
-"title": "Освоение фигур PowerPoint на Java с помощью Aspose.Slides&#58; Создание и соединение фигур для динамических презентаций"
+"title": "Освоение фигур PowerPoint на Java с помощью Aspose.Slides: Создание и соединение фигур для динамических презентаций"
 "url": "/ru/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

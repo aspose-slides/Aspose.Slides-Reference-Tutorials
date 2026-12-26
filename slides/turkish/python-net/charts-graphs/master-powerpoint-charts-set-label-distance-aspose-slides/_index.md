@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint grafiklerindeki etiket mesafelerinin nasıl ayarlanacağını öğrenin. Bu adım adım kılavuzla grafik netliğini ve sunum kalitesini artırın."
-"title": "Ana PowerPoint Grafikleri&#58; Python için Aspose.Slides Kullanarak Kategori Eksen Etiketi Mesafesini Ayarlama"
+"title": "Ana PowerPoint Grafikleri: Python için Aspose.Slides Kullanarak Kategori Eksen Etiketi Mesafesini Ayarlama"
 "url": "/tr/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

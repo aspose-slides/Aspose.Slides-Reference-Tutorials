@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Học cách tạo và tùy chỉnh biểu đồ trong .NET với Aspose.Slides. Hướng dẫn này bao gồm các biểu đồ cột nhóm, nhãn dữ liệu và hình dạng để nâng cao bài thuyết trình."
-"title": "Tạo Biểu đồ Tùy chỉnh trong .NET Sử dụng Aspose.Slides&#58; Hướng dẫn Toàn diện"
+"title": "Tạo Biểu đồ Tùy chỉnh trong .NET Sử dụng Aspose.Slides: Hướng dẫn Toàn diện"
 "url": "/vi/net/charts-graphs/create-custom-charts-net-aspose-slides/"
 "weight": 1
 ---

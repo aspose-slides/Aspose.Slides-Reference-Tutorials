@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 有效管理自訂文件屬性，增強您的 PowerPoint 簡報。請按照本逐步指南實現無縫整合和管理。"
-"title": "掌握 Aspose.Slides for .NET 中的自訂文件屬性&#58;綜合指南"
+"title": "掌握 Aspose.Slides for .NET 中的自訂文件屬性:綜合指南"
 "url": "/zh-hant/net/custom-properties-metadata/mastering-custom-properties-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET का उपयोग करके प्रभावी टेक्स्ट फ़्रेम गुण प्राप्त करना सीखें। PowerPoint प्रस्तुतियों को आसानी से स्वचालित करें, सुसंगत स्वरूपण और ब्रांड अनुपालन सुनिश्चित करें।"
-"title": "मास्टर Aspose.Slides .NET&#58; PowerPoint में प्रभावी टेक्स्ट फ़्रेम फ़ॉर्मेट डेटा पुनर्प्राप्त और प्रबंधित करें"
+"title": "मास्टर Aspose.Slides .NET: PowerPoint में प्रभावी टेक्स्ट फ़्रेम फ़ॉर्मेट डेटा पुनर्प्राप्त और प्रबंधित करें"
 "url": "/hi/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

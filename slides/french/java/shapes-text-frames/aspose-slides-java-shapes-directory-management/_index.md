@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à ajouter des formes et à gérer des répertoires avec Aspose.Slides pour Java. Créez facilement des présentations par programmation."
-"title": "Maîtriser Aspose.Slides Java &#58; ajouter des formes et gérer les répertoires dans les présentations"
+"title": "Maîtriser Aspose.Slides Java: ajouter des formes et gérer les répertoires dans les présentations"
 "url": "/fr/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

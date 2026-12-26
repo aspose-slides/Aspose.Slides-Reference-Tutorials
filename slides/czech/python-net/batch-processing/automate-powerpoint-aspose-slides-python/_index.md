@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Naučte se, jak automatizovat prezentace v PowerPointu pomocí Aspose.Slides pro Python. Tato příručka se zabývá dávkovým zpracováním, programovým přidáváním snímků a optimalizací pracovního postupu s podrobnými příklady kódu."
-"title": "Automatizujte prezentace v PowerPointu pomocí Aspose.Slides v Pythonu&#58; Průvodce dávkovým zpracováním"
+"title": "Automatizujte prezentace v PowerPointu pomocí Aspose.Slides v Pythonu: Průvodce dávkovým zpracováním"
 "url": "/cs/python-net/batch-processing/automate-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

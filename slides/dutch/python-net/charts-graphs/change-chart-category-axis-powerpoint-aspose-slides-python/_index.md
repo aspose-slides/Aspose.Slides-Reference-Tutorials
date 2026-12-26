@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe u categorieassen van grafieken in PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor Python. Deze stapsgewijze handleiding verbetert de helderheid van de gegevenspresentatie."
-"title": "Hoe u de categorie-as van een grafiek in PowerPoint kunt wijzigen met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Hoe u de categorie-as van een grafiek in PowerPoint kunt wijzigen met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/charts-graphs/change-chart-category-axis-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Automate Chart Formulas in Python with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Automate Chart Formulas in Python with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to automate chart formulas using Aspose.Slides for Python. Streamline your data analysis and presentation creation with dynamic calculations."
 date: "2025-04-22"
 weight: 1

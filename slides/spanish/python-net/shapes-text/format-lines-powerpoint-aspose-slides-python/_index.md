@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a dar formato a líneas en presentaciones de PowerPoint con Aspose.Slides para Python. Mejora el aspecto visual de tus diapositivas con estilos de línea personalizables."
-"title": "Dominando el formato de línea en PowerPoint con Aspose Slides para Python&#58; una guía completa"
+"title": "Dominando el formato de línea en PowerPoint con Aspose Slides para Python: una guía completa"
 "url": "/es/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

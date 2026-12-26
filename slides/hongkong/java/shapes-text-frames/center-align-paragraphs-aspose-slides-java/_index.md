@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "透過本詳細的 Java 教學學習如何使用強大的 Aspose.Slides 庫在 PowerPoint 簡報中居中對齊段落。輕鬆掌握文字對齊！"
-"title": "使用 Aspose.Slides for Java 在 PowerPoint 中居中對齊段落&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 在 PowerPoint 中居中對齊段落:綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je aangepaste SVG-vormopmaak in Java implementeert met Aspose.Slides voor nauwkeurige controle over het presentatieontwerp. Verbeter je Java-applicaties met deze uitgebreide handleiding."
-"title": "Aangepaste SVG-vormopmaak in Java met Aspose.Slides&#58; een complete handleiding"
+"title": "Aangepaste SVG-vormopmaak in Java met Aspose.Slides: een complete handleiding"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

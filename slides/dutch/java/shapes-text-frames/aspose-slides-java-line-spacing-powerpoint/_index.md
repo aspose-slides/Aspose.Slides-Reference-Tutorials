@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je de regelafstand in PowerPoint-presentaties aanpast met Aspose.Slides voor Java. Verbeter de leesbaarheid en visuele aantrekkingskracht van je dia's met deze stapsgewijze handleiding."
-"title": "Regelafstand in PowerPoint beheersen met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "Regelafstand in PowerPoint beheersen met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

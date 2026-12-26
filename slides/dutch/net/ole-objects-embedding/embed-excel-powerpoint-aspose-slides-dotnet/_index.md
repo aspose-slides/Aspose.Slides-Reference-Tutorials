@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u Excel-spreadsheets kunt insluiten en aanpassen als interactieve OLE-objecten in PowerPoint met Aspose.Slides voor .NET. Verbeter uw presentaties met dynamische content."
-"title": "Excel insluiten in PowerPoint met Aspose.Slides voor .NET&#58; een complete handleiding voor OLE-objectframes"
+"title": "Excel insluiten in PowerPoint met Aspose.Slides voor .NET: een complete handleiding voor OLE-objectframes"
 "url": "/nl/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

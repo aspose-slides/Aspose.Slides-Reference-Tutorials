@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides in Python&#58; How to Modify 'Keep Text Flat' Property for PowerPoint Shapes and Text"
+title: "Mastering Aspose.Slides in Python: How to Modify 'Keep Text Flat' Property for PowerPoint Shapes and Text"
 description: "Learn how to control text formatting in PowerPoint using Aspose.Slides for Python. This guide covers modifying the 'keep_text_flat' property to enhance your presentations."
 date: "2025-04-24"
 weight: 1

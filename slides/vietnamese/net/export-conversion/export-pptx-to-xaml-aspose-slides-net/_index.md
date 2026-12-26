@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xuất bản trình bày PowerPoint (PPTX) sang XAML bằng Aspose.Slides cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, cấu hình và triển khai."
-"title": "Chuyển đổi PPTX sang XAML bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi PPTX sang XAML bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/export-conversion/export-pptx-to-xaml-aspose-slides-net/"
 "weight": 1
 ---

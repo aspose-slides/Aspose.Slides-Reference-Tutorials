@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come automatizzare e personalizzare i grafici di PowerPoint utilizzando Aspose.Slides per Python. Migliora le tue presentazioni con istruzioni dettagliate sulla creazione di grafici, la personalizzazione dei punti dati e altro ancora."
-"title": "Padroneggia la personalizzazione dei grafici di PowerPoint con Aspose.Slides per Python&#58; la tua guida passo passo"
+"title": "Padroneggia la personalizzazione dei grafici di PowerPoint con Aspose.Slides per Python: la tua guida passo passo"
 "url": "/it/python-net/charts-graphs/powerpoint-chart-customization-aspose-slides-python/"
 "weight": 1
 ---

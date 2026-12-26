@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak nastavit přístupová oprávnění a ochranu heslem pro PDF soubory vytvořené z prezentací v PowerPointu pomocí Aspose.Slides pro .NET. Zabezpečte své dokumenty snadno."
-"title": "Nastavení oprávnění k přístupu k PDF v Aspose.Slides pro .NET&#58; Zabezpečení dokumentů"
+"title": "Nastavení oprávnění k přístupu k PDF v Aspose.Slides pro .NET: Zabezpečení dokumentů"
 "url": "/cs/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

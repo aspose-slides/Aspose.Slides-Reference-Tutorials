@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mudah mengintegrasikan blob video ke dalam presentasi PowerPoint Anda dengan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, penyematan video, dan aplikasi praktis."
-"title": "Cara Menambahkan Blob Video ke PowerPoint menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Blob Video ke PowerPoint menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/images-multimedia/add-video-blob-aspose-slides-python/"
 "weight": 1
 ---

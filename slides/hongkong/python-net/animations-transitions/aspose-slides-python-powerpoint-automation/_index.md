@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自動化 PowerPoint 動畫。本教學介紹如何有效地載入簡報和提取動畫效果。"
-"title": "使用 Aspose.Slides for Python 自動化 PowerPoint 動畫&#58;輕鬆裝載和提取"
+"title": "使用 Aspose.Slides for Python 自動化 PowerPoint 動畫:輕鬆裝載和提取"
 "url": "/zh-hant/python-net/animations-transitions/aspose-slides-python-powerpoint-automation/"
 "weight": 1
 ---

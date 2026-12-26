@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να εξάγετε θέσεις κειμένου από διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει την εγκατάσταση, παραδείγματα κώδικα και πρακτικές εφαρμογές."
-"title": "Εξαγωγή θέσεων κειμένου από το PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Εξαγωγή θέσεων κειμένου από το PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/advanced-text-processing/aspose-slides-text-position-extraction-powerpoint-python/"
 "weight": 1
 ---

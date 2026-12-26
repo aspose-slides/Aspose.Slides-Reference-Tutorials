@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a mejorar sus presentaciones con fuentes personalizadas usando Aspose.Slides para Java. Esta guía explica cómo cargar fuentes desde la memoria y directorios, garantizando la coherencia de la marca y la flexibilidad del diseño."
-"title": "Cómo implementar fuentes personalizadas en Aspose.Slides para Java&#58; una guía completa"
+"title": "Cómo implementar fuentes personalizadas en Aspose.Slides para Java: una guía completa"
 "url": "/es/java/formatting-styles/implement-custom-fonts-aspose-slides-java/"
 "weight": 1
 ---

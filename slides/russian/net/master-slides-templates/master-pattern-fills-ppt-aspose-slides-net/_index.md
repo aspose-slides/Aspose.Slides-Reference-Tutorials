@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как улучшить презентации PowerPoint, заполняя фигуры пользовательскими узорами с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Мастер-заливка узоров в PowerPoint с использованием Aspose.Slides .NET&#58; Полное руководство для разработчиков и дизайнеров"
+"title": "Мастер-заливка узоров в PowerPoint с использованием Aspose.Slides .NET: Полное руководство для разработчиков и дизайнеров"
 "url": "/ru/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

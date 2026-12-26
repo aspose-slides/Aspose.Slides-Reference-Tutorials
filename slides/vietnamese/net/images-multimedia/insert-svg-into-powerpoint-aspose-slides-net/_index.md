@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tích hợp liền mạch đồ họa vector có thể mở rộng (SVG) vào bài thuyết trình PowerPoint của bạn bằng Aspose.Slides cho .NET. Tăng cường sức hấp dẫn trực quan bằng hình ảnh chất lượng cao, có thể mở rộng."
-"title": "Cách chèn SVG vào PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách chèn SVG vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/images-multimedia/insert-svg-into-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

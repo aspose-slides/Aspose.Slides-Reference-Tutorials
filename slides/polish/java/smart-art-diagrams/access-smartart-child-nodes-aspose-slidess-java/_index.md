@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak programowo uzyskać dostęp do węzłów podrzędnych w SmartArt przy użyciu Aspose.Slides dla Java. Ulepsz swoje umiejętności automatyzacji prezentacji i ekstrakcji danych."
-"title": "Uzyskaj dostęp do węzłów podrzędnych SmartArt za pomocą Aspose.Slides dla Java&#58; Przewodnik krok po kroku"
+"title": "Uzyskaj dostęp do węzłów podrzędnych SmartArt za pomocą Aspose.Slides dla Java: Przewodnik krok po kroku"
 "url": "/pl/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

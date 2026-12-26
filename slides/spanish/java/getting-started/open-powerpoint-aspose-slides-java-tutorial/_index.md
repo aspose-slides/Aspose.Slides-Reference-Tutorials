@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a automatizar la apertura y manipulación de presentaciones de PowerPoint en Java con Aspose.Slides. Esta guía abarca la configuración, el uso básico y las aplicaciones prácticas."
-"title": "Abrir PowerPoint en Java con Aspose.Slides&#58; una guía completa"
+"title": "Abrir PowerPoint en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/getting-started/open-powerpoint-aspose-slides-java-tutorial/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Embed Videos in PowerPoint Slides Using Java & Aspose.Slides&#58; A Comprehensive Guide"
+title: "Embed Videos in PowerPoint Slides Using Java & Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to embed videos into PowerPoint presentations using Java and Aspose.Slides. This guide covers directory creation, video embedding techniques, and best practices."
 date: "2025-04-17"
 weight: 1

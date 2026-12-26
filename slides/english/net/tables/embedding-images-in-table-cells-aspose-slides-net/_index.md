@@ -1,5 +1,5 @@
 ---
-title: "How to Embed Images in PowerPoint Table Cells Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Embed Images in PowerPoint Table Cells Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to seamlessly embed images within table cells in PowerPoint presentations using Aspose.Slides for .NET. Enhance your slides with this straightforward tutorial."
 date: "2025-04-16"
 weight: 1

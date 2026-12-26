@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u de vormuitlijning in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor .NET. Deze handleiding behandelt het efficiënt beheren van dia- en groepsvormen."
-"title": "Hoofdvormuitlijning in PowerPoint met Aspose.Slides voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Hoofdvormuitlijning in PowerPoint met Aspose.Slides voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear gráficos circulares en PowerPoint de forma eficiente con Aspose.Slides para .NET. Esta guía paso a paso abarca la instalación, la creación de gráficos y la manipulación de datos."
-"title": "Cómo crear gráficos circulares en PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cómo crear gráficos circulares en PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/charts-graphs/create-pie-charts-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

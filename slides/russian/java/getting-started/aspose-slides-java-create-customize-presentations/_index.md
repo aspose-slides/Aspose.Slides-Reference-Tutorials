@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как создавать и настраивать презентации программно с помощью Aspose.Slides для Java. Освойте эффективное добавление фигур, форматирование и сохранение своей работы."
-"title": "Aspose.Slides Java™&#58; легкое создание и настройка презентаций"
+"title": "Aspose.Slides Java™: легкое создание и настройка презентаций"
 "url": "/ru/java/getting-started/aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

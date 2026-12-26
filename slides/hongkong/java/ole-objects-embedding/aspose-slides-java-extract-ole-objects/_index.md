@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 從 PowerPoint 投影片中提取 OLE 對象，使用嵌入文件優化工作流程，並增強簡報管理。"
-"title": "Aspose.Slides Java&#58;從 PowerPoint 簡報中擷取並管理 OLE 對象"
+"title": "Aspose.Slides Java:從 PowerPoint 簡報中擷取並管理 OLE 對象"
 "url": "/zh-hant/java/ole-objects-embedding/aspose-slides-java-extract-ole-objects/"
 "weight": 1
 ---

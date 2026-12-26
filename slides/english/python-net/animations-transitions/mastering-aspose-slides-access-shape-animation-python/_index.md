@@ -1,5 +1,5 @@
 ---
-title: "Accessing Shape Animation Effects in Python with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Accessing Shape Animation Effects in Python with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to access and manage shape animation effects in PowerPoint presentations using Aspose.Slides for Python. This guide covers everything from setup to practical applications."
 date: "2025-04-23"
 weight: 1

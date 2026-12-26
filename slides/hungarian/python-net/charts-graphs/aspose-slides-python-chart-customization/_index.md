@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tanuld meg, hogyan egyszerűsítheted PowerPoint-diagramjaidat a felesleges elemek elrejtésével és a sorozatstílusok testreszabásával az Aspose.Slides Pythonhoz segítségével. Növeld prezentációid érthetőségét és esztétikáját."
-"title": "PowerPoint-diagramok javítása Pythonnal&#5; Információk elrejtése és stílussorok Aspose.Slides használatával"
+"title": "PowerPoint-diagramok javítása Pythonnal: Információk elrejtése és stílussorok Aspose.Slides használatával"
 "url": "/hu/python-net/charts-graphs/aspose-slides-python-chart-customization/"
 "weight": 1
 ---

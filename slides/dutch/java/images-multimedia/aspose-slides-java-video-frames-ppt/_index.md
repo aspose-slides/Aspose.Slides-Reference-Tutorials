@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u naadloos videoframes toevoegt aan PowerPoint-dia's met Aspose.Slides voor Java. Verbeter uw presentaties met dynamische multimediacontent."
-"title": "Videoframes toevoegen aan PowerPoint-dia's met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "Videoframes toevoegen aan PowerPoint-dia's met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/images-multimedia/aspose-slides-java-video-frames-ppt/"
 "weight": 1
 ---

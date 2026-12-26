@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-dia-indelingen onder de knie krijgt met Aspose.Slides voor Python met deze uitgebreide gids. Verbeter je presentaties moeiteloos."
-"title": "Beheers PowerPoint-dia-indelingen met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Beheers PowerPoint-dia-indelingen met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

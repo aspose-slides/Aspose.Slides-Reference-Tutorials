@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come creare e formattare forme nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra l'aggiunta di forme, la formattazione del testo e applicazioni pratiche."
-"title": "Creazione e formattazione di forme automatiche in PowerPoint con Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Creazione e formattazione di forme automatiche in PowerPoint con Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

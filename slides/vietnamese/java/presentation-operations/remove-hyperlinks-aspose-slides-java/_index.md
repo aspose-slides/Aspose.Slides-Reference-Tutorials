@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách xóa siêu liên kết khỏi bản trình bày PowerPoint dễ dàng bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước này để hợp lý hóa việc chuẩn bị tài liệu của bạn."
-"title": "Cách xóa siêu liên kết khỏi PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Cách xóa siêu liên kết khỏi PowerPoint bằng Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/presentation-operations/remove-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

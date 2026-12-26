@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "透過本逐步指南學習如何使用 Aspose.Slides for Java 建立、存取和修改 PowerPoint 簡報。非常適合自動產生報表或業務儀表板。"
-"title": "掌握 Aspose.Slides Java&#58;有效地製作和增強簡報"
+"title": "掌握 Aspose.Slides Java:有效地製作和增強簡報"
 "url": "/zh-hant/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

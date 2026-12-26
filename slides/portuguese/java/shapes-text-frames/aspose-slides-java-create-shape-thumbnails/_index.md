@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a gerar miniaturas de formas a partir de slides do PowerPoint usando o Aspose.Slides para Java. Este guia passo a passo aborda configuração, implementação e aplicações práticas."
-"title": "Como criar miniaturas de formas em Java com Aspose.Slides&#58; um guia passo a passo"
+"title": "Como criar miniaturas de formas em Java com Aspose.Slides: um guia passo a passo"
 "url": "/pt/java/shapes-text-frames/aspose-slides-java-create-shape-thumbnails/"
 "weight": 1
 ---

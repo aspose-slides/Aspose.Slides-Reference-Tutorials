@@ -1,5 +1,5 @@
 ---
-title: "Convert Specific Slides to PDF Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Convert Specific Slides to PDF Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to convert specific slides from a presentation into a PDF using Aspose.Slides for .NET. Follow our detailed guide and enhance selective sharing."
 date: "2025-04-15"
 weight: 1

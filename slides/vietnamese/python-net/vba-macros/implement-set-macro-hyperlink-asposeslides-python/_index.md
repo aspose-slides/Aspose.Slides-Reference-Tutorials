@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng cách triển khai các cú nhấp siêu liên kết macro bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, triển khai và khắc phục sự cố."
-"title": "Cách triển khai Set Macro Hyperlink Click trong Aspose.Slides bằng Python&#58; Hướng dẫn từng bước"
+"title": "Cách triển khai Set Macro Hyperlink Click trong Aspose.Slides bằng Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/vba-macros/implement-set-macro-hyperlink-asposeslides-python/"
 "weight": 1
 ---

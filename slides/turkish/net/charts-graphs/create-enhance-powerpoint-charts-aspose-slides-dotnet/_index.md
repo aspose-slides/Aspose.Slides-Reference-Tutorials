@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında grafiklerin nasıl oluşturulacağını ve geliştirileceğini öğrenin. Bu kılavuz grafik oluşturma, veri işleme ve görselleştirme tekniklerini kapsar."
-"title": "Aspose.Slides for .NET ile PowerPoint Grafikleri Oluşturun ve Geliştirin&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides for .NET ile PowerPoint Grafikleri Oluşturun ve Geliştirin: Eksiksiz Bir Kılavuz"
 "url": "/tr/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

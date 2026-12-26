@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment convertir des diapositives spécifiques d'une présentation en PDF avec Aspose.Slides pour .NET. Suivez notre guide détaillé et optimisez le partage sélectif."
-"title": "Convertir des diapositives spécifiques au format PDF à l'aide d'Aspose.Slides pour .NET &#58; un guide étape par étape"
+"title": "Convertir des diapositives spécifiques au format PDF à l'aide d'Aspose.Slides pour .NET: un guide étape par étape"
 "url": "/fr/net/export-conversion/convert-specific-slides-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

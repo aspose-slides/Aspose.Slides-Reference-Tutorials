@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for SmartArt Node Access in .NET&#58; A Comprehensive Guide"
+title: "Master Aspose.Slides for SmartArt Node Access in .NET: A Comprehensive Guide"
 description: "Learn how to access and manipulate SmartArt nodes in PowerPoint presentations using Aspose.Slides for .NET. This guide covers setup, code examples, and best practices."
 date: "2025-04-16"
 weight: 1

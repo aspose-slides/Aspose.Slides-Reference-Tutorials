@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Μάθετε πώς να αποθηκεύετε με ασφάλεια παρουσιάσεις PowerPoint χωρίς υπερσυνδέσμους JavaScript χρησιμοποιώντας το Aspose.Slides για .NET, διασφαλίζοντας την ασφαλή κοινή χρήση εγγράφων."
-"title": "Ασφαλείς παρουσιάσεις PowerPoint&#58; Αφαίρεση συνδέσμων JavaScript με το Aspose.Slides για .NET"
+"title": "Ασφαλείς παρουσιάσεις PowerPoint: Αφαίρεση συνδέσμων JavaScript με το Aspose.Slides για .NET"
 "url": "/el/net/presentation-operations/save-pptx-no-javascript-links-aspose-slides-net/"
 "weight": 1
 ---

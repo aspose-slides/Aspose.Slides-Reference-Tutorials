@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tüm cihazlarda tutarlı yazı tipi görüntüsünü garantilemek için Aspose.Slides for Python'ı kullanarak PowerPoint sunumlarına yazı tiplerini nasıl yerleştireceğinizi öğrenin."
-"title": "Aspose.Slides Python&#58;u Kullanarak PowerPoint'e Fontları Gömme Adım Adım Kılavuz"
+"title": "Aspose.Slides Python:u Kullanarak PowerPoint'e Fontları Gömme Adım Adım Kılavuz"
 "url": "/tr/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

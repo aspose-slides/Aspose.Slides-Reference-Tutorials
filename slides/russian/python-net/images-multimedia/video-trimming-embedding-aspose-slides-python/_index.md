@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как легко обрезать и вставлять видео в презентации PowerPoint с помощью мощной библиотеки Aspose.Slides для Python. Улучшайте свои слайды с помощью динамического видеоконтента без усилий."
-"title": "Обрезка и вставка видео в PowerPoint с помощью Aspose.Slides Python&#58; Полное руководство"
+"title": "Обрезка и вставка видео в PowerPoint с помощью Aspose.Slides Python: Полное руководство"
 "url": "/ru/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

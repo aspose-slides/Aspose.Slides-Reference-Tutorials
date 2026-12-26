@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak sunumlarda şekiller oluşturma ve özelleştirme sanatında ustalaşın. Yeni şekiller eklemeyi, geometri yollarını yapılandırmayı ve çalışmanızı verimli bir şekilde kaydetmeyi öğrenin."
-"title": "Aspose.Slides for Java ile Şekiller Oluşturun&#58; Özel Sunum Tasarımına İlişkin Tam Kılavuz"
+"title": "Aspose.Slides for Java ile Şekiller Oluşturun: Özel Sunum Tasarımına İlişkin Tam Kılavuz"
 "url": "/tr/java/shapes-text-frames/create-shapes-aspose-slides-java-guide/"
 "weight": 1
 ---

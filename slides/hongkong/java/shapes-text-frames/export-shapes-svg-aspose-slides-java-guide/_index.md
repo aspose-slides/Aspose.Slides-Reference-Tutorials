@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 形狀有效率地匯出為 SVG 文件，從而增強您的 Web 和簡報專案。"
-"title": "如何使用 Aspose.Slides Java&#58; 將形狀匯出為 SVG逐步指南"
+"title": "如何使用 Aspose.Slides Java: 將形狀匯出為 SVG逐步指南"
 "url": "/zh-hant/java/shapes-text-frames/export-shapes-svg-aspose-slides-java-guide/"
 "weight": 1
 ---

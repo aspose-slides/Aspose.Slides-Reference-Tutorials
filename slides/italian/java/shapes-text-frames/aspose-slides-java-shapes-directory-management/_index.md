@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come aggiungere forme e gestire directory utilizzando Aspose.Slides per Java. Crea presentazioni programmaticamente con facilità."
-"title": "Master Aspose.Slides Java&#58; aggiungi forme e gestisci directory nelle presentazioni"
+"title": "Master Aspose.Slides Java: aggiungi forme e gestisci directory nelle presentazioni"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

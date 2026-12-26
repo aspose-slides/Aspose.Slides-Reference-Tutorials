@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wykresy giełdowe za pomocą Aspose.Slides .NET dzięki temu kompleksowemu przewodnikowi. Ulepsz skutecznie swoje prezentacje finansowe."
-"title": "Opanowanie wykresów giełdowych w Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie wykresów giełdowych w Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

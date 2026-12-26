@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Morph-Übergänge nahtlos in PowerPoint-Präsentationen integrieren. Optimieren Sie Ihre Folien mit flüssigen Animationen."
-"title": "Morph-Übergänge in PPTX meistern&#58; Aspose.Slides für .NET-Handbuch"
+"title": "Morph-Übergänge in PPTX meistern: Aspose.Slides für .NET-Handbuch"
 "url": "/de/net/animations-transitions/master-morph-transitions-aspose-slides-net/"
 "weight": 1
 ---

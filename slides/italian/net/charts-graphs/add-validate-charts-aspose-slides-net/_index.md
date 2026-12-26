@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come aggiungere e convalidare grafici nelle tue presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Padroneggia l'integrazione dei grafici dinamici con questa guida passo passo."
-"title": "Aggiungere e convalidare grafici in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Aggiungere e convalidare grafici in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

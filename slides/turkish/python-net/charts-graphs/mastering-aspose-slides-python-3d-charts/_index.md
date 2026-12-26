@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python ile Aspose.Slides kullanarak 3D grafiklerin nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Bu eğitim kurulum, grafik özelleştirme, veri yönetimi ve daha fazlasını kapsar."
-"title": "Python'da Aspose.Slides'ı Ustalaştırmak&#58; Dinamik Sunumlar için 3D Grafikler Oluşturun ve Özelleştirin"
+"title": "Python'da Aspose.Slides'ı Ustalaştırmak: Dinamik Sunumlar için 3D Grafikler Oluşturun ve Özelleştirin"
 "url": "/tr/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

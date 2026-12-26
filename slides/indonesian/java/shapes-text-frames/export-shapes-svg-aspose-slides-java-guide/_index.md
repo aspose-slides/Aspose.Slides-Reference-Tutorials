@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengekspor bentuk PowerPoint ke file SVG secara efisien menggunakan Aspose.Slides untuk Java, yang akan menyempurnakan proyek web dan presentasi Anda."
-"title": "Cara Mengekspor Bentuk sebagai SVG Menggunakan Aspose.Slides Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengekspor Bentuk sebagai SVG Menggunakan Aspose.Slides Java: Panduan Langkah demi Langkah"
 "url": "/id/java/shapes-text-frames/export-shapes-svg-aspose-slides-java-guide/"
 "weight": 1
 ---

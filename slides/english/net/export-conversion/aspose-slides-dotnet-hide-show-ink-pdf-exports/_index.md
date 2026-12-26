@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides .NET&#58; How to Hide or Show Ink Annotations in PDF Exports"
+title: "Aspose.Slides .NET: How to Hide or Show Ink Annotations in PDF Exports"
 description: "Learn how to control ink annotations during PDF exports using Aspose.Slides for .NET. Master hiding/showing ink objects and configuring ROP settings."
 date: "2025-04-15"
 weight: 1

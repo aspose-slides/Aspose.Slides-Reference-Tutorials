@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java を使用して図形を追加し、ディレクトリを管理する方法を学びます。プログラムで簡単にプレゼンテーションを作成できます。"
-"title": "マスター Aspose.Slides Java&#58; プレゼンテーションに図形を追加し、ディレクトリを管理する"
+"title": "マスター Aspose.Slides Java: プレゼンテーションに図形を追加し、ディレクトリを管理する"
 "url": "/ja/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

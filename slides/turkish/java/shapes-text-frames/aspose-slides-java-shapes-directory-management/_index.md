@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak şekillerin nasıl ekleneceğini ve dizinlerin nasıl yönetileceğini öğrenin. Sunumları programatik olarak kolayca oluşturun."
-"title": "Master Aspose.Slides Java&#58; Sunumlarda Şekiller Ekleyin ve Dizinleri Yönetin"
+"title": "Master Aspose.Slides Java: Sunumlarda Şekiller Ekleyin ve Dizinleri Yönetin"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

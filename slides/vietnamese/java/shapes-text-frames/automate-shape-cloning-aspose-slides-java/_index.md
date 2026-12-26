@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tự động hóa hiệu quả việc sao chép hình dạng giữa các slide trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hợp lý hóa quy trình làm việc của bạn và nâng cao năng suất với hướng dẫn từng bước của chúng tôi."
-"title": "Tự động sao chép hình dạng trong PowerPoint với Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Tự động sao chép hình dạng trong PowerPoint với Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/"
 "weight": 1
 ---

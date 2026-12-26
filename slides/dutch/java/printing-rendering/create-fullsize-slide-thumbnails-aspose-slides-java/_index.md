@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u hoogwaardige miniaturen op ware grootte van PowerPoint-diavormen kunt genereren met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, code-implementatie en aanbevolen procedures."
-"title": "Maak diaminiaturen op volledige grootte met Aspose.Slides voor Java&#58; een complete handleiding"
+"title": "Maak diaminiaturen op volledige grootte met Aspose.Slides voor Java: een complete handleiding"
 "url": "/nl/java/printing-rendering/create-fullsize-slide-thumbnails-aspose-slides-java/"
 "weight": 1
 ---

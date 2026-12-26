@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 동적인 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만드는 방법을 알아보세요. 이 가이드에서는 설정, 모양 조작 및 접근성 기능에 대해 다룹니다."
-"title": "Java용 Aspose.Slides에서 모양 조작 마스터하기&#58; 동적 프레젠테이션 생성을 위한 포괄적인 가이드"
+"title": "Java용 Aspose.Slides에서 모양 조작 마스터하기: 동적 프레젠테이션 생성을 위한 포괄적인 가이드"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-shape-manipulation-guide/"
 "weight": 1
 ---

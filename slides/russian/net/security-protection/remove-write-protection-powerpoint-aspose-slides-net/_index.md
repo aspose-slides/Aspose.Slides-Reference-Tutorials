@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как легко снять защиту от записи с презентаций PowerPoint с помощью Aspose.Slides для .NET. Расширьте свои возможности редактирования с помощью нашего пошагового руководства."
-"title": "Разблокируйте свои презентации PowerPoint&#58; снимите защиту от записи с помощью Aspose.Slides для .NET"
+"title": "Разблокируйте свои презентации PowerPoint: снимите защиту от записи с помощью Aspose.Slides для .NET"
 "url": "/ru/net/security-protection/remove-write-protection-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

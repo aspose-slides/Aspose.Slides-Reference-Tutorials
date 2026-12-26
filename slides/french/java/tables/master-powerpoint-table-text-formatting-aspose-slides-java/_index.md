@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à automatiser la mise en forme du texte des tableaux PowerPoint avec Aspose.Slides pour Java. Améliorez la qualité de vos présentations grâce à ce tutoriel détaillé."
-"title": "Maîtrisez la mise en forme du texte des tableaux PowerPoint avec Aspose.Slides pour Java &#58; un guide complet"
+"title": "Maîtrisez la mise en forme du texte des tableaux PowerPoint avec Aspose.Slides pour Java: un guide complet"
 "url": "/fr/java/tables/master-powerpoint-table-text-formatting-aspose-slides-java/"
 "weight": 1
 ---

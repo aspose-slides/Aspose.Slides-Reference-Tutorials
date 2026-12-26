@@ -1,5 +1,5 @@
 ---
-title: "Implement Font Fallback in Aspose.Slides Java&#58; A Comprehensive Guide for Multilingual Presentations"
+title: "Implement Font Fallback in Aspose.Slides Java: A Comprehensive Guide for Multilingual Presentations"
 description: "Learn how to implement font fallback rules using Aspose.Slides for Java to ensure your multilingual presentations display correctly across different systems."
 date: "2025-04-18"
 weight: 1

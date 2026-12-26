@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách xuất hình dạng PowerPoint sang tệp SVG hiệu quả bằng Aspose.Slides for Java, giúp cải thiện các dự án web và bản trình bày của bạn."
-"title": "Cách xuất hình dạng dưới dạng SVG bằng Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Cách xuất hình dạng dưới dạng SVG bằng Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/shapes-text-frames/export-shapes-svg-aspose-slides-java-guide/"
 "weight": 1
 ---

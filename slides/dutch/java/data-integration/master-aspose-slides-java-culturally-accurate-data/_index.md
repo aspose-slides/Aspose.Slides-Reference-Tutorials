@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer voorkeursculturen instellen en spreadsheetformules nauwkeurig berekenen in presentaties met Aspose.Slides Java. Verbeter uw datagestuurde presentaties met cultureel accurate berekeningen."
-"title": "Aspose.Slides Java onder de knie krijgen voor cultureel accurate data&#58; een uitgebreide gids"
+"title": "Aspose.Slides Java onder de knie krijgen voor cultureel accurate data: een uitgebreide gids"
 "url": "/nl/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

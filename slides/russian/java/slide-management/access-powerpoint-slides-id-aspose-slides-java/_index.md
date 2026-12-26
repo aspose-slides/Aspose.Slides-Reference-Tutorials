@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как эффективно получать доступ к определенным слайдам в презентации PowerPoint, используя их уникальные идентификаторы с Aspose.Slides для Java. Оптимизируйте свои задачи по управлению слайдами."
-"title": "Доступ к слайдам PowerPoint по идентификатору с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Доступ к слайдам PowerPoint по идентификатору с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/slide-management/access-powerpoint-slides-id-aspose-slides-java/"
 "weight": 1
 ---

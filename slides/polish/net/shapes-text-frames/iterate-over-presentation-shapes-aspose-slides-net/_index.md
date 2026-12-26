@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zautomatyzować iterację kształtów w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, identyfikację kształtów i praktyczne zastosowania."
-"title": "Automatyzacja iteracji kształtów programu PowerPoint za pomocą Aspose.Slides .NET&#58; Podręcznik programisty"
+"title": "Automatyzacja iteracji kształtów programu PowerPoint za pomocą Aspose.Slides .NET: Podręcznik programisty"
 "url": "/pl/net/shapes-text-frames/iterate-over-presentation-shapes-aspose-slides-net/"
 "weight": 1
 ---

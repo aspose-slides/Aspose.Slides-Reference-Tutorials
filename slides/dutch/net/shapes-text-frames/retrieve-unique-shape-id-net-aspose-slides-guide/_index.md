@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u programmatisch unieke vorm-ID's in PowerPoint-presentaties kunt ophalen met Aspose.Slides voor .NET. Volg deze uitgebreide handleiding om uw vaardigheden in presentatiemanipulatie te verbeteren."
-"title": "Unieke vorm-ID's ophalen in .NET met behulp van Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Unieke vorm-ID's ophalen in .NET met behulp van Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

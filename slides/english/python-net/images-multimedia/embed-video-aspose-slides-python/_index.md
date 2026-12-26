@@ -1,5 +1,5 @@
 ---
-title: "How to Embed Video Frames into PowerPoint Slides Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "How to Embed Video Frames into PowerPoint Slides Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to seamlessly embed video frames in PowerPoint slides with Aspose.Slides for Python. This guide covers all steps, from setup to implementation."
 date: "2025-04-23"
 weight: 1

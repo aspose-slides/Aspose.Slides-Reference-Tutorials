@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-vormen kunt bewerken en manipuleren met de ShapeUtil-klasse in Aspose.Slides voor Python. Verbeter je presentaties met aangepaste grafische paden."
-"title": "Bewerk PowerPoint-vormen met Aspose.Slides voor Python&#58; een uitgebreide handleiding voor ShapeUtil"
+"title": "Bewerk PowerPoint-vormen met Aspose.Slides voor Python: een uitgebreide handleiding voor ShapeUtil"
 "url": "/nl/python-net/shapes-text/edit-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

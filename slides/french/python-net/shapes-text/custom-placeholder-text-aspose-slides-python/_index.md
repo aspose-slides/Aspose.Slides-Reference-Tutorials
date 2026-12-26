@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à ajouter et à personnaliser du texte d'espace réservé dans les présentations PowerPoint avec Aspose.Slides pour Python, améliorant ainsi l'interactivité et l'image de marque."
-"title": "Texte d'espace réservé personnalisé dans PowerPoint avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Texte d'espace réservé personnalisé dans PowerPoint avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/shapes-text/custom-placeholder-text-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć dynamiczne wykresy pierścieniowe za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem, aby uzyskać instrukcje krok po kroku, w tym dotyczące konfiguracji i zaawansowanych funkcji."
-"title": "Przewodnik krok po kroku&#58; Tworzenie wykresu pierścieniowego za pomocą Aspose.Slides .NET | Wykresy i diagramy"
+"title": "Przewodnik krok po kroku: Tworzenie wykresu pierścieniowego za pomocą Aspose.Slides .NET | Wykresy i diagramy"
 "url": "/pl/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

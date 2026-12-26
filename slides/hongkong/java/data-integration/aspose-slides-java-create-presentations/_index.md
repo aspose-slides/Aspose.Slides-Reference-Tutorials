@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 建立動態簡報。本指南涵蓋設定、幻燈片客製化和保存技術。"
-"title": "掌握 Aspose.Slides for Java&#58;建立動態簡報"
+"title": "掌握 Aspose.Slides for Java:建立動態簡報"
 "url": "/zh-hant/java/data-integration/aspose-slides-java-create-presentations/"
 "weight": 1
 ---

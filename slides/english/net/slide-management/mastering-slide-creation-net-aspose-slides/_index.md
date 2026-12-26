@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Creation in .NET with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Mastering Slide Creation in .NET with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to create dynamic presentations programmatically using Aspose.Slides for .NET. This guide covers setup, slide creation, and advanced formatting."
 date: "2025-04-16"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a agregar marcadores de contenido, gráficos, tablas y texto a diapositivas de Java con Aspose.Slides. Esta guía abarca la configuración, ejemplos de código y prácticas recomendadas."
-"title": "Agregar marcadores de posición a diapositivas de Java con Aspose.Slides&#58; una guía completa para desarrolladores"
+"title": "Agregar marcadores de posición a diapositivas de Java con Aspose.Slides: una guía completa para desarrolladores"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

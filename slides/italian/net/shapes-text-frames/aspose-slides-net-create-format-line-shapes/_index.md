@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare, formattare e salvare forme lineari utilizzando Aspose.Slides per .NET con questo tutorial completo."
-"title": "Come creare e formattare forme lineari in Aspose.Slides .NET&#58; una guida passo passo"
+"title": "Come creare e formattare forme lineari in Aspose.Slides .NET: una guida passo passo"
 "url": "/it/net/shapes-text-frames/aspose-slides-net-create-format-line-shapes/"
 "weight": 1
 ---

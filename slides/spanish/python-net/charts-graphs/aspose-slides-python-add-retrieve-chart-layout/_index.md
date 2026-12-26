@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a agregar y recuperar dimensiones de diseño de gráficos mediante programación con Aspose.Slides para Python. Mejore sus presentaciones con gráficos dinámicos."
-"title": "Domine Aspose.Slides para Python&#58; Agregar y recuperar dimensiones de diseño de gráficos"
+"title": "Domine Aspose.Slides para Python: Agregar y recuperar dimensiones de diseño de gráficos"
 "url": "/es/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

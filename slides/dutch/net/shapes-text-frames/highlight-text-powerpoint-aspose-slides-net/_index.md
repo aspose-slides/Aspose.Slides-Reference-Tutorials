@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u tekst in PowerPoint-presentaties kunt markeren met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en praktische toepassingen."
-"title": "Tekst markeren in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Tekst markeren in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/highlight-text-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

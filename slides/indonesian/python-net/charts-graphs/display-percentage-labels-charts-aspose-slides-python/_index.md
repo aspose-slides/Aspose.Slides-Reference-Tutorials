@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara mudah menampilkan label persentase pada bagan dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Sempurna untuk meningkatkan visualisasi data."
-"title": "Cara Menampilkan Label Persentase pada Grafik Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Menampilkan Label Persentase pada Grafik Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/charts-graphs/display-percentage-labels-charts-aspose-slides-python/"
 "weight": 1
 ---

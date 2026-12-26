@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a personalizar los colores de las series de gráficos circulares en Python con Aspose.Slides. Mejora tus habilidades de visualización de datos y haz que tus presentaciones destaquen."
-"title": "Cómo cambiar los colores de las series de gráficos circulares en Python con Aspose.Slides&#58; guía paso a paso"
+"title": "Cómo cambiar los colores de las series de gráficos circulares en Python con Aspose.Slides: guía paso a paso"
 "url": "/es/python-net/charts-graphs/aspose-slides-python-change-pie-chart-series-colors/"
 "weight": 1
 ---

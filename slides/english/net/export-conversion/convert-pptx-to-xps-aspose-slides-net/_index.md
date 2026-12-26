@@ -1,5 +1,5 @@
 ---
-title: "Convert PPTX to XPS Using Aspose.Slides .NET&#58; A Complete Guide for Professionals"
+title: "Convert PPTX to XPS Using Aspose.Slides .NET: A Complete Guide for Professionals"
 description: "Learn how to convert PowerPoint presentations (PPTX) to XPS format with Aspose.Slides .NET, ensuring high-quality outputs and customizable options."
 date: "2025-04-15"
 weight: 1

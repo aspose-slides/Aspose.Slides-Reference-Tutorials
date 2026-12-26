@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat bagan gelembung dinamis menggunakan Aspose.Slides for .NET. Panduan ini mencakup penyiapan, konfigurasi, dan aplikasi di dunia nyata."
-"title": "Bagan Gelembung Dinamis di .NET dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Bagan Gelembung Dinamis di .NET dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/net/charts-graphs/aspose-slides-net-dynamic-bubble-charts/"
 "weight": 1
 ---

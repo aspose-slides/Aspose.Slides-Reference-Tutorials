@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Creation&#58; Add and Customize Text in .NET Slides with Aspose.Slides for .NET"
+title: "Mastering Slide Creation: Add and Customize Text in .NET Slides with Aspose.Slides for .NET"
 description: "Learn how to efficiently add and customize text on slides using Aspose.Slides for .NET, enhancing your presentations while saving time."
 date: "2025-04-16"
 weight: 1

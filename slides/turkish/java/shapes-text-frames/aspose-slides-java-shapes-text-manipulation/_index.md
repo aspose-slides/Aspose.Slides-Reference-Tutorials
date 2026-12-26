@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "PowerPoint sunumlarındaki şekilleri ve metinleri programlı bir şekilde düzenlemek için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin. Slaytlarınızı dinamik içerikle geliştirin."
-"title": "Aspose.Slides for Java'da Ustalaşma&#58; PowerPoint'te Gelişmiş Şekiller ve Metin Düzenleme"
+"title": "Aspose.Slides for Java'da Ustalaşma: PowerPoint'te Gelişmiş Şekiller ve Metin Düzenleme"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-shapes-text-manipulation/"
 "weight": 1
 ---

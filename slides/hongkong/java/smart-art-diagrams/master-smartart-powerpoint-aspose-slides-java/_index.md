@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 透過 SmartArt 增強您的簡報。本指南涵蓋設定、客製化和自動化。"
-"title": "掌握 PowerPoint 中的 SmartArt&#58;使用 Aspose.Slides Java 實現簡報自動化"
+"title": "掌握 PowerPoint 中的 SmartArt:使用 Aspose.Slides Java 實現簡報自動化"
 "url": "/zh-hant/java/smart-art-diagrams/master-smartart-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

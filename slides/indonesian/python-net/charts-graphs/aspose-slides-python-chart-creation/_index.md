@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengotomatiskan pembuatan bagan di PowerPoint dengan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, bagan pai, dan integrasi lembar kerja."
-"title": "Cara Membuat Bagan di Slide PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Membuat Bagan di Slide PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/charts-graphs/aspose-slides-python-chart-creation/"
 "weight": 1
 ---

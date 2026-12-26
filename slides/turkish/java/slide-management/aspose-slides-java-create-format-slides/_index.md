@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides kullanarak Java'da slayt oluşturma ve biçimlendirme konusunda uzmanlaşın. Bu eğitim, kurulum, slayt oluşturma, metin biçimlendirme ve sunumları kaydetme konularını kapsar."
-"title": "Aspose.Slides Java Eğitimi&#58; Slaytları Programatik Olarak Oluşturun ve Biçimlendirin"
+"title": "Aspose.Slides Java Eğitimi: Slaytları Programatik Olarak Oluşturun ve Biçimlendirin"
 "url": "/tr/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

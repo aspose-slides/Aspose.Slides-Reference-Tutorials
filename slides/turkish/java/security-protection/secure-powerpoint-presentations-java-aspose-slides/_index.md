@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Java ve Aspose.Slides kullanarak PowerPoint sunumlarınızı nasıl güvenli hale getireceğinizi öğrenin; dizin yönetimi ve parola şifrelemesi dahil. Hassas verileri korumak için idealdir."
-"title": "Java&#58;da Güvenli PowerPoint Sunumları&#58; Aspose.Slides ile Dizin Yönetimi ve Parola Şifreleme"
+"title": "Java:da Güvenli PowerPoint Sunumları: Aspose.Slides ile Dizin Yönetimi ve Parola Şifreleme"
 "url": "/tr/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

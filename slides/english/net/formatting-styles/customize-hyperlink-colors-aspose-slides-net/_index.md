@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for .NET&#58; Customize Hyperlink Colors in PowerPoint"
+title: "Master Aspose.Slides for .NET: Customize Hyperlink Colors in PowerPoint"
 description: "Learn how to customize hyperlink colors in PowerPoint using Aspose.Slides for .NET. Enhance your presentations with vibrant, clickable links."
 date: "2025-04-16"
 weight: 1

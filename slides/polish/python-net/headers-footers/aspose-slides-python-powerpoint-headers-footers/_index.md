@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Naucz się zarządzać nagłówkami i stopkami w slajdach programu PowerPoint za pomocą Aspose.Slides for Python. Zwiększ profesjonalizm swoich prezentacji w efektywny sposób."
-"title": "Zarządzaj nagłówkami i stopkami programu PowerPoint w Pythonie za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Zarządzaj nagłówkami i stopkami programu PowerPoint w Pythonie za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

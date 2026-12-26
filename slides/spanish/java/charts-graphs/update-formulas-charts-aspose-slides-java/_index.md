@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a actualizar fórmulas en gráficos con Aspose.Slides para Java con esta guía paso a paso. Mejore la visualización de datos y automatice la generación de informes."
-"title": "Cómo actualizar fórmulas en gráficos con Aspose.Slides para Java&#58; una guía completa"
+"title": "Cómo actualizar fórmulas en gráficos con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/charts-graphs/update-formulas-charts-aspose-slides-java/"
 "weight": 1
 ---

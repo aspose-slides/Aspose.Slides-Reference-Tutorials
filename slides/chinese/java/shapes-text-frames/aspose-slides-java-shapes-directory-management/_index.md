@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "学习如何使用 Aspose.Slides for Java 添加形状和管理目录。轻松以编程方式创建演示文稿。"
-"title": "掌握 Aspose.Slides Java&#58; 在演示文稿中添加形状和管理目录"
+"title": "掌握 Aspose.Slides Java: 在演示文稿中添加形状和管理目录"
 "url": "/zh/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

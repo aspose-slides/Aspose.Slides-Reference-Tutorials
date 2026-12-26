@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u uw presentaties kunt verbeteren met spreidingsdiagrammen in Aspose.Slides voor .NET. Volg deze uitgebreide handleiding om effectief diagrammen te maken en aan te passen."
-"title": "Spreidingsdiagrammen toevoegen aan presentaties met Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "Spreidingsdiagrammen toevoegen aan presentaties met Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/aspose-slides-net-scatter-charts-presentation-guide/"
 "weight": 1
 ---

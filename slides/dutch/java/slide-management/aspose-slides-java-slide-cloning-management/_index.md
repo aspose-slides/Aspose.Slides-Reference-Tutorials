@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u dia's kunt klonen en presentaties effectief kunt beheren met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, kloontechnieken en praktische toepassingen."
-"title": "Het klonen van dia's in Java onder de knie krijgen met Aspose.Slides&#58; een uitgebreide handleiding voor efficiënt presentatiebeheer"
+"title": "Het klonen van dia's in Java onder de knie krijgen met Aspose.Slides: een uitgebreide handleiding voor efficiënt presentatiebeheer"
 "url": "/nl/java/slide-management/aspose-slides-java-slide-cloning-management/"
 "weight": 1
 ---

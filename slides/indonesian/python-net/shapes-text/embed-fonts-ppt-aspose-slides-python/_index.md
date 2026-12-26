@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menyematkan font dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python untuk memastikan tampilan font yang konsisten di semua perangkat."
-"title": "Cara Menyisipkan Font di PowerPoint Menggunakan Aspose.Slides Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyisipkan Font di PowerPoint Menggunakan Aspose.Slides Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

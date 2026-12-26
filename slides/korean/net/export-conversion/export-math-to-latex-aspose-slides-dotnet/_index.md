@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 복잡한 수학 표현식을 LaTeX로 효율적으로 변환하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 수학 표현식을 LaTeX로 내보내기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 수학 표현식을 LaTeX로 내보내기: 완벽한 가이드"
 "url": "/ko/net/export-conversion/export-math-to-latex-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何掌握 Aspose.Slides for Java，從設定簡報到新增圖像和形狀。非常適合尋求強大的簡報管理解決方案的 Java 開發人員。"
-"title": "Aspose.Slides for Java&#58;掌握 Java 應用程式中的簡報建立與投影片管理"
+"title": "Aspose.Slides for Java:掌握 Java 應用程式中的簡報建立與投影片管理"
 "url": "/zh-hant/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

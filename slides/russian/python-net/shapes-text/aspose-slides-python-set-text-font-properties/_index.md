@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как использовать Aspose.Slides для Python для установки свойств шрифта текста, таких как жирный, курсив и цвет в презентациях PowerPoint. Улучшите свои слайды с помощью этих мощных методов настройки."
-"title": "Мастер Aspose.Slides для Python&#58; Как задать свойства шрифта текста в презентациях PowerPoint"
+"title": "Мастер Aspose.Slides для Python: Как задать свойства шрифта текста в презентациях PowerPoint"
 "url": "/ru/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

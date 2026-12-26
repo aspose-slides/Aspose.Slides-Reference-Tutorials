@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "學習使用 Java 中的 Aspose.Slides 管理幻燈片設定。配置投影片時間、複製投影片、設定顯示範圍並有效儲存簡報。"
-"title": "掌握 Java 的 Aspose.Slides&#58;高效率管理投影片設定和模板"
+"title": "掌握 Java 的 Aspose.Slides:高效率管理投影片設定和模板"
 "url": "/zh-hant/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

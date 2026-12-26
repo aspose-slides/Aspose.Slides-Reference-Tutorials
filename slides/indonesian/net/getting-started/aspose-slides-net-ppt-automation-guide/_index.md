@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dengan Aspose.Slides for .NET. Tutorial ini memandu Anda dalam membuat, menyesuaikan, dan menyimpan slide secara efisien."
-"title": "Kuasai Otomatisasi PowerPoint&#58; Buat dan Kustomisasi Presentasi menggunakan Aspose.Slides untuk .NET"
+"title": "Kuasai Otomatisasi PowerPoint: Buat dan Kustomisasi Presentasi menggunakan Aspose.Slides untuk .NET"
 "url": "/id/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

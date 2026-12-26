@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer de tabelopmaak in PowerPoint-presentaties beheersen met Aspose.Slides voor Java. Deze handleiding biedt stapsgewijze instructies en codevoorbeelden voor het programmatisch ophalen en wijzigen van tabeleigenschappen."
-"title": "Beheers de PowerPoint-tabelopmaak met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "Beheers de PowerPoint-tabelopmaak met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/tables/master-powerpoint-table-formatting-aspose-slides-java/"
 "weight": 1
 ---

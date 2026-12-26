@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tạo các bài thuyết trình động. Hướng dẫn này bao gồm thiết lập, tùy chỉnh slide và kỹ thuật lưu."
-"title": "Làm chủ Aspose.Slides cho Java&#58; Tạo bài thuyết trình động"
+"title": "Làm chủ Aspose.Slides cho Java: Tạo bài thuyết trình động"
 "url": "/vi/java/data-integration/aspose-slides-java-create-presentations/"
 "weight": 1
 ---

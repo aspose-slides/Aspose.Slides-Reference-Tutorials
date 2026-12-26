@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как эффективно удалять слайды из презентаций PowerPoint с помощью Aspose.Slides для .NET. Следуйте нашему пошаговому руководству, чтобы с легкостью автоматизировать управление слайдами."
-"title": "Удаление слайда по индексу в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Удаление слайда по индексу в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

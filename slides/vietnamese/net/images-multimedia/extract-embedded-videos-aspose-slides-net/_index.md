@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách trích xuất hiệu quả video nhúng từ bản trình bày PowerPoint bằng Aspose.Slides cho .NET với hướng dẫn toàn diện, từng bước này."
-"title": "Cách trích xuất video nhúng từ PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất video nhúng từ PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-multimedia/extract-embedded-videos-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u uw PowerPoint-grafieken kunt verbeteren met afgeronde randen met Aspose.Slides .NET. Volg deze uitgebreide handleiding voor een modern presentatieontwerp."
-"title": "Hoe u afgeronde randen toevoegt aan PowerPoint-grafieken met behulp van Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u afgeronde randen toevoegt aan PowerPoint-grafieken met behulp van Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/add-rounded-borders-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

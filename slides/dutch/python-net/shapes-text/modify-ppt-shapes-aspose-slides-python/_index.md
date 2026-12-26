@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je vormaanpassingen in PowerPoint kunt aanpassen met Aspose.Slides voor Python. Deze handleiding behandelt alles, van installatie tot geavanceerde aanpassingen."
-"title": "PowerPoint-vormen aanpassen met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "PowerPoint-vormen aanpassen met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1
 ---

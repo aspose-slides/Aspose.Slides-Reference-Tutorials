@@ -1,5 +1,5 @@
 ---
-title: "Java Presentation Automation&#58; Mastering Aspose.Slides for PowerPoint Shapes and Formatting"
+title: "Java Presentation Automation: Mastering Aspose.Slides for PowerPoint Shapes and Formatting"
 description: "Learn how to automate PowerPoint presentations using Java with Aspose.Slides. Add and format shapes efficiently, saving time and enhancing presentation quality."
 date: "2025-04-18"
 weight: 1

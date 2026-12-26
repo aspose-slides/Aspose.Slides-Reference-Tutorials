@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách áp dụng hiệu ứng xoay 3D cho hình dạng trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Triển khai Xoay 3D trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Triển khai Xoay 3D trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/animations-transitions/3d-rotation-aspose-slides-python-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как настроить свойства сетки в PowerPoint с помощью Aspose.Slides для Python. Улучшите визуальную привлекательность слайдов и поток презентации без усилий."
-"title": "Оптимизируйте сетки PowerPoint с помощью Aspose.Slides Python&#58; Пошаговое руководство"
+"title": "Оптимизируйте сетки PowerPoint с помощью Aspose.Slides Python: Пошаговое руководство"
 "url": "/ru/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

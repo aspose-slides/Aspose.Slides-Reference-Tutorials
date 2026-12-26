@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как автоматизировать создание диаграмм в PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает настройку, круговые диаграммы и интеграцию рабочих листов."
-"title": "Как создавать диаграммы в слайдах PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Как создавать диаграммы в слайдах PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/charts-graphs/aspose-slides-python-chart-creation/"
 "weight": 1
 ---

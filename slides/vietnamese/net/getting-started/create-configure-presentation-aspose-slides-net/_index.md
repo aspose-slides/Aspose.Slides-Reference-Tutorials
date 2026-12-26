@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo và cấu hình bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Tự động tạo slide, tùy chỉnh nền và thêm các tính năng nâng cao như SummaryZoomFrames."
-"title": "Tạo và cấu hình bài thuyết trình với Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo và cấu hình bài thuyết trình với Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/getting-started/create-configure-presentation-aspose-slides-net/"
 "weight": 1
 ---

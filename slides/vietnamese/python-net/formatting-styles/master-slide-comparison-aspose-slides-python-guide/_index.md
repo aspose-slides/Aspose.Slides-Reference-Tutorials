@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách so sánh hiệu quả các slide chính giữa các bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Hợp lý hóa việc quản lý tài liệu của bạn với hướng dẫn toàn diện này."
-"title": "So sánh Slide Master trong Python bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "So sánh Slide Master trong Python bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/formatting-styles/master-slide-comparison-aspose-slides-python-guide/"
 "weight": 1
 ---

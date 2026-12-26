@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak dynamicznie zmieniać kolejność kształtów w slajdach programu PowerPoint za pomocą Aspose.Slides dla .NET. Opanuj manipulację kształtami dzięki temu kompleksowemu przewodnikowi."
-"title": "Zmiana kolejności kształtów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Przewodnik krok po kroku"
+"title": "Zmiana kolejności kształtów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/reorder-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

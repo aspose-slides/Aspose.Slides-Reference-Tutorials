@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u uw presentatieproces kunt automatiseren en verbeteren met Aspose.Slides voor Java. Deze handleiding behandelt alles, van het instellen van mappen tot het opslaan van presentaties."
-"title": "Het beheersen van het maken van dia's met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Het beheersen van het maken van dia's met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/slide-management/mastering-slide-creation-aspose-slides-java/"
 "weight": 1
 ---

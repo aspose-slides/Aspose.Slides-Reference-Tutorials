@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中設定投影片大小。本指南提供逐步說明和實際應用。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 設定投影片大小完整指南"
+"title": "如何使用 Aspose.Slides for .NET: 設定投影片大小完整指南"
 "url": "/zh-hant/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

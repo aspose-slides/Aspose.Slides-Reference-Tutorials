@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 효과적으로 사용하여 글꼴 일관성을 보장하고 고품질 슬라이드 이미지를 JPEG 형식으로 내보내는 방법을 알아보세요."
-"title": "Aspose.Slides .NET&#58; 글꼴 대체 및 슬라이드 이미지 내보내기 기술 마스터하기"
+"title": "Aspose.Slides .NET: 글꼴 대체 및 슬라이드 이미지 내보내기 기술 마스터하기"
 "url": "/ko/net/export-conversion/aspose-slides-net-font-substitution-slide-export/"
 "weight": 1
 ---

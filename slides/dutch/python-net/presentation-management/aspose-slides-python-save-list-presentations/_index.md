@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je Aspose.Slides-presentaties en lijstbestanden in een map kunt opslaan met Python. Verbeter je vaardigheden in presentatiebeheer."
-"title": "Aspose.Slides Python&#58; Hoe presentaties effectief opslaan en weergeven"
+"title": "Aspose.Slides Python: Hoe presentaties effectief opslaan en weergeven"
 "url": "/nl/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

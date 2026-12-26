@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 驗證 PowerPoint 密碼。依照本綜合指南可以有效地保護和管理受密碼保護的簡報。"
-"title": "如何使用 Python 中的 Aspose.Slides 驗證 PowerPoint 密碼&#58;綜合指南"
+"title": "如何使用 Python 中的 Aspose.Slides 驗證 PowerPoint 密碼:綜合指南"
 "url": "/zh-hant/python-net/security-protection/verify-powerpoint-passwords-aspose-slides-python/"
 "weight": 1
 ---

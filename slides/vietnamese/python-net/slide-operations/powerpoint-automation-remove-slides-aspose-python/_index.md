@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động xóa slide trong bản trình bày PowerPoint bằng thư viện Aspose.Slides trong Python. Tối ưu hóa quy trình chỉnh sửa của bạn một cách hiệu quả."
-"title": "Tự động xóa slide PowerPoint bằng Aspose.Slides trong Python&#58; Hướng dẫn từng bước"
+"title": "Tự động xóa slide PowerPoint bằng Aspose.Slides trong Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/slide-operations/powerpoint-automation-remove-slides-aspose-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi hình ảnh màu sang tệp TIFF đen trắng bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn từng bước này để nâng cao khả năng xử lý hình ảnh trong các dự án của bạn."
-"title": "Chuyển đổi hình ảnh màu sang TIFF đen trắng bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi hình ảnh màu sang TIFF đen trắng bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-multimedia/convert-color-images-black-white-tiff-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "जानें कि Aspose.Slides for Java का उपयोग कैसे करें ताकि प्रस्तुतियों को कुशलतापूर्वक लोड किया जा सके और HTML प्रारूप में परिवर्तित किया जा सके। इस चरण-दर-चरण मार्गदर्शिका के साथ सामग्री वितरण को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Slides Java&#58; प्रस्तुतियों को HTML में बदलें"
+"title": "मास्टर Aspose.Slides Java: प्रस्तुतियों को HTML में बदलें"
 "url": "/hi/java/presentation-operations/aspose-slides-java-load-export-html/"
 "weight": 1
 ---

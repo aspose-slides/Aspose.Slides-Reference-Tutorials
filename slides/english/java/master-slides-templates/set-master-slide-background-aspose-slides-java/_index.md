@@ -1,5 +1,5 @@
 ---
-title: "Set Master Slide Background Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Set Master Slide Background Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to set the master slide background color in PowerPoint presentations using Aspose.Slides for Java. This guide covers integration, implementation, and best practices."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à masquer des formes dans vos diapositives PowerPoint avec Aspose.Slides pour Python. Ce guide explique comment charger des présentations, gérer les formes et contrôler la visibilité avec du texte alternatif."
-"title": "Masquer des formes dans PowerPoint avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Masquer des formes dans PowerPoint avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/shapes-text/hide-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

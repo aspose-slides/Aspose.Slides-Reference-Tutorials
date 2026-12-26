@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come aggiungere elenchi puntati con immagini alle tue presentazioni PowerPoint utilizzando Aspose.Slides per Python. Questa guida illustra installazione, configurazione e casi d'uso pratici."
-"title": "Aspose.Slides Python&#58; come aggiungere punti elenco immagine nelle presentazioni PowerPoint"
+"title": "Aspose.Slides Python: come aggiungere punti elenco immagine nelle presentazioni PowerPoint"
 "url": "/it/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

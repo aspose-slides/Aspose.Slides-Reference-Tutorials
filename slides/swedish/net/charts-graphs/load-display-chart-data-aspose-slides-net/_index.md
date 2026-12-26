@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du programmatiskt laddar, öppnar och visar diagramdatapunkter i PowerPoint-presentationer med Aspose.Slides för .NET. Den här guiden behandlar installation, konfiguration och kodexempel."
-"title": "Ladda och visa diagramdata med Aspose.Slides .NET &#5; En omfattande guide"
+"title": "Ladda och visa diagramdata med Aspose.Slides .NET: En omfattande guide"
 "url": "/sv/net/charts-graphs/load-display-chart-data-aspose-slides-net/"
 "weight": 1
 ---

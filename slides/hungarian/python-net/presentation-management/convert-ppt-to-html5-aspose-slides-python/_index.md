@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan konvertálhatsz PowerPoint prezentációkat interaktív HTML5 formátumba az Aspose.Slides Pythonhoz segítségével, megőrizve az animációkat és az átmeneteket."
-"title": "PPT konvertálása HTML5-be Aspose.Slides használatával Pythonban&#58; Teljes körű útmutató"
+"title": "PPT konvertálása HTML5-be Aspose.Slides használatával Pythonban: Teljes körű útmutató"
 "url": "/hu/python-net/presentation-management/convert-ppt-to-html5-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak zautomatyzować zamianę tekstu w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Aktualizuj slajdy wydajnie, stosując niestandardowe style czcionek."
-"title": "Automatyzacja zamiany tekstu w programie PowerPoint&#58; Znajdź i zamień za pomocą Aspose.Slides dla języka Python"
+"title": "Automatyzacja zamiany tekstu w programie PowerPoint: Znajdź i zamień za pomocą Aspose.Slides dla języka Python"
 "url": "/pl/python-net/advanced-text-processing/powerpoint-automation-text-replace-aspose-slides-python/"
 "weight": 1
 ---

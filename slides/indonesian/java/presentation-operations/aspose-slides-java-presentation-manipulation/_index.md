@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menggunakan Aspose.Slides dengan Java untuk mengotomatiskan manajemen presentasi. Memuat, memanipulasi, dan menyimpan file PowerPoint dengan mudah."
-"title": "Kuasai Aspose.Slides Java untuk Manajemen PowerPoint&#58; Muat, Edit, dan Simpan Presentasi dengan Mudah"
+"title": "Kuasai Aspose.Slides Java untuk Manajemen PowerPoint: Muat, Edit, dan Simpan Presentasi dengan Mudah"
 "url": "/id/java/presentation-operations/aspose-slides-java-presentation-manipulation/"
 "weight": 1
 ---

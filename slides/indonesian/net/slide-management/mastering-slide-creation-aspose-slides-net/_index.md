@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menambahkan dan menyesuaikan teks pada slide secara efisien menggunakan Aspose.Slides untuk .NET, menyempurnakan presentasi Anda sekaligus menghemat waktu."
-"title": "Menguasai Pembuatan Slide&#58; Menambahkan dan Menyesuaikan Teks di Slide .NET dengan Aspose.Slides untuk .NET"
+"title": "Menguasai Pembuatan Slide: Menambahkan dan Menyesuaikan Teks di Slide .NET dengan Aspose.Slides untuk .NET"
 "url": "/id/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

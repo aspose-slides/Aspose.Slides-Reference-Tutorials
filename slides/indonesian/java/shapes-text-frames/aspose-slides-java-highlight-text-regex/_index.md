@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengotomatiskan penyorotan teks dalam presentasi PowerPoint dengan Aspose.Slides Java dan regex. Panduan ini mencakup pemuatan, penyusunan pola, penerapan penyorotan, dan penyimpanan file."
-"title": "Menguasai Aspose.Slides Java&#58; Menyorot Teks di PowerPoint Menggunakan Regex"
+"title": "Menguasai Aspose.Slides Java: Menyorot Teks di PowerPoint Menggunakan Regex"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 .NET 簡報中建立和製作動畫形狀。本指南涵蓋了從設定到進階動畫的所有內容。"
-"title": "掌握 Aspose.Slides for Java&#58;在 .NET 簡報中建立和動畫形狀"
+"title": "掌握 Aspose.Slides for Java:在 .NET 簡報中建立和動畫形狀"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

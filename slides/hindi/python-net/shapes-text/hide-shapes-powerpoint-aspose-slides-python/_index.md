@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड में आकृतियों को कैसे छिपाया जाए। यह गाइड प्रस्तुतियाँ लोड करना, आकृतियों को प्रबंधित करना और वैकल्पिक पाठ के साथ दृश्यता को नियंत्रित करना शामिल करता है।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियाँ छिपाएँ&#58; एक व्यापक गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियाँ छिपाएँ: एक व्यापक गाइड"
 "url": "/hi/python-net/shapes-text/hide-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

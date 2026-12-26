@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как получить доступ к фону слайдов и изменить его с помощью Aspose.Slides для Python. Улучшите свои презентации PowerPoint с помощью подробных шагов, примеров и практических приложений."
-"title": "Мастер фонов слайдов на Python с использованием Aspose.Slides&#58; Полное руководство"
+"title": "Мастер фонов слайдов на Python с использованием Aspose.Slides: Полное руководство"
 "url": "/ru/python-net/formatting-styles/master-slide-backgrounds-aspose-slides-python/"
 "weight": 1
 ---

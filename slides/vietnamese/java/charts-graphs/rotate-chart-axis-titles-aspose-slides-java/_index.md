@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides for Java. Tăng cường khả năng đọc và tính thẩm mỹ của bài thuyết trình của bạn với hướng dẫn từng bước chi tiết này."
-"title": "Cách xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a proteger con contraseña sus presentaciones de PowerPoint con Aspose.Slides para .NET. Siga esta guía para proteger las propiedades de los documentos de forma eficiente."
-"title": "Asegure y proteja archivos PPTX con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Asegure y proteja archivos PPTX con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/security-protection/secure-pptx-aspose-slides-net/"
 "weight": 1
 ---

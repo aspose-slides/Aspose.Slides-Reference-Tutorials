@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für .NET effizient laden, aufrufen und verarbeiten. Diese Anleitung behandelt die Einrichtung, Folienbearbeitung und Berechnung der Zeilenrichtung."
-"title": "Aspose.Slides .NET beherrschen&#58; PPTX-Dateien effizient laden und verarbeiten"
+"title": "Aspose.Slides .NET beherrschen: PPTX-Dateien effizient laden und verarbeiten"
 "url": "/de/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

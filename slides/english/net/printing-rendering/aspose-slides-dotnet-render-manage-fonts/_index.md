@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for .NET&#58; Render PowerPoint Slides and Manage Fonts Effectively"
+title: "Aspose.Slides for .NET: Render PowerPoint Slides and Manage Fonts Effectively"
 description: "Learn how to use Aspose.Slides for .NET to render PowerPoint slides as images and manage embedded fonts with ease. Enhance your C# applications today."
 date: "2025-04-16"
 weight: 1

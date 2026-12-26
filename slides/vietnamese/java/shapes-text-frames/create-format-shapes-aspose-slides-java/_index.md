@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tạo thư mục, khởi tạo bản trình bày và định dạng hình dạng như hình elip một cách hiệu quả. Hoàn hảo cho các nhà phát triển phần mềm tự động hóa việc tạo bản trình bày."
-"title": "Cách tạo và định dạng hình dạng trong Java bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo và định dạng hình dạng trong Java bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/create-format-shapes-aspose-slides-java/"
 "weight": 1
 ---

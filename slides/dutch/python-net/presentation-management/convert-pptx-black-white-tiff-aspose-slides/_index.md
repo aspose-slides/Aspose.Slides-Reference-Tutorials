@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PPTX-bestanden converteert naar zwart-wit TIFF-afbeeldingen met Aspose.Slides voor Python. Volg deze stapsgewijze handleiding voor efficiënt presentatiebeheer."
-"title": "Converteer PowerPoint naar zwart-wit TIFF met Aspose.Slides voor Python&#58; een complete gids"
+"title": "Converteer PowerPoint naar zwart-wit TIFF met Aspose.Slides voor Python: een complete gids"
 "url": "/nl/python-net/presentation-management/convert-pptx-black-white-tiff-aspose-slides/"
 "weight": 1
 ---

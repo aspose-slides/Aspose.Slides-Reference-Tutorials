@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách quản lý và định vị thư mục phông chữ bằng Aspose.Slides cho Python. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách lấy thư mục phông chữ trong Python bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Cách lấy thư mục phông chữ trong Python bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/advanced-text-processing/retrieve-font-folders-aspose-slides-python/"
 "weight": 1
 ---

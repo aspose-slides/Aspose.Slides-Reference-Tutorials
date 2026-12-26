@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách cắt và nhúng video vào bài thuyết trình PowerPoint một cách liền mạch bằng thư viện Aspose.Slides mạnh mẽ dành cho Python. Nâng cao slide của bạn bằng nội dung video động một cách dễ dàng."
-"title": "Cắt & Nhúng Video trong PowerPoint Sử dụng Aspose.Slides Python&#58; Hướng dẫn đầy đủ"
+"title": "Cắt & Nhúng Video trong PowerPoint Sử dụng Aspose.Slides Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

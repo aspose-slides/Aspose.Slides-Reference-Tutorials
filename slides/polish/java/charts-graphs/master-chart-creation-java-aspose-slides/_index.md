@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wykresy w programie PowerPoint za pomocą Aspose.Slides dla Java. Opanuj techniki wizualizacji danych, aby uzyskać efektowne prezentacje."
-"title": "Tworzenie wykresów głównych w języku Java z Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Tworzenie wykresów głównych w języku Java z Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/java/charts-graphs/master-chart-creation-java-aspose-slides/"
 "weight": 1
 ---

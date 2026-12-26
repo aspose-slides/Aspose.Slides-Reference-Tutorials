@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 實作計量許可。有效監控和管理 API 使用情況，優化成本並簡化資源管理。"
-"title": "在 Aspose.Slides for .NET&#58; 中實作計量許可開發者指南"
+"title": "在 Aspose.Slides for .NET: 中實作計量許可開發者指南"
 "url": "/zh-hant/net/getting-started/metered-licensing-aspose-slides-net/"
 "weight": 1
 ---

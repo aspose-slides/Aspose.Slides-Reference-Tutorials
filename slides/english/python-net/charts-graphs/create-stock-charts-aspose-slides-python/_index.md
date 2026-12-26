@@ -1,5 +1,5 @@
 ---
-title: "Create Stock Charts in Python with Aspose.Slides&#58; A Step-by-Step Guide"
+title: "Create Stock Charts in Python with Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to create effective stock charts using the Aspose.Slides library for Python. This guide covers installation, chart customization, and practical applications."
 date: "2025-04-23"
 weight: 1

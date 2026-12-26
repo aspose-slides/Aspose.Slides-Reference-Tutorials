@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Découvrez comment implémenter des règles de secours de polices personnalisées dans Aspose.Slides pour Java, garantissant un rendu de texte transparent dans les présentations avec divers jeux de caractères."
-"title": "Maîtriser la fonction de repli des polices dans Aspose.Slides Java &#58; un guide étape par étape"
+"title": "Maîtriser la fonction de repli des polices dans Aspose.Slides Java: un guide étape par étape"
 "url": "/fr/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

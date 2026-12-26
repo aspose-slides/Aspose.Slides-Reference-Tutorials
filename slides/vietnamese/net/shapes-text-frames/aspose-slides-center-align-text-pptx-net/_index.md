@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách căn giữa văn bản trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Căn giữa văn bản trong PPTX bằng Aspose.Slides cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Căn giữa văn bản trong PPTX bằng Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

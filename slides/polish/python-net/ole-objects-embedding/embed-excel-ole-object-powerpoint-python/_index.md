@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak osadzać pliki Excela w slajdach programu PowerPoint za pomocą Aspose.Slides for Python. Ten samouczek przeprowadzi Cię przez proces, dzięki czemu Twoje prezentacje będą oparte na danych i interaktywne."
-"title": "Osadź Excela jako obiekt OLE w programie PowerPoint za pomocą Pythona&#58; Kompleksowy przewodnik"
+"title": "Osadź Excela jako obiekt OLE w programie PowerPoint za pomocą Pythona: Kompleksowy przewodnik"
 "url": "/pl/python-net/ole-objects-embedding/embed-excel-ole-object-powerpoint-python/"
 "weight": 1
 ---

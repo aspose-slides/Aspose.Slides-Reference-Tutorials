@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come implementare le regole di fallback dei font in Aspose.Slides per .NET per garantire che le tue presentazioni visualizzino correttamente il testo in diverse lingue e script."
-"title": "Come impostare le regole di fallback dei font in Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come impostare le regole di fallback dei font in Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/shapes-text-frames/implement-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

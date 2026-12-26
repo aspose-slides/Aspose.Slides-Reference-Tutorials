@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 슬라이드 간에 모양을 효율적으로 복제하는 방법을 알아보세요. 이 자세한 개발자 가이드를 통해 워크플로를 간소화하세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 마스터 모양 복제하기&#58; 개발자 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 마스터 모양 복제하기: 개발자 가이드"
 "url": "/ko/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

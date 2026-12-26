@@ -1,5 +1,5 @@
 ---
-title: "How to Add Segments to Geometry Shapes in Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Add Segments to Geometry Shapes in Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to add segments to geometry shapes using Aspose.Slides for .NET. This guide covers installation, code examples, and best practices."
 date: "2025-04-16"
 weight: 1

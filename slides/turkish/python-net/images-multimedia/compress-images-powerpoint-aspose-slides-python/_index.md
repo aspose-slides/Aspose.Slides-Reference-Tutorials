@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki görselleri nasıl etkili bir şekilde sıkıştıracağınızı öğrenin. Dosya boyutlarını azaltın ve performansı artırın."
-"title": "Aspose.Slides Python&#58;u Kullanarak PowerPoint'teki Görüntüleri Nasıl Sıkıştırırsınız Adım Adım Kılavuz"
+"title": "Aspose.Slides Python:u Kullanarak PowerPoint'teki Görüntüleri Nasıl Sıkıştırırsınız Adım Adım Kılavuz"
 "url": "/tr/python-net/images-multimedia/compress-images-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

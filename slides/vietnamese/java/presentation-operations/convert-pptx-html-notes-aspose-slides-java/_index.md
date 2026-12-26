@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình PowerPoint sang định dạng HTML thân thiện với web trong khi vẫn giữ lại ghi chú của người nói bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước này để tích hợp liền mạch."
-"title": "Chuyển đổi PPTX sang HTML bằng Speaker Notes sử dụng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PPTX sang HTML bằng Speaker Notes sử dụng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/presentation-operations/convert-pptx-html-notes-aspose-slides-java/"
 "weight": 1
 ---

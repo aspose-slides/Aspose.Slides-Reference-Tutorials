@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 차트를 사용자 지정하고 개선하는 방법을 알아보세요. 범주 축 유형을 변경하고, 단위를 구성하고, 간편하게 저장하세요."
-"title": "Java에서 PowerPoint 차트 마스터하기&#58; Aspose.Slides를 이용한 동적 프레젠테이션 향상"
+"title": "Java에서 PowerPoint 차트 마스터하기: Aspose.Slides를 이용한 동적 프레젠테이션 향상"
 "url": "/ko/java/charts-graphs/master-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

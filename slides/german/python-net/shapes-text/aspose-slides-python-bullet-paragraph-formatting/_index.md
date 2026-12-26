@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python Ihre Präsentationen mit präzisen Aufzählungszeichen und Absatzformatierungen optimieren. Steigern Sie noch heute die Professionalität Ihrer Folien."
-"title": "Master Aspose.Slides Python&#58; Folien mit Aufzählungszeichen und Absatzformatierung verbessern"
+"title": "Master Aspose.Slides Python: Folien mit Aufzählungszeichen und Absatzformatierung verbessern"
 "url": "/de/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

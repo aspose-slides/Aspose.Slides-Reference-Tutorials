@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java ile PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, şekilleri yüklemeyi, erişmeyi ve performansı optimize etmeyi kapsar."
-"title": "Aspose.Slides for Java Kullanarak PowerPoint Sunumlarını Otomatikleştirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak PowerPoint Sunumlarını Otomatikleştirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/vba-macros-automation/powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

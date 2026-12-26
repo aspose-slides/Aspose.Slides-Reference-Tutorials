@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python'ı kullanarak PowerPoint'te grafik açıklamalarını ve dikey eksenleri nasıl özelleştireceğinizi öğrenin. Sunumlarınızı özelleştirilmiş veri görselleştirmeleriyle geliştirin."
-"title": "Aspose.Slides for Python ile PowerPoint Grafiklerini Özelleştirin&#58; Efsaneleri ve Eksenleri Özelleştirin"
+"title": "Aspose.Slides for Python ile PowerPoint Grafiklerini Özelleştirin: Efsaneleri ve Eksenleri Özelleştirin"
 "url": "/tr/python-net/charts-graphs/customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

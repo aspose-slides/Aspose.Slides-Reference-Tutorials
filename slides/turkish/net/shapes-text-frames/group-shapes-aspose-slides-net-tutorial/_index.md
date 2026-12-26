@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": ".NET için Aspose.Slides'ta grup şekillerinin nasıl oluşturulacağını ve yönetileceğini öğrenin, sunumlarınızı düzenli içeriklerle zenginleştirin. C# ve Visual Studio kullanan geliştiriciler için idealdir."
-"title": "Aspose.Slides .NET&#58;te Grup Şekillerinde Ustalaşma Kapsamlı Bir Eğitim"
+"title": "Aspose.Slides .NET:te Grup Şekillerinde Ustalaşma Kapsamlı Bir Eğitim"
 "url": "/tr/net/shapes-text-frames/group-shapes-aspose-slides-net-tutorial/"
 "weight": 1
 ---

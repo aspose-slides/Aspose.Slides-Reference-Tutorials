@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je aangepaste lettertypen in HTML kunt insluiten met Aspose.Slides voor Java. Deze handleiding beschrijft de stappen om de presentatie-esthetiek te behouden door standaardlettertypen zoals Arial uit te sluiten."
-"title": "Hoe u lettertypen in HTML kunt insluiten met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u lettertypen in HTML kunt insluiten met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/export-conversion/embed-fonts-html-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come rimuovere in modo efficiente le diapositive dalle presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Segui la nostra guida passo passo per automatizzare la gestione delle diapositive con facilità."
-"title": "Rimuovere una diapositiva tramite indice in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Rimuovere una diapositiva tramite indice in PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

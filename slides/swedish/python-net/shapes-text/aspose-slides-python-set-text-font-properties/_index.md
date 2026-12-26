@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Lär dig hur du använder Aspose.Slides för Python för att ställa in texttypsnittsegenskaper som fetstil, kursiv stil och färg i PowerPoint-presentationer. Förbättra dina bilder med dessa kraftfulla anpassningstekniker."
-"title": "Master Aspose.Slides för Python&#56; Hur man ställer in teckensnittsegenskaper i PowerPoint-presentationer"
+"title": "Master Aspose.Slides för Python: Hur man ställer in teckensnittsegenskaper i PowerPoint-presentationer"
 "url": "/sv/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

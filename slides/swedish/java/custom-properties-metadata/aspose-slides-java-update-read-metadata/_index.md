@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig hur du effektivt uppdaterar och läser presentationsmetadata med Aspose.Slides för Java. Effektivisera ditt arbetsflöde genom att automatisera författare, titel med mera."
-"title": "Masterpresentationsmetadata med Aspose.Slides Java &#50; Uppdatera och läs PowerPoint-egenskaper"
+"title": "Masterpresentationsmetadata med Aspose.Slides Java: Uppdatera och läs PowerPoint-egenskaper"
 "url": "/sv/java/custom-properties-metadata/aspose-slides-java-update-read-metadata/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีโคลนสไลด์ภายในงานนำเสนอเดียวกันโดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันในทางปฏิบัติ"
-"title": "วิธีโคลนสไลด์ใน PowerPoint โดยใช้ Aspose.Slides .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีโคลนสไลด์ใน PowerPoint โดยใช้ Aspose.Slides .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/slide-management/clone-slides-aspose-slides-net-guide/"
 "weight": 1
 ---

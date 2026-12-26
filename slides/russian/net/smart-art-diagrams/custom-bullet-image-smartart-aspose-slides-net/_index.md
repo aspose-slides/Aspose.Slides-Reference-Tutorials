@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как улучшить презентации PowerPoint, установив пользовательские изображения маркеров в графических элементах SmartArt с помощью Aspose.Slides для .NET."
-"title": "Пользовательское изображение маркера в SmartArt с использованием Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Пользовательское изображение маркера в SmartArt с использованием Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/smart-art-diagrams/custom-bullet-image-smartart-aspose-slides-net/"
 "weight": 1
 ---

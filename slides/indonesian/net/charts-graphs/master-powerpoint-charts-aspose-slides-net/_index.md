@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat diagram PowerPoint yang dinamis menggunakan Aspose.Slides for .NET. Panduan ini mencakup semuanya, mulai dari pengaturan hingga penyesuaian."
-"title": "Menguasai Grafik PowerPoint dengan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Menguasai Grafik PowerPoint dengan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/master-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

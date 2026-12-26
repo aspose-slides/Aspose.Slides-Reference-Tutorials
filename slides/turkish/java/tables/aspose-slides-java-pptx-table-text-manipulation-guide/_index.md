@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, verimli PPTX dosya işlemeyi garantileyen tablo ve metin manipülasyonunu kapsar."
-"title": "Aspose.Slides for Java&#58; PowerPoint Sunumlarında PPTX Tablo ve Metin Düzenlemesini Ana Olarak Kullanın"
+"title": "Aspose.Slides for Java: PowerPoint Sunumlarında PPTX Tablo ve Metin Düzenlemesini Ana Olarak Kullanın"
 "url": "/tr/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/"
 "weight": 1
 ---

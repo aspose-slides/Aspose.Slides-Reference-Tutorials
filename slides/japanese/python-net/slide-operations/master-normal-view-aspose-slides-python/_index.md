@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、プレゼンテーションの通常のビュー設定を操作する方法を学びます。この詳細なガイドで、スライド管理を強化し、ユーザーエクスペリエンスを向上させましょう。"
-"title": "Aspose.Slides for Python でプレゼンテーションの通常表示をマスターする&#58; スライド操作の総合ガイド"
+"title": "Aspose.Slides for Python でプレゼンテーションの通常表示をマスターする: スライド操作の総合ガイド"
 "url": "/ja/python-net/slide-operations/master-normal-view-aspose-slides-python/"
 "weight": 1
 ---

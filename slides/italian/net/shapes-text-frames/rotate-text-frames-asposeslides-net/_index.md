@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come ruotare le cornici di testo nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, l'implementazione e le best practice."
-"title": "Ruotare le cornici di testo in PowerPoint utilizzando Aspose.Slides .NET&#58; una guida passo passo"
+"title": "Ruotare le cornici di testo in PowerPoint utilizzando Aspose.Slides .NET: una guida passo passo"
 "url": "/it/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

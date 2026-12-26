@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何透過使用 Aspose.Slides for Java 將 PowerPoint 簡報設定為「建議只讀」來保護它們。在保持可訪問性的同時增強演示安全性。"
-"title": "使用 Aspose.Slides Java&#58; 將 PowerPoint 設定為唯讀輕鬆保護您的簡報"
+"title": "使用 Aspose.Slides Java: 將 PowerPoint 設定為唯讀輕鬆保護您的簡報"
 "url": "/zh-hant/java/security-protection/aspose-slides-java-read-only-recommended-presentation/"
 "weight": 1
 ---

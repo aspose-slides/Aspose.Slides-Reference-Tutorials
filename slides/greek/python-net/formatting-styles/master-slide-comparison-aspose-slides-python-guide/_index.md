@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να συγκρίνετε αποτελεσματικά τις κύριες διαφάνειες μεταξύ παρουσιάσεων PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Βελτιστοποιήστε τη διαχείριση εγγράφων σας με αυτόν τον ολοκληρωμένο οδηγό."
-"title": "Σύγκριση κύριων διαφανειών σε Python χρησιμοποιώντας το Aspose.Slides&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Σύγκριση κύριων διαφανειών σε Python χρησιμοποιώντας το Aspose.Slides: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/formatting-styles/master-slide-comparison-aspose-slides-python-guide/"
 "weight": 1
 ---

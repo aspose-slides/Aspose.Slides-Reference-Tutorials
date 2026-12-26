@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "जानें कि Java और Aspose.Slides का उपयोग करके अपने PowerPoint प्रेजेंटेशन को कैसे सुरक्षित करें, जिसमें डायरेक्टरी प्रबंधन और पासवर्ड एन्क्रिप्शन शामिल है। संवेदनशील डेटा की सुरक्षा के लिए आदर्श।"
-"title": "Aspose.Slides के साथ Java&#58; डायरेक्टरी प्रबंधन और पासवर्ड एन्क्रिप्शन में सुरक्षित पावरपॉइंट प्रस्तुतियाँ"
+"title": "Aspose.Slides के साथ Java: डायरेक्टरी प्रबंधन और पासवर्ड एन्क्रिप्शन में सुरक्षित पावरपॉइंट प्रस्तुतियाँ"
 "url": "/hi/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

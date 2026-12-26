@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara membuat direktori dan menambahkan bentuk persegi panjang dalam presentasi Java menggunakan Aspose.Slides. Panduan langkah demi langkah ini mencakup prasyarat, implementasi, dan praktik terbaik."
-"title": "Java&#58; Membuat Direktori & Menambahkan Bentuk Persegi Panjang Menggunakan Aspose.Slides | Panduan Lengkap"
+"title": "Java: Membuat Direktori & Menambahkan Bentuk Persegi Panjang Menggunakan Aspose.Slides | Panduan Lengkap"
 "url": "/id/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

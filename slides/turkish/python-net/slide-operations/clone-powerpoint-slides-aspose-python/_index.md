@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint slaytlarını nasıl klonlayacağınızı öğrenin. Slaytları sunumlar arasında verimli bir şekilde aktararak iş akışınızı kolaylaştırın."
-"title": "Aspose.Slides for Python ile PowerPoint Slaytlarını Klonlayın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python ile PowerPoint Slaytlarını Klonlayın: Adım Adım Kılavuz"
 "url": "/tr/python-net/slide-operations/clone-powerpoint-slides-aspose-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách quản lý hiệu quả tiêu đề, chân trang, số trang và ngày tháng trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước này."
-"title": "Làm chủ tiêu đề và chân trang PowerPoint với Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ tiêu đề và chân trang PowerPoint với Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/headers-footers-notes/master-powerpoint-headers-footers-aspose-slides-java/"
 "weight": 1
 ---

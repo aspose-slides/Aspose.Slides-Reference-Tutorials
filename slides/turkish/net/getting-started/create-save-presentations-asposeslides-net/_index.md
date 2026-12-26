@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile sunum oluşturmayı otomatikleştirmeyi öğrenin. Bu kılavuz, C# kullanarak SmartArt şekillerinin kurulumunu, eklenmesini ve sunumların kaydedilmesini kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak Sunumlar Nasıl Oluşturulur ve Kaydedilir Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak Sunumlar Nasıl Oluşturulur ve Kaydedilir Adım Adım Kılavuz"
 "url": "/tr/net/getting-started/create-save-presentations-asposeslides-net/"
 "weight": 1
 ---

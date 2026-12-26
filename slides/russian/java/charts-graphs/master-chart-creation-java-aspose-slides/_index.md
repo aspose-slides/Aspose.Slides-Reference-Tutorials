@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как создавать и настраивать диаграммы в PowerPoint с помощью Aspose.Slides для Java. Освойте методы визуализации данных для создания впечатляющих презентаций."
-"title": "Мастер создания диаграмм на Java с помощью Aspose.Slides&#58; Полное руководство"
+"title": "Мастер создания диаграмм на Java с помощью Aspose.Slides: Полное руководство"
 "url": "/ru/java/charts-graphs/master-chart-creation-java-aspose-slides/"
 "weight": 1
 ---

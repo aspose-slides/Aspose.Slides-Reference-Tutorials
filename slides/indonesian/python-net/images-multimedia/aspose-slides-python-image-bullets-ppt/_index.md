@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menambahkan poin gambar ke presentasi PowerPoint Anda menggunakan Aspose.Slides untuk Python. Panduan ini mencakup instalasi, pengaturan, dan kasus penggunaan praktis."
-"title": "Aspose.Slides Python&#58; Cara Menambahkan Poin Gambar di PowerPoint PPT"
+"title": "Aspose.Slides Python: Cara Menambahkan Poin Gambar di PowerPoint PPT"
 "url": "/id/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

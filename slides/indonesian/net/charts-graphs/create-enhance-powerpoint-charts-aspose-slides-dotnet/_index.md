@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan menyempurnakan bagan dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup pembuatan bagan, manipulasi data, dan teknik visualisasi."
-"title": "Membuat dan Meningkatkan Bagan PowerPoint dengan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Meningkatkan Bagan PowerPoint dengan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

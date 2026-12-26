@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u video's in PowerPoint-presentaties kunt insluiten met behulp van Java en Aspose.Slides. Deze handleiding behandelt het maken van mappen, technieken voor het insluiten van video's en aanbevolen procedures."
-"title": "Video's in PowerPoint-dia's insluiten met behulp van Java en Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Video's in PowerPoint-dia's insluiten met behulp van Java en Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/images-multimedia/embed-videos-ppt-slides-java-asposeslides/"
 "weight": 1
 ---

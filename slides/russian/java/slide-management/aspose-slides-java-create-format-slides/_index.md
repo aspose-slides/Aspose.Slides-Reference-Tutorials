@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Мастер создания и форматирования слайдов в Java с помощью Aspose.Slides. В этом руководстве рассматриваются настройка, создание слайдов, форматирование текста и сохранение презентаций."
-"title": "Aspose.Slides Java Tutorial&#58; создание и форматирование слайдов программным способом"
+"title": "Aspose.Slides Java Tutorial: создание и форматирование слайдов программным способом"
 "url": "/ru/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Optimize PowerPoint Presentations with Aspose.Slides Java&#58; Reduce File Size and Improve Performance"
+title: "Optimize PowerPoint Presentations with Aspose.Slides Java: Reduce File Size and Improve Performance"
 description: "Learn how to streamline your PowerPoint presentations by removing unused master and layout slides using Aspose.Slides in Java. Enhance performance, reduce file size, and improve sharing efficiency."
 date: "2025-04-17"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyempurnakan presentasi secara terprogram menggunakan Aspose.Slides untuk .NET, dengan fokus pada penambahan slide dan zoom bagian."
-"title": "Presentasi Dinamis dengan Aspose.Slides&#58; Menambahkan Slide & Zoom di .NET"
+"title": "Presentasi Dinamis dengan Aspose.Slides: Menambahkan Slide & Zoom di .NET"
 "url": "/id/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

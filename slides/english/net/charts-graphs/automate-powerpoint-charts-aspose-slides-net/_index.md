@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Charts Using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Automate PowerPoint Charts Using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to automate PowerPoint chart manipulation using Aspose.Slides for .NET, saving time and reducing errors in presentations."
 date: "2025-04-15"
 weight: 1

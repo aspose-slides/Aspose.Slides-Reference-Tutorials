@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách chỉnh sửa hiệu quả các hình dạng SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm việc tải, sửa đổi và lưu bản trình bày một cách liền mạch."
-"title": "Chỉnh sửa SmartArt trong Java bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Chỉnh sửa SmartArt trong Java bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/smart-art-diagrams/edit-smartart-java-aspose-slides/"
 "weight": 1
 ---

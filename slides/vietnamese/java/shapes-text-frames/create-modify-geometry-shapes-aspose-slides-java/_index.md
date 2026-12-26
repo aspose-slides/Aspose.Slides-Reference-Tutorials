@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo và sửa đổi hình dạng hình học trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Thực hiện theo hướng dẫn từng bước này để cải thiện ứng dụng Java của bạn."
-"title": "Làm chủ các hình dạng hình học trong Java với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các hình dạng hình học trong Java với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/create-modify-geometry-shapes-aspose-slides-java/"
 "weight": 1
 ---

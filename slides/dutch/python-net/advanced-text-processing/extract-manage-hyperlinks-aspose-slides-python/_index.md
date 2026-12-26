@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u hyperlinks in PowerPoint-presentaties kunt extraheren en beheren met Aspose.Slides voor Python. Zorg voor linkintegriteit en verbeter het documentbeheer."
-"title": "Hyperlinks extraheren en beheren in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Hyperlinks extraheren en beheren in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/advanced-text-processing/extract-manage-hyperlinks-aspose-slides-python/"
 "weight": 1
 ---

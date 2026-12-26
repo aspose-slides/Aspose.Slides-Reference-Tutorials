@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 高效地加载、访问和处理 PowerPoint 演示文稿。本指南涵盖设置、幻灯片操作和线条方向计算。"
-"title": "掌握 Aspose.Slides .NET&#58; 高效加载和处理 PPTX 文件"
+"title": "掌握 Aspose.Slides .NET: 高效加载和处理 PPTX 文件"
 "url": "/zh/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

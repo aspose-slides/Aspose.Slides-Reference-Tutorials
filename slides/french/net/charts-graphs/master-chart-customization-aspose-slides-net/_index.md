@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment masquer les titres, les axes, les légendes et les lignes de grille des graphiques avec Aspose.Slides pour .NET. Personnalisez l'apparence des séries avec des marqueurs et des styles de ligne."
-"title": "Personnalisation des graphiques principaux dans Aspose.Slides .NET &#58; masquage et amélioration des éléments graphiques"
+"title": "Personnalisation des graphiques principaux dans Aspose.Slides .NET: masquage et amélioration des éléments graphiques"
 "url": "/fr/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python용 Aspose.Slides를 사용하여 차트를 자동으로 생성하는 방법을 알아보세요. 이 가이드에서는 설치, 클러스터형 세로 막대형 차트 생성, 레이아웃 검증, 플롯 영역 크기 가져오기에 대해 설명합니다."
-"title": "Python에서 Aspose.Slides를 사용하여 차트 생성 자동화하기&#58; 차트 생성 및 검증을 위한 완벽한 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 차트 생성 자동화하기: 차트 생성 및 검증을 위한 완벽한 가이드"
 "url": "/ko/python-net/charts-graphs/aspose-slides-python-chart-automation/"
 "weight": 1
 ---

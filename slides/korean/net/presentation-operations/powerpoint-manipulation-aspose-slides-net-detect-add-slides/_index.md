@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 파일을 효율적으로 관리하는 방법을 알아보세요. 파일 형식을 감지하고 슬라이드를 원활하게 추가하여 프레젠테이션 워크플로를 개선하는 방법을 알아보세요."
-"title": "Aspose.Slides .NET을 사용하여 PowerPoint 파일 관리 마스터하기&#58; 형식을 쉽게 감지하고 슬라이드를 추가하세요"
+"title": "Aspose.Slides .NET을 사용하여 PowerPoint 파일 관리 마스터하기: 형식을 쉽게 감지하고 슬라이드를 추가하세요"
 "url": "/ko/net/presentation-operations/powerpoint-manipulation-aspose-slides-net-detect-add-slides/"
 "weight": 1
 ---

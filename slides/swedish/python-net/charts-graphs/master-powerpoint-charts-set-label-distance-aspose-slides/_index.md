@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hur du justerar etikettavstånd i PowerPoint-diagram med Aspose.Slides för Python. Förbättra diagrammets tydlighet och presentationskvalitet med den här steg-för-steg-guiden."
-"title": "Master PowerPoint-diagram &#55; Ställ in avstånd för kategoriaxeletikett med Aspose.Slides för Python"
+"title": "Master PowerPoint-diagram: Ställ in avstånd för kategoriaxeletikett med Aspose.Slides för Python"
 "url": "/sv/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

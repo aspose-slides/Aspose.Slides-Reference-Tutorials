@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python'daki ShapeUtil sınıfını kullanarak PowerPoint şekillerini nasıl düzenleyeceğinizi ve değiştireceğinizi öğrenin. Özel grafik yollarıyla sunumlarınızı geliştirin."
-"title": "Aspose.Slides for Python ile PowerPoint Şekillerini Düzenleyin&#58; ShapeUtil'e Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python ile PowerPoint Şekillerini Düzenleyin: ShapeUtil'e Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/edit-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

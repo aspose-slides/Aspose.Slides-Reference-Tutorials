@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarında metin vurgulamanın nasıl otomatikleştirileceğini öğrenin. Slaytlarınızı zahmetsizce geliştirmek için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint Slaytlarındaki Metni Vurgulama Adım Adım Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint Slaytlarındaki Metni Vurgulama Adım Adım Kılavuz"
 "url": "/tr/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

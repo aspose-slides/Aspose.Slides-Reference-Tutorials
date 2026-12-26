@@ -1,5 +1,5 @@
 ---
-title: "Automating PowerPoint SmartArt Modification with Aspose.Slides .NET&#58; A Complete Guide"
+title: "Automating PowerPoint SmartArt Modification with Aspose.Slides .NET: A Complete Guide"
 description: "Learn how to automate and streamline your PowerPoint presentations by modifying SmartArt graphics using the powerful Aspose.Slides .NET library."
 date: "2025-04-16"
 weight: 1

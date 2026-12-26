@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u uw presentaties kunt verbeteren door externe lettertypen te laden met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, integratie en praktische toepassingen."
-"title": "Externe lettertypen laden in presentaties met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Externe lettertypen laden in presentaties met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/load-external-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à modifier efficacement les formes SmartArt dans vos présentations PowerPoint avec Aspose.Slides pour Java. Ce guide explique comment charger, modifier et enregistrer vos présentations en toute simplicité."
-"title": "Modifier SmartArt en Java à l'aide d'Aspose.Slides &#58; un guide complet"
+"title": "Modifier SmartArt en Java à l'aide d'Aspose.Slides: un guide complet"
 "url": "/fr/java/smart-art-diagrams/edit-smartart-java-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides kullanarak Java'da dinamik balon grafikleri oluşturmayı öğrenin. Hem yeni başlayanlar hem de uzmanlar için kapsamlı bir rehber."
-"title": "Aspose.Slides ile Java Bubble Grafiklerinde Ustalaşma&#58; Eksiksiz Rehberiniz"
+"title": "Aspose.Slides ile Java Bubble Grafiklerinde Ustalaşma: Eksiksiz Rehberiniz"
 "url": "/tr/java/charts-graphs/java-bubble-charts-aspose-slides-guide/"
 "weight": 1
 ---

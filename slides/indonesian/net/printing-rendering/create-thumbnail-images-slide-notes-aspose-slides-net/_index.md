@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat gambar mini catatan slide dengan Aspose.Slides untuk .NET, yang meningkatkan kemampuan manajemen presentasi Anda."
-"title": "Hasilkan Gambar Miniatur dari Catatan Slide Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Hasilkan Gambar Miniatur dari Catatan Slide Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/printing-rendering/create-thumbnail-images-slide-notes-aspose-slides-net/"
 "weight": 1
 ---

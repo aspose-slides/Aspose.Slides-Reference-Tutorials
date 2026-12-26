@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à contrôler les annotations manuscrites lors des exportations PDF avec Aspose.Slides pour .NET. Maîtrisez le masquage/affichage des objets manuscrits et la configuration des paramètres ROP."
-"title": "Aspose.Slides .NET &#58; Comment masquer ou afficher les annotations manuscrites dans les exportations PDF"
+"title": "Aspose.Slides .NET: Comment masquer ou afficher les annotations manuscrites dans les exportations PDF"
 "url": "/fr/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

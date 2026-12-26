@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java'da özel piksel formatlarını kullanarak PowerPoint sunumlarını yüksek kaliteli TIFF görüntülerine nasıl dönüştüreceğinizi öğrenin. Sunum dönüştürme tekniklerinde ustalaşın."
-"title": "PPTX'i Aspose.Slides ile Java&#58; Özel Piksel Biçiminde TIFF'e Dönüştürme"
+"title": "PPTX'i Aspose.Slides ile Java: Özel Piksel Biçiminde TIFF'e Dönüştürme"
 "url": "/tr/java/export-conversion/convert-pptx-to-tiff-custom-pixel-format-aspose-slides-java/"
 "weight": 1
 ---

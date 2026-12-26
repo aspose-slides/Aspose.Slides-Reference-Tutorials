@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Μάθετε πώς να τροποποιείτε γραφήματα σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την τροποποίηση δεδομένων και πολλά άλλα."
-"title": "Κατανόηση των τροποποιήσεων γραφημάτων Java&#58; Ένας πλήρης οδηγός για τη χρήση του Aspose.Slides για Java"
+"title": "Κατανόηση των τροποποιήσεων γραφημάτων Java: Ένας πλήρης οδηγός για τη χρήση του Aspose.Slides για Java"
 "url": "/el/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

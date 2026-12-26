@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyematkan file video besar ke dalam presentasi PowerPoint dengan Aspose.Slides for .NET. Panduan ini mencakup semua langkah mulai dari penyiapan hingga penerapan."
-"title": "Cara Menyematkan Video Besar di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menyematkan Video Besar di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-multimedia/embed-large-videos-aspose-slides-net/"
 "weight": 1
 ---

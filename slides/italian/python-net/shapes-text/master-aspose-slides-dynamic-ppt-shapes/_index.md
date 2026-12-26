@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come creare e personalizzare forme dinamiche nelle diapositive di PowerPoint utilizzando Aspose.Slides per Python. Migliora le presentazioni con riempimenti, linee e testo personalizzati."
-"title": "Master Aspose.Slides per forme dinamiche di PowerPoint&#58; crea e personalizza diapositive in Python"
+"title": "Master Aspose.Slides per forme dinamiche di PowerPoint: crea e personalizza diapositive in Python"
 "url": "/it/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

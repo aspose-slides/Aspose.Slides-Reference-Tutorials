@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt verbeteren met Aspose.Slides voor Python. Deze handleiding behandelt het efficiënt maken, opmaken en optimaliseren van SmartArt-vormen."
-"title": "Leer SmartArt in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Leer SmartArt in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/smart-art-diagrams/aspose-slides-python-smartart-presentation-guide/"
 "weight": 1
 ---

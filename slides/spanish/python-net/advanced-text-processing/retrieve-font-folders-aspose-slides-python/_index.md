@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a administrar y localizar directorios de fuentes con Aspose.Slides para Python. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo recuperar carpetas de fuentes en Python con Aspose.Slides&#58; una guía completa"
+"title": "Cómo recuperar carpetas de fuentes en Python con Aspose.Slides: una guía completa"
 "url": "/es/python-net/advanced-text-processing/retrieve-font-folders-aspose-slides-python/"
 "weight": 1
 ---

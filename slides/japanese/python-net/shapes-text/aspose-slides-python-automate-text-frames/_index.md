@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python を使用して、スライドのテキストフレームを自動化およびカスタマイズする方法を学びます。自動調整機能と図形のカスタマイズ機能で、プレゼンテーションの質を高めましょう。"
-"title": "Pythonでスライドのテキストフレームを自動化する&#58; 自動調整とカスタマイズのためのAspose.Slidesの習得"
+"title": "Pythonでスライドのテキストフレームを自動化する: 自動調整とカスタマイズのためのAspose.Slidesの習得"
 "url": "/ja/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

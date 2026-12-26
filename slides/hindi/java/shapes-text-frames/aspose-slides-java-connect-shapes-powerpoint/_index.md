@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ कनेक्टर्स का उपयोग करके आकृतियों को कनेक्ट करना सीखें, तथा प्रोग्रामेटिक रूप से अपने पावरपॉइंट प्रस्तुतीकरण को बेहतर बनाएं।"
-"title": "मास्टर Aspose.Slides Java&#58; PowerPoint में आकृतियों को कुशलतापूर्वक कनेक्ट करें"
+"title": "मास्टर Aspose.Slides Java: PowerPoint में आकृतियों को कुशलतापूर्वक कनेक्ट करें"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

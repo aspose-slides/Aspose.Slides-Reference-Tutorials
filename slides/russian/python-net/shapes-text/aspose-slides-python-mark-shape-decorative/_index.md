@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как эффективно отмечать фигуры как декоративные с помощью Aspose.Slides для Python. Улучшите свои презентации с помощью стабильных элементов дизайна."
-"title": "Как пометить фигуры как декоративные в Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Как пометить фигуры как декоративные в Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/shapes-text/aspose-slides-python-mark-shape-decorative/"
 "weight": 1
 ---

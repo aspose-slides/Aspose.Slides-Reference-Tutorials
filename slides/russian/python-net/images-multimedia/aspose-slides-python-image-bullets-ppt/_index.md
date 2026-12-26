@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как добавлять маркеры изображений в презентации PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматриваются установка, настройка и практические примеры использования."
-"title": "Aspose.Slides Python&#58; Как добавлять маркеры изображений в PowerPoint PPT"
+"title": "Aspose.Slides Python: Как добавлять маркеры изображений в PowerPoint PPT"
 "url": "/ru/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

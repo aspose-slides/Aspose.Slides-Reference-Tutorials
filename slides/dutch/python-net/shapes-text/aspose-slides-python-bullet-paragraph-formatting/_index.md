@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je Aspose.Slides voor Python gebruikt om je presentaties te verbeteren met nauwkeurige opsommingstekens en alinea-opmaak. Verhoog vandaag nog de professionaliteit van je slides."
-"title": "Master Aspose.Slides Python&#58; verbeter dia's met opsommingstekens en alinea-opmaak"
+"title": "Master Aspose.Slides Python: verbeter dia's met opsommingstekens en alinea-opmaak"
 "url": "/nl/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

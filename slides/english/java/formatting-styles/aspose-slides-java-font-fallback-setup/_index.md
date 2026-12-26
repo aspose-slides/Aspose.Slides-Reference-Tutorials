@@ -1,5 +1,5 @@
 ---
-title: "Mastering Font Fallback in Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "Mastering Font Fallback in Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to implement custom font fallback rules in Aspose.Slides for Java, ensuring seamless text rendering across presentations with diverse character sets."
 date: "2025-04-18"
 weight: 1

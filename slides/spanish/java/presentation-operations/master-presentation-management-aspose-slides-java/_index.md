@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a administrar de manera eficiente presentaciones de PowerPoint usando Aspose.Slides para Java, desde cargar archivos y configurar opciones de guardado hasta borrar diapositivas y guardar presentaciones."
-"title": "Domine la gestión de presentaciones en Java con Aspose.Slides&#58; una guía completa"
+"title": "Domine la gestión de presentaciones en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/presentation-operations/master-presentation-management-aspose-slides-java/"
 "weight": 1
 ---

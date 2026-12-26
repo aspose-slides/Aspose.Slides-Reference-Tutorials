@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a usar Aspose.Slides para Java para crear presentaciones de PowerPoint dinámicas y automatizadas sin Microsoft Office. Ideal para la integración de datos y la automatización de informes."
-"title": "Domine Aspose.Slides Java para presentaciones dinámicas de PowerPoint&#58; una guía completa"
+"title": "Domine Aspose.Slides Java para presentaciones dinámicas de PowerPoint: una guía completa"
 "url": "/es/java/data-integration/aspose-slides-java-dynamic-presentations/"
 "weight": 1
 ---

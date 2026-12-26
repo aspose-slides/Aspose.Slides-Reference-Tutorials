@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du skapar engagerande PowerPoint-presentationer med anpassade bildmarkörer i linjediagram med Aspose.Slides för .NET. Förbättra dina datavisualiseringar utan ansträngning."
-"title": "Anpassade PowerPoint-diagram i .NET med Aspose.Slides &#58; Lägg till bildmarkörer i linjediagram"
+"title": "Anpassade PowerPoint-diagram i .NET med Aspose.Slides: Lägg till bildmarkörer i linjediagram"
 "url": "/sv/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

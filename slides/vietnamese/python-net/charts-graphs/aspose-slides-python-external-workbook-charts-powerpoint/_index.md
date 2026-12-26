@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tích hợp dữ liệu Excel vào bài thuyết trình PowerPoint của bạn bằng Aspose.Slides for Python. Tạo biểu đồ động được liên kết với sổ làm việc bên ngoài và nâng cao bài thuyết trình dữ liệu của bạn."
-"title": "Tạo biểu đồ sổ làm việc bên ngoài trong PowerPoint với Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu đồ sổ làm việc bên ngoài trong PowerPoint với Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-external-workbook-charts-powerpoint/"
 "weight": 1
 ---

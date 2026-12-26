@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara membuat dan menyesuaikan tabel PowerPoint secara efisien menggunakan Aspose.Slides untuk Java. Panduan langkah demi langkah ini akan membantu Anda menyempurnakan presentasi secara terprogram."
-"title": "Cara Membuat dan Menyesuaikan Tabel PowerPoint dengan Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat dan Menyesuaikan Tabel PowerPoint dengan Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/tables/aspose-slides-java-powerpoint-tables/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come aggiungere e personalizzare il testo segnaposto nelle presentazioni di PowerPoint con Aspose.Slides per Python, migliorando l'interattività e il branding."
-"title": "Testo segnaposto personalizzato in PowerPoint con Aspose.Slides per Python&#58; una guida completa"
+"title": "Testo segnaposto personalizzato in PowerPoint con Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/shapes-text/custom-placeholder-text-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u PowerPoint-presentaties kunt aanpassen door een aangepaste CLSID in te stellen met Aspose.Slides voor Java. Volg deze handleiding om presentatiebeheer en -integratie te verbeteren."
-"title": "Een aangepaste CLSID instellen in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Een aangepaste CLSID instellen in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/ole-objects-embedding/customize-powerpoint-clsid-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как управлять каталогами и создавать динамические презентации с помощью Aspose.Slides для Java. Улучшите свои проекты Java с помощью надежных функций презентации."
-"title": "Aspose.Slides Java&#58; Главный каталог и управление презентациями"
+"title": "Aspose.Slides Java: Главный каталог и управление презентациями"
 "url": "/ru/java/presentation-operations/aspose-slides-java-directory-presentation-management/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Display Chart Labels in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "How to Display Chart Labels in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to enhance your PowerPoint presentations by adding chart labels with Aspose.Slides for Python. Follow this step-by-step guide to improve data visualization."
 date: "2025-04-22"
 weight: 1

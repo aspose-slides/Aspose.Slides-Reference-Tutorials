@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как программно создавать и анимировать фигуры в PowerPoint с помощью Aspose.Slides для .NET. В этом руководстве рассматривается создание автофигур, применение переходов Morph и сохранение презентаций."
-"title": "Создание и анимация фигур PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Создание и анимация фигур PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/shapes-text-frames/create-animate-powerpoint-shapes-aspose-slides-net/"
 "weight": 1
 ---

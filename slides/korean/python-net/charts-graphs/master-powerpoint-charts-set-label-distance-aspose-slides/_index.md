@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 차트의 레이블 간격을 조정하는 방법을 알아보세요. 이 단계별 가이드를 통해 차트의 명확성과 프레젠테이션 품질을 향상시켜 보세요."
-"title": "Aspose.Slides for Python을 사용하여 PowerPoint 차트 마스터하기&#58; 카테고리 축 레이블 거리 설정"
+"title": "Aspose.Slides for Python을 사용하여 PowerPoint 차트 마스터하기: 카테고리 축 레이블 거리 설정"
 "url": "/ko/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

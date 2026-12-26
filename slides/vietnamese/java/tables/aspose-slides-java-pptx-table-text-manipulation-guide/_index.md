@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint với Aspose.Slides for Java. Hướng dẫn này bao gồm thao tác bảng và văn bản, đảm bảo xử lý tệp PPTX hiệu quả."
-"title": "Aspose.Slides cho Java&#58; Làm chủ việc xử lý bảng và văn bản PPTX trong bài thuyết trình PowerPoint"
+"title": "Aspose.Slides cho Java: Làm chủ việc xử lý bảng và văn bản PPTX trong bài thuyết trình PowerPoint"
 "url": "/vi/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/"
 "weight": 1
 ---

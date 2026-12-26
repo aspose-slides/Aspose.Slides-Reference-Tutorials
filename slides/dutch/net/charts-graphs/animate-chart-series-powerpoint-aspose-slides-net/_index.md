@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je diagramreeksen in PowerPoint kunt animeren met Aspose.Slides voor .NET. Deze stapsgewijze handleiding behandelt de installatie, animatietechnieken en praktische toepassingen."
-"title": "Animeer diagramseries in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Animeer diagramseries in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/animate-chart-series-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

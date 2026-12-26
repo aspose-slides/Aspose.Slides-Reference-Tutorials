@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 自動從 PowerPoint 簡報中擷取圖表資料。提高生產力並簡化工作流程。"
-"title": "使用 Python 中的 Aspose.Slides 自動擷取 PowerPoint 圖表資料&#58;綜合指南"
+"title": "使用 Python 中的 Aspose.Slides 自動擷取 PowerPoint 圖表資料:綜合指南"
 "url": "/zh-hant/python-net/charts-graphs/aspose-slides-python-chart-data-extraction/"
 "weight": 1
 ---

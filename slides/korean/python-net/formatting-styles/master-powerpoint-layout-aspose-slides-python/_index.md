@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "이 종합 가이드를 통해 Aspose.Slides for Python을 사용하여 PowerPoint 슬라이드 레이아웃을 완벽하게 만드는 방법을 알아보세요. 프레젠테이션을 손쉽게 개선해 보세요."
-"title": "Python용 Aspose.Slides를 활용한 PowerPoint 슬라이드 레이아웃 마스터하기&#58; 종합 가이드"
+"title": "Python용 Aspose.Slides를 활용한 PowerPoint 슬라이드 레이아웃 마스터하기: 종합 가이드"
 "url": "/ko/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

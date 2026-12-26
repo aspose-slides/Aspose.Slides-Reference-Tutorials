@@ -1,5 +1,5 @@
 ---
-title: "Update PowerPoint Tables with Aspose.Slides in Java&#58; A Comprehensive Guide"
+title: "Update PowerPoint Tables with Aspose.Slides in Java: A Comprehensive Guide"
 description: "Learn how to programmatically update PowerPoint tables using Aspose.Slides for Java. This guide covers loading presentations, accessing slides and tables, updating content, and saving changes efficiently."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 重新組織 PowerPoint 投影片。本指南涵蓋設定、程式碼實作和實際應用。"
-"title": "使用 Aspose.Slides for Java 更改投影片位置&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 更改投影片位置:綜合指南"
 "url": "/zh-hant/java/slide-management/change-slide-positions-aspose-slides-java/"
 "weight": 1
 ---

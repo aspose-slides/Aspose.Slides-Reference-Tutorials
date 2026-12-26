@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a gestionar encabezados y pies de página en diapositivas de PowerPoint con Aspose.Slides para Python. Mejore la profesionalidad de sus presentaciones de forma eficiente."
-"title": "Administrar encabezados y pies de página de PowerPoint en Python con Aspose.Slides&#58; una guía completa"
+"title": "Administrar encabezados y pies de página de PowerPoint en Python con Aspose.Slides: una guía completa"
 "url": "/es/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

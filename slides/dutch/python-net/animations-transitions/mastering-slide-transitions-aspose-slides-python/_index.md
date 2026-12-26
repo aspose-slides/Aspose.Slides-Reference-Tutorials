@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je dia-overgangen in PowerPoint-presentaties kunt toepassen en aanpassen met Aspose.Slides voor Python. Perfect voor ontwikkelaars die de presentatiedynamiek willen verbeteren."
-"title": "Master Slide-overgangen met Aspose.Slides voor Python&#58; een complete gids"
+"title": "Master Slide-overgangen met Aspose.Slides voor Python: een complete gids"
 "url": "/nl/python-net/animations-transitions/mastering-slide-transitions-aspose-slides-python/"
 "weight": 1
 ---

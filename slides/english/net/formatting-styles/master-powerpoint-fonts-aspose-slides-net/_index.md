@@ -1,5 +1,5 @@
 ---
-title: "Mastering PowerPoint Fonts&#58; A Comprehensive Guide to Modifying Paragraphs with Aspose.Slides .NET"
+title: "Mastering PowerPoint Fonts: A Comprehensive Guide to Modifying Paragraphs with Aspose.Slides .NET"
 description: "Learn how to enhance your PowerPoint presentations by mastering font modifications using Aspose.Slides for .NET. Follow this guide to improve readability and engagement."
 date: "2025-04-16"
 weight: 1

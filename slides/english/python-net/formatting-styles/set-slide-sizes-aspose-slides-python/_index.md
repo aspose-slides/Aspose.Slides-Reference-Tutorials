@@ -1,5 +1,5 @@
 ---
-title: "How to Set Slide Sizes in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "How to Set Slide Sizes in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to customize slide sizes in PowerPoint presentations using Aspose.Slides for Python. This guide covers content fit and A4 format settings, along with setup tips."
 date: "2025-04-23"
 weight: 1

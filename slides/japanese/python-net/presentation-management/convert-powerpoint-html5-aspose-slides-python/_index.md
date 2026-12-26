@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションを、メモやコメントをそのまま残したインタラクティブな HTML5 に変換する方法を学びましょう。教育者、マーケティング担当者、そしてテクノロジー愛好家に最適です。"
-"title": "包括的なガイド&#58; PythonでAspose.Slidesを使用してPowerPointをHTML5に変換する"
+"title": "包括的なガイド: PythonでAspose.Slidesを使用してPowerPointをHTML5に変換する"
 "url": "/ja/python-net/presentation-management/convert-powerpoint-html5-aspose-slides-python/"
 "weight": 1
 ---

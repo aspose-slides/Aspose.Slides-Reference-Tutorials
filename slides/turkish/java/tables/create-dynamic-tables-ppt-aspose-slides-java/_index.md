@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile PowerPoint sunumlarında dinamik tablolar oluşturmayı ve biçimlendirmeyi öğrenin. Net, görsel olarak çekici veri sunumu için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides for Java kullanarak PowerPoint'te Dinamik Tablolarda Ustalaşın&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Java kullanarak PowerPoint'te Dinamik Tablolarda Ustalaşın: Adım Adım Kılavuz"
 "url": "/tr/java/tables/create-dynamic-tables-ppt-aspose-slides-java/"
 "weight": 1
 ---

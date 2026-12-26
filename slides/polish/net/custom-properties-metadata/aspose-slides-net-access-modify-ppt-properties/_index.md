@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak uzyskać dostęp i modyfikować właściwości programu PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje czytanie, modyfikowanie i zarządzanie metadanymi prezentacji w sposób wydajny."
-"title": "Dostęp i modyfikacja właściwości programu PowerPoint za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Dostęp i modyfikacja właściwości programu PowerPoint za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/custom-properties-metadata/aspose-slides-net-access-modify-ppt-properties/"
 "weight": 1
 ---

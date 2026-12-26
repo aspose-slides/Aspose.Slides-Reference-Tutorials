@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je PowerPoint-tabellen kunt verbeteren met Aspose.Slides voor Python. Beheers de letterhoogte, tekstuitlijning en verticale teksttypen."
-"title": "Beheers de opmaak van PPTX-tabeltekst met Aspose.Slides Python&#58; een uitgebreide handleiding"
+"title": "Beheers de opmaak van PPTX-tabeltekst met Aspose.Slides Python: een uitgebreide handleiding"
 "url": "/nl/python-net/tables/aspose-slides-python-enhance-pptx-tables/"
 "weight": 1
 ---

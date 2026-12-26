@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "स्लाइड बैकग्राउंड के रूप में कस्टम इमेज और स्टाइलिश डुओटोन इफ़ेक्ट जोड़ने के लिए Aspose.Slides for Java का उपयोग करना सीखें। इस व्यापक गाइड के साथ अपने प्रेजेंटेशन कौशल को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Slides Java&#58; Duotone पृष्ठभूमि प्रभाव के साथ स्लाइड्स को बेहतर बनाएँ"
+"title": "मास्टर Aspose.Slides Java: Duotone पृष्ठभूमि प्रभाव के साथ स्लाइड्स को बेहतर बनाएँ"
 "url": "/hi/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak dostosować odstępy między wierszami w prezentacjach PowerPoint za pomocą Aspose.Slides for Java. Popraw czytelność i atrakcyjność wizualną swoich slajdów dzięki temu przewodnikowi krok po kroku."
-"title": "Opanuj odstępy między wierszami w programie PowerPoint za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Opanuj odstępy między wierszami w programie PowerPoint za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

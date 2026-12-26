@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Format Line Shapes in Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "How to Create and Format Line Shapes in Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to create, format, and save line shapes using Aspose.Slides for .NET with this comprehensive tutorial."
 date: "2025-04-15"
 weight: 1

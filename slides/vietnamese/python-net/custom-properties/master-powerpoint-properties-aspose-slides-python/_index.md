@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách quản lý và tùy chỉnh thuộc tính tài liệu PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cách đọc, sửa đổi và lưu siêu dữ liệu hiệu quả."
-"title": "Làm chủ các thuộc tính của PowerPoint với Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các thuộc tính của PowerPoint với Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/custom-properties/master-powerpoint-properties-aspose-slides-python/"
 "weight": 1
 ---

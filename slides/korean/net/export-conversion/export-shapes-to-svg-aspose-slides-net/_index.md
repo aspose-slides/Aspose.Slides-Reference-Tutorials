@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드의 도형을 고품질 SVG 형식으로 내보내는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Slides .NET을 사용하여 PowerPoint 모양을 SVG로 내보내기&#58; 완벽한 가이드"
+"title": "Aspose.Slides .NET을 사용하여 PowerPoint 모양을 SVG로 내보내기: 완벽한 가이드"
 "url": "/ko/net/export-conversion/export-shapes-to-svg-aspose-slides-net/"
 "weight": 1
 ---

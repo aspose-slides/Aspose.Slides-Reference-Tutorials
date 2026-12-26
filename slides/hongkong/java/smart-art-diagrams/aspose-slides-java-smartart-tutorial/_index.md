@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 建立和自訂 SmartArt 圖形。本指南涵蓋設定、自訂和儲存您的簡報。"
-"title": "掌握 Aspose.Slides Java&#58;在簡報中建立和自訂 SmartArt"
+"title": "掌握 Aspose.Slides Java:在簡報中建立和自訂 SmartArt"
 "url": "/zh-hant/java/smart-art-diagrams/aspose-slides-java-smartart-tutorial/"
 "weight": 1
 ---

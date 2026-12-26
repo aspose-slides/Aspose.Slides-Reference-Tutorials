@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a usar Aspose.Slides para .NET para identificar y gestionar formatos de archivo de presentación mediante programación. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo recuperar formatos de archivos de presentación con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo recuperar formatos de archivos de presentación con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/export-conversion/retrieve-presentation-formats-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyembunyikan judul bagan, sumbu, legenda, dan garis kisi menggunakan Aspose.Slides for .NET. Sesuaikan tampilan seri dengan penanda dan gaya garis."
-"title": "Kustomisasi Bagan Utama di Aspose.Slides .NET&#58; Menyembunyikan dan Meningkatkan Elemen Bagan"
+"title": "Kustomisasi Bagan Utama di Aspose.Slides .NET: Menyembunyikan dan Meningkatkan Elemen Bagan"
 "url": "/id/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

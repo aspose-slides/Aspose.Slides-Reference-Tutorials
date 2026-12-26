@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自动化 PowerPoint 演示文稿，包括目录设置和超链接管理。"
-"title": "Aspose.Slides .NET&#58; 掌握演示文稿中的目录和超链接功能"
+"title": "Aspose.Slides .NET: 掌握演示文稿中的目录和超链接功能"
 "url": "/zh/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

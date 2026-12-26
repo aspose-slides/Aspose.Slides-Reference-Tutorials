@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du klonar bilder och hanterar presentationer effektivt med Aspose.Slides för Java. Den här guiden behandlar installation, kloningstekniker och praktiska tillämpningar."
-"title": "Bemästra kloning av bild i Java med Aspose.Slides&#59; En omfattande guide för effektiv presentationshantering"
+"title": "Bemästra kloning av bild i Java med Aspose.Slides: En omfattande guide för effektiv presentationshantering"
 "url": "/sv/java/slide-management/aspose-slides-java-slide-cloning-management/"
 "weight": 1
 ---

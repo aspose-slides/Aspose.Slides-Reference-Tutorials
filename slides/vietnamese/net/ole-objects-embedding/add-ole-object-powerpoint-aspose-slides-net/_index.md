@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách nhúng các đối tượng OLE vào slide PowerPoint bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm tích hợp, lưu định dạng và ứng dụng thực tế."
-"title": "Cách nhúng các đối tượng OLE vào PowerPoint bằng Aspose.Slides .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Cách nhúng các đối tượng OLE vào PowerPoint bằng Aspose.Slides .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/ole-objects-embedding/add-ole-object-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

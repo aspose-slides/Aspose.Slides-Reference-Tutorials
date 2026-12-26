@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hur du manipulerar normala vyinställningar i presentationer med Aspose.Slides för Python. Förbättra bildhanteringen och förbättra användarupplevelsen med den här detaljerade guiden."
-"title": "Bemästra normalvyn i presentationer med Aspose.Slides för Python &#5; En omfattande guide till bildhantering"
+"title": "Bemästra normalvyn i presentationer med Aspose.Slides för Python: En omfattande guide till bildhantering"
 "url": "/sv/python-net/slide-operations/master-normal-view-aspose-slides-python/"
 "weight": 1
 ---

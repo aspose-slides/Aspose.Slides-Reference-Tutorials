@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 輕鬆地將 PowerPoint 簡報轉換為適合網頁的 HTML 和通用 PDF 格式。今天就開始吧！"
-"title": "使用 Aspose.Slides 在 Python 中將 PowerPoint 轉換為 HTML 和 PDF&#58;完整指南"
+"title": "使用 Aspose.Slides 在 Python 中將 PowerPoint 轉換為 HTML 和 PDF:完整指南"
 "url": "/zh-hant/python-net/presentation-management/convert-powerpoint-to-html-pdf-aspose-slides-python/"
 "weight": 1
 ---

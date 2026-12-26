@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm việc tải, sửa đổi và lưu các slide theo chương trình."
-"title": "Tự động hóa bài thuyết trình PowerPoint với Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa bài thuyết trình PowerPoint với Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/vba-macros-automation/automate-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

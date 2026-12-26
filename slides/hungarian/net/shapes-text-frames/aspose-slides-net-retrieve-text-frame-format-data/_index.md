@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tanulja meg, hogyan kérhet le hatékony szövegkeret-tulajdonságokat az Aspose.Slides for .NET használatával. Automatizálja a PowerPoint-bemutatókat könnyedén, biztosítva az egységes formázást és a márkamegfelelőséget."
-"title": "Aspose.Slides .NET mesterprogramja&#58; Hatékony szövegkeret-formátumadatok lekérése és kezelése PowerPointban"
+"title": "Aspose.Slides .NET mesterprogramja: Hatékony szövegkeret-formátumadatok lekérése és kezelése PowerPointban"
 "url": "/hu/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

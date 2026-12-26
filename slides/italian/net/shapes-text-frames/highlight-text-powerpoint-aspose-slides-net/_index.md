@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come evidenziare il testo nelle presentazioni di PowerPoint con Aspose.Slides per .NET. Questa guida illustra la configurazione, esempi di codice e applicazioni pratiche."
-"title": "Come evidenziare il testo in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Come evidenziare il testo in PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/shapes-text-frames/highlight-text-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

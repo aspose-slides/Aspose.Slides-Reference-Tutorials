@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je moeiteloos PowerPoint-dia-notities naar pdf's converteert met Aspose.Slides voor Java. Stroomlijn je workflow met deze stapsgewijze handleiding."
-"title": "PowerPoint-notities naar PDF converteren met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "PowerPoint-notities naar PDF converteren met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/export-conversion/convert-ppt-notes-to-pdf-aspose-slides-java/"
 "weight": 1
 ---

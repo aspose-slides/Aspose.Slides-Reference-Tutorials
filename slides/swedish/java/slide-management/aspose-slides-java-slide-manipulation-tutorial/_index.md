@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig bemästra bildmanipulation i Java med hjälp av Aspose.Slides. Förbättra dina presentationsfärdigheter utan ansträngning, från inställningar till avancerade tekniker."
-"title": "Aspose.Slides för Java&#58; Master Slide Manipulation Techniques"
+"title": "Aspose.Slides för Java: Master Slide Manipulation Techniques"
 "url": "/sv/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

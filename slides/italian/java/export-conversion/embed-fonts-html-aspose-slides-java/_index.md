@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come incorporare font personalizzati in HTML utilizzando Aspose.Slides per Java. Questa guida illustra i passaggi per mantenere l'estetica delle presentazioni escludendo font predefiniti come Arial."
-"title": "Come incorporare i font in HTML utilizzando Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Come incorporare i font in HTML utilizzando Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/export-conversion/embed-fonts-html-aspose-slides-java/"
 "weight": 1
 ---

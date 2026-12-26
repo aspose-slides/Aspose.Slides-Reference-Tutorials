@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Μάθετε πώς να αποθηκεύετε παρουσιάσεις Aspose.Slides και να παραθέτετε αρχεία σε έναν κατάλογο με Python. Βελτιώστε τις δεξιότητές σας στη διαχείριση παρουσιάσεων."
-"title": "Aspose.Slides Python&#58; Πώς να αποθηκεύσετε και να καταχωρίσετε παρουσιάσεις αποτελεσματικά"
+"title": "Aspose.Slides Python: Πώς να αποθηκεύσετε και να καταχωρίσετε παρουσιάσεις αποτελεσματικά"
 "url": "/el/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

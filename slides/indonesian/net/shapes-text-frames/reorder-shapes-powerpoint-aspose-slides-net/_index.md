@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyusun ulang bentuk secara dinamis di slide PowerPoint menggunakan Aspose.Slides for .NET. Kuasai manipulasi bentuk dengan panduan lengkap ini."
-"title": "Menyusun Ulang Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menyusun Ulang Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/reorder-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

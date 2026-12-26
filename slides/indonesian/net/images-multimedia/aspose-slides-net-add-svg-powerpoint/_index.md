@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menambahkan grafik vektor (SVG) berkualitas tinggi dan dapat diskalakan dengan mudah ke presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah ini mencakup penginstalan, implementasi, dan pengoptimalan."
-"title": "Tutorial Aspose.Slides .NET&#58; Menambahkan SVG ke Presentasi PowerPoint"
+"title": "Tutorial Aspose.Slides .NET: Menambahkan SVG ke Presentasi PowerPoint"
 "url": "/id/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

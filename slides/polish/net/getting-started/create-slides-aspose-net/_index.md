@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak programowo tworzyć, formatować i konfigurować slajdy za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje wszystko, od konfiguracji po zaawansowane formatowanie tekstu."
-"title": "Jak tworzyć i konfigurować slajdy za pomocą Aspose.Slides dla .NET&#58; Kompletny przewodnik"
+"title": "Jak tworzyć i konfigurować slajdy za pomocą Aspose.Slides dla .NET: Kompletny przewodnik"
 "url": "/pl/net/getting-started/create-slides-aspose-net/"
 "weight": 1
 ---

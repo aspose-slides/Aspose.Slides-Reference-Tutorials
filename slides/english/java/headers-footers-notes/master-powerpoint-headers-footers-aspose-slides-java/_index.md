@@ -1,5 +1,5 @@
 ---
-title: "Mastering PowerPoint Headers and Footers with Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Mastering PowerPoint Headers and Footers with Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to efficiently manage headers, footers, slide numbers, and dates in PowerPoint presentations using Aspose.Slides for Java. Follow this step-by-step guide."
 date: "2025-04-18"
 weight: 1

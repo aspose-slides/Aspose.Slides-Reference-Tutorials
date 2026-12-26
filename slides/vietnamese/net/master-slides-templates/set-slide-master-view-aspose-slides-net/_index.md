@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động thiết lập Slide Master View trong bản trình bày PowerPoint với Aspose.Slides for .NET. Hợp lý hóa quy trình làm việc của bạn và đảm bảo tính nhất quán giữa các slide."
-"title": "Cách thiết lập chế độ xem Slide Master trong PPTX bằng Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập chế độ xem Slide Master trong PPTX bằng Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

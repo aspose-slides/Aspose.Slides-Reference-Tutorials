@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thêm cột vào khung văn bản trong PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách Thêm Cột Vào Khung Văn Bản Sử Dụng Aspose.Slides Cho Java&#58; Hướng Dẫn Từng Bước"
+"title": "Cách Thêm Cột Vào Khung Văn Bản Sử Dụng Aspose.Slides Cho Java: Hướng Dẫn Từng Bước"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-add-columns-text-frame/"
 "weight": 1
 ---

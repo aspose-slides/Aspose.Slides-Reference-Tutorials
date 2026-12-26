@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara membuat dan memformat tabel dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup semuanya mulai dari pengaturan hingga manipulasi tabel tingkat lanjut."
-"title": "Membuat dan Memformat Tabel di PowerPoint Menggunakan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Membuat dan Memformat Tabel di PowerPoint Menggunakan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/tables/create-format-tables-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как эффективно экспортировать фигуры PowerPoint в файлы SVG с помощью Aspose.Slides для Java, улучшая свои веб-проекты и презентационные проекты."
-"title": "Как экспортировать фигуры в формате SVG с помощью Aspose.Slides Java&#58; Пошаговое руководство"
+"title": "Как экспортировать фигуры в формате SVG с помощью Aspose.Slides Java: Пошаговое руководство"
 "url": "/ru/java/shapes-text-frames/export-shapes-svg-aspose-slides-java-guide/"
 "weight": 1
 ---

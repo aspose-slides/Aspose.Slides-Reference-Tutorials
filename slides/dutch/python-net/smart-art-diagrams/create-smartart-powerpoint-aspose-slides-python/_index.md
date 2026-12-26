@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je SmartArt-vormen in PowerPoint kunt maken en aanpassen met Aspose.Slides voor Python. Volg onze stapsgewijze handleiding om je presentaties te verbeteren."
-"title": "Maak SmartArt in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Maak SmartArt in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/smart-art-diagrams/create-smartart-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

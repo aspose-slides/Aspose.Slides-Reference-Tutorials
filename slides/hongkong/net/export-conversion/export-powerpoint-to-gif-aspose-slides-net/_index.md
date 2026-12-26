@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為 GIF。請依照本指南進行安裝、設定和自訂 GIF 匯出。"
-"title": "使用 Aspose.Slides for .NET&#58; 將 PowerPoint 匯出為 GIF逐步指南"
+"title": "使用 Aspose.Slides for .NET: 將 PowerPoint 匯出為 GIF逐步指南"
 "url": "/zh-hant/net/export-conversion/export-powerpoint-to-gif-aspose-slides-net/"
 "weight": 1
 ---

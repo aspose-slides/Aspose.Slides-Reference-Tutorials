@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara membuat dan menganimasikan bentuk dengan efek Faded Zoom dalam presentasi menggunakan Aspose.Slides untuk Python. Ikuti panduan langkah demi langkah ini untuk menyempurnakan slide Anda secara dinamis."
-"title": "Animasikan Bentuk dalam Presentasi Menggunakan Aspose.Slides & Python&#58; Panduan Langkah demi Langkah"
+"title": "Animasikan Bentuk dalam Presentasi Menggunakan Aspose.Slides & Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/animations-transitions/animate-shapes-aspose-slides-python/"
 "weight": 1
 ---

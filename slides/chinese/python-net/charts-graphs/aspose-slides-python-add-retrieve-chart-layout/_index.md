@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "学习如何使用 Aspose.Slides for Python 以编程方式添加和检索图表布局尺寸。使用动态图表增强您的演示文稿。"
-"title": "掌握 Aspose.Slides for Python&#58; 添加和检索图表布局尺寸"
+"title": "掌握 Aspose.Slides for Python: 添加和检索图表布局尺寸"
 "url": "/zh/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

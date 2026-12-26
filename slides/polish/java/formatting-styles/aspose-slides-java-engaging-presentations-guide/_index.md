@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak używać Aspose.Slides for Java do tworzenia angażujących prezentacji z niestandardowymi wykresami i formatowaniem. Postępuj zgodnie z tym kompleksowym przewodnikiem dla profesjonalistów biznesowych i edukatorów."
-"title": "Twórz angażujące prezentacje za pomocą Aspose.Slides for Java&#58; Kompletny przewodnik po formatowaniu i stylach"
+"title": "Twórz angażujące prezentacje za pomocą Aspose.Slides for Java: Kompletny przewodnik po formatowaniu i stylach"
 "url": "/pl/java/formatting-styles/aspose-slides-java-engaging-presentations-guide/"
 "weight": 1
 ---

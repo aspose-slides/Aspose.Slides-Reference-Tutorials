@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara membuat tata letak slide kustom dalam Python menggunakan Aspose.Slides. Sempurnakan presentasi Anda dengan placeholder, diagram, dan tabel secara efisien."
-"title": "Cara Membuat Tata Letak Slide Kustom dengan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Tata Letak Slide Kustom dengan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/formatting-styles/aspose-slides-python-custom-slide-layouts/"
 "weight": 1
 ---

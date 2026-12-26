@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中設定文字字體屬性，例如粗體、斜體和顏色。使用這些強大的自訂技術來增強您的幻燈片。"
-"title": "掌握 Python 的 Aspose.Slides&#58;如何在 PowerPoint 簡報中設定文字字型屬性"
+"title": "掌握 Python 的 Aspose.Slides:如何在 PowerPoint 簡報中設定文字字型屬性"
 "url": "/zh-hant/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

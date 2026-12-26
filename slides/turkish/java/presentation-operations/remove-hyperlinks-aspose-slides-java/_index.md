@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarından köprü metinlerini kolayca nasıl kaldıracağınızı öğrenin. Belge hazırlamanızı kolaylaştırmak için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint'ten Köprü Metinleri Nasıl Kaldırılır Adım Adım Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint'ten Köprü Metinleri Nasıl Kaldırılır Adım Adım Kılavuz"
 "url": "/tr/java/presentation-operations/remove-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

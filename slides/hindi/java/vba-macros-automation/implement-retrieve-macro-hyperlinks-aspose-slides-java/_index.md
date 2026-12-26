@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "इस चरण-दर-चरण मार्गदर्शिका के साथ Aspose.Slides for Java में मैक्रो हाइपरलिंक्स को लागू करने और पुनर्प्राप्त करने का तरीका जानें। आज ही अपनी प्रस्तुतियों की अन्तरक्रियाशीलता को बढ़ाएँ।"
-"title": "Aspose.Slides for Java में मैक्रो हाइपरलिंक्स को कार्यान्वित और पुनः प्राप्त करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java में मैक्रो हाइपरलिंक्स को कार्यान्वित और पुनः प्राप्त करें: एक व्यापक गाइड"
 "url": "/hi/java/vba-macros-automation/implement-retrieve-macro-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

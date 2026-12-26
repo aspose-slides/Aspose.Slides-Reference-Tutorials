@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak vytvářet a upravovat dynamické prezentace v Javě pomocí Aspose.Slides. Tato příručka zahrnuje vše od nastavení až po aplikaci vizuálních efektů."
-"title": "Aspose.Slides pro Javu&#58; Podrobný návod k tvorbě a stylizaci prezentací"
+"title": "Aspose.Slides pro Javu: Podrobný návod k tvorbě a stylizaci prezentací"
 "url": "/cs/java/formatting-styles/aspose-slides-java-create-style-presentations/"
 "weight": 1
 ---

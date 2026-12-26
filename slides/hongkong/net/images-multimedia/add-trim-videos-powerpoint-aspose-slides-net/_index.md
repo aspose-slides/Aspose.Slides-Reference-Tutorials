@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中無縫新增和修剪影片。本指南涵蓋了從設定到實際應用的所有內容。"
-"title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 中新增和修剪影片&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for .NET 在 PowerPoint 中新增和修剪影片:綜合指南"
 "url": "/zh-hant/net/images-multimedia/add-trim-videos-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

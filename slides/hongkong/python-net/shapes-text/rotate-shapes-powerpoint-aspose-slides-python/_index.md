@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 動態旋轉 PowerPoint 簡報中的形狀。輕鬆透過創意的轉換來增強您的幻燈片。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中旋轉形狀&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中旋轉形狀:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/rotate-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

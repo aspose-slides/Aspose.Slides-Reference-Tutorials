@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Bu kapsamlı kılavuzla Python için Aspose.Slides'ı kullanarak PowerPoint slayt düzenlerinde nasıl ustalaşacağınızı öğrenin. Sunumlarınızı zahmetsizce geliştirin."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint Slayt Düzenlerinde Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint Slayt Düzenlerinde Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

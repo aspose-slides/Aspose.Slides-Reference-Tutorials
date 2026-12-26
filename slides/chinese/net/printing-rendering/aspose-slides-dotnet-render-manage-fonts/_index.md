@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 将 PowerPoint 幻灯片渲染为图像并轻松管理嵌入字体。立即增强您的 C# 应用程序。"
-"title": "Aspose.Slides for .NET&#58; 渲染 PowerPoint 幻灯片并有效管理字体"
+"title": "Aspose.Slides for .NET: 渲染 PowerPoint 幻灯片并有效管理字体"
 "url": "/zh/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

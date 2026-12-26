@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à appliquer des effets de biseau aux formes dans PowerPoint avec Aspose.Slides pour .NET. Suivez ce guide étape par étape pour améliorer vos diapositives."
-"title": "Améliorez vos présentations PowerPoint avec Aspose.Slides .NET &#58; Application d'effets de biseau aux formes"
+"title": "Améliorez vos présentations PowerPoint avec Aspose.Slides .NET: Application d'effets de biseau aux formes"
 "url": "/fr/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

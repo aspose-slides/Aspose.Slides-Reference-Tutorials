@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengakses dan mengelola teks alternatif dalam bentuk grup dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Tingkatkan aksesibilitas dengan panduan lengkap ini."
-"title": "Mengakses Teks Alt dalam Bentuk Grup Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengakses Teks Alt dalam Bentuk Grup Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/access-alt-text-aspose-slides-dotnet/"
 "weight": 1
 ---

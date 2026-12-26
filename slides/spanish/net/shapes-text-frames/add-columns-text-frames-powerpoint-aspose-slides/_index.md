@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a agregar columnas a marcos de texto en PowerPoint fácilmente con Aspose.Slides para .NET. Esta guía abarca todo, desde la configuración hasta la implementación."
-"title": "Cómo agregar columnas a marcos de texto en PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cómo agregar columnas a marcos de texto en PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

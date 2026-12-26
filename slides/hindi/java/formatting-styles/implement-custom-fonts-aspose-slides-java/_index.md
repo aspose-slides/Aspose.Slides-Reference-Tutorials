@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके कस्टम फ़ॉन्ट के साथ अपनी प्रस्तुतियों को बेहतर बनाने का तरीका जानें। यह मार्गदर्शिका मेमोरी और निर्देशिकाओं से फ़ॉन्ट लोड करने, ब्रांड स्थिरता और डिज़ाइन लचीलापन सुनिश्चित करने को कवर करती है।"
-"title": "Aspose.Slides for Java में कस्टम फ़ॉन्ट्स कैसे लागू करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java में कस्टम फ़ॉन्ट्स कैसे लागू करें: एक व्यापक गाइड"
 "url": "/hi/java/formatting-styles/implement-custom-fonts-aspose-slides-java/"
 "weight": 1
 ---

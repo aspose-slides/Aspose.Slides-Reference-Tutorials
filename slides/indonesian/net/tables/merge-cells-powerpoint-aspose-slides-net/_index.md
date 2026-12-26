@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menggabungkan sel dalam tabel PowerPoint menggunakan Aspose.Slides .NET untuk desain presentasi yang lebih baik. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Cara Menggabungkan Sel dalam Tabel PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Cara Menggabungkan Sel dalam Tabel PowerPoint Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/tables/merge-cells-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

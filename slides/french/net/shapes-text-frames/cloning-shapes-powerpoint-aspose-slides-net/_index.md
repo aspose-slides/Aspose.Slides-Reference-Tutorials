@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à cloner efficacement des formes entre les diapositives de vos présentations PowerPoint grâce à Aspose.Slides pour .NET. Simplifiez votre flux de travail grâce à ce guide de développement détaillé."
-"title": "Maîtriser le clonage de formes dans PowerPoint avec Aspose.Slides pour .NET &#58; Guide du développeur"
+"title": "Maîtriser le clonage de formes dans PowerPoint avec Aspose.Slides pour .NET: Guide du développeur"
 "url": "/fr/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

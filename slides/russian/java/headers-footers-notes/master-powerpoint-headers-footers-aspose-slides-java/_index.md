@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как эффективно управлять верхними и нижними колонтитулами, номерами слайдов и датами в презентациях PowerPoint с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству."
-"title": "Освоение верхних и нижних колонтитулов PowerPoint с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Освоение верхних и нижних колонтитулов PowerPoint с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/headers-footers-notes/master-powerpoint-headers-footers-aspose-slides-java/"
 "weight": 1
 ---

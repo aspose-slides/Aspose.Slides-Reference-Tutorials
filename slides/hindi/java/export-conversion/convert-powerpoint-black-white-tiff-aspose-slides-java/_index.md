@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों को काले और सफ़ेद TIFF छवियों में बदलने का तरीका जानें। अपनी प्रस्तुति हैंडलिंग क्षमताओं को बढ़ाने के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint को Black and White TIFF में बदलें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint को Black and White TIFF में बदलें: एक संपूर्ण गाइड"
 "url": "/hi/java/export-conversion/convert-powerpoint-black-white-tiff-aspose-slides-java/"
 "weight": 1
 ---

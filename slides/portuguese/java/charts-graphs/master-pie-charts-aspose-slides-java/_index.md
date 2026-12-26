@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a criar gráficos de pizza dinâmicos com rótulos personalizados usando o Aspose.Slides para Java. Aprimore suas habilidades de apresentação com nosso guia passo a passo."
-"title": "Domine gráficos de pizza em Java usando Aspose.Slides&#58; um guia completo"
+"title": "Domine gráficos de pizza em Java usando Aspose.Slides: um guia completo"
 "url": "/pt/java/charts-graphs/master-pie-charts-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как автоматизировать добавление линейных фигур в слайды PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому руководству для пошаговых инструкций и советов."
-"title": "Как добавить линейную форму к слайдам PowerPoint с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Как добавить линейную форму к слайдам PowerPoint с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/add-line-shape-pptx-aspose-slides-net/"
 "weight": 1
 ---

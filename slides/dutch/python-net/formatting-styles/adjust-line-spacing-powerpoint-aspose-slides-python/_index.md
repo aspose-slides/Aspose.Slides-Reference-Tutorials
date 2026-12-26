@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe u de regelafstand in PowerPoint-dia's kunt aanpassen met Aspose.Slides voor Python. Verbeter de leesbaarheid en professionaliteit van uw presentaties."
-"title": "Regelafstand aanpassen in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Regelafstand aanpassen in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

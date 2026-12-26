@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint menggunakan Java dengan Aspose.Slides. Tambahkan dan format bentuk secara efisien, menghemat waktu dan meningkatkan kualitas presentasi."
-"title": "Otomatisasi Presentasi Java&#58; Menguasai Aspose.Slides untuk Bentuk dan Pemformatan PowerPoint"
+"title": "Otomatisasi Presentasi Java: Menguasai Aspose.Slides untuk Bentuk dan Pemformatan PowerPoint"
 "url": "/id/java/vba-macros-automation/java-presentation-automation-aspose-slides/"
 "weight": 1
 ---

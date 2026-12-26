@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi tệp SVG sang định dạng EMF một cách liền mạch bằng Aspose.Slides for Java. Hướng dẫn toàn diện này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách chuyển đổi SVG sang EMF bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách chuyển đổi SVG sang EMF bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/images-multimedia/aspose-slides-svg-to-emf-java-guide/"
 "weight": 1
 ---

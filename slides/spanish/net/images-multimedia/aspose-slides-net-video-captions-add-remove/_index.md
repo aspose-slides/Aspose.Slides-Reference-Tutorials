@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a añadir y eliminar subtítulos de vídeo con Aspose.Slides para .NET. Mejore sus presentaciones con contenido accesible y atractivo."
-"title": "Agregar y quitar subtítulos de vídeo en Aspose.Slides .NET&#58; una guía completa"
+"title": "Agregar y quitar subtítulos de vídeo en Aspose.Slides .NET: una guía completa"
 "url": "/es/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

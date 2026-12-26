@@ -1,5 +1,5 @@
 ---
-title: "How to Implement Custom Fonts in Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "How to Implement Custom Fonts in Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to enhance your presentations with custom fonts using Aspose.Slides for Java. This guide covers loading fonts from memory and directories, ensuring brand consistency and design flexibility."
 date: "2025-04-18"
 weight: 1

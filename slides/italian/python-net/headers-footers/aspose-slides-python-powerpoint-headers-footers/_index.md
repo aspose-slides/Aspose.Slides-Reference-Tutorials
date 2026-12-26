@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Impara a gestire intestazioni e piè di pagina nelle diapositive di PowerPoint con Aspose.Slides per Python. Migliora la professionalità delle tue presentazioni in modo efficiente."
-"title": "Gestire intestazioni e piè di pagina di PowerPoint in Python utilizzando Aspose.Slides&#58; una guida completa"
+"title": "Gestire intestazioni e piè di pagina di PowerPoint in Python utilizzando Aspose.Slides: una guida completa"
 "url": "/it/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

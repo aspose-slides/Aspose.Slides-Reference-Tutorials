@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki HTML dosyalarına özel yazı tiplerini nasıl yerleştireceğinizi öğrenin. Tutarlı tipografiyi garantileyin ve web sunumlarınızı geliştirin."
-"title": "Aspose.Slides for .NET Kullanarak HTML'e Özel Yazı Tipleri Gömme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak HTML'e Özel Yazı Tipleri Gömme: Adım Adım Kılavuz"
 "url": "/tr/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

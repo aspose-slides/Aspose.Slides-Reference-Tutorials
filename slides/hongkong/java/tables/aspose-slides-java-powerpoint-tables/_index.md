@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 有效地建立和自訂 PowerPoint 表格。本逐步指南將協助您以程式設計方式增強您的簡報。"
-"title": "如何使用 Aspose.Slides for Java&#58; 建立和自訂 PowerPoint 表格逐步指南"
+"title": "如何使用 Aspose.Slides for Java: 建立和自訂 PowerPoint 表格逐步指南"
 "url": "/zh-hant/java/tables/aspose-slides-java-powerpoint-tables/"
 "weight": 1
 ---

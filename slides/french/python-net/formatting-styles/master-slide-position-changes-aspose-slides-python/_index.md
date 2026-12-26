@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à automatiser la réorganisation des diapositives dans vos présentations PowerPoint avec Aspose.Slides pour Python. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques."
-"title": "Modifier la position des diapositives dans PowerPoint à l'aide d'Aspose.Slides pour Python &#58; un guide étape par étape"
+"title": "Modifier la position des diapositives dans PowerPoint à l'aide d'Aspose.Slides pour Python: un guide étape par étape"
 "url": "/fr/python-net/formatting-styles/master-slide-position-changes-aspose-slides-python/"
 "weight": 1
 ---

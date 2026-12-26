@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tích hợp các hình dạng toán học vào slide PowerPoint một cách dễ dàng bằng Aspose.Slides for Java, giúp nâng cao bài thuyết trình của bạn."
-"title": "Cải thiện bài thuyết trình&#58; Thêm hình dạng toán học vào slide bằng Aspose.Slides cho Java"
+"title": "Cải thiện bài thuyết trình: Thêm hình dạng toán học vào slide bằng Aspose.Slides cho Java"
 "url": "/vi/java/shapes-text-frames/add-math-shapes-aspose-slides-java/"
 "weight": 1
 ---

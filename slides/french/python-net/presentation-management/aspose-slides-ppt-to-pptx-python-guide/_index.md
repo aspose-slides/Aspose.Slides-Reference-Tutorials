@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à convertir facilement des présentations PowerPoint du format .ppt au format .pptx avec Aspose.Slides pour Python. Suivez ce guide étape par étape pour une conversion facile."
-"title": "Convertir un fichier PPT en PPTX en Python avec Aspose.Slides &#58; un guide complet"
+"title": "Convertir un fichier PPT en PPTX en Python avec Aspose.Slides: un guide complet"
 "url": "/fr/python-net/presentation-management/aspose-slides-ppt-to-pptx-python-guide/"
 "weight": 1
 ---

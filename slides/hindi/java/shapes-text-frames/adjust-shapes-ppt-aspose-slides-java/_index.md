@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में आयत और तीर के आकार को आसानी से समायोजित करना सीखें। पेशेवर अनुकूलन के साथ अपनी स्लाइड्स को आसानी से बेहतर बनाएँ।"
-"title": "जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियों को समायोजित करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियों को समायोजित करें: एक व्यापक गाइड"
 "url": "/hi/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/"
 "weight": 1
 ---

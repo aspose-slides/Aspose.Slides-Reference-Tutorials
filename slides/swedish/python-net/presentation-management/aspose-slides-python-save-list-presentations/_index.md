@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Lär dig hur du sparar Aspose.Slides-presentationer och listar filer i en katalog med Python. Öka dina kunskaper i presentationshantering."
-"title": "Aspose.Slides Python&#56; Hur man sparar och listar presentationer effektivt"
+"title": "Aspose.Slides Python: Hur man sparar och listar presentationer effektivt"
 "url": "/sv/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

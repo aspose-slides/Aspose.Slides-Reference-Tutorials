@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python için Aspose.Slides'ı kullanarak grafik formüllerini nasıl otomatikleştireceğinizi öğrenin. Dinamik hesaplamalarla veri analizinizi ve sunum oluşturmanızı kolaylaştırın."
-"title": "Aspose.Slides ile Python'da Grafik Formüllerini Otomatikleştirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides ile Python'da Grafik Formüllerini Otomatikleştirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/charts-graphs/automate-formulas-chart-aspose-slides-python/"
 "weight": 1
 ---

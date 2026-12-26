@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à gérer les paramètres des diaporamas avec Aspose.Slides en Java. Configurez la durée des diapositives, clonez-les, définissez les plages d'affichage et enregistrez efficacement vos présentations."
-"title": "Maîtrisez Aspose.Slides pour Java &#58; gérez efficacement les paramètres et les modèles de diaporamas"
+"title": "Maîtrisez Aspose.Slides pour Java: gérez efficacement les paramètres et les modèles de diaporamas"
 "url": "/fr/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

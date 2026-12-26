@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je Aspose.Slides voor Python gebruikt om lettertype-eigenschappen zoals vet, cursief en kleur in PowerPoint-presentaties in te stellen. Verbeter je dia's met deze krachtige aanpassingstechnieken."
-"title": "Master Aspose.Slides voor Python&#58; hoe u lettertype-eigenschappen in PowerPoint-presentaties instelt"
+"title": "Master Aspose.Slides voor Python: hoe u lettertype-eigenschappen in PowerPoint-presentaties instelt"
 "url": "/nl/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

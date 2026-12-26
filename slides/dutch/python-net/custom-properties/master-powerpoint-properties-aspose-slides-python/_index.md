@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u PowerPoint-documenteigenschappen kunt beheren en aanpassen met Aspose.Slides voor Python. Deze handleiding behandelt het efficiënt lezen, wijzigen en opslaan van metadata."
-"title": "Beheers PowerPoint-eigenschappen met Aspose.Slides in Python&#58; een uitgebreide handleiding"
+"title": "Beheers PowerPoint-eigenschappen met Aspose.Slides in Python: een uitgebreide handleiding"
 "url": "/nl/python-net/custom-properties/master-powerpoint-properties-aspose-slides-python/"
 "weight": 1
 ---

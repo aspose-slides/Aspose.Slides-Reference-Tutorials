@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyematkan font khusus dalam file HTML dari presentasi PowerPoint menggunakan Aspose.Slides for .NET. Pastikan tipografi konsisten dan tingkatkan presentasi web Anda."
-"title": "Sematkan Font Kustom dalam HTML Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Sematkan Font Kustom dalam HTML Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

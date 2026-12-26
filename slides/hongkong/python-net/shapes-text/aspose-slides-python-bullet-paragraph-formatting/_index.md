@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 透過精確的項目符號縮排和段落格式增強您的簡報。今天就提升您的投影片的專業。"
-"title": "掌握 Aspose.Slides Python&#58;使用項目符號縮排和段落格式增強投影片"
+"title": "掌握 Aspose.Slides Python:使用項目符號縮排和段落格式增強投影片"
 "url": "/zh-hant/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

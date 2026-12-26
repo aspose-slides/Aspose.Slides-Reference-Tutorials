@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Bu kapsamlı kılavuzla Aspose.Slides for Java'yı kullanarak PowerPoint sunumlarında varsayılan yazı tiplerini nasıl ayarlayacağınızı ve bunları PDF ve XPS gibi çeşitli formatlara nasıl dönüştüreceğinizi öğrenin."
-"title": "Aspose.Slides Java&#58;da Ustalaşma Varsayılan Yazı Tiplerini Ayarlama ve Sunumları Dönüştürme"
+"title": "Aspose.Slides Java:da Ustalaşma Varsayılan Yazı Tiplerini Ayarlama ve Sunumları Dönüştürme"
 "url": "/tr/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

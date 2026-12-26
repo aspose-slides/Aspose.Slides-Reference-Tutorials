@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как встраивать и настраивать таблицы Excel как интерактивные объекты OLE в PowerPoint с помощью Aspose.Slides для .NET. Улучшите свои презентации с помощью динамического контента."
-"title": "Встраивание Excel в PowerPoint с помощью Aspose.Slides для .NET&#58; Полное руководство по рамкам объектов OLE"
+"title": "Встраивание Excel в PowerPoint с помощью Aspose.Slides для .NET: Полное руководство по рамкам объектов OLE"
 "url": "/ru/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

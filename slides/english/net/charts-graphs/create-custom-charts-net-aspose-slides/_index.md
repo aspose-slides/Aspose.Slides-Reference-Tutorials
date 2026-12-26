@@ -1,5 +1,5 @@
 ---
-title: "Create Custom Charts in .NET Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Create Custom Charts in .NET Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn to create and customize charts in .NET with Aspose.Slides. This guide covers clustered column charts, data labels, and shapes for enhanced presentations."
 date: "2025-04-15"
 weight: 1

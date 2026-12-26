@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a aplicar mediante programación transiciones de diapositivas dinámicas en presentaciones de PowerPoint utilizando Aspose.Slides para .NET, mejorando el atractivo visual y la consistencia."
-"title": "Cómo dominar las transiciones de diapositivas en PowerPoint con Aspose.Slides .NET&#58; una guía completa"
+"title": "Cómo dominar las transiciones de diapositivas en PowerPoint con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/animations-transitions/mastering-slide-transitions-aspose-slides-net/"
 "weight": 1
 ---

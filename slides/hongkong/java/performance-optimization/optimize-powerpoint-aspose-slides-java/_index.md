@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Java 中的 Aspose.Slides 刪除未使用的母版和版面投影片來簡化 PowerPoint 簡報。增強效能，減少檔案大小，提高共享效率。"
-"title": "使用 Aspose.Slides Java 優化 PowerPoint 簡報&#58;縮小檔案大小並提高效能"
+"title": "使用 Aspose.Slides Java 優化 PowerPoint 簡報:縮小檔案大小並提高效能"
 "url": "/zh-hant/java/performance-optimization/optimize-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình .NET của bạn bằng cách đảo ngược màu tô cho các giá trị âm trong biểu đồ bằng Aspose.Slides."
-"title": "Đảo ngược màu tô trong biểu đồ .NET với Aspose.Slides&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Đảo ngược màu tô trong biểu đồ .NET với Aspose.Slides: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

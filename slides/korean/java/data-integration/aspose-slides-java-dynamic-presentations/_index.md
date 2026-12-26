@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 Microsoft Office 없이도 동적이고 자동화된 PowerPoint 프레젠테이션을 만드는 방법을 알아보세요. 데이터 통합 및 보고서 자동화에 적합합니다."
-"title": "동적 PowerPoint 프레젠테이션을 위한 Aspose.Slides Java 마스터하기&#58; 포괄적인 가이드"
+"title": "동적 PowerPoint 프레젠테이션을 위한 Aspose.Slides Java 마스터하기: 포괄적인 가이드"
 "url": "/ko/java/data-integration/aspose-slides-java-dynamic-presentations/"
 "weight": 1
 ---

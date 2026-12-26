@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 수학 표현식을 MathML로 내보내는 방법을 알아보세요. 이 가이드에서는 설정, 코드 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Slides .NET을 사용하여 프레젠테이션에서 MathML을 내보내는 방법&#58; 단계별 가이드"
+"title": "Aspose.Slides .NET을 사용하여 프레젠테이션에서 MathML을 내보내는 방법: 단계별 가이드"
 "url": "/ko/net/export-conversion/export-mathml-asposeslides-net-guide/"
 "weight": 1
 ---

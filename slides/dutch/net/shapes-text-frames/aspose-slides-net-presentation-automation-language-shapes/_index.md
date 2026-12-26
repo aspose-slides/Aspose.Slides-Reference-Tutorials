@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u het maken van presentaties kunt automatiseren door de standaardteksttaal in te stellen en vormen toe te voegen met Aspose.Slides voor .NET. Perfect voor meertalige en dynamische content."
-"title": "Automatiseer presentaties met Aspose.Slides&#58; stel de teksttaal in en voeg vormen toe voor meertalige inhoud"
+"title": "Automatiseer presentaties met Aspose.Slides: stel de teksttaal in en voeg vormen toe voor meertalige inhoud"
 "url": "/nl/net/shapes-text-frames/aspose-slides-net-presentation-automation-language-shapes/"
 "weight": 1
 ---

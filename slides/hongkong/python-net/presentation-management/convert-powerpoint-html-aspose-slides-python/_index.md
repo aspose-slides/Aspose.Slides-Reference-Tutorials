@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 PowerPoint 簡報轉換為 HTML，並提供嵌入圖片的選項。非常適合增強網路可訪問性和線上共享幻燈片。"
-"title": "使用 Aspose.Slides for Python 將 PowerPoint 轉換為 HTML&#58;有或沒有嵌入圖像"
+"title": "使用 Aspose.Slides for Python 將 PowerPoint 轉換為 HTML:有或沒有嵌入圖像"
 "url": "/zh-hant/python-net/presentation-management/convert-powerpoint-html-aspose-slides-python/"
 "weight": 1
 ---

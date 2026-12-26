@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak ustawić kolory tła slajdów w prezentacjach PowerPoint za pomocą Aspose.Slides for Java. Zautomatyzuj projektowanie prezentacji z łatwością i wydajnością."
-"title": "Ustawianie koloru tła slajdu za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Ustawianie koloru tła slajdu za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/formatting-styles/aspose-slides-java-set-slide-background-color/"
 "weight": 1
 ---

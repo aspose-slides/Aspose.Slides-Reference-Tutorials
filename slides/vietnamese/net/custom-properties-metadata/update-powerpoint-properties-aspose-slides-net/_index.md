@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách cập nhật hiệu quả các thuộc tính PowerPoint bằng Aspose.Slides cho .NET. Hợp lý hóa quy trình làm việc của bạn với siêu dữ liệu nhất quán trên các bản trình bày."
-"title": "Cách cập nhật thuộc tính PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách cập nhật thuộc tính PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/custom-properties-metadata/update-powerpoint-properties-aspose-slides-net/"
 "weight": 1
 ---

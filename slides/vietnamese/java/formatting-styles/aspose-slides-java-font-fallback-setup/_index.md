@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách triển khai các quy tắc dự phòng phông chữ tùy chỉnh trong Aspose.Slides for Java, đảm bảo hiển thị văn bản liền mạch trên các bản trình bày có nhiều bộ ký tự khác nhau."
-"title": "Làm chủ Font Fallback trong Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Làm chủ Font Fallback trong Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à découper et intégrer facilement des vidéos dans vos présentations PowerPoint grâce à la puissante bibliothèque Aspose.Slides pour Python. Enrichissez vos diapositives de contenu vidéo dynamique en toute simplicité."
-"title": "Découper et intégrer des vidéos dans PowerPoint à l'aide d'Aspose.Slides Python &#58; un guide complet"
+"title": "Découper et intégrer des vidéos dans PowerPoint à l'aide d'Aspose.Slides Python: un guide complet"
 "url": "/fr/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

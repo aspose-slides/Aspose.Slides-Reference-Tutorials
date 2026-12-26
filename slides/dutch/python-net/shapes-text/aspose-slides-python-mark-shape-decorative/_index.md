@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je vormen effectief als decoratief markeert met Aspose.Slides voor Python. Verbeter je presentaties met stabiele ontwerpelementen."
-"title": "Vormen als decoratief markeren in Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Vormen als decoratief markeren in Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/shapes-text/aspose-slides-python-mark-shape-decorative/"
 "weight": 1
 ---

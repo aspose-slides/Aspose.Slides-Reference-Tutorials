@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarında ana slayt arka plan renginin nasıl ayarlanacağını öğrenin. Bu kılavuz, entegrasyon, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Slides for Java Kullanarak Ana Slayt Arka Planını Ayarlama&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak Ana Slayt Arka Planını Ayarlama: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/master-slides-templates/set-master-slide-background-aspose-slides-java/"
 "weight": 1
 ---

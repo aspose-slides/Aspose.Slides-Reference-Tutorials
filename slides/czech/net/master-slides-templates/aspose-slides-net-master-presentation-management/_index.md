@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak automatizovat správu prezentací v PowerPointu pomocí Aspose.Slides pro .NET. Tato příručka se zabývá efektivním načítáním, úpravami a ukládáním prezentací."
-"title": "Komplexní průvodce správou prezentací pomocí Aspose.Slides .NET&#58; Načítání a ukládání snímků"
+"title": "Komplexní průvodce správou prezentací pomocí Aspose.Slides .NET: Načítání a ukládání snímků"
 "url": "/cs/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

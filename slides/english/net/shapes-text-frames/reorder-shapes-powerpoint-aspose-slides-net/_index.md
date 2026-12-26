@@ -1,5 +1,5 @@
 ---
-title: "Reorder Shapes in PowerPoint Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Reorder Shapes in PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to dynamically reorder shapes in PowerPoint slides using Aspose.Slides for .NET. Master shape manipulation with this comprehensive guide."
 date: "2025-04-15"
 weight: 1

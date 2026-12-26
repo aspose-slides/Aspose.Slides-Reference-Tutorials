@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menambahkan konten, bagan, tabel, dan placeholder teks ke slide Java menggunakan Aspose.Slides. Panduan ini mencakup penyiapan, contoh kode, dan praktik terbaik."
-"title": "Tambahkan Placeholder ke Slide Java dengan Aspose.Slides&#58; Panduan Lengkap untuk Pengembang"
+"title": "Tambahkan Placeholder ke Slide Java dengan Aspose.Slides: Panduan Lengkap untuk Pengembang"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

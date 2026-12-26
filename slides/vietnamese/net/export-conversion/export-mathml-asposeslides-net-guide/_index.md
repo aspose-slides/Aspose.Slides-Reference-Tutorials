@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xuất biểu thức toán học dưới dạng MathML bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai mã và ứng dụng thực tế."
-"title": "Cách xuất MathML từ bài thuyết trình bằng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Cách xuất MathML từ bài thuyết trình bằng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/export-conversion/export-mathml-asposeslides-net-guide/"
 "weight": 1
 ---

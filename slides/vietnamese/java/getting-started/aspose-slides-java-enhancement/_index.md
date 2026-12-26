@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách nâng cao ứng dụng Java của bạn bằng cách tạo các bài thuyết trình động bằng Aspose.Slides for Java. Làm chủ tùy chỉnh slide, tổ chức phần và chức năng thu phóng."
-"title": "Cải thiện các ứng dụng Java với Aspose.Slides&#58; Tạo và tùy chỉnh các bài thuyết trình"
+"title": "Cải thiện các ứng dụng Java với Aspose.Slides: Tạo và tùy chỉnh các bài thuyết trình"
 "url": "/vi/java/getting-started/aspose-slides-java-enhancement/"
 "weight": 1
 ---

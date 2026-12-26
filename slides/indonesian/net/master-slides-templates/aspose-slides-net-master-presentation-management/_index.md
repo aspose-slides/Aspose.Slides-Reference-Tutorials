@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan manajemen presentasi PowerPoint menggunakan Aspose.Slides untuk .NET. Panduan ini membahas cara memuat, memodifikasi, dan menyimpan presentasi secara efisien."
-"title": "Panduan Lengkap Manajemen Presentasi dengan Aspose.Slides .NET&#58; Memuat dan Menyimpan Slide"
+"title": "Panduan Lengkap Manajemen Presentasi dengan Aspose.Slides .NET: Memuat dan Menyimpan Slide"
 "url": "/id/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

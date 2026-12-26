@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách áp dụng hiệu ứng bóng đổ bên trong cho văn bản trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Tăng sức hấp dẫn trực quan cho slide của bạn bằng hướng dẫn toàn diện này."
-"title": "Java PowerPoint&#58; Áp dụng hiệu ứng Inner Shadow bằng Aspose.Slides"
+"title": "Java PowerPoint: Áp dụng hiệu ứng Inner Shadow bằng Aspose.Slides"
 "url": "/vi/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как клонировать фигуры PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает установку, настройку и практические примеры для улучшения рабочих процессов презентации."
-"title": "Клонирование фигур PowerPoint с помощью Aspose.Slides в Python&#58; Подробное руководство"
+"title": "Клонирование фигур PowerPoint с помощью Aspose.Slides в Python: Подробное руководство"
 "url": "/ru/python-net/shapes-text/clone-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

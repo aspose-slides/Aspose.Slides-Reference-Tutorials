@@ -1,5 +1,5 @@
 ---
-title: "Mastering Paragraph Bullets in Java Using Aspose.Slides&#58; A Comprehensive Guide for Enhanced Presentations"
+title: "Mastering Paragraph Bullets in Java Using Aspose.Slides: A Comprehensive Guide for Enhanced Presentations"
 description: "Learn how to create professional presentations with paragraph bullets using Aspose.Slides in Java. Follow this guide to implement symbol and numbered bullet points effectively."
 date: "2025-04-18"
 weight: 1

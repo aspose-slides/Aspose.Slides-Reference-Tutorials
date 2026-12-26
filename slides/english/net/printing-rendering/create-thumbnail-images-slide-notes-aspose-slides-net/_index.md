@@ -1,5 +1,5 @@
 ---
-title: "Generate Thumbnail Images from Slide Notes Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Generate Thumbnail Images from Slide Notes Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to create thumbnail images of slide notes with Aspose.Slides for .NET, enhancing your presentation management capabilities."
 date: "2025-04-16"
 weight: 1

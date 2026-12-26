@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menambahkan dan menyesuaikan teks placeholder dalam presentasi PowerPoint dengan Aspose.Slides untuk Python, meningkatkan interaktivitas dan branding."
-"title": "Teks Placeholder Kustom di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Teks Placeholder Kustom di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/custom-placeholder-text-aspose-slides-python/"
 "weight": 1
 ---

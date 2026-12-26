@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 將複雜的數學方程式整合到 PowerPoint 簡報中。按照這份綜合指南來增強您的幻燈片。"
-"title": "使用 Aspose.Slides .NET 在 PowerPoint 中建立 MathShapes&#58;逐步指南"
+"title": "使用 Aspose.Slides .NET 在 PowerPoint 中建立 MathShapes:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/create-mathshapes-ppt-aspose-slides-net/"
 "weight": 1
 ---

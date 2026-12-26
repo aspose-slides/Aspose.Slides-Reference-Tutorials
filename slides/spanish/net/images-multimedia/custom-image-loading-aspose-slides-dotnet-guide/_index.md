@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a personalizar la carga de imágenes en Aspose.Slides para presentaciones .NET, garantizando la integridad visual y el rendimiento. Descubra las mejores prácticas para gestionar imágenes eficazmente."
-"title": "Carga de imágenes personalizadas con Aspose.Slides para .NET&#58; Guía completa para la gestión de imágenes de presentaciones"
+"title": "Carga de imágenes personalizadas con Aspose.Slides para .NET: Guía completa para la gestión de imágenes de presentaciones"
 "url": "/es/net/images-multimedia/custom-image-loading-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

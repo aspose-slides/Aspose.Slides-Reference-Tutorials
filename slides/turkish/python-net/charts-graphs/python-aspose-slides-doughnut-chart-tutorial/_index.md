@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python ve Aspose.Slides ile halka grafikleri oluşturmayı öğrenin. Bu adım adım kılavuz, sunumlarınızı geliştirmek için kurulum, özelleştirme ve en iyi uygulamaları kapsar."
-"title": "Aspose.Slides&#58;ı Kullanarak Python'da Halka Grafikleri Nasıl Oluşturulur Adım Adım Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Python'da Halka Grafikleri Nasıl Oluşturulur Adım Adım Kılavuz"
 "url": "/tr/python-net/charts-graphs/python-aspose-slides-doughnut-chart-tutorial/"
 "weight": 1
 ---

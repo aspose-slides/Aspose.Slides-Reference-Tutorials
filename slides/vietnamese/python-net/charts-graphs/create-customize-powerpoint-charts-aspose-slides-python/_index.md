@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ trong PowerPoint bằng Aspose.Slides for Python. Nâng cao bài thuyết trình của bạn bằng hình ảnh chuyên nghiệp một cách dễ dàng."
-"title": "Làm chủ biểu đồ PowerPoint với Aspose.Slides cho Python&#58; Tạo và tùy chỉnh dễ dàng"
+"title": "Làm chủ biểu đồ PowerPoint với Aspose.Slides cho Python: Tạo và tùy chỉnh dễ dàng"
 "url": "/vi/python-net/charts-graphs/create-customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中建立和自訂矩形。本指南涵蓋安裝、設定和編碼實務。"
-"title": "使用 Aspose.Slides .NET 在 PowerPoint 中建立矩形&#58;逐步指南"
+"title": "使用 Aspose.Slides .NET 在 PowerPoint 中建立矩形:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

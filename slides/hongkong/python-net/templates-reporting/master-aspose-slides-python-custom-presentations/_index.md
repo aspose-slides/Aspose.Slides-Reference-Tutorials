@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自動建立投影片、自訂背景、新增部分以及實作縮放框架以增強簡報導航。"
-"title": "掌握 Python 的 Aspose.Slides&#58;有效率地自動化和客製化簡報幻燈片"
+"title": "掌握 Python 的 Aspose.Slides:有效率地自動化和客製化簡報幻燈片"
 "url": "/zh-hant/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

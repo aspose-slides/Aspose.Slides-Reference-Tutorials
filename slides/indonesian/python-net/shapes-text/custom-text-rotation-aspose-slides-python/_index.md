@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menyesuaikan sudut rotasi teks dalam slide PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup instalasi, contoh kode, dan aplikasi praktis."
-"title": "Cara Memutar Bingkai Teks di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memutar Bingkai Teks di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/shapes-text/custom-text-rotation-aspose-slides-python/"
 "weight": 1
 ---

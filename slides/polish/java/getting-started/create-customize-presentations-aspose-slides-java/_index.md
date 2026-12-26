@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak skutecznie tworzyć, dostosowywać i automatyzować prezentacje za pomocą Aspose.Slides dla Java. Zacznij od konfiguracji, kształtów, efektów tekstowych i nie tylko."
-"title": "Tworzenie i dostosowywanie prezentacji przy użyciu Aspose.Slides for Java&#58; Podręcznik dla początkujących"
+"title": "Tworzenie i dostosowywanie prezentacji przy użyciu Aspose.Slides for Java: Podręcznik dla początkujących"
 "url": "/pl/java/getting-started/create-customize-presentations-aspose-slides-java/"
 "weight": 1
 ---

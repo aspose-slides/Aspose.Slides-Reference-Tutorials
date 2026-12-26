@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi tệp PowerPoint sang định dạng SWF một cách liền mạch bằng Aspose.Slides for Java. Bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Chuyển đổi PowerPoint sang SWF trong Java bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Chuyển đổi PowerPoint sang SWF trong Java bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/java/export-conversion/convert-powerpoint-swf-aspose-slides-java/"
 "weight": 1
 ---

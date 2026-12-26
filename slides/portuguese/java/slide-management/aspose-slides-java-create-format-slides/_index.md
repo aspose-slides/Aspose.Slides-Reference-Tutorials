@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Domine a criação e a formatação de slides em Java usando o Aspose.Slides. Este tutorial aborda configuração, criação de slides, formatação de texto e salvamento de apresentações."
-"title": "Tutorial Java Aspose.Slides&#58; Crie e formate slides programaticamente"
+"title": "Tutorial Java Aspose.Slides: Crie e formate slides programaticamente"
 "url": "/pt/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

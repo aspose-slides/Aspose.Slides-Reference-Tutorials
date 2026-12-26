@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Java&#58; Efficiently Modify SmartArt in PowerPoint Presentations"
+title: "Master Aspose.Slides for Java: Efficiently Modify SmartArt in PowerPoint Presentations"
 description: "Learn how to programmatically modify SmartArt in PowerPoint presentations using Aspose.Slides for Java. This guide covers setup, accessing slides, and modifying SmartArt properties."
 date: "2025-04-18"
 weight: 1

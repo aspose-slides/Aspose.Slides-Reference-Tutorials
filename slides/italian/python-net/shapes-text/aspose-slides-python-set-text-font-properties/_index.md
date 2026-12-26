@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come usare Aspose.Slides per Python per impostare le proprietà dei caratteri di testo come grassetto, corsivo e colore nelle presentazioni PowerPoint. Migliora le tue diapositive con queste potenti tecniche di personalizzazione."
-"title": "Master Aspose.Slides per Python&#58; come impostare le proprietà del carattere del testo nelle presentazioni di PowerPoint"
+"title": "Master Aspose.Slides per Python: come impostare le proprietà del carattere del testo nelle presentazioni di PowerPoint"
 "url": "/it/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

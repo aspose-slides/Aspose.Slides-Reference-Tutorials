@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara mengotomatiskan rumus grafik menggunakan Aspose.Slides untuk Python. Sederhanakan analisis data dan pembuatan presentasi Anda dengan perhitungan yang dinamis."
-"title": "Mengotomatiskan Rumus Bagan dalam Python dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Mengotomatiskan Rumus Bagan dalam Python dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/python-net/charts-graphs/automate-formulas-chart-aspose-slides-python/"
 "weight": 1
 ---

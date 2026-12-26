@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak ustawić niestandardowe rozmiary stron PDF dla prezentacji przy użyciu Aspose.Slides dla Java. Upewnij się, że Twoje dokumenty spełniają określone wymagania dotyczące formatowania dzięki temu przewodnikowi krok po kroku."
-"title": "Ustawianie rozmiaru strony PDF w Javie za pomocą Aspose.Slides&#58; Kompletny przewodnik"
+"title": "Ustawianie rozmiaru strony PDF w Javie za pomocą Aspose.Slides: Kompletny przewodnik"
 "url": "/pl/java/export-conversion/set-pdf-page-size-java-aspose-slides/"
 "weight": 1
 ---

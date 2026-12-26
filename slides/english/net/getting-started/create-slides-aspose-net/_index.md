@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Configure Slides Using Aspose.Slides for .NET&#58; A Complete Guide"
+title: "How to Create and Configure Slides Using Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to create, format, and configure slides programmatically with Aspose.Slides for .NET. This guide covers everything from setup to advanced text formatting."
 date: "2025-04-16"
 weight: 1

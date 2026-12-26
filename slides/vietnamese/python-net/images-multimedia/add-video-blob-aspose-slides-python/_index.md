@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách dễ dàng tích hợp các video blob vào bài thuyết trình PowerPoint của bạn bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, nhúng video và các ứng dụng thực tế."
-"title": "Cách thêm Video Blob vào PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm Video Blob vào PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/images-multimedia/add-video-blob-aspose-slides-python/"
 "weight": 1
 ---

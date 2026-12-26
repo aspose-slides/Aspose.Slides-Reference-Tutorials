@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Presentation Creation Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Automate PowerPoint Presentation Creation Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to automate PowerPoint presentations with Aspose.Slides for .NET, saving time and ensuring consistency across your organization."
 date: "2025-04-15"
 weight: 1

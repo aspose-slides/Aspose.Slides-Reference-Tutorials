@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je verbluffende grafieken maakt en configureert met Aspose.Slides voor Python. Volg deze stapsgewijze handleiding voor effectieve datavisualisatie in presentaties."
-"title": "Grafieken maken in Python met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Grafieken maken in Python met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/charts-graphs/creating-charts-aspose-slides-python/"
 "weight": 1
 ---

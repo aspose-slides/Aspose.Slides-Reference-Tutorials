@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a añadir y personalizar la duración del desvanecimiento de audio en presentaciones de PowerPoint con Aspose.Slides para Java. Mejore sus diapositivas con transiciones fluidas."
-"title": "Domine los efectos de desvanecimiento de audio en PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Domine los efectos de desvanecimiento de audio en PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

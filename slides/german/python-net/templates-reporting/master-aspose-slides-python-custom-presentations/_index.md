@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python die Folienerstellung automatisieren, Hintergründe anpassen, Abschnitte hinzufügen und Zoomrahmen für eine verbesserte Präsentationsnavigation implementieren."
-"title": "Master Aspose.Slides für Python&#58; Präsentationsfolien effizient automatisieren und anpassen"
+"title": "Master Aspose.Slides für Python: Präsentationsfolien effizient automatisieren und anpassen"
 "url": "/de/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

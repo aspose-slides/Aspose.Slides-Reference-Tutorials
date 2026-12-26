@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "學習使用 Aspose.Slides for Java 增強您的簡報投影片。透過本綜合指南以程式方式存取、修改填滿和線條格式。"
-"title": "在 Aspose.Slides Java 中掌握佈局幻燈片格式&#58;存取和修改填充和線條格式"
+"title": "在 Aspose.Slides Java 中掌握佈局幻燈片格式:存取和修改填充和線條格式"
 "url": "/zh-hant/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

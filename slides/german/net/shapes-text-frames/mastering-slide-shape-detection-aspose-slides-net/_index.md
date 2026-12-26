@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET die Suche nach bestimmten Formen in PowerPoint-Präsentationen mithilfe von Alternativtext automatisieren. Verbessern Sie Ihre Dokumentenverwaltung mit unserem umfassenden Leitfaden."
-"title": "Folienformerkennung meistern&#58; Formen anhand von Alternativtext finden mit Aspose.Slides für .NET"
+"title": "Folienformerkennung meistern: Formen anhand von Alternativtext finden mit Aspose.Slides für .NET"
 "url": "/de/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

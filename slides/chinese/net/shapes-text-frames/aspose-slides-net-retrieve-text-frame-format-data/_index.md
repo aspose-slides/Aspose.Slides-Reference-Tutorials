@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 检索有效的文本框架属性。轻松自动化 PowerPoint 演示文稿，确保格式一致且符合品牌规范。"
-"title": "掌握 Aspose.Slides .NET&#58; 在 PowerPoint 中检索和管理有效的文本框架格式数据"
+"title": "掌握 Aspose.Slides .NET: 在 PowerPoint 中检索和管理有效的文本框架格式数据"
 "url": "/zh/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

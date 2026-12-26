@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak chronić swoje prezentacje PowerPoint, ustawiając je jako „Read-Only Recommended” (zalecane tylko do odczytu) przy użyciu Aspose.Slides for Java. Zwiększ bezpieczeństwo prezentacji, zachowując jednocześnie dostępność."
-"title": "Ustaw zalecany tryb tylko do odczytu w programie PowerPoint za pomocą Aspose.Slides Java&#58; Łatwe zabezpieczanie prezentacji"
+"title": "Ustaw zalecany tryb tylko do odczytu w programie PowerPoint za pomocą Aspose.Slides Java: Łatwe zabezpieczanie prezentacji"
 "url": "/pl/java/security-protection/aspose-slides-java-read-only-recommended-presentation/"
 "weight": 1
 ---

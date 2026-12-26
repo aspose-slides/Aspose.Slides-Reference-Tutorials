@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menambahkan bingkai gambar dengan skala relatif menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup penyiapan, penanganan gambar, dan teknik penskalaan."
-"title": "Cara Menambahkan Bingkai Foto dengan Skala Relatif di Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Bingkai Foto dengan Skala Relatif di Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/images-multimedia/aspose-slides-net-picture-frame-relative-scaling/"
 "weight": 1
 ---

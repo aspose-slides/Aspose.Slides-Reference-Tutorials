@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как преобразовать определенные слайды из презентации в PDF с помощью Aspose.Slides для .NET. Следуйте нашему подробному руководству и улучшите выборочный обмен."
-"title": "Конвертируйте определенные слайды в PDF с помощью Aspose.Slides for .NET&#58; Пошаговое руководство"
+"title": "Конвертируйте определенные слайды в PDF с помощью Aspose.Slides for .NET: Пошаговое руководство"
 "url": "/ru/net/export-conversion/convert-specific-slides-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

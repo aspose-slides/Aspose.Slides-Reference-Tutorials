@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengisi bentuk dengan gambar dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Sempurnakan slide Anda dengan tutorial langkah demi langkah ini."
-"title": "Cara Mengisi Bentuk dengan Gambar di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengisi Bentuk dengan Gambar di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/shapes-text/fill-shapes-with-images-aspose-slides-python/"
 "weight": 1
 ---

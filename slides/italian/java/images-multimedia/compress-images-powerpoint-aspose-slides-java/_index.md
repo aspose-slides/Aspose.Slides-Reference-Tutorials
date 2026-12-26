@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come comprimere in modo efficiente le immagini nelle presentazioni PowerPoint utilizzando Aspose.Slides per Java. Riduci le dimensioni dei file mantenendo la qualità con il nostro tutorial completo."
-"title": "Comprimi le immagini in PowerPoint usando Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Comprimi le immagini in PowerPoint usando Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/images-multimedia/compress-images-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

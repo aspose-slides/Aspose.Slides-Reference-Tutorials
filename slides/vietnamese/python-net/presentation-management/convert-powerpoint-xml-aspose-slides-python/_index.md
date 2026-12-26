@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang định dạng XML bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, chuyển đổi và thao tác slide với các ví dụ về mã."
-"title": "Chuyển đổi PowerPoint sang XML bằng Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PowerPoint sang XML bằng Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/presentation-management/convert-powerpoint-xml-aspose-slides-python/"
 "weight": 1
 ---

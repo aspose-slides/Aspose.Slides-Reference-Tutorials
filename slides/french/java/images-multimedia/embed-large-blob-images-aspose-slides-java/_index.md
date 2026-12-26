@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à intégrer efficacement de grandes images dans des présentations à l'aide d'Aspose.Slides pour Java, en optimisant l'utilisation de la mémoire et en améliorant la qualité de la présentation."
-"title": "Intégrer de grandes images dans des présentations avec Aspose.Slides pour Java &#58; un guide complet"
+"title": "Intégrer de grandes images dans des présentations avec Aspose.Slides pour Java: un guide complet"
 "url": "/fr/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

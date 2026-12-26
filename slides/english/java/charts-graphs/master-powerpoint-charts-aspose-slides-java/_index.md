@@ -1,5 +1,5 @@
 ---
-title: "Mastering PowerPoint Charts in Java&#58; Aspose.Slides for Dynamic Presentation Enhancements"
+title: "Mastering PowerPoint Charts in Java: Aspose.Slides for Dynamic Presentation Enhancements"
 description: "Learn how to customize and enhance your PowerPoint charts using Aspose.Slides for Java. Change category axis types, configure units, and save with ease."
 date: "2025-04-17"
 weight: 1

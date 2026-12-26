@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe u PowerPoint-dia's kunt aanpassen naar A4-formaat met Aspose.Slides voor Python. De integriteit van de inhoud blijft daarbij behouden dankzij stapsgewijze instructies."
-"title": "PowerPoint-dia's verkleinen naar A4 met Aspose.Slides in Python&#58; een uitgebreide handleiding"
+"title": "PowerPoint-dia's verkleinen naar A4 met Aspose.Slides in Python: een uitgebreide handleiding"
 "url": "/nl/python-net/presentation-management/resize-powerpoint-a4-aspose-slides-python/"
 "weight": 1
 ---

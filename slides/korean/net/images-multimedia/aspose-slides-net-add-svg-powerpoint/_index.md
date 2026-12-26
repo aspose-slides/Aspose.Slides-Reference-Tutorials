@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 고품질의 확장 가능한 벡터 그래픽(SVG)을 원활하게 추가하는 방법을 알아보세요. 이 단계별 가이드에서는 설치, 구현 및 최적화 방법을 다룹니다."
-"title": "Aspose.Slides .NET 튜토리얼&#58; PowerPoint 프레젠테이션에 SVG 추가"
+"title": "Aspose.Slides .NET 튜토리얼: PowerPoint 프레젠테이션에 SVG 추가"
 "url": "/ko/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

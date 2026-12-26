@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động tạo slide bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, thêm slide động và tối ưu hóa quy trình trình bày."
-"title": "Làm chủ các bài thuyết trình động với Aspose.Slides .NET&#58; Tự động tạo slide"
+"title": "Làm chủ các bài thuyết trình động với Aspose.Slides .NET: Tự động tạo slide"
 "url": "/vi/net/animations-transitions/dynamic-presentations-aspose-slides-net/"
 "weight": 1
 ---

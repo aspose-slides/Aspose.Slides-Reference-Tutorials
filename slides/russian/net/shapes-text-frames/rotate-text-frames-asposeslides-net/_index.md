@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как вращать текстовые рамки в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, реализацию и лучшие практики."
-"title": "Поворот текстовых фреймов в PowerPoint с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Поворот текстовых фреймов в PowerPoint с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "강력한 Aspose.Slides 라이브러리를 활용하여 PowerPoint 프레젠테이션의 단락을 가운데 정렬하는 방법을 자세히 알아보려면 이 Java 튜토리얼을 참조하세요. 텍스트 정렬을 손쉽게 마스터하세요!"
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 단락 가운데 정렬하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 단락 가운데 정렬하기: 종합 가이드"
 "url": "/ko/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

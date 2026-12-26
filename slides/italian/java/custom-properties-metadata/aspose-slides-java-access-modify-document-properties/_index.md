@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come accedere e modificare in modo efficiente le proprietà dei documenti di presentazione utilizzando Aspose.Slides per Java. Perfetto per automatizzare le attività nelle tue applicazioni Java."
-"title": "Accesso e modifica delle proprietà del documento di presentazione tramite Aspose.Slides per Java&#58; una guida completa"
+"title": "Accesso e modifica delle proprietà del documento di presentazione tramite Aspose.Slides per Java: una guida completa"
 "url": "/it/java/custom-properties-metadata/aspose-slides-java-access-modify-document-properties/"
 "weight": 1
 ---

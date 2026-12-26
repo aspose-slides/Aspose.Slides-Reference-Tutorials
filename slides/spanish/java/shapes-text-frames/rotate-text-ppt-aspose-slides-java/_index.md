@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprende a rotar texto en diapositivas de PowerPoint con Aspose.Slides para Java. Sigue esta guía paso a paso para mejorar la creatividad de tus presentaciones."
-"title": "Girar texto en PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Girar texto en PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/shapes-text-frames/rotate-text-ppt-aspose-slides-java/"
 "weight": 1
 ---

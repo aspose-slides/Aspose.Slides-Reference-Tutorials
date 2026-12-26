@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java'da özel yazı tipi geri dönüş kurallarının nasıl uygulanacağını öğrenin ve farklı karakter kümelerine sahip sunumlarda sorunsuz metin oluşturmayı garantileyin."
-"title": "Aspose.Slides Java&#58;da Font Fallback'i Ustalaştırma Adım Adım Kılavuz"
+"title": "Aspose.Slides Java:da Font Fallback'i Ustalaştırma Adım Adım Kılavuz"
 "url": "/tr/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

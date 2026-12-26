@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan tugas presentasi menggunakan Aspose.Slides untuk .NET. Jelajahi pembacaan, pemrosesan slide, dan animasi slide secara efisien."
-"title": "Menguasai Otomatisasi Presentasi dengan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Otomatisasi Presentasi dengan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/vba-macros-automation/mastering-presentation-automation-aspose-slides-net/"
 "weight": 1
 ---

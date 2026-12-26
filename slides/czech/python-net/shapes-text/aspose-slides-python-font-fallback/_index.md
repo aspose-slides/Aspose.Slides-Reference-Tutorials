@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Naučte se, jak vytvářet a spravovat pravidla pro záložní písma pomocí Aspose.Slides pro Python, abyste zajistili konzistenci vašich prezentací napříč různými systémy."
-"title": "Zvládnutí záložních fontů v Aspose.Slides pro Python&#58; Komplexní průvodce"
+"title": "Zvládnutí záložních fontů v Aspose.Slides pro Python: Komplexní průvodce"
 "url": "/cs/python-net/shapes-text/aspose-slides-python-font-fallback/"
 "weight": 1
 ---

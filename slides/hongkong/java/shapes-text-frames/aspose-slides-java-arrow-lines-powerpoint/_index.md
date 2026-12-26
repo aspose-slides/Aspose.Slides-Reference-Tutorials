@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "透過本詳細指南了解如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中新增箭頭線。輕鬆增強您的幻燈片。"
-"title": "如何使用 Aspose.Slides Java 在 PowerPoint 中加入箭頭線&#58;綜合指南"
+"title": "如何使用 Aspose.Slides Java 在 PowerPoint 中加入箭頭線:綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-arrow-lines-powerpoint/"
 "weight": 1
 ---

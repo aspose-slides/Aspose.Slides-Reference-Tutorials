@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thêm và xóa phụ đề video bằng Aspose.Slides cho .NET. Nâng cao bài thuyết trình của bạn bằng nội dung dễ tiếp cận và hấp dẫn."
-"title": "Thêm và xóa phụ đề video trong Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm và xóa phụ đề video trong Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

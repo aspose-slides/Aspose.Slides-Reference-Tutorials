@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как автоматизировать замену шрифтов в презентациях PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматриваются настройка, примеры кода и практические приложения."
-"title": "Автоматизируйте замену шрифтов в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Автоматизируйте замену шрифтов в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/advanced-text-processing/replace-fonts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

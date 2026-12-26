@@ -1,5 +1,5 @@
 ---
-title: "Trim Audio in PowerPoint using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Trim Audio in PowerPoint using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to seamlessly trim audio clips within PowerPoint presentations using Aspose.Slides for Java. Enhance your multimedia content with our step-by-step guide."
 date: "2025-04-18"
 weight: 1

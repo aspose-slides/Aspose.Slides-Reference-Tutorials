@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menggunakan gambar sebagai poin-poin penting dengan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, penerapan, dan penyimpanan presentasi secara efektif."
-"title": "Menambahkan Poin-Poin Gambar di Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Menambahkan Poin-Poin Gambar di Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

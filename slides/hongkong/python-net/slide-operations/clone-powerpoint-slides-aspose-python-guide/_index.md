@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在簡報之間有效地複製投影片。本逐步指南涵蓋設定、克隆技術和最佳實踐。"
-"title": "如何使用 Aspose.Slides for Python 複製 PowerPoint 投影片&#58;完整指南"
+"title": "如何使用 Aspose.Slides for Python 複製 PowerPoint 投影片:完整指南"
 "url": "/zh-hant/python-net/slide-operations/clone-powerpoint-slides-aspose-python-guide/"
 "weight": 1
 ---

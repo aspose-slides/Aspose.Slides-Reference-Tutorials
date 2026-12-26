@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как загружать и извлекать эффекты анимации из презентаций PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, примеры кода и практические приложения."
-"title": "Как использовать Aspose.Slides для .NET&#58; Загрузка и извлечение эффектов анимации в презентациях PowerPoint"
+"title": "Как использовать Aspose.Slides для .NET: Загрузка и извлечение эффектов анимации в презентациях PowerPoint"
 "url": "/ru/net/animations-transitions/implement-aspose-slides-net-load-retrieve-animation-effects/"
 "weight": 1
 ---

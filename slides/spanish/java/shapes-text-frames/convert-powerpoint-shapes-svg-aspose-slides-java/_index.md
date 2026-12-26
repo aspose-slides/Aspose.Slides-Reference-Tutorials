@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a convertir formas de PowerPoint en gráficos vectoriales escalables (SVG) con Aspose.Slides para Java. Siga esta guía paso a paso para optimizar sus proyectos Java con una conversión SVG eficiente."
-"title": "Convertir formas de PowerPoint a SVG con Aspose.Slides Java&#58; una guía completa"
+"title": "Convertir formas de PowerPoint a SVG con Aspose.Slides Java: una guía completa"
 "url": "/es/java/shapes-text-frames/convert-powerpoint-shapes-svg-aspose-slides-java/"
 "weight": 1
 ---

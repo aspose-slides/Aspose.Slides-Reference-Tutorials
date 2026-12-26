@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarını nasıl verimli bir şekilde yöneteceğinizi, değiştireceğinizi ve optimize edeceğinizi öğrenin. Sunum nesnelerini örnekleme, slaytları düzenleme ve ActiveX denetimlerine erişme tekniklerini keşfedin."
-"title": "Aspose.Slides Java&#58;da Ustalaşma PowerPoint Sunumlarını Yönetin ve Optimize Edin"
+"title": "Aspose.Slides Java:da Ustalaşma PowerPoint Sunumlarını Yönetin ve Optimize Edin"
 "url": "/tr/java/slide-management/mastering-aspose-slides-java-presentation-management/"
 "weight": 1
 ---

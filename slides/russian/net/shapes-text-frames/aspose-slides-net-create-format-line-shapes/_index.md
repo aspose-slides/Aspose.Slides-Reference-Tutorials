@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать, форматировать и сохранять линейные фигуры с помощью Aspose.Slides для .NET с помощью этого подробного руководства."
-"title": "Как создавать и форматировать линейные фигуры в Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Как создавать и форматировать линейные фигуры в Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/aspose-slides-net-create-format-line-shapes/"
 "weight": 1
 ---

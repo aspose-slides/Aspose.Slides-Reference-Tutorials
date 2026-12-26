@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách áp dụng hiệu ứng bóng đổ bên trong cho hộp văn bản trong PowerPoint với Aspose.Slides for Python. Cải thiện bài thuyết trình của bạn một cách dễ dàng và chuyên nghiệp."
-"title": "Áp dụng Inner Shadow trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Áp dụng Inner Shadow trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

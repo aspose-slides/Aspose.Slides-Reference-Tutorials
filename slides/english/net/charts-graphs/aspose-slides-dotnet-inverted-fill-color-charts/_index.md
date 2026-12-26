@@ -1,5 +1,5 @@
 ---
-title: "Invert Fill Color in .NET Charts with Aspose.Slides&#58; A Developer's Guide"
+title: "Invert Fill Color in .NET Charts with Aspose.Slides: A Developer's Guide"
 description: "Learn how to enhance your .NET presentations by inverting fill colors for negative values in charts using Aspose.Slides."
 date: "2025-04-15"
 weight: 1

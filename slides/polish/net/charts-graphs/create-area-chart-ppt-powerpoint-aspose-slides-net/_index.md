@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć i weryfikować wykresy obszarowe w programie PowerPoint przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Tworzenie wykresu obszarowego w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie wykresu obszarowego w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/create-area-chart-ppt-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

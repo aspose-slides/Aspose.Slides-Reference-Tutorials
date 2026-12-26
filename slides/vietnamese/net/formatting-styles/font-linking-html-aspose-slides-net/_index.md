@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách đảm bảo hiển thị phông chữ nhất quán khi chuyển đổi bản trình bày sang HTML bằng Aspose.Slides cho .NET bằng cách nhúng phông chữ trực tiếp."
-"title": "Cách liên kết phông chữ trong HTML bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách liên kết phông chữ trong HTML bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/formatting-styles/font-linking-html-aspose-slides-net/"
 "weight": 1
 ---

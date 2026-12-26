@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ प्रस्तुतियों में छवियों को जोड़ना और उनमें हेरफेर करना सीखें। यह गाइड सेटअप से लेकर आपके काम को सहेजने तक सब कुछ कवर करती है।"
-"title": "Aspose.Slides का उपयोग करके जावा में छवि हेरफेर में महारत हासिल करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides का उपयोग करके जावा में छवि हेरफेर में महारत हासिल करें: एक संपूर्ण गाइड"
 "url": "/hi/java/images-multimedia/master-image-manipulation-aspose-slides-java/"
 "weight": 1
 ---

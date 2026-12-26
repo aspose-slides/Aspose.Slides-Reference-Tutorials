@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Zvládněte automatizaci PowerPointu pomocí Aspose.Slides pro .NET. Naučte se, jak vytvářet, upravovat a ukládat dynamické snímky s textem a tvary ve vašich prezentacích."
-"title": "Automatizace PowerPointu s Aspose.Slides pro .NET&#58; Vytvářejte dynamické snímky programově"
+"title": "Automatizace PowerPointu s Aspose.Slides pro .NET: Vytvářejte dynamické snímky programově"
 "url": "/cs/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

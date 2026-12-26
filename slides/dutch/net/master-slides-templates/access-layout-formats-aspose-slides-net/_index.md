@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u lay-outdia's efficiënt kunt openen en bewerken met Aspose.Slides voor .NET. Deze handleiding behandelt opvulopmaak, lijnopmaak en biedt praktische voorbeelden."
-"title": "Toegang tot lay-outformaten in .NET met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Toegang tot lay-outformaten in .NET met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/net/master-slides-templates/access-layout-formats-aspose-slides-net/"
 "weight": 1
 ---

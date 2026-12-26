@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak konwertować prezentacje PowerPoint na pliki GIF za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem, aby zainstalować, skonfigurować i dostosować eksport GIF."
-"title": "Eksportowanie PowerPoint do GIF za pomocą Aspose.Slides dla .NET&#58; Przewodnik krok po kroku"
+"title": "Eksportowanie PowerPoint do GIF za pomocą Aspose.Slides dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/export-conversion/export-powerpoint-to-gif-aspose-slides-net/"
 "weight": 1
 ---

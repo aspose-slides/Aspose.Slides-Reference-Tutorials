@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как автоматизировать добавление пользовательского текста подсказки к слайдам PowerPoint с помощью Aspose.Slides для Java. Оптимизируйте обновления презентаций с помощью этого всеобъемлющего руководства."
-"title": "Добавление пользовательского текста подсказки к слайдам PowerPoint с помощью Aspose.Slides Java&#58; Пошаговое руководство"
+"title": "Добавление пользовательского текста подсказки к слайдам PowerPoint с помощью Aspose.Slides Java: Пошаговое руководство"
 "url": "/ru/java/shapes-text-frames/add-custom-prompt-text-to-slides-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Management with Aspose.Slides for .NET&#58; Save and Extract Images from PowerPoint Files"
+title: "Master Presentation Management with Aspose.Slides for .NET: Save and Extract Images from PowerPoint Files"
 description: "Learn how to efficiently save presentations and extract images using Aspose.Slides for .NET. Enhance your workflow with powerful, automated presentation management."
 date: "2025-04-15"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u PowerPoint-bestanden efficiënt kunt beheren met Aspose.Slides voor .NET. Ontdek methoden om bestandsindelingen te detecteren en naadloos dia's toe te voegen, waardoor uw presentatieworkflows worden verbeterd."
-"title": "Beheer PowerPoint-bestandsbeheer met Aspose.Slides .NET&#58; detecteer eenvoudig formaten en voeg dia's toe"
+"title": "Beheer PowerPoint-bestandsbeheer met Aspose.Slides .NET: detecteer eenvoudig formaten en voeg dia's toe"
 "url": "/nl/net/presentation-operations/powerpoint-manipulation-aspose-slides-net-detect-add-slides/"
 "weight": 1
 ---

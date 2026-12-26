@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come configurare Aspose.Slides per Java per gestire le directory dei documenti, inizializzare le presentazioni e formattare le slide in modo efficiente. Semplifica il processo di creazione delle tue presentazioni."
-"title": "Tutorial Java su Aspose.Slides&#58; configurazione, formattazione delle diapositive e gestione dei documenti"
+"title": "Tutorial Java su Aspose.Slides: configurazione, formattazione delle diapositive e gestione dei documenti"
 "url": "/it/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

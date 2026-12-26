@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat dan menyesuaikan diagram di PowerPoint menggunakan Aspose.Slides untuk Java. Kuasai teknik visualisasi data untuk presentasi yang mengesankan."
-"title": "Pembuatan Bagan Utama di Java dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Pembuatan Bagan Utama di Java dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/charts-graphs/master-chart-creation-java-aspose-slides/"
 "weight": 1
 ---

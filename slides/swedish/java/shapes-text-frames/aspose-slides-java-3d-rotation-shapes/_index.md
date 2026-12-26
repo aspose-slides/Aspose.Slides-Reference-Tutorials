@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig hur du använder fängslande 3D-rotationseffekter på rektanglar i PowerPoint-presentationer med Aspose.Slides för Java, vilket enkelt förbättrar det visuella intrycket."
-"title": "Bemästra 3D-effekter &#5; Använd 3D-rotation på former med Aspose.Slides för Java"
+"title": "Bemästra 3D-effekter: Använd 3D-rotation på former med Aspose.Slides för Java"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

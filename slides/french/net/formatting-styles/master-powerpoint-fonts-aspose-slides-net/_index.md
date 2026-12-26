@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à améliorer vos présentations PowerPoint en maîtrisant les modifications de polices avec Aspose.Slides pour .NET. Suivez ce guide pour améliorer la lisibilité et l'engagement."
-"title": "Maîtriser les polices PowerPoint &#58; un guide complet pour modifier des paragraphes avec Aspose.Slides .NET"
+"title": "Maîtriser les polices PowerPoint: un guide complet pour modifier des paragraphes avec Aspose.Slides .NET"
 "url": "/fr/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

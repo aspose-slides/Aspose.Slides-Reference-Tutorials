@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint thành GIF động bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, tùy chọn tùy chỉnh và mẹo về hiệu suất."
-"title": "Cách chuyển đổi PowerPoint sang GIF bằng Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Cách chuyển đổi PowerPoint sang GIF bằng Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/"
 "weight": 1
 ---

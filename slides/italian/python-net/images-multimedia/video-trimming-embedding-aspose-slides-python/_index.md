@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come ritagliare e incorporare video in modo fluido nelle presentazioni PowerPoint utilizzando la potente libreria Aspose.Slides per Python. Arricchisci le tue diapositive con contenuti video dinamici senza sforzo."
-"title": "Ritaglia e incorpora video in PowerPoint usando Aspose.Slides Python&#58; una guida completa"
+"title": "Ritaglia e incorpora video in PowerPoint usando Aspose.Slides Python: una guida completa"
 "url": "/it/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

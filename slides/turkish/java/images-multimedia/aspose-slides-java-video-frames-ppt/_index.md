@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java'yı kullanarak PowerPoint slaytlarına sorunsuz bir şekilde video kareleri eklemeyi öğrenin. Sunumlarınızı dinamik multimedya içeriklerle geliştirin."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint Slaytlarına Video Kareleri Ekleyin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint Slaytlarına Video Kareleri Ekleyin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/images-multimedia/aspose-slides-java-video-frames-ppt/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan valósíts meg betűtípus-tartalékot az Aspose.Slides for .NET programban átfogó útmutatónkkal. Egyéni tartalék szabályok használatával biztosítsd a dokumentumok egységes megjelenítését a platformok között."
-"title": "Betűtípus-tartalék implementálása az Aspose.Slides for .NET-ben&#58; Átfogó útmutató"
+"title": "Betűtípus-tartalék implementálása az Aspose.Slides for .NET-ben: Átfogó útmutató"
 "url": "/hu/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

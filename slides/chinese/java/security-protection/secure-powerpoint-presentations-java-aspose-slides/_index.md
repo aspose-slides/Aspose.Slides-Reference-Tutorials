@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "学习如何使用 Java 和 Aspose.Slides 保护您的 PowerPoint 演示文稿，包括目录管理和密码加密。非常适合保护敏感数据。"
-"title": "使用 Aspose.Slides 在 Java 中保护 PowerPoint 演示文稿&#58; 目录管理和密码加密"
+"title": "使用 Aspose.Slides 在 Java 中保护 PowerPoint 演示文稿: 目录管理和密码加密"
 "url": "/zh/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

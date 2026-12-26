@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中新增箭頭形線條。本指南涵蓋樣式、顏色等自訂選項。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中新增箭頭線&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中新增箭頭線:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

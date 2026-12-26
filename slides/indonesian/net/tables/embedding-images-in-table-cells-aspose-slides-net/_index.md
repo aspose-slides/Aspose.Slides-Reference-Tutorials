@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyematkan gambar dengan mudah di dalam sel tabel dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Sempurnakan slide Anda dengan tutorial mudah ini."
-"title": "Cara Menyisipkan Gambar di Sel Tabel PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyisipkan Gambar di Sel Tabel PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/tables/embedding-images-in-table-cells-aspose-slides-net/"
 "weight": 1
 ---

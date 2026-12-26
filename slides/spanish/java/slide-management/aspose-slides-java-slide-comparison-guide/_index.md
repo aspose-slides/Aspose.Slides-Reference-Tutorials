@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a comparar patrones de diapositivas en distintas presentaciones con Aspose.Slides para Java. Garantice la coherencia y uniformidad en sus diseños de PowerPoint con este tutorial detallado."
-"title": "Dominando la comparación de diapositivas en Java con Aspose.Slides&#58; una guía completa"
+"title": "Dominando la comparación de diapositivas en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/slide-management/aspose-slides-java-slide-comparison-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "जानें कि Aspose.Slides for Java का उपयोग करके PowerPoint PPT फ़ाइलों को आसानी से उन्नत PPTX प्रारूप में कैसे परिवर्तित किया जाए। यह मार्गदर्शिका सेटअप, रूपांतरण चरणों और युक्तियों को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके PPT को PPTX में कैसे बदलें&#58; एक डेवलपर गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PPT को PPTX में कैसे बदलें: एक डेवलपर गाइड"
 "url": "/hi/java/presentation-operations/convert-ppt-to-pptx-aspose-slides-java/"
 "weight": 1
 ---

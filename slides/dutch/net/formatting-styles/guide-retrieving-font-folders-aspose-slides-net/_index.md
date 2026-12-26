@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u lettertypemappen effectief kunt beheren met Aspose.Slides voor .NET, zodat de weergave van presentaties op verschillende systemen consistent is."
-"title": "Hoe lettertypemappen in Aspose.Slides voor .NET op te halen&#58; een complete handleiding"
+"title": "Hoe lettertypemappen in Aspose.Slides voor .NET op te halen: een complete handleiding"
 "url": "/nl/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

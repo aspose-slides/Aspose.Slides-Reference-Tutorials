@@ -1,5 +1,5 @@
 ---
-title: "Automate Slide Text Frames in Python&#58; Mastering Aspose.Slides for Autofit and Customization"
+title: "Automate Slide Text Frames in Python: Mastering Aspose.Slides for Autofit and Customization"
 description: "Learn how to automate and customize slide text frames using Aspose.Slides for Python. Enhance your presentations with autofit features and shape customization."
 date: "2025-04-24"
 weight: 1

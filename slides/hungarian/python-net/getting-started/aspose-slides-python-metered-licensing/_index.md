@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Ismerd meg, hogyan valósíthatsz meg mért licencelést az Aspose.Slides segítségével Pythonban. Kövesd nyomon az API-fogyasztást, kezeld hatékonyan az erőforrásokat, és biztosítsd a licenckorlátok betartását."
-"title": "Mért licencelés implementálása az Aspose.Slides Pythonhoz programban&#58; Átfogó útmutató"
+"title": "Mért licencelés implementálása az Aspose.Slides Pythonhoz programban: Átfogó útmutató"
 "url": "/hu/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

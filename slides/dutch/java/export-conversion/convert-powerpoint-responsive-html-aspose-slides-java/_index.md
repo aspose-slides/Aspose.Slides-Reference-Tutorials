@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt omzetten naar responsieve HTML met Aspose.Slides voor Java. Zorg voor naadloze weergave op alle apparaten."
-"title": "Converteer PowerPoint naar responsieve HTML met Aspose.Slides voor Java&#58; een complete gids"
+"title": "Converteer PowerPoint naar responsieve HTML met Aspose.Slides voor Java: een complete gids"
 "url": "/nl/java/export-conversion/convert-powerpoint-responsive-html-aspose-slides-java/"
 "weight": 1
 ---

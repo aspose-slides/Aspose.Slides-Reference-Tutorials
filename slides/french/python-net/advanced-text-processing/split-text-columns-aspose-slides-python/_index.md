@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à automatiser la mise en forme du texte dans vos présentations PowerPoint en le divisant en colonnes avec Aspose.Slides pour Python. Améliorez efficacement la conception de vos présentations."
-"title": "Diviser du texte en colonnes à l'aide d'Aspose.Slides pour Python &#58; un guide étape par étape"
+"title": "Diviser du texte en colonnes à l'aide d'Aspose.Slides pour Python: un guide étape par étape"
 "url": "/fr/python-net/advanced-text-processing/split-text-columns-aspose-slides-python/"
 "weight": 1
 ---

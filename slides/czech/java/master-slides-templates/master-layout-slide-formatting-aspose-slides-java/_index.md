@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Naučte se vylepšovat snímky prezentací pomocí Aspose.Slides pro Javu. S touto komplexní příručkou získáte programově přístup k formátům výplní a čar, upravíte je."
-"title": "Formátování hlavního rozvržení snímků v Aspose.Slides v Javě&#58; Přístup k formátům výplně a čar a jejich úprava"
+"title": "Formátování hlavního rozvržení snímků v Aspose.Slides v Javě: Přístup k formátům výplně a čar a jejich úprava"
 "url": "/cs/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

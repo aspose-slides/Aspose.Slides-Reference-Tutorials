@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET ile PowerPoint sunumlarında slaytları benzersiz kimliklerine göre nasıl etkili bir şekilde geri getirip düzenleyeceğinizi öğrenin."
-"title": "Aspose.Slides for .NET&#58; kullanarak PowerPoint'te Kimliğe Göre Slayta Erişim Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET: kullanarak PowerPoint'te Kimliğe Göre Slayta Erişim Adım Adım Kılavuz"
 "url": "/tr/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

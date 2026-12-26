@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Özel yazı tipleriyle sunumları yönetmek, küçük resimler oluşturmak ve PDF/XPS'e aktarmak için Aspose.Slides for .NET'i kullanmayı öğrenin. Platformlar arasında tutarlılığı sağlamak için idealdir."
-"title": "Master Aspose.Slides .NET&#58; Özel Yazı Tipleriyle Sunumları Verimli Şekilde Yükleyin ve Dışa Aktarın"
+"title": "Master Aspose.Slides .NET: Özel Yazı Tipleriyle Sunumları Verimli Şekilde Yükleyin ve Dışa Aktarın"
 "url": "/tr/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

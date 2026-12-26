@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Java Formen hinzufügen und Verzeichnisse verwalten. Erstellen Sie mühelos programmgesteuert Präsentationen."
-"title": "Master Aspose.Slides Java&#58; Formen hinzufügen und Verzeichnisse in Präsentationen verwalten"
+"title": "Master Aspose.Slides Java: Formen hinzufügen und Verzeichnisse in Präsentationen verwalten"
 "url": "/de/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

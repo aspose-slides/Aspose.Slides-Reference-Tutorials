@@ -1,5 +1,5 @@
 ---
-title: "Mastering Java Chart Modifications&#58; A Comprehensive Guide to Using Aspose.Slides for Java"
+title: "Mastering Java Chart Modifications: A Comprehensive Guide to Using Aspose.Slides for Java"
 description: "Learn how to modify charts in PowerPoint presentations using Aspose.Slides for Java. This guide covers setup, data modification, and more."
 date: "2025-04-17"
 weight: 1

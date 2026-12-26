@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie Foliennummern mit Aspose.Slides für Java festlegen und abrufen. Optimieren Sie Ihr Präsentationsmanagement mit diesem umfassenden Leitfaden."
-"title": "Master Aspose.Slides für Java&#58; Festlegen und Abrufen von Foliennummern in Präsentationen"
+"title": "Master Aspose.Slides für Java: Festlegen und Abrufen von Foliennummern in Präsentationen"
 "url": "/de/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

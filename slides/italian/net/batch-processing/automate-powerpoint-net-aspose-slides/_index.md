@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come automatizzare le presentazioni di PowerPoint con .NET e Aspose.Slides. Questa guida illustra come caricare, animare le diapositive e gestire le forme per una creazione efficiente delle presentazioni."
-"title": "Padroneggia l'automazione di PowerPoint in .NET utilizzando Aspose.Slides&#58; carica e anima le diapositive a livello di programmazione"
+"title": "Padroneggia l'automazione di PowerPoint in .NET utilizzando Aspose.Slides: carica e anima le diapositive a livello di programmazione"
 "url": "/it/net/batch-processing/automate-powerpoint-net-aspose-slides/"
 "weight": 1
 ---

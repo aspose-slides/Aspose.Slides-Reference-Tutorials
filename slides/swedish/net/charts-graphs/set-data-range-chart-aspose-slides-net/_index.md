@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du dynamiskt uppdaterar diagramdata i PowerPoint-presentationer med Aspose.Slides .NET. Följ den här steg-för-steg-guiden för sömlös integration."
-"title": "Så här ställer du in ett dataområde i ett diagram med Aspose.Slides .NET &#5; En omfattande guide"
+"title": "Så här ställer du in ett dataområde i ett diagram med Aspose.Slides .NET: En omfattande guide"
 "url": "/sv/net/charts-graphs/set-data-range-chart-aspose-slides-net/"
 "weight": 1
 ---

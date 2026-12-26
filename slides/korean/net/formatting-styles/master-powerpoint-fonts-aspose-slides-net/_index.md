@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 글꼴을 수정하고 PowerPoint 프레젠테이션을 개선하는 방법을 알아보세요. 이 가이드를 따라 가독성과 참여도를 높여 보세요."
-"title": "PowerPoint 글꼴 마스터하기&#58; Aspose.Slides .NET을 사용하여 문단 수정하는 포괄적인 가이드"
+"title": "PowerPoint 글꼴 마스터하기: Aspose.Slides .NET을 사용하여 문단 수정하는 포괄적인 가이드"
 "url": "/ko/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

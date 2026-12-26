@@ -1,5 +1,5 @@
 ---
-title: "How to Create an Organization Chart using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "How to Create an Organization Chart using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to create and save professional organization charts in PowerPoint with Aspose.Slides for Python. This guide covers setup, implementation, and troubleshooting."
 date: "2025-04-22"
 weight: 1

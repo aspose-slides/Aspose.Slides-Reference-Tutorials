@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 有效存取和修改 PowerPoint 簡報中的 SmartArt。透過本逐步指南提升您的簡報技巧。"
-"title": "使用 Aspose.Slides 和 Python 修改 PowerPoint SmartArt&#58;綜合指南"
+"title": "使用 Aspose.Slides 和 Python 修改 PowerPoint SmartArt:綜合指南"
 "url": "/zh-hant/python-net/smart-art-diagrams/modify-ppt-smartart-aspose-slides-python/"
 "weight": 1
 ---

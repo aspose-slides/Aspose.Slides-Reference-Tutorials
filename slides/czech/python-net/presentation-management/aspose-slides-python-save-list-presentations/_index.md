@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Naučte se, jak ukládat prezentace Aspose.Slides a vypisovat soubory v adresáři pomocí Pythonu. Zlepšete si své dovednosti v oblasti správy prezentací."
-"title": "Aspose.Slides Python&#58; Jak efektivně ukládat a zobrazovat prezentace"
+"title": "Aspose.Slides Python: Jak efektivně ukládat a zobrazovat prezentace"
 "url": "/cs/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

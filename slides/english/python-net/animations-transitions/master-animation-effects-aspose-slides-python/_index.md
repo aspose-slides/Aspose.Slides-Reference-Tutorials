@@ -1,5 +1,5 @@
 ---
-title: "Master Animation Effects in Python with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Master Animation Effects in Python with Aspose.Slides: A Comprehensive Guide"
 description: "Learn to create dynamic presentations using animation effects with Aspose.Slides for Python. This guide covers setup, implementation, and practical applications."
 date: "2025-04-24"
 weight: 1

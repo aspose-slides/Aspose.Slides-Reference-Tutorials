@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u alinea's in PowerPoint-presentaties centreert met behulp van de krachtige Aspose.Slides-bibliotheek met deze gedetailleerde Java-tutorial. Beheers moeiteloos tekstuitlijning!"
-"title": "Alinea's centreren in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Alinea's centreren in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/center-align-paragraphs-aspose-slides-java/"
 "weight": 1
 ---

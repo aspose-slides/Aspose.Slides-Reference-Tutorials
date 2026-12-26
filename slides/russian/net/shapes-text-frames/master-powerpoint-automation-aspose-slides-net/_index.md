@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Научитесь автоматизировать задачи PowerPoint с помощью Aspose.Slides .NET. Создавайте каталоги, презентации и добавляйте фигуры с эффектами тени легко."
-"title": "Автоматизируйте создание PowerPoint с помощью Aspose.Slides .NET&#58; Каталоги, презентации и фигуры с тенями"
+"title": "Автоматизируйте создание PowerPoint с помощью Aspose.Slides .NET: Каталоги, презентации и фигуры с тенями"
 "url": "/ru/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

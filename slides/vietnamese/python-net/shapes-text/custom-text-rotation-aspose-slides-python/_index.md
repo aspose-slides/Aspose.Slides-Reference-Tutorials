@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tùy chỉnh góc xoay văn bản trong slide PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cài đặt, ví dụ mã và ứng dụng thực tế."
-"title": "Cách xoay khung văn bản trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Cách xoay khung văn bản trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/shapes-text/custom-text-rotation-aspose-slides-python/"
 "weight": 1
 ---

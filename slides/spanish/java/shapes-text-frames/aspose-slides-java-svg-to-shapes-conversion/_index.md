@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Domina la conversión de imágenes SVG en formas editables con Aspose.Slides para Java. Aprende paso a paso con ejemplos de código y consejos de optimización."
-"title": "Convertir SVG a formas en Aspose.Slides Java&#58; una guía completa"
+"title": "Convertir SVG a formas en Aspose.Slides Java: una guía completa"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

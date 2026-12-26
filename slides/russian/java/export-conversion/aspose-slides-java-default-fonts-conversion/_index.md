@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как устанавливать шрифты по умолчанию в презентациях PowerPoint с помощью Aspose.Slides для Java, а также конвертировать их в различные форматы, такие как PDF и XPS, с помощью этого подробного руководства."
-"title": "Освоение Aspose.Slides Java&#58; Установка шрифтов по умолчанию и преобразование презентаций"
+"title": "Освоение Aspose.Slides Java: Установка шрифтов по умолчанию и преобразование презентаций"
 "url": "/ru/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

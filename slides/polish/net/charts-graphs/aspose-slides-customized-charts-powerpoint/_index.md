@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć angażujące prezentacje programu PowerPoint z niestandardowymi znacznikami obrazów na wykresach liniowych przy użyciu Aspose.Slides dla platformy .NET. Bez wysiłku udoskonalaj wizualizacje danych."
-"title": "Dostosowane wykresy PowerPoint w .NET przy użyciu Aspose.Slides&#58; Dodawanie znaczników obrazu do wykresów liniowych"
+"title": "Dostosowane wykresy PowerPoint w .NET przy użyciu Aspose.Slides: Dodawanie znaczników obrazu do wykresów liniowych"
 "url": "/pl/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

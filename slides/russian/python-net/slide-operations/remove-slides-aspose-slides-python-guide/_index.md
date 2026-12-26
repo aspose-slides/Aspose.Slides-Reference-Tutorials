@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как программно удалять слайды из презентаций PowerPoint с помощью Aspose.Slides для Python. Это всеобъемлющее руководство охватывает установку, реализацию и практическое применение."
-"title": "Как удалить слайды с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Как удалить слайды с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/slide-operations/remove-slides-aspose-slides-python-guide/"
 "weight": 1
 ---

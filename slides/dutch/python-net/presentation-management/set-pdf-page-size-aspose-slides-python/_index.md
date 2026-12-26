@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je de paginagrootte van een PDF instelt met Aspose.Slides voor Python. Beheers het exporteren van presentaties als hoogwaardige PDF's met specifieke afmetingen."
-"title": "Hoe u de paginagrootte van een PDF instelt met Aspose.Slides in Python&#58; een complete handleiding"
+"title": "Hoe u de paginagrootte van een PDF instelt met Aspose.Slides in Python: een complete handleiding"
 "url": "/nl/python-net/presentation-management/set-pdf-page-size-aspose-slides-python/"
 "weight": 1
 ---

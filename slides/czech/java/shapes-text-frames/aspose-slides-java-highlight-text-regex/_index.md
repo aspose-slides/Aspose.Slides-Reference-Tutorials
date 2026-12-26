@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se automatizovat zvýrazňování textu v prezentacích v PowerPointu pomocí Aspose.Slides v Javě a regulárních výrazů. Tato příručka se zabývá načítáním, kompilací vzorů, používáním zvýrazňování a ukládáním souborů."
-"title": "Zvládnutí Aspose.Slides v Javě&#58; Zvýrazňování textu v PowerPointu pomocí regulárních výrazů"
+"title": "Zvládnutí Aspose.Slides v Javě: Zvýrazňování textu v PowerPointu pomocí regulárních výrazů"
 "url": "/cs/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

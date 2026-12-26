@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara mengintegrasikan data Excel ke dalam presentasi PowerPoint Anda menggunakan Aspose.Slides untuk Python. Buat bagan dinamis yang ditautkan ke buku kerja eksternal dan tingkatkan presentasi data Anda."
-"title": "Membuat Bagan Buku Kerja Eksternal di PowerPoint dengan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Membuat Bagan Buku Kerja Eksternal di PowerPoint dengan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/charts-graphs/aspose-slides-python-external-workbook-charts-powerpoint/"
 "weight": 1
 ---

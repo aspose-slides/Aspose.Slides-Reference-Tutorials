@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je 3D-diagrammen maakt en aanpast met Aspose.Slides in Python. Deze tutorial behandelt de installatie, aanpassing van diagrammen, gegevensbeheer en meer."
-"title": "Aspose.Slides in Python onder de knie krijgen&#58; 3D-grafieken maken en aanpassen voor dynamische presentaties"
+"title": "Aspose.Slides in Python onder de knie krijgen: 3D-grafieken maken en aanpassen voor dynamische presentaties"
 "url": "/nl/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

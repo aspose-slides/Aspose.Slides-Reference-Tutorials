@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come implementare regole di fallback dei font utilizzando Aspose.Slides per Java per garantire che le tue presentazioni multilingue vengano visualizzate correttamente su sistemi diversi."
-"title": "Implementare il fallback dei font in Aspose.Slides Java&#58; una guida completa per presentazioni multilingue"
+"title": "Implementare il fallback dei font in Aspose.Slides Java: una guida completa per presentazioni multilingue"
 "url": "/it/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

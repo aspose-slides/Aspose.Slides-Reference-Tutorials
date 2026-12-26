@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à ajouter et à formater des hyperliens dans des présentations PowerPoint à l'aide d'Aspose.Slides pour Java, en améliorant l'interactivité avec des étapes claires."
-"title": "Maîtriser Aspose.Slides pour Java &#58; Ajout d'hyperliens dans les présentations"
+"title": "Maîtriser Aspose.Slides pour Java: Ajout d'hyperliens dans les présentations"
 "url": "/fr/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

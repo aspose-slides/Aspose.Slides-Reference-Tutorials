@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come convertire facilmente le presentazioni PowerPoint in fotogrammi video utilizzando Aspose.Slides per Java. Questa guida dettagliata illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Convertire PowerPoint in fotogrammi video utilizzando Aspose.Slides Java&#58; una guida completa"
+"title": "Convertire PowerPoint in fotogrammi video utilizzando Aspose.Slides Java: una guida completa"
 "url": "/it/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

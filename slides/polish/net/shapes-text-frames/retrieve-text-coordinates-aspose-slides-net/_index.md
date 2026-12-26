@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak automatyzować prezentacje PowerPoint, pobierając współrzędne części tekstu za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak pobrać współrzędne części tekstu za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Jak pobrać współrzędne części tekstu za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/shapes-text-frames/retrieve-text-coordinates-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "स्लाइड निर्माण को स्वचालित करने, पृष्ठभूमि को अनुकूलित करने, अनुभाग जोड़ने और उन्नत प्रस्तुति नेविगेशन के लिए ज़ूम फ़्रेम को लागू करने के लिए Aspose.Slides for Python का उपयोग करना सीखें।"
-"title": "मास्टर Aspose.Slides for Python&#58; प्रस्तुति स्लाइड्स को कुशलतापूर्वक स्वचालित और अनुकूलित करें"
+"title": "मास्टर Aspose.Slides for Python: प्रस्तुति स्लाइड्स को कुशलतापूर्वक स्वचालित और अनुकूलित करें"
 "url": "/hi/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

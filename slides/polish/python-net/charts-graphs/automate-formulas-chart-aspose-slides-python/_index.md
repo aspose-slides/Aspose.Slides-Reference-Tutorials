@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Dowiedz się, jak automatyzować formuły wykresów za pomocą Aspose.Slides dla Pythona. Usprawnij analizę danych i tworzenie prezentacji dzięki dynamicznym obliczeniom."
-"title": "Automatyzacja formuł wykresów w Pythonie za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja formuł wykresów w Pythonie za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/python-net/charts-graphs/automate-formulas-chart-aspose-slides-python/"
 "weight": 1
 ---

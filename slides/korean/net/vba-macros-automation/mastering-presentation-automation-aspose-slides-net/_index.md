@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 프레젠테이션 작업을 자동화하는 방법을 알아보세요. 슬라이드 읽기, 처리, 슬라이드 애니메이션을 효율적으로 활용하는 방법을 알아보세요."
-"title": "Aspose.Slides for .NET을 활용한 프레젠테이션 자동화 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 활용한 프레젠테이션 자동화 마스터하기: 완벽한 가이드"
 "url": "/ko/net/vba-macros-automation/mastering-presentation-automation-aspose-slides-net/"
 "weight": 1
 ---

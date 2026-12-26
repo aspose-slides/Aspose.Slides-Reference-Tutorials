@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a administrar directorios y crear presentaciones dinámicas con Aspose.Slides para Java. Mejore sus proyectos Java con potentes funciones de presentación."
-"title": "Aspose.Slides Java&#58; gestión de directorios y presentaciones maestras"
+"title": "Aspose.Slides Java: gestión de directorios y presentaciones maestras"
 "url": "/es/java/presentation-operations/aspose-slides-java-directory-presentation-management/"
 "weight": 1
 ---

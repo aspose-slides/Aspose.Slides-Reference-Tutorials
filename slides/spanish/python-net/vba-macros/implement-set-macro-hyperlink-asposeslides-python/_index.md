@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a mejorar sus presentaciones de PowerPoint implementando clics en macros de hipervínculos con Aspose.Slides para Python. Esta guía abarca la configuración, la implementación y la resolución de problemas."
-"title": "Cómo implementar la macro \"Hyperlink Click\" en Aspose.Slides con Python&#58; guía paso a paso"
+"title": "Cómo implementar la macro \"Hyperlink Click\" en Aspose.Slides con Python: guía paso a paso"
 "url": "/es/python-net/vba-macros/implement-set-macro-hyperlink-asposeslides-python/"
 "weight": 1
 ---

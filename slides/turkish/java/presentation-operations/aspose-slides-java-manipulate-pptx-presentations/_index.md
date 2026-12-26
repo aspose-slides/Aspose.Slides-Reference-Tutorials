@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides Java kullanarak PowerPoint sunumlarını yüklemeyi, düzenlemeyi ve kaydetmeyi öğrenin. Adım adım kılavuzumuzla sunum işlemlerinde verimli bir şekilde ustalaşın."
-"title": "Aspose.Slides ile PowerPoint Manipülasyonunda Ustalaşın Java&#58; Sunum İşlemleri için Kapsamlı Kılavuz"
+"title": "Aspose.Slides ile PowerPoint Manipülasyonunda Ustalaşın Java: Sunum İşlemleri için Kapsamlı Kılavuz"
 "url": "/tr/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/"
 "weight": 1
 ---

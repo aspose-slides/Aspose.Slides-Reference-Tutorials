@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как автоматизировать создание и форматирование таблиц в презентациях PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматриваются настройка, примеры кода и практические приложения."
-"title": "Автоматизируйте создание таблиц в PowerPoint с помощью Aspose.Slides для Python&#58; Пошаговое руководство"
+"title": "Автоматизируйте создание таблиц в PowerPoint с помощью Aspose.Slides для Python: Пошаговое руководство"
 "url": "/ru/python-net/tables/automate-table-creation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

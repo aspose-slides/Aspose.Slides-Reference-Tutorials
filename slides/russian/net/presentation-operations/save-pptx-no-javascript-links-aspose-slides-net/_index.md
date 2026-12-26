@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как безопасно сохранять презентации PowerPoint без гиперссылок JavaScript с помощью Aspose.Slides для .NET, обеспечивая безопасный обмен документами."
-"title": "Безопасные презентации PowerPoint&#58; удаление ссылок JavaScript с помощью Aspose.Slides для .NET"
+"title": "Безопасные презентации PowerPoint: удаление ссылок JavaScript с помощью Aspose.Slides для .NET"
 "url": "/ru/net/presentation-operations/save-pptx-no-javascript-links-aspose-slides-net/"
 "weight": 1
 ---

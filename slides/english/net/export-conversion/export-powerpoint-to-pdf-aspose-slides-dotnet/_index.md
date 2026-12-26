@@ -1,5 +1,5 @@
 ---
-title: "Export PowerPoint to PDF with Aspose.Slides for .NET&#58; A Comprehensive Compliance Guide"
+title: "Export PowerPoint to PDF with Aspose.Slides for .NET: A Comprehensive Compliance Guide"
 description: "Learn how to export PowerPoint presentations as compliant PDFs using Aspose.Slides for .NET. Ensure document integrity and accessibility across platforms."
 date: "2025-04-15"
 weight: 1

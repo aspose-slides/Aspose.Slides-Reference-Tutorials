@@ -1,5 +1,5 @@
 ---
-title: "How to Insert SVG into PowerPoint Using Aspose.Slides for .NET&#58; A Complete Guide"
+title: "How to Insert SVG into PowerPoint Using Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to seamlessly integrate scalable vector graphics (SVG) into your PowerPoint presentations using Aspose.Slides for .NET. Enhance visual appeal with high-quality, scalable images."
 date: "2025-04-15"
 weight: 1

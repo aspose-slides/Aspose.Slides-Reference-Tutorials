@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo kiểu gradient trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm các kỹ thuật thiết lập, triển khai và tối ưu hóa."
-"title": "Kết xuất kiểu Gradient trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Kết xuất kiểu Gradient trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting-styles/aspose-slides-java-gradient-style-rendering/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du enkelt integrerar matematiska former i PowerPoint-bilder med Aspose.Slides för Java, vilket förbättrar dina presentationer."
-"title": "Förbättra presentationer &#53; Lägg till matematiska former till bilder med Aspose.Slides för Java"
+"title": "Förbättra presentationer: Lägg till matematiska former till bilder med Aspose.Slides för Java"
 "url": "/sv/java/shapes-text-frames/add-math-shapes-aspose-slides-java/"
 "weight": 1
 ---

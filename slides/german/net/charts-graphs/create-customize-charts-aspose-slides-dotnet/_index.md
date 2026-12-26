@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Diagramme erstellen und anpassen, einschließlich der Anzeige von Prozentsätzen als Datenbeschriftungen. Folgen Sie dieser Schritt-für-Schritt-Anleitung."
-"title": "So erstellen und passen Sie Diagramme mit Aspose.Slides .NET an&#58; Prozentsätze als Beschriftungen anzeigen"
+"title": "So erstellen und passen Sie Diagramme mit Aspose.Slides .NET an: Prozentsätze als Beschriftungen anzeigen"
 "url": "/de/net/charts-graphs/create-customize-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

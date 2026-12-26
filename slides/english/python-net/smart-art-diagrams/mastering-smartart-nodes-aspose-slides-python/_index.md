@@ -1,5 +1,5 @@
 ---
-title: "Mastering SmartArt Nodes in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Mastering SmartArt Nodes in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to manipulate SmartArt nodes in PowerPoint presentations with Aspose.Slides for Python. Enhance your data visualization and presentation skills effortlessly."
 date: "2025-04-23"
 weight: 1

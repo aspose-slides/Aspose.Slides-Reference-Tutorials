@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "学习如何使用 Aspose.Slides for Python 控制 PowerPoint 中的文本格式。本指南介绍如何修改“keep_text_flat”属性以增强演示文稿的显示效果。"
-"title": "掌握 Python 中的 Aspose.Slides &#58; 如何修改 PowerPoint 形状和文本的“保持文本平整”属性"
+"title": "掌握 Python 中的 Aspose.Slides: 如何修改 PowerPoint 形状和文本的“保持文本平整”属性"
 "url": "/zh/python-net/shapes-text/aspose-slides-python-keep-text-flat-powerpoint/"
 "weight": 1
 ---

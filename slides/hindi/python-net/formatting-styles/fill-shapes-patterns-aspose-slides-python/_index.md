@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "पायथन के लिए Aspose.Slides का उपयोग करके पैटर्न के साथ आकृतियों को भरना सीखें। यह व्यापक गाइड सेटअप, कार्यान्वयन और व्यावहारिक अनुप्रयोगों को कवर करता है।"
-"title": "Aspose.Slides for Python में पैटर्न के साथ आकृतियाँ भरें&#58; प्रस्तुतियों को बेहतर बनाने के लिए एक संपूर्ण मार्गदर्शिका"
+"title": "Aspose.Slides for Python में पैटर्न के साथ आकृतियाँ भरें: प्रस्तुतियों को बेहतर बनाने के लिए एक संपूर्ण मार्गदर्शिका"
 "url": "/hi/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come migliorare le tue presentazioni con grafici dinamici utilizzando Aspose.Slides per Python. Segui la nostra guida completa per aggiungere e personalizzare i grafici in modo semplice."
-"title": "Come aggiungere grafici alle diapositive utilizzando Aspose.Slides per Python&#58; una guida passo passo"
+"title": "Come aggiungere grafici alle diapositive utilizzando Aspose.Slides per Python: una guida passo passo"
 "url": "/it/python-net/charts-graphs/add-charts-aspose-slides-python/"
 "weight": 1
 ---

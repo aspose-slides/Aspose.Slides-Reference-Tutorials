@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke HTML5 interaktif dengan catatan dan komentar utuh menggunakan Aspose.Slides untuk Python. Sempurna untuk pendidik, pemasar, dan penggemar teknologi."
-"title": "Panduan Lengkap&#58; Mengonversi PowerPoint ke HTML5 menggunakan Aspose.Slides dengan Python"
+"title": "Panduan Lengkap: Mengonversi PowerPoint ke HTML5 menggunakan Aspose.Slides dengan Python"
 "url": "/id/python-net/presentation-management/convert-powerpoint-html5-aspose-slides-python/"
 "weight": 1
 ---

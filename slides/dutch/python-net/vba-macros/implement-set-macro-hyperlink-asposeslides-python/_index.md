@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt verbeteren door macro-hyperlinkklikken te implementeren met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, implementatie en probleemoplossing."
-"title": "Hoe u een set-macro-hyperlinkklik implementeert in Aspose.Slides met behulp van Python&#58; een stapsgewijze handleiding"
+"title": "Hoe u een set-macro-hyperlinkklik implementeert in Aspose.Slides met behulp van Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/vba-macros/implement-set-macro-hyperlink-asposeslides-python/"
 "weight": 1
 ---

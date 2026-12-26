@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a configurar fuentes predeterminadas en presentaciones de PowerPoint usando Aspose.Slides para Java y a convertirlas a varios formatos como PDF y XPS con esta guía completa."
-"title": "Dominando Aspose.Slides Java&#58; Configuración de fuentes predeterminadas y conversión de presentaciones"
+"title": "Dominando Aspose.Slides Java: Configuración de fuentes predeterminadas y conversión de presentaciones"
 "url": "/es/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

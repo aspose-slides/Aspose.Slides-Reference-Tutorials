@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 投影片中建立精確的形狀縮圖。非常適合自動演示和視覺摘要。"
-"title": "使用 Python 中的 Aspose.Slides 產生 PowerPoint 形狀縮圖&#58;逐步指南"
+"title": "使用 Python 中的 Aspose.Slides 產生 PowerPoint 形狀縮圖:逐步指南"
 "url": "/zh-hant/python-net/shapes-text/create-powerpoint-shape-thumbnails-aspose-slides-python-guide/"
 "weight": 1
 ---

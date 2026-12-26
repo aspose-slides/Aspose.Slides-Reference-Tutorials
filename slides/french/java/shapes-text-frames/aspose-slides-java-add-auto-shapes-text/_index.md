@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à ajouter efficacement des formes et du texte automatiques à vos diapositives PowerPoint avec Aspose.Slides pour Java. Ce tutoriel vous guide pas à pas pour automatiser la création de diapositives."
-"title": "Maîtriser Aspose.Slides Java &#58; ajout de formes automatiques et de texte aux diapositives PowerPoint"
+"title": "Maîtriser Aspose.Slides Java: ajout de formes automatiques et de texte aux diapositives PowerPoint"
 "url": "/fr/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

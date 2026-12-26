@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi hình dạng PowerPoint thành đồ họa vector có thể mở rộng (SVG) bằng Aspose.Slides for Java. Thực hiện theo hướng dẫn từng bước này để nâng cao các dự án Java của bạn bằng cách chuyển đổi SVG hiệu quả."
-"title": "Chuyển đổi hình dạng PowerPoint sang SVG bằng Aspose.Slides Java&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi hình dạng PowerPoint sang SVG bằng Aspose.Slides Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/shapes-text-frames/convert-powerpoint-shapes-svg-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Ismerje meg, hogyan automatizálhatja a PowerPoint-bemutatókat az Aspose.Slides for .NET segítségével. Ez az oktatóanyag végigvezeti Önt a diák hatékony létrehozásán, testreszabásán és mentésén."
-"title": "PowerPoint automatizálás mestere&#58; Készítsen és szabjon testre prezentációkat az Aspose.Slides for .NET segítségével"
+"title": "PowerPoint automatizálás mestere: Készítsen és szabjon testre prezentációkat az Aspose.Slides for .NET segítségével"
 "url": "/hu/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

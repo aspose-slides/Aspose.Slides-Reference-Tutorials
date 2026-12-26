@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีปรับปรุงการนำเสนอ .NET ของคุณโดยการกลับสีเติมสำหรับค่าลบในแผนภูมิโดยใช้ Aspose.Slides"
-"title": "การกลับสีเติมในแผนภูมิ .NET ด้วย Aspose.Slides&#58; คู่มือสำหรับนักพัฒนา"
+"title": "การกลับสีเติมในแผนภูมิ .NET ด้วย Aspose.Slides: คู่มือสำหรับนักพัฒนา"
 "url": "/th/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

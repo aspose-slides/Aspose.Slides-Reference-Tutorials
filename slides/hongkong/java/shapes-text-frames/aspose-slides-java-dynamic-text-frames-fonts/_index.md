@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動建立簡報。動態自訂文字框架和字體樣式，非常適合商業宣傳或教育講座。"
-"title": "Aspose.Slides for Java&#58;動態文字框架與字型自訂指南"
+"title": "Aspose.Slides for Java:動態文字框架與字型自訂指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/"
 "weight": 1
 ---

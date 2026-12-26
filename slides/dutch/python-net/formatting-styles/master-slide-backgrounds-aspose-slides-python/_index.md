@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je dia-achtergronden kunt openen en wijzigen met Aspose.Slides voor Python. Verbeter je PowerPoint-presentaties met gedetailleerde stappen, voorbeelden en praktische toepassingen."
-"title": "Master Slide Achtergronden in Python met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Master Slide Achtergronden in Python met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/formatting-styles/master-slide-backgrounds-aspose-slides-python/"
 "weight": 1
 ---

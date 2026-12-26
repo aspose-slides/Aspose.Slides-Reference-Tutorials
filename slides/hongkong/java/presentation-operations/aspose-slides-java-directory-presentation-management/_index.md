@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 管理目錄和建立動態簡報。使用強大的演示功能增強您的 Java 專案。"
-"title": "Aspose.Slides Java&#58;主目錄與簡報管理"
+"title": "Aspose.Slides Java:主目錄與簡報管理"
 "url": "/zh-hant/java/presentation-operations/aspose-slides-java-directory-presentation-management/"
 "weight": 1
 ---

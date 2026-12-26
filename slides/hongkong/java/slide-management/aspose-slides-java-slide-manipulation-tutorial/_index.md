@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides 掌握 Java 中的投影片操作。從設定到進階技術，輕鬆提升您的簡報技巧。"
-"title": "Aspose.Slides for Java&#58;掌握投影片操作技巧"
+"title": "Aspose.Slides for Java:掌握投影片操作技巧"
 "url": "/zh-hant/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि Aspose.Slides for Python का उपयोग करके PowerPoint प्रस्तुतियों में गतिशील ऑडियो फ़ेड-इन और फ़ेड-आउट प्रभाव कैसे जोड़ें। यह मार्गदर्शिका सेटअप से लेकर कार्यान्वयन तक सब कुछ कवर करती है।"
-"title": "PowerPoint प्रस्तुतियों को बेहतर बनाएँ&#58; Python के लिए Aspose.Slides का उपयोग करके ऑडियो फ़ेड इन/आउट जोड़ें"
+"title": "PowerPoint प्रस्तुतियों को बेहतर बनाएँ: Python के लिए Aspose.Slides का उपयोग करके ऑडियो फ़ेड इन/आउट जोड़ें"
 "url": "/hi/python-net/images-multimedia/add-audio-fade-python-powerpoint-asposeslides/"
 "weight": 1
 ---

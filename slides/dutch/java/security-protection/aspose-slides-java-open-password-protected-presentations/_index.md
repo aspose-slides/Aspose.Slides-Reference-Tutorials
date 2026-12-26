@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u toegang krijgt tot wachtwoordbeveiligde presentaties met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Hoe u met een wachtwoord beveiligde presentaties in Java opent met Aspose.Slides&#58; een complete handleiding"
+"title": "Hoe u met een wachtwoord beveiligde presentaties in Java opent met Aspose.Slides: een complete handleiding"
 "url": "/nl/java/security-protection/aspose-slides-java-open-password-protected-presentations/"
 "weight": 1
 ---

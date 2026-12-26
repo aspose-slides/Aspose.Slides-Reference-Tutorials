@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides Verzeichnisse erstellen und Rechtecke in Java-Präsentationen einfügen. Diese Schritt-für-Schritt-Anleitung behandelt Voraussetzungen, Implementierung und Best Practices."
-"title": "Java&#58; Verzeichnis erstellen und Rechteckform hinzufügen mit Aspose.Slides | Umfassende Anleitung"
+"title": "Java: Verzeichnis erstellen und Rechteckform hinzufügen mit Aspose.Slides | Umfassende Anleitung"
 "url": "/de/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

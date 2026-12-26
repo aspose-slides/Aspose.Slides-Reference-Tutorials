@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à faire pivoter des formes dans vos présentations PowerPoint avec Aspose.Slides pour .NET grâce à ce guide étape par étape. Améliorez vos diapositives sans effort."
-"title": "Faire pivoter des formes dans PowerPoint à l'aide d'Aspose.Slides pour .NET &#58; un guide complet"
+"title": "Faire pivoter des formes dans PowerPoint à l'aide d'Aspose.Slides pour .NET: un guide complet"
 "url": "/fr/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

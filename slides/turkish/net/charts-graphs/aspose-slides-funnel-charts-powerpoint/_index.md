@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te huni grafiklerinin nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Sunumlarınızı dinamik veri görselleştirmeyle geliştirin."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Huni Grafikleri Nasıl Oluşturulur&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Huni Grafikleri Nasıl Oluşturulur: Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

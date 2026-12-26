@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a mejorar sus presentaciones .NET invirtiendo los colores de relleno de los valores negativos en los gráficos utilizando Aspose.Slides."
-"title": "Invertir el color de relleno en gráficos .NET con Aspose.Slides&#58; Guía para desarrolladores"
+"title": "Invertir el color de relleno en gráficos .NET con Aspose.Slides: Guía para desarrolladores"
 "url": "/es/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

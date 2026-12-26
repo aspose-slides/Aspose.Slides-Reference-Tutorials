@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a mejorar sus presentaciones de PowerPoint rellenando formas con patrones personalizados usando Aspose.Slides para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Rellenos de patrones maestros en PowerPoint con Aspose.Slides .NET&#58; una guía completa para desarrolladores y diseñadores"
+"title": "Rellenos de patrones maestros en PowerPoint con Aspose.Slides .NET: una guía completa para desarrolladores y diseñadores"
 "url": "/es/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

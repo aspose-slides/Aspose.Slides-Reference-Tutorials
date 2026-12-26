@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Học cách tự động tô sáng văn bản trong bài thuyết trình PowerPoint bằng Aspose.Slides Java và regex. Hướng dẫn này bao gồm tải, biên dịch mẫu, áp dụng tô sáng và lưu tệp."
-"title": "Làm chủ Aspose.Slides Java&#58; Tô sáng văn bản trong PowerPoint bằng Regex"
+"title": "Làm chủ Aspose.Slides Java: Tô sáng văn bản trong PowerPoint bằng Regex"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

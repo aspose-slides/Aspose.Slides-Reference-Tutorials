@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как настраивать размеры слайдов в презентациях PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматриваются параметры подгонки содержимого и формата A4, а также советы по настройке."
-"title": "Как задать размеры слайдов в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Как задать размеры слайдов в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/formatting-styles/set-slide-sizes-aspose-slides-python/"
 "weight": 1
 ---

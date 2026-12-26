@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में ऑडियो फ़ेड अवधि को जोड़ना और अनुकूलित करना सीखें। सहज संक्रमण के साथ अपनी स्लाइड्स को बेहतर बनाएँ।"
-"title": "Aspose.Slides for Java के साथ PowerPoint में ऑडियो फ़ेड इफ़ेक्ट मास्टर करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java के साथ PowerPoint में ऑडियो फ़ेड इफ़ेक्ट मास्टर करें: एक व्यापक गाइड"
 "url": "/hi/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

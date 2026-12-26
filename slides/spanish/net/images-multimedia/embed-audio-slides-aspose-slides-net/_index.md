@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a incrustar audio sin problemas en diapositivas de PowerPoint con Aspose.Slides para .NET. Esta guía abarca la instalación, la implementación y las aplicaciones prácticas."
-"title": "Incrustar audio en diapositivas con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Incrustar audio en diapositivas con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/images-multimedia/embed-audio-slides-aspose-slides-net/"
 "weight": 1
 ---

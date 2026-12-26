@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a cargar, acceder y mostrar puntos de datos de gráficos en presentaciones de PowerPoint mediante programación con Aspose.Slides para .NET. Esta guía abarca la instalación, la configuración y ejemplos de código."
-"title": "Cargar y visualizar datos de gráficos con Aspose.Slides .NET&#58; una guía completa"
+"title": "Cargar y visualizar datos de gráficos con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/charts-graphs/load-display-chart-data-aspose-slides-net/"
 "weight": 1
 ---

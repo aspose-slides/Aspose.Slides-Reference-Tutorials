@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile PowerPoint sunumlarında Slayt Ana Görünümü'nü otomatik olarak ayarlamayı öğrenin. İş akışınızı kolaylaştırın ve slaytlar arasında tutarlılığı sağlayın."
-"title": "Aspose.Slides .NET&#58;i Kullanarak PPTX'te Slayt Ana Görünümü Nasıl Ayarlanır Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak PPTX'te Slayt Ana Görünümü Nasıl Ayarlanır Kapsamlı Bir Kılavuz"
 "url": "/tr/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

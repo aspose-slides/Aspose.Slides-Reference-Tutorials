@@ -1,5 +1,5 @@
 ---
-title: "How to Rotate Text Frames in PowerPoint Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "How to Rotate Text Frames in PowerPoint Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to customize text rotation angles in PowerPoint slides using Aspose.Slides for Python. This guide covers installation, code examples, and practical applications."
 date: "2025-04-24"
 weight: 1

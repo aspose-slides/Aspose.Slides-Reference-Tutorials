@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 화살표 모양의 선을 추가하고 사용자 지정하는 방법을 알아보세요. 이 단계별 가이드를 통해 더욱 완벽한 슬라이드를 만들어 보세요."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint에 화살표 선 추가하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint에 화살표 선 추가하기: 완벽한 가이드"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-add-arrow-lines-powerpoint/"
 "weight": 1
 ---

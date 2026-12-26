@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ प्रेजेंटेशन निर्माण को स्वचालित करना सीखें। यह गाइड कुशलतापूर्वक प्रेजेंटेशन बनाने, कस्टमाइज़ करने और सहेजने को कवर करती है।"
-"title": "मास्टर Aspose.Slides for Java&#58; पावरपॉइंट प्रेजेंटेशन बनाएं और कस्टमाइज़ करें"
+"title": "मास्टर Aspose.Slides for Java: पावरपॉइंट प्रेजेंटेशन बनाएं और कस्टमाइज़ करें"
 "url": "/hi/java/formatting-styles/master-aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

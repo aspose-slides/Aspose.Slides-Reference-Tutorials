@@ -1,5 +1,5 @@
 ---
-title: "Mastering Media Controls in PowerPoint with Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Mastering Media Controls in PowerPoint with Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to toggle media controls in PowerPoint presentations using Aspose.Slides for .NET. Enhance audience engagement and streamline your slideshows."
 date: "2025-04-15"
 weight: 1

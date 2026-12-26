@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java&#58; Implementing Interruption Tokens for Graceful Task Management"
+title: "Aspose.Slides Java: Implementing Interruption Tokens for Graceful Task Management"
 description: "Learn how to handle interruptions gracefully in Aspose.Slides for Java using interruption tokens. Optimize performance and improve user experience with our comprehensive guide."
 date: "2025-04-17"
 weight: 1

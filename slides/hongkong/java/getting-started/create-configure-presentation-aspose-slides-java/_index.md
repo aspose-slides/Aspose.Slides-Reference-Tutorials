@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 以程式設計方式建立和設定簡報。本指南涵蓋設定、圖表建立和最佳實踐。"
-"title": "如何使用 Aspose.Slides Java&#58; 建立和設定簡報逐步指南"
+"title": "如何使用 Aspose.Slides Java: 建立和設定簡報逐步指南"
 "url": "/zh-hant/java/getting-started/create-configure-presentation-aspose-slides-java/"
 "weight": 1
 ---

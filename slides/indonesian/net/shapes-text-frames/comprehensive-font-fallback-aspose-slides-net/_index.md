@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menerapkan font fallback di Aspose.Slides untuk .NET dengan panduan lengkap kami. Pastikan dokumen ditampilkan secara konsisten di berbagai platform menggunakan aturan fallback khusus."
-"title": "Menerapkan Font Fallback di Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Menerapkan Font Fallback di Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python için Aspose.Slides kütüphanesini kullanarak etkili hisse senedi grafikleri oluşturmayı öğrenin. Bu kılavuz kurulum, grafik özelleştirme ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides&#58; ile Python'da Hisse Senedi Grafikleri Oluşturun Adım Adım Kılavuz"
+"title": "Aspose.Slides: ile Python'da Hisse Senedi Grafikleri Oluşturun Adım Adım Kılavuz"
 "url": "/tr/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

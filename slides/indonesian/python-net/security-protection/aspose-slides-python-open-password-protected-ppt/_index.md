@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Kuasai cara membuka presentasi PowerPoint yang dilindungi kata sandi menggunakan Aspose.Slides untuk Python. Ikuti panduan ini untuk petunjuk langkah demi langkah dan aplikasi praktis."
-"title": "Membuka Kunci PPT yang Dilindungi Kata Sandi dengan Aspose.Slides di Python&#58; Panduan Langkah demi Langkah"
+"title": "Membuka Kunci PPT yang Dilindungi Kata Sandi dengan Aspose.Slides di Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/security-protection/aspose-slides-python-open-password-protected-ppt/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come caricare font esterni utilizzando Aspose.Slides per Python. Questa guida illustra le migliori pratiche, istruzioni dettagliate e suggerimenti per migliorare le prestazioni."
-"title": "Caricamento di font esterni nelle presentazioni Python con Aspose.Slides&#58; una guida completa"
+"title": "Caricamento di font esterni nelle presentazioni Python con Aspose.Slides: una guida completa"
 "url": "/it/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

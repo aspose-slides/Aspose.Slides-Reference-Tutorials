@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 從 PowerPoint 投影片時間軸中有效擷取音訊。輕鬆、精確地自動化您的簡報。"
-"title": "如何使用 Aspose.Slides Java 從 PowerPoint 時間軸中提取音訊&#58;逐步指南"
+"title": "如何使用 Aspose.Slides Java 從 PowerPoint 時間軸中提取音訊:逐步指南"
 "url": "/zh-hant/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/"
 "weight": 1
 ---

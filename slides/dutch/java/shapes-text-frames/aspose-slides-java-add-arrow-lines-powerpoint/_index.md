@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je pijlvormige lijnen toevoegt en aanpast in PowerPoint-presentaties met Aspose.Slides voor Java. Perfectioneer je dia's met deze stapsgewijze handleiding."
-"title": "Pijllijnen toevoegen in PowerPoint met Aspose.Slides voor Java&#58; een complete gids"
+"title": "Pijllijnen toevoegen in PowerPoint met Aspose.Slides voor Java: een complete gids"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-add-arrow-lines-powerpoint/"
 "weight": 1
 ---

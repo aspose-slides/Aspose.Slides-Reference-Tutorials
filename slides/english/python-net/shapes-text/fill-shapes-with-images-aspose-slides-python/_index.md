@@ -1,5 +1,5 @@
 ---
-title: "How to Fill Shapes with Images in PowerPoint Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "How to Fill Shapes with Images in PowerPoint Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to fill shapes with images in PowerPoint presentations using Aspose.Slides for Python. Enhance your slides with this step-by-step tutorial."
 date: "2025-04-23"
 weight: 1

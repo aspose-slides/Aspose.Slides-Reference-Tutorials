@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Java ve Aspose.Slides kullanarak PowerPoint sunumlarına video yerleştirmeyi öğrenin. Bu kılavuz dizin oluşturma, video yerleştirme teknikleri ve en iyi uygulamaları kapsar."
-"title": "Java ve Aspose Kullanarak PowerPoint Slaytlarına Video Gömme.Slides&#58; Kapsamlı Bir Kılavuz"
+"title": "Java ve Aspose Kullanarak PowerPoint Slaytlarına Video Gömme.Slides: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/images-multimedia/embed-videos-ppt-slides-java-asposeslides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a controlar las actualizaciones de miniaturas en presentaciones de PowerPoint usando Aspose.Slides para Python, optimizando el rendimiento y el uso de recursos."
-"title": "Domine Aspose.Slides Python&#58; controle eficazmente la actualización de miniaturas en presentaciones de PowerPoint"
+"title": "Domine Aspose.Slides Python: controle eficazmente la actualización de miniaturas en presentaciones de PowerPoint"
 "url": "/es/python-net/images-multimedia/aspose-slides-python-thumbnail-refresh-control/"
 "weight": 1
 ---

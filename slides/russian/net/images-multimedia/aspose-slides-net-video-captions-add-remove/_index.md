@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как добавлять и удалять видеотитры с помощью Aspose.Slides для .NET. Улучшите свои презентации с помощью доступного, увлекательного контента."
-"title": "Добавление и удаление видеотитров в Aspose.Slides .NET&#58; Подробное руководство"
+"title": "Добавление и удаление видеотитров в Aspose.Slides .NET: Подробное руководство"
 "url": "/ru/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

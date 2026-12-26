@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как определить форматы файлов PowerPoint с помощью Aspose.Slides в Python. В этом руководстве рассматриваются настройка, реализация и практическое применение."
-"title": "Определение форматов файлов PowerPoint с помощью Aspose.Slides в Python&#58; Полное руководство по управлению презентациями"
+"title": "Определение форматов файлов PowerPoint с помощью Aspose.Slides в Python: Полное руководство по управлению презентациями"
 "url": "/ru/python-net/presentation-management/aspose-slides-python-powerpoint-format-detection/"
 "weight": 1
 ---

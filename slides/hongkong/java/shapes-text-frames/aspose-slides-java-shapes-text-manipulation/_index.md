@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 以程式設計方式操作 PowerPoint 簡報中的形狀和文字。使用動態內容增強您的投影片。"
-"title": "掌握 Aspose.Slides for Java&#58; PowerPoint 中的進階形狀和文字操作"
+"title": "掌握 Aspose.Slides for Java: PowerPoint 中的進階形狀和文字操作"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-shapes-text-manipulation/"
 "weight": 1
 ---

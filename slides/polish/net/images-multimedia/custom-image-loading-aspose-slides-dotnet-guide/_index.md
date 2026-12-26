@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak dostosować ładowanie obrazów w Aspose.Slides dla prezentacji .NET, zapewniając integralność wizualną i wydajność. Odkryj najlepsze praktyki skutecznego zarządzania obrazami."
-"title": "Własne ładowanie obrazów za pomocą Aspose.Slides dla .NET&#58; Kompleksowy przewodnik po zarządzaniu obrazami prezentacji"
+"title": "Własne ładowanie obrazów za pomocą Aspose.Slides dla .NET: Kompleksowy przewodnik po zarządzaniu obrazami prezentacji"
 "url": "/pl/net/images-multimedia/custom-image-loading-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

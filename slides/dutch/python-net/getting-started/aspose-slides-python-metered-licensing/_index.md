@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe u gedoseerde licenties implementeert met Aspose.Slides in Python. Volg API-gebruik, beheer resources efficiënt en zorg ervoor dat u voldoet aan licentielimieten."
-"title": "Implementatie van gemeterde licenties in Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Implementatie van gemeterde licenties in Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

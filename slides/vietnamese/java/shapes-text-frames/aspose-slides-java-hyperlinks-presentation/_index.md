@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thêm và định dạng siêu liên kết trong bản trình bày PowerPoint bằng Aspose.Slides for Java, tăng cường khả năng tương tác với các bước rõ ràng."
-"title": "Master Aspose.Slides cho Java&#58; Thêm siêu liên kết vào bài thuyết trình"
+"title": "Master Aspose.Slides cho Java: Thêm siêu liên kết vào bài thuyết trình"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

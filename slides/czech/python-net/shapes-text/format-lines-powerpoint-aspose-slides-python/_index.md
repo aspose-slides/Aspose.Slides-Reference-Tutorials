@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Naučte se, jak formátovat řádky v prezentacích v PowerPointu pomocí Aspose.Slides pro Python. Vylepšete vizuální atraktivitu svých snímků pomocí přizpůsobitelných stylů čar."
-"title": "Zvládnutí formátování řádků v PowerPointu s Aspose.Slides pro Python&#58; Kompletní průvodce"
+"title": "Zvládnutí formátování řádků v PowerPointu s Aspose.Slides pro Python: Kompletní průvodce"
 "url": "/cs/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

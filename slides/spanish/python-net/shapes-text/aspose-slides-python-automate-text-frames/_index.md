@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a automatizar y personalizar los marcos de texto de las diapositivas con Aspose.Slides para Python. Mejore sus presentaciones con funciones de autoajuste y personalización de formas."
-"title": "Automatizar marcos de texto de diapositivas en Python&#58; Dominar Aspose.Slides para autoajuste y personalización"
+"title": "Automatizar marcos de texto de diapositivas en Python: Dominar Aspose.Slides para autoajuste y personalización"
 "url": "/es/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

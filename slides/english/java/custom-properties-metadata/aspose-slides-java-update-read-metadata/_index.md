@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Metadata with Aspose.Slides Java&#58; Update and Read PowerPoint Properties"
+title: "Master Presentation Metadata with Aspose.Slides Java: Update and Read PowerPoint Properties"
 description: "Learn how to efficiently update and read presentation metadata using Aspose.Slides for Java. Streamline your workflow by automating author, title, and more."
 date: "2025-04-17"
 weight: 1

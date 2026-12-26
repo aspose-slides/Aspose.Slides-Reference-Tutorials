@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki görselleri nasıl etkili bir şekilde sıkıştıracağınızı öğrenin. Kapsamlı eğitimimizle kaliteyi korurken dosya boyutlarını azaltın."
-"title": "Aspose.Slides for Java Kullanarak PowerPoint'te Görüntüleri Sıkıştırma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak PowerPoint'te Görüntüleri Sıkıştırma: Adım Adım Kılavuz"
 "url": "/tr/java/images-multimedia/compress-images-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

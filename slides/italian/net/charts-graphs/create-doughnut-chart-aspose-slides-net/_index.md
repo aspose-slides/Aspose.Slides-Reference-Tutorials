@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare grafici a ciambella dinamici utilizzando Aspose.Slides per .NET. Segui questa guida per istruzioni dettagliate, incluse la configurazione e le funzionalità avanzate."
-"title": "Guida passo passo&#58; creare un grafico a ciambella con Aspose.Slides .NET | Grafici e diagrammi"
+"title": "Guida passo passo: creare un grafico a ciambella con Aspose.Slides .NET | Grafici e diagrammi"
 "url": "/it/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

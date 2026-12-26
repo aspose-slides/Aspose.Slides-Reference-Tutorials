@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar presentaciones de PowerPoint con Aspose.Slides para .NET, incluida la configuración de directorios y la administración de hipervínculos."
-"title": "Aspose.Slides .NET&#58; Dominando la funcionalidad de directorios e hipervínculos en presentaciones"
+"title": "Aspose.Slides .NET: Dominando la funcionalidad de directorios e hipervínculos en presentaciones"
 "url": "/es/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

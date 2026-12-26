@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak efektywnie klonować slajdy w obrębie sekcji prezentacji za pomocą Aspose.Slides for .NET, oszczędzając czas i zmniejszając liczbę błędów."
-"title": "Klonowanie slajdów w prezentacjach przy użyciu Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Klonowanie slajdów w prezentacjach przy użyciu Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/slide-management/clone-slides-presentation-aspose-slides-net/"
 "weight": 1
 ---

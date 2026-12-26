@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके विभिन्न PowerPoint प्रारूपों का पता लगाना और उन्हें प्रबंधित करना सीखें। संगतता सुनिश्चित करें और अपने दस्तावेज़ प्रबंधन प्रक्रियाओं को सुव्यवस्थित करें।"
-"title": "जावा में Aspose.Slides के साथ PowerPoint प्रारूपों का पता लगाएं&#58; एक डेवलपर गाइड"
+"title": "जावा में Aspose.Slides के साथ PowerPoint प्रारूपों का पता लगाएं: एक डेवलपर गाइड"
 "url": "/hi/java/presentation-operations/detect-powerpoint-format-aspose-slides-java/"
 "weight": 1
 ---

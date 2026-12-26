@@ -1,5 +1,5 @@
 ---
-title: "Adjust Line Spacing in PowerPoint using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Adjust Line Spacing in PowerPoint using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to adjust line spacing in PowerPoint slides with Aspose.Slides for Python. Enhance readability and professionalism in your presentations."
 date: "2025-04-24"
 weight: 1

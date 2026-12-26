@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak wyśrodkować tekst w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i najlepsze praktyki."
-"title": "Wyrównaj tekst do środka w PPTX za pomocą Aspose.Slides dla .NET&#58; Podręcznik programisty"
+"title": "Wyrównaj tekst do środka w PPTX za pomocą Aspose.Slides dla .NET: Podręcznik programisty"
 "url": "/pl/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

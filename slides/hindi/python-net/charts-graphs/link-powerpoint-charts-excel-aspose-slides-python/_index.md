@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint चार्ट को Excel से कैसे लिंक करें। चार्ट डेटा अपडेट को स्वचालित करें और आसानी से गतिशील प्रस्तुतियाँ बनाएँ।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint चार्ट को Excel से लिंक करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint चार्ट को Excel से लिंक करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/python-net/charts-graphs/link-powerpoint-charts-excel-aspose-slides-python/"
 "weight": 1
 ---

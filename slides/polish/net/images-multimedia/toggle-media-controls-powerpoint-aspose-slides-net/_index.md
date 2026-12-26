@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak przełączać kontrolki multimediów w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Zwiększ zaangażowanie odbiorców i usprawnij pokazy slajdów."
-"title": "Opanowanie kontroli multimediów w programie PowerPoint z Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Opanowanie kontroli multimediów w programie PowerPoint z Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dinamik sunumlar oluşturmak için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin. Bu kılavuz kurulum, slayt özelleştirme ve kaydetme tekniklerini kapsar."
-"title": "Java için Aspose.Slides'ı Ustalaştırma&#58; Dinamik Sunumlar Oluşturma"
+"title": "Java için Aspose.Slides'ı Ustalaştırma: Dinamik Sunumlar Oluşturma"
 "url": "/tr/java/data-integration/aspose-slides-java-create-presentations/"
 "weight": 1
 ---

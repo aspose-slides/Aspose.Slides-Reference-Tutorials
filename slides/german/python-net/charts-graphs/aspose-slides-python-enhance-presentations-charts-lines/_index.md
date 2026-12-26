@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie Ihre PowerPoint-Präsentationen mit Diagrammen und benutzerdefinierten Linien mithilfe von Aspose.Slides für Python optimieren. Folgen Sie dieser Schritt-für-Schritt-Anleitung für effektive Präsentationsverbesserungen."
-"title": "Verbessern Sie PowerPoint-Präsentationen&#58; Fügen Sie Diagramme und benutzerdefinierte Linien mit Aspose.Slides Python hinzu"
+"title": "Verbessern Sie PowerPoint-Präsentationen: Fügen Sie Diagramme und benutzerdefinierte Linien mit Aspose.Slides Python hinzu"
 "url": "/de/python-net/charts-graphs/aspose-slides-python-enhance-presentations-charts-lines/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengonfigurasi pengaturan tampilan normal di Aspose.Slides .NET, termasuk status bilah pemisah dan ikon kerangka. Tingkatkan manajemen presentasi Anda dengan panduan terperinci ini."
-"title": "Mengonfigurasi Tampilan Normal di Aspose.Slides .NET&#58; Panduan Lengkap untuk Presentasi"
+"title": "Mengonfigurasi Tampilan Normal di Aspose.Slides .NET: Panduan Lengkap untuk Presentasi"
 "url": "/id/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

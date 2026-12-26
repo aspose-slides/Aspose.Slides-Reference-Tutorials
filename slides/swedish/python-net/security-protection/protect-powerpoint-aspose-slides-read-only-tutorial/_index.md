@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hur du gör dina PowerPoint-presentationer skrivskyddade med Aspose.Slides i Python. Skydda dokument effektivt och förhindra obehöriga redigeringar."
-"title": "Skydda PowerPoint-presentationer &#56; Aspose.Slides skrivskyddad handledning för Python"
+"title": "Skydda PowerPoint-presentationer: Aspose.Slides skrivskyddad handledning för Python"
 "url": "/sv/python-net/security-protection/protect-powerpoint-aspose-slides-read-only-tutorial/"
 "weight": 1
 ---

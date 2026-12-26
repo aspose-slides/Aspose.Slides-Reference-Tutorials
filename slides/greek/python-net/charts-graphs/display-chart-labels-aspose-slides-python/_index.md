@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Μάθετε πώς να βελτιώσετε τις παρουσιάσεις σας στο PowerPoint προσθέτοντας ετικέτες γραφημάτων με το Aspose.Slides για Python. Ακολουθήστε αυτόν τον οδηγό βήμα προς βήμα για να βελτιώσετε την οπτικοποίηση δεδομένων."
-"title": "Πώς να εμφανίσετε ετικέτες γραφημάτων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Πώς να εμφανίσετε ετικέτες γραφημάτων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/charts-graphs/display-chart-labels-aspose-slides-python/"
 "weight": 1
 ---

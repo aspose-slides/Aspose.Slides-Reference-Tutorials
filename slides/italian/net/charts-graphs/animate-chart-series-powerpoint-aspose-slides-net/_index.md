@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come animare serie di grafici in PowerPoint utilizzando Aspose.Slides per .NET. Questa guida dettagliata illustra la configurazione, le tecniche di animazione e le applicazioni pratiche."
-"title": "Animare serie di grafici in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Animare serie di grafici in PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/animate-chart-series-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

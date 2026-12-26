@@ -1,5 +1,5 @@
 ---
-title: "How to Embed Large Videos in PowerPoint Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "How to Embed Large Videos in PowerPoint Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly embed large video files into PowerPoint presentations with Aspose.Slides for .NET. This guide covers all steps from setup to implementation."
 date: "2025-04-15"
 weight: 1

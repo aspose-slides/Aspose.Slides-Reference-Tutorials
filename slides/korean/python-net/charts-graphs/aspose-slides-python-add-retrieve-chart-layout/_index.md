@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python용 Aspose.Slides를 사용하여 차트 레이아웃 차원을 프로그래밍 방식으로 추가하고 가져오는 방법을 알아보세요. 동적 차트로 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Python용 Aspose.Slides 마스터하기&#58; 차트 레이아웃 차원 추가 및 검색"
+"title": "Python용 Aspose.Slides 마스터하기: 차트 레이아웃 차원 추가 및 검색"
 "url": "/ko/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

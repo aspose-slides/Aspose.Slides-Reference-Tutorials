@@ -1,5 +1,5 @@
 ---
-title: "Mastering SmartArt in PowerPoint&#58; Automate Presentations Using Aspose.Slides Java"
+title: "Mastering SmartArt in PowerPoint: Automate Presentations Using Aspose.Slides Java"
 description: "Learn how to enhance your presentations with SmartArt using Aspose.Slides for Java. This guide covers setup, customization, and automation."
 date: "2025-04-18"
 weight: 1

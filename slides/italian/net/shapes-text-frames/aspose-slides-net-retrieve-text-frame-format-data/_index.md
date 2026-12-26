@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come recuperare proprietà efficaci per le cornici di testo utilizzando Aspose.Slides per .NET. Automatizza le presentazioni PowerPoint con facilità, garantendo una formattazione coerente e la conformità del brand."
-"title": "Master Aspose.Slides .NET&#58; recupera e gestisci dati efficaci in formato cornice di testo in PowerPoint"
+"title": "Master Aspose.Slides .NET: recupera e gestisci dati efficaci in formato cornice di testo in PowerPoint"
 "url": "/it/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

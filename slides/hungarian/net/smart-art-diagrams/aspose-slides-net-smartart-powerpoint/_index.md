@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Ismerd meg, hogyan adhatsz hozzá és szabhatsz testre SmartArt grafikákat PowerPointban az Aspose.Slides .NET segítségével. Egyszerűsítsd a prezentációs munkafolyamatodat lépésről lépésre bemutató útmutatónkkal."
-"title": "Master Aspose.Slides .NET &#5; SmartArt-ábrák egyszerű hozzáadása és testreszabása PowerPointban"
+"title": "Master Aspose.Slides .NET: SmartArt-ábrák egyszerű hozzáadása és testreszabása PowerPointban"
 "url": "/hu/net/smart-art-diagrams/aspose-slides-net-smartart-powerpoint/"
 "weight": 1
 ---

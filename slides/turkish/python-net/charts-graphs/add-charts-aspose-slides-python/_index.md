@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python için Aspose.Slides'ı kullanarak dinamik grafiklerle sunumlarınızı nasıl geliştireceğinizi öğrenin. Grafikleri sorunsuz bir şekilde eklemek ve özelleştirmek için kapsamlı kılavuzumuzu izleyin."
-"title": "Aspose.Slides for Python Kullanarak Slaytlara Grafikler Nasıl Eklenir&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak Slaytlara Grafikler Nasıl Eklenir: Adım Adım Kılavuz"
 "url": "/tr/python-net/charts-graphs/add-charts-aspose-slides-python/"
 "weight": 1
 ---

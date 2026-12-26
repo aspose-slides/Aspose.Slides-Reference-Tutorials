@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Ismerd meg, hogyan adhatsz hozzá dinamikus diagramokat és egyéni képleteket PowerPointban az Aspose.Slides for .NET használatával. Ez az útmutató a C#-ban létrehozott prezentációk testreszabását és mentését ismerteti."
-"title": "Aspose.Slides .NET&#58; Dinamikus diagramok és képletek hozzáadása PowerPointban"
+"title": "Aspose.Slides .NET: Dinamikus diagramok és képletek hozzáadása PowerPointban"
 "url": "/hu/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

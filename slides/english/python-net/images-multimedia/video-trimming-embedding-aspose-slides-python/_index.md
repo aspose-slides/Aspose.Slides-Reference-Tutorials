@@ -1,5 +1,5 @@
 ---
-title: "Trim & Embed Videos in PowerPoint Using Aspose.Slides Python&#58; A Complete Guide"
+title: "Trim & Embed Videos in PowerPoint Using Aspose.Slides Python: A Complete Guide"
 description: "Learn how to seamlessly trim and embed videos into PowerPoint presentations using the powerful Aspose.Slides library for Python. Enhance your slides with dynamic video content effortlessly."
 date: "2025-04-23"
 weight: 1

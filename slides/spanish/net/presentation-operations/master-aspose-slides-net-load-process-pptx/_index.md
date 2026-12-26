@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a cargar, acceder y procesar presentaciones de PowerPoint de forma eficiente con Aspose.Slides para .NET. Esta guía abarca la configuración, la manipulación de diapositivas y el cálculo de la dirección de líneas."
-"title": "Dominando Aspose.Slides .NET&#58; Carga y procesa archivos PPTX de forma eficiente"
+"title": "Dominando Aspose.Slides .NET: Carga y procesa archivos PPTX de forma eficiente"
 "url": "/es/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

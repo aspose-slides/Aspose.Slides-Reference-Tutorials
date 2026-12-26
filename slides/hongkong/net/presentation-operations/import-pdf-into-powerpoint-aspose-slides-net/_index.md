@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PDF 有效率地轉換為 PowerPoint 簡報。本指南涵蓋設定、實作和效能技巧。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 將 PDF 匯入 PowerPoint逐步指南"
+"title": "如何使用 Aspose.Slides for .NET: 將 PDF 匯入 PowerPoint逐步指南"
 "url": "/zh-hant/net/presentation-operations/import-pdf-into-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

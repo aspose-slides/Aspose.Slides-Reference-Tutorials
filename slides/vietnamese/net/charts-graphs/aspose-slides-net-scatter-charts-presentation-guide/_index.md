@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách nâng cao bài thuyết trình của bạn bằng biểu đồ phân tán bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn toàn diện này để tạo và tùy chỉnh biểu đồ hiệu quả."
-"title": "Thêm Biểu đồ Phân tán vào Bài thuyết trình Sử dụng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Thêm Biểu đồ Phân tán vào Bài thuyết trình Sử dụng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/aspose-slides-net-scatter-charts-presentation-guide/"
 "weight": 1
 ---

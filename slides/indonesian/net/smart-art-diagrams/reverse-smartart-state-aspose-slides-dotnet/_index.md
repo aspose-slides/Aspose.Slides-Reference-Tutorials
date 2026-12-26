@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membalikkan status grafik SmartArt dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup penginstalan, penyiapan, dan implementasi langkah demi langkah."
-"title": "Cara Membalikkan Status SmartArt Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membalikkan Status SmartArt Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/smart-art-diagrams/reverse-smartart-state-aspose-slides-dotnet/"
 "weight": 1
 ---

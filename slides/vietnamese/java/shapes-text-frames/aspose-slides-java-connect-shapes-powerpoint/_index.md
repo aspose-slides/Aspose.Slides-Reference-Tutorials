@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách kết nối các hình dạng bằng cách sử dụng trình kết nối với Aspose.Slides for Java, giúp nâng cao bài thuyết trình PowerPoint của bạn theo cách lập trình."
-"title": "Làm chủ Aspose.Slides Java&#58; Kết nối các hình dạng trong PowerPoint một cách hiệu quả"
+"title": "Làm chủ Aspose.Slides Java: Kết nối các hình dạng trong PowerPoint một cách hiệu quả"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

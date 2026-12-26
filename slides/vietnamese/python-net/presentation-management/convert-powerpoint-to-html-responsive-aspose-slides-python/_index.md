@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình PowerPoint của bạn thành tài liệu HTML tương tác, phản hồi với Aspose.Slides for Python. Hoàn hảo để nhúng web và chia sẻ nội dung."
-"title": "Chuyển đổi PowerPoint sang HTML Responsive bằng Aspose.Slides trong Python&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi PowerPoint sang HTML Responsive bằng Aspose.Slides trong Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/presentation-management/convert-powerpoint-to-html-responsive-aspose-slides-python/"
 "weight": 1
 ---

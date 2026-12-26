@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hur du skapar och formaterar dynamiska former på dina PowerPoint-bilder med Aspose.Slides för Python. Förbättra presentationer med anpassade fyllningar, linjer och text."
-"title": "Mastera Aspose.Slides för dynamiska PowerPoint-former &#50; Skapa och formatera bilder i Python"
+"title": "Mastera Aspose.Slides för dynamiska PowerPoint-former: Skapa och formatera bilder i Python"
 "url": "/sv/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

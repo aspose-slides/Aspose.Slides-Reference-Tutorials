@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как загружать внешние шрифты с помощью Aspose.Slides для Python. Это руководство содержит рекомендации, пошаговые инструкции и советы по производительности."
-"title": "Загрузка внешних шрифтов в презентации Python с помощью Aspose.Slides&#58; Подробное руководство"
+"title": "Загрузка внешних шрифтов в презентации Python с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

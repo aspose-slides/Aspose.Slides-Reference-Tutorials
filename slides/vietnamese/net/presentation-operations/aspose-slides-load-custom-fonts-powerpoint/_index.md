@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách duy trì tính nhất quán của thương hiệu bằng cách tải phông chữ tùy chỉnh vào bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn này để tích hợp các cài đặt phông chữ cụ thể một cách hiệu quả."
-"title": "Tải bài thuyết trình PowerPoint với phông chữ tùy chỉnh bằng Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Tải bài thuyết trình PowerPoint với phông chữ tùy chỉnh bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

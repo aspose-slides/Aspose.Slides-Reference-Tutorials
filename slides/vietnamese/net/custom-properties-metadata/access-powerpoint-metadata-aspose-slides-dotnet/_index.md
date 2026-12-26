@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách truy cập và quản lý siêu dữ liệu PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước và ví dụ mã để trích xuất các thuộc tính trình bày."
-"title": "Truy cập siêu dữ liệu PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Truy cập siêu dữ liệu PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/custom-properties-metadata/access-powerpoint-metadata-aspose-slides-dotnet/"
 "weight": 1
 ---

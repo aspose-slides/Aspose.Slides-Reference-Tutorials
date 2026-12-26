@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak efektywnie zarządzać dużymi prezentacjami PowerPoint i je modyfikować, korzystając z Aspose.Slides dla języka Python, przy minimalnym wykorzystaniu pamięci."
-"title": "Opanowanie dużych prezentacji PowerPoint&#58; Aspose.Slides dla języka Python"
+"title": "Opanowanie dużych prezentacji PowerPoint: Aspose.Slides dla języka Python"
 "url": "/pl/python-net/presentation-management/efficient-ppt-management-aspose-slides-python/"
 "weight": 1
 ---

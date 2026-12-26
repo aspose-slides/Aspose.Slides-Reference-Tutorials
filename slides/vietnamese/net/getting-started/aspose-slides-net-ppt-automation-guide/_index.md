@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint với Aspose.Slides for .NET. Hướng dẫn này hướng dẫn bạn cách tạo, tùy chỉnh và lưu các slide một cách hiệu quả."
-"title": "Tự động hóa PowerPoint Master&#58; Tạo và tùy chỉnh các bài thuyết trình bằng Aspose.Slides cho .NET"
+"title": "Tự động hóa PowerPoint Master: Tạo và tùy chỉnh các bài thuyết trình bằng Aspose.Slides cho .NET"
 "url": "/vi/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

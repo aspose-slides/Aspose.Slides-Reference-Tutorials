@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear gráficos de anillos dinámicos con Aspose.Slides para .NET. Siga esta guía para obtener instrucciones paso a paso, incluyendo la configuración y las funciones avanzadas."
-"title": "Guía paso a paso&#58; Crear un gráfico de anillos con Aspose.Slides .NET | Gráficos y tablas"
+"title": "Guía paso a paso: Crear un gráfico de anillos con Aspose.Slides .NET | Gráficos y tablas"
 "url": "/es/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

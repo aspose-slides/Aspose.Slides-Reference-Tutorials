@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "जानें कि ActiveX नियंत्रणों के साथ .NET के लिए Aspose.Slides का उपयोग करके अपने PowerPoint प्रस्तुतियों में वीडियो कैसे एम्बेड करें। यह मार्गदर्शिका मल्टीमीडिया सामग्री के निर्बाध एकीकरण के लिए चरण-दर-चरण निर्देश प्रदान करती है।"
-"title": "Aspose.Slides और ActiveX नियंत्रणों का उपयोग करके PowerPoint में वीडियो एम्बेड करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Slides और ActiveX नियंत्रणों का उपयोग करके PowerPoint में वीडियो एम्बेड करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/net/images-multimedia/embed-videos-powerpoint-aspose-slides-activex/"
 "weight": 1
 ---

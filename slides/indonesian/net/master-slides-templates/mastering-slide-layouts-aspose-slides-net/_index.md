@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengelola tata letak slide dalam presentasi secara terprogram menggunakan Aspose.Slides for .NET. Panduan ini mencakup pengambilan dan penambahan slide tata letak, mengoptimalkan alur kerja Anda secara efisien."
-"title": "Menguasai Tata Letak Slide dengan Aspose.Slides .NET&#58; Panduan Lengkap untuk Pengembang"
+"title": "Menguasai Tata Letak Slide dengan Aspose.Slides .NET: Panduan Lengkap untuk Pengembang"
 "url": "/id/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

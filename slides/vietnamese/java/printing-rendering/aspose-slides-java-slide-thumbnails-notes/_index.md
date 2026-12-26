@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo hình thu nhỏ slide có ghi chú bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, cấu hình và ứng dụng thực tế."
-"title": "Tạo hình thu nhỏ của slide với ghi chú bằng Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Tạo hình thu nhỏ của slide với ghi chú bằng Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/printing-rendering/aspose-slides-java-slide-thumbnails-notes/"
 "weight": 1
 ---

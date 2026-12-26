@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak wdrożyć niestandardowe reguły zapasowe czcionek w Aspose.Slides dla Java, zapewniając płynne renderowanie tekstu w prezentacjach z różnymi zestawami znaków."
-"title": "Opanowanie funkcji Font Fallback w Aspose.Slides Java&#58; Przewodnik krok po kroku"
+"title": "Opanowanie funkcji Font Fallback w Aspose.Slides Java: Przewodnik krok po kroku"
 "url": "/pl/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

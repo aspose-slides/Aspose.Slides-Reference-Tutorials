@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u gedoseerde licenties implementeert met Aspose.Slides voor .NET. Monitor en beheer API-gebruik effectief, optimaliseer kosten en stroomlijn resourcebeheer."
-"title": "Implementatie van Metered Licensing in Aspose.Slides voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Implementatie van Metered Licensing in Aspose.Slides voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/getting-started/metered-licensing-aspose-slides-net/"
 "weight": 1
 ---

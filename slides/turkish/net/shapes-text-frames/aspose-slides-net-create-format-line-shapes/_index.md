@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Bu kapsamlı eğitimle Aspose.Slides for .NET kullanarak çizgi şekillerinin nasıl oluşturulacağını, biçimlendirileceğini ve kaydedileceğini öğrenin."
-"title": "Aspose.Slides .NET&#58;te Çizgi Şekilleri Nasıl Oluşturulur ve Biçimlendirilir Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:te Çizgi Şekilleri Nasıl Oluşturulur ve Biçimlendirilir Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/aspose-slides-net-create-format-line-shapes/"
 "weight": 1
 ---

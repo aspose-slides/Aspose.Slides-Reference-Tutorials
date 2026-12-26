@@ -1,5 +1,5 @@
 ---
-title: "Convert PPTX to XAML with Aspose.Slides for .NET&#58; Step-by-Step Guide"
+title: "Convert PPTX to XAML with Aspose.Slides for .NET: Step-by-Step Guide"
 description: "Learn how to export PowerPoint presentations (PPTX) to XAML using Aspose.Slides for .NET. This step-by-step guide covers setup, configuration, and implementation."
 date: "2025-04-15"
 weight: 1

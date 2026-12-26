@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Java&#58; Set and Retrieve Slide Numbers in Presentations"
+title: "Master Aspose.Slides for Java: Set and Retrieve Slide Numbers in Presentations"
 description: "Learn how to set and retrieve slide numbers using Aspose.Slides for Java. Enhance your presentation management with this comprehensive guide."
 date: "2025-04-17"
 weight: 1

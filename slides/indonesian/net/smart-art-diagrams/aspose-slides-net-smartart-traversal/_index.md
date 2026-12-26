@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Kuasai Aspose.Slides for .NET untuk memuat dan melintasi grafik SmartArt dalam presentasi PowerPoint secara efisien. Pelajari caranya dengan panduan lengkap ini."
-"title": "Aspose.Slides .NET&#58; Memuat dan Melintasi SmartArt dalam Presentasi PowerPoint"
+"title": "Aspose.Slides .NET: Memuat dan Melintasi SmartArt dalam Presentasi PowerPoint"
 "url": "/id/net/smart-art-diagrams/aspose-slides-net-smartart-traversal/"
 "weight": 1
 ---

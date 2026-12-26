@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "学习如何使用 Aspose.Slides for Java 添加自定义图像和时尚的双色调效果作为幻灯片背景。这份全面的指南将助您精进演讲技巧。"
-"title": "掌握 Aspose.Slides Java&#58; 使用双色调背景效果增强幻灯片"
+"title": "掌握 Aspose.Slides Java: 使用双色调背景效果增强幻灯片"
 "url": "/zh/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

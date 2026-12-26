@@ -1,5 +1,5 @@
 ---
-title: "Create an Area Chart in PowerPoint Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Create an Area Chart in PowerPoint Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to create and validate area charts in PowerPoint using Aspose.Slides for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-15"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak zautomatyzować edycję wykresów programu PowerPoint za pomocą Aspose.Slides for .NET, oszczędzając czas i zmniejszając liczbę błędów w prezentacjach."
-"title": "Automatyzacja wykresów PowerPoint za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja wykresów PowerPoint za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/automate-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

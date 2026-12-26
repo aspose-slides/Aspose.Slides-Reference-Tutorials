@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan mengonfigurasi presentasi PowerPoint menggunakan Aspose.Slides for .NET. Otomatiskan pembuatan slide, sesuaikan latar belakang, dan tambahkan fitur lanjutan seperti SummaryZoomFrames."
-"title": "Membuat dan Mengonfigurasi Presentasi dengan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Membuat dan Mengonfigurasi Presentasi dengan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/getting-started/create-configure-presentation-aspose-slides-net/"
 "weight": 1
 ---

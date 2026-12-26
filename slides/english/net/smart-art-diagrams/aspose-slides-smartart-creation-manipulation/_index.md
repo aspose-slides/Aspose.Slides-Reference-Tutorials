@@ -1,5 +1,5 @@
 ---
-title: "Master SmartArt Creation and Manipulation with Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Master SmartArt Creation and Manipulation with Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to create and manipulate SmartArt in PowerPoint using Aspose.Slides for .NET. This guide covers setup, coding techniques, and practical applications for enhancing your presentations."
 date: "2025-04-16"
 weight: 1

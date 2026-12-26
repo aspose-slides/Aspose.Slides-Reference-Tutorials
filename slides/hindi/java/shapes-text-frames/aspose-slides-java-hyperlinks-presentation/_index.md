@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में हाइपरलिंक जोड़ने और प्रारूपित करने का तरीका जानें, स्पष्ट चरणों के साथ अन्तरक्रियाशीलता को बढ़ाएं।"
-"title": "मास्टर Aspose.Slides for Java&#58; प्रस्तुतियों में हाइपरलिंक जोड़ना"
+"title": "मास्टर Aspose.Slides for Java: प्रस्तुतियों में हाइपरलिंक जोड़ना"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

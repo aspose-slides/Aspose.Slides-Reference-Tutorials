@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak ładować zewnętrzne czcionki za pomocą Aspose.Slides dla Pythona. Ten przewodnik obejmuje najlepsze praktyki, instrukcje krok po kroku i wskazówki dotyczące wydajności."
-"title": "Ładowanie zewnętrznych czcionek w prezentacjach Python za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Ładowanie zewnętrznych czcionek w prezentacjach Python za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

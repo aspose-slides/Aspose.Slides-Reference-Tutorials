@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides का उपयोग करके चार्ट में नकारात्मक मानों के लिए भरण रंगों को उलट कर अपने .NET प्रस्तुतीकरण को बेहतर बनाने का तरीका जानें।"
-"title": "Aspose.Slides&#58; के साथ .NET चार्ट में भरण रंग को उलटें एक डेवलपर गाइड"
+"title": "Aspose.Slides: के साथ .NET चार्ट में भरण रंग को उलटें एक डेवलपर गाइड"
 "url": "/hi/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak programowo tworzyć i dostosowywać prezentacje za pomocą Aspose.Slides for Java. Ten przewodnik obejmuje konfigurację, zarządzanie slajdami, dostosowywanie kształtów, formatowanie tekstu i zapisywanie plików."
-"title": "Opanuj tworzenie prezentacji w Javie przy użyciu Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Opanuj tworzenie prezentacji w Javie przy użyciu Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/java/getting-started/master-presentation-creation-java-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tự động tạo bảng và định dạng trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, ví dụ mã và ứng dụng thực tế."
-"title": "Tự động tạo bảng trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Tự động tạo bảng trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/tables/automate-table-creation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

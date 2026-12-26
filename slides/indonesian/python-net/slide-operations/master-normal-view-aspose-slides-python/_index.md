@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara memanipulasi pengaturan tampilan normal dalam presentasi menggunakan Aspose.Slides untuk Python. Tingkatkan manajemen slide dan tingkatkan pengalaman pengguna dengan panduan terperinci ini."
-"title": "Kuasai Tampilan Normal dalam Presentasi dengan Aspose.Slides untuk Python&#58; Panduan Lengkap tentang Operasi Slide"
+"title": "Kuasai Tampilan Normal dalam Presentasi dengan Aspose.Slides untuk Python: Panduan Lengkap tentang Operasi Slide"
 "url": "/id/python-net/slide-operations/master-normal-view-aspose-slides-python/"
 "weight": 1
 ---

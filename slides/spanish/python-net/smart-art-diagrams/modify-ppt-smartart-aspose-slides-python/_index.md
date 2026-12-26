@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a acceder y modificar SmartArt de forma eficiente en presentaciones de PowerPoint con Aspose.Slides para Python. Mejore sus habilidades de presentación con esta guía paso a paso."
-"title": "Modificar SmartArt de PowerPoint con Aspose.Slides y Python&#58; una guía completa"
+"title": "Modificar SmartArt de PowerPoint con Aspose.Slides y Python: una guía completa"
 "url": "/es/python-net/smart-art-diagrams/modify-ppt-smartart-aspose-slides-python/"
 "weight": 1
 ---

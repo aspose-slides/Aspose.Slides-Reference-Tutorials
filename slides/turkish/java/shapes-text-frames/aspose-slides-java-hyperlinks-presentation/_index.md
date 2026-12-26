@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java'yı kullanarak PowerPoint sunumlarına köprü metinleri eklemeyi ve biçimlendirmeyi öğrenin; net adımlarla etkileşimi artırın."
-"title": "Master Aspose.Slides for Java&#58; Sunumlara Köprüler Ekleme"
+"title": "Master Aspose.Slides for Java: Sunumlara Köprüler Ekleme"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

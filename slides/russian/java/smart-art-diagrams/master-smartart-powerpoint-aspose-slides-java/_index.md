@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как улучшить презентации с помощью SmartArt, используя Aspose.Slides для Java. Это руководство охватывает настройку, настройку и автоматизацию."
-"title": "Освоение SmartArt в PowerPoint&#58; Автоматизация презентаций с помощью Aspose.Slides Java"
+"title": "Освоение SmartArt в PowerPoint: Автоматизация презентаций с помощью Aspose.Slides Java"
 "url": "/ru/java/smart-art-diagrams/master-smartart-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

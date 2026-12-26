@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à gérer les règles de remplacement des polices en Java avec Aspose.Slides pour une présentation cohérente sur toutes les plateformes. Ce guide couvre la configuration, la création de règles et leurs applications pratiques."
-"title": "Gérer les polices de secours en Java à l'aide d'Aspose.Slides &#58; un guide complet"
+"title": "Gérer les polices de secours en Java à l'aide d'Aspose.Slides: un guide complet"
 "url": "/fr/java/formatting-styles/manage-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

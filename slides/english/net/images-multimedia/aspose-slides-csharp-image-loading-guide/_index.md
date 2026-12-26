@@ -1,5 +1,5 @@
 ---
-title: "How to Load Images in Aspose.Slides with C#&#58; A Step-by-Step Guide for .NET Developers"
+title: "How to Load Images in Aspose.Slides with C#: A Step-by-Step Guide for .NET Developers"
 description: "Learn how to seamlessly integrate images into your PowerPoint presentations using Aspose.Slides and C#. Enhance slides with visual elements effectively."
 date: "2025-04-15"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for Java&#58; Master PPTX Table & Text Manipulation in PowerPoint Presentations"
+title: "Aspose.Slides for Java: Master PPTX Table & Text Manipulation in PowerPoint Presentations"
 description: "Learn how to automate PowerPoint presentations with Aspose.Slides for Java. This guide covers table and text manipulation, ensuring efficient PPTX file handling."
 date: "2025-04-18"
 weight: 1

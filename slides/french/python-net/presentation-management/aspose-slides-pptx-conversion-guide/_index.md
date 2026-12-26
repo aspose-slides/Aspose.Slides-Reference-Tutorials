@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à convertir des présentations PowerPoint au format PDF/A et à exporter des diapositives sous forme d'images avec Aspose.Slides pour Python. Optimisez efficacement vos flux de travail de gestion documentaire."
-"title": "Maîtrisez la conversion PowerPoint avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Maîtrisez la conversion PowerPoint avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/presentation-management/aspose-slides-pptx-conversion-guide/"
 "weight": 1
 ---

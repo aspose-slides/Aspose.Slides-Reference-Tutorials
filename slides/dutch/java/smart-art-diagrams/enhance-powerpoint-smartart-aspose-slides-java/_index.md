@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u SmartArt-diagrammen in PowerPoint-presentaties kunt maken en aanpassen met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, aanpassing en het opslaan van uw werk, met praktische toepassingen."
-"title": "Verbeter PowerPoint SmartArt-diagrammen met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Verbeter PowerPoint SmartArt-diagrammen met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/smart-art-diagrams/enhance-powerpoint-smartart-aspose-slides-java/"
 "weight": 1
 ---

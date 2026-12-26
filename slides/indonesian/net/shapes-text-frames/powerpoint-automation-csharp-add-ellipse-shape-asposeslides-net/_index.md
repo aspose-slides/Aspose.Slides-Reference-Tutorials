@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dalam C# dengan menambahkan bentuk elips menggunakan Aspose.Slides untuk .NET. Sederhanakan alur kerja Anda dengan panduan lengkap ini."
-"title": "C# PowerPoint Automation&#58; Menambahkan Bentuk Elips Menggunakan Aspose.Slides .NET"
+"title": "C# PowerPoint Automation: Menambahkan Bentuk Elips Menggunakan Aspose.Slides .NET"
 "url": "/id/net/shapes-text-frames/powerpoint-automation-csharp-add-ellipse-shape-asposeslides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a implementar la reserva de fuentes en Aspose.Slides para .NET con nuestra guía completa. Garantice la consistencia de la representación de documentos en todas las plataformas mediante reglas de reserva personalizadas."
-"title": "Implementación de la reserva de fuentes en Aspose.Slides para .NET&#58; una guía completa"
+"title": "Implementación de la reserva de fuentes en Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/shapes-text-frames/comprehensive-font-fallback-aspose-slides-net/"
 "weight": 1
 ---

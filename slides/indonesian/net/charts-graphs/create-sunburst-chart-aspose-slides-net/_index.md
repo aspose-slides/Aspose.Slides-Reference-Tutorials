@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat bagan sunburst dinamis untuk visualisasi data hierarkis menggunakan Aspose.Slides dengan panduan komprehensif ini."
-"title": "Cara Membuat Bagan Sunburst di .NET Menggunakan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Bagan Sunburst di .NET Menggunakan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/create-sunburst-chart-aspose-slides-net/"
 "weight": 1
 ---

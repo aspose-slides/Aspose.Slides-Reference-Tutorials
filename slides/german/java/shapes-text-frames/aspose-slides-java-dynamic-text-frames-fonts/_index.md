@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie die Präsentationserstellung mit Aspose.Slides für Java automatisieren. Passen Sie Textrahmen und Schriftstile dynamisch an – perfekt für Geschäftspräsentationen oder Lehrvorträge."
-"title": "Aspose.Slides für Java&#58; Anleitung zur dynamischen Textrahmen- und Schriftartenanpassung"
+"title": "Aspose.Slides für Java: Anleitung zur dynamischen Textrahmen- und Schriftartenanpassung"
 "url": "/de/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/"
 "weight": 1
 ---

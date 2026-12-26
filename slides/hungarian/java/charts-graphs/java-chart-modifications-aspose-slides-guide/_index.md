@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Ismerje meg, hogyan módosíthatja a diagramokat PowerPoint-bemutatókban az Aspose.Slides for Java használatával. Ez az útmutató a beállítást, az adatmódosítást és egyebeket ismerteti."
-"title": "Java diagrammódosítások elsajátítása&#58; Átfogó útmutató az Aspose.Slides Java-beli használatához"
+"title": "Java diagrammódosítások elsajátítása: Átfogó útmutató az Aspose.Slides Java-beli használatához"
 "url": "/hu/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

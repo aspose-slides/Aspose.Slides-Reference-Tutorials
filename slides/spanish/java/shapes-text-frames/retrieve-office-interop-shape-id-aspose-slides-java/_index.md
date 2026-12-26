@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a extraer eficazmente identificadores de forma únicos de presentaciones de PowerPoint con Java y Aspose.Slides. Siga esta guía completa para una integración fluida."
-"title": "Cómo recuperar el ID de forma de interoperabilidad de Office en Java con Aspose.Slides&#58; guía paso a paso"
+"title": "Cómo recuperar el ID de forma de interoperabilidad de Office en Java con Aspose.Slides: guía paso a paso"
 "url": "/es/java/shapes-text-frames/retrieve-office-interop-shape-id-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come attivare o disattivare i controlli multimediali nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Aumenta il coinvolgimento del pubblico e semplifica le tue presentazioni."
-"title": "Padroneggiare i controlli multimediali in PowerPoint con Aspose.Slides .NET&#58; una guida completa"
+"title": "Padroneggiare i controlli multimediali in PowerPoint con Aspose.Slides .NET: una guida completa"
 "url": "/it/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Embed YouTube Videos in PowerPoint Using Aspose.Slides for .NET&#58; A Complete Guide"
+title: "Embed YouTube Videos in PowerPoint Using Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to seamlessly embed YouTube videos into your PowerPoint presentations using Aspose.Slides for .NET. Enhance engagement and interactivity with this step-by-step guide."
 date: "2025-04-15"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Extract Text from Presentations Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Extract Text from Presentations Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Master text extraction from PowerPoint presentations with Aspose.Slides for Java. Learn to extract comments, slide texts, and notes efficiently."
 date: "2025-04-18"
 weight: 1

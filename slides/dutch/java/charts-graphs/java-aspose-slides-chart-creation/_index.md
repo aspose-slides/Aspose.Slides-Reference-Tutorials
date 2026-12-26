@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u grafieken in Java-presentaties kunt maken en aanpassen met Aspose.Slides. Deze handleiding behandelt alles, van het instellen van uw omgeving tot het opslaan van uw presentatie."
-"title": "Mastergrafiekcreatie in Java met Aspose.Slides&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Mastergrafiekcreatie in Java met Aspose.Slides: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/java/charts-graphs/java-aspose-slides-chart-creation/"
 "weight": 1
 ---

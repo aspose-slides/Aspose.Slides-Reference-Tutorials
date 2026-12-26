@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarından yazma korumasını kolayca nasıl kaldıracağınızı öğrenin. Adım adım kılavuzumuzla düzenleme yeteneklerinizi geliştirin."
-"title": "PowerPoint Sunularınızın Kilidini Açın&#58; Aspose.Slides for .NET Kullanarak Yazma Korumasını Kaldırın"
+"title": "PowerPoint Sunularınızın Kilidini Açın: Aspose.Slides for .NET Kullanarak Yazma Korumasını Kaldırın"
 "url": "/tr/net/security-protection/remove-write-protection-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

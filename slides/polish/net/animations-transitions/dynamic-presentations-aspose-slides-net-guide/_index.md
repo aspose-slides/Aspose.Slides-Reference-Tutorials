@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć wciągające prezentacje za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację pokazu slajdów, animacje, przejścia i optymalizację pokazów slajdów."
-"title": "Tworzenie angażujących prezentacji za pomocą Aspose.Slides.NET&#58; Kompletny przewodnik po animacjach i przejściach"
+"title": "Tworzenie angażujących prezentacji za pomocą Aspose.Slides.NET: Kompletny przewodnik po animacjach i przejściach"
 "url": "/pl/net/animations-transitions/dynamic-presentations-aspose-slides-net-guide/"
 "weight": 1
 ---

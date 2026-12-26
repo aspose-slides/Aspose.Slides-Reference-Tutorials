@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Padroneggia l'arte di creare e personalizzare forme nelle presentazioni utilizzando Aspose.Slides per Java. Scopri come aggiungere nuove forme, configurare percorsi geometrici e salvare il tuo lavoro in modo efficiente."
-"title": "Crea forme con Aspose.Slides per Java&#58; una guida completa alla progettazione di presentazioni personalizzate"
+"title": "Crea forme con Aspose.Slides per Java: una guida completa alla progettazione di presentazioni personalizzate"
 "url": "/it/java/shapes-text-frames/create-shapes-aspose-slides-java-guide/"
 "weight": 1
 ---

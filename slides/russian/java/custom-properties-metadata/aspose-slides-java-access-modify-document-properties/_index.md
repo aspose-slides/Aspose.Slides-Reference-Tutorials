@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как эффективно получать доступ и изменять свойства документа презентации с помощью Aspose.Slides для Java. Идеально подходит для автоматизации задач в ваших приложениях Java."
-"title": "Доступ и изменение свойств документа презентации с помощью Aspose.Slides для Java&#58; Полное руководство"
+"title": "Доступ и изменение свойств документа презентации с помощью Aspose.Slides для Java: Полное руководство"
 "url": "/ru/java/custom-properties-metadata/aspose-slides-java-access-modify-document-properties/"
 "weight": 1
 ---

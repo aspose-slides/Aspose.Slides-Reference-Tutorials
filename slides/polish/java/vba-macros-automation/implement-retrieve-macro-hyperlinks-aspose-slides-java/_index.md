@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak implementować i pobierać hiperłącza makro w Aspose.Slides dla Java dzięki temu przewodnikowi krok po kroku. Zwiększ interaktywność swoich prezentacji już dziś."
-"title": "Implementacja i pobieranie hiperłączy makr w Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Implementacja i pobieranie hiperłączy makr w Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/vba-macros-automation/implement-retrieve-macro-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je professionele organigrammen maakt en opslaat in PowerPoint met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, implementatie en probleemoplossing."
-"title": "Een organigram maken met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "Een organigram maken met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/smart-art-diagrams/create-organization-chart-aspose-slides-python/"
 "weight": 1
 ---

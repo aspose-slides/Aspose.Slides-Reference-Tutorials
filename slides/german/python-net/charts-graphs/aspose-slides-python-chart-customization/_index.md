@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie Ihre PowerPoint-Diagramme optimieren, indem Sie unnötige Elemente ausblenden und Serienstile mit Aspose.Slides für Python anpassen. Verbessern Sie die Klarheit und Ästhetik Ihrer Präsentationen."
-"title": "Verbessern Sie PowerPoint-Diagramme mit Python&#58; Info- und Stilreihen mit Aspose.Slides ausblenden"
+"title": "Verbessern Sie PowerPoint-Diagramme mit Python: Info- und Stilreihen mit Aspose.Slides ausblenden"
 "url": "/de/python-net/charts-graphs/aspose-slides-python-chart-customization/"
 "weight": 1
 ---

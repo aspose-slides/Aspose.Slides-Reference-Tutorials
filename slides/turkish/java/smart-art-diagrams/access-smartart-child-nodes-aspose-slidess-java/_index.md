@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java için Aspose.Slides'ı kullanarak SmartArt'taki alt düğümlere programlı olarak nasıl erişeceğinizi öğrenin. Sunum otomasyonunuzu ve veri çıkarma becerilerinizi geliştirin."
-"title": "Java için Aspose.Slides ile SmartArt Alt Düğümlerine Erişim&#58; Adım Adım Kılavuz"
+"title": "Java için Aspose.Slides ile SmartArt Alt Düğümlerine Erişim: Adım Adım Kılavuz"
 "url": "/tr/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à comparer les masques de diapositives de vos présentations avec Aspose.Slides pour Java. Assurez la cohérence et l'uniformité de vos présentations PowerPoint grâce à ce tutoriel détaillé."
-"title": "Maîtriser les comparaisons de diapositives en Java avec Aspose.Slides &#58; un guide complet"
+"title": "Maîtriser les comparaisons de diapositives en Java avec Aspose.Slides: un guide complet"
 "url": "/fr/java/slide-management/aspose-slides-java-slide-comparison-guide/"
 "weight": 1
 ---

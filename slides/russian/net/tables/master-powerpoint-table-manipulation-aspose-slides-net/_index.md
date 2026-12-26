@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как автоматизировать обработку таблиц в PowerPoint с помощью Aspose.Slides для .NET, включая методы настройки, доступа и изменения."
-"title": "Автоматизируйте работу с таблицами PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Автоматизируйте работу с таблицами PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/tables/master-powerpoint-table-manipulation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan hozhatsz létre és formázhatsz dinamikus prezentációkat Java nyelven az Aspose.Slides segítségével. Ez az útmutató mindent lefed a beállítástól a vizuális effektek alkalmazásáig."
-"title": "Aspose.Slides Java-hoz&#58; lépésről lépésre útmutató prezentációk létrehozásához és formázásához"
+"title": "Aspose.Slides Java-hoz: lépésről lépésre útmutató prezentációk létrehozásához és formázásához"
 "url": "/hu/java/formatting-styles/aspose-slides-java-create-style-presentations/"
 "weight": 1
 ---

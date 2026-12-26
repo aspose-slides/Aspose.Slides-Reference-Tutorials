@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Làm chủ việc tạo và định dạng slide trong Java bằng Aspose.Slides. Hướng dẫn này bao gồm thiết lập, tạo slide, định dạng văn bản và lưu bản trình bày."
-"title": "Hướng dẫn sử dụng Java Aspose.Slides&#58; Tạo & Định dạng Slide theo Chương trình"
+"title": "Hướng dẫn sử dụng Java Aspose.Slides: Tạo & Định dạng Slide theo Chương trình"
 "url": "/vi/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

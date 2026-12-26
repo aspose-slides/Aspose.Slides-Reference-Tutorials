@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare in modo efficiente grafici a torta in PowerPoint utilizzando Aspose.Slides per .NET. Questa guida dettagliata illustra l'installazione, la creazione di grafici e la manipolazione dei dati."
-"title": "Come creare grafici a torta in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come creare grafici a torta in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/charts-graphs/create-pie-charts-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "जानें कि Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों में उच्च-गुणवत्ता वाले, स्केलेबल वेक्टर ग्राफ़िक्स (SVG) को सहजता से कैसे जोड़ा जाए। यह चरण-दर-चरण मार्गदर्शिका इंस्टॉलेशन, कार्यान्वयन और अनुकूलन को कवर करती है।"
-"title": "Aspose.Slides .NET ट्यूटोरियल&#58; PowerPoint प्रस्तुतियों में SVG जोड़ना"
+"title": "Aspose.Slides .NET ट्यूटोरियल: PowerPoint प्रस्तुतियों में SVG जोड़ना"
 "url": "/hi/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

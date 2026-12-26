@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ प्रस्तुति अनुभाग प्रबंधन को स्वचालित करने का तरीका जानें, जिसमें अनुभागों को पुनः क्रमित करना, हटाना और जोड़ना शामिल है।"
-"title": "मास्टर Aspose.Slides for Java&#58; कुशल प्रस्तुति अनुभाग प्रबंधन"
+"title": "मास्टर Aspose.Slides for Java: कुशल प्रस्तुति अनुभाग प्रबंधन"
 "url": "/hi/java/master-slides-templates/aspose-slides-java-section-management/"
 "weight": 1
 ---

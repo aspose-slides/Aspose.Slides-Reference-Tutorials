@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 Excel 檔案嵌入到 PowerPoint 投影片中。本教學將引導您完成整個過程，使您的簡報以資料為驅動並具有互動性。"
-"title": "使用 Python 將 Excel 作為 OLE 物件嵌入 PowerPoint&#58;綜合指南"
+"title": "使用 Python 將 Excel 作為 OLE 物件嵌入 PowerPoint:綜合指南"
 "url": "/zh-hant/python-net/ole-objects-embedding/embed-excel-ole-object-powerpoint-python/"
 "weight": 1
 ---

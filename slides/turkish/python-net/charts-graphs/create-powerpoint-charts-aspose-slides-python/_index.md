@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python ile PowerPoint grafikleri oluşturmayı ve düzenlemeyi öğrenin; otomatik grafik oluşturma ve özelleştirme ile sunumlarınızı geliştirin."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint Grafikleri Oluşturun&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint Grafikleri Oluşturun: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/charts-graphs/create-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

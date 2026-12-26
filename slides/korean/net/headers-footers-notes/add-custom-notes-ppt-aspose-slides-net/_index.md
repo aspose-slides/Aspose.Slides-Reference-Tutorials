@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 사용자 정의 메모를 추가하는 방법과 개인화된 주석으로 프레젠테이션을 향상시키는 방법을 알아보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 사용자 지정 노트 추가하기&#58; 포괄적인 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 사용자 지정 노트 추가하기: 포괄적인 가이드"
 "url": "/ko/net/headers-footers-notes/add-custom-notes-ppt-aspose-slides-net/"
 "weight": 1
 ---

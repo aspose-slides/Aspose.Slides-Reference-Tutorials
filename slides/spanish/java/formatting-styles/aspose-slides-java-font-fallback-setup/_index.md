@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a implementar reglas de reserva de fuentes personalizadas en Aspose.Slides para Java, garantizando una representación perfecta del texto en presentaciones con diversos conjuntos de caracteres."
-"title": "Dominar la reserva de fuentes en Aspose.Slides Java&#58; guía paso a paso"
+"title": "Dominar la reserva de fuentes en Aspose.Slides Java: guía paso a paso"
 "url": "/es/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

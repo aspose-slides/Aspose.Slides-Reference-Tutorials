@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách nén hình ảnh hiệu quả trong các bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Giảm kích thước tệp và nâng cao hiệu suất."
-"title": "Cách nén hình ảnh trong PowerPoint bằng Aspose.Slides Python&#58; Hướng dẫn từng bước"
+"title": "Cách nén hình ảnh trong PowerPoint bằng Aspose.Slides Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/images-multimedia/compress-images-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

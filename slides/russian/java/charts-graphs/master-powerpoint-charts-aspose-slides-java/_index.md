@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как настраивать и улучшать диаграммы PowerPoint с помощью Aspose.Slides для Java. Измените типы осей категорий, настройте единицы измерения и сохраните с легкостью."
-"title": "Освоение диаграмм PowerPoint на Java&#58; Aspose.Slides для динамических улучшений презентаций"
+"title": "Освоение диаграмм PowerPoint на Java: Aspose.Slides для динамических улучшений презентаций"
 "url": "/ru/java/charts-graphs/master-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

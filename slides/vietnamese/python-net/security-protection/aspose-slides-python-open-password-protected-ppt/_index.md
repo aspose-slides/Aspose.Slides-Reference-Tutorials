@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Nắm vững cách mở các bài thuyết trình PowerPoint được bảo vệ bằng mật khẩu bằng Aspose.Slides for Python. Làm theo hướng dẫn này để biết hướng dẫn từng bước và các ứng dụng thực tế."
-"title": "Mở khóa PPT được bảo vệ bằng mật khẩu với Aspose.Slides trong Python&#58; Hướng dẫn từng bước"
+"title": "Mở khóa PPT được bảo vệ bằng mật khẩu với Aspose.Slides trong Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/security-protection/aspose-slides-python-open-password-protected-ppt/"
 "weight": 1
 ---

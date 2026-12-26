@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyempurnakan bagan PowerPoint Anda dengan batas membulat menggunakan Aspose.Slides .NET. Ikuti panduan lengkap ini untuk desain presentasi modern."
-"title": "Cara Menambahkan Batas Bulat ke Bagan PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Batas Bulat ke Bagan PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/add-rounded-borders-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

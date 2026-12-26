@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menambahkan dan memformat hyperlink dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java, meningkatkan interaktivitas dengan langkah-langkah yang jelas."
-"title": "Master Aspose.Slides untuk Java&#58; Menambahkan Hyperlink dalam Presentasi"
+"title": "Master Aspose.Slides untuk Java: Menambahkan Hyperlink dalam Presentasi"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

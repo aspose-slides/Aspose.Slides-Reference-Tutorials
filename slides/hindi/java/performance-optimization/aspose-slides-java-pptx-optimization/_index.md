@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PPTX फ़ाइलों को कुशलतापूर्वक अनुकूलित करना सीखें। यह मार्गदर्शिका सेटअप, कॉन्फ़िगरेशन विकल्प और बेहतर प्रदर्शन के साथ प्रस्तुतियाँ सहेजने को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके PPTX फ़ाइलों को अनुकूलित करें&#58; प्रदर्शन अनुकूलन के लिए एक संपूर्ण मार्गदर्शिका"
+"title": "Aspose.Slides for Java का उपयोग करके PPTX फ़ाइलों को अनुकूलित करें: प्रदर्शन अनुकूलन के लिए एक संपूर्ण मार्गदर्शिका"
 "url": "/hi/java/performance-optimization/aspose-slides-java-pptx-optimization/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo và cấu hình slide thuyết trình chuyên nghiệp bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, định dạng văn bản và các biện pháp thực hành tốt nhất."
-"title": "Làm chủ Slide trình bày với Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ Slide trình bày với Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/master-slides-templates/master-presentation-slides-aspose-slides-dotnet/"
 "weight": 1
 ---

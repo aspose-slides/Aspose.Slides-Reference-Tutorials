@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a dominar el formato de texto en tablas de PowerPoint con Aspose.Slides para .NET. Mejore la legibilidad y la consistencia del diseño con tutoriales paso a paso."
-"title": "Domine el formato de texto en tablas de PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Domine el formato de texto en tablas de PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/tables/mastering-text-formatting-powerpoint-tables-aspose-slides-dot-net/"
 "weight": 1
 ---

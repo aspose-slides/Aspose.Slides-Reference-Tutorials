@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 的連接器連接形狀，以程式設計方式增強您的 PowerPoint 簡報。"
-"title": "掌握 Aspose.Slides Java&#58;在 PowerPoint 中高效率連結形狀"
+"title": "掌握 Aspose.Slides Java:在 PowerPoint 中高效率連結形狀"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

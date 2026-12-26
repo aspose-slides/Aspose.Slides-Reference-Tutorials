@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 프레젠테이션을 자동화하는 방법을 알아보세요. 이 가이드에서는 프레젠테이션을 효율적으로 만들고, 사용자 지정하고, 저장하는 방법을 다룹니다."
-"title": "Java용 Aspose.Slides 마스터하기&#58; PowerPoint 프레젠테이션 만들기 및 사용자 지정"
+"title": "Java용 Aspose.Slides 마스터하기: PowerPoint 프레젠테이션 만들기 및 사용자 지정"
 "url": "/ko/java/formatting-styles/master-aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

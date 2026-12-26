@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách nhúng khung video vào slide PowerPoint một cách liền mạch bằng Aspose.Slides for Python. Hướng dẫn này bao gồm tất cả các bước, từ thiết lập đến triển khai."
-"title": "Cách nhúng khung video vào slide PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Cách nhúng khung video vào slide PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/images-multimedia/embed-video-aspose-slides-python/"
 "weight": 1
 ---

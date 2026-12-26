@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarında resim işaretleyicilerle çizgi grafikleri oluşturmayı ve özelleştirmeyi öğrenin. Veri görselleştirme becerilerinizi zahmetsizce geliştirin."
-"title": "Aspose.Slides for Python Kullanarak Resim İşaretleyicilerle Çizgi Grafikleri Oluşturun&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak Resim İşaretleyicilerle Çizgi Grafikleri Oluşturun: Adım Adım Kılavuz"
 "url": "/tr/python-net/charts-graphs/create-line-charts-image-markers-aspose-slides-python/"
 "weight": 1
 ---

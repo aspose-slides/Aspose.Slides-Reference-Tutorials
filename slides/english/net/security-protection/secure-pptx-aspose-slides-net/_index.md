@@ -1,5 +1,5 @@
 ---
-title: "Secure and Protect PPTX Files Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Secure and Protect PPTX Files Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to password-protect PowerPoint presentations using Aspose.Slides for .NET. Follow this guide to secure document properties efficiently."
 date: "2025-04-15"
 weight: 1

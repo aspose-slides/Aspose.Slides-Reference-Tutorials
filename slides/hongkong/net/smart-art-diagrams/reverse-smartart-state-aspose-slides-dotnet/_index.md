@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 反轉 PowerPoint 簡報中 SmartArt 圖形的狀態。本指南涵蓋安裝、設定和逐步實施。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 逆轉 SmartArt 狀態逐步指南"
+"title": "如何使用 Aspose.Slides for .NET: 逆轉 SmartArt 狀態逐步指南"
 "url": "/zh-hant/net/smart-art-diagrams/reverse-smartart-state-aspose-slides-dotnet/"
 "weight": 1
 ---

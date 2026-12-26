@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan kapcsolhatsz össze alakzatokat összekötőkkel az Aspose.Slides for Java segítségével, és hogyan teheted programozottan még hatékonyabbá PowerPoint-bemutatóidat."
-"title": "Aspose.Slides Java&#5; Alakzatok hatékony összekapcsolása PowerPointban"
+"title": "Aspose.Slides Java: Alakzatok hatékony összekapcsolása PowerPointban"
 "url": "/hu/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides cho .NET để tích hợp các giá trị ô Excel dưới dạng nhãn động trong biểu đồ PowerPoint. Cải thiện bài thuyết trình của bạn với hướng dẫn từng bước."
-"title": "Aspose.Slides cho nhãn ô Excel .NET&#58; trong biểu đồ PowerPoint | Hướng dẫn từng bước"
+"title": "Aspose.Slides cho nhãn ô Excel .NET: trong biểu đồ PowerPoint | Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

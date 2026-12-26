@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come convertire le presentazioni PowerPoint in PDF senza problemi utilizzando Aspose.Slides per Python. Segui la nostra guida passo passo con esempi di codice e applicazioni pratiche."
-"title": "Convertire PowerPoint in PDF utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Convertire PowerPoint in PDF utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/presentation-management/convert-powerpoint-pdf-aspose-slides-python/"
 "weight": 1
 ---

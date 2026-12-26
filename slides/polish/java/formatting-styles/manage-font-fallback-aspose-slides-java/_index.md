@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zarządzać regułami zapasowymi czcionek w Javie za pomocą Aspose.Slides, aby uzyskać spójny wygląd prezentacji na różnych platformach. Ten przewodnik obejmuje konfigurację, tworzenie reguł i praktyczne zastosowania."
-"title": "Zarządzanie zapasowymi czcionkami w Javie przy użyciu Aspose.Slides&#58; Kompletny przewodnik"
+"title": "Zarządzanie zapasowymi czcionkami w Javie przy użyciu Aspose.Slides: Kompletny przewodnik"
 "url": "/pl/java/formatting-styles/manage-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách truy cập và sửa đổi hiệu quả các thuộc tính tài liệu trình bày bằng Aspose.Slides for Java. Hoàn hảo để tự động hóa các tác vụ trong ứng dụng Java của bạn."
-"title": "Truy cập và sửa đổi thuộc tính tài liệu trình bày bằng Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Truy cập và sửa đổi thuộc tính tài liệu trình bày bằng Aspose.Slides cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/custom-properties-metadata/aspose-slides-java-access-modify-document-properties/"
 "weight": 1
 ---

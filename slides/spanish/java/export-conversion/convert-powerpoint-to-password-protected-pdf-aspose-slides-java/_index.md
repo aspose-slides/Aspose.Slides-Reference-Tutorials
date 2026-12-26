@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a convertir de forma segura presentaciones de PowerPoint en archivos PDF protegidos con contraseña usando Aspose.Slides para Java. Siga esta guía paso a paso para mejorar la seguridad de sus documentos."
-"title": "Convierta PowerPoint a PDF protegido con contraseña con Aspose.Slides Java&#58; una guía completa"
+"title": "Convierta PowerPoint a PDF protegido con contraseña con Aspose.Slides Java: una guía completa"
 "url": "/es/java/export-conversion/convert-powerpoint-to-password-protected-pdf-aspose-slides-java/"
 "weight": 1
 ---

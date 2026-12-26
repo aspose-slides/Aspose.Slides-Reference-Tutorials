@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u miniatuurafbeeldingen van dia-aantekeningen maakt met Aspose.Slides voor .NET, waarmee u uw mogelijkheden voor presentatiebeheer uitbreidt."
-"title": "Genereer miniatuurafbeeldingen van dia-notities met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Genereer miniatuurafbeeldingen van dia-notities met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/printing-rendering/create-thumbnail-images-slide-notes-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何有效地使用 Aspose.Slides for .NET 来确保字体一致性并以 JPEG 格式导出高质量的幻灯片图像。"
-"title": "掌握 Aspose.Slides .NET&#58; 字体替换和幻灯片图像导出技术"
+"title": "掌握 Aspose.Slides .NET: 字体替换和幻灯片图像导出技术"
 "url": "/zh/net/export-conversion/aspose-slides-net-font-substitution-slide-export/"
 "weight": 1
 ---

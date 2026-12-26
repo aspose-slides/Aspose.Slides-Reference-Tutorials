@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、PDF エクスポート時にインク注釈を制御する方法を学びます。インクオブジェクトの表示/非表示、ROP 設定の構成を習得します。"
-"title": "Aspose.Slides .NET&#58; PDFエクスポートでインク注釈を表示または非表示にする方法"
+"title": "Aspose.Slides .NET: PDFエクスポートでインク注釈を表示または非表示にする方法"
 "url": "/ja/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

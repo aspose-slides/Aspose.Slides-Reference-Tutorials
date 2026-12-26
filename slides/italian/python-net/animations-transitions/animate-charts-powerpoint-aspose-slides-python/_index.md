@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come animare i grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Questa guida illustra come caricare le diapositive, animare gli elementi dei grafici e salvare il tuo lavoro."
-"title": "Come animare i grafici in PowerPoint usando Aspose.Slides per Python&#58; una guida completa"
+"title": "Come animare i grafici in PowerPoint usando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/animations-transitions/animate-charts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

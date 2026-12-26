@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как извлекать стили текста из презентаций PowerPoint с помощью Aspose.Slides для Python. Автоматизируйте свои рабочие процессы с документами и расширьте возможности обработки презентаций."
-"title": "Извлечение стилей текста из PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Извлечение стилей текста из PowerPoint с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/formatting-styles/aspose-slides-python-extract-text-styles-powerpoint/"
 "weight": 1
 ---

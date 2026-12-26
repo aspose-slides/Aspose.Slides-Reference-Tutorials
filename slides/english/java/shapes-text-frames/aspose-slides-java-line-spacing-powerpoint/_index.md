@@ -1,5 +1,5 @@
 ---
-title: "Master Line Spacing in PowerPoint using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Master Line Spacing in PowerPoint using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to adjust line spacing in PowerPoint presentations with Aspose.Slides for Java. Enhance your slides' readability and visual appeal with this step-by-step guide."
 date: "2025-04-18"
 weight: 1

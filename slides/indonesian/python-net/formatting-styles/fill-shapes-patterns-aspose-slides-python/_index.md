@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengisi bentuk dengan pola menggunakan Aspose.Slides untuk Python. Panduan komprehensif ini mencakup penyiapan, implementasi, dan aplikasi praktis."
-"title": "Mengisi Bentuk dengan Pola di Aspose.Slides untuk Python&#58; Panduan Lengkap untuk Meningkatkan Presentasi"
+"title": "Mengisi Bentuk dengan Pola di Aspose.Slides untuk Python: Panduan Lengkap untuk Meningkatkan Presentasi"
 "url": "/id/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

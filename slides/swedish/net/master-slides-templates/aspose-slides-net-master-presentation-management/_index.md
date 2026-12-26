@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du automatiserar hanteringen av PowerPoint-presentationer med Aspose.Slides för .NET. Den här guiden beskriver hur du laddar, modifierar och sparar presentationer effektivt."
-"title": "Omfattande guide till presentationshantering med Aspose.Slides .NET&#5; Läser in och sparar bilder"
+"title": "Omfattande guide till presentationshantering med Aspose.Slides .NET: Läser in och sparar bilder"
 "url": "/sv/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

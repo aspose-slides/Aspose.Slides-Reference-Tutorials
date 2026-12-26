@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके स्लाइड निर्माण और आकार में बदलाव को स्वचालित करने का तरीका जानें। शक्तिशाली Java कोड उदाहरणों के साथ अपनी प्रस्तुतियों को सरल बनाएँ।"
-"title": "Aspose.Slides for Java&#58; PowerPoint स्लाइड्स में आकृतियाँ जोड़ना और संशोधित करना"
+"title": "Aspose.Slides for Java: PowerPoint स्लाइड्स में आकृतियाँ जोड़ना और संशोधित करना"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

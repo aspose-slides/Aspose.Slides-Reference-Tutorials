@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je PowerPoint-presentaties laadt, bewerkt en opslaat met Aspose.Slides Java. Beheers presentatiebewerkingen efficiënt met onze stapsgewijze handleiding."
-"title": "Beheers PowerPoint-manipulatie met Aspose.Slides Java&#58; uitgebreide handleiding voor presentatiebewerkingen"
+"title": "Beheers PowerPoint-manipulatie met Aspose.Slides Java: uitgebreide handleiding voor presentatiebewerkingen"
 "url": "/nl/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/"
 "weight": 1
 ---

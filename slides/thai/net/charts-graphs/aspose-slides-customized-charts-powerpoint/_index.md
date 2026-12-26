@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการสร้างงานนำเสนอ PowerPoint ที่น่าสนใจด้วยเครื่องหมายรูปภาพที่กำหนดเองในแผนภูมิเส้นโดยใช้ Aspose.Slides สำหรับ .NET ยกระดับการแสดงภาพข้อมูลของคุณได้อย่างง่ายดาย"
-"title": "แผนภูมิ PowerPoint ที่กำหนดเองใน .NET โดยใช้ Aspose.Slides&#58; การเพิ่มเครื่องหมายรูปภาพลงในแผนภูมิเส้น"
+"title": "แผนภูมิ PowerPoint ที่กำหนดเองใน .NET โดยใช้ Aspose.Slides: การเพิ่มเครื่องหมายรูปภาพลงในแผนภูมิเส้น"
 "url": "/th/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

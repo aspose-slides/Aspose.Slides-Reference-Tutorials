@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Bu ayrıntılı kılavuzla Aspose.Slides for Python'ı kullanarak PowerPoint sunumlarındaki SmartArt grafiklerinden metin çıkarmayı öğrenin."
-"title": "Aspose.Slides for Python kullanarak PowerPoint'teki SmartArt'tan Metin Çıkarma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python kullanarak PowerPoint'teki SmartArt'tan Metin Çıkarma: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/advanced-text-processing/extract-text-smartart-aspose-slides-python/"
 "weight": 1
 ---

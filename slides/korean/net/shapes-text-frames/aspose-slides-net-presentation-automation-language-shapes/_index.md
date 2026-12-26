@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 기본 텍스트 언어를 설정하고 도형을 추가하여 프레젠테이션을 자동화하는 방법을 알아보세요. 다국어 및 동적 콘텐츠에 적합합니다."
-"title": "Aspose.Slides를 사용하여 프레젠테이션 자동화&#58; 다국어 콘텐츠에 텍스트 언어 설정 및 도형 추가"
+"title": "Aspose.Slides를 사용하여 프레젠테이션 자동화: 다국어 콘텐츠에 텍스트 언어 설정 및 도형 추가"
 "url": "/ko/net/shapes-text-frames/aspose-slides-net-presentation-automation-language-shapes/"
 "weight": 1
 ---

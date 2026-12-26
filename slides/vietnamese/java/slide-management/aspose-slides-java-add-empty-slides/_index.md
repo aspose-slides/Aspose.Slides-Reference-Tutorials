@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thêm nhiều slide trống vào bài thuyết trình của bạn một cách hiệu quả với Aspose.Slides for Java. Tối ưu hóa việc quản lý slide và tăng năng suất."
-"title": "Cách thêm nhiều slide trống bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Cách thêm nhiều slide trống bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/slide-management/aspose-slides-java-add-empty-slides/"
 "weight": 1
 ---

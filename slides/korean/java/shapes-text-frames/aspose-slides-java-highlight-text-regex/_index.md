@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides Java와 정규식을 사용하여 PowerPoint 프레젠테이션에서 텍스트 강조 표시를 자동화하는 방법을 알아보세요. 이 가이드에서는 파일 로드, 패턴 컴파일, 강조 표시 적용 및 저장 방법을 다룹니다."
-"title": "PowerPoint에서 정규식을 사용하여 Aspose.Slides Java&#58; 텍스트 강조 표시 마스터하기"
+"title": "PowerPoint에서 정규식을 사용하여 Aspose.Slides Java: 텍스트 강조 표시 마스터하기"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

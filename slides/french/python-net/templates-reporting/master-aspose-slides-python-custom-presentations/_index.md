@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à utiliser Aspose.Slides pour Python pour automatiser la création de diapositives, personnaliser les arrière-plans, ajouter des sections et implémenter des cadres de zoom pour une navigation de présentation améliorée."
-"title": "Maîtrisez Aspose.Slides pour Python &#58; automatisez et personnalisez efficacement vos diapositives de présentation"
+"title": "Maîtrisez Aspose.Slides pour Python: automatisez et personnalisez efficacement vos diapositives de présentation"
 "url": "/fr/python-net/templates-reporting/master-aspose-slides-python-custom-presentations/"
 "weight": 1
 ---

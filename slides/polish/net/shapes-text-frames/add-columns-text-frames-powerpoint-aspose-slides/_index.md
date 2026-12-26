@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak łatwo dodawać kolumny do ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje wszystko, od konfiguracji po wdrożenie."
-"title": "Jak dodać kolumny do ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Jak dodać kolumny do ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

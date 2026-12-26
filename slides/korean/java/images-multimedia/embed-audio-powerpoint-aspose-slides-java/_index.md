@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 오디오를 포함하는 방법을 배우고, 프레젠테이션의 상호 작용성과 전문성을 향상하세요."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint에 오디오 삽입하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint에 오디오 삽입하기: 종합 가이드"
 "url": "/ko/java/images-multimedia/embed-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

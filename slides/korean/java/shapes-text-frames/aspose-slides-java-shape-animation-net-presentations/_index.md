@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 .NET 프레젠테이션에서 도형을 만들고 애니메이션을 적용하는 방법을 알아보세요. 이 가이드에서는 설정부터 고급 애니메이션까지 모든 것을 다룹니다."
-"title": "Java용 Aspose.Slides 마스터하기&#58; .NET 프레젠테이션에서 모양 만들기 및 애니메이션 적용"
+"title": "Java용 Aspose.Slides 마스터하기: .NET 프레젠테이션에서 모양 만들기 및 애니메이션 적용"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan menyesuaikan diagram donat dengan mudah dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Sempurnakan presentasi data visual Anda dengan panduan lengkap ini."
-"title": "Cara Membuat Bagan Donat di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Bagan Donat di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/create-doughnut-chart-aspose-slides-dot-net/"
 "weight": 1
 ---

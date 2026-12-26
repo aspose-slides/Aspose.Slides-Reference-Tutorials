@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как легко вставлять видеокадры в слайды PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает все этапы, от настройки до внедрения."
-"title": "Как встроить видеокадры в слайды PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Как встроить видеокадры в слайды PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/images-multimedia/embed-video-aspose-slides-python/"
 "weight": 1
 ---

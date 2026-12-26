@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Creation with Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Mastering Slide Creation with Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn to automate and enhance your presentation creation process using Aspose.Slides for Java. This guide covers everything from setting up directories to saving presentations."
 date: "2025-04-18"
 weight: 1

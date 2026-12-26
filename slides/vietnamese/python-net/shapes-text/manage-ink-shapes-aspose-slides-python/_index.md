@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động tùy chỉnh hình dạng mực trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Tăng cường sức hấp dẫn và sự tương tác trực quan cho các slide của bạn."
-"title": "Quản lý hình dạng mực trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Quản lý hình dạng mực trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/manage-ink-shapes-aspose-slides-python/"
 "weight": 1
 ---

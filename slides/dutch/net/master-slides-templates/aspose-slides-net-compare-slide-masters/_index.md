@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u diamastervergelijkingen kunt automatiseren met Aspose.Slides voor .NET. Verbeter de consistentie van uw presentatie en stroomlijn uw workflow met onze stapsgewijze handleiding."
-"title": "Diamasters vergelijken met Aspose.Slides .NET&#58; een complete gids"
+"title": "Diamasters vergelijken met Aspose.Slides .NET: een complete gids"
 "url": "/nl/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

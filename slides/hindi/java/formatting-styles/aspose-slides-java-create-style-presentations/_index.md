@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides का उपयोग करके जावा में गतिशील प्रस्तुतियाँ बनाना और उन्हें स्टाइल करना सीखें। यह गाइड सेटअप से लेकर विज़ुअल इफ़ेक्ट लागू करने तक सब कुछ कवर करती है।"
-"title": "Aspose.Slides for Java&#58; प्रस्तुतिकरण बनाने और स्टाइल करने के लिए चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Slides for Java: प्रस्तुतिकरण बनाने और स्टाइल करने के लिए चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/formatting-styles/aspose-slides-java-create-style-presentations/"
 "weight": 1
 ---

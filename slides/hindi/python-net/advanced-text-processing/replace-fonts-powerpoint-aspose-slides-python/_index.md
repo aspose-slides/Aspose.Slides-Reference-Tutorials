@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों में फ़ॉन्ट प्रतिस्थापन को स्वचालित कैसे करें। यह मार्गदर्शिका सेटअप, कोड उदाहरण और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में फ़ॉन्ट प्रतिस्थापन को स्वचालित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में फ़ॉन्ट प्रतिस्थापन को स्वचालित करें: एक व्यापक गाइड"
 "url": "/hi/python-net/advanced-text-processing/replace-fonts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

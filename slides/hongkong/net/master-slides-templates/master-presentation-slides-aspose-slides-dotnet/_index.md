@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 建立和設定專業簡報投影片。本指南涵蓋設定、文字格式和最佳實務。"
-"title": "使用 Aspose.Slides for .NET&#58; 製作簡報投影片綜合指南"
+"title": "使用 Aspose.Slides for .NET: 製作簡報投影片綜合指南"
 "url": "/zh-hant/net/master-slides-templates/master-presentation-slides-aspose-slides-dotnet/"
 "weight": 1
 ---

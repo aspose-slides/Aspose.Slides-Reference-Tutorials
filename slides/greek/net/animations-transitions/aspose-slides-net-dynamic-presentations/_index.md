@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Μάθετε πώς να βελτιώνετε τις παρουσιάσεις μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Slides για .NET, εστιάζοντας στην προσθήκη διαφανειών και ζουμ σε ενότητες."
-"title": "Δυναμικές Παρουσιάσεις με Aspose.Slides&#58; Προσθήκη Διαφανειών & Μεγέθυνση στο .NET"
+"title": "Δυναμικές Παρουσιάσεις με Aspose.Slides: Προσθήκη Διαφανειών & Μεγέθυνση στο .NET"
 "url": "/el/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

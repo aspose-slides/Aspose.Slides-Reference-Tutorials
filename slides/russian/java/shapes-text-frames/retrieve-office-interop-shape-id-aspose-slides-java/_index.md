@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как эффективно извлекать уникальные идентификаторы фигур из презентаций PowerPoint с помощью Java и Aspose.Slides. Следуйте этому всеобъемлющему руководству для бесшовной интеграции."
-"title": "Как получить идентификатор формы Office Interop в Java с помощью Aspose.Slides&#58; Пошаговое руководство"
+"title": "Как получить идентификатор формы Office Interop в Java с помощью Aspose.Slides: Пошаговое руководство"
 "url": "/ru/java/shapes-text-frames/retrieve-office-interop-shape-id-aspose-slides-java/"
 "weight": 1
 ---

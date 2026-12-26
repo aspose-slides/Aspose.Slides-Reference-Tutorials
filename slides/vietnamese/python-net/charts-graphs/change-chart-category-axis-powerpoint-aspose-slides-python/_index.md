@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách sửa đổi trục danh mục biểu đồ trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Hướng dẫn từng bước này giúp tăng cường độ rõ ràng của bản trình bày dữ liệu."
-"title": "Cách thay đổi trục danh mục biểu đồ trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Cách thay đổi trục danh mục biểu đồ trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/change-chart-category-axis-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

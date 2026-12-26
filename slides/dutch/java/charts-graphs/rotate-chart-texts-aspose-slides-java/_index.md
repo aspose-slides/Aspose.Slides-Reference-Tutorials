@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je diagramteksten roteert met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, aanpassing en aanbevolen procedures voor het verbeteren van je presentaties."
-"title": "Draai grafiekteksten in Java met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Draai grafiekteksten in Java met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/rotate-chart-texts-aspose-slides-java/"
 "weight": 1
 ---

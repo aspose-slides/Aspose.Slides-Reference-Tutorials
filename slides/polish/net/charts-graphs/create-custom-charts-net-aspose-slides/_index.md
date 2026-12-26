@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naucz się tworzyć i dostosowywać wykresy w .NET za pomocą Aspose.Slides. Ten przewodnik obejmuje wykresy kolumnowe klastrowane, etykiety danych i kształty do ulepszonych prezentacji."
-"title": "Tworzenie niestandardowych wykresów w .NET przy użyciu Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Tworzenie niestandardowych wykresów w .NET przy użyciu Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/create-custom-charts-net-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come migliorare le tue presentazioni collegando dati Excel esterni con Aspose.Slides per .NET. Questa guida ti guiderà nella configurazione, impostazione e implementazione di grafici dinamici."
-"title": "Come impostare una cartella di lavoro esterna per un grafico in Aspose.Slides .NET&#58; una guida passo passo"
+"title": "Come impostare una cartella di lavoro esterna per un grafico in Aspose.Slides .NET: una guida passo passo"
 "url": "/it/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

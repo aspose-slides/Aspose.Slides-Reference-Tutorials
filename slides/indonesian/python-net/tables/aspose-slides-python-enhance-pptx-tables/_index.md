@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menyempurnakan tabel PowerPoint menggunakan Aspose.Slides untuk Python. Kuasai tinggi font, perataan teks, dan jenis teks vertikal."
-"title": "Menguasai Pemformatan Teks Tabel PPTX dengan Aspose.Slides Python&#58; Panduan Lengkap"
+"title": "Menguasai Pemformatan Teks Tabel PPTX dengan Aspose.Slides Python: Panduan Lengkap"
 "url": "/id/python-net/tables/aspose-slides-python-enhance-pptx-tables/"
 "weight": 1
 ---

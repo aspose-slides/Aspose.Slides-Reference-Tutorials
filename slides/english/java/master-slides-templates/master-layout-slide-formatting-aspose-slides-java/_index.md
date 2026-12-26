@@ -1,5 +1,5 @@
 ---
-title: "Master Layout Slide Formatting in Aspose.Slides Java&#58; Access and Modify Fill & Line Formats"
+title: "Master Layout Slide Formatting in Aspose.Slides Java: Access and Modify Fill & Line Formats"
 description: "Learn to enhance your presentation slides using Aspose.Slides for Java. Access, modify fill and line formats programmatically with this comprehensive guide."
 date: "2025-04-17"
 weight: 1

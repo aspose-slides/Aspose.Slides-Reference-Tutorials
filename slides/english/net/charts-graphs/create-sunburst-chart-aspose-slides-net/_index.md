@@ -1,5 +1,5 @@
 ---
-title: "How to Create a Sunburst Chart in .NET Using Aspose.Slides&#58; A Step-by-Step Guide"
+title: "How to Create a Sunburst Chart in .NET Using Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to create dynamic sunburst charts for hierarchical data visualization using Aspose.Slides with this comprehensive guide."
 date: "2025-04-15"
 weight: 1

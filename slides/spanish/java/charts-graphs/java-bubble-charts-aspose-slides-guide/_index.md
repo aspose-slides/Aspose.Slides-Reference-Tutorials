@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a crear gráficos de burbujas dinámicos en Java con Aspose.Slides. Una guía completa para principiantes y expertos."
-"title": "Dominando los gráficos de burbujas de Java con Aspose.Slides&#58; tu guía completa"
+"title": "Dominando los gráficos de burbujas de Java con Aspose.Slides: tu guía completa"
 "url": "/es/java/charts-graphs/java-bubble-charts-aspose-slides-guide/"
 "weight": 1
 ---

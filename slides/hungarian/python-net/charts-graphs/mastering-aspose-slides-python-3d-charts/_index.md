@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tanuld meg, hogyan hozhatsz létre és szabhatsz testre 3D diagramokat az Aspose.Slides segítségével Python nyelven. Ez az oktatóanyag a beállítást, a diagramok testreszabását, az adatkezelést és egyebeket tárgyalja."
-"title": "Aspose.Slides elsajátítása Pythonban&#58; 3D diagramok létrehozása és testreszabása dinamikus prezentációkhoz"
+"title": "Aspose.Slides elsajátítása Pythonban: 3D diagramok létrehozása és testreszabása dinamikus prezentációkhoz"
 "url": "/hu/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

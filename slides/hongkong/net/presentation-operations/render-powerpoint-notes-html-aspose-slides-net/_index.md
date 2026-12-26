@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 筆記無縫轉換為 HTML，從而增強文件可存取性和 Web 發布能力。"
-"title": "使用 Aspose.Slides .NET&#58; 將 PowerPoint 筆記轉換為 HTML綜合指南"
+"title": "使用 Aspose.Slides .NET: 將 PowerPoint 筆記轉換為 HTML綜合指南"
 "url": "/zh-hant/net/presentation-operations/render-powerpoint-notes-html-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à automatiser la mise en forme de PowerPoint avec Aspose.Slides pour .NET. Ce guide couvre la création de répertoires, la mise en forme du texte et des applications pratiques."
-"title": "Automatiser la mise en forme de PowerPoint avec Aspose.Slides .NET &#58; un guide étape par étape"
+"title": "Automatiser la mise en forme de PowerPoint avec Aspose.Slides .NET: un guide étape par étape"
 "url": "/fr/net/formatting-styles/automate-ppt-formatting-asposeslides-net/"
 "weight": 1
 ---

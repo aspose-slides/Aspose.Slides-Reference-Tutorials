@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Java Formen in .NET-Präsentationen erstellen und animieren. Diese Anleitung deckt alles ab, von der Einrichtung bis hin zu fortgeschrittenen Animationen."
-"title": "Aspose.Slides für Java meistern&#58; Formen in .NET-Präsentationen erstellen und animieren"
+"title": "Aspose.Slides für Java meistern: Formen in .NET-Präsentationen erstellen und animieren"
 "url": "/de/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

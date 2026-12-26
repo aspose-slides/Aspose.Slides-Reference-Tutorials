@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में हाइपरलिंक से ऑडियो निकालने का तरीका जानें। यह मार्गदर्शिका सेटअप, निष्कर्षण और संसाधन प्रबंधन को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint हाइपरलिंक से ऑडियो निकालें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint हाइपरलिंक से ऑडियो निकालें: एक संपूर्ण गाइड"
 "url": "/hi/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/"
 "weight": 1
 ---

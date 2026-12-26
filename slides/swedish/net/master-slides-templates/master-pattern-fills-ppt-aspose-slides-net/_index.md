@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du förbättrar dina PowerPoint-presentationer genom att fylla former med anpassade mönster med hjälp av Aspose.Slides för .NET. Den här guiden täcker installation, implementering och praktiska tillämpningar."
-"title": "Master Pattern Fills i PowerPoint med Aspose.Slides .NET &#58; En omfattande guide för utvecklare och designers"
+"title": "Master Pattern Fills i PowerPoint med Aspose.Slides .NET: En omfattande guide för utvecklare och designers"
 "url": "/sv/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

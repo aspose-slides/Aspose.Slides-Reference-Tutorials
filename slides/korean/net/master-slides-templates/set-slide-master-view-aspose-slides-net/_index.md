@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 슬라이드 마스터 보기 설정을 자동화하는 방법을 알아보세요. 워크플로를 간소화하고 슬라이드 전체의 일관성을 유지하세요."
-"title": "Aspose.Slides .NET을 사용하여 PPTX에서 슬라이드 마스터 보기를 설정하는 방법&#58; 종합 가이드"
+"title": "Aspose.Slides .NET을 사용하여 PPTX에서 슬라이드 마스터 보기를 설정하는 방법: 종합 가이드"
 "url": "/ko/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

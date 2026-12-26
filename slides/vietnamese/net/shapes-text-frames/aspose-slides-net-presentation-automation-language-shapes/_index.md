@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động tạo bản trình bày bằng cách thiết lập ngôn ngữ văn bản mặc định và thêm hình dạng bằng Aspose.Slides cho .NET. Hoàn hảo cho nội dung đa ngôn ngữ và động."
-"title": "Tự động hóa bài thuyết trình với Aspose.Slides&#58; Đặt ngôn ngữ văn bản và thêm hình dạng cho nội dung đa ngôn ngữ"
+"title": "Tự động hóa bài thuyết trình với Aspose.Slides: Đặt ngôn ngữ văn bản và thêm hình dạng cho nội dung đa ngôn ngữ"
 "url": "/vi/net/shapes-text-frames/aspose-slides-net-presentation-automation-language-shapes/"
 "weight": 1
 ---

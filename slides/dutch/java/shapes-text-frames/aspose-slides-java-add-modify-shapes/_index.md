@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je het maken van dia's en het manipuleren van vormen automatiseert met Aspose.Slides voor Java. Stroomlijn je presentaties met krachtige Java-codevoorbeelden."
-"title": "Aspose.Slides voor Java&#58; vormen toevoegen en wijzigen in PowerPoint-dia's"
+"title": "Aspose.Slides voor Java: vormen toevoegen en wijzigen in PowerPoint-dia's"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

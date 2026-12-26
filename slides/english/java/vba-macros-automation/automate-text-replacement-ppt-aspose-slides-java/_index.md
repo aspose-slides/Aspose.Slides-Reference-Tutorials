@@ -1,5 +1,5 @@
 ---
-title: "Automate Text Replacement in PowerPoint with Aspose.Slides Java&#58; A Complete Guide"
+title: "Automate Text Replacement in PowerPoint with Aspose.Slides Java: A Complete Guide"
 description: "Learn how to automate text replacement in PowerPoint using Aspose.Slides for Java, enhancing productivity and ensuring consistency across documents."
 date: "2025-04-18"
 weight: 1

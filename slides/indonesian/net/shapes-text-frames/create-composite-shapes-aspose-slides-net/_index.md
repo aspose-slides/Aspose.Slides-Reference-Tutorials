@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat bentuk komposit dengan Aspose.Slides untuk .NET. Panduan langkah demi langkah ini mencakup penyiapan, penerapan kode, dan aplikasi praktis."
-"title": "Membuat Bentuk Komposit di .NET Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Membuat Bentuk Komposit di .NET Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/net/shapes-text-frames/create-composite-shapes-aspose-slides-net/"
 "weight": 1
 ---

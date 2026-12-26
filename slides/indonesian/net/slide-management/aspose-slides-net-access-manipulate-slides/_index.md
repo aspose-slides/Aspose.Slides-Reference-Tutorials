@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengakses dan memanipulasi slide dalam presentasi secara efisien menggunakan Aspose.Slides for .NET. Panduan ini mencakup pengaturan, fitur utama, dan kiat performa."
-"title": "Kuasai Aspose.Slides .NET&#58; Akses dan Manipulasi Slide Presentasi Secara Efisien"
+"title": "Kuasai Aspose.Slides .NET: Akses dan Manipulasi Slide Presentasi Secara Efisien"
 "url": "/id/net/slide-management/aspose-slides-net-access-manipulate-slides/"
 "weight": 1
 ---

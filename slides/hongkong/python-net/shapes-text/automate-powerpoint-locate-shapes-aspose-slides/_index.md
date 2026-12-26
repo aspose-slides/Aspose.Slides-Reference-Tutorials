@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 透過使用替代文字定位形狀來實現 PowerPoint 自動化。有效增強您的簡報效果。"
-"title": "自動化 PowerPoint&#58;使用 Aspose.Slides for Python 定位和操作投影片中的形狀"
+"title": "自動化 PowerPoint:使用 Aspose.Slides for Python 定位和操作投影片中的形狀"
 "url": "/zh-hant/python-net/shapes-text/automate-powerpoint-locate-shapes-aspose-slides/"
 "weight": 1
 ---

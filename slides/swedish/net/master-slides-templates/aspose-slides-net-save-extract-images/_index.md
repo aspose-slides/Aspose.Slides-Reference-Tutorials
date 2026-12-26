@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du effektivt sparar presentationer och extraherar bilder med Aspose.Slides för .NET. Förbättra ditt arbetsflöde med kraftfull, automatiserad presentationshantering."
-"title": "Bemästra presentationshantering med Aspose.Slides för .NET &#5; Spara och extrahera bilder från PowerPoint-filer"
+"title": "Bemästra presentationshantering med Aspose.Slides för .NET: Spara och extrahera bilder från PowerPoint-filer"
 "url": "/sv/net/master-slides-templates/aspose-slides-net-save-extract-images/"
 "weight": 1
 ---

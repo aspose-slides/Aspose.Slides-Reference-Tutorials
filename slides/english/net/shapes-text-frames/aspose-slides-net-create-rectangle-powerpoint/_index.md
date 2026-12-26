@@ -1,5 +1,5 @@
 ---
-title: "Create Rectangle in PowerPoint Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "Create Rectangle in PowerPoint Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to create and customize rectangles in PowerPoint presentations using Aspose.Slides for .NET. This guide covers installation, setup, and coding practices."
 date: "2025-04-16"
 weight: 1

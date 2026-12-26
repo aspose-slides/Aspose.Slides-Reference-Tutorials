@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как добавлять фигуры и управлять каталогами с помощью Aspose.Slides для Java. Создавайте презентации программно с легкостью."
-"title": "Мастер Aspose.Slides Java&#58; Добавление фигур и управление каталогами в презентациях"
+"title": "Мастер Aspose.Slides Java: Добавление фигур и управление каталогами в презентациях"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

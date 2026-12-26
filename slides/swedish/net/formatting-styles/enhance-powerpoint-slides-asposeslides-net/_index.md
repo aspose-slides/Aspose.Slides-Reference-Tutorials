@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du förbättrar PowerPoint-bilder genom att lägga till och formatera bildramar med Aspose.Slides för .NET. Följ den här steg-för-steg-guiden för en visuellt tilltalande presentation."
-"title": "Förbättra PowerPoint-bilder med Aspose.Slides .NET &#50; Lägg till och formatera bildramar"
+"title": "Förbättra PowerPoint-bilder med Aspose.Slides .NET: Lägg till och formatera bildramar"
 "url": "/sv/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

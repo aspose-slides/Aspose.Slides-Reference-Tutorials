@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à faire pivoter les titres des axes de graphiques dans PowerPoint avec Aspose.Slides pour .NET. Ce guide propose un tutoriel étape par étape avec des exemples de code et des applications concrètes."
-"title": "Faire pivoter les titres des axes de graphique dans PowerPoint à l'aide d'Aspose.Slides pour .NET &#58; un guide étape par étape"
+"title": "Faire pivoter les titres des axes de graphique dans PowerPoint à l'aide d'Aspose.Slides pour .NET: un guide étape par étape"
 "url": "/fr/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

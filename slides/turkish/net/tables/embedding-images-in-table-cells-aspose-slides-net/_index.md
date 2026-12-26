@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki tablo hücrelerine sorunsuz bir şekilde resim yerleştirmeyi öğrenin. Slaytlarınızı bu basit eğitimle geliştirin."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint Tablo Hücrelerine Resim Nasıl Gömülür&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint Tablo Hücrelerine Resim Nasıl Gömülür: Adım Adım Kılavuz"
 "url": "/tr/net/tables/embedding-images-in-table-cells-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自動取代 PowerPoint 簡報中的字型。本指南提供了逐步說明和程式碼範例。"
-"title": "使用 Aspose.Slides for .NET&#58; 在 PowerPoint 中自動取代字體綜合指南"
+"title": "使用 Aspose.Slides for .NET: 在 PowerPoint 中自動取代字體綜合指南"
 "url": "/zh-hant/net/shapes-text-frames/automate-font-replacement-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tạo và kết nối các hình dạng động trong bản trình bày PowerPoint. Tăng cường các slide của bạn bằng hình elip, hình chữ nhật và các kết nối."
-"title": "Làm chủ các hình dạng PowerPoint bằng Java với Aspose.Slides&#58; Tạo và kết nối các hình dạng cho các bài thuyết trình động"
+"title": "Làm chủ các hình dạng PowerPoint bằng Java với Aspose.Slides: Tạo và kết nối các hình dạng cho các bài thuyết trình động"
 "url": "/vi/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

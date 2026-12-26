@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara memuat dan mengonversi presentasi secara efisien menggunakan Aspose.Slides untuk Java. Sederhanakan alur kerja Anda dengan mengotomatiskan tugas presentasi."
-"title": "Manajemen Presentasi Master&#58; Muat & Konversi Presentasi dengan Aspose.Slides untuk Java"
+"title": "Manajemen Presentasi Master: Muat & Konversi Presentasi dengan Aspose.Slides untuk Java"
 "url": "/id/java/presentation-operations/aspose-slides-java-load-convert-presentations/"
 "weight": 1
 ---

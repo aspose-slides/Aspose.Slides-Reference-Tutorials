@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
-"description": "Узнайте, как создавать и анимировать фигуры в презентациях .NET с помощью Aspose.Slides для Java. Это руководство охватывает все&#58; от настройки до продвинутых анимаций."
-"title": "Освоение Aspose.Slides для Java&#58; Создание и анимация фигур в презентациях .NET"
+"description": "Узнайте, как создавать и анимировать фигуры в презентациях .NET с помощью Aspose.Slides для Java. Это руководство охватывает все: от настройки до продвинутых анимаций."
+"title": "Освоение Aspose.Slides для Java: Создание и анимация фигур в презентациях .NET"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

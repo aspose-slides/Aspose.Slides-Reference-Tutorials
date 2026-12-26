@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengatur warna latar belakang slide dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Otomatiskan desain presentasi dengan mudah dan efisien."
-"title": "Mengatur Warna Latar Belakang Slide Menggunakan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Mengatur Warna Latar Belakang Slide Menggunakan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/formatting-styles/aspose-slides-java-set-slide-background-color/"
 "weight": 1
 ---

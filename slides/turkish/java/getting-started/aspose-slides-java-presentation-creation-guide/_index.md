@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarını programatik olarak nasıl oluşturacağınızı, özelleştireceğinizi ve yöneteceğinizi öğrenin. Bu kılavuz kurulumdan gelişmiş özelliklere kadar her şeyi kapsar."
-"title": "Aspose.Slides ile Java'da Ana Sunum Oluşturma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ile Java'da Ana Sunum Oluşturma: Adım Adım Kılavuz"
 "url": "/tr/java/getting-started/aspose-slides-java-presentation-creation-guide/"
 "weight": 1
 ---

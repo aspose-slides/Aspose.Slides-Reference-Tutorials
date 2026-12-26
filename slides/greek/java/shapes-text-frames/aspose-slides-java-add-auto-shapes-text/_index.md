@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Μάθετε πώς να προσθέτετε αποτελεσματικά αυτόματα σχήματα και κείμενο σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Αυτό το σεμινάριο παρέχει αναλυτικές οδηγίες για την αυτοματοποίηση της δημιουργίας διαφανειών."
-"title": "Mastering Aspose.Slides Java&#58; Προσθήκη Αυτόματων Σχήματων και Κειμένου σε Διαφάνειες PowerPoint"
+"title": "Mastering Aspose.Slides Java: Προσθήκη Αυτόματων Σχήματων και Κειμένου σε Διαφάνειες PowerPoint"
 "url": "/el/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

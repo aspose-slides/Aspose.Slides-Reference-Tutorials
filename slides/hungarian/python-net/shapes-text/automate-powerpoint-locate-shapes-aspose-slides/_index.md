@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tanuld meg, hogyan automatizálhatod a PowerPointot alakzatok megkeresésével alternatív szövegek segítségével az Aspose.Slides Pythonhoz segítségével. Tedd hatékonyabbá a prezentációidat."
-"title": "PowerPoint automatizálása&#58; alakzatok keresése és kezelése diákon az Aspose.Slides for Python használatával"
+"title": "PowerPoint automatizálása: alakzatok keresése és kezelése diákon az Aspose.Slides for Python használatával"
 "url": "/hu/python-net/shapes-text/automate-powerpoint-locate-shapes-aspose-slides/"
 "weight": 1
 ---

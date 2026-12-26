@@ -1,5 +1,5 @@
 ---
-title: "Enhance PowerPoint Presentations&#58; Add Audio Fade In/Out Using Aspose.Slides for Python"
+title: "Enhance PowerPoint Presentations: Add Audio Fade In/Out Using Aspose.Slides for Python"
 description: "Learn how to add dynamic audio fade-in and fade-out effects in PowerPoint presentations using Aspose.Slides for Python. This guide covers everything from setup to implementation."
 date: "2025-04-23"
 weight: 1

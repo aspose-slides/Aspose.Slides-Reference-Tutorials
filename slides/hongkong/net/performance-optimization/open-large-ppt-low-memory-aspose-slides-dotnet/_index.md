@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 以低記憶體使用率高效開啟大型 PowerPoint 簡報。本指南涵蓋效能優化技術和最佳實務。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 高效開啟大型 PowerPoint 簡報低記憶體解決方案"
+"title": "如何使用 Aspose.Slides for .NET: 高效開啟大型 PowerPoint 簡報低記憶體解決方案"
 "url": "/zh-hant/net/performance-optimization/open-large-ppt-low-memory-aspose-slides-dotnet/"
 "weight": 1
 ---

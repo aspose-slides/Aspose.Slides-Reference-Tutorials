@@ -1,5 +1,5 @@
 ---
-title: "Access & Modify PowerPoint Properties with Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Access & Modify PowerPoint Properties with Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to access and modify PowerPoint properties using Aspose.Slides for .NET. This guide covers reading, modifying, and managing presentation metadata efficiently."
 date: "2025-04-15"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak video altyazılarının nasıl ekleneceğini ve kaldırılacağını öğrenin. Sunumlarınızı erişilebilir ve ilgi çekici içeriklerle geliştirin."
-"title": "Aspose.Slides .NET&#58;te Video Altyazıları Ekleme ve Kaldırma Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET:te Video Altyazıları Ekleme ve Kaldırma Kapsamlı Bir Kılavuz"
 "url": "/tr/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

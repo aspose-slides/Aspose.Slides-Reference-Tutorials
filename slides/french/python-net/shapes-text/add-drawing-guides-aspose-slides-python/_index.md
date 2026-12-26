@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à ajouter des repères de dessin verticaux et horizontaux dans PowerPoint avec Aspose.Slides et Python. Améliorez la conception de vos présentations grâce à un alignement précis."
-"title": "Ajouter des repères de dessin dans PowerPoint à l'aide d'Aspose.Slides et de Python &#58; un guide étape par étape"
+"title": "Ajouter des repères de dessin dans PowerPoint à l'aide d'Aspose.Slides et de Python: un guide étape par étape"
 "url": "/fr/python-net/shapes-text/add-drawing-guides-aspose-slides-python/"
 "weight": 1
 ---

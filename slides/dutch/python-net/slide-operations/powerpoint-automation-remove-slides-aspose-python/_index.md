@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je dia's automatisch kunt verwijderen uit PowerPoint-presentaties met behulp van de Aspose.Slides-bibliotheek in Python. Stroomlijn je bewerkingsproces efficiënt."
-"title": "Automatiseer het verwijderen van PowerPoint-dia's met Aspose.Slides in Python&#58; een stapsgewijze handleiding"
+"title": "Automatiseer het verwijderen van PowerPoint-dia's met Aspose.Slides in Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/slide-operations/powerpoint-automation-remove-slides-aspose-python/"
 "weight": 1
 ---

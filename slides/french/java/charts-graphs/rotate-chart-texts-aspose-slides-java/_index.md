@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à faire pivoter le texte de vos graphiques avec Aspose.Slides pour Java. Ce guide couvre la configuration, la personnalisation et les bonnes pratiques pour améliorer vos présentations."
-"title": "Faire pivoter les textes des graphiques en Java avec Aspose.Slides &#58; un guide complet"
+"title": "Faire pivoter les textes des graphiques en Java avec Aspose.Slides: un guide complet"
 "url": "/fr/java/charts-graphs/rotate-chart-texts-aspose-slides-java/"
 "weight": 1
 ---

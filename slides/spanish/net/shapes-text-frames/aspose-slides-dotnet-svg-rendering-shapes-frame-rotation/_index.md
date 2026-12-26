@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a convertir formas de presentación en gráficos vectoriales escalables (SVG) utilizando Aspose.Slides .NET, manteniendo el tamaño y la rotación del marco para presentaciones de alta calidad."
-"title": "Renderizar formas a SVG en Aspose.Slides .NET&#58; Guía de rotación y tamaño de marco"
+"title": "Renderizar formas a SVG en Aspose.Slides .NET: Guía de rotación y tamaño de marco"
 "url": "/es/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

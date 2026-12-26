@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe u lettertypen in PowerPoint-presentaties kunt insluiten met Aspose.Slides voor Python. Zo zorgt u ervoor dat lettertypen op alle apparaten consistent worden weergegeven."
-"title": "Lettertypen insluiten in PowerPoint met Aspose.Slides Python&#58; een stapsgewijze handleiding"
+"title": "Lettertypen insluiten in PowerPoint met Aspose.Slides Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

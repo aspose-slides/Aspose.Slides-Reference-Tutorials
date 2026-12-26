@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo, quản lý và lưu bản trình bày theo chương trình bằng Aspose.Slides cho .NET. Hợp lý hóa quy trình làm việc của dự án .NET của bạn với hướng dẫn chi tiết này."
-"title": "Cách tạo bài thuyết trình với Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách tạo bài thuyết trình với Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/getting-started/creating-presentations-aspose-slides-dotnet/"
 "weight": 1
 ---

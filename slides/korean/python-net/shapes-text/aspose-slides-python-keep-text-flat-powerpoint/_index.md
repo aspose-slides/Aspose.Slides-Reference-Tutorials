@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint에서 텍스트 서식을 제어하는 방법을 알아보세요. 이 가이드에서는 'keep_text_flat' 속성을 수정하여 프레젠테이션을 개선하는 방법을 다룹니다."
-"title": "Python에서 Aspose.Slides 마스터하기&#58; PowerPoint 도형 및 텍스트의 '텍스트를 평평하게 유지' 속성을 수정하는 방법"
+"title": "Python에서 Aspose.Slides 마스터하기: PowerPoint 도형 및 텍스트의 '텍스트를 평평하게 유지' 속성을 수정하는 방법"
 "url": "/ko/python-net/shapes-text/aspose-slides-python-keep-text-flat-powerpoint/"
 "weight": 1
 ---

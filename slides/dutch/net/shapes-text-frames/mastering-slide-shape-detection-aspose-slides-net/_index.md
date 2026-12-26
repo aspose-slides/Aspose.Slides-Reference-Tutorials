@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je met Aspose.Slides voor .NET automatisch specifieke vormen in PowerPoint-presentaties kunt vinden met behulp van alternatieve tekst. Verbeter je vaardigheden in documentbeheer met onze uitgebreide gids."
-"title": "Vormdetectie van dia's onder de knie krijgen&#58; vormen vinden via alternatieve tekst met Aspose.Slides voor .NET"
+"title": "Vormdetectie van dia's onder de knie krijgen: vormen vinden via alternatieve tekst met Aspose.Slides voor .NET"
 "url": "/nl/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

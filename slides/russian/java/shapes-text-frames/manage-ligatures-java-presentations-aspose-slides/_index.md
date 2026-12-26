@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Освойте управление лигатурами в презентациях Java с помощью Aspose.Slides для Java. Узнайте, как включить или отключить лигатуры шрифтов при экспорте в HTML."
-"title": "Управление лигатурами в презентациях Java&#58; руководство по Aspose.Slides"
+"title": "Управление лигатурами в презентациях Java: руководство по Aspose.Slides"
 "url": "/ru/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

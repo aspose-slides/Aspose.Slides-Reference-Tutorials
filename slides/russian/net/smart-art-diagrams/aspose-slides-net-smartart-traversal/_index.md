@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Освойте Aspose.Slides для .NET для эффективной загрузки и перемещения графики SmartArt в презентациях PowerPoint. Узнайте, как это сделать, с помощью этого всеобъемлющего руководства."
-"title": "Aspose.Slides .NET&#58; Загрузка и перемещение SmartArt в презентациях PowerPoint"
+"title": "Aspose.Slides .NET: Загрузка и перемещение SmartArt в презентациях PowerPoint"
 "url": "/ru/net/smart-art-diagrams/aspose-slides-net-smartart-traversal/"
 "weight": 1
 ---

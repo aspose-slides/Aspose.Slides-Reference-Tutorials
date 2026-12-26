@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie Präsentationen durch die Verknüpfung externer Excel-Daten mit Aspose.Slides für .NET verbessern. Diese Anleitung führt Sie durch die Einrichtung, Konfiguration und Implementierung dynamischer Diagramme."
-"title": "So legen Sie eine externe Arbeitsmappe für ein Diagramm in Aspose.Slides .NET fest&#58; Eine Schritt-für-Schritt-Anleitung"
+"title": "So legen Sie eine externe Arbeitsmappe für ein Diagramm in Aspose.Slides .NET fest: Eine Schritt-für-Schritt-Anleitung"
 "url": "/de/net/data-integration/set-external-workbook-chart-asposeslides-dotnet/"
 "weight": 1
 ---

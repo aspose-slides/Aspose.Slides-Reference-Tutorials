@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何透過使用 Aspose.Slides for .NET 在 PowerPoint 簡報中載入自訂字體來保持品牌一致性。按照本指南可以有效地整合特定的字體設定。"
-"title": "使用 Aspose.Slides for .NET&#58; 載入帶有自訂字體的 PowerPoint 簡報完整指南"
+"title": "使用 Aspose.Slides for .NET: 載入帶有自訂字體的 PowerPoint 簡報完整指南"
 "url": "/zh-hant/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

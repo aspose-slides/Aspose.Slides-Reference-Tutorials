@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報 (PPTX) 轉換為 HTML，以提高可存取性和覆蓋範圍。本逐步指南涵蓋設定、配置和實作。"
-"title": "如何使用 Aspose.Slides for Java 將 PPTX 轉換為 HTML&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Java 將 PPTX 轉換為 HTML:逐步指南"
 "url": "/zh-hant/java/export-conversion/convert-pptx-to-html-aspose-slides-java/"
 "weight": 1
 ---

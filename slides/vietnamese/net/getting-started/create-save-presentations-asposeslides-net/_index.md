@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động tạo bản trình bày bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, thêm hình dạng SmartArt và lưu bản trình bày bằng C#."
-"title": "Cách tạo và lưu bài thuyết trình bằng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo và lưu bài thuyết trình bằng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/getting-started/create-save-presentations-asposeslides-net/"
 "weight": 1
 ---

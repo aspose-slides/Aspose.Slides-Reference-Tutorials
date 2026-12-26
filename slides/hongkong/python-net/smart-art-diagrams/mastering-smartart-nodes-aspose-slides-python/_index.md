@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 操作 PowerPoint 簡報中的 SmartArt 節點。輕鬆提高您的數據視覺化和演示技能。"
-"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 中的 SmartArt 節點&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 中的 SmartArt 節點:綜合指南"
 "url": "/zh-hant/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

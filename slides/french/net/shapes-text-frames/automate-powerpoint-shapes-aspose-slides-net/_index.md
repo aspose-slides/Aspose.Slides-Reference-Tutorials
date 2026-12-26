@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à automatiser et modifier les formes PowerPoint avec Aspose.Slides pour .NET. Maîtrisez l'art de l'automatisation des présentations grâce à ce guide complet."
-"title": "Automatiser les formes PowerPoint avec Aspose.Slides pour .NET &#58; un guide complet"
+"title": "Automatiser les formes PowerPoint avec Aspose.Slides pour .NET: un guide complet"
 "url": "/fr/net/shapes-text-frames/automate-powerpoint-shapes-aspose-slides-net/"
 "weight": 1
 ---

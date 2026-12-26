@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u dynamische presentaties maakt met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, het aanpassen van dia's en het opslaan in PPTX-formaat."
-"title": "Word een meester in het maken van PowerPoint-presentaties met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "Word een meester in het maken van PowerPoint-presentaties met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/getting-started/create-powerpoint-aspose-slides-java-guide/"
 "weight": 1
 ---

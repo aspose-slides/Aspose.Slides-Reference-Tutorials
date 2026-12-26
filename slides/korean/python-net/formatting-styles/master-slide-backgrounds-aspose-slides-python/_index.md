@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 슬라이드 배경에 접근하고 수정하는 방법을 알아보세요. 자세한 단계, 예제, 그리고 실용적인 응용 프로그램을 통해 파워포인트 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.Slides를 사용하여 Python에서 슬라이드 배경 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides를 사용하여 Python에서 슬라이드 배경 마스터하기: 종합 가이드"
 "url": "/ko/python-net/formatting-styles/master-slide-backgrounds-aspose-slides-python/"
 "weight": 1
 ---

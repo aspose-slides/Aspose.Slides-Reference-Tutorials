@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zautomatyzować tworzenie prezentacji, ustawiając domyślny język tekstu i dodając kształty za pomocą Aspose.Slides dla .NET. Idealne dla wielojęzycznej i dynamicznej zawartości."
-"title": "Zautomatyzuj prezentacje za pomocą Aspose.Slides&#58; Ustaw język tekstu i dodaj kształty dla treści wielojęzycznych"
+"title": "Zautomatyzuj prezentacje za pomocą Aspose.Slides: Ustaw język tekstu i dodaj kształty dla treści wielojęzycznych"
 "url": "/pl/net/shapes-text-frames/aspose-slides-net-presentation-automation-language-shapes/"
 "weight": 1
 ---

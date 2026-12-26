@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как улучшить презентации PowerPoint, установив жирный шрифт в тексте диаграммы с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству, чтобы улучшить визуальное воздействие и ясность."
-"title": "Освоение полужирных шрифтов в диаграммах PowerPoint с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Освоение полужирных шрифтов в диаграммах PowerPoint с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/charts-graphs/master-bold-fonts-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

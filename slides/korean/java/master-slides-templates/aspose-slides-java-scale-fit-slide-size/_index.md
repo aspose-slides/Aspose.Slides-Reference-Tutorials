@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java의 Scale Fit 기능을 사용하여 슬라이드 크기를 설정하는 방법을 알아보세요. 이 가이드에서는 통합, 사용자 정의 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Slides for Java에서 슬라이드 크기 및 배율 맞춤 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java에서 슬라이드 크기 및 배율 맞춤 마스터하기: 종합 가이드"
 "url": "/ko/java/master-slides-templates/aspose-slides-java-scale-fit-slide-size/"
 "weight": 1
 ---

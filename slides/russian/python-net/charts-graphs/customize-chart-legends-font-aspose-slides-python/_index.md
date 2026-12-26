@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как настроить свойства шрифта легенд диаграммы с помощью Aspose.Slides для Python. Улучшите свои презентации с помощью жирных, курсивных и цветных шрифтов для отдельных записей легенды."
-"title": "Настройка шрифта легенд диаграммы с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Настройка шрифта легенд диаграммы с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/charts-graphs/customize-chart-legends-font-aspose-slides-python/"
 "weight": 1
 ---

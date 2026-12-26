@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 PowerPoint 簡報轉換為響應式、互動式 HTML 文件。非常適合網路嵌入和內容共享。"
-"title": "使用 Python 中的 Aspose.Slides 將 PowerPoint 轉換為響應式 HTML&#58;完整指南"
+"title": "使用 Python 中的 Aspose.Slides 將 PowerPoint 轉換為響應式 HTML:完整指南"
 "url": "/zh-hant/python-net/presentation-management/convert-powerpoint-to-html-responsive-aspose-slides-python/"
 "weight": 1
 ---

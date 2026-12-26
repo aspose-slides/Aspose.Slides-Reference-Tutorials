@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u dia's exporteert als SVG-bestanden met Aspose.Slides voor .NET. Deze handleiding behandelt aangepaste vorm- en tekstopmaak, prestatie-optimalisatie en praktische toepassingen."
-"title": "SVG-exporten onder de knie krijgen met Aspose.Slides voor .NET&#58; handleiding voor het opmaken van vormen en tekst"
+"title": "SVG-exporten onder de knie krijgen met Aspose.Slides voor .NET: handleiding voor het opmaken van vormen en tekst"
 "url": "/nl/net/export-conversion/mastering-svg-exports-aspose-slides-net/"
 "weight": 1
 ---

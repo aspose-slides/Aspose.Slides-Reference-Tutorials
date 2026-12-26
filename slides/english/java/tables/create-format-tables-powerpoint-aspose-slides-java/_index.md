@@ -1,5 +1,5 @@
 ---
-title: "Create and Format Tables in PowerPoint Using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Create and Format Tables in PowerPoint Using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to create and format tables in PowerPoint presentations using Aspose.Slides for Java. This guide covers everything from setup to advanced table manipulation."
 date: "2025-04-18"
 weight: 1

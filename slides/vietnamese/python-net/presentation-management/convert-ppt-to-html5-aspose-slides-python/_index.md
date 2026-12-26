@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình PowerPoint sang HTML5 tương tác bằng Aspose.Slides cho Python, giữ nguyên hiệu ứng hoạt ảnh và chuyển tiếp."
-"title": "Chuyển đổi PPT sang HTML5 bằng Aspose.Slides trong Python&#58; Hướng dẫn đầy đủ"
+"title": "Chuyển đổi PPT sang HTML5 bằng Aspose.Slides trong Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/presentation-management/convert-ppt-to-html5-aspose-slides-python/"
 "weight": 1
 ---

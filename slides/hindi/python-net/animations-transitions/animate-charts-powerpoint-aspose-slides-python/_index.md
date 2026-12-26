@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों में चार्ट को कैसे एनिमेट किया जाए। यह गाइड स्लाइड लोड करना, चार्ट तत्वों को एनिमेट करना और आपके काम को सहेजना सिखाती है।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट को एनिमेट कैसे करें&#58; एक संपूर्ण गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट को एनिमेट कैसे करें: एक संपूर्ण गाइड"
 "url": "/hi/python-net/animations-transitions/animate-charts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

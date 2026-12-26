@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "学习如何使用 Aspose.Slides for .NET 在 PDF 导出过程中控制墨迹注释。掌握如何隐藏/显示墨迹对象以及配置 ROP 设置。"
-"title": "Aspose.Slides .NET&#58; 如何在导出的 PDF 中隐藏或显示墨迹注释"
+"title": "Aspose.Slides .NET: 如何在导出的 PDF 中隐藏或显示墨迹注释"
 "url": "/zh/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

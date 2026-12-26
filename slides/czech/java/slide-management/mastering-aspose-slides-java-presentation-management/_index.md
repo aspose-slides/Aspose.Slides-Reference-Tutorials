@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Naučte se, jak efektivně spravovat, upravovat a optimalizovat prezentace v PowerPointu pomocí Aspose.Slides pro Javu. Objevte techniky pro vytváření instancí objektů Presentation, manipulaci s snímky a přístup k ovládacím prvkům ActiveX."
-"title": "Zvládnutí Aspose.Slides v Javě&#58; Správa a optimalizace prezentací v PowerPointu"
+"title": "Zvládnutí Aspose.Slides v Javě: Správa a optimalizace prezentací v PowerPointu"
 "url": "/cs/java/slide-management/mastering-aspose-slides-java-presentation-management/"
 "weight": 1
 ---

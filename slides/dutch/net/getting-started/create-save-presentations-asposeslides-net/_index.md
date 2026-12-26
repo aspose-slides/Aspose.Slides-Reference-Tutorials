@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u het maken van presentaties kunt automatiseren met Aspose.Slides voor .NET. Deze handleiding behandelt het instellen, toevoegen van SmartArt-vormen en opslaan van presentaties met C#."
-"title": "Presentaties maken en opslaan met Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "Presentaties maken en opslaan met Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/getting-started/create-save-presentations-asposeslides-net/"
 "weight": 1
 ---

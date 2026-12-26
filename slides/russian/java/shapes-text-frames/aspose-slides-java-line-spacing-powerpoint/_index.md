@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как настроить межстрочный интервал в презентациях PowerPoint с помощью Aspose.Slides для Java. Улучшите читаемость и визуальную привлекательность слайдов с помощью этого пошагового руководства."
-"title": "Мастер межстрочного интервала в PowerPoint с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Мастер межстрочного интервала в PowerPoint с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang GIF bằng Aspose.Slides cho .NET. Làm theo hướng dẫn này để cài đặt, cấu hình và tùy chỉnh bản xuất GIF của bạn."
-"title": "Xuất PowerPoint sang GIF bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Xuất PowerPoint sang GIF bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/export-conversion/export-powerpoint-to-gif-aspose-slides-net/"
 "weight": 1
 ---

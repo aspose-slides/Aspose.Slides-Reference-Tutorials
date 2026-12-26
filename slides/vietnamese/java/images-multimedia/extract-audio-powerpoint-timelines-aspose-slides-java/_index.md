@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách trích xuất âm thanh hiệu quả từ dòng thời gian slide PowerPoint bằng Aspose.Slides for Java. Tự động hóa bài thuyết trình của bạn một cách dễ dàng và chính xác."
-"title": "Cách trích xuất âm thanh từ dòng thời gian PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất âm thanh từ dòng thời gian PowerPoint bằng Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/"
 "weight": 1
 ---

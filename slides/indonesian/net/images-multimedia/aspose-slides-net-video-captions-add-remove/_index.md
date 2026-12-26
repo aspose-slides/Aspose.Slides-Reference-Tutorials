@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menambahkan dan menghapus teks video menggunakan Aspose.Slides for .NET. Sempurnakan presentasi Anda dengan konten yang mudah diakses dan menarik."
-"title": "Menambahkan dan Menghapus Teks Video di Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Menambahkan dan Menghapus Teks Video di Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

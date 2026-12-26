@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 텍스트에 내부 그림자 효과를 적용하는 방법을 알아보세요. 이 종합 가이드를 통해 슬라이드의 시각적 효과를 높여 보세요."
-"title": "Java PowerPoint&#58; Aspose.Slides를 사용하여 내부 그림자 효과 적용"
+"title": "Java PowerPoint: Aspose.Slides를 사용하여 내부 그림자 효과 적용"
 "url": "/ko/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

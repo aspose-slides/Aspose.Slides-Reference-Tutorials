@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tùy chỉnh màu siêu liên kết trong PowerPoint bằng Aspose.Slides cho .NET. Tăng cường bài thuyết trình của bạn bằng các liên kết sống động, có thể nhấp."
-"title": "Master Aspose.Slides cho .NET&#58; Tùy chỉnh màu siêu liên kết trong PowerPoint"
+"title": "Master Aspose.Slides cho .NET: Tùy chỉnh màu siêu liên kết trong PowerPoint"
 "url": "/vi/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

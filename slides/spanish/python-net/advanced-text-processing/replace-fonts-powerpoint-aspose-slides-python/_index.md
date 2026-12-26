@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a automatizar el reemplazo de fuentes en presentaciones de PowerPoint con Aspose.Slides para Python. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Automatizar el reemplazo de fuentes en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Automatizar el reemplazo de fuentes en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/advanced-text-processing/replace-fonts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

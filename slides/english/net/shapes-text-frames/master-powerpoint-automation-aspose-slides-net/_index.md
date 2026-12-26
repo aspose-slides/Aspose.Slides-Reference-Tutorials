@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Creation with Aspose.Slides .NET&#58; Directories, Presentations & Shapes with Shadows"
+title: "Automate PowerPoint Creation with Aspose.Slides .NET: Directories, Presentations & Shapes with Shadows"
 description: "Learn to automate PowerPoint tasks using Aspose.Slides .NET. Create directories, presentations, and add shapes with shadow effects easily."
 date: "2025-04-16"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dengan .NET dan Aspose.Slides. Panduan ini mencakup pemuatan, animasi slide, dan pengelolaan bentuk untuk pembuatan presentasi yang efisien."
-"title": "Kuasai Otomatisasi PowerPoint di .NET menggunakan Aspose.Slides&#58; Memuat dan Menganimasikan Slide Secara Terprogram"
+"title": "Kuasai Otomatisasi PowerPoint di .NET menggunakan Aspose.Slides: Memuat dan Menganimasikan Slide Secara Terprogram"
 "url": "/id/net/batch-processing/automate-powerpoint-net-aspose-slides/"
 "weight": 1
 ---

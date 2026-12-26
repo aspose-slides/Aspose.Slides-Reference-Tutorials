@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara memangkas dan menyematkan video ke dalam presentasi PowerPoint dengan mudah menggunakan pustaka Aspose.Slides yang canggih untuk Python. Sempurnakan slide Anda dengan konten video yang dinamis dengan mudah."
-"title": "Memangkas & Menyisipkan Video di PowerPoint Menggunakan Aspose.Slides Python&#58; Panduan Lengkap"
+"title": "Memangkas & Menyisipkan Video di PowerPoint Menggunakan Aspose.Slides Python: Panduan Lengkap"
 "url": "/id/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

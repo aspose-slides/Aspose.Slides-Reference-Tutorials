@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara mengubah teks TextBox, keterangan tombol, dan gambar di PowerPoint menggunakan Aspose.Slides dengan Python. Sempurnakan presentasi Anda dengan elemen interaktif."
-"title": "Kuasai Aspose.Slides untuk Python&#58; Ubah Kontrol ActiveX PowerPoint dengan Mudah"
+"title": "Kuasai Aspose.Slides untuk Python: Ubah Kontrol ActiveX PowerPoint dengan Mudah"
 "url": "/id/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

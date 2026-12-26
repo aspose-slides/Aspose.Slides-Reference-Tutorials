@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 将 PowerPoint 演示文稿转换为兼容的 PDF，以确保可访问性和长期保存。"
-"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 到 PDF 的转换 &#58; 确保合规性和可访问性"
+"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 到 PDF 的转换: 确保合规性和可访问性"
 "url": "/zh/python-net/presentation-management/powerpoint-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

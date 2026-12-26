@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "學習使用 Aspose.Slides for Python 建立和操作 PowerPoint 圖表，透過自動圖表建立和自訂來增強您的簡報。"
-"title": "使用 Aspose.Slides for Python 建立 PowerPoint 圖表&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 建立 PowerPoint 圖表:綜合指南"
 "url": "/zh-hant/python-net/charts-graphs/create-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

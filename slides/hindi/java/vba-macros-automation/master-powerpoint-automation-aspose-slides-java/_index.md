@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides Java के साथ PowerPoint प्रस्तुतियों को स्वचालित करने का तरीका जानें, SmartArt ग्राफ़िक्स को लोड करने और संपादित करने से लेकर अपने काम को कुशलतापूर्वक सहेजने तक। मजबूत प्रस्तुति समाधान चाहने वाले डेवलपर्स के लिए बिल्कुल सही।"
-"title": "पावरपॉइंट ऑटोमेशन को आसान बनाएं&#58; सहज प्रस्तुति प्रबंधन के लिए Aspose.Slides Java को मास्टर करें"
+"title": "पावरपॉइंट ऑटोमेशन को आसान बनाएं: सहज प्रस्तुति प्रबंधन के लिए Aspose.Slides Java को मास्टर करें"
 "url": "/hi/java/vba-macros-automation/master-powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

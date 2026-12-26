@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides 和 Python 建立和自訂 3D 圖表。本教程涵蓋設定、圖表自訂、資料管理等。"
-"title": "掌握 Python 中的 Aspose.Slides&#58;創建和自訂動態演示的 3D 圖表"
+"title": "掌握 Python 中的 Aspose.Slides:創建和自訂動態演示的 3D 圖表"
 "url": "/zh-hant/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

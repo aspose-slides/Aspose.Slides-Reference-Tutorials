@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Naučte se, jak elegantně zvládat přerušení v Aspose.Slides pro Javu pomocí tokenů přerušení. Optimalizujte výkon a vylepšete uživatelský zážitek s naším komplexním průvodcem."
-"title": "Aspose.Slides Java&#58; Implementace tokenů přerušení pro elegantní správu úloh"
+"title": "Aspose.Slides Java: Implementace tokenů přerušení pro elegantní správu úloh"
 "url": "/cs/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

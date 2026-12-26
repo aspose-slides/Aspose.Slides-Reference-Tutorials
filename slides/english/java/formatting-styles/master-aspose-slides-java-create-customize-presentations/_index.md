@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Java&#58; Create and Customize PowerPoint Presentations"
+title: "Master Aspose.Slides for Java: Create and Customize PowerPoint Presentations"
 description: "Learn to automate presentation creation with Aspose.Slides for Java. This guide covers creating, customizing, and saving presentations efficiently."
 date: "2025-04-17"
 weight: 1

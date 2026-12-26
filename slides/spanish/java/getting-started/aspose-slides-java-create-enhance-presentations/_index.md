@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a crear, acceder y modificar presentaciones de PowerPoint con Aspose.Slides para Java con esta guía paso a paso. Ideal para automatizar la generación de informes o paneles empresariales."
-"title": "Dominando Aspose.Slides Java&#58; Creando y mejorando presentaciones eficazmente"
+"title": "Dominando Aspose.Slides Java: Creando y mejorando presentaciones eficazmente"
 "url": "/es/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

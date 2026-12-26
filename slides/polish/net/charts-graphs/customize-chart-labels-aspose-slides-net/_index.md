@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak bez wysiłku dostosowywać etykiety wykresów w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten kompleksowy przewodnik obejmuje wszystko, od konfiguracji po zaawansowaną personalizację."
-"title": "Dostosowywanie etykiet wykresów programu PowerPoint za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Dostosowywanie etykiet wykresów programu PowerPoint za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/customize-chart-labels-aspose-slides-net/"
 "weight": 1
 ---

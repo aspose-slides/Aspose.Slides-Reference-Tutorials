@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come automatizzare le formule dei grafici utilizzando Aspose.Slides per Python. Semplifica l'analisi dei dati e la creazione di presentazioni con calcoli dinamici."
-"title": "Automatizzare le formule dei grafici in Python con Aspose.Slides&#58; una guida completa"
+"title": "Automatizzare le formule dei grafici in Python con Aspose.Slides: una guida completa"
 "url": "/it/python-net/charts-graphs/automate-formulas-chart-aspose-slides-python/"
 "weight": 1
 ---

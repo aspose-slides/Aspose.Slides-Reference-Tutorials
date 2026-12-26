@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides Java 自動化 PowerPoint 演示文稿，從載入和編輯 SmartArt 圖形到高效保存您的工作。非常適合尋求強大演示解決方案的開發人員。"
-"title": "PowerPoint 自動化變得簡單&#58;掌握 Aspose.Slides Java 實現無縫簡報管理"
+"title": "PowerPoint 自動化變得簡單:掌握 Aspose.Slides Java 實現無縫簡報管理"
 "url": "/zh-hant/java/vba-macros-automation/master-powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

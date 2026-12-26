@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thao tác các thuộc tính phông chữ trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm việc thay đổi phông chữ, kiểu dáng và màu sắc để thiết kế bản trình bày nâng cao."
-"title": "Thuộc tính phông chữ chính trong PPTX sử dụng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thuộc tính phông chữ chính trong PPTX sử dụng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/master-font-properties-aspose-slides-java/"
 "weight": 1
 ---

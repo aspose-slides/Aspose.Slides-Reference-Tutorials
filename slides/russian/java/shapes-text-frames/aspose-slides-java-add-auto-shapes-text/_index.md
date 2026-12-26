@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как эффективно добавлять автофигуры и текст в слайды PowerPoint с помощью Aspose.Slides для Java. Это руководство содержит пошаговые инструкции по автоматизации создания слайдов."
-"title": "Освоение Aspose.Slides Java&#58; Добавление автофигур и текста в слайды PowerPoint"
+"title": "Освоение Aspose.Slides Java: Добавление автофигур и текста в слайды PowerPoint"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

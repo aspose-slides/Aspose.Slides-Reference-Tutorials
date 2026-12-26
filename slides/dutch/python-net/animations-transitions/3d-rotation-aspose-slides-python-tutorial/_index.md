@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je 3D-rotatie-effecten toepast op vormen in PowerPoint-presentaties met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Implementatie van 3D-rotatie in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Implementatie van 3D-rotatie in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/animations-transitions/3d-rotation-aspose-slides-python-tutorial/"
 "weight": 1
 ---

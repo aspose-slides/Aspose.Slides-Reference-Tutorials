@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как программно добавлять и извлекать измерения макета диаграммы с помощью Aspose.Slides для Python. Улучшите свои презентации с помощью динамических диаграмм."
-"title": "Мастер Aspose.Slides для Python&#58; добавление и извлечение размеров макета диаграммы"
+"title": "Мастер Aspose.Slides для Python: добавление и извлечение размеров макета диаграммы"
 "url": "/ru/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

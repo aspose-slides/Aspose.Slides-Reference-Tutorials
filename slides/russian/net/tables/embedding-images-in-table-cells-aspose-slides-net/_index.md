@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как легко вставлять изображения в ячейки таблиц в презентациях PowerPoint с помощью Aspose.Slides для .NET. Улучшите свои слайды с помощью этого простого руководства."
-"title": "Как встроить изображения в ячейки таблиц PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Как встроить изображения в ячейки таблиц PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/tables/embedding-images-in-table-cells-aspose-slides-net/"
 "weight": 1
 ---

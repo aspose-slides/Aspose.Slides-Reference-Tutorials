@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách lưu bài thuyết trình và trích xuất hình ảnh hiệu quả bằng Aspose.Slides cho .NET. Nâng cao quy trình làm việc của bạn với khả năng quản lý bài thuyết trình mạnh mẽ, tự động."
-"title": "Quản lý bài thuyết trình chuyên nghiệp với Aspose.Slides cho .NET&#58; Lưu và trích xuất hình ảnh từ tệp PowerPoint"
+"title": "Quản lý bài thuyết trình chuyên nghiệp với Aspose.Slides cho .NET: Lưu và trích xuất hình ảnh từ tệp PowerPoint"
 "url": "/vi/net/master-slides-templates/aspose-slides-net-save-extract-images/"
 "weight": 1
 ---

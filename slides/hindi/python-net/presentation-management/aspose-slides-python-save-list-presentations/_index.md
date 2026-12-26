@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "जानें कि पायथन के साथ Aspose.Slides प्रेजेंटेशन को कैसे सेव करें और फ़ाइलों को डायरेक्टरी में कैसे सूचीबद्ध करें। अपने प्रेजेंटेशन प्रबंधन कौशल को बढ़ाएँ।"
-"title": "Aspose.Slides Python&#58; प्रस्तुतियों को प्रभावी ढंग से कैसे सहेजें और सूचीबद्ध करें"
+"title": "Aspose.Slides Python: प्रस्तुतियों को प्रभावी ढंग से कैसे सहेजें और सूचीबद्ध करें"
 "url": "/hi/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

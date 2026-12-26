@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak resim çerçeveleri ekleyerek ve biçimlendirerek PowerPoint slaytlarını nasıl geliştireceğinizi öğrenin. Görsel olarak çekici bir sunum için bu adım adım kılavuzu izleyin."
-"title": "PowerPoint Slaytlarını Aspose.Slides .NET ile Geliştirin&#58; Resim Çerçeveleri Ekleyin ve Biçimlendirin"
+"title": "PowerPoint Slaytlarını Aspose.Slides .NET ile Geliştirin: Resim Çerçeveleri Ekleyin ve Biçimlendirin"
 "url": "/tr/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

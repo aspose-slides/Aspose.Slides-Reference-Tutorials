@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中將文字置中對齊。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.Slides for .NET 在 PPTX 中居中對齊文字&#58;開發者指南"
+"title": "使用 Aspose.Slides for .NET 在 PPTX 中居中對齊文字:開發者指南"
 "url": "/zh-hant/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

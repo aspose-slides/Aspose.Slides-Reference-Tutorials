@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment enregistrer efficacement vos présentations et extraire des images avec Aspose.Slides pour .NET. Améliorez votre flux de travail grâce à une gestion de présentations puissante et automatisée."
-"title": "Maîtrisez la gestion des présentations avec Aspose.Slides pour .NET &#58; enregistrez et extrayez des images à partir de fichiers PowerPoint."
+"title": "Maîtrisez la gestion des présentations avec Aspose.Slides pour .NET: enregistrez et extrayez des images à partir de fichiers PowerPoint."
 "url": "/fr/net/master-slides-templates/aspose-slides-net-save-extract-images/"
 "weight": 1
 ---

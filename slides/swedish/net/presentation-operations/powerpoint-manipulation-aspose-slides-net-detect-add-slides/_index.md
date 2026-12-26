@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du effektivt hanterar PowerPoint-filer med Aspose.Slides för .NET. Upptäck metoder för att identifiera filformat och smidigt lägga till bilder, vilket förbättrar dina presentationsarbetsflöden."
-"title": "Bemästra PowerPoint-filhantering med Aspose.Slides .NET &#50; Identifiera format och lägg enkelt till bilder"
+"title": "Bemästra PowerPoint-filhantering med Aspose.Slides .NET: Identifiera format och lägg enkelt till bilder"
 "url": "/sv/net/presentation-operations/powerpoint-manipulation-aspose-slides-net-detect-add-slides/"
 "weight": 1
 ---

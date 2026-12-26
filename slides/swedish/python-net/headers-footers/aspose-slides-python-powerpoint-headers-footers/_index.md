@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hantera sidhuvuden och sidfot i PowerPoint-bilder med Aspose.Slides för Python. Förbättra dina presentationers professionalism effektivt."
-"title": "Hantera PowerPoint-sidhuvuden och sidfot i Python med hjälp av Aspose.Slides &#5; En omfattande guide"
+"title": "Hantera PowerPoint-sidhuvuden och sidfot i Python med hjälp av Aspose.Slides: En omfattande guide"
 "url": "/sv/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

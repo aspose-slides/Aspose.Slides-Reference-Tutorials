@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi file PPT menjadi gambar TIFF berkualitas tinggi menggunakan Aspose.Slides .NET, termasuk ukuran khusus dan pengaturan lanjutan."
-"title": "Konversi PowerPoint ke TIFF dengan Ukuran Kustom Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konversi PowerPoint ke TIFF dengan Ukuran Kustom Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/export-conversion/aspose-slides-convert-ppt-tiff-custom-size/"
 "weight": 1
 ---

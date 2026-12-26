@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "PowerPoint tablolarınızı Aspose.Slides for Java ile geliştirin. Yazı tipi yüksekliklerini, metin hizalamasını ve dikey türleri programatik olarak ayarlamayı öğrenin."
-"title": "Aspose.Slides Java&#58; Ana Tablo Hücre Biçimlendirmesi PowerPoint'te"
+"title": "Aspose.Slides Java: Ana Tablo Hücre Biçimlendirmesi PowerPoint'te"
 "url": "/tr/java/tables/aspose-slides-java-table-cell-formatting/"
 "weight": 1
 ---

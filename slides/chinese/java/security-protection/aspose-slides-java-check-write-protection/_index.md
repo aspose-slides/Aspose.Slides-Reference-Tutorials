@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 检查 PowerPoint 演示文稿是否具有写保护或需要密码。通过分步指南确保文档安全。"
-"title": "Aspose.Slides Java&#58; 如何检查演示文稿的写保护和密码安全性"
+"title": "Aspose.Slides Java: 如何检查演示文稿的写保护和密码安全性"
 "url": "/zh/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

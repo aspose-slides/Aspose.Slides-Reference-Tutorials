@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare e gestire forme di gruppo in Aspose.Slides per .NET, migliorando le tue presentazioni con contenuti organizzati. Ideale per sviluppatori che utilizzano C# e Visual Studio."
-"title": "Padroneggiare le forme di gruppo in Aspose.Slides .NET&#58; un tutorial completo"
+"title": "Padroneggiare le forme di gruppo in Aspose.Slides .NET: un tutorial completo"
 "url": "/it/net/shapes-text-frames/group-shapes-aspose-slides-net-tutorial/"
 "weight": 1
 ---

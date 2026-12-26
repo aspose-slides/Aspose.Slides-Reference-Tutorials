@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je Aspose.Slides voor Java gebruikt om automatisch presentaties te maken, vormen toe te voegen en dia's te verbeteren. Perfect voor ontwikkelaars die hun workflows willen stroomlijnen."
-"title": "Beheers het maken en decoreren van presentaties met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "Beheers het maken en decoreren van presentaties met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/getting-started/master-presentation-creation-aspose-slides-java/"
 "weight": 1
 ---

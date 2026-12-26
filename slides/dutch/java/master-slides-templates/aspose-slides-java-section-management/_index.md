@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u het beheer van presentatiesecties kunt automatiseren met Aspose.Slides voor Java, waarbij u leert hoe u secties opnieuw kunt ordenen, verwijderen en toevoegen."
-"title": "Master Aspose.Slides voor Java&#58; efficiënt beheer van presentatiesecties"
+"title": "Master Aspose.Slides voor Java: efficiënt beheer van presentatiesecties"
 "url": "/nl/java/master-slides-templates/aspose-slides-java-section-management/"
 "weight": 1
 ---

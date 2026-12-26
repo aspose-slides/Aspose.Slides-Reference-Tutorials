@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中设置默认字体，以及如何通过本综合指南将其转换为 PDF 和 XPS 等各种格式。"
-"title": "掌握 Aspose.Slides Java&#58; 设置默认字体和转换演示文稿"
+"title": "掌握 Aspose.Slides Java: 设置默认字体和转换演示文稿"
 "url": "/zh/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

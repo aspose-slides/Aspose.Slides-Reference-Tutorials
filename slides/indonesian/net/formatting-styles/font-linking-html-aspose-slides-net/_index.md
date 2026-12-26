@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara memastikan rendering font yang konsisten saat mengubah presentasi menjadi HTML menggunakan Aspose.Slides untuk .NET dengan menyematkan font secara langsung."
-"title": "Cara Menghubungkan Font dalam HTML Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menghubungkan Font dalam HTML Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/formatting-styles/font-linking-html-aspose-slides-net/"
 "weight": 1
 ---

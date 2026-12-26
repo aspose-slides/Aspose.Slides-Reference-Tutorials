@@ -1,5 +1,5 @@
 ---
-title: "How to Set Slide Background Color in PowerPoint using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "How to Set Slide Background Color in PowerPoint using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to change slide backgrounds in PowerPoint presentations with Aspose.Slides for .NET. Follow this guide to enhance your slides' visual appeal efficiently."
 date: "2025-04-16"
 weight: 1

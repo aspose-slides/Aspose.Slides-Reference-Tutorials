@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a automatizar presentaciones de PowerPoint recuperando las coordenadas de fragmentos de texto con Aspose.Slides para .NET. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Cómo recuperar las coordenadas de una porción de texto usando Aspose.Slides .NET&#58; una guía completa"
+"title": "Cómo recuperar las coordenadas de una porción de texto usando Aspose.Slides .NET: una guía completa"
 "url": "/es/net/shapes-text-frames/retrieve-text-coordinates-aspose-slides-net/"
 "weight": 1
 ---

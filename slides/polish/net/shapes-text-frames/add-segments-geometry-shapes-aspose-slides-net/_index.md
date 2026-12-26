@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak dodawać segmenty do kształtów geometrycznych za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje instalację, przykłady kodu i najlepsze praktyki."
-"title": "Jak dodawać segmenty do kształtów geometrycznych w Aspose.Slides dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodawać segmenty do kształtów geometrycznych w Aspose.Slides dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/add-segments-geometry-shapes-aspose-slides-net/"
 "weight": 1
 ---

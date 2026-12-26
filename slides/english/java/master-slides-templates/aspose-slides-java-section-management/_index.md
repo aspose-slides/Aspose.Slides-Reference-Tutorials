@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Java&#58; Efficient Presentation Section Management"
+title: "Master Aspose.Slides for Java: Efficient Presentation Section Management"
 description: "Learn how to automate presentation section management with Aspose.Slides for Java, covering reordering, removing, and adding sections."
 date: "2025-04-18"
 weight: 1

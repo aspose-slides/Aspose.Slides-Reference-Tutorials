@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dengan Aspose.Slides untuk .NET, menghemat waktu dan memastikan konsistensi di seluruh organisasi Anda."
-"title": "Mengotomatiskan Pembuatan Presentasi PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengotomatiskan Pembuatan Presentasi PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/vba-macros-automation/automate-presentation-creation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarını yüksek kaliteli TIFF görüntülerine nasıl dönüştüreceğinizi öğrenin. Sorunsuz dönüşüm için bu adım adım kılavuzu izleyin."
-"title": "PPTX'i Aspose.Slides for Python Kullanarak TIFF'e Dönüştürme&#58; Kapsamlı Bir Kılavuz"
+"title": "PPTX'i Aspose.Slides for Python Kullanarak TIFF'e Dönüştürme: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/presentation-management/convert-pptx-to-tiff-aspose-slides-python/"
 "weight": 1
 ---

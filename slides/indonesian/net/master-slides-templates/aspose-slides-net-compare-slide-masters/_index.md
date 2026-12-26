@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan perbandingan slide master menggunakan Aspose.Slides for .NET. Tingkatkan konsistensi presentasi dan sederhanakan alur kerja Anda dengan panduan langkah demi langkah kami."
-"title": "Membandingkan Slide Master Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Membandingkan Slide Master Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/master-slides-templates/aspose-slides-net-compare-slide-masters/"
 "weight": 1
 ---

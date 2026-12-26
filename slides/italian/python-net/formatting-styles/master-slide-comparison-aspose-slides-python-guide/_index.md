@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come confrontare in modo efficiente le diapositive master tra presentazioni PowerPoint utilizzando Aspose.Slides per Python. Semplifica la gestione dei documenti con questa guida completa."
-"title": "Confronto delle diapositive master in Python utilizzando Aspose.Slides&#58; una guida completa"
+"title": "Confronto delle diapositive master in Python utilizzando Aspose.Slides: una guida completa"
 "url": "/it/python-net/formatting-styles/master-slide-comparison-aspose-slides-python-guide/"
 "weight": 1
 ---

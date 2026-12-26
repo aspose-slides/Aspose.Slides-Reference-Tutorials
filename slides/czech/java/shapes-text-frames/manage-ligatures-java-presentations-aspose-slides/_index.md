@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Zvládněte správu ligatur v prezentacích v Javě pomocí Aspose.Slides pro Javu. Naučte se, jak povolit nebo zakázat ligatury písem při exportu do formátu HTML."
-"title": "Správa ligatur v prezentacích v Javě&#58; Průvodce Aspose.Slides"
+"title": "Správa ligatur v prezentacích v Javě: Průvodce Aspose.Slides"
 "url": "/cs/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

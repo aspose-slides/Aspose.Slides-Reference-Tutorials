@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ phễu trong PowerPoint bằng Aspose.Slides cho .NET. Nâng cao bài thuyết trình của bạn bằng hình ảnh dữ liệu động."
-"title": "Cách tạo biểu đồ phễu trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo biểu đồ phễu trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

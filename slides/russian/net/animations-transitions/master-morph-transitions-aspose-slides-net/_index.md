@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как легко интегрировать переходы типа морф в презентации PowerPoint с помощью Aspose.Slides для .NET. Улучшите свои слайды с помощью плавной анимации."
-"title": "Освоение переходов Morph в PPTX&#58; Aspose.Slides для .NET Guide"
+"title": "Освоение переходов Morph в PPTX: Aspose.Slides для .NET Guide"
 "url": "/ru/net/animations-transitions/master-morph-transitions-aspose-slides-net/"
 "weight": 1
 ---

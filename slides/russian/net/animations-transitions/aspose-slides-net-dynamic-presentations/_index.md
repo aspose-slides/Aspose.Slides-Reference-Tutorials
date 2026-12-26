@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как программно улучшить презентации с помощью Aspose.Slides для .NET, уделяя особое внимание добавлению слайдов и масштабированию разделов."
-"title": "Динамические презентации с Aspose.Slides&#58; Добавление слайдов и масштабирование в .NET"
+"title": "Динамические презентации с Aspose.Slides: Добавление слайдов и масштабирование в .NET"
 "url": "/ru/net/animations-transitions/aspose-slides-net-dynamic-presentations/"
 "weight": 1
 ---

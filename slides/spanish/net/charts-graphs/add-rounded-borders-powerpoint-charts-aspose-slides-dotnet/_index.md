@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a mejorar sus gráficos de PowerPoint con bordes redondeados usando Aspose.Slides .NET. Siga esta guía completa para un diseño de presentación moderno."
-"title": "Cómo agregar bordes redondeados a gráficos de PowerPoint con Aspose.Slides .NET&#58; guía paso a paso"
+"title": "Cómo agregar bordes redondeados a gráficos de PowerPoint con Aspose.Slides .NET: guía paso a paso"
 "url": "/es/net/charts-graphs/add-rounded-borders-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

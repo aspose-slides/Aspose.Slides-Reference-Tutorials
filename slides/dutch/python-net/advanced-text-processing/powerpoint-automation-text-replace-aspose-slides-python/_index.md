@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je tekstvervanging in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python. Werk dia's efficiënt bij terwijl je aangepaste lettertypen toepast."
-"title": "Automatiseer PowerPoint-tekstvervanging&#58; zoeken en vervangen met Aspose.Slides voor Python"
+"title": "Automatiseer PowerPoint-tekstvervanging: zoeken en vervangen met Aspose.Slides voor Python"
 "url": "/nl/python-net/advanced-text-processing/powerpoint-automation-text-replace-aspose-slides-python/"
 "weight": 1
 ---

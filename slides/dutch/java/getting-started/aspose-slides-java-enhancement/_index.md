@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u uw Java-applicaties kunt verbeteren door dynamische presentaties te maken met Aspose.Slides voor Java. Pas de hoofddia's aan, organiseer secties en gebruik de zoomfunctie."
-"title": "Verbeter Java-toepassingen met Aspose.Slides&#58; maak en pas presentaties aan"
+"title": "Verbeter Java-toepassingen met Aspose.Slides: maak en pas presentaties aan"
 "url": "/nl/java/getting-started/aspose-slides-java-enhancement/"
 "weight": 1
 ---

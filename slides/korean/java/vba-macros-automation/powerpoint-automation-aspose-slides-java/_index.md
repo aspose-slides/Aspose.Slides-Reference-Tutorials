@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 자동화하는 방법을 알아보세요. 이 가이드에서는 셰이프 로딩, 접근, 성능 최적화 방법을 다룹니다."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션 자동화하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션 자동화하기: 종합 가이드"
 "url": "/ko/java/vba-macros-automation/powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

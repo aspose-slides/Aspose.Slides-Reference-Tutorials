@@ -1,5 +1,5 @@
 ---
-title: "Master Font Properties in PPTX using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Master Font Properties in PPTX using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to manipulate font properties in PowerPoint presentations with Aspose.Slides for Java. This tutorial covers changing fonts, styles, and colors for enhanced presentation design."
 date: "2025-04-18"
 weight: 1

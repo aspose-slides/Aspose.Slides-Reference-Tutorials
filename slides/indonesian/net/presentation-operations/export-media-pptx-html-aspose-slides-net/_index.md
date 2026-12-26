@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi file media dalam presentasi PPTX ke HTML menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik."
-"title": "Ekspor Media dari PowerPoint ke HTML Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Ekspor Media dari PowerPoint ke HTML Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/presentation-operations/export-media-pptx-html-aspose-slides-net/"
 "weight": 1
 ---

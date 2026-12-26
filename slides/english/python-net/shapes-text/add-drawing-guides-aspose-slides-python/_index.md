@@ -1,5 +1,5 @@
 ---
-title: "Add Drawing Guides in PowerPoint Using Aspose.Slides & Python&#58; A Step-by-Step Guide"
+title: "Add Drawing Guides in PowerPoint Using Aspose.Slides & Python: A Step-by-Step Guide"
 description: "Learn how to add vertical and horizontal drawing guides in PowerPoint using Aspose.Slides with Python. Enhance your presentation designs with precise alignment."
 date: "2025-04-23"
 weight: 1

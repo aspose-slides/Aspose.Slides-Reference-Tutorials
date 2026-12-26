@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thêm và tùy chỉnh đồ họa SmartArt trong PowerPoint bằng Aspose.Slides .NET. Hợp lý hóa quy trình trình bày của bạn với hướng dẫn từng bước của chúng tôi."
-"title": "Làm chủ Aspose.Slides .NET&#58; Thêm và tùy chỉnh SmartArt trong PowerPoint một cách dễ dàng"
+"title": "Làm chủ Aspose.Slides .NET: Thêm và tùy chỉnh SmartArt trong PowerPoint một cách dễ dàng"
 "url": "/vi/net/smart-art-diagrams/aspose-slides-net-smartart-powerpoint/"
 "weight": 1
 ---

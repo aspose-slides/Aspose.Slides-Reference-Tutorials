@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dengan Aspose.Slides untuk .NET, termasuk pengaturan direktori dan manajemen hyperlink."
-"title": "Aspose.Slides .NET&#58; Menguasai Fungsi Direktori & Hyperlink dalam Presentasi"
+"title": "Aspose.Slides .NET: Menguasai Fungsi Direktori & Hyperlink dalam Presentasi"
 "url": "/id/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

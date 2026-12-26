@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Optimieren Sie Ihre PowerPoint-Tabellen mit Aspose.Slides für Java. Lernen Sie, Schrifthöhe, Textausrichtung und vertikale Typen programmgesteuert festzulegen."
-"title": "Aspose.Slides Java&#58; Tabellenzellenformatierung in PowerPoint"
+"title": "Aspose.Slides Java: Tabellenzellenformatierung in PowerPoint"
 "url": "/de/java/tables/aspose-slides-java-table-cell-formatting/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides .NET kullanarak PowerPoint görevlerini otomatikleştirmeyi öğrenin. Dizinler, sunular oluşturun ve gölge efektli şekilleri kolayca ekleyin."
-"title": "Aspose.Slides .NET&#58; ile PowerPoint Oluşturma İşlemini Otomatikleştirin Gölgelerle Dizinler, Sunumlar ve Şekiller"
+"title": "Aspose.Slides .NET: ile PowerPoint Oluşturma İşlemini Otomatikleştirin Gölgelerle Dizinler, Sunumlar ve Şekiller"
 "url": "/tr/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

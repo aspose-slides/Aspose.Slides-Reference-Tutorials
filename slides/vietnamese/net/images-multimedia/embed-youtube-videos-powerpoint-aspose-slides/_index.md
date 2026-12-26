@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách nhúng video YouTube vào bài thuyết trình PowerPoint của bạn một cách liền mạch bằng Aspose.Slides for .NET. Tăng cường sự tương tác và tương tác với hướng dẫn từng bước này."
-"title": "Nhúng Video YouTube vào PowerPoint Sử dụng Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Nhúng Video YouTube vào PowerPoint Sử dụng Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/images-multimedia/embed-youtube-videos-powerpoint-aspose-slides/"
 "weight": 1
 ---

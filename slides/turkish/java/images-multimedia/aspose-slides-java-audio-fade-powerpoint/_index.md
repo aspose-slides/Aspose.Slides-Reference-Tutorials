@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarında ses azalma sürelerini nasıl ekleyeceğinizi ve özelleştireceğinizi öğrenin. Slaytlarınızı yumuşak geçişlerle geliştirin."
-"title": "PowerPoint'te Aspose.Slides for Java ile Master Audio Fade Efektleri&#58; Kapsamlı Bir Kılavuz"
+"title": "PowerPoint'te Aspose.Slides for Java ile Master Audio Fade Efektleri: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

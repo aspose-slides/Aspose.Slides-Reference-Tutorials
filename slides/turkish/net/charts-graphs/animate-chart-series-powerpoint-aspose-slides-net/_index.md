@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint'te grafik serilerini nasıl canlandıracağınızı öğrenin. Bu adım adım kılavuz, kurulumu, animasyon tekniklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Animasyonlu Grafik Serileri&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Animasyonlu Grafik Serileri: Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/animate-chart-series-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

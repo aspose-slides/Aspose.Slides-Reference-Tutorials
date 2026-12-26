@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u effectieve tekstkadereigenschappen kunt ophalen met Aspose.Slides voor .NET. Automatiseer PowerPoint-presentaties eenvoudig en zorg voor een consistente opmaak en merkconformiteit."
-"title": "Master Aspose.Slides .NET&#58; Effectieve tekstkaderindelingsgegevens ophalen en beheren in PowerPoint"
+"title": "Master Aspose.Slides .NET: Effectieve tekstkaderindelingsgegevens ophalen en beheren in PowerPoint"
 "url": "/nl/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

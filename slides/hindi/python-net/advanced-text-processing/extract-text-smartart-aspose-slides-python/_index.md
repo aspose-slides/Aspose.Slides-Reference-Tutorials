@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "इस विस्तृत गाइड के साथ पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट प्रस्तुतियों में स्मार्टआर्ट ग्राफिक्स से पाठ निकालने का तरीका जानें।"
-"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में SmartArt से टेक्स्ट निकालें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में SmartArt से टेक्स्ट निकालें: एक व्यापक गाइड"
 "url": "/hi/python-net/advanced-text-processing/extract-text-smartart-aspose-slides-python/"
 "weight": 1
 ---

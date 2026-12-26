@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Çok dilli sunumlarınızın farklı sistemlerde doğru şekilde görüntülenmesini sağlamak için Aspose.Slides for Java kullanarak yazı tipi yedek kurallarının nasıl uygulanacağını öğrenin."
-"title": "Aspose.Slides Java'da Font Geri Dönüşünü Uygulayın&#58; Çok Dilli Sunumlar İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java'da Font Geri Dönüşünü Uygulayın: Çok Dilli Sunumlar İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

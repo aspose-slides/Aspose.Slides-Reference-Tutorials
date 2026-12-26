@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a integrar ecuaciones matemáticas complejas en presentaciones de PowerPoint con Aspose.Slides para .NET. Siga esta guía completa para optimizar sus diapositivas."
-"title": "Cree MathShapes en PowerPoint con Aspose.Slides .NET&#58; Guía paso a paso"
+"title": "Cree MathShapes en PowerPoint con Aspose.Slides .NET: Guía paso a paso"
 "url": "/es/net/shapes-text-frames/create-mathshapes-ppt-aspose-slides-net/"
 "weight": 1
 ---

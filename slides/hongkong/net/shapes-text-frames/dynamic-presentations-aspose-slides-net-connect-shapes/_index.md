@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 動態連線並新增形狀。透過精確的形狀連結增強您的簡報效果。"
-"title": "在 Aspose.Slides .NET 中連接形狀&#58;動態呈現技術"
+"title": "在 Aspose.Slides .NET 中連接形狀:動態呈現技術"
 "url": "/zh-hant/net/shapes-text-frames/dynamic-presentations-aspose-slides-net-connect-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak matematiksel ifadelerin MathML olarak nasıl dışa aktarılacağını öğrenin. Bu kılavuz kurulum, kod uygulaması ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides .NET&#58;i Kullanarak Sunumlardan MathML Nasıl Dışa Aktarılır Adım Adım Kılavuz"
+"title": "Aspose.Slides .NET:i Kullanarak Sunumlardan MathML Nasıl Dışa Aktarılır Adım Adım Kılavuz"
 "url": "/tr/net/export-conversion/export-mathml-asposeslides-net-guide/"
 "weight": 1
 ---

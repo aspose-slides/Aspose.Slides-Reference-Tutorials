@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 차트 시리즈 요소에 애니메이션을 적용하는 방법을 알아보세요. 데이터 시각화를 강화하고 청중의 참여를 효과적으로 유도하세요."
-"title": "Python을 사용하여 PowerPoint 차트 시리즈 애니메이션 만들기&#58; Aspose.Slides 가이드"
+"title": "Python을 사용하여 PowerPoint 차트 시리즈 애니메이션 만들기: Aspose.Slides 가이드"
 "url": "/ko/python-net/charts-graphs/animate-chart-series-python-aspose-slides-tutorial/"
 "weight": 1
 ---

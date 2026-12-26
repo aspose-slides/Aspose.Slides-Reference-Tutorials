@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Erfahren Sie, wie Sie 3D-Diagramme mit Aspose.Slides und Python erstellen und anpassen. Dieses Tutorial behandelt Einrichtung, Diagrammanpassung, Datenverwaltung und mehr."
-"title": "Aspose.Slides in Python beherrschen&#58; 3D-Diagramme für dynamische Präsentationen erstellen und anpassen"
+"title": "Aspose.Slides in Python beherrschen: 3D-Diagramme für dynamische Präsentationen erstellen und anpassen"
 "url": "/de/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

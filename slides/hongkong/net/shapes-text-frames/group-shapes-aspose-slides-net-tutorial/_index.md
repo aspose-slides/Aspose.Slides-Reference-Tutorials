@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何在 Aspose.Slides for .NET 中建立和管理群組形狀，透過有組織的內容增強您的簡報。非常適合使用 C# 和 Visual Studio 的開發人員。"
-"title": "掌握 Aspose.Slides .NET 中的群組形狀&#58;綜合教程"
+"title": "掌握 Aspose.Slides .NET 中的群組形狀:綜合教程"
 "url": "/zh-hant/net/shapes-text-frames/group-shapes-aspose-slides-net-tutorial/"
 "weight": 1
 ---

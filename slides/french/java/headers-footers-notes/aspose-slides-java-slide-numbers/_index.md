@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à définir et à récupérer les numéros de diapositives avec Aspose.Slides pour Java. Améliorez la gestion de vos présentations grâce à ce guide complet."
-"title": "Maîtriser Aspose.Slides pour Java &#58; définir et récupérer les numéros de diapositives dans les présentations"
+"title": "Maîtriser Aspose.Slides pour Java: définir et récupérer les numéros de diapositives dans les présentations"
 "url": "/fr/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

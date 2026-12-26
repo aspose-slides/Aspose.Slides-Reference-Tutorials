@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyempurnakan presentasi Anda dengan memuat font eksternal menggunakan Aspose.Slides untuk .NET. Panduan ini mencakup pengaturan, integrasi, dan aplikasi praktis."
-"title": "Cara Memuat Font Eksternal dalam Presentasi Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memuat Font Eksternal dalam Presentasi Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/load-external-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình PowerPoint sang HTML5 có hoạt ảnh bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, kỹ thuật chuyển đổi và ứng dụng thực tế."
-"title": "Chuyển đổi PowerPoint sang HTML5 bằng Aspose.Slides cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Chuyển đổi PowerPoint sang HTML5 bằng Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/presentation-operations/convert-powerpoint-to-html5-aspose-slides-net/"
 "weight": 1
 ---

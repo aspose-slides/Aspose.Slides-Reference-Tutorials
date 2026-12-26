@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a automatizar las tareas de presentación con Aspose.Slides para .NET. Explore la lectura, el procesamiento y la animación de diapositivas de forma eficiente."
-"title": "Domine la automatización de presentaciones con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Domine la automatización de presentaciones con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/vba-macros-automation/mastering-presentation-automation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Remove Hyperlinks from PowerPoint using Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "How to Remove Hyperlinks from PowerPoint using Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to remove hyperlinks from PowerPoint presentations with ease using Aspose.Slides for Java. Follow this step-by-step guide to streamline your document preparation."
 date: "2025-04-18"
 weight: 1

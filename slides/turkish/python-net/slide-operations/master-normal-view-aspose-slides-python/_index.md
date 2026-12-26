@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python için Aspose.Slides'ı kullanarak sunumlarda normal görünüm ayarlarının nasıl değiştirileceğini öğrenin. Bu ayrıntılı kılavuzla slayt yönetimini geliştirin ve kullanıcı deneyimini iyileştirin."
-"title": "Aspose.Slides for Python ile Sunumlarda Normal Görünümü Yönetin&#58; Slayt İşlemlerine İlişkin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python ile Sunumlarda Normal Görünümü Yönetin: Slayt İşlemlerine İlişkin Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/slide-operations/master-normal-view-aspose-slides-python/"
 "weight": 1
 ---

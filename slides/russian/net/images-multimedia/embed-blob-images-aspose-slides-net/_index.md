@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как легко встраивать изображения blob в презентации PowerPoint с помощью Aspose.Slides для .NET, обеспечивая эффективное управление ресурсами и высококачественные визуальные эффекты."
-"title": "Встраивание изображений Blob в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Встраивание изображений Blob в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

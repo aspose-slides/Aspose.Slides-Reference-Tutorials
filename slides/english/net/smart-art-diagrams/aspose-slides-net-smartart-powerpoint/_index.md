@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides .NET&#58; Add and Customize SmartArt in PowerPoint Easily"
+title: "Master Aspose.Slides .NET: Add and Customize SmartArt in PowerPoint Easily"
 description: "Learn how to add and customize SmartArt graphics in PowerPoint using Aspose.Slides .NET. Streamline your presentation workflow with our step-by-step guide."
 date: "2025-04-16"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Export PowerPoint to Responsive HTML Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Export PowerPoint to Responsive HTML Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to export PowerPoint presentations to responsive HTML using Aspose.Slides for .NET. Ensure your slides look great on any device with this step-by-step guide."
 date: "2025-04-15"
 weight: 1

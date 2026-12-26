@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides Java-ban való használatát diák hozzáadásának automatizálásához, hátterek testreszabásához, szövegdobozok beszúrásához, nagyítási keretek alkalmazásához és prezentációk hatékony mentéséhez."
-"title": "Mester prezentációkészítés Java nyelven&#58; Aspose.Slides oktatóanyag diák hozzáadásához és testreszabásához"
+"title": "Mester prezentációkészítés Java nyelven: Aspose.Slides oktatóanyag diák hozzáadásához és testreszabásához"
 "url": "/hu/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

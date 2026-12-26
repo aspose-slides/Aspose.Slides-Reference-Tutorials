@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak zachować spójność marki, dostosowując nagłówki HTML i osadzając czcionki za pomocą Aspose.Slides dla Java. Postępuj zgodnie z tym samouczkiem krok po kroku."
-"title": "Niestandardowy nagłówek HTML i osadzanie czcionek w Java z Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Niestandardowy nagłówek HTML i osadzanie czcionek w Java z Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for .NET&#58; Excel Cell Labels in PowerPoint Charts | Step-by-Step Guide"
+title: "Aspose.Slides for .NET: Excel Cell Labels in PowerPoint Charts | Step-by-Step Guide"
 description: "Learn how to use Aspose.Slides for .NET to integrate Excel cell values as dynamic labels in PowerPoint charts. Enhance your presentations with step-by-step guidance."
 date: "2025-04-15"
 weight: 1

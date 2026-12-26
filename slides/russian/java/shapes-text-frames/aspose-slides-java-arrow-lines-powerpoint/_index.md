@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как добавлять линии стрелок в презентации PowerPoint с помощью Aspose.Slides для Java с помощью этого подробного руководства. Улучшайте свои слайды без усилий."
-"title": "Как добавить линии стрелок в PowerPoint с помощью Aspose.Slides Java&#58; Подробное руководство"
+"title": "Как добавить линии стрелок в PowerPoint с помощью Aspose.Slides Java: Подробное руководство"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-arrow-lines-powerpoint/"
 "weight": 1
 ---

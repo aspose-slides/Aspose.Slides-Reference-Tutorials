@@ -1,5 +1,5 @@
 ---
-title: "Access Slide by ID in PowerPoint using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Access Slide by ID in PowerPoint using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently retrieve and manipulate slides by their unique IDs in PowerPoint presentations with Aspose.Slides for .NET."
 date: "2025-04-16"
 weight: 1

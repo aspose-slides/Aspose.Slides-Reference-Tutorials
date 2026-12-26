@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du använder avfasningseffekter på former i PowerPoint med Aspose.Slides för .NET. Följ den här steg-för-steg-guiden för att förbättra dina bilder."
-"title": "Förbättra PowerPoint-presentationer med Aspose.Slides .NET &#5; Använda avfasningseffekter på former"
+"title": "Förbättra PowerPoint-presentationer med Aspose.Slides .NET: Använda avfasningseffekter på former"
 "url": "/sv/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि न्यूनतम मेमोरी उपयोग के साथ Python के लिए Aspose.Slides का उपयोग करके बड़ी PowerPoint प्रस्तुतियों को कुशलतापूर्वक कैसे प्रबंधित और संशोधित किया जाए।"
-"title": "बड़े पावरपॉइंट प्रेजेंटेशन में महारत हासिल करना&#58; पायथन के लिए Aspose.Slides"
+"title": "बड़े पावरपॉइंट प्रेजेंटेशन में महारत हासिल करना: पायथन के लिए Aspose.Slides"
 "url": "/hi/python-net/presentation-management/efficient-ppt-management-aspose-slides-python/"
 "weight": 1
 ---

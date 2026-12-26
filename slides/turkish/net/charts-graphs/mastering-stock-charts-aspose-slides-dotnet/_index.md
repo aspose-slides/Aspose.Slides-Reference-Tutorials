@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Bu kapsamlı kılavuzla Aspose.Slides .NET kullanarak hisse senedi grafiklerinin nasıl oluşturulacağını ve özelleştirileceğini öğrenin. Finansal sunumlarınızı etkili bir şekilde geliştirin."
-"title": "Aspose.Slides .NET&#58;te Hisse Senedi Grafiklerinde Ustalaşma Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET:te Hisse Senedi Grafiklerinde Ustalaşma Kapsamlı Bir Kılavuz"
 "url": "/tr/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

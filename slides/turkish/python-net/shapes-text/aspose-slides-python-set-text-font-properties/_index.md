@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "PowerPoint sunumlarında kalın, italik ve renk gibi metin yazı tipi özelliklerini ayarlamak için Aspose.Slides for Python'ı nasıl kullanacağınızı öğrenin. Slaytlarınızı bu güçlü özelleştirme teknikleriyle geliştirin."
-"title": "Master Aspose.Slides for Python&#58; PowerPoint Sunumlarında Metin Yazı Tipi Özellikleri Nasıl Ayarlanır"
+"title": "Master Aspose.Slides for Python: PowerPoint Sunumlarında Metin Yazı Tipi Özellikleri Nasıl Ayarlanır"
 "url": "/tr/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

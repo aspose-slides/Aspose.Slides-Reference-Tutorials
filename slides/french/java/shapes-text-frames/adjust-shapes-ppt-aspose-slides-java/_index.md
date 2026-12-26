@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à ajuster facilement les rectangles et les flèches dans vos présentations PowerPoint avec Aspose.Slides pour Java. Améliorez vos diapositives avec des personnalisations professionnelles en toute simplicité."
-"title": "Ajuster les formes dans PowerPoint à l'aide d'Aspose.Slides pour Java &#58; un guide complet"
+"title": "Ajuster les formes dans PowerPoint à l'aide d'Aspose.Slides pour Java: un guide complet"
 "url": "/fr/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/"
 "weight": 1
 ---

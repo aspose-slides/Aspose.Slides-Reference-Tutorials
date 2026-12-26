@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slidesを使ってJavaでスライドの作成と書式設定をマスターしましょう。このチュートリアルでは、セットアップ、スライドの作成、テキストの書式設定、プレゼンテーションの保存について説明します。"
-"title": "Aspose.Slides Java チュートリアル&#58; プログラムによるスライドの作成とフォーマット"
+"title": "Aspose.Slides Java チュートリアル: プログラムによるスライドの作成とフォーマット"
 "url": "/ja/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

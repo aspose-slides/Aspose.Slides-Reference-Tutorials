@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thêm, sửa đổi và quản lý đồ họa SmartArt trong bài thuyết trình của bạn bằng Aspose.Slides for Java. Tăng cường sức hấp dẫn trực quan với hướng dẫn từng bước."
-"title": "Aspose.Slides Java&#58; Thêm và thao tác SmartArt trong bài thuyết trình"
+"title": "Aspose.Slides Java: Thêm và thao tác SmartArt trong bài thuyết trình"
 "url": "/vi/java/smart-art-diagrams/aspose-slides-java-smartart-manipulation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 도형을 패턴으로 채우는 방법을 알아보세요. 이 종합 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Python용 Aspose.Slides에서 패턴으로 도형 채우기&#58; 프레젠테이션 향상을 위한 완벽한 가이드"
+"title": "Python용 Aspose.Slides에서 패턴으로 도형 채우기: 프레젠테이션 향상을 위한 완벽한 가이드"
 "url": "/ko/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

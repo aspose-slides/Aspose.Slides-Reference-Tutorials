@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách truy cập và thao tác hiệu quả các slide bố cục bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm các định dạng tô, định dạng dòng và cung cấp các ví dụ thực tế."
-"title": "Truy cập Định dạng Bố cục trong .NET với Aspose.Slides&#58; Hướng dẫn Toàn diện"
+"title": "Truy cập Định dạng Bố cục trong .NET với Aspose.Slides: Hướng dẫn Toàn diện"
 "url": "/vi/net/master-slides-templates/access-layout-formats-aspose-slides-net/"
 "weight": 1
 ---

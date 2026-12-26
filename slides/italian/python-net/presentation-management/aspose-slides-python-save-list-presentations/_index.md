@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come salvare le presentazioni Aspose.Slides e i file di elenco in una directory con Python. Migliora le tue capacità di gestione delle presentazioni."
-"title": "Aspose.Slides Python&#58; come salvare ed elencare le presentazioni in modo efficace"
+"title": "Aspose.Slides Python: come salvare ed elencare le presentazioni in modo efficace"
 "url": "/it/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

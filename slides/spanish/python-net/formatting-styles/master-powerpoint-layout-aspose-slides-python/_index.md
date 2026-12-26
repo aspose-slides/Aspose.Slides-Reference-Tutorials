@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a dominar el diseño de diapositivas de PowerPoint con Aspose.Slides para Python con esta guía completa. Mejora tus presentaciones fácilmente."
-"title": "Domine el diseño de diapositivas de PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Domine el diseño de diapositivas de PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Layouts with Aspose.Slides .NET&#58; A Complete Guide for Developers"
+title: "Mastering Slide Layouts with Aspose.Slides .NET: A Complete Guide for Developers"
 description: "Learn how to programmatically manage slide layouts in presentations using Aspose.Slides for .NET. This guide covers retrieving and adding layout slides, optimizing your workflow efficiently."
 date: "2025-04-16"
 weight: 1

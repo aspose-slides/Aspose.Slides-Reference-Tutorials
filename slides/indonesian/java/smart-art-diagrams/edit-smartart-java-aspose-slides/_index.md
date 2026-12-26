@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengedit bentuk SmartArt secara efisien dalam presentasi PowerPoint dengan Aspose.Slides untuk Java. Panduan ini mencakup cara memuat, memodifikasi, dan menyimpan presentasi dengan mudah."
-"title": "Mengedit SmartArt di Java menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Mengedit SmartArt di Java menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/smart-art-diagrams/edit-smartart-java-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как применить эффект внутренней тени к текстовым полям в PowerPoint с помощью Aspose.Slides для Python. Улучшайте свои презентации легко и профессионально."
-"title": "Применение внутренней тени в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Применение внутренней тени в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

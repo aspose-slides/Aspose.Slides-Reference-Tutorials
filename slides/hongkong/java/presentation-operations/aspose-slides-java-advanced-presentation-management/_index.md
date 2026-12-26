@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "學習使用 Aspose.Slides for Java 進行進階演示管理。自動建立投影片、管理目錄並有效率地自訂文字。"
-"title": "掌握 Aspose.Slides Java&#58;進階簡報和文字管理技術"
+"title": "掌握 Aspose.Slides Java:進階簡報和文字管理技術"
 "url": "/zh-hant/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

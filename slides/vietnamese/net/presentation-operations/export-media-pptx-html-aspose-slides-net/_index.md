@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi tệp phương tiện trong bản trình bày PPTX sang HTML bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Xuất phương tiện từ PowerPoint sang HTML bằng Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xuất phương tiện từ PowerPoint sang HTML bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/presentation-operations/export-media-pptx-html-aspose-slides-net/"
 "weight": 1
 ---

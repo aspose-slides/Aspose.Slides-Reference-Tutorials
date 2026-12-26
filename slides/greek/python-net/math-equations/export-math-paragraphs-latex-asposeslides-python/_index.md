@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να μετατρέπετε σύνθετες μαθηματικές εκφράσεις από παρουσιάσεις σε μορφή LaTeX χρησιμοποιώντας το Aspose.Slides για Python. Βελτιστοποιήστε τη ροή εργασίας ακαδημαϊκής και τεχνικής γραφής με αυτό το λεπτομερές σεμινάριο."
-"title": "Εξαγωγή μαθηματικών εκφράσεων σε LaTeX χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας πλήρης οδηγός"
+"title": "Εξαγωγή μαθηματικών εκφράσεων σε LaTeX χρησιμοποιώντας το Aspose.Slides για Python: Ένας πλήρης οδηγός"
 "url": "/el/python-net/math-equations/export-math-paragraphs-latex-asposeslides-python/"
 "weight": 1
 ---

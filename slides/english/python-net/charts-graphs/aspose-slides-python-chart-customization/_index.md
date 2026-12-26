@@ -1,5 +1,5 @@
 ---
-title: "Enhance PowerPoint Charts with Python&#58; Hide Info & Style Series Using Aspose.Slides"
+title: "Enhance PowerPoint Charts with Python: Hide Info & Style Series Using Aspose.Slides"
 description: "Learn how to streamline your PowerPoint charts by hiding unnecessary elements and customizing series styles using Aspose.Slides for Python. Enhance clarity and aesthetics in your presentations."
 date: "2025-04-22"
 weight: 1

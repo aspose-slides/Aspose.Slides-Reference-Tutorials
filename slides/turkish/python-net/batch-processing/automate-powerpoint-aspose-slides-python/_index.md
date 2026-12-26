@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz toplu işleme, slaytları programatik olarak ekleme ve ayrıntılı kod örnekleriyle iş akışınızı optimize etmeyi kapsar."
-"title": "Aspose.Slides Python&#58; Kullanarak PowerPoint Sunumlarını Otomatikleştirin Toplu İşleme Kılavuzu"
+"title": "Aspose.Slides Python: Kullanarak PowerPoint Sunumlarını Otomatikleştirin Toplu İşleme Kılavuzu"
 "url": "/tr/python-net/batch-processing/automate-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

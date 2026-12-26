@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-24"
-"description": "Lär dig hur du automatiserar extraheringen av form-ID&#58;n från PowerPoint-presentationer med hjälp av Aspose.Slides för Python. Den här guiden täcker installation, implementering och praktiska tillämpningar."
+"description": "Lär dig hur du automatiserar extraheringen av form-ID:n från PowerPoint-presentationer med hjälp av Aspose.Slides för Python. Den här guiden täcker installation, implementering och praktiska tillämpningar."
 "title": "Automatisera PowerPoint-form-ID-extraktion med Aspose.Slides för Python"
 "url": "/sv/python-net/shapes-text/aspose-slides-python-extract-shape-ids/"
 "weight": 1

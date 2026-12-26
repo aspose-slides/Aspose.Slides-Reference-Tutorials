@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint kunt automatiseren door vormen te vinden met behulp van alternatieve tekst met Aspose.Slides voor Python. Verbeter je presentaties efficiënt."
-"title": "Automatiseer PowerPoint&#58; zoek en manipuleer vormen in dia's met Aspose.Slides voor Python"
+"title": "Automatiseer PowerPoint: zoek en manipuleer vormen in dia's met Aspose.Slides voor Python"
 "url": "/nl/python-net/shapes-text/automate-powerpoint-locate-shapes-aspose-slides/"
 "weight": 1
 ---

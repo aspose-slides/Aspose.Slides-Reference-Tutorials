@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng .NET và Aspose.Slides. Hướng dẫn này bao gồm việc tải, tạo hiệu ứng hoạt hình cho các slide và quản lý các hình dạng để tạo bài thuyết trình hiệu quả."
-"title": "Làm chủ PowerPoint Automation trong .NET bằng Aspose.Slides&#58; Tải và tạo hiệu ứng động cho Slide theo chương trình"
+"title": "Làm chủ PowerPoint Automation trong .NET bằng Aspose.Slides: Tải và tạo hiệu ứng động cho Slide theo chương trình"
 "url": "/vi/net/batch-processing/automate-powerpoint-net-aspose-slides/"
 "weight": 1
 ---

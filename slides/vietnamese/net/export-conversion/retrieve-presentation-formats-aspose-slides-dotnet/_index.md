@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides cho .NET để xác định và xử lý các định dạng tệp trình bày theo chương trình. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách lấy lại định dạng tệp trình bày bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách lấy lại định dạng tệp trình bày bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/export-conversion/retrieve-presentation-formats-aspose-slides-dotnet/"
 "weight": 1
 ---

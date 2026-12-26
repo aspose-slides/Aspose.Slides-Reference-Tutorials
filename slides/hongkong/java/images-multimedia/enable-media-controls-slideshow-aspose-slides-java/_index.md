@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 在投影片放映模式下啟用媒體控制。輕鬆增強簡報的互動性和使用者體驗。"
-"title": "如何使用 Aspose.Slides for Java 在投影片模式下啟用媒體控制&#58;完整指南"
+"title": "如何使用 Aspose.Slides for Java 在投影片模式下啟用媒體控制:完整指南"
 "url": "/zh-hant/java/images-multimedia/enable-media-controls-slideshow-aspose-slides-java/"
 "weight": 1
 ---

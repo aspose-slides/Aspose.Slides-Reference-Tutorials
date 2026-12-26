@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u video's in uw PowerPoint-presentaties kunt insluiten met Aspose.Slides voor .NET met ActiveX-besturingselementen. Deze handleiding biedt stapsgewijze instructies voor naadloze integratie van multimediacontent."
-"title": "Video's in PowerPoint insluiten met Aspose.Slides en ActiveX-besturingselementen&#58; een stapsgewijze handleiding"
+"title": "Video's in PowerPoint insluiten met Aspose.Slides en ActiveX-besturingselementen: een stapsgewijze handleiding"
 "url": "/nl/net/images-multimedia/embed-videos-powerpoint-aspose-slides-activex/"
 "weight": 1
 ---

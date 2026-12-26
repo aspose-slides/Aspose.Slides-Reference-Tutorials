@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python için güçlü Aspose.Slides kütüphanesini kullanarak videoları sorunsuz bir şekilde nasıl keseceğinizi ve PowerPoint sunumlarına yerleştireceğinizi öğrenin. Slaytlarınızı dinamik video içeriğiyle zahmetsizce geliştirin."
-"title": "Aspose.Slides Python&#58;u Kullanarak PowerPoint'te Videoları Kırpın ve Yerleştirin Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides Python:u Kullanarak PowerPoint'te Videoları Kırpın ve Yerleştirin Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

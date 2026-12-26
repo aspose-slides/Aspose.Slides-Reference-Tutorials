@@ -1,5 +1,5 @@
 ---
-title: "Add and Validate Charts in PowerPoint Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Add and Validate Charts in PowerPoint Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to add and validate charts in your PowerPoint presentations using Aspose.Slides for .NET. Master dynamic chart integration with this step-by-step guide."
 date: "2025-04-15"
 weight: 1

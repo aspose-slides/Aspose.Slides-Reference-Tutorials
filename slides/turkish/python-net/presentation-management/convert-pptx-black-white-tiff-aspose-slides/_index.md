@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "PPTX dosyalarının Python için Aspose.Slides'ı kullanarak siyah beyaz TIFF görüntülerine nasıl dönüştürüleceğini öğrenin. Verimli sunum yönetimi için bu adım adım kılavuzu izleyin."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'i Siyah Beyaz TIFF'e Dönüştürün&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'i Siyah Beyaz TIFF'e Dönüştürün: Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/presentation-management/convert-pptx-black-white-tiff-aspose-slides/"
 "weight": 1
 ---

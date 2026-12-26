@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java에서 인터럽트 토큰을 사용하여 인터럽트를 원활하게 처리하는 방법을 알아보세요. 포괄적인 가이드를 통해 성능을 최적화하고 사용자 경험을 개선하세요."
-"title": "Aspose.Slides Java&#58; 우아한 작업 관리를 위한 중단 토큰 구현"
+"title": "Aspose.Slides Java: 우아한 작업 관리를 위한 중단 토큰 구현"
 "url": "/ko/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

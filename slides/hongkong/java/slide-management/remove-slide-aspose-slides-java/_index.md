@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "透過本詳細指南了解如何使用 Aspose.Slides for Java 刪除投影片。發現最佳實踐、設定說明和實施技巧。"
-"title": "如何使用 Aspose.Slides for Java 刪除投影片&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Java 刪除投影片:綜合指南"
 "url": "/zh-hant/java/slide-management/remove-slide-aspose-slides-java/"
 "weight": 1
 ---

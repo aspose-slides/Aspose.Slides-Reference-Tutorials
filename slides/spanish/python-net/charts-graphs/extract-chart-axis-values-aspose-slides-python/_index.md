@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a extraer valores de los ejes vertical y horizontal de gráficos en presentaciones de PowerPoint con Aspose.Slides para Python. Siga este tutorial paso a paso."
-"title": "Cómo extraer valores de ejes de gráficos con Aspose.Slides para Python&#58; guía paso a paso"
+"title": "Cómo extraer valores de ejes de gráficos con Aspose.Slides para Python: guía paso a paso"
 "url": "/es/python-net/charts-graphs/extract-chart-axis-values-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Ismerd meg, hogyan tölthetsz be külső betűtípusokat az Aspose.Slides for Python használatával. Ez az útmutató a legjobb gyakorlatokat, a lépésenkénti utasításokat és a teljesítménynövelő tippeket ismerteti."
-"title": "Külső betűtípusok betöltése Python prezentációkban az Aspose.Slides segítségével&#58; Átfogó útmutató"
+"title": "Külső betűtípusok betöltése Python prezentációkban az Aspose.Slides segítségével: Átfogó útmutató"
 "url": "/hu/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

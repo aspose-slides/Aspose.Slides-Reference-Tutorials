@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
-"description": "Узнайте, как легко добавлять столбцы в текстовые рамки в PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает все&#58; от настройки до внедрения."
-"title": "Как добавить столбцы в текстовые рамки в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"description": "Узнайте, как легко добавлять столбцы в текстовые рамки в PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает все: от настройки до внедрения."
+"title": "Как добавить столбцы в текстовые рамки в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

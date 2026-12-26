@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động chỉnh sửa sơ đồ SmartArt trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cách tải, sửa đổi và lưu bản trình bày một cách dễ dàng."
-"title": "Làm chủ Aspose.Slides .NET&#58; Chỉnh sửa và thao tác SmartArt trong bài thuyết trình PowerPoint"
+"title": "Làm chủ Aspose.Slides .NET: Chỉnh sửa và thao tác SmartArt trong bài thuyết trình PowerPoint"
 "url": "/vi/net/smart-art-diagrams/aspose-slides-net-smartart-presentation-editing/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u wiskundige expressies kunt maken en exporteren als MathML met Aspose.Slides voor Java. Verbeter uw presentaties met dynamische wiskundige functies."
-"title": "Hoe u MathML exporteert met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u MathML exporteert met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/export-conversion/aspose-slides-java-mathml-export/"
 "weight": 1
 ---

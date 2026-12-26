@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에 애니메이션을 적용하고 프로그래밍 방식으로 관리하는 방법을 알아보세요. 업데이트를 자동화하거나 소프트웨어에 슬라이드를 통합하는 데 적합합니다."
-"title": "Python으로 Aspose.Slides&#58; 애니메이션 파워포인트 프레젠테이션을 마스터하세요"
+"title": "Python으로 Aspose.Slides: 애니메이션 파워포인트 프레젠테이션을 마스터하세요"
 "url": "/ko/python-net/animations-transitions/master-aspose-slides-animate-presentations-python/"
 "weight": 1
 ---

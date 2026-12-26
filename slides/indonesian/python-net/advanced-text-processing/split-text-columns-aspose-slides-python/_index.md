@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengotomatiskan pemformatan teks dalam presentasi PowerPoint dengan membagi teks ke dalam kolom menggunakan Aspose.Slides untuk Python. Sempurnakan desain presentasi Anda secara efisien."
-"title": "Membagi Teks ke dalam Kolom menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Membagi Teks ke dalam Kolom menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/advanced-text-processing/split-text-columns-aspose-slides-python/"
 "weight": 1
 ---

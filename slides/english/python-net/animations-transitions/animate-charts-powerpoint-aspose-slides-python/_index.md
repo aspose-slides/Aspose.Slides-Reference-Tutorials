@@ -1,5 +1,5 @@
 ---
-title: "How to Animate Charts in PowerPoint Using Aspose.Slides for Python&#58; A Complete Guide"
+title: "How to Animate Charts in PowerPoint Using Aspose.Slides for Python: A Complete Guide"
 description: "Learn how to animate charts in PowerPoint presentations using Aspose.Slides for Python. This guide covers loading slides, animating chart elements, and saving your work."
 date: "2025-04-22"
 weight: 1

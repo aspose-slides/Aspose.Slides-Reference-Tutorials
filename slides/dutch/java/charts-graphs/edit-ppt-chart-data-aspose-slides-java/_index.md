@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je efficiënt grafiekgegevens in PowerPoint-presentaties kunt bewerken met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures."
-"title": "PowerPoint-grafiekgegevens bewerken met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "PowerPoint-grafiekgegevens bewerken met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/"
 "weight": 1
 ---

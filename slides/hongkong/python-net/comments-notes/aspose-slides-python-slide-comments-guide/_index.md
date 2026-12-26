@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中新增和顯示投影片註解。直接在投影片中增強協作並簡化回饋。"
-"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 投影片上新增和顯示註解&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 投影片上新增和顯示註解:逐步指南"
 "url": "/zh-hant/python-net/comments-notes/aspose-slides-python-slide-comments-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Pie Charts in Java Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Master Pie Charts in Java Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn to create dynamic pie charts with customized labels using Aspose.Slides for Java. Boost your presentation skills with our step-by-step guide."
 date: "2025-04-17"
 weight: 1

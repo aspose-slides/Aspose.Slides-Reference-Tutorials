@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 隱藏圖表標題、軸、圖例和網格線。使用標記和線條樣式自訂系列外觀。"
-"title": "Aspose.Slides .NET 中的主圖表自訂&#58;隱藏和增強圖表元素"
+"title": "Aspose.Slides .NET 中的主圖表自訂:隱藏和增強圖表元素"
 "url": "/zh-hant/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

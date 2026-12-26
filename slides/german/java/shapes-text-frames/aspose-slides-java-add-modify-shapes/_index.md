@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie die Folienerstellung und Formbearbeitung mit Aspose.Slides für Java automatisieren. Optimieren Sie Ihre Präsentationen mit leistungsstarken Java-Codebeispielen."
-"title": "Aspose.Slides für Java&#58; Hinzufügen und Ändern von Formen in PowerPoint-Folien"
+"title": "Aspose.Slides für Java: Hinzufügen und Ändern von Formen in PowerPoint-Folien"
 "url": "/de/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

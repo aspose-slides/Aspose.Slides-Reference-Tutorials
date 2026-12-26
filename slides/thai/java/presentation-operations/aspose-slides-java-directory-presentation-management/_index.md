@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "เรียนรู้วิธีจัดการไดเร็กทอรีและสร้างการนำเสนอแบบไดนามิกโดยใช้ Aspose.Slides สำหรับ Java เพิ่มประสิทธิภาพให้กับโปรเจ็กต์ Java ของคุณด้วยฟีเจอร์การนำเสนอที่มีประสิทธิภาพ"
-"title": "Aspose.Slides Java&#58; ไดเรกทอรีหลักและการจัดการการนำเสนอ"
+"title": "Aspose.Slides Java: ไดเรกทอรีหลักและการจัดการการนำเสนอ"
 "url": "/th/java/presentation-operations/aspose-slides-java-directory-presentation-management/"
 "weight": 1
 ---

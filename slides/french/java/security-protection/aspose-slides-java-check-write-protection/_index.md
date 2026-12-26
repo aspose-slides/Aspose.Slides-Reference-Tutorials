@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à utiliser Aspose.Slides pour Java pour vérifier si vos présentations PowerPoint sont protégées en écriture ou nécessitent un mot de passe. Assurez la sécurité de vos documents grâce à des guides étape par étape."
-"title": "Aspose.Slides Java &#58; Comment vérifier la protection en écriture et la sécurité des mots de passe des présentations"
+"title": "Aspose.Slides Java: Comment vérifier la protection en écriture et la sécurité des mots de passe des présentations"
 "url": "/fr/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

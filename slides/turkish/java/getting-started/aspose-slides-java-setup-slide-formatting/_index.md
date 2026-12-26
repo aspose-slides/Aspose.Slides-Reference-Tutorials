@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Belge dizinlerini yönetmek, sunumları başlatmak ve slaytları etkili bir şekilde biçimlendirmek için Aspose.Slides for Java'yı nasıl kuracağınızı öğrenin. Sunum oluşturma sürecinizi kolaylaştırın."
-"title": "Aspose.Slides Java Eğitimi&#58; Kurulum, Slayt Biçimlendirme ve Belge Yönetimi"
+"title": "Aspose.Slides Java Eğitimi: Kurulum, Slayt Biçimlendirme ve Belge Yönetimi"
 "url": "/tr/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

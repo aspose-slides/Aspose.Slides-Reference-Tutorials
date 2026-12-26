@@ -1,5 +1,5 @@
 ---
-title: "Unlock Password-Protected PPTs with Aspose.Slides in Python&#58; A Step-by-Step Guide"
+title: "Unlock Password-Protected PPTs with Aspose.Slides in Python: A Step-by-Step Guide"
 description: "Master how to open password-protected PowerPoint presentations using Aspose.Slides for Python. Follow this guide for step-by-step instructions and practical applications."
 date: "2025-04-23"
 weight: 1

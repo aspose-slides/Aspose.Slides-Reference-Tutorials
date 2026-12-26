@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar la edición de diagramas SmartArt en PowerPoint con Aspose.Slides para .NET. Esta guía explica cómo cargar, modificar y guardar presentaciones fácilmente."
-"title": "Domine Aspose.Slides .NET&#58; edite y manipule SmartArt en presentaciones de PowerPoint"
+"title": "Domine Aspose.Slides .NET: edite y manipule SmartArt en presentaciones de PowerPoint"
 "url": "/es/net/smart-art-diagrams/aspose-slides-net-smartart-presentation-editing/"
 "weight": 1
 ---

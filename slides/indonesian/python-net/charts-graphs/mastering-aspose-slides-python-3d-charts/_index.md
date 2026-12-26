@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara membuat dan menyesuaikan grafik 3D menggunakan Aspose.Slides dengan Python. Tutorial ini mencakup pengaturan, penyesuaian grafik, manajemen data, dan banyak lagi."
-"title": "Menguasai Aspose.Slides di Python&#58; Membuat dan Menyesuaikan Bagan 3D untuk Presentasi Dinamis"
+"title": "Menguasai Aspose.Slides di Python: Membuat dan Menyesuaikan Bagan 3D untuk Presentasi Dinamis"
 "url": "/id/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

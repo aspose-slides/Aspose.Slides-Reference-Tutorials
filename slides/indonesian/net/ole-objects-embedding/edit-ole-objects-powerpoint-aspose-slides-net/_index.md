@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengedit objek OLE dalam presentasi PowerPoint menggunakan Aspose.Slides .NET. Panduan ini mencakup cara mengekstrak, memodifikasi, dan memperbarui lembar kerja Excel yang tertanam dalam slide."
-"title": "Mengedit Objek OLE di PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengedit Objek OLE di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à gérer, modifier et optimiser efficacement vos présentations PowerPoint avec Aspose.Slides pour Java. Découvrez des techniques pour instancier des objets de présentation, manipuler des diapositives et accéder aux contrôles ActiveX."
-"title": "Maîtriser Aspose.Slides Java &#58; gérer et optimiser les présentations PowerPoint"
+"title": "Maîtriser Aspose.Slides Java: gérer et optimiser les présentations PowerPoint"
 "url": "/fr/java/slide-management/mastering-aspose-slides-java-presentation-management/"
 "weight": 1
 ---

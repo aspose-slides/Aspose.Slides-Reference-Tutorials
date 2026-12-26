@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à créer des présentations dynamiques par programmation avec Aspose.Slides pour .NET. Ce guide couvre la configuration, la création de diapositives et la mise en forme avancée."
-"title": "Maîtriser la création de diapositives dans .NET avec Aspose.Slides &#58; un guide complet"
+"title": "Maîtriser la création de diapositives dans .NET avec Aspose.Slides: un guide complet"
 "url": "/fr/net/slide-management/mastering-slide-creation-net-aspose-slides/"
 "weight": 1
 ---

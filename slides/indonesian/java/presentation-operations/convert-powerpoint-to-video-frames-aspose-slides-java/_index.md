@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke dalam bingkai video dengan mudah menggunakan Aspose.Slides untuk Java. Panduan terperinci ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Konversi PowerPoint ke Bingkai Video Menggunakan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Konversi PowerPoint ke Bingkai Video Menggunakan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

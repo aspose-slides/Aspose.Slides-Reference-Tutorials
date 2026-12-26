@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come rimuovere dinamicamente le forme dalle diapositive di PowerPoint utilizzando il testo alternativo con Aspose.Slides per Python. Semplifica le tue presentazioni in modo efficiente."
-"title": "Come rimuovere le forme tramite testo alternativo usando Aspose.Slides per Python&#58; una guida completa"
+"title": "Come rimuovere le forme tramite testo alternativo usando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/shapes-text/aspose-slides-python-remove-shapes-alt-text/"
 "weight": 1
 ---

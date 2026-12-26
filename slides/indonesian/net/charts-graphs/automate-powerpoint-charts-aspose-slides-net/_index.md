@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan manipulasi bagan PowerPoint menggunakan Aspose.Slides untuk .NET, menghemat waktu dan mengurangi kesalahan dalam presentasi."
-"title": "Mengotomatiskan Bagan PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Mengotomatiskan Bagan PowerPoint Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/automate-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

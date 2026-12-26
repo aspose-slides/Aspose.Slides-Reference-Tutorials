@@ -1,5 +1,5 @@
 ---
-title: "Convert PDF to PowerPoint in Java Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Convert PDF to PowerPoint in Java Using Aspose.Slides: A Comprehensive Guide"
 description: "Streamline your document conversion with our guide on converting PDFs to PowerPoint presentations using Aspose.Slides for Java."
 date: "2025-04-17"
 weight: 1

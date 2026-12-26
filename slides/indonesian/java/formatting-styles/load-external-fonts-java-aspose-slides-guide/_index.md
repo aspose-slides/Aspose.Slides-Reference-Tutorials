@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara memuat font khusus ke dalam presentasi Java Anda menggunakan Aspose.Slides. Panduan ini mencakup penyiapan, penerapan, dan praktik terbaik untuk meningkatkan daya tarik visual presentasi Anda."
-"title": "Cara Memuat Font Eksternal di Java Menggunakan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memuat Font Eksternal di Java Menggunakan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/java/formatting-styles/load-external-fonts-java-aspose-slides-guide/"
 "weight": 1
 ---

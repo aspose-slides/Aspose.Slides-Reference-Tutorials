@@ -1,5 +1,5 @@
 ---
-title: "Add Arrow Line to PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Add Arrow Line to PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to add arrow-shaped lines in PowerPoint using Aspose.Slides for Python. This guide covers customization options for styles, colors, and more."
 date: "2025-04-23"
 weight: 1

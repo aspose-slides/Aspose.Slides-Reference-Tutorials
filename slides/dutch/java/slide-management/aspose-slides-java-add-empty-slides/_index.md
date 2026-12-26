@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je efficiënt meerdere lege dia's aan je presentaties toevoegt met Aspose.Slides voor Java. Stroomlijn je diabeheer en verhoog je productiviteit."
-"title": "Hoe u meerdere lege dia's kunt toevoegen met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "Hoe u meerdere lege dia's kunt toevoegen met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/slide-management/aspose-slides-java-add-empty-slides/"
 "weight": 1
 ---

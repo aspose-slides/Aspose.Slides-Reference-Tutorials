@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách thay đổi kích thước bong bóng hiệu quả bằng Aspose.Slides cho .NET, đảm bảo hình ảnh dữ liệu chính xác và có tác động trong bài thuyết trình PowerPoint của bạn."
-"title": "Làm chủ việc chia tỷ lệ biểu đồ bong bóng trong Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ việc chia tỷ lệ biểu đồ bong bóng trong Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

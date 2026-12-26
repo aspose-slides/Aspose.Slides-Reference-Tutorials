@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie Aspose.Slides-Präsentationen speichern und Dateien mit Python in einem Verzeichnis auflisten. Verbessern Sie Ihre Fähigkeiten im Präsentationsmanagement."
-"title": "Aspose.Slides Python&#58; So speichern und listen Sie Präsentationen effektiv auf"
+"title": "Aspose.Slides Python: So speichern und listen Sie Präsentationen effektiv auf"
 "url": "/de/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

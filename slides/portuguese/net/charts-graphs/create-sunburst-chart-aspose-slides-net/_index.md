@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a criar gráficos sunburst dinâmicos para visualização de dados hierárquicos usando o Aspose.Slides com este guia abrangente."
-"title": "Como criar um gráfico Sunburst no .NET usando Aspose.Slides&#58; um guia passo a passo"
+"title": "Como criar um gráfico Sunburst no .NET usando Aspose.Slides: um guia passo a passo"
 "url": "/pt/net/charts-graphs/create-sunburst-chart-aspose-slides-net/"
 "weight": 1
 ---

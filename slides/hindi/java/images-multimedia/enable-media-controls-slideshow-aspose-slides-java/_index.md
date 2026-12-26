@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ स्लाइड शो मोड के दौरान मीडिया नियंत्रण सक्षम करने का तरीका जानें। अपनी प्रस्तुतियों की अन्तरक्रियाशीलता और उपयोगकर्ता अनुभव को सहजता से बढ़ाएँ।"
-"title": "Aspose.Slides for Java का उपयोग करके स्लाइड शो मोड में मीडिया नियंत्रण कैसे सक्षम करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके स्लाइड शो मोड में मीडिया नियंत्रण कैसे सक्षम करें: एक संपूर्ण गाइड"
 "url": "/hi/java/images-multimedia/enable-media-controls-slideshow-aspose-slides-java/"
 "weight": 1
 ---

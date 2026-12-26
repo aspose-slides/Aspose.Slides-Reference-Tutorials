@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki grafik serisi öğelerini nasıl canlandıracağınızı öğrenin. Veri görsellerinizi geliştirin ve izleyicilerinizi etkili bir şekilde etkileyin."
-"title": "Python Kullanarak PowerPoint Grafik Dizisini Canlandırın&#58; Aspose.Slides ile Bir Kılavuz"
+"title": "Python Kullanarak PowerPoint Grafik Dizisini Canlandırın: Aspose.Slides ile Bir Kılavuz"
 "url": "/tr/python-net/charts-graphs/animate-chart-series-python-aspose-slides-tutorial/"
 "weight": 1
 ---

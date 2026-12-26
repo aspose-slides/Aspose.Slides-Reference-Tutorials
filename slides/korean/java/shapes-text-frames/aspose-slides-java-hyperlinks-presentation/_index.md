@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 하이퍼링크를 추가하고 서식을 지정하는 방법을 알아보고, 명확한 단계를 통해 상호 작용성을 향상시켜 보세요."
-"title": "Java용 Aspose.Slides 마스터하기&#58; 프레젠테이션에 하이퍼링크 추가"
+"title": "Java용 Aspose.Slides 마스터하기: 프레젠테이션에 하이퍼링크 추가"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Embed Video in PowerPoint Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "Embed Video in PowerPoint Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to embed videos into PowerPoint slides using Aspose.Slides for .NET. This guide covers setup, implementation, and playback configuration with code examples."
 date: "2025-04-15"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je afbeeldingen naadloos integreert in tabelcellen in PowerPoint met Aspose.Slides in Python. Verrijk je presentaties met dynamische beelden."
-"title": "Afbeeldingen toevoegen aan PowerPoint-tabellen met Aspose.Slides en Python&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen toevoegen aan PowerPoint-tabellen met Aspose.Slides en Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/tables/add-images-tables-aspose-slides-python/"
 "weight": 1
 ---

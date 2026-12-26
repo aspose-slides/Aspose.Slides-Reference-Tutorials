@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan pengaturan Slide Master View dalam presentasi PowerPoint dengan Aspose.Slides for .NET. Sederhanakan alur kerja Anda dan pastikan konsistensi di seluruh slide."
-"title": "Cara Mengatur Tampilan Master Slide di PPTX menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Cara Mengatur Tampilan Master Slide di PPTX menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

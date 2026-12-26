@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Apprenez à rationaliser vos graphiques PowerPoint en masquant les éléments inutiles et en personnalisant les styles de séries avec Aspose.Slides pour Python. Améliorez la clarté et l'esthétique de vos présentations."
-"title": "Améliorez vos graphiques PowerPoint avec Python &#58; masquer les informations et les styles avec Aspose.Slides"
+"title": "Améliorez vos graphiques PowerPoint avec Python: masquer les informations et les styles avec Aspose.Slides"
 "url": "/fr/python-net/charts-graphs/aspose-slides-python-chart-customization/"
 "weight": 1
 ---

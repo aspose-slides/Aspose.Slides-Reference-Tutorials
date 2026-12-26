@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint Notes to HTML Using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Convert PowerPoint Notes to HTML Using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to seamlessly convert PowerPoint notes into HTML using Aspose.Slides for .NET, enhancing document accessibility and web publishing."
 date: "2025-04-15"
 weight: 1

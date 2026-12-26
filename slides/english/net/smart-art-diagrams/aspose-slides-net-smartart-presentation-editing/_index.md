@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides .NET&#58; Edit and Manipulate SmartArt in PowerPoint Presentations"
+title: "Master Aspose.Slides .NET: Edit and Manipulate SmartArt in PowerPoint Presentations"
 description: "Learn how to automate editing SmartArt diagrams in PowerPoint using Aspose.Slides for .NET. This guide covers loading, modifying, and saving presentations with ease."
 date: "2025-04-16"
 weight: 1

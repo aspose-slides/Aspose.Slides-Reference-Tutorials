@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как создавать и настраивать профессиональные слайды презентаций с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, форматирование текста и лучшие практики."
-"title": "Мастер слайдов презентации с Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Мастер слайдов презентации с Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/master-slides-templates/master-presentation-slides-aspose-slides-dotnet/"
 "weight": 1
 ---

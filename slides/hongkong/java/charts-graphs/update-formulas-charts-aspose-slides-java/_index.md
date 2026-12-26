@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "透過本逐步指南了解如何使用 Aspose.Slides for Java 更新圖表中的公式。增強數據可視化並自動產生報告。"
-"title": "如何使用 Aspose.Slides for Java 更新圖表中的公式&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Java 更新圖表中的公式:綜合指南"
 "url": "/zh-hant/java/charts-graphs/update-formulas-charts-aspose-slides-java/"
 "weight": 1
 ---

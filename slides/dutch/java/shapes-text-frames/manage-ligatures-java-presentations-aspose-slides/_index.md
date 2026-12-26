@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Beheer ligatuurbeheer in Java-presentaties met Aspose.Slides voor Java. Leer hoe u lettertypeligaturen in- of uitschakelt bij het exporteren als HTML."
-"title": "Ligaturen beheren in Java-presentaties&#58; een handleiding voor Aspose.Slides"
+"title": "Ligaturen beheren in Java-presentaties: een handleiding voor Aspose.Slides"
 "url": "/nl/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

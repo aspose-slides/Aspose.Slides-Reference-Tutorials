@@ -1,5 +1,5 @@
 ---
-title: "Protect PowerPoint Presentations&#58; Aspose.Slides Read-Only Tutorial for Python"
+title: "Protect PowerPoint Presentations: Aspose.Slides Read-Only Tutorial for Python"
 description: "Learn how to make your PowerPoint presentations read-only with Aspose.Slides in Python. Secure documents effectively and prevent unauthorized edits."
 date: "2025-04-23"
 weight: 1

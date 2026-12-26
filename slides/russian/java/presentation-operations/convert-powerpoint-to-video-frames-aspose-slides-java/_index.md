@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как легко преобразовать презентации PowerPoint в видеокадры с помощью Aspose.Slides для Java. Это подробное руководство охватывает настройку, реализацию и практическое применение."
-"title": "Конвертируйте PowerPoint в видеокадры с помощью Aspose.Slides Java&#58; Полное руководство"
+"title": "Конвертируйте PowerPoint в видеокадры с помощью Aspose.Slides Java: Полное руководство"
 "url": "/ru/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak dodawać ramki do zdjęć ze skalowaniem względnym za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, obsługę obrazów i techniki skalowania."
-"title": "Jak dodać ramki do zdjęć ze skalowaniem względnym w Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Jak dodać ramki do zdjęć ze skalowaniem względnym w Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-multimedia/aspose-slides-net-picture-frame-relative-scaling/"
 "weight": 1
 ---

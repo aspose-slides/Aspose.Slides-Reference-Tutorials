@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 차트를 만들고 개선하는 방법을 알아보세요. 이 가이드에서는 차트 생성, 데이터 조작 및 시각화 기법을 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 차트 만들기 및 향상하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 차트 만들기 및 향상하기: 완벽한 가이드"
 "url": "/ko/net/charts-graphs/create-enhance-powerpoint-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

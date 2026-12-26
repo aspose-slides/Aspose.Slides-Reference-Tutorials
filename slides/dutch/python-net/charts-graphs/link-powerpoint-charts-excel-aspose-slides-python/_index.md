@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-grafieken koppelt aan Excel met Aspose.Slides voor Python. Automatiseer grafiekgegevensupdates en maak eenvoudig dynamische presentaties."
-"title": "PowerPoint-grafieken koppelen aan Excel met Aspose.Slides voor Python&#58; een stapsgewijze handleiding"
+"title": "PowerPoint-grafieken koppelen aan Excel met Aspose.Slides voor Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/charts-graphs/link-powerpoint-charts-excel-aspose-slides-python/"
 "weight": 1
 ---

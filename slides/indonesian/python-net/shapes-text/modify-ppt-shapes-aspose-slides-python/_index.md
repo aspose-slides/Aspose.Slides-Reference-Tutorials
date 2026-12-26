@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengubah penyesuaian bentuk di PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup semuanya mulai dari pengaturan hingga penyesuaian tingkat lanjut."
-"title": "Memodifikasi Bentuk PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Memodifikasi Bentuk PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1
 ---

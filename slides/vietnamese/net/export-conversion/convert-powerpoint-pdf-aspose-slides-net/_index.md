@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi bài thuyết trình PowerPoint sang PDF chất lượng cao bằng Aspose.Slides cho .NET với các cài đặt có thể tùy chỉnh như chất lượng hình ảnh và nén văn bản."
-"title": "Cách chuyển đổi PowerPoint sang PDF bằng Aspose.Slides .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách chuyển đổi PowerPoint sang PDF bằng Aspose.Slides .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/export-conversion/convert-powerpoint-pdf-aspose-slides-net/"
 "weight": 1
 ---

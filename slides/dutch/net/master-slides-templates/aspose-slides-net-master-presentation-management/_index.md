@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u PowerPoint-presentatiebeheer kunt automatiseren met Aspose.Slides voor .NET. Deze handleiding behandelt het efficiënt laden, wijzigen en opslaan van presentaties."
-"title": "Uitgebreide handleiding voor presentatiebeheer met Aspose.Slides .NET&#58; dia's laden en opslaan"
+"title": "Uitgebreide handleiding voor presentatiebeheer met Aspose.Slides .NET: dia's laden en opslaan"
 "url": "/nl/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

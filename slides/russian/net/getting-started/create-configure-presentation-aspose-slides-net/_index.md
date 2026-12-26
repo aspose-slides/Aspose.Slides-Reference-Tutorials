@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как создавать и настраивать презентации PowerPoint с помощью Aspose.Slides для .NET. Автоматизируйте создание слайдов, настраивайте фоны и добавляйте расширенные функции, такие как SummaryZoomFrames."
-"title": "Создание и настройка презентаций с помощью Aspose.Slides .NET&#58; Подробное руководство"
+"title": "Создание и настройка презентаций с помощью Aspose.Slides .NET: Подробное руководство"
 "url": "/ru/net/getting-started/create-configure-presentation-aspose-slides-net/"
 "weight": 1
 ---

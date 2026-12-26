@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come migliorare le tue presentazioni PowerPoint padroneggiando le modifiche ai font con Aspose.Slides per .NET. Segui questa guida per migliorare la leggibilità e il coinvolgimento."
-"title": "Padroneggiare i font di PowerPoint&#58; una guida completa alla modifica dei paragrafi con Aspose.Slides .NET"
+"title": "Padroneggiare i font di PowerPoint: una guida completa alla modifica dei paragrafi con Aspose.Slides .NET"
 "url": "/it/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

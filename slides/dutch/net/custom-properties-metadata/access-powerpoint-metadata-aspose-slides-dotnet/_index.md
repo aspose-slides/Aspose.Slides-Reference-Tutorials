@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-metadata kunt openen en beheren met Aspose.Slides voor .NET. Deze handleiding biedt stapsgewijze instructies en codevoorbeelden voor het extraheren van presentatie-eigenschappen."
-"title": "Toegang tot PowerPoint-metagegevens met Aspose.Slides voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Toegang tot PowerPoint-metagegevens met Aspose.Slides voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/custom-properties-metadata/access-powerpoint-metadata-aspose-slides-dotnet/"
 "weight": 1
 ---

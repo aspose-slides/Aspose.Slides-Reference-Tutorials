@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je een binnenschaduweffect toepast op tekst in PowerPoint-presentaties met Aspose.Slides voor Java. Vergroot de visuele aantrekkingskracht van je dia's met deze uitgebreide handleiding."
-"title": "Java PowerPoint&#58; het effect van een binnenschaduw toepassen met Aspose.Slides"
+"title": "Java PowerPoint: het effect van een binnenschaduw toepassen met Aspose.Slides"
 "url": "/nl/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

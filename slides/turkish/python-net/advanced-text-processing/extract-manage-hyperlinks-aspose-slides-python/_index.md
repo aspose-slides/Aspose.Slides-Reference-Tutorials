@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki köprüleri nasıl çıkaracağınızı ve yöneteceğinizi öğrenin. Bağlantı bütünlüğünü sağlayın ve belge yönetimini geliştirin."
-"title": "Aspose.Slides for Python ile PowerPoint'te Köprüleri Ayıklayın ve Yönetin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python ile PowerPoint'te Köprüleri Ayıklayın ve Yönetin: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/advanced-text-processing/extract-manage-hyperlinks-aspose-slides-python/"
 "weight": 1
 ---

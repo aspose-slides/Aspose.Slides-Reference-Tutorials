@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Μάθετε πώς να δημιουργείτε και να αποθηκεύετε επαγγελματικά οργανογράμματα στο PowerPoint με το Aspose.Slides για Python. Αυτός ο οδηγός καλύπτει την εγκατάσταση, την υλοποίηση και την αντιμετώπιση προβλημάτων."
-"title": "Πώς να δημιουργήσετε ένα οργανόγραμμα χρησιμοποιώντας το Aspose.Slides για Python&#58; Οδηγός βήμα προς βήμα"
+"title": "Πώς να δημιουργήσετε ένα οργανόγραμμα χρησιμοποιώντας το Aspose.Slides για Python: Οδηγός βήμα προς βήμα"
 "url": "/el/python-net/smart-art-diagrams/create-organization-chart-aspose-slides-python/"
 "weight": 1
 ---

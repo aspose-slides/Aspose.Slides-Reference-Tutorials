@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 自動化 PowerPoint 簡報管理。本指南涵蓋如何有效地載入、修改和儲存簡報。"
-"title": "使用 Aspose.Slides .NET 進行簡報管理的綜合指南&#58;載入並儲存幻燈片"
+"title": "使用 Aspose.Slides .NET 進行簡報管理的綜合指南:載入並儲存幻燈片"
 "url": "/zh-hant/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

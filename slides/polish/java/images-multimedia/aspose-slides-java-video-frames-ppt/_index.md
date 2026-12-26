@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak bezproblemowo dodawać klatki wideo do slajdów programu PowerPoint za pomocą Aspose.Slides dla Java. Ulepsz swoje prezentacje za pomocą dynamicznej zawartości multimedialnej."
-"title": "Dodawanie klatek wideo do slajdów programu PowerPoint za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Dodawanie klatek wideo do slajdów programu PowerPoint za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-multimedia/aspose-slides-java-video-frames-ppt/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a bloquear o desbloquear la relación de aspecto de las formas de tabla en presentaciones de PowerPoint usando Aspose.Slides para .NET, garantizando un diseño consistente en todas sus diapositivas."
-"title": "Bloquear la relación de aspecto en tablas de PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Bloquear la relación de aspecto en tablas de PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/tables/lock-aspect-ratio-powerpoint-tables-aspose-slides-net/"
 "weight": 1
 ---

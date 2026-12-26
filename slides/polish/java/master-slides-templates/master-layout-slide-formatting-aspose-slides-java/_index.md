@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Naucz się ulepszać slajdy prezentacji za pomocą Aspose.Slides for Java. Uzyskaj dostęp, modyfikuj formaty wypełnienia i linii programowo dzięki temu kompleksowemu przewodnikowi."
-"title": "Formatowanie slajdu układu głównego w Aspose.Slides Java&#58; Dostęp i modyfikacja formatów wypełnienia i linii"
+"title": "Formatowanie slajdu układu głównego w Aspose.Slides Java: Dostęp i modyfikacja formatów wypełnienia i linii"
 "url": "/pl/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

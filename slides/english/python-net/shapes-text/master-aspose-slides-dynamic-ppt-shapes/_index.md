@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Dynamic PowerPoint Shapes&#58; Create and Style Slides in Python"
+title: "Master Aspose.Slides for Dynamic PowerPoint Shapes: Create and Style Slides in Python"
 description: "Learn how to create and style dynamic shapes on your PowerPoint slides using Aspose.Slides for Python. Enhance presentations with custom fills, lines, and text."
 date: "2025-04-23"
 weight: 1

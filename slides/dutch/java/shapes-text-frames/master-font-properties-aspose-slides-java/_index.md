@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u lettertype-eigenschappen in PowerPoint-presentaties kunt bewerken met Aspose.Slides voor Java. Deze tutorial behandelt het wijzigen van lettertypen, stijlen en kleuren voor een verbeterd presentatieontwerp."
-"title": "Beheers lettertype-eigenschappen in PPTX met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Beheers lettertype-eigenschappen in PPTX met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/shapes-text-frames/master-font-properties-aspose-slides-java/"
 "weight": 1
 ---

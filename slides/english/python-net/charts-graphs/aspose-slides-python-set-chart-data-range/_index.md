@@ -1,5 +1,5 @@
 ---
-title: "How to Set Chart Data Range in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "How to Set Chart Data Range in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to dynamically update chart data ranges in PowerPoint presentations using Aspose.Slides for Python. This guide covers setup, implementation, and optimization."
 date: "2025-04-23"
 weight: 1

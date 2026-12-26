@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Automation in .NET using Aspose.Slides&#58; Load and Animate Slides Programmatically"
+title: "Master PowerPoint Automation in .NET using Aspose.Slides: Load and Animate Slides Programmatically"
 description: "Learn how to automate PowerPoint presentations with .NET and Aspose.Slides. This guide covers loading, animating slides, and managing shapes for efficient presentation creation."
 date: "2025-04-16"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengatur ukuran halaman PDF dengan Aspose.Slides untuk Python. Kuasai ekspor presentasi sebagai PDF berkualitas tinggi dengan dimensi tertentu."
-"title": "Cara Mengatur Ukuran Halaman PDF Menggunakan Aspose.Slides di Python&#58; Panduan Lengkap"
+"title": "Cara Mengatur Ukuran Halaman PDF Menggunakan Aspose.Slides di Python: Panduan Lengkap"
 "url": "/id/python-net/presentation-management/set-pdf-page-size-aspose-slides-python/"
 "weight": 1
 ---

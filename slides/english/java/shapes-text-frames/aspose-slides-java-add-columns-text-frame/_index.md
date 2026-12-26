@@ -1,5 +1,5 @@
 ---
-title: "How to Add Columns in Text Frames Using Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "How to Add Columns in Text Frames Using Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to add columns to text frames in PowerPoint using Aspose.Slides for Java. This guide covers setup, implementation, and best practices."
 date: "2025-04-18"
 weight: 1

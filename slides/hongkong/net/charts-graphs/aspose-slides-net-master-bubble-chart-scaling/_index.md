@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 有效縮放氣泡大小，確保 PowerPoint 簡報中資料視覺化的準確性和影響力。"
-"title": "掌握 Aspose.Slides for .NET 中的氣泡圖縮放&#58;綜合指南"
+"title": "掌握 Aspose.Slides for .NET 中的氣泡圖縮放:綜合指南"
 "url": "/zh-hant/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

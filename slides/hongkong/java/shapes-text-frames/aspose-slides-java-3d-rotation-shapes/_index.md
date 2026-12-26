@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將迷人的 3D 旋轉效果應用於 PowerPoint 簡報中的矩形形狀，輕鬆增強視覺吸引力。"
-"title": "掌握 3D 效果&#58;使用 Aspose.Slides for Java 對形狀進行 3D 旋轉"
+"title": "掌握 3D 效果:使用 Aspose.Slides for Java 對形狀進行 3D 旋轉"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

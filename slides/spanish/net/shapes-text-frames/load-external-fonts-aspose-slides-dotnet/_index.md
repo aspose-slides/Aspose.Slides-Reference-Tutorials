@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a mejorar sus presentaciones cargando fuentes externas con Aspose.Slides para .NET. Esta guía abarca la configuración, la integración y las aplicaciones prácticas."
-"title": "Cómo cargar fuentes externas en presentaciones con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo cargar fuentes externas en presentaciones con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/shapes-text-frames/load-external-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

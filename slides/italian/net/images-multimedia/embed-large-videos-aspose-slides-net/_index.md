@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come integrare perfettamente file video di grandi dimensioni nelle presentazioni PowerPoint con Aspose.Slides per .NET. Questa guida illustra tutti i passaggi, dalla configurazione all'implementazione."
-"title": "Come incorporare video di grandi dimensioni in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come incorporare video di grandi dimensioni in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/images-multimedia/embed-large-videos-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a alternar los controles multimedia en presentaciones de PowerPoint con Aspose.Slides para .NET. Mejore la interacción del público y agilice sus presentaciones."
-"title": "Dominar los controles multimedia en PowerPoint con Aspose.Slides .NET&#58; una guía completa"
+"title": "Dominar los controles multimedia en PowerPoint con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

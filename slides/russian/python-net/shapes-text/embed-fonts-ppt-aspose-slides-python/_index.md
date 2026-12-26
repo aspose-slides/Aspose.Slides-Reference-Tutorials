@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как встраивать шрифты в презентации PowerPoint с помощью Aspose.Slides для Python, чтобы обеспечить единообразное отображение шрифтов на всех устройствах."
-"title": "Встраивание шрифтов в PowerPoint с помощью Aspose.Slides Python&#58; Пошаговое руководство"
+"title": "Встраивание шрифтов в PowerPoint с помощью Aspose.Slides Python: Пошаговое руководство"
 "url": "/ru/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

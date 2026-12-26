@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xuất hình dạng từ slide PowerPoint sang định dạng SVG chất lượng cao bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Xuất hình dạng PowerPoint sang SVG bằng Aspose.Slides .NET&#58; Hướng dẫn đầy đủ"
+"title": "Xuất hình dạng PowerPoint sang SVG bằng Aspose.Slides .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/export-conversion/export-shapes-to-svg-aspose-slides-net/"
 "weight": 1
 ---

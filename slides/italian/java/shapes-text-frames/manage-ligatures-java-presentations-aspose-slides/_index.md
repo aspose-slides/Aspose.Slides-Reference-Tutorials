@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Padroneggia la gestione delle legature nelle presentazioni Java utilizzando Aspose.Slides per Java. Scopri come abilitare o disabilitare le legature dei font durante l'esportazione in HTML."
-"title": "Gestire le legature nelle presentazioni Java&#58; una guida ad Aspose.Slides"
+"title": "Gestire le legature nelle presentazioni Java: una guida ad Aspose.Slides"
 "url": "/it/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके .NET प्रस्तुतियों में आकृतियाँ बनाना और एनिमेट करना सीखें। यह गाइड सेटअप से लेकर उन्नत एनिमेशन तक सब कुछ कवर करती है।"
-"title": "जावा के लिए Aspose.Slides में महारत हासिल करना&#58; .NET प्रस्तुतियों में आकृतियाँ बनाना और एनिमेट करना"
+"title": "जावा के लिए Aspose.Slides में महारत हासिल करना: .NET प्रस्तुतियों में आकृतियाँ बनाना और एनिमेट करना"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

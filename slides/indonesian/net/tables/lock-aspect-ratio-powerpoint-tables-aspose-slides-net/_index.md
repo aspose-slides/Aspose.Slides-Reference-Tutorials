@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengunci atau membuka kunci rasio aspek bentuk tabel dalam presentasi PowerPoint menggunakan Aspose.Slides untuk .NET, yang memastikan desain yang konsisten di seluruh slide Anda."
-"title": "Mengunci Rasio Aspek dalam Tabel PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Mengunci Rasio Aspek dalam Tabel PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/tables/lock-aspect-ratio-powerpoint-tables-aspose-slides-net/"
 "weight": 1
 ---

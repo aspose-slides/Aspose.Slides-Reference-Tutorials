@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengompres gambar secara efisien dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Kurangi ukuran file dan tingkatkan kinerja."
-"title": "Cara Mengompres Gambar di PowerPoint menggunakan Aspose.Slides Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengompres Gambar di PowerPoint menggunakan Aspose.Slides Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/images-multimedia/compress-images-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

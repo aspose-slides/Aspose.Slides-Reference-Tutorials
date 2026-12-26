@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak automatizovat prezentace v PowerPointu pomocí Javy s Aspose.Slides. Efektivně přidávejte a formátujte tvary, čímž ušetříte čas a zvýšíte kvalitu prezentace."
-"title": "Automatizace prezentací v Javě&#58; Zvládnutí Aspose.Slides pro tvary a formátování v PowerPointu"
+"title": "Automatizace prezentací v Javě: Zvládnutí Aspose.Slides pro tvary a formátování v PowerPointu"
 "url": "/cs/java/vba-macros-automation/java-presentation-automation-aspose-slides/"
 "weight": 1
 ---

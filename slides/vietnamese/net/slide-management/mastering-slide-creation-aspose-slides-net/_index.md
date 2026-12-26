@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thêm và tùy chỉnh văn bản trên slide hiệu quả bằng Aspose.Slides cho .NET, giúp nâng cao bài thuyết trình của bạn đồng thời tiết kiệm thời gian."
-"title": "Làm chủ việc tạo Slide&#58; Thêm và tùy chỉnh văn bản trong Slide .NET với Aspose.Slides cho .NET"
+"title": "Làm chủ việc tạo Slide: Thêm và tùy chỉnh văn bản trong Slide .NET với Aspose.Slides cho .NET"
 "url": "/vi/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

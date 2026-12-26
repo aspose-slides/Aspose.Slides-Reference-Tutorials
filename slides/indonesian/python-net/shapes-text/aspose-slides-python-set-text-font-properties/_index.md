@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Python guna mengatur properti fon teks seperti tebal, miring, dan warna dalam presentasi PowerPoint. Sempurnakan slide Anda dengan teknik kustomisasi yang canggih ini."
-"title": "Kuasai Aspose.Slides untuk Python&#58; Cara Mengatur Properti Font Teks dalam Presentasi PowerPoint"
+"title": "Kuasai Aspose.Slides untuk Python: Cara Mengatur Properti Font Teks dalam Presentasi PowerPoint"
 "url": "/id/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

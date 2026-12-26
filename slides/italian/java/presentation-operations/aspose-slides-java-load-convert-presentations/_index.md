@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come caricare e convertire le presentazioni in modo efficiente utilizzando Aspose.Slides per Java. Semplifica il tuo flusso di lavoro automatizzando le attività di presentazione."
-"title": "Master Presentation Management&#58; carica e converti le presentazioni con Aspose.Slides per Java"
+"title": "Master Presentation Management: carica e converti le presentazioni con Aspose.Slides per Java"
 "url": "/it/java/presentation-operations/aspose-slides-java-load-convert-presentations/"
 "weight": 1
 ---

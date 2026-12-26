@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides for Python&#58; Adding Trend Lines to Charts in Presentations"
+title: "Mastering Aspose.Slides for Python: Adding Trend Lines to Charts in Presentations"
 description: "Learn how to enhance your presentations by adding various trend lines to charts using Aspose.Slides for Python. Follow this step-by-step guide to create dynamic, data-driven slides."
 date: "2025-04-22"
 weight: 1

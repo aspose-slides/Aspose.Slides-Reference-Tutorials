@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak dostosować i ulepszyć wykresy PowerPoint za pomocą Aspose.Slides dla Java. Zmień typy osi kategorii, skonfiguruj jednostki i zapisz z łatwością."
-"title": "Opanowanie wykresów programu PowerPoint w środowisku Java&amp; Aspose.Slides w celu udoskonalenia dynamicznych prezentacji"
+"title": "Opanowanie wykresów programu PowerPoint w środowisku Java& Aspose.Slides w celu udoskonalenia dynamicznych prezentacji"
 "url": "/pl/java/charts-graphs/master-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

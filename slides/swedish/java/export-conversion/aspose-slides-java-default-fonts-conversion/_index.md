@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du ställer in standardteckensnitt i PowerPoint-presentationer med Aspose.Slides för Java och konverterar dem till olika format som PDF och XPS med den här omfattande guiden."
-"title": "Bemästra Aspose.Slides Java &#50; Ställa in standardteckensnitt och konvertera presentationer"
+"title": "Bemästra Aspose.Slides Java: Ställa in standardteckensnitt och konvertera presentationer"
 "url": "/sv/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

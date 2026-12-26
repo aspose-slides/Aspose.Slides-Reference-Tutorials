@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a extraer texto sin formato de presentaciones de PowerPoint de forma eficiente con Aspose.Slides .NET. Esta guía completa abarca la configuración, la implementación y las aplicaciones prácticas para optimizar los flujos de trabajo."
-"title": "Cómo extraer texto sin formato de PowerPoint con Aspose.Slides .NET&#58; una guía completa"
+"title": "Cómo extraer texto sin formato de PowerPoint con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/shapes-text-frames/extract-text-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

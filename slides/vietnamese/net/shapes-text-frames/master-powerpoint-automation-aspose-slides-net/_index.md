@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Học cách tự động hóa các tác vụ PowerPoint bằng Aspose.Slides .NET. Tạo thư mục, bản trình bày và thêm hình dạng với hiệu ứng đổ bóng dễ dàng."
-"title": "Tự động tạo PowerPoint với Aspose.Slides .NET&#58; Thư mục, Bản trình bày & Hình dạng với Bóng đổ"
+"title": "Tự động tạo PowerPoint với Aspose.Slides .NET: Thư mục, Bản trình bày & Hình dạng với Bóng đổ"
 "url": "/vi/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

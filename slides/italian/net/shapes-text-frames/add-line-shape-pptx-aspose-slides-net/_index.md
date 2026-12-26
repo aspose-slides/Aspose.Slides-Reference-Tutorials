@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come automatizzare l'aggiunta di forme lineari alle diapositive di PowerPoint utilizzando Aspose.Slides per .NET. Segui questa guida per istruzioni e suggerimenti dettagliati."
-"title": "Come aggiungere una forma lineare alle diapositive di PowerPoint utilizzando Aspose.Slides .NET&#58; una guida passo passo"
+"title": "Come aggiungere una forma lineare alle diapositive di PowerPoint utilizzando Aspose.Slides .NET: una guida passo passo"
 "url": "/it/net/shapes-text-frames/add-line-shape-pptx-aspose-slides-net/"
 "weight": 1
 ---

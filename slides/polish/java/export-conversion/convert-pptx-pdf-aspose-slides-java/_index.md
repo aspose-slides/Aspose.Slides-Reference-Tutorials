@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak konwertować prezentacje PowerPoint do PDF za pomocą Aspose.Slides dla Java. Ten przewodnik obejmuje konfigurację, kroki konwersji i wskazówki dotyczące wydajności."
-"title": "Konwertuj PPTX do PDF za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Konwertuj PPTX do PDF za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/export-conversion/convert-pptx-pdf-aspose-slides-java/"
 "weight": 1
 ---

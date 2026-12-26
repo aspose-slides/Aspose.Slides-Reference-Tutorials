@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u de achtergrondkleur van de hoofddia in PowerPoint-presentaties instelt met Aspose.Slides voor Java. Deze handleiding behandelt integratie, implementatie en best practices."
-"title": "Hoofddia-achtergrond instellen met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Hoofddia-achtergrond instellen met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/master-slides-templates/set-master-slide-background-aspose-slides-java/"
 "weight": 1
 ---

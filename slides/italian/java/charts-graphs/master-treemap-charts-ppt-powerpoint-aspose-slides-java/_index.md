@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Impara a creare e personalizzare grafici TreeMap in PowerPoint con Aspose.Slides per Java. Migliora le tue presentazioni con tecniche avanzate di visualizzazione dei dati."
-"title": "Come padroneggiare i grafici TreeMap in PowerPoint utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Come padroneggiare i grafici TreeMap in PowerPoint utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/charts-graphs/master-treemap-charts-ppt-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

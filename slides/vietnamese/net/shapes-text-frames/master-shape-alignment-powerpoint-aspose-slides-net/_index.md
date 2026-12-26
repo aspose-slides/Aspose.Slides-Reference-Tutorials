@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động căn chỉnh hình dạng trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này đề cập đến cách quản lý hiệu quả các hình dạng slide và nhóm."
-"title": "Căn chỉnh hình dạng chính trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn dành cho nhà phát triển"
+"title": "Căn chỉnh hình dạng chính trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển"
 "url": "/vi/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

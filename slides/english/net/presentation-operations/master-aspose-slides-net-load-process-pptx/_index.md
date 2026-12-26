@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides .NET&#58; Efficiently Load and Process PPTX Files"
+title: "Mastering Aspose.Slides .NET: Efficiently Load and Process PPTX Files"
 description: "Learn how to efficiently load, access, and process PowerPoint presentations using Aspose.Slides for .NET. This guide covers setup, slide manipulation, and line direction calculations."
 date: "2025-04-15"
 weight: 1

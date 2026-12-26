@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να ασφαλίζετε έγγραφα PDF με δικαιώματα πρόσβασης χρησιμοποιώντας το Aspose.Slides σε Python. Ελέγξτε αποτελεσματικά την προστασία με κωδικό πρόσβασης και τους περιορισμούς εκτύπωσης."
-"title": "Πώς να ορίσετε δικαιώματα πρόσβασης σε PDF χρησιμοποιώντας το Aspose.Slides σε Python&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να ορίσετε δικαιώματα πρόσβασης σε PDF χρησιμοποιώντας το Aspose.Slides σε Python: Ένας πλήρης οδηγός"
 "url": "/el/python-net/security-protection/set-pdf-access-permissions-aspose-slides-python/"
 "weight": 1
 ---

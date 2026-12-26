@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python için Aspose.Slides kullanarak şekilleri desenlerle nasıl dolduracağınızı öğrenin. Bu kapsamlı kılavuz, kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Python'da Şekilleri Desenlerle Doldurun&#58; Sunumları Geliştirmek İçin Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides for Python'da Şekilleri Desenlerle Doldurun: Sunumları Geliştirmek İçin Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

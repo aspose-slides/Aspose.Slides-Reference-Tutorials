@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je afschuiningseffecten toepast op vormen in PowerPoint met Aspose.Slides voor .NET. Volg deze stapsgewijze handleiding om je dia's te verbeteren."
-"title": "Verbeter PowerPoint-presentaties met Aspose.Slides .NET&#58; afschuiningseffecten toepassen op vormen"
+"title": "Verbeter PowerPoint-presentaties met Aspose.Slides .NET: afschuiningseffecten toepassen op vormen"
 "url": "/nl/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengubah presentasi PowerPoint Anda menjadi video yang menarik menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini untuk meningkatkan keterlibatan dan retensi pemirsa."
-"title": "Konversi PowerPoint ke Video dengan Mudah dengan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konversi PowerPoint ke Video dengan Mudah dengan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/export-conversion/convert-powerpoint-to-video-aspose-slides-dotnet/"
 "weight": 1
 ---

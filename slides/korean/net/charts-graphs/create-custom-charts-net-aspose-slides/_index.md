@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides를 사용하여 .NET에서 차트를 만들고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 클러스터형 세로 막대형 차트, 데이터 레이블, 도형을 활용하여 더욱 향상된 프레젠테이션을 만드는 방법을 다룹니다."
-"title": "Aspose.Slides를 사용하여 .NET에서 사용자 지정 차트 만들기&#58; 포괄적인 가이드"
+"title": "Aspose.Slides를 사용하여 .NET에서 사용자 지정 차트 만들기: 포괄적인 가이드"
 "url": "/ko/net/charts-graphs/create-custom-charts-net-aspose-slides/"
 "weight": 1
 ---

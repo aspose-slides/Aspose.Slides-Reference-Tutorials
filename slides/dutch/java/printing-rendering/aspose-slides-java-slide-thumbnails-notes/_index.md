@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je diaminiaturen met notities genereert met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, configuratie en praktische toepassingen."
-"title": "Maak diaminiaturen met notities met Aspose.Slides Java&#58; een stapsgewijze handleiding"
+"title": "Maak diaminiaturen met notities met Aspose.Slides Java: een stapsgewijze handleiding"
 "url": "/nl/java/printing-rendering/aspose-slides-java-slide-thumbnails-notes/"
 "weight": 1
 ---

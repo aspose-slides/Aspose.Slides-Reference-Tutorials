@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında metni nasıl ortalayacağınızı öğrenin. Bu kılavuz kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": ".NET için Aspose.Slides Kullanarak PPTX'te Metni Ortaya Hizalama&#58; Geliştiricinin Kılavuzu"
+"title": ".NET için Aspose.Slides Kullanarak PPTX'te Metni Ortaya Hizalama: Geliştiricinin Kılavuzu"
 "url": "/tr/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

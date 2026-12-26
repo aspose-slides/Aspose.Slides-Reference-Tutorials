@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides .NET 動態更新 PowerPoint 簡報中的圖表資料。請按照本逐步指南實現無縫整合。"
-"title": "如何使用 Aspose.Slides .NET&#58; 在圖表中設定資料範圍綜合指南"
+"title": "如何使用 Aspose.Slides .NET: 在圖表中設定資料範圍綜合指南"
 "url": "/zh-hant/net/charts-graphs/set-data-range-chart-aspose-slides-net/"
 "weight": 1
 ---

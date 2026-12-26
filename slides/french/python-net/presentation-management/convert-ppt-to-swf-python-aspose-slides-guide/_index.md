@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à convertir des présentations PowerPoint (PPT) au format SWF avec Python et Aspose.Slides. Idéal pour l'intégration web, l'e-learning, etc."
-"title": "Convertir un fichier PPT en SWF avec Python &#58; un guide étape par étape avec Aspose.Slides"
+"title": "Convertir un fichier PPT en SWF avec Python: un guide étape par étape avec Aspose.Slides"
 "url": "/fr/python-net/presentation-management/convert-ppt-to-swf-python-aspose-slides-guide/"
 "weight": 1
 ---

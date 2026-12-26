@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Μάθετε πώς να επεξεργάζεστε αποτελεσματικά σχήματα SmartArt σε παρουσιάσεις PowerPoint με το Aspose.Slides για Java. Αυτός ο οδηγός καλύπτει την απρόσκοπτη φόρτωση, τροποποίηση και αποθήκευση παρουσιάσεων."
-"title": "Επεξεργασία SmartArt σε Java χρησιμοποιώντας το Aspose.Slides&#58; Ένας πλήρης οδηγός"
+"title": "Επεξεργασία SmartArt σε Java χρησιμοποιώντας το Aspose.Slides: Ένας πλήρης οδηγός"
 "url": "/el/java/smart-art-diagrams/edit-smartart-java-aspose-slides/"
 "weight": 1
 ---

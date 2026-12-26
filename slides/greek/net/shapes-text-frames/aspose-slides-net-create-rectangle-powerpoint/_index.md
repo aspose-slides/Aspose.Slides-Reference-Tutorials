@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Μάθετε πώς να δημιουργείτε και να προσαρμόζετε ορθογώνια σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Αυτός ο οδηγός καλύπτει τις πρακτικές εγκατάστασης, ρύθμισης και κωδικοποίησης."
-"title": "Δημιουργία ορθογωνίου στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET®&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Δημιουργία ορθογωνίου στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET®: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

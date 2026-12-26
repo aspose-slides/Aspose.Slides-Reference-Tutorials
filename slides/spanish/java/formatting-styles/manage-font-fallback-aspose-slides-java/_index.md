@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a administrar reglas de reserva de fuentes en Java con Aspose.Slides para lograr una presentación uniforme en todas las plataformas. Esta guía abarca la configuración, la creación de reglas y sus aplicaciones prácticas."
-"title": "Administrar la reserva de fuentes en Java con Aspose.Slides&#58; una guía completa"
+"title": "Administrar la reserva de fuentes en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/formatting-styles/manage-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

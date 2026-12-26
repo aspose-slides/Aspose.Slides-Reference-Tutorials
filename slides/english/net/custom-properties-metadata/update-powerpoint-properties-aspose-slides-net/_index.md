@@ -1,5 +1,5 @@
 ---
-title: "How to Update PowerPoint Properties Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Update PowerPoint Properties Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently update PowerPoint properties using Aspose.Slides for .NET. Streamline your workflow with consistent metadata across presentations."
 date: "2025-04-15"
 weight: 1

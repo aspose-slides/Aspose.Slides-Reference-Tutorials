@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara membuat dan menyesuaikan grafik radar di Java dengan Aspose.Slides. Panduan ini mencakup penyiapan, penyesuaian grafik, dan konfigurasi data."
-"title": "Membuat Grafik Radar di Java Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Membuat Grafik Radar di Java Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/charts-graphs/java-aspose-slides-create-radar-chart/"
 "weight": 1
 ---

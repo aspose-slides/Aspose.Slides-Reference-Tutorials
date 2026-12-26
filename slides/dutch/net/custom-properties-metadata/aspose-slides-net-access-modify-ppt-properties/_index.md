@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-eigenschappen kunt openen en wijzigen met Aspose.Slides voor .NET. Deze handleiding behandelt het efficiënt lezen, wijzigen en beheren van presentatiemetadata."
-"title": "Toegang tot en wijziging van PowerPoint-eigenschappen met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Toegang tot en wijziging van PowerPoint-eigenschappen met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/custom-properties-metadata/aspose-slides-net-access-modify-ppt-properties/"
 "weight": 1
 ---

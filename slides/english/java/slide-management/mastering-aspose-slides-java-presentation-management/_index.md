@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides Java&#58; Manage and Optimize PowerPoint Presentations"
+title: "Mastering Aspose.Slides Java: Manage and Optimize PowerPoint Presentations"
 description: "Learn how to efficiently manage, modify, and optimize PowerPoint presentations using Aspose.Slides for Java. Discover techniques for instantiating Presentation objects, manipulating slides, and accessing ActiveX controls."
 date: "2025-04-17"
 weight: 1

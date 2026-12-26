@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động định dạng văn bản bảng PowerPoint bằng Aspose.Slides for Java. Nâng cao chất lượng trình bày theo chương trình với hướng dẫn chi tiết này."
-"title": "Làm chủ định dạng văn bản bảng PowerPoint với Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ định dạng văn bản bảng PowerPoint với Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables/master-powerpoint-table-text-formatting-aspose-slides-java/"
 "weight": 1
 ---

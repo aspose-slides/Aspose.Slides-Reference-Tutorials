@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u hyperlinkkleuren in PowerPoint kunt aanpassen met Aspose.Slides voor .NET. Verbeter uw presentaties met levendige, klikbare links."
-"title": "Master Aspose.Slides voor .NET&#58; hyperlinkkleuren aanpassen in PowerPoint"
+"title": "Master Aspose.Slides voor .NET: hyperlinkkleuren aanpassen in PowerPoint"
 "url": "/nl/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

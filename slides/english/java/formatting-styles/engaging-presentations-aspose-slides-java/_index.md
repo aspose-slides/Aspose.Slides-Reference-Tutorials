@@ -1,5 +1,5 @@
 ---
-title: "Creating Engaging Presentations with Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Creating Engaging Presentations with Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to create dynamic and interactive presentations using Aspose.Slides for Java. This guide covers setup, animations, shapes, and more."
 date: "2025-04-17"
 weight: 1

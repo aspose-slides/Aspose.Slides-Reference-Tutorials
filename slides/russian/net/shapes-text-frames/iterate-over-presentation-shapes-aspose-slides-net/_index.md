@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как автоматизировать итерацию фигур в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, идентификацию фигур и практическое применение."
-"title": "Автоматизируйте итерацию фигур PowerPoint с помощью Aspose.Slides .NET&#58; Руководство разработчика"
+"title": "Автоматизируйте итерацию фигур PowerPoint с помощью Aspose.Slides .NET: Руководство разработчика"
 "url": "/ru/net/shapes-text-frames/iterate-over-presentation-shapes-aspose-slides-net/"
 "weight": 1
 ---

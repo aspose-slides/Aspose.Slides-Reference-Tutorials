@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menghapus slide menggunakan Aspose.Slides untuk Java dengan panduan terperinci ini. Temukan praktik terbaik, petunjuk pengaturan, dan kiat penerapan."
-"title": "Cara Menghapus Slide Menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Cara Menghapus Slide Menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/slide-management/remove-slide-aspose-slides-java/"
 "weight": 1
 ---

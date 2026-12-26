@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak bez wysiłku konwertować prezentacje PowerPoint na klatki wideo za pomocą Aspose.Slides dla Java. Ten szczegółowy przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Konwertuj PowerPoint do klatek wideo za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Konwertuj PowerPoint do klatek wideo za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

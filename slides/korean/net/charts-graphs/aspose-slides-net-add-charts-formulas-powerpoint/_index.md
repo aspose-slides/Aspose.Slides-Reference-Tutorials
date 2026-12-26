@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에 동적 차트와 사용자 지정 수식을 추가하는 방법을 알아보세요. 이 가이드에서는 C#을 사용하여 프레젠테이션을 만들고, 사용자 지정하고, 저장하는 방법을 다룹니다."
-"title": "Aspose.Slides .NET&#58; PowerPoint에 동적 차트와 수식을 추가하는 방법"
+"title": "Aspose.Slides .NET: PowerPoint에 동적 차트와 수식을 추가하는 방법"
 "url": "/ko/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak płynnie konwertować notatki programu PowerPoint do formatu HTML za pomocą programu Aspose.Slides dla platformy .NET, zwiększając dostępność dokumentów i ułatwiając publikowanie w Internecie."
-"title": "Konwertuj notatki programu PowerPoint do formatu HTML za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Konwertuj notatki programu PowerPoint do formatu HTML za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/presentation-operations/render-powerpoint-notes-html-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách quản lý thư mục phông chữ hiệu quả bằng Aspose.Slides cho .NET, đảm bảo hiển thị bản trình bày nhất quán trên các hệ thống khác nhau."
-"title": "Cách lấy lại thư mục phông chữ trong Aspose.Slides cho .NET&#58; Hướng dẫn đầy đủ"
+"title": "Cách lấy lại thư mục phông chữ trong Aspose.Slides cho .NET: Hướng dẫn đầy đủ"
 "url": "/vi/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

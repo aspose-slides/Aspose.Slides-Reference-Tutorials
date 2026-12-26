@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Meistern Sie die PowerPoint-Automatisierung mit Aspose.Slides für .NET. Erfahren Sie, wie Sie dynamische Folien mit Text und Formen in Ihren Präsentationen erstellen, anpassen und speichern."
-"title": "PowerPoint-Automatisierung mit Aspose.Slides für .NET&#58; Dynamische Folien programmgesteuert erstellen"
+"title": "PowerPoint-Automatisierung mit Aspose.Slides für .NET: Dynamische Folien programmgesteuert erstellen"
 "url": "/de/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

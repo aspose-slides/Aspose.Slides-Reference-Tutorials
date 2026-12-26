@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare e personalizzare grafici azionari utilizzando Aspose.Slides .NET con questa guida completa. Migliora le tue presentazioni finanziarie in modo efficace."
-"title": "Padroneggiare i grafici azionari in Aspose.Slides .NET&#58; una guida completa"
+"title": "Padroneggiare i grafici azionari in Aspose.Slides .NET: una guida completa"
 "url": "/it/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

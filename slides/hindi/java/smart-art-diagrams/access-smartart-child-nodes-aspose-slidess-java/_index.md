@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके SmartArt में चाइल्ड नोड्स तक प्रोग्रामेटिक रूप से पहुँचना सीखें। अपनी प्रस्तुति स्वचालन और डेटा निष्कर्षण कौशल को बढ़ाएँ।"
-"title": "Aspose.Slides for Java के साथ SmartArt चाइल्ड नोड्स तक पहुंचें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Slides for Java के साथ SmartArt चाइल्ड नोड्स तक पहुंचें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

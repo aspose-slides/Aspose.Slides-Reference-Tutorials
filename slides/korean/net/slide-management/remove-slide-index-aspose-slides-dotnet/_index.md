@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 슬라이드를 효율적으로 제거하는 방법을 알아보세요. 슬라이드 관리를 간편하게 자동화하는 단계별 가이드를 따라해 보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 인덱스별로 슬라이드 제거하기&#58; 단계별 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 인덱스별로 슬라이드 제거하기: 단계별 가이드"
 "url": "/ko/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

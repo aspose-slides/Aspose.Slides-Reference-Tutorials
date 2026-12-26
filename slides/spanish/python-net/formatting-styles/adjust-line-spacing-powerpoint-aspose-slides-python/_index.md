@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprende a ajustar el interlineado en diapositivas de PowerPoint con Aspose.Slides para Python. Mejora la legibilidad y el profesionalismo de tus presentaciones."
-"title": "Ajustar el interlineado en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Ajustar el interlineado en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

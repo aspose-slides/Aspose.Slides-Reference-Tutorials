@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Bu adım adım kılavuzla Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki şekilleri nasıl döndüreceğinizi öğrenin. Slaytlarınızı zahmetsizce geliştirin."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Şekilleri Döndürme&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Şekilleri Döndürme: Tam Bir Kılavuz"
 "url": "/tr/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

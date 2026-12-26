@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara menambahkan dan mengambil dimensi tata letak bagan secara terprogram menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan bagan yang dinamis."
-"title": "Master Aspose.Slides untuk Python&#58; Menambahkan & Mengambil Dimensi Tata Letak Bagan"
+"title": "Master Aspose.Slides untuk Python: Menambahkan & Mengambil Dimensi Tata Letak Bagan"
 "url": "/id/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

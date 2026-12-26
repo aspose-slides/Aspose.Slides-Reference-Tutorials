@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak osadzać czcionki w prezentacjach programu PowerPoint za pomocą Aspose.Slides dla języka Python, aby zapewnić spójne wyświetlanie czcionek na wszystkich urządzeniach."
-"title": "Osadzanie czcionek w programie PowerPoint za pomocą Aspose.Slides Python&#58; Przewodnik krok po kroku"
+"title": "Osadzanie czcionek w programie PowerPoint za pomocą Aspose.Slides Python: Przewodnik krok po kroku"
 "url": "/pl/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

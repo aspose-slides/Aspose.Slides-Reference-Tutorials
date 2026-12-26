@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a crear diseños de diapositivas personalizados en Python con Aspose.Slides. Mejora tus presentaciones con marcadores de posición, gráficos y tablas de forma eficiente."
-"title": "Cómo crear diseños de diapositivas personalizados con Aspose.Slides para Python&#58; guía paso a paso"
+"title": "Cómo crear diseños de diapositivas personalizados con Aspose.Slides para Python: guía paso a paso"
 "url": "/es/python-net/formatting-styles/aspose-slides-python-custom-slide-layouts/"
 "weight": 1
 ---

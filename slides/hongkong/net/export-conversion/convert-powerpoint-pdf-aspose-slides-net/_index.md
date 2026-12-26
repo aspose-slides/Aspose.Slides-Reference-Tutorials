@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為高品質的 PDF，並可自訂設定（如影像品質和文字壓縮）。"
-"title": "如何使用 Aspose.Slides .NET&#58; 將 PowerPoint 轉換為 PDF完整指南"
+"title": "如何使用 Aspose.Slides .NET: 將 PowerPoint 轉換為 PDF完整指南"
 "url": "/zh-hant/net/export-conversion/convert-powerpoint-pdf-aspose-slides-net/"
 "weight": 1
 ---

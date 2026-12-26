@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java&#58; How to Check Presentation Write Protection and Password Security"
+title: "Aspose.Slides Java: How to Check Presentation Write Protection and Password Security"
 description: "Learn how to use Aspose.Slides for Java to check if PowerPoint presentations are write-protected or require passwords. Ensure document security with step-by-step guides."
 date: "2025-04-17"
 weight: 1

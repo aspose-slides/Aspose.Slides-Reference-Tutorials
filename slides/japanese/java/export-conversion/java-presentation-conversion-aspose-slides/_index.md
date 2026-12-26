@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Javaを使用してプレゼンテーションを変換し、リソースを効率的に管理し、ワークフローを合理化する方法を学びましょう。企業や開発者に最適です。"
-"title": "Aspose.Slides による Java プレゼンテーション変換&#58; 効率的なリソース管理のための包括的なガイド"
+"title": "Aspose.Slides による Java プレゼンテーション変換: 効率的なリソース管理のための包括的なガイド"
 "url": "/ja/java/export-conversion/java-presentation-conversion-aspose-slides/"
 "weight": 1
 ---

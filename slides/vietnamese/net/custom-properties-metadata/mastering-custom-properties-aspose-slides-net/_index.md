@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách quản lý hiệu quả các thuộc tính tài liệu tùy chỉnh với Aspose.Slides cho .NET, nâng cao bài thuyết trình PowerPoint của bạn. Làm theo hướng dẫn từng bước này để tích hợp và quản lý liền mạch."
-"title": "Làm chủ các thuộc tính tài liệu tùy chỉnh trong Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ các thuộc tính tài liệu tùy chỉnh trong Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/custom-properties-metadata/mastering-custom-properties-aspose-slides-net/"
 "weight": 1
 ---

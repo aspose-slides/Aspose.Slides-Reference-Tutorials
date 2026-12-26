@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u uw PDF-bestanden kunt beveiligen met Aspose.Slides voor Java. Deze handleiding behandelt het effectief instellen van wachtwoordbeveiliging en toegangsrechten."
-"title": "PDF's beveiligen met Aspose.Slides voor Java&#58; een uitgebreide handleiding voor toegangsrechten"
+"title": "PDF's beveiligen met Aspose.Slides voor Java: een uitgebreide handleiding voor toegangsrechten"
 "url": "/nl/java/security-protection/aspose-slides-java-pdf-access-permissions/"
 "weight": 1
 ---

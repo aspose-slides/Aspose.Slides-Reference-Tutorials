@@ -1,5 +1,5 @@
 ---
-title: "Add Placeholders to Java Slides with Aspose.Slides&#58; A Comprehensive Guide for Developers"
+title: "Add Placeholders to Java Slides with Aspose.Slides: A Comprehensive Guide for Developers"
 description: "Learn how to add content, chart, table, and text placeholders to Java slides using Aspose.Slides. This guide covers setup, code examples, and best practices."
 date: "2025-04-18"
 weight: 1

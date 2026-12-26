@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách truy cập và chỉnh sửa nền slide bằng Aspose.Slides for Python. Nâng cao bài thuyết trình PowerPoint của bạn bằng các bước chi tiết, ví dụ và ứng dụng thực tế."
-"title": "Làm chủ hình nền slide trong Python bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ hình nền slide trong Python bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/python-net/formatting-styles/master-slide-backgrounds-aspose-slides-python/"
 "weight": 1
 ---

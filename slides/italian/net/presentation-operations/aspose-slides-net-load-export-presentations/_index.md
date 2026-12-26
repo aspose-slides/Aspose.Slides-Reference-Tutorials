@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Impara a usare Aspose.Slides per .NET per gestire presentazioni con font personalizzati, generare miniature ed esportare in PDF/XPS. Ideale per garantire la coerenza tra le piattaforme."
-"title": "Master Aspose.Slides .NET&#58; carica ed esporta in modo efficiente le presentazioni con caratteri personalizzati"
+"title": "Master Aspose.Slides .NET: carica ed esporta in modo efficiente le presentazioni con caratteri personalizzati"
 "url": "/it/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

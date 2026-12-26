@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak klonować slajdy w tej samej prezentacji za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
-"title": "Jak klonować slajdy w programie PowerPoint za pomocą Aspose.Slides .NET&#58; Kompletny przewodnik"
+"title": "Jak klonować slajdy w programie PowerPoint za pomocą Aspose.Slides .NET: Kompletny przewodnik"
 "url": "/pl/net/slide-management/clone-slides-aspose-slides-net-guide/"
 "weight": 1
 ---

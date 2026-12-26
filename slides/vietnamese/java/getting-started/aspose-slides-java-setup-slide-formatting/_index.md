@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thiết lập Aspose.Slides for Java để quản lý thư mục tài liệu, khởi tạo bản trình bày và định dạng slide hiệu quả. Đơn giản hóa quy trình tạo bản trình bày của bạn."
-"title": "Hướng dẫn sử dụng Java Aspose.Slides&#58; Thiết lập, Định dạng Slide & Quản lý Tài liệu"
+"title": "Hướng dẫn sử dụng Java Aspose.Slides: Thiết lập, Định dạng Slide & Quản lý Tài liệu"
 "url": "/vi/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

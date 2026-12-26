@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 以程式設計方式建立、管理和儲存簡報。使用本詳細指南簡化您的 .NET 專案工作流程。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 建立簡報綜合指南"
+"title": "如何使用 Aspose.Slides for .NET: 建立簡報綜合指南"
 "url": "/zh-hant/net/getting-started/creating-presentations-aspose-slides-dotnet/"
 "weight": 1
 ---

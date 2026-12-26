@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python ile PowerPoint'teki metin kutularına iç gölge efektinin nasıl uygulanacağını öğrenin. Sunumlarınızı kolayca ve profesyonelce geliştirin."
-"title": "Aspose.Slides for Python kullanarak PowerPoint'te İç Gölge Uygulaması&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python kullanarak PowerPoint'te İç Gölge Uygulaması: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

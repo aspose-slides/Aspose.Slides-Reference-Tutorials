@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat diagram donat dinamis menggunakan Aspose.Slides for .NET. Ikuti panduan ini untuk petunjuk langkah demi langkah, termasuk pengaturan dan fitur lanjutan."
-"title": "Panduan Langkah demi Langkah &#58; Membuat Bagan Donat dengan Aspose.Slides .NET | Bagan & Grafik"
+"title": "Panduan Langkah demi Langkah: Membuat Bagan Donat dengan Aspose.Slides .NET | Bagan & Grafik"
 "url": "/id/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

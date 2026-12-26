@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Python guna menganimasikan dan mengelola presentasi PowerPoint secara terprogram. Sempurna untuk mengotomatiskan pembaruan atau mengintegrasikan slide ke dalam perangkat lunak Anda."
-"title": "Kuasai Aspose.Slides&#58; Animasikan Presentasi PowerPoint dengan Python"
+"title": "Kuasai Aspose.Slides: Animasikan Presentasi PowerPoint dengan Python"
 "url": "/id/python-net/animations-transitions/master-aspose-slides-animate-presentations-python/"
 "weight": 1
 ---

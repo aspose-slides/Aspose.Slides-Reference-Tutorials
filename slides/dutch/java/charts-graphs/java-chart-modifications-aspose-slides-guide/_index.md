@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u grafieken in PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, gegevensaanpassing en meer."
-"title": "Java-grafiekwijzigingen onder de knie krijgen&#58; een uitgebreide handleiding voor het gebruik van Aspose.Slides voor Java"
+"title": "Java-grafiekwijzigingen onder de knie krijgen: een uitgebreide handleiding voor het gebruik van Aspose.Slides voor Java"
 "url": "/nl/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

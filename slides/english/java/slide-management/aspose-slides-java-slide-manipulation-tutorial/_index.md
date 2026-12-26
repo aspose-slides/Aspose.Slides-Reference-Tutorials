@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for Java&#58; Master Slide Manipulation Techniques"
+title: "Aspose.Slides for Java: Master Slide Manipulation Techniques"
 description: "Learn how to master slide manipulation in Java using Aspose.Slides. From setup to advanced techniques, enhance your presentation skills effortlessly."
 date: "2025-04-17"
 weight: 1

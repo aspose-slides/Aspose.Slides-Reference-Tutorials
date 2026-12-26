@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將嵌入物件的 PowerPoint 簡報轉換為 PDF，同時保留細節。依照本綜合指南有效管理 OLE 資料。"
-"title": "使用 Python 中的 Aspose.Slides 將 OLE 資料匯出為 PDF&#58;逐步指南"
+"title": "使用 Python 中的 Aspose.Slides 將 OLE 資料匯出為 PDF:逐步指南"
 "url": "/zh-hant/python-net/ole-objects-embedding/export-ole-data-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

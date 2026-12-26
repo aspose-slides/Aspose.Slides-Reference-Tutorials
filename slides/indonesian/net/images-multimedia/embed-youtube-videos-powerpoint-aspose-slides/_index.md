@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyematkan video YouTube ke dalam presentasi PowerPoint Anda dengan mudah menggunakan Aspose.Slides for .NET. Tingkatkan keterlibatan dan interaktivitas dengan panduan langkah demi langkah ini."
-"title": "Sematkan Video YouTube di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Sematkan Video YouTube di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-multimedia/embed-youtube-videos-powerpoint-aspose-slides/"
 "weight": 1
 ---

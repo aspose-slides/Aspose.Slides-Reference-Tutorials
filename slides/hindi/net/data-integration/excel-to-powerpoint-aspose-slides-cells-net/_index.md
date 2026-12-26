@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "जानें कि .NET के लिए Aspose.Cells और Aspose.Slides का उपयोग करके Excel स्प्रेडशीट को उच्च-गुणवत्ता वाले PowerPoint प्रस्तुतियों में कैसे परिवर्तित किया जाए। आज ही अपनी डेटा एकीकरण प्रक्रिया को सरल बनाएँ।"
-"title": "Excel से PowerPoint रूपांतरण&#58; Aspose.Slides और .NET एकीकरण के लिए कक्ष"
+"title": "Excel से PowerPoint रूपांतरण: Aspose.Slides और .NET एकीकरण के लिए कक्ष"
 "url": "/hi/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

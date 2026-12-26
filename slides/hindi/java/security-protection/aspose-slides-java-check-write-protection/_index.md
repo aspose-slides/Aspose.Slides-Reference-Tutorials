@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "जानें कि PowerPoint प्रस्तुतियाँ लेखन-संरक्षित हैं या नहीं या पासवर्ड की आवश्यकता है या नहीं, यह जाँचने के लिए Aspose.Slides for Java का उपयोग कैसे करें। चरण-दर-चरण मार्गदर्शिकाओं के साथ दस्तावेज़ सुरक्षा सुनिश्चित करें।"
-"title": "Aspose.Slides Java&#58; प्रेजेंटेशन लेखन सुरक्षा और पासवर्ड सुरक्षा की जांच कैसे करें"
+"title": "Aspose.Slides Java: प्रेजेंटेशन लेखन सुरक्षा और पासवर्ड सुरक्षा की जांच कैसे करें"
 "url": "/hi/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

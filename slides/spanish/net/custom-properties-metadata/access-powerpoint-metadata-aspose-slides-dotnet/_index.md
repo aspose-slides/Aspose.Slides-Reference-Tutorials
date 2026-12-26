@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a acceder y administrar metadatos de PowerPoint con Aspose.Slides para .NET. Esta guía proporciona instrucciones paso a paso y ejemplos de código para extraer las propiedades de la presentación."
-"title": "Acceder a metadatos de PowerPoint mediante Aspose.Slides para .NET&#58; Guía para desarrolladores"
+"title": "Acceder a metadatos de PowerPoint mediante Aspose.Slides para .NET: Guía para desarrolladores"
 "url": "/es/net/custom-properties-metadata/access-powerpoint-metadata-aspose-slides-dotnet/"
 "weight": 1
 ---

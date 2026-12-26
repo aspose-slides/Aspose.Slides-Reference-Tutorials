@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come trasformare le tue presentazioni PowerPoint in documenti HTML responsive e interattivi con Aspose.Slides per Python. Perfetto per l'incorporamento web e la condivisione di contenuti."
-"title": "Convertire PowerPoint in HTML reattivo utilizzando Aspose.Slides in Python&#58; una guida completa"
+"title": "Convertire PowerPoint in HTML reattivo utilizzando Aspose.Slides in Python: una guida completa"
 "url": "/it/python-net/presentation-management/convert-powerpoint-to-html-responsive-aspose-slides-python/"
 "weight": 1
 ---

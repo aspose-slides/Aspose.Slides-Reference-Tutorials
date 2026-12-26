@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengakses dan mengubah properti PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini membahas cara membaca, mengubah, dan mengelola metadata presentasi secara efisien."
-"title": "Akses & Ubah Properti PowerPoint dengan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Akses & Ubah Properti PowerPoint dengan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/custom-properties-metadata/aspose-slides-net-access-modify-ppt-properties/"
 "weight": 1
 ---

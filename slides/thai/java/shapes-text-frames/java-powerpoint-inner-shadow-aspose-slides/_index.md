@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "เรียนรู้วิธีใช้เอฟเฟกต์เงาภายในกับข้อความในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java เพิ่มความน่าสนใจให้กับสไลด์ของคุณด้วยคู่มือฉบับสมบูรณ์นี้"
-"title": "Java PowerPoint&#58; นำเอฟเฟกต์เงาภายในไปใช้โดยใช้ Aspose.Slides"
+"title": "Java PowerPoint: นำเอฟเฟกต์เงาภายในไปใช้โดยใช้ Aspose.Slides"
 "url": "/th/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

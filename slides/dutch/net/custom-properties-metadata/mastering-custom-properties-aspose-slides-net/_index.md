@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u aangepaste documenteigenschappen efficiënt kunt beheren met Aspose.Slides voor .NET en zo uw PowerPoint-presentaties kunt verbeteren. Volg deze stapsgewijze handleiding voor naadloze integratie en beheer."
-"title": "Het beheersen van aangepaste documenteigenschappen in Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Het beheersen van aangepaste documenteigenschappen in Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/custom-properties-metadata/mastering-custom-properties-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menggunakan Aspose.Slides for .NET untuk mengidentifikasi dan menangani format file presentasi secara terprogram. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis."
-"title": "Cara Mengambil Format File Presentasi Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengambil Format File Presentasi Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/export-conversion/retrieve-presentation-formats-aspose-slides-dotnet/"
 "weight": 1
 ---

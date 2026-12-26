@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a clonar diapositivas entre presentaciones de forma eficiente con Aspose.Slides para Python. Esta guía paso a paso explica la configuración, las técnicas de clonación y las prácticas recomendadas."
-"title": "Cómo clonar diapositivas de PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Cómo clonar diapositivas de PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/slide-operations/clone-powerpoint-slides-aspose-python-guide/"
 "weight": 1
 ---

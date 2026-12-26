@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come accedere e modificare gli sfondi delle diapositive con Aspose.Slides per Python. Migliora le tue presentazioni PowerPoint con passaggi dettagliati, esempi e applicazioni pratiche."
-"title": "Sfondi per diapositive master in Python usando Aspose.Slides&#58; una guida completa"
+"title": "Sfondi per diapositive master in Python usando Aspose.Slides: una guida completa"
 "url": "/it/python-net/formatting-styles/master-slide-backgrounds-aspose-slides-python/"
 "weight": 1
 ---

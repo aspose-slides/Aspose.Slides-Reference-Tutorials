@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment enregistrer en toute sécurité des présentations PowerPoint sans hyperliens JavaScript à l'aide d'Aspose.Slides pour .NET, garantissant ainsi un partage sécurisé des documents."
-"title": "Sécuriser les présentations PowerPoint &#58; suppression des liens JavaScript avec Aspose.Slides pour .NET"
+"title": "Sécuriser les présentations PowerPoint: suppression des liens JavaScript avec Aspose.Slides pour .NET"
 "url": "/fr/net/presentation-operations/save-pptx-no-javascript-links-aspose-slides-net/"
 "weight": 1
 ---

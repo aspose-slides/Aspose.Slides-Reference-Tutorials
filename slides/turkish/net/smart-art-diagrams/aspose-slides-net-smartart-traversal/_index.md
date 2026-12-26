@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "PowerPoint sunumlarında SmartArt grafiklerini verimli bir şekilde yüklemek ve gezinmek için Aspose.Slides for .NET'i kullanın. Bu kapsamlı kılavuzla nasıl yapacağınızı öğrenin."
-"title": "Aspose.Slides .NET&#58; PowerPoint Sunumlarında SmartArt'ı Yükleme ve Gezinme"
+"title": "Aspose.Slides .NET: PowerPoint Sunumlarında SmartArt'ı Yükleme ve Gezinme"
 "url": "/tr/net/smart-art-diagrams/aspose-slides-net-smartart-traversal/"
 "weight": 1
 ---

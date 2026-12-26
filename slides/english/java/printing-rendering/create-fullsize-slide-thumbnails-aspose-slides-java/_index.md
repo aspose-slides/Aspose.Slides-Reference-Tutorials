@@ -1,5 +1,5 @@
 ---
-title: "Create Full-Size Slide Thumbnails Using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Create Full-Size Slide Thumbnails Using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to generate high-quality full-size thumbnails of PowerPoint slide shapes using Aspose.Slides for Java. This guide covers setup, code implementation, and best practices."
 date: "2025-04-17"
 weight: 1

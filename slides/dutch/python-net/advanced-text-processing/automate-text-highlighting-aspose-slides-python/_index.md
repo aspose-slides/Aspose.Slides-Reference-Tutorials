@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je tekstmarkering in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python. Stroomlijn je presentatiebewerkingsproces met deze geavanceerde handleiding."
-"title": "Automatiseer tekstmarkering in PowerPoint met Aspose.Slides&#58; een Python-handleiding"
+"title": "Automatiseer tekstmarkering in PowerPoint met Aspose.Slides: een Python-handleiding"
 "url": "/nl/python-net/advanced-text-processing/automate-text-highlighting-aspose-slides-python/"
 "weight": 1
 ---

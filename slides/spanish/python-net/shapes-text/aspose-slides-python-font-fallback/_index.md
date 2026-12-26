@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a crear y administrar reglas de reserva de fuentes con Aspose.Slides para Python para garantizar que sus presentaciones sean consistentes en diferentes sistemas."
-"title": "Dominar la reserva de fuentes en Aspose.Slides para Python&#58; una guía completa"
+"title": "Dominar la reserva de fuentes en Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/shapes-text/aspose-slides-python-font-fallback/"
 "weight": 1
 ---

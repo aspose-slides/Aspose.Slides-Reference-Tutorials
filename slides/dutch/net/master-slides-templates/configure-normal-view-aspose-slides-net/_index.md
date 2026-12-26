@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u de normale weergave-instellingen in Aspose.Slides .NET configureert, inclusief de status van de splitsbalk en de contourpictogrammen. Verbeter uw presentatiebeheer met deze gedetailleerde handleiding."
-"title": "De normale weergave configureren in Aspose.Slides .NET&#58; een uitgebreide handleiding voor presentaties"
+"title": "De normale weergave configureren in Aspose.Slides .NET: een uitgebreide handleiding voor presentaties"
 "url": "/nl/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

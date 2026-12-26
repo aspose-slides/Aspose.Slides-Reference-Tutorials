@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à gérer les options d'encre lors des exportations PDF avec Aspose.Slides pour Python. Ce guide aborde le masquage et l'affichage des annotations, l'optimisation des paramètres de rendu et des applications pratiques."
-"title": "Contrôler l'encre dans les exportations PDF avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Contrôler l'encre dans les exportations PDF avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/images-multimedia/aspose-slides-python-ink-pdf-export-control/"
 "weight": 1
 ---

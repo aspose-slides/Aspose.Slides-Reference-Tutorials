@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je de opmaak van tekstkaders in PowerPoint kunt automatiseren met Aspose.Slides voor Python. Verbeter je productiviteit en precisie met onze stapsgewijze handleiding."
-"title": "Automatiseer de opmaak van PowerPoint-tekstkaders met Aspose.Slides&#58; een uitgebreide Python-handleiding"
+"title": "Automatiseer de opmaak van PowerPoint-tekstkaders met Aspose.Slides: een uitgebreide Python-handleiding"
 "url": "/nl/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

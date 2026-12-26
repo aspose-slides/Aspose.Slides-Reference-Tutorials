@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a agregar, modificar y administrar gráficos SmartArt en sus presentaciones con Aspose.Slides para Java. Mejore el aspecto visual con una guía paso a paso."
-"title": "Aspose.Slides Java&#58; Agregar y manipular SmartArt en presentaciones"
+"title": "Aspose.Slides Java: Agregar y manipular SmartArt en presentaciones"
 "url": "/es/java/smart-art-diagrams/aspose-slides-java-smartart-manipulation/"
 "weight": 1
 ---

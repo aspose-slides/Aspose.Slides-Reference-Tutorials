@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi PDF menjadi presentasi PowerPoint secara efisien menggunakan Aspose.Slides for .NET. Panduan ini mencakup kiat penyiapan, penerapan, dan performa."
-"title": "Cara Mengimpor PDF ke PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengimpor PDF ke PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/presentation-operations/import-pdf-into-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước với các ví dụ về mã và ứng dụng thực tế."
-"title": "Xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint to Responsive HTML Using Aspose.Slides in Python&#58; A Complete Guide"
+title: "Convert PowerPoint to Responsive HTML Using Aspose.Slides in Python: A Complete Guide"
 description: "Learn how to transform your PowerPoint presentations into responsive, interactive HTML documents with Aspose.Slides for Python. Perfect for web embedding and content sharing."
 date: "2025-04-23"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides 和 Python 將圖像無縫整合到 PowerPoint 中的表格單元格中。使用動態視覺效果增強您的簡報效果。"
-"title": "使用 Aspose.Slides 和 Python 將圖像新增至 PowerPoint 表格&#58;逐步指南"
+"title": "使用 Aspose.Slides 和 Python 將圖像新增至 PowerPoint 表格:逐步指南"
 "url": "/zh-hant/python-net/tables/add-images-tables-aspose-slides-python/"
 "weight": 1
 ---

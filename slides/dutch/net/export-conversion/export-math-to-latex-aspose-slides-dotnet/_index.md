@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je complexe wiskundige uitdrukkingen efficiënt naar LaTeX kunt converteren met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Exporteer wiskundige uitdrukkingen naar LaTeX met Aspose.Slides voor .NET&#58; een complete handleiding"
+"title": "Exporteer wiskundige uitdrukkingen naar LaTeX met Aspose.Slides voor .NET: een complete handleiding"
 "url": "/nl/net/export-conversion/export-math-to-latex-aspose-slides-dotnet/"
 "weight": 1
 ---

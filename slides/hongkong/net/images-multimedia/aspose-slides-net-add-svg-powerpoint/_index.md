@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將高品質、可縮放向量圖形 (SVG) 無縫添加到 PowerPoint 簡報中。本逐步指南涵蓋安裝、實作和最佳化。"
-"title": "Aspose.Slides .NET 教學&#58;將 SVG 新增至 PowerPoint 簡報"
+"title": "Aspose.Slides .NET 教學:將 SVG 新增至 PowerPoint 簡報"
 "url": "/zh-hant/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

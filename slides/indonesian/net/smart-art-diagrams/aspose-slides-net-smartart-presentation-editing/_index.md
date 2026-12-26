@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan pengeditan diagram SmartArt di PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini membahas cara memuat, memodifikasi, dan menyimpan presentasi dengan mudah."
-"title": "Menguasai Aspose.Slides .NET&#58; Mengedit dan Memanipulasi SmartArt dalam Presentasi PowerPoint"
+"title": "Menguasai Aspose.Slides .NET: Mengedit dan Memanipulasi SmartArt dalam Presentasi PowerPoint"
 "url": "/id/net/smart-art-diagrams/aspose-slides-net-smartart-presentation-editing/"
 "weight": 1
 ---

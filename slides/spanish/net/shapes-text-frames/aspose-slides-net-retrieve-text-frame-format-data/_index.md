@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a recuperar propiedades efectivas de marcos de texto con Aspose.Slides para .NET. Automatice presentaciones de PowerPoint fácilmente, garantizando un formato uniforme y la conformidad con la marca."
-"title": "Domine Aspose.Slides .NET&#58; recupere y administre datos efectivos en formato de marco de texto en PowerPoint"
+"title": "Domine Aspose.Slides .NET: recupere y administre datos efectivos en formato de marco de texto en PowerPoint"
 "url": "/es/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

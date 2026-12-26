@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come utilizzare le immagini come punti elenco con Aspose.Slides per Java. Questa guida illustra la configurazione, l'implementazione e il salvataggio efficace delle presentazioni."
-"title": "Aggiungere punti elenco immagine in Aspose.Slides per Java&#58; una guida completa"
+"title": "Aggiungere punti elenco immagine in Aspose.Slides per Java: una guida completa"
 "url": "/it/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

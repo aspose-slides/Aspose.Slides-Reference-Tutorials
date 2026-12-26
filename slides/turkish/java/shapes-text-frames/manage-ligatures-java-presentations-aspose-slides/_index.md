@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java için Aspose.Slides kullanarak Java sunumlarında ana ligatür yönetimini öğrenin. HTML olarak dışa aktarırken font ligatürlerini nasıl etkinleştireceğinizi veya devre dışı bırakacağınızı öğrenin."
-"title": "Java Presentations'da Ligature'ları Yönetin&#58; Aspose.Slides'a Bir Kılavuz"
+"title": "Java Presentations'da Ligature'ları Yönetin: Aspose.Slides'a Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

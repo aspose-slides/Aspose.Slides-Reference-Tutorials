@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u Excel-spreadsheets kunt omzetten in hoogwaardige PowerPoint-presentaties met Aspose.Cells en Aspose.Slides voor .NET. Stroomlijn uw data-integratieproces vandaag nog."
-"title": "Conversie van Excel naar PowerPoint&#58; Aspose.Slides & Cells voor .NET-integratie"
+"title": "Conversie van Excel naar PowerPoint: Aspose.Slides & Cells voor .NET-integratie"
 "url": "/nl/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile sunum bölümü yönetiminin nasıl otomatikleştirileceğini öğrenin; bölümleri yeniden sıralamayı, kaldırmayı ve eklemeyi öğrenin."
-"title": "Java için Master Aspose.Slides&#58; Verimli Sunum Bölümü Yönetimi"
+"title": "Java için Master Aspose.Slides: Verimli Sunum Bölümü Yönetimi"
 "url": "/tr/java/master-slides-templates/aspose-slides-java-section-management/"
 "weight": 1
 ---

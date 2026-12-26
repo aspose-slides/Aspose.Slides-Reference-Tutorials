@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 사용자 지정 글꼴을 로드하여 브랜드 일관성을 유지하는 방법을 알아보세요. 이 가이드를 따라 특정 글꼴 설정을 효과적으로 통합하세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 사용자 지정 글꼴을 로드하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 사용자 지정 글꼴을 로드하는 방법: 완벽한 가이드"
 "url": "/ko/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

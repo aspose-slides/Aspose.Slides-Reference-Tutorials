@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Optimice el flujo de trabajo de sus presentaciones con Aspose.Slides para Java. Aprenda a automatizar la creación de directorios y a guardar presentaciones eficientemente."
-"title": "Automatizar el guardado de presentaciones en Java con Aspose.Slides&#58; guía paso a paso"
+"title": "Automatizar el guardado de presentaciones en Java con Aspose.Slides: guía paso a paso"
 "url": "/es/java/presentation-operations/automate-presentation-saving-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides를 사용하여 PowerPoint 프레젠테이션의 쓰기 및 열기 보호 암호를 확인하는 방법을 단계별 가이드를 통해 알아보세요. 문서 보안을 손쉽게 강화하세요."
-"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 비밀번호를 확인하는 방법&#58; 포괄적인 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 비밀번호를 확인하는 방법: 포괄적인 가이드"
 "url": "/ko/python-net/security-protection/aspose-slides-python-check-powerpoint-passwords/"
 "weight": 1
 ---

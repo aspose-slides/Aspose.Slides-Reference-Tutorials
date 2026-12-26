@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Học cách tạo, truy cập và chỉnh sửa bài thuyết trình PowerPoint bằng Aspose.Slides for Java với hướng dẫn từng bước này. Hoàn hảo để tự động tạo báo cáo hoặc bảng thông tin doanh nghiệp."
-"title": "Làm chủ Aspose.Slides Java&#58; Tạo và cải thiện bài thuyết trình hiệu quả"
+"title": "Làm chủ Aspose.Slides Java: Tạo và cải thiện bài thuyết trình hiệu quả"
 "url": "/vi/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

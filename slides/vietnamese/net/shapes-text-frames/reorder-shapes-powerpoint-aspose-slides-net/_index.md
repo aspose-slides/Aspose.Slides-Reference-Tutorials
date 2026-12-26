@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách sắp xếp lại hình dạng động trong các slide PowerPoint bằng Aspose.Slides cho .NET. Làm chủ thao tác hình dạng với hướng dẫn toàn diện này."
-"title": "Sắp xếp lại các hình dạng trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Sắp xếp lại các hình dạng trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/reorder-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

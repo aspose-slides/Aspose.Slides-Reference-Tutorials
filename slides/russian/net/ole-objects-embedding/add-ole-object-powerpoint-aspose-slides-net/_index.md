@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как встраивать объекты OLE в слайды PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает интеграцию, сохранение форматов и практические приложения."
-"title": "Как встроить объекты OLE в PowerPoint с помощью Aspose.Slides .NET&#58; Руководство разработчика"
+"title": "Как встроить объекты OLE в PowerPoint с помощью Aspose.Slides .NET: Руководство разработчика"
 "url": "/ru/net/ole-objects-embedding/add-ole-object-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

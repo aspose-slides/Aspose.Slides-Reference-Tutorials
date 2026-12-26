@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides for Java-t alakzatok és szöveg programozott kezeléséhez PowerPoint-bemutatókban. Dobd fel a diákat dinamikus tartalommal."
-"title": "Aspose.Slides elsajátítása Java-hoz&#5; Haladó alakzatok és szövegkezelés PowerPointban"
+"title": "Aspose.Slides elsajátítása Java-hoz: Haladó alakzatok és szövegkezelés PowerPointban"
 "url": "/hu/java/shapes-text-frames/aspose-slides-java-shapes-text-manipulation/"
 "weight": 1
 ---

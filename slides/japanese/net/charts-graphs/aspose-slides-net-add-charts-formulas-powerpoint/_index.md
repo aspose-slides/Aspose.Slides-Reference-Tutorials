@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint に動的なグラフやカスタム数式を追加する方法を学びます。このガイドでは、C# を使用したプレゼンテーションの作成、カスタマイズ、保存について説明します。"
-"title": "Aspose.Slides .NET&#58; PowerPoint に動的なグラフや数式を追加する方法"
+"title": "Aspose.Slides .NET: PowerPoint に動的なグラフや数式を追加する方法"
 "url": "/ja/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

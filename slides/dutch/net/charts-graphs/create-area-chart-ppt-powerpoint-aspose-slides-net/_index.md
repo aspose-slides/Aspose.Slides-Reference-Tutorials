@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u vlakdiagrammen in PowerPoint maakt en valideert met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Maak een vlakdiagram in PowerPoint met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Maak een vlakdiagram in PowerPoint met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/create-area-chart-ppt-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

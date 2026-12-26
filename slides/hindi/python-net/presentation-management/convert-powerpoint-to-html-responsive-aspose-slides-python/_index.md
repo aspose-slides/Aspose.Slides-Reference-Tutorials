@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि कैसे अपने PowerPoint प्रेजेंटेशन को Python के लिए Aspose.Slides के साथ रिस्पॉन्सिव, इंटरैक्टिव HTML दस्तावेज़ों में बदलें। वेब एम्बेडिंग और कंटेंट शेयरिंग के लिए बिल्कुल सही।"
-"title": "पायथन में Aspose.Slides का उपयोग करके PowerPoint को Responsive HTML में बदलें&#58; एक संपूर्ण गाइड"
+"title": "पायथन में Aspose.Slides का उपयोग करके PowerPoint को Responsive HTML में बदलें: एक संपूर्ण गाइड"
 "url": "/hi/python-net/presentation-management/convert-powerpoint-to-html-responsive-aspose-slides-python/"
 "weight": 1
 ---

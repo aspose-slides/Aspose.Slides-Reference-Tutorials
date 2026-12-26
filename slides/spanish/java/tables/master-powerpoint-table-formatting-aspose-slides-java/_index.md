@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a dominar el formato de tablas en presentaciones de PowerPoint con Aspose.Slides para Java. Esta guía ofrece instrucciones paso a paso y ejemplos de código para recuperar y modificar las propiedades de las tablas mediante programación."
-"title": "Domine el formato de tablas de PowerPoint con Aspose.Slides Java&#58; una guía completa"
+"title": "Domine el formato de tablas de PowerPoint con Aspose.Slides Java: una guía completa"
 "url": "/es/java/tables/master-powerpoint-table-formatting-aspose-slides-java/"
 "weight": 1
 ---

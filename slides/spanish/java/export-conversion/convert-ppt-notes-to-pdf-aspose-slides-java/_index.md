@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprende a convertir fácilmente notas de diapositivas de PowerPoint a PDF con Aspose.Slides para Java. Optimiza tu flujo de trabajo con esta guía paso a paso."
-"title": "Convertir notas de PowerPoint a PDF con Aspose.Slides Java&#58; una guía completa"
+"title": "Convertir notas de PowerPoint a PDF con Aspose.Slides Java: una guía completa"
 "url": "/es/java/export-conversion/convert-ppt-notes-to-pdf-aspose-slides-java/"
 "weight": 1
 ---

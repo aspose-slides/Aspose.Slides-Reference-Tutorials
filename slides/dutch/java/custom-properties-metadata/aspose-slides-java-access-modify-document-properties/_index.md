@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u efficiënt toegang krijgt tot de eigenschappen van presentatiedocumenten en deze kunt wijzigen met Aspose.Slides voor Java. Ideaal voor het automatiseren van taken in uw Java-applicaties."
-"title": "Toegang tot en wijziging van presentatiedocumenteigenschappen met Aspose.Slides voor Java&#58; een complete handleiding"
+"title": "Toegang tot en wijziging van presentatiedocumenteigenschappen met Aspose.Slides voor Java: een complete handleiding"
 "url": "/nl/java/custom-properties-metadata/aspose-slides-java-access-modify-document-properties/"
 "weight": 1
 ---

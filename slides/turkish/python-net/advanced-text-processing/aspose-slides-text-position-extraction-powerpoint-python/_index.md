@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint slaytlarından metin konumlarının nasıl çıkarılacağını öğrenin. Bu kılavuz, kurulum, kod örnekleri ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides'ı Python'da Kullanarak PowerPoint'ten Metin Pozisyonlarını Çıkarma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides'ı Python'da Kullanarak PowerPoint'ten Metin Pozisyonlarını Çıkarma: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/advanced-text-processing/aspose-slides-text-position-extraction-powerpoint-python/"
 "weight": 1
 ---

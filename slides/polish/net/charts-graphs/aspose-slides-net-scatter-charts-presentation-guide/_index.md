@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak ulepszyć swoje prezentacje za pomocą wykresów punktowych przy użyciu Aspose.Slides dla .NET. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby skutecznie tworzyć i dostosowywać wykresy."
-"title": "Dodawanie wykresów punktowych do prezentacji za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Dodawanie wykresów punktowych do prezentacji za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/charts-graphs/aspose-slides-net-scatter-charts-presentation-guide/"
 "weight": 1
 ---

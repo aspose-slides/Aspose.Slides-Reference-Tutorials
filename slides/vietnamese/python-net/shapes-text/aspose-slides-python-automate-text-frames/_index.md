@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tự động hóa và tùy chỉnh khung văn bản slide bằng Aspose.Slides for Python. Nâng cao bài thuyết trình của bạn bằng các tính năng tự động điều chỉnh và tùy chỉnh hình dạng."
-"title": "Tự động hóa khung văn bản Slide trong Python&#58; Làm chủ Aspose.Slides để tự động điều chỉnh và tùy chỉnh"
+"title": "Tự động hóa khung văn bản Slide trong Python: Làm chủ Aspose.Slides để tự động điều chỉnh và tùy chỉnh"
 "url": "/vi/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

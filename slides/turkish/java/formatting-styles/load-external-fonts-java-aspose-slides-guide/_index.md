@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides kullanarak Java sunumlarınıza özel yazı tiplerini nasıl yükleyeceğinizi öğrenin. Bu kılavuz, sunumunuzun görsel çekiciliğini artırmak için kurulum, uygulama ve en iyi uygulamaları kapsar."
-"title": "Aspose.Slides&#58;ı Kullanarak Java'da Harici Yazı Tipleri Nasıl Yüklenir Adım Adım Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Java'da Harici Yazı Tipleri Nasıl Yüklenir Adım Adım Kılavuz"
 "url": "/tr/java/formatting-styles/load-external-fonts-java-aspose-slides-guide/"
 "weight": 1
 ---

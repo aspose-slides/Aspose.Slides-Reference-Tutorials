@@ -1,5 +1,5 @@
 ---
-title: "Embed Audio in Slides Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Embed Audio in Slides Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to seamlessly embed audio into PowerPoint slides using Aspose.Slides for .NET. This guide covers installation, implementation, and practical applications."
 date: "2025-04-16"
 weight: 1

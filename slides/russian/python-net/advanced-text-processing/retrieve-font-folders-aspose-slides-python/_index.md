@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как управлять и находить каталоги шрифтов с помощью Aspose.Slides для Python. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Как извлечь папки шрифтов в Python с помощью Aspose.Slides&#58; Подробное руководство"
+"title": "Как извлечь папки шрифтов в Python с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/python-net/advanced-text-processing/retrieve-font-folders-aspose-slides-python/"
 "weight": 1
 ---

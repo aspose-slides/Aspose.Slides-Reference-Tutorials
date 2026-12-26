@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides 在 Java 中建立和設計動態簡報。本指南涵蓋了從設定到應用視覺效果的所有內容。"
-"title": "Aspose.Slides for Java&#58;創建和設計簡報的逐步指南"
+"title": "Aspose.Slides for Java:創建和設計簡報的逐步指南"
 "url": "/zh-hant/java/formatting-styles/aspose-slides-java-create-style-presentations/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके कुशलतापूर्वक प्रस्तुतियाँ बनाना, अनुकूलित करना और स्वचालित करना सीखें। सेटअप, आकार, टेक्स्ट प्रभाव और बहुत कुछ के साथ आरंभ करें।"
-"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुतियाँ बनाएँ और अनुकूलित करें&#58; एक शुरुआती मार्गदर्शिका"
+"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुतियाँ बनाएँ और अनुकूलित करें: एक शुरुआती मार्गदर्शिका"
 "url": "/hi/java/getting-started/create-customize-presentations-aspose-slides-java/"
 "weight": 1
 ---

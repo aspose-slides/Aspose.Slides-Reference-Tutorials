@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Domine la gestión de ligaduras en presentaciones Java con Aspose.Slides para Java. Aprenda a habilitar o deshabilitar las ligaduras de fuentes al exportar como HTML."
-"title": "Administrar ligaduras en presentaciones Java&#58; una guía para Aspose.Slides"
+"title": "Administrar ligaduras en presentaciones Java: una guía para Aspose.Slides"
 "url": "/es/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

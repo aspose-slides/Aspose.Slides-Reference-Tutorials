@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak nastavit velikosti snímků pomocí funkce Přizpůsobit měřítku v Aspose.Slides pro Javu. Tato příručka se zabývá integrací, přizpůsobením a praktickými aplikacemi."
-"title": "Zvládnutí velikosti a měřítka snímků v Aspose.Slides pro Javu&#58; Komplexní průvodce"
+"title": "Zvládnutí velikosti a měřítka snímků v Aspose.Slides pro Javu: Komplexní průvodce"
 "url": "/cs/java/master-slides-templates/aspose-slides-java-scale-fit-slide-size/"
 "weight": 1
 ---

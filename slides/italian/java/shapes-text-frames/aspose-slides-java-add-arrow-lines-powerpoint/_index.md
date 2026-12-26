@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come aggiungere e personalizzare linee a forma di freccia nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Perfeziona le tue diapositive con questa guida passo passo."
-"title": "Aggiungere linee di freccia in PowerPoint utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Aggiungere linee di freccia in PowerPoint utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-add-arrow-lines-powerpoint/"
 "weight": 1
 ---

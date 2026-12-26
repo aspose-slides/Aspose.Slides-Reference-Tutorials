@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak osadzać dźwięk w slajdach programu PowerPoint za pomocą Aspose.Slides for Java, zwiększając interaktywność i profesjonalizm prezentacji."
-"title": "Osadzanie dźwięku w programie PowerPoint za pomocą Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Osadzanie dźwięku w programie PowerPoint za pomocą Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-multimedia/embed-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

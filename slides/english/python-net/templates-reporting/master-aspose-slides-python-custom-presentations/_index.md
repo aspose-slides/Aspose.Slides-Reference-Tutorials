@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Python&#58; Automate and Customize Presentation Slides Efficiently"
+title: "Master Aspose.Slides for Python: Automate and Customize Presentation Slides Efficiently"
 description: "Learn how to use Aspose.Slides for Python to automate slide creation, customize backgrounds, add sections, and implement zoom frames for enhanced presentation navigation."
 date: "2025-04-23"
 weight: 1

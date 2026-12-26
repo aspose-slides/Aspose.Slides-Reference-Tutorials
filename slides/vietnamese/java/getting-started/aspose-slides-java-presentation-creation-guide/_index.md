@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo, tùy chỉnh và quản lý các bài thuyết trình PowerPoint theo chương trình bằng Aspose.Slides for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến các tính năng nâng cao."
-"title": "Tạo bài thuyết trình chuyên nghiệp bằng Java với Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Tạo bài thuyết trình chuyên nghiệp bằng Java với Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/java/getting-started/aspose-slides-java-presentation-creation-guide/"
 "weight": 1
 ---

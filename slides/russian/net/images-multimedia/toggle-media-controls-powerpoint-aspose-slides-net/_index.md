@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как переключать элементы управления мультимедиа в презентациях PowerPoint с помощью Aspose.Slides для .NET. Повышайте вовлеченность аудитории и оптимизируйте слайд-шоу."
-"title": "Освоение элементов управления мультимедиа в PowerPoint с помощью Aspose.Slides .NET&#58; Полное руководство"
+"title": "Освоение элементов управления мультимедиа в PowerPoint с помощью Aspose.Slides .NET: Полное руководство"
 "url": "/ru/net/images-multimedia/toggle-media-controls-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

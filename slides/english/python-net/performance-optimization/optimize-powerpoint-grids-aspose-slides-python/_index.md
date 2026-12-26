@@ -1,5 +1,5 @@
 ---
-title: "Optimize PowerPoint Grids with Aspose.Slides Python&#58; A Step-by-Step Guide"
+title: "Optimize PowerPoint Grids with Aspose.Slides Python: A Step-by-Step Guide"
 description: "Learn how to adjust grid properties in PowerPoint using Aspose.Slides for Python. Enhance your slides' visual appeal and presentation flow effortlessly."
 date: "2025-04-23"
 weight: 1

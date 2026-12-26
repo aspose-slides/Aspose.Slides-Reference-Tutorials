@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak uzyskać dostęp i manipulować węzłami SmartArt w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki."
-"title": "Przewodnik Master Aspose.Slides dla dostępu do węzłów SmartArt w .NET&#58;"
+"title": "Przewodnik Master Aspose.Slides dla dostępu do węzłów SmartArt w .NET:"
 "url": "/pl/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

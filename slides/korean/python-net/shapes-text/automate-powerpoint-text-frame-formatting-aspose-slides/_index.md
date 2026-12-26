@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint에서 텍스트 프레임 서식을 자동화하는 방법을 알아보세요. 단계별 가이드를 통해 생산성과 정확성을 향상하세요."
-"title": "Aspose.Slides를 사용하여 PowerPoint 텍스트 프레임 서식 자동화&#58; 포괄적인 Python 가이드"
+"title": "Aspose.Slides를 사용하여 PowerPoint 텍스트 프레임 서식 자동화: 포괄적인 Python 가이드"
 "url": "/ko/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thêm hiệu quả các hình dạng tự động và văn bản vào slide PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này cung cấp hướng dẫn từng bước về cách tự động tạo slide."
-"title": "Làm chủ Aspose.Slides Java&#58; Thêm AutoShape và Văn bản vào Slide PowerPoint"
+"title": "Làm chủ Aspose.Slides Java: Thêm AutoShape và Văn bản vào Slide PowerPoint"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

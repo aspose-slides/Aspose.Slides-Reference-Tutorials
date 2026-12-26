@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come ruotare i titoli degli assi dei grafici in PowerPoint utilizzando Aspose.Slides per .NET. Questa guida fornisce un tutorial passo passo con esempi di codice e applicazioni reali."
-"title": "Ruotare i titoli degli assi del grafico in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Ruotare i titoli degli assi del grafico in PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

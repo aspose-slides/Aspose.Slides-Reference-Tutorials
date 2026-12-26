@@ -1,5 +1,5 @@
 ---
-title: "Access PowerPoint Slides by ID Using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "Access PowerPoint Slides by ID Using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to efficiently access specific slides in a PowerPoint presentation using their unique IDs with Aspose.Slides for Java. Streamline your slide management tasks."
 date: "2025-04-18"
 weight: 1

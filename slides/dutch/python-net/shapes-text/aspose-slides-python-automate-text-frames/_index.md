@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je tekstkaders in dia's kunt automatiseren en aanpassen met Aspose.Slides voor Python. Verbeter je presentaties met functies voor automatisch aanpassen en vormaanpassing."
-"title": "Automatiseer diatekstkaders in Python&#58; Aspose.Slides onder de knie krijgen voor automatisch aanpassen en aanpassen"
+"title": "Automatiseer diatekstkaders in Python: Aspose.Slides onder de knie krijgen voor automatisch aanpassen en aanpassen"
 "url": "/nl/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

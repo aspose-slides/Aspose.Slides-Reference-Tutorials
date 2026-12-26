@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile PowerPoint meta verilerine nasıl erişeceğinizi ve bunları nasıl yöneteceğinizi öğrenin. Bu kılavuz, sunum özelliklerini çıkarmak için adım adım talimatlar ve kod örnekleri sağlar."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint Meta Verilerine Erişim&#58; Bir Geliştiricinin Kılavuzu"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint Meta Verilerine Erişim: Bir Geliştiricinin Kılavuzu"
 "url": "/tr/net/custom-properties-metadata/access-powerpoint-metadata-aspose-slides-dotnet/"
 "weight": 1
 ---

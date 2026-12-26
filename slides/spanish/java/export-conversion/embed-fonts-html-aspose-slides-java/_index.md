@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a incrustar fuentes personalizadas en HTML con Aspose.Slides para Java. Esta guía explica los pasos para mantener la estética de la presentación excluyendo fuentes predeterminadas como Arial."
-"title": "Cómo incrustar fuentes en HTML con Aspose.Slides para Java&#58; guía paso a paso"
+"title": "Cómo incrustar fuentes en HTML con Aspose.Slides para Java: guía paso a paso"
 "url": "/es/java/export-conversion/embed-fonts-html-aspose-slides-java/"
 "weight": 1
 ---

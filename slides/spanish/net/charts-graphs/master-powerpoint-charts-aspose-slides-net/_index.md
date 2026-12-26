@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear gráficos dinámicos de PowerPoint con Aspose.Slides para .NET. Esta guía abarca todo, desde la configuración hasta la personalización."
-"title": "Domine los gráficos de PowerPoint con Aspose.Slides .NET&#58; una guía completa"
+"title": "Domine los gráficos de PowerPoint con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/charts-graphs/master-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

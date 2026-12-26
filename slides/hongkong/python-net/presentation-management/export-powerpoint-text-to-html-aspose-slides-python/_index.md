@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 將 PowerPoint 投影片中的文字有效率地匯出為 HTML。本指南涵蓋設定、實施和實際應用。"
-"title": "如何使用 Aspose.Slides 和 Python 將 PowerPoint 文字匯出為 HTML&#58;逐步指南"
+"title": "如何使用 Aspose.Slides 和 Python 將 PowerPoint 文字匯出為 HTML:逐步指南"
 "url": "/zh-hant/python-net/presentation-management/export-powerpoint-text-to-html-aspose-slides-python/"
 "weight": 1
 ---

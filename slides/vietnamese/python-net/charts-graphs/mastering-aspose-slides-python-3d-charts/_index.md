@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ 3D bằng Aspose.Slides với Python. Hướng dẫn này bao gồm thiết lập, tùy chỉnh biểu đồ, quản lý dữ liệu và nhiều hơn nữa."
-"title": "Làm chủ Aspose.Slides trong Python&#58; Tạo và tùy chỉnh biểu đồ 3D cho bài thuyết trình động"
+"title": "Làm chủ Aspose.Slides trong Python: Tạo và tùy chỉnh biểu đồ 3D cho bài thuyết trình động"
 "url": "/vi/python-net/charts-graphs/mastering-aspose-slides-python-3d-charts/"
 "weight": 1
 ---

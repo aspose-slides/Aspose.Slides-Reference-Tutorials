@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a crear y personalizar gráficos de líneas con marcadores de imagen en presentaciones de PowerPoint con Aspose.Slides para Python. Mejore sus habilidades de visualización de datos sin esfuerzo."
-"title": "Cree gráficos de líneas con marcadores de imagen usando Aspose.Slides para Python&#58; una guía paso a paso"
+"title": "Cree gráficos de líneas con marcadores de imagen usando Aspose.Slides para Python: una guía paso a paso"
 "url": "/es/python-net/charts-graphs/create-line-charts-image-markers-aspose-slides-python/"
 "weight": 1
 ---

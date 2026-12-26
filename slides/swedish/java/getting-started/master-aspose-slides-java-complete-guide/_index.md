@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig bemästra Aspose.Slides för Java, från att skapa presentationer till att lägga till bilder och former. Perfekt för Java-utvecklare som söker robusta lösningar för presentationshantering."
-"title": "Aspose.Slides för Java&#5; Bemästra presentationsskapande och bildhantering i Java-applikationer"
+"title": "Aspose.Slides för Java: Bemästra presentationsskapande och bildhantering i Java-applikationer"
 "url": "/sv/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

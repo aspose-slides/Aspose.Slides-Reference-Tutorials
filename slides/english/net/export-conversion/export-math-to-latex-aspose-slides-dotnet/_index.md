@@ -1,5 +1,5 @@
 ---
-title: "Export Mathematical Expressions to LaTeX Using Aspose.Slides for .NET&#58; A Complete Guide"
+title: "Export Mathematical Expressions to LaTeX Using Aspose.Slides for .NET: A Complete Guide"
 description: "Learn how to efficiently convert complex mathematical expressions into LaTeX using Aspose.Slides for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-15"
 weight: 1

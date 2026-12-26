@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 슬라이드 생성 및 도형 조작을 자동화하는 방법을 알아보세요. 강력한 Java 코드 예제를 통해 프레젠테이션을 간소화하세요."
-"title": "Aspose.Slides for Java&#58; PowerPoint 슬라이드에 도형 추가 및 수정"
+"title": "Aspose.Slides for Java: PowerPoint 슬라이드에 도형 추가 및 수정"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

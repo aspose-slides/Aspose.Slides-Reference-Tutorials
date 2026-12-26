@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python का उपयोग करके PowerPoint प्रस्तुतियों में स्लाइड ट्रांज़िशन को लागू और अनुकूलित करना सीखें। प्रस्तुति गतिशीलता को बढ़ाने के इच्छुक डेवलपर्स के लिए बिल्कुल सही।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके स्लाइड ट्रांज़िशन में महारत हासिल करें&#58; एक संपूर्ण गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके स्लाइड ट्रांज़िशन में महारत हासिल करें: एक संपूर्ण गाइड"
 "url": "/hi/python-net/animations-transitions/mastering-slide-transitions-aspose-slides-python/"
 "weight": 1
 ---

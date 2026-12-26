@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как освоить форматирование текста в таблицах PowerPoint с помощью Aspose.Slides для .NET. Улучшите читаемость и согласованность дизайна с помощью пошаговых руководств."
-"title": "Освойте форматирование текста в таблицах PowerPoint с помощью Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Освойте форматирование текста в таблицах PowerPoint с помощью Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/tables/mastering-text-formatting-powerpoint-tables-aspose-slides-dot-net/"
 "weight": 1
 ---

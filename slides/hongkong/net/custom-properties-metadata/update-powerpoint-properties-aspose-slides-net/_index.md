@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 有效更新 PowerPoint 屬性。透過在簡報中使用一致的元資料來簡化您的工作流程。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 更新 PowerPoint 屬性逐步指南"
+"title": "如何使用 Aspose.Slides for .NET: 更新 PowerPoint 屬性逐步指南"
 "url": "/zh-hant/net/custom-properties-metadata/update-powerpoint-properties-aspose-slides-net/"
 "weight": 1
 ---

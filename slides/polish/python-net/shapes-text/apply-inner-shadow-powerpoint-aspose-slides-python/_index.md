@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Dowiedz się, jak zastosować efekt wewnętrznego cienia do pól tekstowych w programie PowerPoint za pomocą Aspose.Slides dla języka Python. Ulepsz swoje prezentacje łatwo i profesjonalnie."
-"title": "Zastosuj Cień Wewnętrzny w programie PowerPoint za pomocą Aspose.Slides dla języka Python&#58; Kompleksowy przewodnik"
+"title": "Zastosuj Cień Wewnętrzny w programie PowerPoint za pomocą Aspose.Slides dla języka Python: Kompleksowy przewodnik"
 "url": "/pl/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

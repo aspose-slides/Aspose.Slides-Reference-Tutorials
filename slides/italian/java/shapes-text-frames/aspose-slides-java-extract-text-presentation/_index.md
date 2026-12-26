@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Padroneggia l'estrazione di testo dalle presentazioni PowerPoint con Aspose.Slides per Java. Impara a estrarre commenti, testi dalle slide e note in modo efficiente."
-"title": "Estrarre testo dalle presentazioni utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Estrarre testo dalle presentazioni utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-extract-text-presentation/"
 "weight": 1
 ---

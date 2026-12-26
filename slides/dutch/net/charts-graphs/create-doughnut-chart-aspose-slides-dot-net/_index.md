@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u moeiteloos ringdiagrammen in PowerPoint-presentaties kunt maken en aanpassen met Aspose.Slides voor .NET. Verbeter uw visuele datapresentatie met deze uitgebreide handleiding."
-"title": "Een ringdiagram maken in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een ringdiagram maken in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/create-doughnut-chart-aspose-slides-dot-net/"
 "weight": 1
 ---

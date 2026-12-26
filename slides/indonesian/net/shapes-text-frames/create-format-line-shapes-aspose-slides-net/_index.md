@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat, memformat, dan menyimpan bentuk garis di PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup pengaturan, contoh kode, dan aplikasi praktis."
-"title": "Membuat dan Memformat Bentuk Garis di .NET dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Membuat dan Memformat Bentuk Garis di .NET dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/net/shapes-text-frames/create-format-line-shapes-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "学习如何使用 Aspose.Slides for Java 管理目录和创建动态演示文稿。使用强大的演示功能增强您的 Java 项目。"
-"title": "Aspose.Slides Java&#58; 主目录和演示文稿管理"
+"title": "Aspose.Slides Java: 主目录和演示文稿管理"
 "url": "/zh/java/presentation-operations/aspose-slides-java-directory-presentation-management/"
 "weight": 1
 ---

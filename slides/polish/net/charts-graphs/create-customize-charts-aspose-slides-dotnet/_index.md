@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wykresy za pomocą Aspose.Slides dla .NET, w tym wyświetlać procenty jako etykiety danych. Postępuj zgodnie z tym przewodnikiem krok po kroku."
-"title": "Jak tworzyć i dostosowywać wykresy za pomocą Aspose.Slides .NET&#58; Wyświetlanie procentów jako etykiet"
+"title": "Jak tworzyć i dostosowywać wykresy za pomocą Aspose.Slides .NET: Wyświetlanie procentów jako etykiet"
 "url": "/pl/net/charts-graphs/create-customize-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

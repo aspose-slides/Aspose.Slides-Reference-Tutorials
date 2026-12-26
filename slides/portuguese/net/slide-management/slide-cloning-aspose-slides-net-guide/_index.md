@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar a clonagem de slides entre apresentações usando o Aspose.Slides para .NET. Este guia aborda configuração, implementação e aplicações práticas."
-"title": "Como clonar slides no .NET usando Aspose.Slides&#58; um guia passo a passo"
+"title": "Como clonar slides no .NET usando Aspose.Slides: um guia passo a passo"
 "url": "/pt/net/slide-management/slide-cloning-aspose-slides-net-guide/"
 "weight": 1
 ---

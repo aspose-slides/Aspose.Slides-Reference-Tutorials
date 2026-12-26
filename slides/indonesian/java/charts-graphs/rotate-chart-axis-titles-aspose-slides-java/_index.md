@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara memutar judul sumbu grafik di PowerPoint menggunakan Aspose.Slides untuk Java. Tingkatkan keterbacaan dan estetika presentasi Anda dengan panduan langkah demi langkah yang terperinci ini."
-"title": "Cara Memutar Judul Sumbu Bagan di PowerPoint Menggunakan Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Memutar Judul Sumbu Bagan di PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/"
 "weight": 1
 ---

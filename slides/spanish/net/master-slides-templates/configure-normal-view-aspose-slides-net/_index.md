@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a configurar la vista normal en Aspose.Slides .NET, incluyendo los estados de la barra divisoria y los iconos de contorno. Mejore la gestión de sus presentaciones con esta guía detallada."
-"title": "Configuración de la vista normal en Aspose.Slides .NET&#58; una guía completa para presentaciones"
+"title": "Configuración de la vista normal en Aspose.Slides .NET: una guía completa para presentaciones"
 "url": "/es/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

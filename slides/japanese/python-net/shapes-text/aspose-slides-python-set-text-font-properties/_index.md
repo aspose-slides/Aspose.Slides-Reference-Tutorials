@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションの太字、斜体、色などのテキストフォントプロパティを設定する方法を学びます。これらの強力なカスタマイズテクニックで、スライドをさらに魅力的に演出しましょう。"
-"title": "Master Aspose.Slides for Python&#58; PowerPointプレゼンテーションでテキストフォントプロパティを設定する方法"
+"title": "Master Aspose.Slides for Python: PowerPointプレゼンテーションでテキストフォントプロパティを設定する方法"
 "url": "/ja/python-net/shapes-text/aspose-slides-python-set-text-font-properties/"
 "weight": 1
 ---

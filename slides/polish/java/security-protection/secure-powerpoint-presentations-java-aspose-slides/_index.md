@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak zabezpieczyć prezentacje PowerPoint za pomocą Java i Aspose.Slides, w tym zarządzanie katalogami i szyfrowanie haseł. Idealne do ochrony poufnych danych."
-"title": "Bezpieczne prezentacje PowerPoint w Java&#58; Zarządzanie katalogami i szyfrowanie haseł za pomocą Aspose.Slides"
+"title": "Bezpieczne prezentacje PowerPoint w Java: Zarządzanie katalogami i szyfrowanie haseł za pomocą Aspose.Slides"
 "url": "/pl/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

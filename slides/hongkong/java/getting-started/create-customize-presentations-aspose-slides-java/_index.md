@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 有效地建立、自訂和自動化簡報。開始設定、形狀、文字效果等。"
-"title": "使用 Aspose.Slides for Java&#58; 建立和自訂簡報初學者指南"
+"title": "使用 Aspose.Slides for Java: 建立和自訂簡報初學者指南"
 "url": "/zh-hant/java/getting-started/create-customize-presentations-aspose-slides-java/"
 "weight": 1
 ---

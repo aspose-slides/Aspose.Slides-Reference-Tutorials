@@ -1,5 +1,5 @@
 ---
-title: "Add Scatter Charts to Presentations Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "Add Scatter Charts to Presentations Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to enhance your presentations with scatter charts using Aspose.Slides for .NET. Follow this comprehensive guide to create and customize charts effectively."
 date: "2025-04-15"
 weight: 1

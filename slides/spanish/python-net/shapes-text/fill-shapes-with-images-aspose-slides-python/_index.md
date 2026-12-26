@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprende a rellenar formas con imágenes en presentaciones de PowerPoint con Aspose.Slides para Python. Mejora tus diapositivas con este tutorial paso a paso."
-"title": "Cómo rellenar formas con imágenes en PowerPoint con Aspose.Slides para Python&#58; guía paso a paso"
+"title": "Cómo rellenar formas con imágenes en PowerPoint con Aspose.Slides para Python: guía paso a paso"
 "url": "/es/python-net/shapes-text/fill-shapes-with-images-aspose-slides-python/"
 "weight": 1
 ---

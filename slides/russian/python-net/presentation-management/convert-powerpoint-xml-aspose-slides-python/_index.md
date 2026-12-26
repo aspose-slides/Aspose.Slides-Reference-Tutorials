@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как преобразовать презентации PowerPoint в формат XML с помощью Aspose.Slides для Python. Это руководство охватывает настройку, преобразование и манипуляцию слайдами с примерами кода."
-"title": "Конвертируйте PowerPoint в XML с помощью Aspose.Slides в Python&#58; Полное руководство"
+"title": "Конвертируйте PowerPoint в XML с помощью Aspose.Slides в Python: Полное руководство"
 "url": "/ru/python-net/presentation-management/convert-powerpoint-xml-aspose-slides-python/"
 "weight": 1
 ---

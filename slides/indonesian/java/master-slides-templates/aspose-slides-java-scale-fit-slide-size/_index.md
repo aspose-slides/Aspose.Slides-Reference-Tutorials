@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengatur ukuran slide menggunakan fitur Scale Fit di Aspose.Slides untuk Java. Panduan ini mencakup integrasi, penyesuaian, dan aplikasi praktis."
-"title": "Menguasai Ukuran Slide dan Skala yang Sesuai di Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Menguasai Ukuran Slide dan Skala yang Sesuai di Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/master-slides-templates/aspose-slides-java-scale-fit-slide-size/"
 "weight": 1
 ---

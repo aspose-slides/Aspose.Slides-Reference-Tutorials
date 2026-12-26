@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "掌握使用 Aspose.Slides for Java 將 SVG 影像轉換為可編輯形狀的方法。透過程式碼範例和優化技巧逐步學習。"
-"title": "在 Aspose.Slides Java 中將 SVG 轉換為形狀&#58;完整指南"
+"title": "在 Aspose.Slides Java 中將 SVG 轉換為形狀:完整指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

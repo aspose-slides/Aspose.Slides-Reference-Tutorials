@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment automatiser les présentations PowerPoint avec Aspose.Slides pour .NET, gagner du temps et garantir la cohérence au sein de votre organisation."
-"title": "Automatiser la création de présentations PowerPoint avec Aspose.Slides pour .NET &#58; un guide étape par étape"
+"title": "Automatiser la création de présentations PowerPoint avec Aspose.Slides pour .NET: un guide étape par étape"
 "url": "/fr/net/vba-macros-automation/automate-presentation-creation-aspose-slides-net/"
 "weight": 1
 ---

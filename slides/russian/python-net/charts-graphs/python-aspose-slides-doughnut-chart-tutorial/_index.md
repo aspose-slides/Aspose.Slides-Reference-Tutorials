@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как создавать кольцевые диаграммы с помощью Python и Aspose.Slides. Это пошаговое руководство охватывает настройку, настройку и лучшие практики для улучшения ваших презентаций."
-"title": "Как создать кольцевые диаграммы в Python с помощью Aspose.Slides&#58; Пошаговое руководство"
+"title": "Как создать кольцевые диаграммы в Python с помощью Aspose.Slides: Пошаговое руководство"
 "url": "/ru/python-net/charts-graphs/python-aspose-slides-doughnut-chart-tutorial/"
 "weight": 1
 ---

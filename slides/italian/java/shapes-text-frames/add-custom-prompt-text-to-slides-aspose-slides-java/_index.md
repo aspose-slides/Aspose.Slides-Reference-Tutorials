@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come automatizzare l'aggiunta di testo personalizzato alle diapositive di PowerPoint utilizzando Aspose.Slides per Java. Semplifica gli aggiornamenti delle tue presentazioni con questa guida completa."
-"title": "Aggiungere testo di richiesta personalizzato alle diapositive di PowerPoint utilizzando Aspose.Slides Java&#58; una guida passo passo"
+"title": "Aggiungere testo di richiesta personalizzato alle diapositive di PowerPoint utilizzando Aspose.Slides Java: una guida passo passo"
 "url": "/it/java/shapes-text-frames/add-custom-prompt-text-to-slides-aspose-slides-java/"
 "weight": 1
 ---

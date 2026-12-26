@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe u diagramlegenda's en verticale assen in PowerPoint kunt aanpassen met Aspose.Slides voor Python. Verbeter uw presentaties met op maat gemaakte datavisualisaties."
-"title": "Pas PowerPoint-grafieken aan met Aspose.Slides voor Python&#58; Tailor Legends en Axes"
+"title": "Pas PowerPoint-grafieken aan met Aspose.Slides voor Python: Tailor Legends en Axes"
 "url": "/nl/python-net/charts-graphs/customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

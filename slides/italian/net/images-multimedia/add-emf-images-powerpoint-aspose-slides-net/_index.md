@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come integrare perfettamente le immagini EMF, inclusi i formati compressi, nelle tue presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Migliora le tue presentazioni digitali con immagini di alta qualità."
-"title": "Come aggiungere immagini EMF a PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come aggiungere immagini EMF a PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/images-multimedia/add-emf-images-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

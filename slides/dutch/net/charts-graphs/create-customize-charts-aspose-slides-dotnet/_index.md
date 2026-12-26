@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u grafieken kunt maken en aanpassen met Aspose.Slides voor .NET, inclusief het weergeven van percentages als gegevenslabels. Volg deze stapsgewijze handleiding."
-"title": "Hoe u grafieken kunt maken en aanpassen met Aspose.Slides .NET&#58; percentages weergeven als labels"
+"title": "Hoe u grafieken kunt maken en aanpassen met Aspose.Slides .NET: percentages weergeven als labels"
 "url": "/nl/net/charts-graphs/create-customize-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

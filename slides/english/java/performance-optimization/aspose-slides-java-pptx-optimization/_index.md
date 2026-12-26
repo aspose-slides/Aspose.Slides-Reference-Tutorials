@@ -1,5 +1,5 @@
 ---
-title: "Optimize PPTX Files Using Aspose.Slides for Java&#58; A Complete Guide to Performance Optimization"
+title: "Optimize PPTX Files Using Aspose.Slides for Java: A Complete Guide to Performance Optimization"
 description: "Learn how to optimize PPTX files efficiently using Aspose.Slides for Java. This guide covers setup, configuration options, and saving presentations with improved performance."
 date: "2025-04-17"
 weight: 1

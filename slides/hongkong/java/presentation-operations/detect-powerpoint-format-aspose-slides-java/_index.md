@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 偵測和管理各種 PowerPoint 格式。確保相容性並簡化您的文件處理流程。"
-"title": "使用 Java 中的 Aspose.Slides 偵測 PowerPoint 格式&#58;開發者指南"
+"title": "使用 Java 中的 Aspose.Slides 偵測 PowerPoint 格式:開發者指南"
 "url": "/zh-hant/java/presentation-operations/detect-powerpoint-format-aspose-slides-java/"
 "weight": 1
 ---

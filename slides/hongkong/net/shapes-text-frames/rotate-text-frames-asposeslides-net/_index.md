@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 旋轉 PowerPoint 簡報中的文字方塊。本指南涵蓋設定、實施和最佳實務。"
-"title": "使用 Aspose.Slides .NET 在 PowerPoint 中旋轉文字方塊&#58;逐步指南"
+"title": "使用 Aspose.Slides .NET 在 PowerPoint 中旋轉文字方塊:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

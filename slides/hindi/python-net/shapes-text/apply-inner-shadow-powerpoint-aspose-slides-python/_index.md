@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python के साथ PowerPoint में टेक्स्ट बॉक्स पर इनर शैडो इफ़ेक्ट लागू करना सीखें। अपनी प्रस्तुतियों को आसानी से और पेशेवर तरीके से बेहतर बनाएँ।"
-"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में इनर शैडो लागू करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में इनर शैडो लागू करें: एक व्यापक गाइड"
 "url": "/hi/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

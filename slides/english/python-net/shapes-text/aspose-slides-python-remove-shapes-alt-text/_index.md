@@ -1,5 +1,5 @@
 ---
-title: "How to Remove Shapes by Alt Text Using Aspose.Slides for Python&#58; A Complete Guide"
+title: "How to Remove Shapes by Alt Text Using Aspose.Slides for Python: A Complete Guide"
 description: "Learn how to dynamically remove shapes from PowerPoint slides using alternative text with Aspose.Slides for Python. Streamline your presentations efficiently."
 date: "2025-04-23"
 weight: 1

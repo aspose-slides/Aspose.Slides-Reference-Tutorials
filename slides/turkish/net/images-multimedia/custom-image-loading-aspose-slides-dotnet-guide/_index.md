@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET sunumlarında görsel bütünlüğü ve performansı garanti altına alarak görüntü yüklemeyi nasıl özelleştireceğinizi öğrenin. Görüntüleri etkili bir şekilde yönetmek için en iyi uygulamaları keşfedin."
-"title": "Aspose.Slides for .NET ile Özel Görüntü Yükleme&#58; Sunum Görüntülerini Yönetmeye Yönelik Kapsamlı Kılavuz"
+"title": "Aspose.Slides for .NET ile Özel Görüntü Yükleme: Sunum Görüntülerini Yönetmeye Yönelik Kapsamlı Kılavuz"
 "url": "/tr/net/images-multimedia/custom-image-loading-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

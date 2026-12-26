@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je dynamische audio fade-in- en fade-outeffecten toevoegt aan PowerPoint-presentaties met Aspose.Slides voor Python. Deze handleiding behandelt alles van installatie tot implementatie."
-"title": "Verbeter PowerPoint-presentaties&#58; voeg audio-in- en -uitfaden toe met Aspose.Slides voor Python"
+"title": "Verbeter PowerPoint-presentaties: voeg audio-in- en -uitfaden toe met Aspose.Slides voor Python"
 "url": "/nl/python-net/images-multimedia/add-audio-fade-python-powerpoint-asposeslides/"
 "weight": 1
 ---

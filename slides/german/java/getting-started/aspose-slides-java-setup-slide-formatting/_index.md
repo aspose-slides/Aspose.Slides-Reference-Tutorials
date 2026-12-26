@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie Aspose.Slides für Java einrichten, um Dokumentverzeichnisse zu verwalten, Präsentationen zu initialisieren und Folien effizient zu formatieren. Optimieren Sie Ihren Präsentationserstellungsprozess."
-"title": "Aspose.Slides Java-Tutorial&#58; Einrichtung, Folienformatierung und Dokumentenverwaltung"
+"title": "Aspose.Slides Java-Tutorial: Einrichtung, Folienformatierung und Dokumentenverwaltung"
 "url": "/de/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

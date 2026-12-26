@@ -1,5 +1,5 @@
 ---
-title: "Enhancing PowerPoint Charts&#58; Font & Axis Customization with Aspose.Slides for Java"
+title: "Enhancing PowerPoint Charts: Font & Axis Customization with Aspose.Slides for Java"
 description: "Learn how to enhance PowerPoint charts using Aspose.Slides for Java by adjusting font sizes and configuring axis values. Improve readability and data representation in your presentations."
 date: "2025-04-17"
 weight: 1

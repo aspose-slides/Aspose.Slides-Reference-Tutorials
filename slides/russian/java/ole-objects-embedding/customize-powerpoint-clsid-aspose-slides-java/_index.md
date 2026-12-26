@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как настроить презентации PowerPoint, установив пользовательский CLSID с помощью Aspose.Slides для Java. Следуйте этому руководству, чтобы улучшить управление презентациями и интеграцию."
-"title": "Как задать пользовательский CLSID в PowerPoint с помощью Aspose.Slides для Java&#58; Подробное руководство"
+"title": "Как задать пользовательский CLSID в PowerPoint с помощью Aspose.Slides для Java: Подробное руководство"
 "url": "/ru/java/ole-objects-embedding/customize-powerpoint-clsid-aspose-slides-java/"
 "weight": 1
 ---

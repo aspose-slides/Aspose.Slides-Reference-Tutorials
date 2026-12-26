@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengintegrasikan grafik vektor yang dapat diskalakan (SVG) dengan lancar ke dalam presentasi PowerPoint Anda menggunakan Aspose.Slides for .NET. Tingkatkan daya tarik visual dengan gambar berkualitas tinggi yang dapat diskalakan."
-"title": "Cara Memasukkan SVG ke PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Memasukkan SVG ke PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/images-multimedia/insert-svg-into-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

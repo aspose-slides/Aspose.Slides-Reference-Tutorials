@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come creare, personalizzare e gestire le presentazioni di PowerPoint a livello di codice utilizzando Aspose.Slides per Java. Questa guida copre tutto, dalla configurazione alle funzionalità avanzate."
-"title": "Creazione di presentazioni in Java con Aspose.Slides&#58; una guida passo passo"
+"title": "Creazione di presentazioni in Java con Aspose.Slides: una guida passo passo"
 "url": "/it/java/getting-started/aspose-slides-java-presentation-creation-guide/"
 "weight": 1
 ---

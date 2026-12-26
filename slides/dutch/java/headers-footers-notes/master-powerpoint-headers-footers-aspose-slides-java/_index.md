@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u kopteksten, voetteksten, dianummers en datums in PowerPoint-presentaties efficiënt kunt beheren met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding."
-"title": "PowerPoint-kopteksten en -voetteksten onder de knie krijgen met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "PowerPoint-kopteksten en -voetteksten onder de knie krijgen met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/headers-footers-notes/master-powerpoint-headers-footers-aspose-slides-java/"
 "weight": 1
 ---

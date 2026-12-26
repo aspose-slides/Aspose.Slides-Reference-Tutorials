@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt automatiseren en stroomlijnen door SmartArt-afbeeldingen te wijzigen met de krachtige Aspose.Slides .NET-bibliotheek."
-"title": "Automatiseren van PowerPoint SmartArt-wijziging met Aspose.Slides .NET&#58; een complete handleiding"
+"title": "Automatiseren van PowerPoint SmartArt-wijziging met Aspose.Slides .NET: een complete handleiding"
 "url": "/nl/net/smart-art-diagrams/master-powerpoint-smartart-aspose-slides-net/"
 "weight": 1
 ---

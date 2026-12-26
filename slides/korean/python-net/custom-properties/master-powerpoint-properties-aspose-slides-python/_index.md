@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint 문서 속성을 관리하고 사용자 지정하는 방법을 알아보세요. 이 가이드에서는 메타데이터를 효율적으로 읽고, 수정하고, 저장하는 방법을 다룹니다."
-"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 속성 마스터하기&#58; 포괄적인 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 속성 마스터하기: 포괄적인 가이드"
 "url": "/ko/python-net/custom-properties/master-powerpoint-properties-aspose-slides-python/"
 "weight": 1
 ---

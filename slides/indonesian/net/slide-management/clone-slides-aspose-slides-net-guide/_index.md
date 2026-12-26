@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengkloning slide dalam presentasi yang sama menggunakan Aspose.Slides for .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Mengkloning Slide di PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Cara Mengkloning Slide di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/slide-management/clone-slides-aspose-slides-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come integrare i dati di Excel nelle tue presentazioni PowerPoint utilizzando Aspose.Slides per Python. Crea grafici dinamici collegati a cartelle di lavoro esterne e migliora la presentazione dei tuoi dati."
-"title": "Crea grafici di cartelle di lavoro esterne in PowerPoint con Aspose.Slides per Python&#58; una guida completa"
+"title": "Crea grafici di cartelle di lavoro esterne in PowerPoint con Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/charts-graphs/aspose-slides-python-external-workbook-charts-powerpoint/"
 "weight": 1
 ---

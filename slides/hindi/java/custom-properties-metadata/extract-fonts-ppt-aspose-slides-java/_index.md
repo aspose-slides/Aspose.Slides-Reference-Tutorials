@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों से फ़ॉन्ट को कुशलतापूर्वक निकालने का तरीका जानें। यह मार्गदर्शिका फ़ाइलों को लोड करना, फ़ॉन्ट डेटा निकालना और व्यावहारिक अनुप्रयोगों को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint से फ़ॉन्ट निकालें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint से फ़ॉन्ट निकालें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

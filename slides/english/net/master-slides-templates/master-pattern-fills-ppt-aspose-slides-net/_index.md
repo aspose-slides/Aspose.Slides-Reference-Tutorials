@@ -1,5 +1,5 @@
 ---
-title: "Master Pattern Fills in PowerPoint Using Aspose.Slides .NET&#58; A Comprehensive Guide for Developers and Designers"
+title: "Master Pattern Fills in PowerPoint Using Aspose.Slides .NET: A Comprehensive Guide for Developers and Designers"
 description: "Learn how to enhance your PowerPoint presentations by filling shapes with custom patterns using Aspose.Slides for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-16"
 weight: 1

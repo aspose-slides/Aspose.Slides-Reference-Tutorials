@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak dynamicznie aktualizować dane wykresu w prezentacjach PowerPoint za pomocą Aspose.Slides .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby zapewnić bezproblemową integrację."
-"title": "Jak ustawić zakres danych na wykresie za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Jak ustawić zakres danych na wykresie za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/set-data-range-chart-aspose-slides-net/"
 "weight": 1
 ---

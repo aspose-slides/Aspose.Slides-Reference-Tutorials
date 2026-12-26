@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "เรียนรู้วิธีการเพิ่มและดึงข้อมูลมิติเค้าโครงแผนภูมิโดยใช้โปรแกรม Aspose.Slides สำหรับ Python เพิ่มประสิทธิภาพการนำเสนอของคุณด้วยแผนภูมิแบบไดนามิก"
-"title": "มาสเตอร์ Aspose.Slides สำหรับ Python&#58; เพิ่มและดึงข้อมูลมิติเค้าโครงแผนภูมิ"
+"title": "มาสเตอร์ Aspose.Slides สำหรับ Python: เพิ่มและดึงข้อมูลมิติเค้าโครงแผนภูมิ"
 "url": "/th/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

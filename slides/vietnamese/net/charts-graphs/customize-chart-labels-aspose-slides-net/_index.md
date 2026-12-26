@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tùy chỉnh nhãn biểu đồ dễ dàng trong bản trình bày PowerPoint của bạn bằng Aspose.Slides cho .NET. Hướng dẫn toàn diện này bao gồm mọi thứ từ thiết lập đến tùy chỉnh nâng cao."
-"title": "Tùy chỉnh nhãn biểu đồ PowerPoint bằng Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Tùy chỉnh nhãn biểu đồ PowerPoint bằng Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/customize-chart-labels-aspose-slides-net/"
 "weight": 1
 ---

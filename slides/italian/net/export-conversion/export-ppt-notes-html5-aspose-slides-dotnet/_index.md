@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come esportare presentazioni e note da PowerPoint in HTML5 utilizzando Aspose.Slides per .NET. Padroneggia i passaggi per migliorare l'accessibilità su tutte le piattaforme."
-"title": "Esportare note di PowerPoint in HTML5 con Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Esportare note di PowerPoint in HTML5 con Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/export-conversion/export-ppt-notes-html5-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara mengotomatiskan pembuatan bagan menggunakan Aspose.Slides untuk Python. Panduan ini mencakup penginstalan, pembuatan bagan kolom berkelompok, validasi tata letak, dan pengambilan dimensi area plot."
-"title": "Otomatiskan Pembuatan Bagan dengan Aspose.Slides di Python&#58; Panduan Lengkap untuk Membuat dan Memvalidasi Bagan"
+"title": "Otomatiskan Pembuatan Bagan dengan Aspose.Slides di Python: Panduan Lengkap untuk Membuat dan Memvalidasi Bagan"
 "url": "/id/python-net/charts-graphs/aspose-slides-python-chart-automation/"
 "weight": 1
 ---

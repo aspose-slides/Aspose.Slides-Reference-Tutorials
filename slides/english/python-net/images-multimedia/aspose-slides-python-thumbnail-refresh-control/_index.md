@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Python&#58; Efficiently Control Thumbnail Refresh in PowerPoint Presentations"
+title: "Master Aspose.Slides Python: Efficiently Control Thumbnail Refresh in PowerPoint Presentations"
 description: "Learn how to control thumbnail refreshes in PowerPoint presentations using Aspose.Slides for Python, optimizing performance and resource usage."
 date: "2025-04-23"
 weight: 1

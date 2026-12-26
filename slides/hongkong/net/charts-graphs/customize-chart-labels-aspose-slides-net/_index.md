@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 輕鬆自訂 PowerPoint 簡報中的圖表標籤。本綜合指南涵蓋了從設定到高級自訂的所有內容。"
-"title": "使用 Aspose.Slides .NET&#58; 自訂 PowerPoint 圖表標籤綜合指南"
+"title": "使用 Aspose.Slides .NET: 自訂 PowerPoint 圖表標籤綜合指南"
 "url": "/zh-hant/net/charts-graphs/customize-chart-labels-aspose-slides-net/"
 "weight": 1
 ---

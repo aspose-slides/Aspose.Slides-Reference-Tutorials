@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को XML प्रारूप में कैसे परिवर्तित किया जाए। यह गाइड कोड उदाहरणों के साथ सेटअप, रूपांतरण और स्लाइड हेरफेर को कवर करता है।"
-"title": "पायथन में Aspose.Slides का उपयोग करके PowerPoint को XML में बदलें&#58; एक व्यापक गाइड"
+"title": "पायथन में Aspose.Slides का उपयोग करके PowerPoint को XML में बदलें: एक व्यापक गाइड"
 "url": "/hi/python-net/presentation-management/convert-powerpoint-xml-aspose-slides-python/"
 "weight": 1
 ---

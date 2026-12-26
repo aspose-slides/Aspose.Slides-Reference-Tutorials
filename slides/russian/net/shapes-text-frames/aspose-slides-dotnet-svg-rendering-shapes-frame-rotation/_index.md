@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как преобразовывать фигуры презентации в масштабируемую векторную графику (SVG) с помощью Aspose.Slides .NET, сохраняя размер кадра и поворот для создания высококачественных презентаций."
-"title": "Отрисовка фигур в SVG в Aspose.Slides .NET&#58; Руководство по размеру кадра и повороту"
+"title": "Отрисовка фигур в SVG в Aspose.Slides .NET: Руководство по размеру кадра и повороту"
 "url": "/ru/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Bu adım adım kılavuzla Aspose.Slides for Java kullanarak PowerPoint sunumları oluşturmayı, erişmeyi ve değiştirmeyi öğrenin. Rapor oluşturma veya iş panolarını otomatikleştirmek için mükemmeldir."
-"title": "Aspose.Slides Java&#58;da Ustalaşma Sunumları Etkili Şekilde Oluşturma ve Geliştirme"
+"title": "Aspose.Slides Java:da Ustalaşma Sunumları Etkili Şekilde Oluşturma ve Geliştirme"
 "url": "/tr/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

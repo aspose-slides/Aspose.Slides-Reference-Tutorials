@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menerapkan efek bevel pada bentuk di PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini untuk menyempurnakan slide Anda."
-"title": "Meningkatkan Presentasi PowerPoint dengan Aspose.Slides .NET&#58; Menerapkan Efek Bevel ke Bentuk"
+"title": "Meningkatkan Presentasi PowerPoint dengan Aspose.Slides .NET: Menerapkan Efek Bevel ke Bentuk"
 "url": "/id/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

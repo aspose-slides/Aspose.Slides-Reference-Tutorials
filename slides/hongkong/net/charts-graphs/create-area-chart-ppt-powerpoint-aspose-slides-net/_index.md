@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立和驗證面積圖。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中建立面積圖&#58;綜合指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中建立面積圖:綜合指南"
 "url": "/zh-hant/net/charts-graphs/create-area-chart-ppt-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

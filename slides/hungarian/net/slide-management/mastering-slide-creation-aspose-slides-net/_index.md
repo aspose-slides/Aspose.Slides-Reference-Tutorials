@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tanuld meg, hogyan adhatsz hozzá és szabhatsz testre hatékonyan szöveget a diákon az Aspose.Slides for .NET segítségével, hogyan teheted még jobbá prezentációidat, miközben időt takarítasz meg."
-"title": "Diakészítés elsajátítása&#50; Szöveg hozzáadása és testreszabása .NET diákban az Aspose.Slides for .NET segítségével"
+"title": "Diakészítés elsajátítása: Szöveg hozzáadása és testreszabása .NET diákban az Aspose.Slides for .NET segítségével"
 "url": "/hu/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

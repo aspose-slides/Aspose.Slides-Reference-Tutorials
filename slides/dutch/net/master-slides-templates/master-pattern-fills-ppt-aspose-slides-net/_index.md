@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt verbeteren door vormen te vullen met aangepaste patronen met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Meesterpatroonvullingen in PowerPoint met Aspose.Slides .NET&#58; een uitgebreide handleiding voor ontwikkelaars en ontwerpers"
+"title": "Meesterpatroonvullingen in PowerPoint met Aspose.Slides .NET: een uitgebreide handleiding voor ontwikkelaars en ontwerpers"
 "url": "/nl/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

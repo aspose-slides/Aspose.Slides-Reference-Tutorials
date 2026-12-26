@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách nhúng tệp Excel vào slide PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này hướng dẫn bạn thực hiện quy trình, giúp bài thuyết trình của bạn có tính tương tác và dựa trên dữ liệu."
-"title": "Nhúng Excel dưới dạng Đối tượng OLE trong PowerPoint bằng Python&#58; Hướng dẫn toàn diện"
+"title": "Nhúng Excel dưới dạng Đối tượng OLE trong PowerPoint bằng Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/ole-objects-embedding/embed-excel-ole-object-powerpoint-python/"
 "weight": 1
 ---

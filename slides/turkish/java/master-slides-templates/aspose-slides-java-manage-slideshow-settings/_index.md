@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Java'da Aspose.Slides ile slayt gösterisi ayarlarını yönetmeyi öğrenin. Slayt zamanlamalarını yapılandırın, slaytları klonlayın, görüntüleme aralıklarını ayarlayın ve sunumları etkili bir şekilde kaydedin."
-"title": "Master Aspose.Slides for Java&#58; Slayt Gösterisi Ayarlarını ve Şablonlarını Verimli Şekilde Yönetin"
+"title": "Master Aspose.Slides for Java: Slayt Gösterisi Ayarlarını ve Şablonlarını Verimli Şekilde Yönetin"
 "url": "/tr/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

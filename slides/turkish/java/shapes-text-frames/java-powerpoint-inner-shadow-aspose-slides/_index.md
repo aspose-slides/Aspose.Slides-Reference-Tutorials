@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki metne iç gölge efektinin nasıl uygulanacağını öğrenin. Bu kapsamlı kılavuzla slaytlarınızın görsel çekiciliğini artırın."
-"title": "Java PowerPoint&#58; Aspose.Slides Kullanarak İç Gölge Efekti Uygula"
+"title": "Java PowerPoint: Aspose.Slides Kullanarak İç Gölge Efekti Uygula"
 "url": "/tr/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

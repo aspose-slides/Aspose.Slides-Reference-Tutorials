@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides kullanarak Java slaytlarına içerik, grafik, tablo ve metin yer tutucularının nasıl ekleneceğini öğrenin. Bu kılavuz kurulumu, kod örneklerini ve en iyi uygulamaları kapsar."
-"title": "Aspose.Slides&#58; ile Java Slaytlarına Yer Tutucular Ekleyin Geliştiriciler İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides: ile Java Slaytlarına Yer Tutucular Ekleyin Geliştiriciler İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

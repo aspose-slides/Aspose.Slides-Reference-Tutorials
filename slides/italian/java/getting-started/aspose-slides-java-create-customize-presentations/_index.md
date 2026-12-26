@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come creare e personalizzare presentazioni a livello di codice con Aspose.Slides per Java. Impara ad aggiungere forme, formattare e salvare il tuo lavoro in modo efficiente."
-"title": "Aspose.Slides Java&#58; crea e personalizza presentazioni facilmente"
+"title": "Aspose.Slides Java: crea e personalizza presentazioni facilmente"
 "url": "/it/java/getting-started/aspose-slides-java-create-customize-presentations/"
 "weight": 1
 ---

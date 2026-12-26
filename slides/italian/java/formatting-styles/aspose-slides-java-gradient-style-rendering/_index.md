@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come visualizzare gli stili sfumati nelle presentazioni di PowerPoint con Aspose.Slides per Java. Questa guida illustra le tecniche di configurazione, implementazione e ottimizzazione."
-"title": "Rendering in stile sfumato in PowerPoint con Aspose.Slides per Java&#58; una guida completa"
+"title": "Rendering in stile sfumato in PowerPoint con Aspose.Slides per Java: una guida completa"
 "url": "/it/java/formatting-styles/aspose-slides-java-gradient-style-rendering/"
 "weight": 1
 ---

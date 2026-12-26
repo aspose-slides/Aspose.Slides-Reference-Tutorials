@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menerapkan format bentuk SVG kustom di Java menggunakan Aspose.Slides untuk kontrol yang tepat atas desain presentasi. Sempurnakan aplikasi Java Anda dengan panduan lengkap ini."
-"title": "Pemformatan Bentuk SVG Kustom di Java Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Pemformatan Bentuk SVG Kustom di Java Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

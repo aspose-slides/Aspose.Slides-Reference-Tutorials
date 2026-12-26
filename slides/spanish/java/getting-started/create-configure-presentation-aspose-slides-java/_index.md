@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a crear y configurar presentaciones programáticamente con Aspose.Slides para Java. Esta guía abarca la configuración, la creación de gráficos y las prácticas recomendadas."
-"title": "Cómo crear y configurar presentaciones con Aspose.Slides Java&#58; guía paso a paso"
+"title": "Cómo crear y configurar presentaciones con Aspose.Slides Java: guía paso a paso"
 "url": "/es/java/getting-started/create-configure-presentation-aspose-slides-java/"
 "weight": 1
 ---

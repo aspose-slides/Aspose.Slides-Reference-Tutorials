@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a automatizar tareas de PowerPoint con Aspose.Slides .NET. Cree directorios y presentaciones, y añada formas con efectos de sombra fácilmente."
-"title": "Automatice la creación de PowerPoint con Aspose.Slides .NET&#58; directorios, presentaciones y formas con sombras"
+"title": "Automatice la creación de PowerPoint con Aspose.Slides .NET: directorios, presentaciones y formas con sombras"
 "url": "/es/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

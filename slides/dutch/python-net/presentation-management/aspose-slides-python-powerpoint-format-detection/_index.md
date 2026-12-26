@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-bestandsindelingen kunt detecteren met Aspose.Slides in Python. Deze tutorial behandelt de installatie, implementatie en praktische toepassingen."
-"title": "PowerPoint-bestandsindelingen detecteren met Aspose.Slides in Python&#58; een complete gids voor presentatiebeheer"
+"title": "PowerPoint-bestandsindelingen detecteren met Aspose.Slides in Python: een complete gids voor presentatiebeheer"
 "url": "/nl/python-net/presentation-management/aspose-slides-python-powerpoint-format-detection/"
 "weight": 1
 ---

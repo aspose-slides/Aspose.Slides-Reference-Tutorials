@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à créer des graphiques à secteurs dynamiques avec des étiquettes personnalisées avec Aspose.Slides pour Java. Améliorez vos compétences en présentation grâce à notre guide étape par étape."
-"title": "Maîtriser les graphiques à secteurs en Java avec Aspose.Slides &#58; un guide complet"
+"title": "Maîtriser les graphiques à secteurs en Java avec Aspose.Slides: un guide complet"
 "url": "/fr/java/charts-graphs/master-pie-charts-aspose-slides-java/"
 "weight": 1
 ---

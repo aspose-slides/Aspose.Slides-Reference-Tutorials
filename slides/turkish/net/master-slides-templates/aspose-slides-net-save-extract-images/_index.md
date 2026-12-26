@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak sunumları etkili bir şekilde nasıl kaydedeceğinizi ve görüntüleri nasıl çıkaracağınızı öğrenin. Güçlü, otomatik sunum yönetimiyle iş akışınızı geliştirin."
-"title": "Aspose.Slides for .NET ile Ana Sunum Yönetimi&#58; PowerPoint Dosyalarından Görüntüleri Kaydedin ve Çıkarın"
+"title": "Aspose.Slides for .NET ile Ana Sunum Yönetimi: PowerPoint Dosyalarından Görüntüleri Kaydedin ve Çıkarın"
 "url": "/tr/net/master-slides-templates/aspose-slides-net-save-extract-images/"
 "weight": 1
 ---

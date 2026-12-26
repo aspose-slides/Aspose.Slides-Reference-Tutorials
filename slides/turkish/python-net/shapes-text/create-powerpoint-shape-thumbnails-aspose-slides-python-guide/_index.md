@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint slaytlarında doğru şekil küçük resimlerinin nasıl oluşturulacağını öğrenin. Otomatik sunumlar ve görsel özetler için mükemmeldir."
-"title": "Aspose.Slides'ı Python'da Kullanarak PowerPoint Şekil Küçük Resimleri Oluşturun&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides'ı Python'da Kullanarak PowerPoint Şekil Küçük Resimleri Oluşturun: Adım Adım Kılavuz"
 "url": "/tr/python-net/shapes-text/create-powerpoint-shape-thumbnails-aspose-slides-python-guide/"
 "weight": 1
 ---

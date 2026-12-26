@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak nastavit Aspose.Slides pro Javu pro správu adresářů dokumentů, inicializaci prezentací a efektivní formátování snímků. Zjednodušte proces vytváření prezentací."
-"title": "Tutoriál k Aspose.Slides v Javě&#58; Nastavení, formátování snímků a správa dokumentů"
+"title": "Tutoriál k Aspose.Slides v Javě: Nastavení, formátování snímků a správa dokumentů"
 "url": "/cs/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

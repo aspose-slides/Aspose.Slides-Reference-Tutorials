@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tự động tạo biểu đồ bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cài đặt, tạo biểu đồ cột nhóm, xác thực bố cục và truy xuất kích thước vùng vẽ."
-"title": "Tự động tạo biểu đồ với Aspose.Slides trong Python&#58; Hướng dẫn đầy đủ về cách tạo và xác thực biểu đồ"
+"title": "Tự động tạo biểu đồ với Aspose.Slides trong Python: Hướng dẫn đầy đủ về cách tạo và xác thực biểu đồ"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-chart-automation/"
 "weight": 1
 ---

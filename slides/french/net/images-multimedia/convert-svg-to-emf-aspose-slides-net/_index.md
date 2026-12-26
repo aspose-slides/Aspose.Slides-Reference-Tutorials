@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment convertir efficacement des fichiers SVG au format EMF avec Aspose.Slides pour .NET. Ce guide explique comment lire, convertir et optimiser le contenu SVG dans vos applications .NET."
-"title": "Guide étape par étape &#58; Conversion de fichiers SVG en EMF avec Aspose.Slides pour .NET"
+"title": "Guide étape par étape: Conversion de fichiers SVG en EMF avec Aspose.Slides pour .NET"
 "url": "/fr/net/images-multimedia/convert-svg-to-emf-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python का उपयोग करके PowerPoint प्रस्तुतियों में गतिशील SmartArt ग्राफ़िक्स बनाना और उनका उपयोग करना सीखें। अपने प्रस्तुति कौशल को सहजता से बढ़ाएँ।"
-"title": "पायथन में स्मार्टआर्ट में महारत हासिल करें&#58; Aspose.Slides के साथ गतिशील प्रस्तुतियाँ बनाएँ"
+"title": "पायथन में स्मार्टआर्ट में महारत हासिल करें: Aspose.Slides के साथ गतिशील प्रस्तुतियाँ बनाएँ"
 "url": "/hi/python-net/smart-art-diagrams/master-smartart-python-aspose-slides/"
 "weight": 1
 ---

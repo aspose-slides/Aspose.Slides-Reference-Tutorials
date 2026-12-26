@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menyembunyikan bentuk di slide PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup pemuatan presentasi, pengelolaan bentuk, dan pengendalian visibilitas dengan teks alternatif."
-"title": "Menyembunyikan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Menyembunyikan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/hide-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

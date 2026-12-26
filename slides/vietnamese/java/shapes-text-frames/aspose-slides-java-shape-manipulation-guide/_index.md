@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo bài thuyết trình PowerPoint động theo chương trình bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, thao tác hình dạng và các tính năng trợ năng."
-"title": "Master Shape Manipulation trong Aspose.Slides cho Java&#58; Hướng dẫn toàn diện về việc tạo bản trình bày động"
+"title": "Master Shape Manipulation trong Aspose.Slides cho Java: Hướng dẫn toàn diện về việc tạo bản trình bày động"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-shape-manipulation-guide/"
 "weight": 1
 ---

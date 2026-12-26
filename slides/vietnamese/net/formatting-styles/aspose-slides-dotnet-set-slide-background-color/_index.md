@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách thay đổi nền slide trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn này để tăng cường hiệu quả tính hấp dẫn trực quan của slide."
-"title": "Cách thiết lập màu nền cho slide trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách thiết lập màu nền cho slide trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/formatting-styles/aspose-slides-dotnet-set-slide-background-color/"
 "weight": 1
 ---

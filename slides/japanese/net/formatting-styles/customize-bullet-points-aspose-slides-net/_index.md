@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、PowerPoint スライドの箇条書きを動的にカスタマイズする方法を学びます。このガイドでは、セットアップ、実装、そして実践的な応用例を解説します。"
-"title": "Aspose.Slides .NET でスライドの箇条書きをカスタマイズする&#58; 効果的な塗りつぶしデータを取得して表示するためのステップバイステップガイド"
+"title": "Aspose.Slides .NET でスライドの箇条書きをカスタマイズする: 効果的な塗りつぶしデータを取得して表示するためのステップバイステップガイド"
 "url": "/ja/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

@@ -2,7 +2,7 @@
 "description": "Esplora le opzioni di rendering di Aspose.Slides per .NET. Personalizza font, layout e altro per presentazioni accattivanti. Migliora le tue diapositive senza sforzo."
 "linktitle": "Esplorazione delle opzioni di rendering per le diapositive della presentazione in Aspose.Slides"
 "second_title": "API di elaborazione PowerPoint Aspose.Slides .NET"
-"title": "Opzioni di rendering di Aspose.Slides&#58; migliora le tue presentazioni"
+"title": "Opzioni di rendering di Aspose.Slides: migliora le tue presentazioni"
 "url": "/it/net/printing-and-rendering-in-slides/presentation-render-options/"
 "weight": 15
 ---

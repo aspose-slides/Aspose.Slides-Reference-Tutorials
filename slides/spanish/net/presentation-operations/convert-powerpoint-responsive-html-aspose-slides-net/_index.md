@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a convertir presentaciones de PowerPoint a HTML adaptable con Aspose.Slides para .NET. Siga esta guía paso a paso para mejorar la accesibilidad y la interacción en todos los dispositivos."
-"title": "Convertir PowerPoint a HTML adaptable con Aspose.Slides .NET&#58; guía paso a paso"
+"title": "Convertir PowerPoint a HTML adaptable con Aspose.Slides .NET: guía paso a paso"
 "url": "/es/net/presentation-operations/convert-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

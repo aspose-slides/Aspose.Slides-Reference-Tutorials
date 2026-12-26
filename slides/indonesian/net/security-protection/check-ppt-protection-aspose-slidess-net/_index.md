@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara memeriksa proteksi PowerPoint menggunakan Aspose.Slides for .NET. Temukan teknik untuk memverifikasi proteksi penulisan dan pembukaan dalam file PPT secara efisien."
-"title": "Periksa Proteksi PPT dengan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Periksa Proteksi PPT dengan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-protection/check-ppt-protection-aspose-slidess-net/"
 "weight": 1
 ---

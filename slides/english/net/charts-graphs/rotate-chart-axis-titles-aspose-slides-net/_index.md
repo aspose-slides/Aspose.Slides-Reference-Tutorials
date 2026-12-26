@@ -1,5 +1,5 @@
 ---
-title: "Rotate Chart Axis Titles in PowerPoint Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "Rotate Chart Axis Titles in PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to rotate chart axis titles in PowerPoint using Aspose.Slides for .NET. This guide provides a step-by-step tutorial with code examples and real-world applications."
 date: "2025-04-15"
 weight: 1

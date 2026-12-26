@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a criar diretórios e adicionar retângulos em apresentações Java usando o Aspose.Slides. Este guia passo a passo aborda pré-requisitos, implementação e práticas recomendadas."
-"title": "Java&#58; Crie um diretório e adicione um retângulo usando Aspose.Slides | Guia completo"
+"title": "Java: Crie um diretório e adicione um retângulo usando Aspose.Slides | Guia completo"
 "url": "/pt/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

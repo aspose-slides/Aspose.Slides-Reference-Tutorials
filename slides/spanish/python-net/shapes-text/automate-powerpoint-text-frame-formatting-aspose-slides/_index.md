@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a automatizar el formato de marcos de texto en PowerPoint con Aspose.Slides para Python. Mejore su productividad y precisión con nuestra guía paso a paso."
-"title": "Automatiza el formato de marcos de texto de PowerPoint con Aspose.Slides&#58; una guía completa de Python"
+"title": "Automatiza el formato de marcos de texto de PowerPoint con Aspose.Slides: una guía completa de Python"
 "url": "/es/python-net/shapes-text/automate-powerpoint-text-frame-formatting-aspose-slides/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides for Java&#58; Adding and Modifying Shapes in PowerPoint Slides"
+title: "Aspose.Slides for Java: Adding and Modifying Shapes in PowerPoint Slides"
 description: "Learn how to automate slide creation and shape manipulation using Aspose.Slides for Java. Streamline your presentations with powerful Java code examples."
 date: "2025-04-18"
 weight: 1

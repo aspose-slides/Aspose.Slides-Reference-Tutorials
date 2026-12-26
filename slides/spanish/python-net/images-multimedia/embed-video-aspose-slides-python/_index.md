@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a incrustar fotogramas de vídeo en diapositivas de PowerPoint sin problemas con Aspose.Slides para Python. Esta guía abarca todos los pasos, desde la configuración hasta la implementación."
-"title": "Cómo incrustar fotogramas de vídeo en diapositivas de PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Cómo incrustar fotogramas de vídeo en diapositivas de PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/images-multimedia/embed-video-aspose-slides-python/"
 "weight": 1
 ---

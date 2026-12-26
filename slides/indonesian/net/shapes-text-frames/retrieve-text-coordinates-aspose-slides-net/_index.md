@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dengan mengambil koordinat bagian teks dengan Aspose.Slides untuk .NET. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis."
-"title": "Cara Mengambil Koordinat Bagian Teks Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Cara Mengambil Koordinat Bagian Teks Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/shapes-text-frames/retrieve-text-coordinates-aspose-slides-net/"
 "weight": 1
 ---

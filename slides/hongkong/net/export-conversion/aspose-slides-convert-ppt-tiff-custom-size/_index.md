@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides .NET 將 PPT 檔案轉換為高品質的 TIFF 影像，包括自訂大小和進階設定。"
-"title": "使用 Aspose.Slides .NET&#58; 將 PowerPoint 轉換為自訂大小的 TIFF逐步指南"
+"title": "使用 Aspose.Slides .NET: 將 PowerPoint 轉換為自訂大小的 TIFF逐步指南"
 "url": "/zh-hant/net/export-conversion/aspose-slides-convert-ppt-tiff-custom-size/"
 "weight": 1
 ---

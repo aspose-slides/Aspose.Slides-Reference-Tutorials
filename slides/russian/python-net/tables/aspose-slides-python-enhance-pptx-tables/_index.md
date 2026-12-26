@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Научитесь улучшать таблицы PowerPoint с помощью Aspose.Slides для Python. Освойте высоту шрифта, выравнивание текста и вертикальные типы текста."
-"title": "Мастер форматирования текста таблицы PPTX с помощью Aspose.Slides Python&#58; Полное руководство"
+"title": "Мастер форматирования текста таблицы PPTX с помощью Aspose.Slides Python: Полное руководство"
 "url": "/ru/python-net/tables/aspose-slides-python-enhance-pptx-tables/"
 "weight": 1
 ---

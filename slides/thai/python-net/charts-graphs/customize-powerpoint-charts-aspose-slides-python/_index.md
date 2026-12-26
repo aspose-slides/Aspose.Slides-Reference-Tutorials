@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "เรียนรู้วิธีปรับแต่งคำอธิบายแผนภูมิและแกนแนวตั้งใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python เพิ่มประสิทธิภาพการนำเสนอของคุณด้วยการแสดงข้อมูลแบบปรับแต่งได้"
-"title": "ปรับแต่งแผนภูมิ PowerPoint ด้วย Aspose.Slides สำหรับ Python&#58; Tailor Legends และ Axes"
+"title": "ปรับแต่งแผนภูมิ PowerPoint ด้วย Aspose.Slides สำหรับ Python: Tailor Legends และ Axes"
 "url": "/th/python-net/charts-graphs/customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

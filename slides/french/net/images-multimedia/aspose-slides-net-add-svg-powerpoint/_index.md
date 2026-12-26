@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment intégrer facilement des images vectorielles évolutives (SVG) de haute qualité à vos présentations PowerPoint avec Aspose.Slides pour .NET. Ce guide étape par étape couvre l'installation, la mise en œuvre et l'optimisation."
-"title": "Tutoriel Aspose.Slides .NET &#58; Ajout de SVG aux présentations PowerPoint"
+"title": "Tutoriel Aspose.Slides .NET: Ajout de SVG aux présentations PowerPoint"
 "url": "/fr/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

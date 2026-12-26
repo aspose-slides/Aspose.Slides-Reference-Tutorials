@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Javítsd PowerPoint táblázataidat az Aspose.Slides Java verziójával. Tanuld meg programozottan beállítani a betűmagasságot, a szöveg igazítását és a függőleges típusokat."
-"title": "Aspose.Slides Java&#5; Master Table Cell Formázás PowerPointban"
+"title": "Aspose.Slides Java: Master Table Cell Formázás PowerPointban"
 "url": "/hu/java/tables/aspose-slides-java-table-cell-formatting/"
 "weight": 1
 ---

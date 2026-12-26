@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Save Chart Images Using Aspose.Slides in Python&#58; A Step-by-Step Guide"
+title: "How to Create and Save Chart Images Using Aspose.Slides in Python: A Step-by-Step Guide"
 description: "Learn how to create and save chart images programmatically using Aspose.Slides for Python. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-04-22"
 weight: 1

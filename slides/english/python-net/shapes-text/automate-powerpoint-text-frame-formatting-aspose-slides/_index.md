@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Text Frame Formatting with Aspose.Slides&#58; A Comprehensive Python Guide"
+title: "Automate PowerPoint Text Frame Formatting with Aspose.Slides: A Comprehensive Python Guide"
 description: "Learn how to automate text frame formatting in PowerPoint using Aspose.Slides for Python. Enhance productivity and precision with our step-by-step guide."
 date: "2025-04-24"
 weight: 1

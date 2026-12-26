@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak slayt numaralarının nasıl ayarlanacağını ve alınacağını öğrenin. Bu kapsamlı kılavuzla sunum yönetiminizi geliştirin."
-"title": "Master Aspose.Slides for Java&#58; Sunumlarda Slayt Numaralarını Ayarlama ve Alma"
+"title": "Master Aspose.Slides for Java: Sunumlarda Slayt Numaralarını Ayarlama ve Alma"
 "url": "/tr/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

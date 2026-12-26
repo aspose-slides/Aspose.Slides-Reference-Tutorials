@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Découvrez comment accéder aux nœuds SmartArt et les manipuler dans les présentations PowerPoint avec Aspose.Slides pour .NET. Ce guide couvre la configuration, des exemples de code et les bonnes pratiques."
-"title": "Maîtriser Aspose.Slides pour l'accès aux nœuds SmartArt dans .NET &#58; un guide complet"
+"title": "Maîtriser Aspose.Slides pour l'accès aux nœuds SmartArt dans .NET: un guide complet"
 "url": "/fr/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

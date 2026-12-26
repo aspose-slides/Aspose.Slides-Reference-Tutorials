@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 PPTX 檔案轉換為黑白 TIFF 映像。請按照本逐步指南進行有效的演示管理。"
-"title": "使用 Aspose.Slides for Python&#58; 將 PowerPoint 轉換為黑白 TIFF完整指南"
+"title": "使用 Aspose.Slides for Python: 將 PowerPoint 轉換為黑白 TIFF完整指南"
 "url": "/zh-hant/python-net/presentation-management/convert-pptx-black-white-tiff-aspose-slides/"
 "weight": 1
 ---

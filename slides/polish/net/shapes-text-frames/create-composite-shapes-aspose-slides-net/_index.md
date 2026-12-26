@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak tworzyć złożone kształty za pomocą Aspose.Slides dla .NET. Ten przewodnik krok po kroku obejmuje konfigurację, implementację kodu i praktyczne zastosowania."
-"title": "Tworzenie złożonych kształtów w .NET przy użyciu Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Tworzenie złożonych kształtów w .NET przy użyciu Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/net/shapes-text-frames/create-composite-shapes-aspose-slides-net/"
 "weight": 1
 ---

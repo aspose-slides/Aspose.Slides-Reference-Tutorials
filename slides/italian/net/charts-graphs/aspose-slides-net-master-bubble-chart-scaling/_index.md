@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come ridimensionare in modo efficace le dimensioni delle bolle con Aspose.Slides per .NET, assicurando una visualizzazione dei dati accurata e di impatto nelle tue presentazioni PowerPoint."
-"title": "Padroneggiare il ridimensionamento dei grafici a bolle in Aspose.Slides per .NET&#58; una guida completa"
+"title": "Padroneggiare il ridimensionamento dei grafici a bolle in Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как использовать Aspose.Slides с Java для автоматизации управления презентациями. Легко загружайте, обрабатывайте и сохраняйте файлы PowerPoint."
-"title": "Мастер Aspose.Slides Java для управления PowerPoint&#58; загружайте, редактируйте и сохраняйте презентации без усилий"
+"title": "Мастер Aspose.Slides Java для управления PowerPoint: загружайте, редактируйте и сохраняйте презентации без усилий"
 "url": "/ru/java/presentation-operations/aspose-slides-java-presentation-manipulation/"
 "weight": 1
 ---

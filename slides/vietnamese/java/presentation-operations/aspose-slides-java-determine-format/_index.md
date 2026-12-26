@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách xác định định dạng tệp trình bày bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Xác định định dạng tệp trình bày bằng Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Xác định định dạng tệp trình bày bằng Aspose.Slides cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/presentation-operations/aspose-slides-java-determine-format/"
 "weight": 1
 ---

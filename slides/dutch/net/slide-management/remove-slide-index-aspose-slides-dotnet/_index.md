@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u efficiënt dia's uit PowerPoint-presentaties verwijdert met Aspose.Slides voor .NET. Volg onze stapsgewijze handleiding om diabeheer eenvoudig te automatiseren."
-"title": "Een dia verwijderen via index in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Een dia verwijderen via index in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

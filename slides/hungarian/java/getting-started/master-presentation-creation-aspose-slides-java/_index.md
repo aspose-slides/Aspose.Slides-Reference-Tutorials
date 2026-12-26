@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides Java-verzióját prezentációk létrehozásának automatizálásához, alakzatok hozzáadásához és diák javításához. Tökéletes azoknak a fejlesztőknek, akik egyszerűsíteni szeretnék a munkafolyamatokat."
-"title": "Prezentációk készítésének és dekorálásának mesteri lépései az Aspose.Slides Java segítségével&#58; Átfogó útmutató"
+"title": "Prezentációk készítésének és dekorálásának mesteri lépései az Aspose.Slides Java segítségével: Átfogó útmutató"
 "url": "/hu/java/getting-started/master-presentation-creation-aspose-slides-java/"
 "weight": 1
 ---

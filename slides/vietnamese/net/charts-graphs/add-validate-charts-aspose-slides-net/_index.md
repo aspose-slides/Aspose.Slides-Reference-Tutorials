@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách thêm và xác thực biểu đồ trong bài thuyết trình PowerPoint của bạn bằng Aspose.Slides cho .NET. Làm chủ tích hợp biểu đồ động với hướng dẫn từng bước này."
-"title": "Thêm và xác thực biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Thêm và xác thực biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

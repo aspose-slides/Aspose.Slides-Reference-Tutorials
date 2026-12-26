@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用強大的 Python Aspose.Slides 庫將影片無縫修剪並嵌入到 PowerPoint 簡報中。輕鬆使用動態影片內容增強您的投影片。"
-"title": "使用 Aspose.Slides Python 在 PowerPoint 中修剪和嵌入視訊&#58;完整指南"
+"title": "使用 Aspose.Slides Python 在 PowerPoint 中修剪和嵌入視訊:完整指南"
 "url": "/zh-hant/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

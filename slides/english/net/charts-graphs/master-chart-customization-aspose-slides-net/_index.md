@@ -1,5 +1,5 @@
 ---
-title: "Master Chart Customization in Aspose.Slides .NET&#58; Hiding and Enhancing Chart Elements"
+title: "Master Chart Customization in Aspose.Slides .NET: Hiding and Enhancing Chart Elements"
 description: "Learn how to hide chart titles, axes, legends, and grid lines using Aspose.Slides for .NET. Customize series appearance with markers and line styles."
 date: "2025-04-15"
 weight: 1

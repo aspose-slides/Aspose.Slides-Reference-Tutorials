@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengekspor slide PowerPoint sebagai SVG kustom dengan format yang tepat menggunakan Aspose.Slides untuk Java. Panduan ini mencakup pengaturan, penyesuaian, dan aplikasi praktis."
-"title": "Ekspor PowerPoint PPTX ke SVG Kustom Menggunakan Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Ekspor PowerPoint PPTX ke SVG Kustom Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/presentation-operations/export-pptx-to-svg-aspose-slides-java/"
 "weight": 1
 ---

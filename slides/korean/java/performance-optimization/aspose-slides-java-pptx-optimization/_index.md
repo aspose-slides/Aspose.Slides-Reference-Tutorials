@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PPTX 파일을 효율적으로 최적화하는 방법을 알아보세요. 이 가이드에서는 설정, 구성 옵션, 그리고 향상된 성능으로 프레젠테이션을 저장하는 방법을 다룹니다."
-"title": "Aspose.Slides for Java를 사용하여 PPTX 파일 최적화&#58; 성능 최적화를 위한 완벽한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PPTX 파일 최적화: 성능 최적화를 위한 완벽한 가이드"
 "url": "/ko/java/performance-optimization/aspose-slides-java-pptx-optimization/"
 "weight": 1
 ---

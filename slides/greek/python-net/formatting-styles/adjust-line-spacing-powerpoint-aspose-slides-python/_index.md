@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Μάθετε πώς να προσαρμόζετε την απόσταση μεταξύ γραμμών σε διαφάνειες PowerPoint με το Aspose.Slides για Python. Βελτιώστε την αναγνωσιμότητα και τον επαγγελματισμό στις παρουσιάσεις σας."
-"title": "Προσαρμογή απόστασης γραμμών στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Προσαρμογή απόστασης γραμμών στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

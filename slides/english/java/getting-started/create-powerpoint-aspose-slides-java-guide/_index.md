@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Creation with Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "Master PowerPoint Creation with Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to create dynamic presentations using Aspose.Slides for Java. This guide covers setup, slide customization, and saving in PPTX format."
 date: "2025-04-18"
 weight: 1

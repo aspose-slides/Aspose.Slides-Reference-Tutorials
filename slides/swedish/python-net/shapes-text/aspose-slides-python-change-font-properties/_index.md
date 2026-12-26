@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Lär dig hur du programmatiskt ändrar teckensnittsegenskaper i PowerPoint-presentationer med Aspose.Slides för Python. Anpassa teckensnitt, stilar och färger effektivt."
-"title": "Master Aspose.Slides för Python &#50; Ändra PowerPoint-teckensnittsegenskaper programmatiskt"
+"title": "Master Aspose.Slides för Python: Ändra PowerPoint-teckensnittsegenskaper programmatiskt"
 "url": "/sv/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

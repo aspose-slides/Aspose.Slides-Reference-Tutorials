@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment définir les autorisations d'accès et la protection par mot de passe pour les PDF créés à partir de présentations PowerPoint avec Aspose.Slides pour .NET. Sécurisez vos documents en toute simplicité."
-"title": "Définir les autorisations d'accès PDF dans Aspose.Slides pour .NET &#58; Sécurisez vos documents"
+"title": "Définir les autorisations d'accès PDF dans Aspose.Slides pour .NET: Sécurisez vos documents"
 "url": "/fr/net/security-protection/set-pdf-access-permissions-aspose-slides-net/"
 "weight": 1
 ---

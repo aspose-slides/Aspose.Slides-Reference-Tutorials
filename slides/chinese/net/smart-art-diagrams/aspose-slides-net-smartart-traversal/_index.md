@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "掌握 Aspose.Slides for .NET 如何高效地在 PowerPoint 演示文稿中加载和遍历 SmartArt 图形。阅读本指南，学习如何操作。"
-"title": "Aspose.Slides .NET&#58; 在 PowerPoint 演示文稿中加载和遍历 SmartArt"
+"title": "Aspose.Slides .NET: 在 PowerPoint 演示文稿中加载和遍历 SmartArt"
 "url": "/zh/net/smart-art-diagrams/aspose-slides-net-smartart-traversal/"
 "weight": 1
 ---

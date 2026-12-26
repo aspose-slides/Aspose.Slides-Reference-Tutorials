@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "使用 Aspose.Slides for Java 增强您的 PowerPoint 表格。学习如何以编程方式设置字体高度、文本对齐方式和垂直类型。"
-"title": "Aspose.Slides Java&#58; 掌握 PowerPoint 中的表格单元格格式"
+"title": "Aspose.Slides Java: 掌握 PowerPoint 中的表格单元格格式"
 "url": "/zh/java/tables/aspose-slides-java-table-cell-formatting/"
 "weight": 1
 ---

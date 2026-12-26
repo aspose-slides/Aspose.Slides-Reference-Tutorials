@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách duy trì tính nhất quán của thương hiệu bằng cách tùy chỉnh tiêu đề HTML và nhúng phông chữ bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước này."
-"title": "Nhúng tiêu đề và phông chữ HTML tùy chỉnh trong Java với Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Nhúng tiêu đề và phông chữ HTML tùy chỉnh trong Java với Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

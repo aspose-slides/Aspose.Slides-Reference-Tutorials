@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PDF dışa aktarmaları sırasında mürekkep açıklamalarını nasıl kontrol edeceğinizi öğrenin. Mürekkep nesnelerini gizleme/gösterme ve ROP ayarlarını yapılandırma konusunda uzmanlaşın."
-"title": "Aspose.Slides .NET&#58; PDF Dışa Aktarmalarında Mürekkep Açıklamalarını Gizleme veya Gösterme"
+"title": "Aspose.Slides .NET: PDF Dışa Aktarmalarında Mürekkep Açıklamalarını Gizleme veya Gösterme"
 "url": "/tr/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

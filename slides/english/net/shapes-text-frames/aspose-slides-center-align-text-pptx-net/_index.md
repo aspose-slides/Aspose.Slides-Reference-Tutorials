@@ -1,5 +1,5 @@
 ---
-title: "Center Align Text in PPTX Using Aspose.Slides for .NET&#58; A Developer's Guide"
+title: "Center Align Text in PPTX Using Aspose.Slides for .NET: A Developer's Guide"
 description: "Learn how to center-align text in PowerPoint presentations using Aspose.Slides for .NET. This guide covers setup, implementation, and best practices."
 date: "2025-04-16"
 weight: 1

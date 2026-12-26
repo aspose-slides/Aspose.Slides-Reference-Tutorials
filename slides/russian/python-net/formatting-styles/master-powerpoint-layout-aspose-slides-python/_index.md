@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как освоить макеты слайдов PowerPoint с помощью Aspose.Slides для Python с помощью этого всеобъемлющего руководства. Улучшайте свои презентации без усилий."
-"title": "Мастер макетов слайдов PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Мастер макетов слайдов PowerPoint с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Apprenez à enregistrer des présentations Aspose.Slides et à répertorier les fichiers dans un répertoire avec Python. Améliorez vos compétences en gestion de présentations."
-"title": "Aspose.Slides Python &#58; Comment enregistrer et répertorier efficacement des présentations"
+"title": "Aspose.Slides Python: Comment enregistrer et répertorier efficacement des présentations"
 "url": "/fr/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

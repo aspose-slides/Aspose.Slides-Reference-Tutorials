@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動化和增強 PowerPoint 簡報。本指南涵蓋載入幻燈片、存取元素、操作 SmartArt 和提取文字。"
-"title": "掌握 Java 的 Aspose.Slides&#58;自動化 PowerPoint 操作和 SmartArt 編輯"
+"title": "掌握 Java 的 Aspose.Slides:自動化 PowerPoint 操作和 SmartArt 編輯"
 "url": "/zh-hant/java/slide-management/aspose-slides-java-manipulate-ppt-presentations/"
 "weight": 1
 ---

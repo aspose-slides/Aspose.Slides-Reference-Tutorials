@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션이 쓰기 금지되어 있거나 비밀번호가 필요한지 확인하는 방법을 알아보세요. 단계별 가이드를 통해 문서 보안을 강화하세요."
-"title": "Aspose.Slides Java&#58; 프레젠테이션 쓰기 보호 및 암호 보안 확인 방법"
+"title": "Aspose.Slides Java: 프레젠테이션 쓰기 보호 및 암호 보안 확인 방법"
 "url": "/ko/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

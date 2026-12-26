@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie prezentacjami PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje wydajne ładowanie, modyfikowanie i zapisywanie prezentacji."
-"title": "Kompleksowy przewodnik po zarządzaniu prezentacjami za pomocą Aspose.Slides .NET&#58; Ładowanie i zapisywanie slajdów"
+"title": "Kompleksowy przewodnik po zarządzaniu prezentacjami za pomocą Aspose.Slides .NET: Ładowanie i zapisywanie slajdów"
 "url": "/pl/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

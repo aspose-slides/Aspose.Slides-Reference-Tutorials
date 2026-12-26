@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come gestire in modo efficiente intestazioni, piè di pagina, numeri di diapositiva e date nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Segui questa guida passo passo."
-"title": "Padroneggiare intestazioni e piè di pagina di PowerPoint con Aspose.Slides per Java&#58; una guida completa"
+"title": "Padroneggiare intestazioni e piè di pagina di PowerPoint con Aspose.Slides per Java: una guida completa"
 "url": "/it/java/headers-footers-notes/master-powerpoint-headers-footers-aspose-slides-java/"
 "weight": 1
 ---

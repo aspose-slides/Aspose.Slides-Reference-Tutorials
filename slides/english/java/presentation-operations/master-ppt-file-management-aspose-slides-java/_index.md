@@ -1,5 +1,5 @@
 ---
-title: "Master PPT File Management with Aspose.Slides for Java&#58; Security and Performance Optimization"
+title: "Master PPT File Management with Aspose.Slides for Java: Security and Performance Optimization"
 description: "Learn how to efficiently manage PowerPoint files using Aspose.Slides for Java. Secure presentations, optimize performance, and handle various formats with ease."
 date: "2025-04-17"
 weight: 1

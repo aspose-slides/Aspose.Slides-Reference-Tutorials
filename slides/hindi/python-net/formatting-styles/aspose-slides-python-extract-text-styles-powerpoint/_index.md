@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों से टेक्स्ट शैलियों को निकालने का तरीका जानें। अपने दस्तावेज़ वर्कफ़्लो को स्वचालित करें और प्रस्तुति प्रसंस्करण क्षमताओं को बढ़ाएँ।"
-"title": "Aspose.Slides for Python के साथ PowerPoint से टेक्स्ट शैलियाँ निकालें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides for Python के साथ PowerPoint से टेक्स्ट शैलियाँ निकालें: एक संपूर्ण गाइड"
 "url": "/hi/python-net/formatting-styles/aspose-slides-python-extract-text-styles-powerpoint/"
 "weight": 1
 ---

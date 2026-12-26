@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन में Aspose.Slides लाइब्रेरी का उपयोग करके PowerPoint प्रस्तुतियों को मार्कडाउन में कुशलतापूर्वक कैसे परिवर्तित किया जाए। अपनी परियोजनाओं में सहज एकीकरण के लिए इस व्यापक गाइड का पालन करें।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint को मार्कडाउन में कैसे परिवर्तित करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint को मार्कडाउन में कैसे परिवर्तित करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/python-net/presentation-management/convert-ppt-to-markdown-aspose-slides-python/"
 "weight": 1
 ---

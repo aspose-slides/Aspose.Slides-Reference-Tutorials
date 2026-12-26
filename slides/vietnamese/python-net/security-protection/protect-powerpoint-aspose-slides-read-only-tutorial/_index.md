@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách làm cho bài thuyết trình PowerPoint của bạn chỉ đọc bằng Aspose.Slides trong Python. Bảo mật tài liệu hiệu quả và ngăn chặn chỉnh sửa trái phép."
-"title": "Bảo vệ bài thuyết trình PowerPoint&#58; Hướng dẫn chỉ đọc Aspose.Slides cho Python"
+"title": "Bảo vệ bài thuyết trình PowerPoint: Hướng dẫn chỉ đọc Aspose.Slides cho Python"
 "url": "/vi/python-net/security-protection/protect-powerpoint-aspose-slides-read-only-tutorial/"
 "weight": 1
 ---

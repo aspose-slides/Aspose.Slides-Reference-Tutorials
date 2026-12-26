@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Poznaj zaawansowane zarządzanie prezentacjami dzięki Aspose.Slides dla Java. Zautomatyzuj tworzenie slajdów, zarządzaj katalogami i dostosuj tekst w wydajny sposób."
-"title": "Opanuj Aspose.Slides Java&#58; Zaawansowane techniki prezentacji i zarządzania tekstem"
+"title": "Opanuj Aspose.Slides Java: Zaawansowane techniki prezentacji i zarządzania tekstem"
 "url": "/pl/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

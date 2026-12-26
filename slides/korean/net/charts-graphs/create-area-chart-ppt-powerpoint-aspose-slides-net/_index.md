@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 영역형 차트를 만들고 검증하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 실제 적용 사례를 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 영역 차트 만들기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 영역 차트 만들기: 종합 가이드"
 "url": "/ko/net/charts-graphs/create-area-chart-ppt-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

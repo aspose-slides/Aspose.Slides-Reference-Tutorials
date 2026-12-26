@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a integrar datos de Excel en sus presentaciones de PowerPoint con Aspose.Slides para Python. Cree gráficos dinámicos vinculados a libros externos y mejore su presentación de datos."
-"title": "Cree gráficos de libros externos en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Cree gráficos de libros externos en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/charts-graphs/aspose-slides-python-external-workbook-charts-powerpoint/"
 "weight": 1
 ---

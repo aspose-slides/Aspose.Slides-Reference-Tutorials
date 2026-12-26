@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak konwertować prezentacje PowerPoint na wysokiej jakości obrazy TIFF przy użyciu niestandardowych formatów pikseli w Aspose.Slides dla Java. Opanuj techniki konwersji prezentacji."
-"title": "Konwertuj PPTX do TIFF w Java&#58; niestandardowym formacie pikseli za pomocą Aspose.Slides"
+"title": "Konwertuj PPTX do TIFF w Java: niestandardowym formacie pikseli za pomocą Aspose.Slides"
 "url": "/pl/java/export-conversion/convert-pptx-to-tiff-custom-pixel-format-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je diamodellen in presentaties kunt vergelijken met Aspose.Slides voor Java. Zorg voor consistentie en uniformiteit in je PowerPoint-ontwerpen met deze gedetailleerde tutorial."
-"title": "Het beheersen van diavergelijkingen in Java met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Het beheersen van diavergelijkingen in Java met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/slide-management/aspose-slides-java-slide-comparison-guide/"
 "weight": 1
 ---

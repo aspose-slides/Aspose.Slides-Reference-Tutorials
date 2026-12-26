@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Java'da Aspose.Slides kullanarak paragraf madde işaretleriyle profesyonel sunumlar oluşturmayı öğrenin. Sembol ve numaralandırılmış madde işaretlerini etkili bir şekilde uygulamak için bu kılavuzu izleyin."
-"title": "Aspose.Slides&#58;ı Kullanarak Java'da Paragraf Madde İşaretlerinde Ustalaşma Gelişmiş Sunumlar İçin Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Java'da Paragraf Madde İşaretlerinde Ustalaşma Gelişmiş Sunumlar İçin Kapsamlı Bir Kılavuz"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

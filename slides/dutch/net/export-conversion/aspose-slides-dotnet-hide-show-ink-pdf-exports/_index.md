@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u inktannotaties kunt beheren tijdens PDF-exporten met Aspose.Slides voor .NET. Leer hoe u inktobjecten kunt verbergen/tonen en ROP-instellingen kunt configureren."
-"title": "Aspose.Slides .NET&#58; Inkt-annotaties in PDF-exporten verbergen of weergeven"
+"title": "Aspose.Slides .NET: Inkt-annotaties in PDF-exporten verbergen of weergeven"
 "url": "/nl/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

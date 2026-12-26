@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer dynamische presentaties maken in Java met Aspose.Slides. Deze handleiding behandelt alles van het opzetten en maken van dia's tot het stylen ervan met afbeeldingen."
-"title": "Leer Java-presentaties maken met Aspose.Slides&#58; een uitgebreide handleiding voor ontwikkelaars"
+"title": "Leer Java-presentaties maken met Aspose.Slides: een uitgebreide handleiding voor ontwikkelaars"
 "url": "/nl/java/getting-started/java-presentation-creation-aspose-slides-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je vormen in PowerPoint-dia's verbergt met Aspose.Slides voor Python. Deze handleiding behandelt het laden van presentaties, het beheren van vormen en het regelen van de zichtbaarheid met alternatieve tekst."
-"title": "Vormen verbergen in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Vormen verbergen in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/shapes-text/hide-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

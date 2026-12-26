@@ -1,5 +1,5 @@
 ---
-title: "How to Set PDF Access Permissions Using Aspose.Slides in Python&#58; A Comprehensive Guide"
+title: "How to Set PDF Access Permissions Using Aspose.Slides in Python: A Comprehensive Guide"
 description: "Learn how to secure PDF documents with access permissions using Aspose.Slides in Python. Control password protection and print restrictions effectively."
 date: "2025-04-23"
 weight: 1

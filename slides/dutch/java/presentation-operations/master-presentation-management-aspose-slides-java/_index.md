@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u PowerPoint-presentaties efficiënt kunt beheren met Aspose.Slides voor Java, van het laden van bestanden en het configureren van opslagopties tot het wissen van dia's en het opslaan van presentaties."
-"title": "Beheer presentatiebeheer in Java met Aspose.Slides&#58; een complete gids"
+"title": "Beheer presentatiebeheer in Java met Aspose.Slides: een complete gids"
 "url": "/nl/java/presentation-operations/master-presentation-management-aspose-slides-java/"
 "weight": 1
 ---

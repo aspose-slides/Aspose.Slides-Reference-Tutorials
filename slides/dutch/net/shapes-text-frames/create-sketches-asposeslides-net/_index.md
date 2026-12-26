@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je standaardvormen omzet in getekende doodles met Aspose.Slides voor .NET. Deze handleiding behandelt installatie-, implementatie- en opslagtechnieken."
-"title": "Maak geschetste vormen in .NET met Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Maak geschetste vormen in .NET met Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

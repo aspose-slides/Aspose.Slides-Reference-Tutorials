@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig hur du skyddar dina PowerPoint-presentationer genom att ställa in dem som \"Rekommenderas endast för skrivskydd\" med Aspose.Slides för Java. Förbättra presentationssäkerheten samtidigt som du bibehåller tillgängligheten."
-"title": "Ställ in PowerPoint skrivskyddad Rekommenderas med Aspose.Slides Java&#50; Säkra dina presentationer enkelt"
+"title": "Ställ in PowerPoint skrivskyddad Rekommenderas med Aspose.Slides Java: Säkra dina presentationer enkelt"
 "url": "/sv/java/security-protection/aspose-slides-java-read-only-recommended-presentation/"
 "weight": 1
 ---

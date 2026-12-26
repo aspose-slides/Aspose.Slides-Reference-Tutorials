@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách sắp xếp hợp lý biểu đồ PowerPoint của bạn bằng cách ẩn các thành phần không cần thiết và tùy chỉnh kiểu chuỗi bằng Aspose.Slides for Python. Tăng cường tính rõ ràng và tính thẩm mỹ trong bài thuyết trình của bạn."
-"title": "Cải thiện biểu đồ PowerPoint bằng Python&#58; Ẩn thông tin & chuỗi kiểu bằng Aspose.Slides"
+"title": "Cải thiện biểu đồ PowerPoint bằng Python: Ẩn thông tin & chuỗi kiểu bằng Aspose.Slides"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-chart-customization/"
 "weight": 1
 ---

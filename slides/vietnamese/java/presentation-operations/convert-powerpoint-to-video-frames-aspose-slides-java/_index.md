@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi dễ dàng các bài thuyết trình PowerPoint thành khung video bằng Aspose.Slides for Java. Hướng dẫn chi tiết này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Chuyển đổi PowerPoint sang Khung video bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PowerPoint sang Khung video bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

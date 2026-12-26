@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "เรียนรู้วิธีการนำการจัดรูปแบบรูปร่าง SVG แบบกำหนดเองไปใช้ใน Java โดยใช้ Aspose.Slides เพื่อควบคุมการออกแบบงานนำเสนอได้อย่างแม่นยำ ปรับปรุงแอปพลิเคชัน Java ของคุณด้วยคู่มือฉบับสมบูรณ์นี้"
-"title": "การจัดรูปแบบรูปร่าง SVG แบบกำหนดเองใน Java โดยใช้ Aspose.Slides&#58; คู่มือฉบับสมบูรณ์"
+"title": "การจัดรูปแบบรูปร่าง SVG แบบกำหนดเองใน Java โดยใช้ Aspose.Slides: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

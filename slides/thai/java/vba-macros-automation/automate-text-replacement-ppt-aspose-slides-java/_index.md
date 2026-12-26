@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "เรียนรู้วิธีการแทนที่ข้อความใน PowerPoint แบบอัตโนมัติโดยใช้ Aspose.Slides สำหรับ Java เพื่อเพิ่มประสิทธิภาพการทำงานและรับรองความสอดคล้องกันระหว่างเอกสารต่างๆ"
-"title": "การเปลี่ยนข้อความอัตโนมัติใน PowerPoint ด้วย Aspose.Slides Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "การเปลี่ยนข้อความอัตโนมัติใน PowerPoint ด้วย Aspose.Slides Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/vba-macros-automation/automate-text-replacement-ppt-aspose-slides-java/"
 "weight": 1
 ---

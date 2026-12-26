@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u formules in diagrammen kunt bijwerken met Aspose.Slides voor Java met deze stapsgewijze handleiding. Verbeter datavisualisatie en automatiseer rapportgeneratie."
-"title": "Formules in grafieken bijwerken met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Formules in grafieken bijwerken met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/update-formulas-charts-aspose-slides-java/"
 "weight": 1
 ---

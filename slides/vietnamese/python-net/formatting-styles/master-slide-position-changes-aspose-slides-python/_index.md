@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động sắp xếp lại slide trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Thay đổi vị trí Slide trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Thay đổi vị trí Slide trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/formatting-styles/master-slide-position-changes-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為 PDF 格式。本指南涵蓋設定、轉換步驟和效能提示。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 將 PPTX 轉換為 PDF完整指南"
+"title": "如何使用 Aspose.Slides for .NET: 將 PPTX 轉換為 PDF完整指南"
 "url": "/zh-hant/net/export-conversion/aspose-slides-net-pptx-to-pdf-conversion/"
 "weight": 1
 ---

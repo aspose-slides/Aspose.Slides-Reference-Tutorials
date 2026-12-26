@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET'i kullanarak slaytlara metni etkili bir şekilde nasıl ekleyeceğinizi ve özelleştireceğinizi öğrenin; böylece zamandan tasarruf ederken sunumlarınızı geliştirin."
-"title": "Slayt Oluşturmada Ustalaşma&#58; .NET Slaytlarında Aspose.Slides for .NET ile Metin Ekleme ve Özelleştirme"
+"title": "Slayt Oluşturmada Ustalaşma: .NET Slaytlarında Aspose.Slides for .NET ile Metin Ekleme ve Özelleştirme"
 "url": "/tr/net/slide-management/mastering-slide-creation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как создавать и изменять геометрические фигуры в презентациях PowerPoint с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству, чтобы улучшить свои приложения Java."
-"title": "Освоение геометрических фигур в Java с помощью Aspose.Slides&#58; Подробное руководство"
+"title": "Освоение геометрических фигур в Java с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/java/shapes-text-frames/create-modify-geometry-shapes-aspose-slides-java/"
 "weight": 1
 ---

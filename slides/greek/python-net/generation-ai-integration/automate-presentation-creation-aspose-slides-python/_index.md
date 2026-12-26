@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να αυτοματοποιείτε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python, με δυνατότητα παράθεσης εικόνων και προσαρμογής σχημάτων."
-"title": "Αυτοματοποίηση δημιουργίας παρουσίασης με το Aspose.Slides σε Python&#58; Ένας ολοκληρωμένος οδηγός"
+"title": "Αυτοματοποίηση δημιουργίας παρουσίασης με το Aspose.Slides σε Python: Ένας ολοκληρωμένος οδηγός"
 "url": "/el/python-net/generation-ai-integration/automate-presentation-creation-aspose-slides-python/"
 "weight": 1
 ---

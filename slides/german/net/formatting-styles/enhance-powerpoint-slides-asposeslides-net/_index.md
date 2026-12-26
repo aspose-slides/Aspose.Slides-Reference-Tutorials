@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie PowerPoint-Folien durch Hinzufügen und Formatieren von Bildrahmen mit Aspose.Slides für .NET optimieren. Folgen Sie dieser Schritt-für-Schritt-Anleitung für eine optisch ansprechende Präsentation."
-"title": "Verbessern Sie PowerPoint-Folien mit Aspose.Slides .NET&#58; Bilderrahmen hinzufügen und formatieren"
+"title": "Verbessern Sie PowerPoint-Folien mit Aspose.Slides .NET: Bilderrahmen hinzufügen und formatieren"
 "url": "/de/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

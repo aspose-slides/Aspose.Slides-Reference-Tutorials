@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je Aspose.Slides voor Java gebruikt om dynamische presentaties te maken. Deze handleiding behandelt de installatie, aanpassing van dia's en opslagtechnieken."
-"title": "Aspose.Slides voor Java onder de knie krijgen&#58; dynamische presentaties maken"
+"title": "Aspose.Slides voor Java onder de knie krijgen: dynamische presentaties maken"
 "url": "/nl/java/data-integration/aspose-slides-java-create-presentations/"
 "weight": 1
 ---

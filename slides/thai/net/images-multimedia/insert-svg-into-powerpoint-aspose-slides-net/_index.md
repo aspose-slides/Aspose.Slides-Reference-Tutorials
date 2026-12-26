@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการผสานกราฟิกเวกเตอร์ที่ปรับขนาดได้ (SVG) เข้ากับงานนำเสนอ PowerPoint ของคุณได้อย่างราบรื่นโดยใช้ Aspose.Slides สำหรับ .NET เพิ่มความน่าสนใจทางสายตาด้วยรูปภาพคุณภาพสูงที่ปรับขนาดได้"
-"title": "วิธีการแทรก SVG ลงใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "วิธีการแทรก SVG ลงใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/images-multimedia/insert-svg-into-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

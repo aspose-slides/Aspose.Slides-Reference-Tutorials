@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Platformlar arasında tutarlı sunum görünümü için Aspose.Slides ile Java'da font geri dönüş kurallarının nasıl yönetileceğini öğrenin. Bu kılavuz, kurulumu, kural oluşturmayı ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides&#58;ı Kullanarak Java'da Font Geri Dönüşünü Yönetin Tam Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Java'da Font Geri Dönüşünü Yönetin Tam Bir Kılavuz"
 "url": "/tr/java/formatting-styles/manage-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

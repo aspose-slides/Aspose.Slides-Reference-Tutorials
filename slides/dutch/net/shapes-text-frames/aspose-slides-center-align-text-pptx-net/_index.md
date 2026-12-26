@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u tekst in PowerPoint-presentaties centreert met Aspose.Slides voor .NET. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Tekst centreren in PPTX met Aspose.Slides voor .NET&#58; een handleiding voor ontwikkelaars"
+"title": "Tekst centreren in PPTX met Aspose.Slides voor .NET: een handleiding voor ontwikkelaars"
 "url": "/nl/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

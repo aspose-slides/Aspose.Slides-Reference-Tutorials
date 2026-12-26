@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a mejorar sus presentaciones con gráficos de dispersión usando Aspose.Slides para .NET. Siga esta guía completa para crear y personalizar gráficos eficazmente."
-"title": "Cómo agregar gráficos de dispersión a presentaciones con Aspose.Slides .NET&#58; guía paso a paso"
+"title": "Cómo agregar gráficos de dispersión a presentaciones con Aspose.Slides .NET: guía paso a paso"
 "url": "/es/net/charts-graphs/aspose-slides-net-scatter-charts-presentation-guide/"
 "weight": 1
 ---

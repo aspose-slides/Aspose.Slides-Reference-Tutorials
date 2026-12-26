@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как заполнять фигуры изображениями в презентациях PowerPoint с помощью Aspose.Slides для Python. Улучшите свои слайды с помощью этого пошагового руководства."
-"title": "Как заполнить фигуры изображениями в PowerPoint с помощью Aspose.Slides для Python&#58; Пошаговое руководство"
+"title": "Как заполнить фигуры изображениями в PowerPoint с помощью Aspose.Slides для Python: Пошаговое руководство"
 "url": "/ru/python-net/shapes-text/fill-shapes-with-images-aspose-slides-python/"
 "weight": 1
 ---

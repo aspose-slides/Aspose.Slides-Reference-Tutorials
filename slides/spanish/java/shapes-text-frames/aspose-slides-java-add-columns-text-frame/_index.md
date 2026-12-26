@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a agregar columnas a marcos de texto en PowerPoint con Aspose.Slides para Java. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Cómo agregar columnas en marcos de texto con Aspose.Slides para Java&#58; guía paso a paso"
+"title": "Cómo agregar columnas en marcos de texto con Aspose.Slides para Java: guía paso a paso"
 "url": "/es/java/shapes-text-frames/aspose-slides-java-add-columns-text-frame/"
 "weight": 1
 ---

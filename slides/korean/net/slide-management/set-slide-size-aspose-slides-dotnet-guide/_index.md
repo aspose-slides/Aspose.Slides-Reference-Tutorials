@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 슬라이드 크기를 설정하는 방법을 알아보세요. 이 가이드에서는 단계별 지침과 실용적인 응용 프로그램을 제공합니다."
-"title": "Aspose.Slides for .NET을 사용하여 슬라이드 크기를 설정하는 방법&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 슬라이드 크기를 설정하는 방법: 완벽한 가이드"
 "url": "/ko/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

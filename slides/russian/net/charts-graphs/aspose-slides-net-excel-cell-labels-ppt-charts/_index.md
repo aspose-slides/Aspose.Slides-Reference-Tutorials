@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как использовать Aspose.Slides для .NET для интеграции значений ячеек Excel в качестве динамических меток в диаграммах PowerPoint. Улучшите свои презентации с помощью пошаговых инструкций."
-"title": "Aspose.Slides for .NET&#58; Метки ячеек Excel в диаграммах PowerPoint | Пошаговое руководство"
+"title": "Aspose.Slides for .NET: Метки ячеек Excel в диаграммах PowerPoint | Пошаговое руководство"
 "url": "/ru/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

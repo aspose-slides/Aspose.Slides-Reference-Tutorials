@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tự động tạo bản trình bày, thêm hình dạng và cải thiện slide. Hoàn hảo cho các nhà phát triển muốn hợp lý hóa quy trình làm việc."
-"title": "Tạo và trang trí bài thuyết trình chuyên nghiệp với Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo và trang trí bài thuyết trình chuyên nghiệp với Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/getting-started/master-presentation-creation-aspose-slides-java/"
 "weight": 1
 ---

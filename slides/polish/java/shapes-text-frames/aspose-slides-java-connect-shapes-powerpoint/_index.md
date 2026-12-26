@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak łączyć kształty za pomocą łączników w Aspose.Slides for Java, co pozwoli Ci programowo ulepszyć prezentacje PowerPoint."
-"title": "Opanuj Aspose.Slides Java&#58; Łączenie kształtów w programie PowerPoint w sposób wydajny"
+"title": "Opanuj Aspose.Slides Java: Łączenie kształtów w programie PowerPoint w sposób wydajny"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

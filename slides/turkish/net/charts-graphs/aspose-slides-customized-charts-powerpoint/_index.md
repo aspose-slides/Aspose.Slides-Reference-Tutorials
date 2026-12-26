@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak çizgi grafiklerde özelleştirilmiş resim işaretleyicileriyle ilgi çekici PowerPoint sunumları oluşturmayı öğrenin. Veri görselleştirmelerinizi zahmetsizce yükseltin."
-"title": "Aspose.Slides&#58; Kullanarak .NET'te Özelleştirilmiş PowerPoint Grafikleri&#58; Çizgi Grafiklere Resim İşaretçileri Ekleyin"
+"title": "Aspose.Slides: Kullanarak .NET'te Özelleştirilmiş PowerPoint Grafikleri: Çizgi Grafiklere Resim İşaretçileri Ekleyin"
 "url": "/tr/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

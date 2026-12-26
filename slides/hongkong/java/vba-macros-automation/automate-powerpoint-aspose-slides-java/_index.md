@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動化 PowerPoint 簡報。本指南介紹如何以程式設計方式載入、修改和儲存投影片。"
-"title": "使用 Aspose.Slides for Java 自動化 PowerPoint 簡報&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 自動化 PowerPoint 簡報:綜合指南"
 "url": "/zh-hant/java/vba-macros-automation/automate-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

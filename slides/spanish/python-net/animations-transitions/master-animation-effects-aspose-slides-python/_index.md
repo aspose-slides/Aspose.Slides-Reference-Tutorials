@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a crear presentaciones dinámicas con efectos de animación con Aspose.Slides para Python. Esta guía abarca la configuración, la implementación y las aplicaciones prácticas."
-"title": "Domine los efectos de animación en Python con Aspose.Slides&#58; una guía completa"
+"title": "Domine los efectos de animación en Python con Aspose.Slides: una guía completa"
 "url": "/es/python-net/animations-transitions/master-animation-effects-aspose-slides-python/"
 "weight": 1
 ---

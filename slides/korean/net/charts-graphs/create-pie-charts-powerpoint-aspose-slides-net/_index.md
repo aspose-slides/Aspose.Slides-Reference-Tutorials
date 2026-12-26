@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 원형 차트를 효율적으로 만드는 방법을 알아보세요. 이 단계별 가이드에서는 설치, 차트 생성 및 데이터 조작 방법을 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 원형 차트를 만드는 방법&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 원형 차트를 만드는 방법: 종합 가이드"
 "url": "/ko/net/charts-graphs/create-pie-charts-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

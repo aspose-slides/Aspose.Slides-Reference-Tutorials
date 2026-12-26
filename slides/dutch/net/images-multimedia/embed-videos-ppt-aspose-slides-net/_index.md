@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u naadloos video's in uw PowerPoint-presentaties kunt insluiten met Aspose.Slides voor .NET, waarmee u de betrokkenheid en interactiviteit vergroot."
-"title": "Video's in PowerPoint insluiten met Aspose.Slides voor .NET&#58; een complete handleiding"
+"title": "Video's in PowerPoint insluiten met Aspose.Slides voor .NET: een complete handleiding"
 "url": "/nl/net/images-multimedia/embed-videos-ppt-aspose-slides-net/"
 "weight": 1
 ---

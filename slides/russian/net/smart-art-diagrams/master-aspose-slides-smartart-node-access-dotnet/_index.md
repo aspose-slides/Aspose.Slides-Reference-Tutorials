@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как получить доступ и управлять узлами SmartArt в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, примеры кода и передовые практики."
-"title": "Мастер Aspose.Slides для доступа к узлам SmartArt в .NET&#58; Полное руководство"
+"title": "Мастер Aspose.Slides для доступа к узлам SmartArt в .NET: Полное руководство"
 "url": "/ru/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

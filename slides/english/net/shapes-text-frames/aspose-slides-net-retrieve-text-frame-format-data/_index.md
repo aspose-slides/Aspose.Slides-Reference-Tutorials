@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides .NET&#58; Retrieve and Manage Effective Text Frame Format Data in PowerPoint"
+title: "Master Aspose.Slides .NET: Retrieve and Manage Effective Text Frame Format Data in PowerPoint"
 description: "Learn how to retrieve effective text frame properties using Aspose.Slides for .NET. Automate PowerPoint presentations with ease, ensuring consistent formatting and brand compliance."
 date: "2025-04-16"
 weight: 1

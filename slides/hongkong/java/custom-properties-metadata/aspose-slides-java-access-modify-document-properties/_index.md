@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 有效地存取和修改簡報文件屬性。非常適合自動執行 Java 應用程式中的任務。"
-"title": "使用 Aspose.Slides for Java 存取和修改簡報文件屬性&#58;完整指南"
+"title": "使用 Aspose.Slides for Java 存取和修改簡報文件屬性:完整指南"
 "url": "/zh-hant/java/custom-properties-metadata/aspose-slides-java-access-modify-document-properties/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách điều chỉnh thuộc tính lưới trong PowerPoint bằng Aspose.Slides for Python. Tăng cường sức hấp dẫn trực quan và luồng trình bày của slide một cách dễ dàng."
-"title": "Tối ưu hóa lưới PowerPoint với Aspose.Slides Python&#58; Hướng dẫn từng bước"
+"title": "Tối ưu hóa lưới PowerPoint với Aspose.Slides Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hur du automatiserar PowerPoint-presentationer med Aspose.Slides för Python. Den här guiden behandlar batchbearbetning, programmatisk tillägg av bilder och optimering av ditt arbetsflöde med detaljerade kodexempel."
-"title": "Automatisera PowerPoint-presentationer med Aspose.Slides Python &#5; En guide till batchbehandling"
+"title": "Automatisera PowerPoint-presentationer med Aspose.Slides Python: En guide till batchbehandling"
 "url": "/sv/python-net/batch-processing/automate-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

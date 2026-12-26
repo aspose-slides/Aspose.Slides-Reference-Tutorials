@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng biểu đồ và đường tùy chỉnh bằng Aspose.Slides for Python. Làm theo hướng dẫn từng bước này để cải thiện bài thuyết trình hiệu quả."
-"title": "Cải thiện bài thuyết trình PowerPoint&#58; Thêm biểu đồ và đường tùy chỉnh bằng Aspose.Slides Python"
+"title": "Cải thiện bài thuyết trình PowerPoint: Thêm biểu đồ và đường tùy chỉnh bằng Aspose.Slides Python"
 "url": "/vi/python-net/charts-graphs/aspose-slides-python-enhance-presentations-charts-lines/"
 "weight": 1
 ---

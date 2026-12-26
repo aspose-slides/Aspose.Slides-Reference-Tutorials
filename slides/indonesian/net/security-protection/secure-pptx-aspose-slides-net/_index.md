@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara melindungi presentasi PowerPoint dengan kata sandi menggunakan Aspose.Slides for .NET. Ikuti panduan ini untuk mengamankan properti dokumen secara efisien."
-"title": "Amankan dan Lindungi File PPTX Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Amankan dan Lindungi File PPTX Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/security-protection/secure-pptx-aspose-slides-net/"
 "weight": 1
 ---

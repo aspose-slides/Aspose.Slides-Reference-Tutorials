@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come creare presentazioni professionali con elenchi puntati di paragrafo utilizzando Aspose.Slides in Java. Segui questa guida per implementare efficacemente simboli e elenchi puntati numerati."
-"title": "Padroneggiare i punti elenco dei paragrafi in Java utilizzando Aspose.Slides&#58; una guida completa per presentazioni avanzate"
+"title": "Padroneggiare i punti elenco dei paragrafi in Java utilizzando Aspose.Slides: una guida completa per presentazioni avanzate"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

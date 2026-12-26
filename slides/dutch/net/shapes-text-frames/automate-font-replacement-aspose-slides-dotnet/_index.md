@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u lettertypevervanging in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor .NET. Deze handleiding biedt stapsgewijze instructies en codevoorbeelden."
-"title": "Automatiseer lettertypevervanging in PowerPoint met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer lettertypevervanging in PowerPoint met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/shapes-text-frames/automate-font-replacement-aspose-slides-dotnet/"
 "weight": 1
 ---

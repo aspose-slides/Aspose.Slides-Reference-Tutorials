@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 建立投影片註解的縮圖，增強您的簡報管理能力。"
-"title": "使用 Aspose.Slides for .NET 從投影片註解產生縮圖&#58;綜合指南"
+"title": "使用 Aspose.Slides for .NET 從投影片註解產生縮圖:綜合指南"
 "url": "/zh-hant/net/printing-rendering/create-thumbnail-images-slide-notes-aspose-slides-net/"
 "weight": 1
 ---

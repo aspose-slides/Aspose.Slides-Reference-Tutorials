@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Manipulation with Aspose.Slides Java&#58; Comprehensive Guide for Presentation Operations"
+title: "Master PowerPoint Manipulation with Aspose.Slides Java: Comprehensive Guide for Presentation Operations"
 description: "Learn to load, manipulate, and save PowerPoint presentations using Aspose.Slides Java. Master presentation operations efficiently with our step-by-step guide."
 date: "2025-04-17"
 weight: 1

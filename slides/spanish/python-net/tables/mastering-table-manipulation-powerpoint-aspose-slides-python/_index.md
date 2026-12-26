@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a automatizar las actualizaciones de tablas en PowerPoint usando Aspose.Slides para Python, ahorrando tiempo y esfuerzo en la edición de presentaciones."
-"title": "Automatizar las actualizaciones de tablas de PowerPoint con Aspose.Slides y Python&#58; una guía completa"
+"title": "Automatizar las actualizaciones de tablas de PowerPoint con Aspose.Slides y Python: una guía completa"
 "url": "/es/python-net/tables/mastering-table-manipulation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

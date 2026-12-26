@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara menambahkan beberapa slide kosong secara efisien dalam presentasi Anda dengan Aspose.Slides untuk Java. Sederhanakan pengelolaan slide dan tingkatkan produktivitas."
-"title": "Cara Menambahkan Beberapa Slide Kosong Menggunakan Aspose.Slides Java&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Beberapa Slide Kosong Menggunakan Aspose.Slides Java: Panduan Lengkap"
 "url": "/id/java/slide-management/aspose-slides-java-add-empty-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come usare Aspose.Slides per Python per migliorare le tue presentazioni con rientri precisi per i punti elenco e formattazione dei paragrafi. Aumenta la professionalità delle tue diapositive oggi stesso."
-"title": "Master Aspose.Slides Python&#58; Migliora le diapositive con rientro dei punti elenco e formattazione dei paragrafi"
+"title": "Master Aspose.Slides Python: Migliora le diapositive con rientro dei punti elenco e formattazione dei paragrafi"
 "url": "/it/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

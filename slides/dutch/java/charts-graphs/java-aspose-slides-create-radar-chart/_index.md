@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u radardiagrammen in Java kunt maken en aanpassen met Aspose.Slides. Deze handleiding behandelt de installatie, aanpassing van diagrammen en gegevensconfiguratie."
-"title": "Radardiagrammen maken in Java met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Radardiagrammen maken in Java met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/java/charts-graphs/java-aspose-slides-create-radar-chart/"
 "weight": 1
 ---

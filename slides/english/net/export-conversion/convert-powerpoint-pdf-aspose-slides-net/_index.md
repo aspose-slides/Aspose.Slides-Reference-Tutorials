@@ -1,5 +1,5 @@
 ---
-title: "How to Convert PowerPoint to PDF Using Aspose.Slides .NET&#58; A Complete Guide"
+title: "How to Convert PowerPoint to PDF Using Aspose.Slides .NET: A Complete Guide"
 description: "Learn how to convert PowerPoint presentations to high-quality PDFs using Aspose.Slides for .NET with customizable settings like image quality and text compression."
 date: "2025-04-15"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Mastering Bubble Chart Scaling in Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Mastering Bubble Chart Scaling in Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to scale bubble sizes effectively with Aspose.Slides for .NET, ensuring accurate and impactful data visualization in your PowerPoint presentations."
 date: "2025-04-15"
 weight: 1

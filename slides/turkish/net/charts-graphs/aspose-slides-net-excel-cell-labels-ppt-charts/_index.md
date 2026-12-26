@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Excel hücre değerlerini PowerPoint grafiklerinde dinamik etiketler olarak entegre etmek için Aspose.Slides for .NET'i nasıl kullanacağınızı öğrenin. Adım adım kılavuzla sunumlarınızı geliştirin."
-"title": "Aspose.Slides for .NET&#58; Excel Hücre Etiketleri PowerPoint Grafiklerinde | Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET: Excel Hücre Etiketleri PowerPoint Grafiklerinde | Adım Adım Kılavuz"
 "url": "/tr/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

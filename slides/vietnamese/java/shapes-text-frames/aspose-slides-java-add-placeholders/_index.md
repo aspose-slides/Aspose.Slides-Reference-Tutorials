@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thêm nội dung, biểu đồ, bảng và chỗ giữ chỗ văn bản vào slide Java bằng Aspose.Slides. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Thêm Placeholder vào Java Slides với Aspose.Slides&#58; Hướng dẫn toàn diện dành cho nhà phát triển"
+"title": "Thêm Placeholder vào Java Slides với Aspose.Slides: Hướng dẫn toàn diện dành cho nhà phát triển"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

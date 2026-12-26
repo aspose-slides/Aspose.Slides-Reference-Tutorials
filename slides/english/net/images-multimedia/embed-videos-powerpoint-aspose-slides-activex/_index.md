@@ -1,5 +1,5 @@
 ---
-title: "Embed Videos in PowerPoint Using Aspose.Slides and ActiveX Controls&#58; A Step-by-Step Guide"
+title: "Embed Videos in PowerPoint Using Aspose.Slides and ActiveX Controls: A Step-by-Step Guide"
 description: "Learn how to embed videos into your PowerPoint presentations using Aspose.Slides for .NET with ActiveX controls. This guide provides step-by-step instructions for seamless integration of multimedia content."
 date: "2025-04-15"
 weight: 1

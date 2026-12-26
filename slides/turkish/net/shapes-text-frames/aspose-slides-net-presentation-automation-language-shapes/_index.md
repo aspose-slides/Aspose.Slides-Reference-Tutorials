@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak varsayılan metin dilini ayarlayarak ve şekiller ekleyerek sunum oluşturmayı nasıl otomatikleştireceğinizi öğrenin. Çok dilli ve dinamik içerikler için mükemmeldir."
-"title": "Aspose.Slides ile Sunumları Otomatikleştirin&#58; Çok Dilli İçerik için Metin Dilini Ayarlayın ve Şekiller Ekleyin"
+"title": "Aspose.Slides ile Sunumları Otomatikleştirin: Çok Dilli İçerik için Metin Dilini Ayarlayın ve Şekiller Ekleyin"
 "url": "/tr/net/shapes-text-frames/aspose-slides-net-presentation-automation-language-shapes/"
 "weight": 1
 ---

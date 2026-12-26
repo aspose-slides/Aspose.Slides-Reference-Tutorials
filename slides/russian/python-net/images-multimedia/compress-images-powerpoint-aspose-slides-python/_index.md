@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как эффективно сжимать изображения в презентациях PowerPoint с помощью Aspose.Slides для Python. Уменьшите размеры файлов и улучшите производительность."
-"title": "Как сжимать изображения в PowerPoint с помощью Aspose.Slides Python&#58; Пошаговое руководство"
+"title": "Как сжимать изображения в PowerPoint с помощью Aspose.Slides Python: Пошаговое руководство"
 "url": "/ru/python-net/images-multimedia/compress-images-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

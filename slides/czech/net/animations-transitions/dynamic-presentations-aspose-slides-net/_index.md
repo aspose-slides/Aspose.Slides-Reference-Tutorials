@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak automatizovat vytváření snímků pomocí Aspose.Slides pro .NET. Tato příručka se zabývá nastavením, dynamickým přidáváním snímků a optimalizací pracovních postupů prezentací."
-"title": "Zvládnutí dynamických prezentací s Aspose.Slides .NET&#58; automatizace tvorby snímků"
+"title": "Zvládnutí dynamických prezentací s Aspose.Slides .NET: automatizace tvorby snímků"
 "url": "/cs/net/animations-transitions/dynamic-presentations-aspose-slides-net/"
 "weight": 1
 ---

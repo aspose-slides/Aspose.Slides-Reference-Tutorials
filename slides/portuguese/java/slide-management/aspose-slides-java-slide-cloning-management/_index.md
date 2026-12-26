@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a clonar slides e gerenciar apresentações de forma eficaz usando o Aspose.Slides para Java. Este guia aborda configuração, técnicas de clonagem e aplicações práticas."
-"title": "Dominando a clonagem de slides em Java com Aspose.Slides&#58; um guia completo para gerenciamento eficiente de apresentações"
+"title": "Dominando a clonagem de slides em Java com Aspose.Slides: um guia completo para gerenciamento eficiente de apresentações"
 "url": "/pt/java/slide-management/aspose-slides-java-slide-cloning-management/"
 "weight": 1
 ---

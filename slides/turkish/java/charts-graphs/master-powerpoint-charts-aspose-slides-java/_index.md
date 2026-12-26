@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint grafiklerinizi nasıl özelleştireceğinizi ve geliştireceğinizi öğrenin. Kategori eksen türlerini değiştirin, birimleri yapılandırın ve kolayca kaydedin."
-"title": "Dinamik Sunum Geliştirmeleri için Java&#58; Aspose.Slides'ta PowerPoint Grafiklerine Hakim Olma"
+"title": "Dinamik Sunum Geliştirmeleri için Java: Aspose.Slides'ta PowerPoint Grafiklerine Hakim Olma"
 "url": "/tr/java/charts-graphs/master-powerpoint-charts-aspose-slides-java/"
 "weight": 1
 ---

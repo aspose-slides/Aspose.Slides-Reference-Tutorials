@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java を使用してスライドを複製し、プレゼンテーションを効果的に管理する方法を学びましょう。このガイドでは、セットアップ、複製テクニック、そして実用的なアプリケーションについて説明します。"
-"title": "Aspose.Slides を使用した Java でのスライド複製の習得&#58; 効率的なプレゼンテーション管理のための総合ガイド"
+"title": "Aspose.Slides を使用した Java でのスライド複製の習得: 効率的なプレゼンテーション管理のための総合ガイド"
 "url": "/ja/java/slide-management/aspose-slides-java-slide-cloning-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke HTML yang ramah web menggunakan Aspose.Slides untuk Java. Tingkatkan aksesibilitas dan kolaborasi dengan panduan lengkap ini."
-"title": "Cara Mengonversi PowerPoint ke HTML Menggunakan Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengonversi PowerPoint ke HTML Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/export-conversion/convert-powerpoint-html-aspose-slides-java/"
 "weight": 1
 ---

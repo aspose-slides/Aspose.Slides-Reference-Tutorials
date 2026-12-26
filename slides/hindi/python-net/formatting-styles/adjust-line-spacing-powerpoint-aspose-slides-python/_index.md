@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python के साथ PowerPoint स्लाइड में लाइन स्पेसिंग को समायोजित करना सीखें। अपनी प्रस्तुतियों में पठनीयता और व्यावसायिकता बढ़ाएँ।"
-"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में लाइन स्पेसिंग समायोजित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Python का उपयोग करके PowerPoint में लाइन स्पेसिंग समायोजित करें: एक व्यापक गाइड"
 "url": "/hi/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

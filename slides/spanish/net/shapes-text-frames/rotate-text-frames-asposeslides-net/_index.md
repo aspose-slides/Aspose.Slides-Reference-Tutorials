@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a rotar marcos de texto en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía abarca la configuración, la implementación y las prácticas recomendadas."
-"title": "Girar marcos de texto en PowerPoint con Aspose.Slides .NET&#58; Guía paso a paso"
+"title": "Girar marcos de texto en PowerPoint con Aspose.Slides .NET: Guía paso a paso"
 "url": "/es/net/shapes-text-frames/rotate-text-frames-asposeslides-net/"
 "weight": 1
 ---

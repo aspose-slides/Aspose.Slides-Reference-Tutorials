@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Lär dig hur du justerar rutnätsegenskaper i PowerPoint med Aspose.Slides för Python. Förbättra dina bilders visuella attraktionskraft och presentationsflöde utan ansträngning."
-"title": "Optimera PowerPoint-rutnät med Aspose.Slides Python &#5; En steg-för-steg-guide"
+"title": "Optimera PowerPoint-rutnät med Aspose.Slides Python: En steg-för-steg-guide"
 "url": "/sv/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

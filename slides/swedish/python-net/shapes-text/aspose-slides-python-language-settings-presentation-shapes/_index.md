@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Lär dig hur du automatiserar språkinställningar för text i PowerPoint-former med hjälp av Aspose.Slides Python. Förbättra dina presentationer effektivt med flerspråkigt stöd."
-"title": "Ställ in språk i PowerPoint-former med hjälp av Aspose.Slides Python &#58; En komplett guide"
+"title": "Ställ in språk i PowerPoint-former med hjälp av Aspose.Slides Python: En komplett guide"
 "url": "/sv/python-net/shapes-text/aspose-slides-python-language-settings-presentation-shapes/"
 "weight": 1
 ---

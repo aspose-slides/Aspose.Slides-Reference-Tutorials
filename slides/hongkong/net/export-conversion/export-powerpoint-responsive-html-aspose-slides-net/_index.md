@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報匯出為響應式 HTML。透過本逐步指南確保您的投影片在任何裝置上都看起來很棒。"
-"title": "使用 Aspose.Slides for .NET 將 PowerPoint 匯出為響應式 HTML&#58;綜合指南"
+"title": "使用 Aspose.Slides for .NET 將 PowerPoint 匯出為響應式 HTML:綜合指南"
 "url": "/zh-hant/net/export-conversion/export-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

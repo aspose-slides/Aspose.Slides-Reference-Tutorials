@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों से टेक्स्ट निष्कर्षण में महारत हासिल करें। टिप्पणियाँ, स्लाइड टेक्स्ट और नोट्स को कुशलतापूर्वक निकालना सीखें।"
-"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुतियों से पाठ निकालें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुतियों से पाठ निकालें: एक व्यापक गाइड"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-extract-text-presentation/"
 "weight": 1
 ---

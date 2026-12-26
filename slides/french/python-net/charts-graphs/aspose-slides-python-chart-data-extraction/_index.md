@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Apprenez à automatiser l'extraction de données graphiques à partir de présentations PowerPoint avec Aspose.Slides pour Python. Améliorez votre productivité et rationalisez votre flux de travail."
-"title": "Automatiser l'extraction de données de graphiques PowerPoint avec Aspose.Slides en Python &#58; un guide complet"
+"title": "Automatiser l'extraction de données de graphiques PowerPoint avec Aspose.Slides en Python: un guide complet"
 "url": "/fr/python-net/charts-graphs/aspose-slides-python-chart-data-extraction/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि Aspose.Slides for Python का उपयोग करके PowerPoint में आकार समायोजन कैसे संशोधित करें। यह गाइड सेटअप से लेकर उन्नत अनुकूलन तक सब कुछ कवर करती है।"
-"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint आकृतियों को संशोधित करें&#58; एक व्यापक गाइड"
+"title": "पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint आकृतियों को संशोधित करें: एक व्यापक गाइड"
 "url": "/hi/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1
 ---

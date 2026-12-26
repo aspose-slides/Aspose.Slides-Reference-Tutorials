@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να επαληθεύετε τους κωδικούς πρόσβασης του PowerPoint με το Aspose.Slides για Python. Ακολουθήστε αυτόν τον ολοκληρωμένο οδηγό για να ασφαλίσετε και να διαχειριστείτε αποτελεσματικά τις παρουσιάσεις που προστατεύονται με κωδικό πρόσβασης."
-"title": "Πώς να επαληθεύσετε τους κωδικούς πρόσβασης του PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python&#58; Ένας πλήρης οδηγός"
+"title": "Πώς να επαληθεύσετε τους κωδικούς πρόσβασης του PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python: Ένας πλήρης οδηγός"
 "url": "/el/python-net/security-protection/verify-powerpoint-passwords-aspose-slides-python/"
 "weight": 1
 ---

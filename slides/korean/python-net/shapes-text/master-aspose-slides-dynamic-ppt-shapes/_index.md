@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 슬라이드에 역동적인 모양을 만들고 스타일을 적용하는 방법을 알아보세요. 사용자 지정 채우기, 선, 텍스트를 사용하여 프레젠테이션을 더욱 돋보이게 하세요."
-"title": "동적 PowerPoint 모양을 위한 Aspose.Slides 마스터하기&#58; Python으로 슬라이드 만들기 및 스타일 지정"
+"title": "동적 PowerPoint 모양을 위한 Aspose.Slides 마스터하기: Python으로 슬라이드 만들기 및 스타일 지정"
 "url": "/ko/python-net/shapes-text/master-aspose-slides-dynamic-ppt-shapes/"
 "weight": 1
 ---

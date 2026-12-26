@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je Aspose.Slides met Java gebruikt om presentatiebeheer te automatiseren. Laad, bewerk en sla PowerPoint-bestanden eenvoudig op."
-"title": "Master Aspose.Slides Java voor PowerPoint-beheer&#58; presentaties moeiteloos laden, bewerken en opslaan"
+"title": "Master Aspose.Slides Java voor PowerPoint-beheer: presentaties moeiteloos laden, bewerken en opslaan"
 "url": "/nl/java/presentation-operations/aspose-slides-java-presentation-manipulation/"
 "weight": 1
 ---

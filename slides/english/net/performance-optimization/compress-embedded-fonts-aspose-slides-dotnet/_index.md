@@ -1,5 +1,5 @@
 ---
-title: "Optimize PowerPoint Presentations&#58; Compress Embedded Fonts Using Aspose.Slides for .NET"
+title: "Optimize PowerPoint Presentations: Compress Embedded Fonts Using Aspose.Slides for .NET"
 description: "Learn how to compress embedded fonts in presentations with Aspose.Slides for .NET, reducing file sizes and improving performance."
 date: "2025-04-16"
 weight: 1

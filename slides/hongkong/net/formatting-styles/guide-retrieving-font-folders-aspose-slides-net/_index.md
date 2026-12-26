@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 有效管理字體目錄，確保在不同系統之間實現一致的簡報渲染。"
-"title": "如何在 Aspose.Slides for .NET&#58; 中擷取字型資料夾完整指南"
+"title": "如何在 Aspose.Slides for .NET: 中擷取字型資料夾完整指南"
 "url": "/zh-hant/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Naučte se, jak programově spravovat rozvržení snímků v prezentacích pomocí Aspose.Slides pro .NET. Tato příručka se zabývá načítáním a přidáváním rozvržených snímků a efektivní optimalizací vašeho pracovního postupu."
-"title": "Zvládnutí rozvržení snímků s Aspose.Slides .NET&#58; Kompletní průvodce pro vývojáře"
+"title": "Zvládnutí rozvržení snímků s Aspose.Slides .NET: Kompletní průvodce pro vývojáře"
 "url": "/cs/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

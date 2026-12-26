@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak skrýt názvy grafů, osy, legendy a čáry mřížky pomocí Aspose.Slides pro .NET. Přizpůsobte si vzhled řad pomocí značek a stylů čar."
-"title": "Přizpůsobení hlavního grafu v Aspose.Slides .NET&#58; Skrytí a vylepšení prvků grafu"
+"title": "Přizpůsobení hlavního grafu v Aspose.Slides .NET: Skrytí a vylepšení prvků grafu"
 "url": "/cs/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

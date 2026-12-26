@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke format XPS dengan mudah menggunakan pustaka Aspose.Slides for .NET yang canggih. Sederhanakan proses konversi dokumen Anda dengan mudah."
-"title": "Konversi PPTX ke XPS dengan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Konversi PPTX ke XPS dengan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/presentation-operations/convert-pptx-to-xps-aspose-slides-net/"
 "weight": 1
 ---

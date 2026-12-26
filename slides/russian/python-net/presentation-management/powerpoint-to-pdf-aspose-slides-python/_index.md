@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как преобразовать презентации PowerPoint в совместимые PDF-файлы с помощью Aspose.Slides для Python, обеспечив доступность и долгосрочное хранение."
-"title": "Мастер преобразования PowerPoint в PDF с помощью Aspose.Slides для Python&#58; обеспечение соответствия и доступности"
+"title": "Мастер преобразования PowerPoint в PDF с помощью Aspose.Slides для Python: обеспечение соответствия и доступности"
 "url": "/ru/python-net/presentation-management/powerpoint-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

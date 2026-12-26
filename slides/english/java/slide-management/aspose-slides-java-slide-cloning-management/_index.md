@@ -1,5 +1,5 @@
 ---
-title: "Mastering Slide Cloning in Java with Aspose.Slides&#58; A Comprehensive Guide for Efficient Presentation Management"
+title: "Mastering Slide Cloning in Java with Aspose.Slides: A Comprehensive Guide for Efficient Presentation Management"
 description: "Learn how to clone slides and manage presentations effectively using Aspose.Slides for Java. This guide covers setup, cloning techniques, and practical applications."
 date: "2025-04-18"
 weight: 1

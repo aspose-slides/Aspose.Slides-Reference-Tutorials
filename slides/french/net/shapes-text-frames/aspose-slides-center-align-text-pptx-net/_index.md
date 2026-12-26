@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à centrer du texte dans vos présentations PowerPoint avec Aspose.Slides pour .NET. Ce guide couvre la configuration, la mise en œuvre et les bonnes pratiques."
-"title": "Aligner le texte au centre dans PPTX à l'aide d'Aspose.Slides pour .NET &#58; Guide du développeur"
+"title": "Aligner le texte au centre dans PPTX à l'aide d'Aspose.Slides pour .NET: Guide du développeur"
 "url": "/fr/net/shapes-text-frames/aspose-slides-center-align-text-pptx-net/"
 "weight": 1
 ---

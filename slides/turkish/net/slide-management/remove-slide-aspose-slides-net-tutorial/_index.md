@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarından slaytları programatik olarak nasıl kaldıracağınızı öğrenin. Bu kılavuz kurulum, kod uygulaması ve pratik kullanım durumlarını kapsar."
-"title": "Aspose.Slides&#58;ı Kullanarak .NET'te Bir Slaytı Kaldırma Adım Adım Kılavuzu"
+"title": "Aspose.Slides:ı Kullanarak .NET'te Bir Slaytı Kaldırma Adım Adım Kılavuzu"
 "url": "/tr/net/slide-management/remove-slide-aspose-slides-net-tutorial/"
 "weight": 1
 ---

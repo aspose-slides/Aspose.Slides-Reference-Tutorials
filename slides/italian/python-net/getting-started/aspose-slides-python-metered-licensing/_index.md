@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come implementare le licenze a consumo con Aspose.Slides in Python. Monitora il consumo delle API, gestisci le risorse in modo efficiente e garantisci il rispetto dei limiti di licenza."
-"title": "Implementazione delle licenze a consumo in Aspose.Slides per Python&#58; una guida completa"
+"title": "Implementazione delle licenze a consumo in Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

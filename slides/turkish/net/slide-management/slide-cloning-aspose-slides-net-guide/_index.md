@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak sunumlar arasında slayt klonlamanın nasıl otomatikleştirileceğini öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides&#58;ı Kullanarak .NET'te Slaytları Nasıl Klonlarsınız Adım Adım Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak .NET'te Slaytları Nasıl Klonlarsınız Adım Adım Kılavuz"
 "url": "/tr/net/slide-management/slide-cloning-aspose-slides-net-guide/"
 "weight": 1
 ---

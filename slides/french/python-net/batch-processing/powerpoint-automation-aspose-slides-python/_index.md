@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à automatiser la manipulation des diapositives PowerPoint avec Aspose.Slides pour Python. Ce guide explique comment accéder aux diapositives, créer des présentations et ajouter du texte efficacement."
-"title": "Automatisez vos présentations PowerPoint avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Automatisez vos présentations PowerPoint avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/batch-processing/powerpoint-automation-aspose-slides-python/"
 "weight": 1
 ---

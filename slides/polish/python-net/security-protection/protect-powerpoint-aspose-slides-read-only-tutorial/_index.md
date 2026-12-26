@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak sprawić, by Twoje prezentacje PowerPoint były tylko do odczytu dzięki Aspose.Slides w Pythonie. Skutecznie zabezpieczaj dokumenty i zapobiegaj nieautoryzowanym edycjom."
-"title": "Chroń prezentacje PowerPoint&#58; Aspose.Slides samouczek tylko do odczytu dla języka Python"
+"title": "Chroń prezentacje PowerPoint: Aspose.Slides samouczek tylko do odczytu dla języka Python"
 "url": "/pl/python-net/security-protection/protect-powerpoint-aspose-slides-read-only-tutorial/"
 "weight": 1
 ---

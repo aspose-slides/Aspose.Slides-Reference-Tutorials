@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come configurare in modo efficiente le colonne di testo in Aspose.Slides per Java. Questa guida dettagliata illustra come aggiungere cornici di testo, impostare il numero e la spaziatura delle colonne e salvare le presentazioni."
-"title": "Come configurare colonne di testo in Aspose.Slides per Java&#58; una guida passo passo"
+"title": "Come configurare colonne di testo in Aspose.Slides per Java: una guida passo passo"
 "url": "/it/java/shapes-text-frames/configure-text-columns-aspose-slides-java/"
 "weight": 1
 ---

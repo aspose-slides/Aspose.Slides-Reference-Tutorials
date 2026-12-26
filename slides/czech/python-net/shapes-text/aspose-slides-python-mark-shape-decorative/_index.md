@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Naučte se, jak efektivně označit tvary jako dekorativní pomocí Aspose.Slides pro Python. Vylepšete své prezentace pomocí stabilních designových prvků."
-"title": "Jak označit tvary jako dekorativní v Aspose.Slides pro Python&#58; Komplexní průvodce"
+"title": "Jak označit tvary jako dekorativní v Aspose.Slides pro Python: Komplexní průvodce"
 "url": "/cs/python-net/shapes-text/aspose-slides-python-mark-shape-decorative/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Remove a Slide Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "How to Remove a Slide Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to remove slides using Aspose.Slides for Java with this detailed guide. Discover best practices, setup instructions, and implementation tips."
 date: "2025-04-18"
 weight: 1

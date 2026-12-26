@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Python, met functies voor het naast elkaar weergeven van afbeeldingen en het aanpassen van vormen."
-"title": "Automatiseer het maken van presentaties met Aspose.Slides in Python&#58; een uitgebreide handleiding"
+"title": "Automatiseer het maken van presentaties met Aspose.Slides in Python: een uitgebreide handleiding"
 "url": "/nl/python-net/generation-ai-integration/automate-presentation-creation-aspose-slides-python/"
 "weight": 1
 ---

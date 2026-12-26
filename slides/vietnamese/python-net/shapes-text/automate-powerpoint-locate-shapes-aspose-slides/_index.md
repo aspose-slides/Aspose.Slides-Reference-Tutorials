@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động hóa PowerPoint bằng cách định vị hình dạng bằng văn bản thay thế với Aspose.Slides cho Python. Cải thiện bài thuyết trình của bạn một cách hiệu quả."
-"title": "Tự động hóa PowerPoint&#58; Xác định vị trí và thao tác hình dạng trong Slide bằng Aspose.Slides cho Python"
+"title": "Tự động hóa PowerPoint: Xác định vị trí và thao tác hình dạng trong Slide bằng Aspose.Slides cho Python"
 "url": "/vi/python-net/shapes-text/automate-powerpoint-locate-shapes-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Java 中的 Aspose.Slides 建立帶有段落項目符號的專業簡報。按照本指南有效地實現符號和編號項目符號。"
-"title": "使用 Aspose.Slides&#58; 掌握 Java 中的段落項目符號增強演示的綜合指南"
+"title": "使用 Aspose.Slides: 掌握 Java 中的段落項目符號增強演示的綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

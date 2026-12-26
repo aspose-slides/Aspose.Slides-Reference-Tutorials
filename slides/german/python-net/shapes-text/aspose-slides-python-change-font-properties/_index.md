@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie Schrifteigenschaften in PowerPoint-Präsentationen mit Aspose.Slides für Python programmgesteuert ändern. Passen Sie Schriftarten, Stile und Farben effektiv an."
-"title": "Master Aspose.Slides für Python&#58; PowerPoint-Schrifteigenschaften programmgesteuert ändern"
+"title": "Master Aspose.Slides für Python: PowerPoint-Schrifteigenschaften programmgesteuert ändern"
 "url": "/de/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

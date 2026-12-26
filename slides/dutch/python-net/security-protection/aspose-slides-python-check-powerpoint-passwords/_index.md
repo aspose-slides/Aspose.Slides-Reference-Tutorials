@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u schrijf- en openbeveiligingswachtwoorden voor PowerPoint-presentaties kunt verifiëren met Aspose.Slides met deze stapsgewijze handleiding. Verbeter moeiteloos de beveiliging van uw documenten."
-"title": "PowerPoint-wachtwoorden controleren met Aspose.Slides in Python&#58; een uitgebreide handleiding"
+"title": "PowerPoint-wachtwoorden controleren met Aspose.Slides in Python: een uitgebreide handleiding"
 "url": "/nl/python-net/security-protection/aspose-slides-python-check-powerpoint-passwords/"
 "weight": 1
 ---

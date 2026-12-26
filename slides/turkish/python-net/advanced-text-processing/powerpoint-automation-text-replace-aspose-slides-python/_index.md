@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarında metin değiştirmeyi nasıl otomatikleştireceğinizi öğrenin. Özel yazı tipleri uygularken slaytları verimli bir şekilde güncelleyin."
-"title": "PowerPoint Metin Değiştirmeyi Otomatikleştirin&#58; Python için Aspose.Slides ile Bul ve Değiştir"
+"title": "PowerPoint Metin Değiştirmeyi Otomatikleştirin: Python için Aspose.Slides ile Bul ve Değiştir"
 "url": "/tr/python-net/advanced-text-processing/powerpoint-automation-text-replace-aspose-slides-python/"
 "weight": 1
 ---

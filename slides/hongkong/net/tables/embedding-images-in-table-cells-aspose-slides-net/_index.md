@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 將圖片無縫嵌入到 PowerPoint 簡報的表格單元格中。透過這個簡單的教學來增強您的幻燈片。"
-"title": "如何使用 Aspose.Slides for .NET&#58; 在 PowerPoint 表格單元格中嵌入圖像逐步指南"
+"title": "如何使用 Aspose.Slides for .NET: 在 PowerPoint 表格單元格中嵌入圖像逐步指南"
 "url": "/zh-hant/net/tables/embedding-images-in-table-cells-aspose-slides-net/"
 "weight": 1
 ---

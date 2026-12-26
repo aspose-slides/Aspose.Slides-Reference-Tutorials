@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menghapus slide dari presentasi PowerPoint secara terprogram menggunakan Aspose.Slides untuk Python. Panduan lengkap ini mencakup instalasi, implementasi, dan aplikasi praktis."
-"title": "Cara Menghapus Slide Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Menghapus Slide Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/slide-operations/remove-slides-aspose-slides-python-guide/"
 "weight": 1
 ---

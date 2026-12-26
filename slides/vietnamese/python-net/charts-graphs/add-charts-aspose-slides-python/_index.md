@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách nâng cao bài thuyết trình của bạn bằng biểu đồ động bằng Aspose.Slides for Python. Làm theo hướng dẫn toàn diện của chúng tôi để thêm và tùy chỉnh biểu đồ một cách liền mạch."
-"title": "Cách thêm biểu đồ vào slide bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Cách thêm biểu đồ vào slide bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/add-charts-aspose-slides-python/"
 "weight": 1
 ---

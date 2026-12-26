@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "學習使用 Aspose.Slides for Python 增強您的 PowerPoint 簡報。本指南涵蓋如何有效率地建立、格式化和最佳化 SmartArt 形狀。"
-"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 中的 SmartArt&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 中的 SmartArt:綜合指南"
 "url": "/zh-hant/python-net/smart-art-diagrams/aspose-slides-python-smartart-presentation-guide/"
 "weight": 1
 ---

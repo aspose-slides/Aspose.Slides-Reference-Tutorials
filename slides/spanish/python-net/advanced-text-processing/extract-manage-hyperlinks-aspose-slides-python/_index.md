@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a extraer y administrar hipervínculos en presentaciones de PowerPoint con Aspose.Slides para Python. Garantice la integridad de los enlaces y mejore la gestión de documentos."
-"title": "Extraer y administrar hipervínculos en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Extraer y administrar hipervínculos en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/advanced-text-processing/extract-manage-hyperlinks-aspose-slides-python/"
 "weight": 1
 ---

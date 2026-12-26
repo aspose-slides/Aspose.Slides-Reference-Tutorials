@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u aangepaste regels voor lettertype-fallback implementeert in Aspose.Slides voor Java, zodat tekst naadloos wordt weergegeven in presentaties met diverse tekensets."
-"title": "Het beheersen van lettertype-fallback in Aspose.Slides Java&#58; een stapsgewijze handleiding"
+"title": "Het beheersen van lettertype-fallback in Aspose.Slides Java: een stapsgewijze handleiding"
 "url": "/nl/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menetapkan budaya yang disukai dan menghitung rumus spreadsheet secara akurat dalam presentasi menggunakan Aspose.Slides Java. Sempurnakan presentasi berbasis data Anda dengan perhitungan yang akurat secara budaya."
-"title": "Menguasai Java Aspose.Slides untuk Data yang Akurat Secara Budaya&#58; Panduan Lengkap"
+"title": "Menguasai Java Aspose.Slides untuk Data yang Akurat Secara Budaya: Panduan Lengkap"
 "url": "/id/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

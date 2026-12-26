@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan pembuatan presentasi dengan menyetel bahasa teks default dan menambahkan bentuk menggunakan Aspose.Slides for .NET. Sempurna untuk konten multibahasa dan dinamis."
-"title": "Otomatiskan Presentasi dengan Aspose.Slides&#58; Atur Bahasa Teks & Tambahkan Bentuk untuk Konten Multibahasa"
+"title": "Otomatiskan Presentasi dengan Aspose.Slides: Atur Bahasa Teks & Tambahkan Bentuk untuk Konten Multibahasa"
 "url": "/id/net/shapes-text-frames/aspose-slides-net-presentation-automation-language-shapes/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à configurer les titres, les axes et les légendes des graphiques avec Aspose.Slides pour .NET. Ce guide couvre toutes les étapes, de la configuration de base à la personnalisation avancée."
-"title": "Configuration des graphiques principaux dans .NET avec Aspose.Slides &#58; un guide complet"
+"title": "Configuration des graphiques principaux dans .NET avec Aspose.Slides: un guide complet"
 "url": "/fr/net/charts-graphs/master-chart-configuration-aspose-slides-dotnet/"
 "weight": 1
 ---

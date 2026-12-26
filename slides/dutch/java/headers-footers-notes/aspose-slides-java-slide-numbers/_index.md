@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u dianummers instelt en ophaalt met Aspose.Slides voor Java. Verbeter uw presentatiebeheer met deze uitgebreide handleiding."
-"title": "Master Aspose.Slides voor Java&#58; dianummers in presentaties instellen en ophalen"
+"title": "Master Aspose.Slides voor Java: dianummers in presentaties instellen en ophalen"
 "url": "/nl/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara membuat gambar mini bentuk yang akurat dalam slide PowerPoint menggunakan Aspose.Slides untuk Python. Sempurna untuk presentasi otomatis dan ringkasan visual."
-"title": "Membuat Thumbnail Bentuk PowerPoint Menggunakan Aspose.Slides di Python&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Thumbnail Bentuk PowerPoint Menggunakan Aspose.Slides di Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/shapes-text/create-powerpoint-shape-thumbnails-aspose-slides-python-guide/"
 "weight": 1
 ---

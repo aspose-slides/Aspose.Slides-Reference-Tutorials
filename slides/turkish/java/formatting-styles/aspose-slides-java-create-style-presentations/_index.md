@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides kullanarak Java'da dinamik sunumların nasıl oluşturulacağını ve biçimlendirileceğini öğrenin. Bu kılavuz kurulumdan görsel efektlerin uygulanmasına kadar her şeyi kapsar."
-"title": "Aspose.Slides for Java&#58; Sunumları Oluşturmak ve Stillendirmek İçin Adım Adım Kılavuz"
+"title": "Aspose.Slides for Java: Sunumları Oluşturmak ve Stillendirmek İçin Adım Adım Kılavuz"
 "url": "/tr/java/formatting-styles/aspose-slides-java-create-style-presentations/"
 "weight": 1
 ---

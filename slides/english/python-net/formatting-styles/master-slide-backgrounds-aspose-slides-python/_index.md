@@ -1,5 +1,5 @@
 ---
-title: "Master Slide Backgrounds in Python using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Master Slide Backgrounds in Python using Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to access and modify slide backgrounds with Aspose.Slides for Python. Enhance your PowerPoint presentations with detailed steps, examples, and practical applications."
 date: "2025-04-23"
 weight: 1

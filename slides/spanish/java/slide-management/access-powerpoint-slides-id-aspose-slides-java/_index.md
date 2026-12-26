@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a acceder eficientemente a diapositivas específicas en una presentación de PowerPoint usando sus identificadores únicos con Aspose.Slides para Java. Optimice la gestión de diapositivas."
-"title": "Acceder a diapositivas de PowerPoint por ID con Aspose.Slides Java&#58; una guía completa"
+"title": "Acceder a diapositivas de PowerPoint por ID con Aspose.Slides Java: una guía completa"
 "url": "/es/java/slide-management/access-powerpoint-slides-id-aspose-slides-java/"
 "weight": 1
 ---

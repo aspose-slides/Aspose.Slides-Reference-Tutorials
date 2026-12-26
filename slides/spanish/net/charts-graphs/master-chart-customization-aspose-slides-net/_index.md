@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a ocultar títulos, ejes, leyendas y líneas de cuadrícula de gráficos con Aspose.Slides para .NET. Personalice la apariencia de las series con marcadores y estilos de línea."
-"title": "Personalización de gráficos maestros en Aspose.Slides .NET&#58; Ocultar y mejorar elementos de gráficos"
+"title": "Personalización de gráficos maestros en Aspose.Slides .NET: Ocultar y mejorar elementos de gráficos"
 "url": "/es/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

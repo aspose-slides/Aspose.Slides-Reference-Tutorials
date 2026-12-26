@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo và quản lý các hình dạng nhóm trong Aspose.Slides cho .NET, nâng cao bài thuyết trình của bạn với nội dung được sắp xếp. Lý tưởng cho các nhà phát triển sử dụng C# và Visual Studio."
-"title": "Làm chủ các hình dạng nhóm trong Aspose.Slides .NET&#58; Một hướng dẫn toàn diện"
+"title": "Làm chủ các hình dạng nhóm trong Aspose.Slides .NET: Một hướng dẫn toàn diện"
 "url": "/vi/net/shapes-text-frames/group-shapes-aspose-slides-net-tutorial/"
 "weight": 1
 ---

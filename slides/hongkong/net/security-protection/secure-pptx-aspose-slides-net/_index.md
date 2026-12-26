@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 對 PowerPoint 簡報進行密碼保護。依照本指南可以有效地保護文件屬性。"
-"title": "使用 Aspose.Slides for .NET&#58; 保護 PPTX 檔案綜合指南"
+"title": "使用 Aspose.Slides for .NET: 保護 PPTX 檔案綜合指南"
 "url": "/zh-hant/net/security-protection/secure-pptx-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Python&#58; How to Add Image Bullets in PowerPoint PPTs"
+title: "Aspose.Slides Python: How to Add Image Bullets in PowerPoint PPTs"
 description: "Learn how to add image bullets to your PowerPoint presentations using Aspose.Slides for Python. This guide covers installation, setup, and practical use cases."
 date: "2025-04-24"
 weight: 1

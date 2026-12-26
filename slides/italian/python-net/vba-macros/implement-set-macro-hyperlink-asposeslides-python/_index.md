@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come migliorare le tue presentazioni PowerPoint implementando i clic sui collegamenti ipertestuali macro con Aspose.Slides per Python. Questa guida illustra la configurazione, l'implementazione e la risoluzione dei problemi."
-"title": "Come implementare il clic sul collegamento ipertestuale della macro Set in Aspose.Slides utilizzando Python&#58; una guida passo passo"
+"title": "Come implementare il clic sul collegamento ipertestuale della macro Set in Aspose.Slides utilizzando Python: una guida passo passo"
 "url": "/it/python-net/vba-macros/implement-set-macro-hyperlink-asposeslides-python/"
 "weight": 1
 ---

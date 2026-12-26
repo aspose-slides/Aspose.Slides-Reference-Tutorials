@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a resaltar texto en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas."
-"title": "Cómo resaltar texto en PowerPoint con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo resaltar texto en PowerPoint con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/shapes-text-frames/highlight-text-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

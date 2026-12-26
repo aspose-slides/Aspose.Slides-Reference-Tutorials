@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 以程式設計方式新增和擷取圖表佈局尺寸。使用動態圖表增強您的簡報效果。"
-"title": "掌握 Python 的 Aspose.Slides&#58;新增與擷取圖表版面尺寸"
+"title": "掌握 Python 的 Aspose.Slides:新增與擷取圖表版面尺寸"
 "url": "/zh-hant/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

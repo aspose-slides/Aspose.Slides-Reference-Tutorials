@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a automatizar la creación de gráficos en PowerPoint con Aspose.Slides para Python. Esta guía paso a paso explica cómo inicializar, formatear y guardar sus presentaciones."
-"title": "Automatiza la creación de gráficos de PowerPoint con Aspose.Slides para Python&#58; guía paso a paso"
+"title": "Automatiza la creación de gráficos de PowerPoint con Aspose.Slides para Python: guía paso a paso"
 "url": "/es/python-net/charts-graphs/powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

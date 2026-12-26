@@ -1,5 +1,5 @@
 ---
-title: "How to Add Rounded Borders to PowerPoint Charts Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "How to Add Rounded Borders to PowerPoint Charts Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to enhance your PowerPoint charts with rounded borders using Aspose.Slides .NET. Follow this comprehensive guide for a modern presentation design."
 date: "2025-04-15"
 weight: 1

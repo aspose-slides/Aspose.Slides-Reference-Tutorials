@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tạo hình ảnh thu nhỏ của ghi chú trang chiếu bằng Aspose.Slides cho .NET, nâng cao khả năng quản lý bài thuyết trình của bạn."
-"title": "Tạo hình ảnh thu nhỏ từ ghi chú trang trình bày bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Tạo hình ảnh thu nhỏ từ ghi chú trang trình bày bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/printing-rendering/create-thumbnail-images-slide-notes-aspose-slides-net/"
 "weight": 1
 ---

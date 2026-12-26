@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à automatiser la mise en surbrillance de texte dans vos présentations PowerPoint avec Aspose.Slides Java et les expressions régulières. Ce guide couvre le chargement, la compilation de modèles, l'application de surlignages et l'enregistrement de fichiers."
-"title": "Maîtriser Aspose.Slides Java &#58; Surligner du texte dans PowerPoint à l'aide d'expressions régulières"
+"title": "Maîtriser Aspose.Slides Java: Surligner du texte dans PowerPoint à l'aide d'expressions régulières"
 "url": "/fr/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को कुशलतापूर्वक प्रबंधित करना सीखें, फ़ाइलों को लोड करने और सहेजने के विकल्पों को कॉन्फ़िगर करने से लेकर स्लाइड्स को साफ़ करने और प्रस्तुतियों को सहेजने तक।"
-"title": "Aspose.Slides के साथ जावा में प्रेजेंटेशन प्रबंधन में महारत हासिल करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides के साथ जावा में प्रेजेंटेशन प्रबंधन में महारत हासिल करें: एक संपूर्ण गाइड"
 "url": "/hi/java/presentation-operations/master-presentation-management-aspose-slides-java/"
 "weight": 1
 ---

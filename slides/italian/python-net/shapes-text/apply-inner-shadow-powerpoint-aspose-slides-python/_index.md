@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come applicare un effetto ombra interna alle caselle di testo in PowerPoint con Aspose.Slides per Python. Migliora le tue presentazioni in modo semplice e professionale."
-"title": "Applicare l'ombra interna in PowerPoint utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Applicare l'ombra interna in PowerPoint utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides .NET을 사용하여 프레젠테이션 모양을 확장 가능한 벡터 그래픽(SVG)으로 변환하는 방법을 알아보고, 고품질 프레젠테이션을 위해 프레임 크기와 회전을 유지합니다."
-"title": "Aspose.Slides .NET에서 SVG로 모양 렌더링하기&#58; 프레임 크기 및 회전 가이드"
+"title": "Aspose.Slides .NET에서 SVG로 모양 렌더링하기: 프레임 크기 및 회전 가이드"
 "url": "/ko/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

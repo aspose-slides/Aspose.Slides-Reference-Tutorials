@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides Java&#58; Add and Manipulate SmartArt in Presentations"
+title: "Aspose.Slides Java: Add and Manipulate SmartArt in Presentations"
 description: "Learn how to add, modify, and manage SmartArt graphics in your presentations using Aspose.Slides for Java. Enhance visual appeal with step-by-step guidance."
 date: "2025-04-18"
 weight: 1

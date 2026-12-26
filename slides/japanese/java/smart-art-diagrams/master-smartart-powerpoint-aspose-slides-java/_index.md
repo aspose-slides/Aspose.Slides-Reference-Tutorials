@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Javaを使ってSmartArtでプレゼンテーションを強化する方法を学びましょう。このガイドでは、セットアップ、カスタマイズ、自動化について説明します。"
-"title": "PowerPoint で SmartArt をマスターする &#58; Aspose.Slides Java を使用してプレゼンテーションを自動化する"
+"title": "PowerPoint で SmartArt をマスターする: Aspose.Slides Java を使用してプレゼンテーションを自動化する"
 "url": "/ja/java/smart-art-diagrams/master-smartart-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

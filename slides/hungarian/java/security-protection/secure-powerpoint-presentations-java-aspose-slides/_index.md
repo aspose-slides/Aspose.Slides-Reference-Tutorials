@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Ismerje meg, hogyan teheti biztonságossá PowerPoint-bemutatóit Java és Aspose.Slides használatával, beleértve a könyvtárkezelést és a jelszótitkosítást. Ideális az érzékeny adatok védelmére."
-"title": "Biztonságos PowerPoint prezentációk Java nyelven&#58; Könyvtárkezelés és jelszótitkosítás az Aspose.Slides segítségével"
+"title": "Biztonságos PowerPoint prezentációk Java nyelven: Könyvtárkezelés és jelszótitkosítás az Aspose.Slides segítségével"
 "url": "/hu/java/security-protection/secure-powerpoint-presentations-java-aspose-slides/"
 "weight": 1
 ---

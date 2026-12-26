@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách hợp nhất các ô trong bảng PowerPoint bằng Aspose.Slides .NET để thiết kế bản trình bày nâng cao. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
-"title": "Cách hợp nhất các ô trong bảng PowerPoint bằng Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Cách hợp nhất các ô trong bảng PowerPoint bằng Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/tables/merge-cells-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

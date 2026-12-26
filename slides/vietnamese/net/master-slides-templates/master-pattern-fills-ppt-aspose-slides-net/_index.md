@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng cách điền hình dạng với các mẫu tùy chỉnh bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Master Pattern Fills trong PowerPoint sử dụng Aspose.Slides .NET&#58; Hướng dẫn toàn diện cho nhà phát triển và nhà thiết kế"
+"title": "Master Pattern Fills trong PowerPoint sử dụng Aspose.Slides .NET: Hướng dẫn toàn diện cho nhà phát triển và nhà thiết kế"
 "url": "/vi/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

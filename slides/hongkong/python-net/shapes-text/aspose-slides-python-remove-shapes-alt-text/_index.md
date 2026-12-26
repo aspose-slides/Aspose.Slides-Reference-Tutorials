@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 的替代文字從 PowerPoint 投影片中動態刪除形狀。高效簡化您的簡報。"
-"title": "如何使用 Aspose.Slides for Python 透過 Alt 文字刪除形狀&#58;完整指南"
+"title": "如何使用 Aspose.Slides for Python 透過 Alt 文字刪除形狀:完整指南"
 "url": "/zh-hant/python-net/shapes-text/aspose-slides-python-remove-shapes-alt-text/"
 "weight": 1
 ---

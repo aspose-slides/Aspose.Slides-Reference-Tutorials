@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u lettertype-fallbackregels implementeert met Aspose.Slides voor Java, zodat uw meertalige presentaties correct worden weergegeven op verschillende systemen."
-"title": "Implementatie van lettertype-fallback in Aspose.Slides Java&#58; een uitgebreide handleiding voor meertalige presentaties"
+"title": "Implementatie van lettertype-fallback in Aspose.Slides Java: een uitgebreide handleiding voor meertalige presentaties"
 "url": "/nl/java/shapes-text-frames/implement-font-fallback-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak używać Aspose.Slides for Java do tworzenia i łączenia dynamicznych kształtów w prezentacjach PowerPoint. Ulepsz swoje slajdy za pomocą elips, prostokątów i łączników."
-"title": "Opanowanie kształtów programu PowerPoint w języku Java za pomocą Aspose.Slides&#58; Tworzenie i łączenie kształtów w celu tworzenia dynamicznych prezentacji"
+"title": "Opanowanie kształtów programu PowerPoint w języku Java za pomocą Aspose.Slides: Tworzenie i łączenie kształtów w celu tworzenia dynamicznych prezentacji"
 "url": "/pl/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

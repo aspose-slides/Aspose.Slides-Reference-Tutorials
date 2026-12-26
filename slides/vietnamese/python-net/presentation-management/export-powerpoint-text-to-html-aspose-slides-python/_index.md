@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách xuất văn bản hiệu quả từ slide PowerPoint sang HTML bằng Aspose.Slides for Python. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách xuất văn bản PowerPoint sang HTML bằng Aspose.Slides và Python&#58; Hướng dẫn từng bước"
+"title": "Cách xuất văn bản PowerPoint sang HTML bằng Aspose.Slides và Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/presentation-management/export-powerpoint-text-to-html-aspose-slides-python/"
 "weight": 1
 ---

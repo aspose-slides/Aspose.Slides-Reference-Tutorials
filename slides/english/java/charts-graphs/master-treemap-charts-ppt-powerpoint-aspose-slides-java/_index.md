@@ -1,5 +1,5 @@
 ---
-title: "Master TreeMap Charts in PowerPoint Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Master TreeMap Charts in PowerPoint Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn to create and customize TreeMap charts in PowerPoint with Aspose.Slides for Java. Enhance your presentations with advanced data visualization techniques."
 date: "2025-04-17"
 weight: 1

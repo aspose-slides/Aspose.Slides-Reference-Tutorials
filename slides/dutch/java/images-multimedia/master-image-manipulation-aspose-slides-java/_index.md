@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je afbeeldingen toevoegt en bewerkt in presentaties met Aspose.Slides voor Java. Deze handleiding behandelt alles, van de installatie tot het opslaan van je werk."
-"title": "Beheers beeldmanipulatie in Java met Aspose.Slides&#58; een complete gids"
+"title": "Beheers beeldmanipulatie in Java met Aspose.Slides: een complete gids"
 "url": "/nl/java/images-multimedia/master-image-manipulation-aspose-slides-java/"
 "weight": 1
 ---

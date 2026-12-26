@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak dinamik sunumlar oluşturarak Java uygulamalarınızı nasıl geliştireceğinizi öğrenin. Slayt özelleştirme, bölüm organizasyonu ve yakınlaştırma işlevselliğinde ustalaşın."
-"title": "Java Uygulamalarını Aspose.Slides ile Geliştirin&#58; Sunumlar Oluşturun ve Özelleştirin"
+"title": "Java Uygulamalarını Aspose.Slides ile Geliştirin: Sunumlar Oluşturun ve Özelleştirin"
 "url": "/tr/java/getting-started/aspose-slides-java-enhancement/"
 "weight": 1
 ---

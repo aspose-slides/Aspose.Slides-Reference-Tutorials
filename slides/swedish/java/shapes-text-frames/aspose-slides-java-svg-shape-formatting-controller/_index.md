@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig hur du implementerar anpassad SVG-formformatering i Java med hjälp av Aspose.Slides för exakt kontroll över presentationsdesignen. Förbättra dina Java-applikationer med den här omfattande guiden."
-"title": "Anpassad SVG-formformatering i Java med hjälp av Aspose.Slides &#50; En komplett guide"
+"title": "Anpassad SVG-formformatering i Java med hjälp av Aspose.Slides: En komplett guide"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

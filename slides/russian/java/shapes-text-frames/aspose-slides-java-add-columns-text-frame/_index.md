@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как добавлять столбцы в текстовые рамки в PowerPoint с помощью Aspose.Slides для Java. В этом руководстве рассматриваются настройка, реализация и передовой опыт."
-"title": "Как добавлять столбцы в текстовые фреймы с помощью Aspose.Slides для Java&#58; Пошаговое руководство"
+"title": "Как добавлять столбцы в текстовые фреймы с помощью Aspose.Slides для Java: Пошаговое руководство"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-add-columns-text-frame/"
 "weight": 1
 ---

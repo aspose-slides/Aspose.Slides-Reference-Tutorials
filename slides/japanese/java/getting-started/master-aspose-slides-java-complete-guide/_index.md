@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "プレゼンテーションの設定から画像や図形の追加まで、Aspose.Slides for Javaの使い方を習得しましょう。堅牢なプレゼンテーション管理ソリューションを求めるJava開発者に最適です。"
-"title": "Aspose.Slides for Java&#58; Java アプリケーションでのプレゼンテーション作成とスライド管理をマスターする"
+"title": "Aspose.Slides for Java: Java アプリケーションでのプレゼンテーション作成とスライド管理をマスターする"
 "url": "/ja/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

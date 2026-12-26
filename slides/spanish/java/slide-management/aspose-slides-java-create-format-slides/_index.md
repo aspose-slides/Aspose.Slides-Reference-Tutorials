@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Domina la creación y el formato de diapositivas en Java con Aspose.Slides. Este tutorial abarca la configuración, la creación de diapositivas, el formato de texto y el guardado de presentaciones."
-"title": "Tutorial de Java de Aspose.Slides&#58; Crear y dar formato a diapositivas mediante programación"
+"title": "Tutorial de Java de Aspose.Slides: Crear y dar formato a diapositivas mediante programación"
 "url": "/es/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

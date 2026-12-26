@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak používat Aspose.Slides pro Javu k automatizaci tvorby prezentací, přidávání tvarů a vylepšování snímků. Ideální pro vývojáře, kteří chtějí zefektivnit pracovní postupy."
-"title": "Tvorba a dekorace mistrovských prezentací s Aspose.Slides v Javě&#58; Komplexní průvodce"
+"title": "Tvorba a dekorace mistrovských prezentací s Aspose.Slides v Javě: Komplexní průvodce"
 "url": "/cs/java/getting-started/master-presentation-creation-aspose-slides-java/"
 "weight": 1
 ---

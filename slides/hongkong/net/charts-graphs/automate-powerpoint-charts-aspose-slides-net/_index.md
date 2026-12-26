@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 自動執行 PowerPoint 圖表操作，從而節省時間並減少簡報中的錯誤。"
-"title": "使用 Aspose.Slides .NET 自動化 PowerPoint 圖表&#58;綜合指南"
+"title": "使用 Aspose.Slides .NET 自動化 PowerPoint 圖表:綜合指南"
 "url": "/zh-hant/net/charts-graphs/automate-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

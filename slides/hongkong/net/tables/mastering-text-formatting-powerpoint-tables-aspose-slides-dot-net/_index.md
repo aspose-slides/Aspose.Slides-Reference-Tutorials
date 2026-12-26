@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 掌握 PowerPoint 表格中的文字格式。透過逐步教程增強可讀性和設計一致性。"
-"title": "使用 Aspose.Slides for .NET&#58; 掌握 PowerPoint 表格中的文字格式綜合指南"
+"title": "使用 Aspose.Slides for .NET: 掌握 PowerPoint 表格中的文字格式綜合指南"
 "url": "/zh-hant/net/tables/mastering-text-formatting-powerpoint-tables-aspose-slides-dot-net/"
 "weight": 1
 ---

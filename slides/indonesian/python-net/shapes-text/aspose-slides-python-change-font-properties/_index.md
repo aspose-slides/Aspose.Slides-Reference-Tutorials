@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengubah properti font secara terprogram dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Sesuaikan font, gaya, dan warna secara efektif."
-"title": "Kuasai Aspose.Slides untuk Python&#58; Ubah Properti Font PowerPoint Secara Terprogram"
+"title": "Kuasai Aspose.Slides untuk Python: Ubah Properti Font PowerPoint Secara Terprogram"
 "url": "/id/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

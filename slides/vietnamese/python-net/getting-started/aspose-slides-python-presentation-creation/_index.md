@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tạo và tùy chỉnh bài thuyết trình bằng Aspose.Slides for Python. Hướng dẫn này bao gồm nền slide, phần và khung thu phóng."
-"title": "Tạo bài thuyết trình chuyên nghiệp với Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Tạo bài thuyết trình chuyên nghiệp với Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/getting-started/aspose-slides-python-presentation-creation/"
 "weight": 1
 ---

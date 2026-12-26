@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke gambar TIFF hitam putih dengan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk meningkatkan kemampuan penanganan presentasi Anda."
-"title": "Konversi PowerPoint ke TIFF Hitam Putih menggunakan Aspose.Slides untuk Java&#58; Panduan Lengkap"
+"title": "Konversi PowerPoint ke TIFF Hitam Putih menggunakan Aspose.Slides untuk Java: Panduan Lengkap"
 "url": "/id/java/export-conversion/convert-powerpoint-black-white-tiff-aspose-slides-java/"
 "weight": 1
 ---

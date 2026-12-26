@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách nhúng âm thanh vào slide PowerPoint một cách liền mạch bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm cài đặt, triển khai và ứng dụng thực tế."
-"title": "Nhúng âm thanh vào slide bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Nhúng âm thanh vào slide bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/images-multimedia/embed-audio-slides-aspose-slides-net/"
 "weight": 1
 ---

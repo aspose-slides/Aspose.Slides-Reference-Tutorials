@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 글꼴을 효율적으로 추출하는 방법을 알아보세요. 이 가이드에서는 파일 로드, 글꼴 데이터 추출 및 실제 활용 방법을 다룹니다."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 글꼴 추출하기&#58; 단계별 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 글꼴 추출하기: 단계별 가이드"
 "url": "/ko/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

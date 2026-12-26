@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang định dạng XPS dễ dàng bằng Aspose.Slides trong Python. Hướng dẫn này bao gồm thiết lập, các bước chuyển đổi và tùy chọn xuất."
-"title": "Chuyển đổi PowerPoint sang XPS bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PowerPoint sang XPS bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/presentation-management/convert-powerpoint-to-xps-aspose-python/"
 "weight": 1
 ---

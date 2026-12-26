@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a configurar el tamaño de diapositivas en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía ofrece instrucciones paso a paso y aplicaciones prácticas."
-"title": "Cómo configurar el tamaño de diapositiva con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cómo configurar el tamaño de diapositiva con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

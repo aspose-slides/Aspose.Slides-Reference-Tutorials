@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "この包括的なガイドでは、Aspose.Slides for Java を使用して PowerPoint プレゼンテーションの既定のフォントを設定し、それを PDF や XPS などのさまざまな形式に変換する方法を学習します。"
-"title": "Aspose.Slides Java のマスター&#58; デフォルトフォントの設定とプレゼンテーションの変換"
+"title": "Aspose.Slides Java のマスター: デフォルトフォントの設定とプレゼンテーションの変換"
 "url": "/ja/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 以程式設計方式建立動態 PowerPoint 簡報。本指南涵蓋設定、形狀操作和輔助功能。"
-"title": "掌握 Aspose.Slides for Java 中的形狀操作&#58;動態簡報建立綜合指南"
+"title": "掌握 Aspose.Slides for Java 中的形狀操作:動態簡報建立綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-shape-manipulation-guide/"
 "weight": 1
 ---

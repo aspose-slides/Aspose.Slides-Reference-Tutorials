@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как настроить углы поворота текста в слайдах PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматриваются установка, примеры кода и практические приложения."
-"title": "Как вращать текстовые рамки в PowerPoint с помощью Aspose.Slides для Python&#58; Пошаговое руководство"
+"title": "Как вращать текстовые рамки в PowerPoint с помощью Aspose.Slides для Python: Пошаговое руководство"
 "url": "/ru/python-net/shapes-text/custom-text-rotation-aspose-slides-python/"
 "weight": 1
 ---

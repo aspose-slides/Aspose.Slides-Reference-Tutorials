@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python Bildaufzählungszeichen in Ihre PowerPoint-Präsentationen einfügen. Diese Anleitung behandelt Installation, Einrichtung und praktische Anwendungsfälle."
-"title": "Aspose.Slides Python&#58; So fügen Sie Bildaufzählungszeichen in PowerPoint-PPTs hinzu"
+"title": "Aspose.Slides Python: So fügen Sie Bildaufzählungszeichen in PowerPoint-PPTs hinzu"
 "url": "/de/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

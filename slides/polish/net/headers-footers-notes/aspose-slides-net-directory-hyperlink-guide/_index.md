@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak automatyzować prezentacje programu PowerPoint za pomocą Aspose.Slides dla platformy .NET, m.in. jak skonfigurować katalogi i zarządzać hiperłączami."
-"title": "Aspose.Slides .NET&#58; Opanowanie funkcjonalności katalogów i hiperłączy w prezentacjach"
+"title": "Aspose.Slides .NET: Opanowanie funkcjonalności katalogów i hiperłączy w prezentacjach"
 "url": "/pl/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

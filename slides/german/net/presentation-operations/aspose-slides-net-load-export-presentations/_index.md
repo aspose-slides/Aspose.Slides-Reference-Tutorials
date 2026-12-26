@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie Aspose.Slides für .NET verwenden, um Präsentationen mit benutzerdefinierten Schriftarten zu verwalten, Miniaturansichten zu erstellen und in PDF/XPS zu exportieren. Ideal für plattformübergreifende Konsistenz."
-"title": "Master Aspose.Slides .NET&#58; Effizientes Laden und Exportieren von Präsentationen mit benutzerdefinierten Schriftarten"
+"title": "Master Aspose.Slides .NET: Effizientes Laden und Exportieren von Präsentationen mit benutzerdefinierten Schriftarten"
 "url": "/de/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

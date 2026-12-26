@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a mejorar sus presentaciones de PowerPoint configurando imágenes de viñetas personalizadas en gráficos SmartArt usando Aspose.Slides para .NET."
-"title": "Imagen de viñeta personalizada en SmartArt con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Imagen de viñeta personalizada en SmartArt con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/smart-art-diagrams/custom-bullet-image-smartart-aspose-slides-net/"
 "weight": 1
 ---

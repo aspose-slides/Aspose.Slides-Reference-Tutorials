@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 透過使用自訂圖案填滿形狀來增強您的 PowerPoint 簡報。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides .NET 在 PowerPoint 中填入主模式&#58;開發人員和設計師的綜合指南"
+"title": "使用 Aspose.Slides .NET 在 PowerPoint 中填入主模式:開發人員和設計師的綜合指南"
 "url": "/zh-hant/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

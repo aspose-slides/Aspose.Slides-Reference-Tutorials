@@ -1,5 +1,5 @@
 ---
-title: "Manage Ligatures in Java Presentations&#58; A Guide to Aspose.Slides"
+title: "Manage Ligatures in Java Presentations: A Guide to Aspose.Slides"
 description: "Master ligature management in Java presentations using Aspose.Slides for Java. Learn how to enable or disable font ligatures when exporting as HTML."
 date: "2025-04-18"
 weight: 1

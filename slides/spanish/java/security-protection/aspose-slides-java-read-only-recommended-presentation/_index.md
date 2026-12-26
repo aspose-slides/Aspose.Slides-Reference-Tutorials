@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a proteger sus presentaciones de PowerPoint configurándolas como \"Solo lectura recomendada\" con Aspose.Slides para Java. Mejore la seguridad de sus presentaciones y mantenga la accesibilidad."
-"title": "Se recomienda configurar PowerPoint como de solo lectura con Aspose.Slides Java&#58; proteja sus presentaciones fácilmente"
+"title": "Se recomienda configurar PowerPoint como de solo lectura con Aspose.Slides Java: proteja sus presentaciones fácilmente"
 "url": "/es/java/security-protection/aspose-slides-java-read-only-recommended-presentation/"
 "weight": 1
 ---

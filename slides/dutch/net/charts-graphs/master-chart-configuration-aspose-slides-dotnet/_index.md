@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u grafiektitels, assen en legenda's configureert met Aspose.Slides voor .NET. Deze handleiding behandelt alles van basisinstellingen tot geavanceerde aanpassingen."
-"title": "Hoofdkaartconfiguratie in .NET met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Hoofdkaartconfiguratie in .NET met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/net/charts-graphs/master-chart-configuration-aspose-slides-dotnet/"
 "weight": 1
 ---

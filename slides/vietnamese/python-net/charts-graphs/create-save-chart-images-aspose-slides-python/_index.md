@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách tạo và lưu hình ảnh biểu đồ theo chương trình bằng Aspose.Slides for Python. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách tạo và lưu hình ảnh biểu đồ bằng Aspose.Slides trong Python&#58; Hướng dẫn từng bước"
+"title": "Cách tạo và lưu hình ảnh biểu đồ bằng Aspose.Slides trong Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/create-save-chart-images-aspose-slides-python/"
 "weight": 1
 ---

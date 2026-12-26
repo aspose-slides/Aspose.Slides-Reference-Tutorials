@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 為幾何形狀新增線段。本指南涵蓋安裝、程式碼範例和最佳實務。"
-"title": "如何在 Aspose.Slides for .NET 中為幾何形狀新增線段&#58;逐步指南"
+"title": "如何在 Aspose.Slides for .NET 中為幾何形狀新增線段:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/add-segments-geometry-shapes-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 從 PowerPoint 簡報中有效擷取字型。本指南涵蓋載入文件、提取字體資料和實際應用。"
-"title": "使用 Aspose.Slides for Java 從 PowerPoint 擷取字型&#58;逐步指南"
+"title": "使用 Aspose.Slides for Java 從 PowerPoint 擷取字型:逐步指南"
 "url": "/zh-hant/java/custom-properties-metadata/extract-fonts-ppt-aspose-slides-java/"
 "weight": 1
 ---

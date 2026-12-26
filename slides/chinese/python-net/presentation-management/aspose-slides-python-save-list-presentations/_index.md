@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "学习如何使用 Python 将 Aspose.Slides 演示文稿和列表文件保存到目录中。提升您的演示文稿管理技能。"
-"title": "Aspose.Slides Python&#58; 如何有效地保存和列出演示文稿"
+"title": "Aspose.Slides Python: 如何有效地保存和列出演示文稿"
 "url": "/zh/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

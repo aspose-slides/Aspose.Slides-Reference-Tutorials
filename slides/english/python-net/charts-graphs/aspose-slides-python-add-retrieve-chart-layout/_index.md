@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Python&#58; Add & Retrieve Chart Layout Dimensions"
+title: "Master Aspose.Slides for Python: Add & Retrieve Chart Layout Dimensions"
 description: "Learn how to programmatically add and retrieve chart layout dimensions using Aspose.Slides for Python. Enhance your presentations with dynamic charts."
 date: "2025-04-22"
 weight: 1

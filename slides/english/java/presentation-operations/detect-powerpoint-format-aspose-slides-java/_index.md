@@ -1,5 +1,5 @@
 ---
-title: "Detect PowerPoint Formats with Aspose.Slides in Java&#58; A Developer's Guide"
+title: "Detect PowerPoint Formats with Aspose.Slides in Java: A Developer's Guide"
 description: "Learn how to detect and manage various PowerPoint formats using Aspose.Slides for Java. Ensure compatibility and streamline your document handling processes."
 date: "2025-04-18"
 weight: 1

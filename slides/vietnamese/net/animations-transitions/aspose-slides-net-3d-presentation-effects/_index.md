@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tích hợp và sử dụng Aspose.Slides cho .NET để thêm hiệu ứng xoay 3D tuyệt đẹp vào bài thuyết trình của bạn, tăng cường sức hấp dẫn và tương tác trực quan."
-"title": "Làm chủ hiệu ứng trình bày 3D với Aspose.Slides .NET&#58; Nâng cao slide của bạn với các vòng quay 3D tuyệt đẹp"
+"title": "Làm chủ hiệu ứng trình bày 3D với Aspose.Slides .NET: Nâng cao slide của bạn với các vòng quay 3D tuyệt đẹp"
 "url": "/vi/net/animations-transitions/aspose-slides-net-3d-presentation-effects/"
 "weight": 1
 ---

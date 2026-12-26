@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีหมุนรูปร่างในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้ ปรับปรุงสไลด์ของคุณได้อย่างง่ายดาย"
-"title": "หมุนรูปร่างใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "หมุนรูปร่างใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

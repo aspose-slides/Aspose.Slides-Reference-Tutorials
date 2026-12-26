@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как улучшить слайды PowerPoint, добавляя и форматируя рамки изображений с помощью Aspose.Slides для .NET. Следуйте этому пошаговому руководству для визуально привлекательной презентации."
-"title": "Улучшайте слайды PowerPoint с помощью Aspose.Slides .NET&#58; Добавляйте и форматируйте рамки изображений"
+"title": "Улучшайте слайды PowerPoint с помощью Aspose.Slides .NET: Добавляйте и форматируйте рамки изображений"
 "url": "/ru/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

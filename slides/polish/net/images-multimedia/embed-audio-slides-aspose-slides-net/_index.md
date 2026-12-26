@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak bezproblemowo osadzać dźwięk w slajdach programu PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje instalację, implementację i praktyczne zastosowania."
-"title": "Osadzanie dźwięku w slajdach za pomocą Aspose.Slides dla .NET&#58; Przewodnik krok po kroku"
+"title": "Osadzanie dźwięku w slajdach za pomocą Aspose.Slides dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/images-multimedia/embed-audio-slides-aspose-slides-net/"
 "weight": 1
 ---

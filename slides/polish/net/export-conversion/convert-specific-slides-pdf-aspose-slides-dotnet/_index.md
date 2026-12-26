@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak konwertować określone slajdy z prezentacji do pliku PDF za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z naszym szczegółowym przewodnikiem i ulepsz selektywne udostępnianie."
-"title": "Konwertuj określone slajdy do formatu PDF za pomocą Aspose.Slides dla .NET&#58; Przewodnik krok po kroku"
+"title": "Konwertuj określone slajdy do formatu PDF za pomocą Aspose.Slides dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/export-conversion/convert-specific-slides-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

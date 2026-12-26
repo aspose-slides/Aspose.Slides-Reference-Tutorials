@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中新增和格式化超鏈接，透過清晰的步驟增強互動性。"
-"title": "掌握 Java 的 Aspose.Slides&#58;在簡報中新增超鏈接"
+"title": "掌握 Java 的 Aspose.Slides:在簡報中新增超鏈接"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-hyperlinks-presentation/"
 "weight": 1
 ---

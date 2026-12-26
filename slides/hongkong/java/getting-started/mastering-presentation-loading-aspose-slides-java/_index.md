@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 自動化 PowerPoint 簡報。本指南涵蓋設定、載入 PPTX 檔案和有效的資源管理。"
-"title": "使用 Aspose.Slides Java 掌握 PowerPoint 自動化&#58;逐步指南"
+"title": "使用 Aspose.Slides Java 掌握 PowerPoint 自動化:逐步指南"
 "url": "/zh-hant/java/getting-started/mastering-presentation-loading-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách sử dụng hình ảnh làm dấu đầu dòng với Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, triển khai và lưu bài thuyết trình hiệu quả."
-"title": "Thêm điểm ảnh vào Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Thêm điểm ảnh vào Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 SmartArt 노드를 조작하는 방법을 알아보세요. 데이터 시각화 및 프레젠테이션 기술을 손쉽게 향상시켜 보세요."
-"title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt 노드 마스터하기&#58; 종합 가이드"
+"title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt 노드 마스터하기: 종합 가이드"
 "url": "/ko/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

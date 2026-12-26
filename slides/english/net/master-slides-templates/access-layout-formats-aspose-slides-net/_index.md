@@ -1,5 +1,5 @@
 ---
-title: "Accessing Layout Formats in .NET with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Accessing Layout Formats in .NET with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to efficiently access and manipulate layout slides using Aspose.Slides for .NET. This guide covers fill formats, line formats, and provides practical examples."
 date: "2025-04-15"
 weight: 1

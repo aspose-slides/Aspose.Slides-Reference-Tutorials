@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как улучшить презентации PowerPoint, добавив подписи к диаграммам с помощью Aspose.Slides для Python. Следуйте этому пошаговому руководству, чтобы улучшить визуализацию данных."
-"title": "Как отображать подписи диаграмм в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Как отображать подписи диаграмм в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/charts-graphs/display-chart-labels-aspose-slides-python/"
 "weight": 1
 ---

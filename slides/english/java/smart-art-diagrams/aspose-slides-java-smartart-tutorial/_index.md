@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Java&#58; Create & Customize SmartArt in Presentations"
+title: "Master Aspose.Slides Java: Create & Customize SmartArt in Presentations"
 description: "Learn how to create and customize SmartArt graphics using Aspose.Slides for Java. This guide covers setup, customization, and saving your presentations."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u macrohyperlinks implementeert en ophaalt in Aspose.Slides voor Java met deze stapsgewijze handleiding. Verbeter vandaag nog de interactiviteit van uw presentaties."
-"title": "Macro-hyperlinks implementeren en ophalen in Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Macro-hyperlinks implementeren en ophalen in Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/vba-macros-automation/implement-retrieve-macro-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

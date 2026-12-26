@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何在 Aspose.Slides for .NET 簡報中自訂圖像加載，確保視覺完整性和效能。探索有效管理影像的最佳實踐。"
-"title": "使用 Aspose.Slides for .NET&#58; 自訂圖片載入管理示範圖片的綜合指南"
+"title": "使用 Aspose.Slides for .NET: 自訂圖片載入管理示範圖片的綜合指南"
 "url": "/zh-hant/net/images-multimedia/custom-image-loading-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

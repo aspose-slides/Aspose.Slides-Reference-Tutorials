@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe je astitels van grafieken in PowerPoint roteert met Aspose.Slides voor .NET. Deze handleiding biedt een stapsgewijze handleiding met codevoorbeelden en praktische toepassingen."
-"title": "Draai de titels van grafiekassen in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Draai de titels van grafiekassen in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/rotate-chart-axis-titles-aspose-slides-net/"
 "weight": 1
 ---

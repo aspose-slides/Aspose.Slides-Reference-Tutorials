@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Python&#58; Change PowerPoint Font Properties Programmatically"
+title: "Master Aspose.Slides for Python: Change PowerPoint Font Properties Programmatically"
 description: "Learn how to programmatically change font properties in PowerPoint presentations using Aspose.Slides for Python. Customize fonts, styles, and colors effectively."
 date: "2025-04-24"
 weight: 1

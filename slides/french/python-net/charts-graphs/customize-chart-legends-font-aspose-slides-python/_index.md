@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Apprenez à personnaliser les propriétés de police des légendes de graphiques avec Aspose.Slides pour Python. Améliorez vos présentations avec des polices en gras, en italique et en couleur pour chaque entrée de légende."
-"title": "Personnaliser la police des légendes de graphiques avec Aspose.Slides pour Python &#58; un guide complet"
+"title": "Personnaliser la police des légendes de graphiques avec Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/charts-graphs/customize-chart-legends-font-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Resize PowerPoint Slides to A4 Using Aspose.Slides in Python&#58; A Comprehensive Guide"
+title: "Resize PowerPoint Slides to A4 Using Aspose.Slides in Python: A Comprehensive Guide"
 description: "Learn how to resize PowerPoint slides to A4 size using Aspose.Slides for Python, maintaining content integrity with step-by-step instructions."
 date: "2025-04-24"
 weight: 1

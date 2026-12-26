@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe u de vernieuwing van miniaturen in PowerPoint-presentaties kunt beheren met Aspose.Slides voor Python, waarmee u de prestaties en het resourcegebruik kunt optimaliseren."
-"title": "Master Aspose.Slides Python&#58; beheer efficiënt de miniatuurvernieuwing in PowerPoint-presentaties"
+"title": "Master Aspose.Slides Python: beheer efficiënt de miniatuurvernieuwing in PowerPoint-presentaties"
 "url": "/nl/python-net/images-multimedia/aspose-slides-python-thumbnail-refresh-control/"
 "weight": 1
 ---

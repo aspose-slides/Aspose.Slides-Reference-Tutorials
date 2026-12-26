@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a extraer texto de gráficos SmartArt en presentaciones de PowerPoint usando Aspose.Slides para Python con esta guía detallada."
-"title": "Extraer texto de SmartArt en PowerPoint con Aspose.Slides para Python&#58; una guía completa"
+"title": "Extraer texto de SmartArt en PowerPoint con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/advanced-text-processing/extract-text-smartart-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Remove a Slide in .NET Using Aspose.Slides&#58; Step-by-Step Guide"
+title: "Remove a Slide in .NET Using Aspose.Slides: Step-by-Step Guide"
 description: "Learn how to remove slides from PowerPoint presentations programmatically using Aspose.Slides for .NET. This guide covers setup, code implementation, and practical use cases."
 date: "2025-04-16"
 weight: 1

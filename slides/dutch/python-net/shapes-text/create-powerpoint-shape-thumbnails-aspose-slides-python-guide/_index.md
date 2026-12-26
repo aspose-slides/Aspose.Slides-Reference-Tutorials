@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je nauwkeurige vormminiaturen maakt in PowerPoint-dia's met Aspose.Slides voor Python. Perfect voor geautomatiseerde presentaties en visuele samenvattingen."
-"title": "Genereer PowerPoint-vormminiaturen met Aspose.Slides in Python&#58; een stapsgewijze handleiding"
+"title": "Genereer PowerPoint-vormminiaturen met Aspose.Slides in Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/shapes-text/create-powerpoint-shape-thumbnails-aspose-slides-python-guide/"
 "weight": 1
 ---

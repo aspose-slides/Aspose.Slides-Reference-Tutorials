@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u specifieke vormen in PowerPoint-presentaties kunt verbergen met Aspose.Slides voor .NET. Volg deze stapsgewijze handleiding om uw dia's dynamisch aan te passen."
-"title": "Vormen verbergen in PowerPoint met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Vormen verbergen in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/hide-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

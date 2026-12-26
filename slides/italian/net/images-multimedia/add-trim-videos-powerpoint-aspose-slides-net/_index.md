@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come aggiungere e tagliare video in modo semplice nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida copre tutto, dalla configurazione alle applicazioni pratiche."
-"title": "Come aggiungere e tagliare video in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come aggiungere e tagliare video in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/images-multimedia/add-trim-videos-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

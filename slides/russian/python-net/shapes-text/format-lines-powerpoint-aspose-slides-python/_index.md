@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как форматировать строки в презентациях PowerPoint с помощью Aspose.Slides для Python. Улучшите визуальную привлекательность слайдов с помощью настраиваемых стилей линий."
-"title": "Освоение форматирования строк в PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Освоение форматирования строк в PowerPoint с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

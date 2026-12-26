@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chuyển đổi các bài thuyết trình PowerPoint có đối tượng nhúng thành PDF trong khi vẫn giữ nguyên chi tiết bằng Aspose.Slides for Python. Thực hiện theo hướng dẫn toàn diện này để quản lý dữ liệu OLE hiệu quả."
-"title": "Xuất dữ liệu OLE sang PDF bằng Aspose.Slides trong Python&#58; Hướng dẫn từng bước"
+"title": "Xuất dữ liệu OLE sang PDF bằng Aspose.Slides trong Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/ole-objects-embedding/export-ole-data-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

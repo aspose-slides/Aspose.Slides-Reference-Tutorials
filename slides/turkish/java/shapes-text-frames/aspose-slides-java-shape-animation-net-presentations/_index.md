@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak .NET sunumlarında şekillerin nasıl oluşturulacağını ve canlandırılacağını öğrenin. Bu kılavuz kurulumdan gelişmiş animasyonlara kadar her şeyi kapsar."
-"title": "Java için Aspose.Slides'ı Ustalaştırma&#58; .NET Sunularında Şekiller Oluşturma ve Animasyonlama"
+"title": "Java için Aspose.Slides'ı Ustalaştırma: .NET Sunularında Şekiller Oluşturma ve Animasyonlama"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

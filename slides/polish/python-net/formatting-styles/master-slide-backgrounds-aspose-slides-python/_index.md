@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak uzyskać dostęp i modyfikować tła slajdów za pomocą Aspose.Slides dla Pythona. Ulepsz swoje prezentacje PowerPoint za pomocą szczegółowych kroków, przykładów i praktycznych zastosowań."
-"title": "Tło slajdów głównych w Pythonie przy użyciu Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Tło slajdów głównych w Pythonie przy użyciu Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/python-net/formatting-styles/master-slide-backgrounds-aspose-slides-python/"
 "weight": 1
 ---

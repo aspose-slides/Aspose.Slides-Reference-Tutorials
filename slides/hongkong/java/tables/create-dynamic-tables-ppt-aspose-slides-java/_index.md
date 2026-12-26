@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "學習使用 Aspose.Slides for Java 在 PowerPoint 簡報中建立和格式化動態表格。依照本逐步指南，可以獲得清晰、視覺上吸引人的資料呈現。"
-"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 中的動態表格&#58;逐步指南"
+"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 中的動態表格:逐步指南"
 "url": "/zh-hant/java/tables/create-dynamic-tables-ppt-aspose-slides-java/"
 "weight": 1
 ---

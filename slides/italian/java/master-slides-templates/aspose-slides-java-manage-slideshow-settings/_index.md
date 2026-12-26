@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Impara a gestire le impostazioni delle presentazioni con Aspose.Slides in Java. Configura i tempi delle diapositive, clona le diapositive, imposta gli intervalli di visualizzazione e salva le presentazioni in modo efficace."
-"title": "Master Aspose.Slides per Java&#58; gestione efficiente delle impostazioni e dei modelli delle presentazioni"
+"title": "Master Aspose.Slides per Java: gestione efficiente delle impostazioni e dei modelli delle presentazioni"
 "url": "/it/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

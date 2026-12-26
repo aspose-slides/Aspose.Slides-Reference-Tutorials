@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как добавлять и настраивать текст-заполнитель в презентациях PowerPoint с помощью Aspose.Slides для Python, повышая интерактивность и брендинг."
-"title": "Пользовательский заполнитель текста в PowerPoint с использованием Aspose.Slides для Python&#58; Полное руководство"
+"title": "Пользовательский заполнитель текста в PowerPoint с использованием Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/shapes-text/custom-placeholder-text-aspose-slides-python/"
 "weight": 1
 ---

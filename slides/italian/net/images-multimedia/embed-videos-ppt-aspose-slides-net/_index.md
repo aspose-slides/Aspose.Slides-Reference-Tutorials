@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come integrare perfettamente i video nelle tue presentazioni PowerPoint utilizzando Aspose.Slides per .NET, migliorando il coinvolgimento e l'interattività."
-"title": "Incorpora video in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Incorpora video in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/images-multimedia/embed-videos-ppt-aspose-slides-net/"
 "weight": 1
 ---

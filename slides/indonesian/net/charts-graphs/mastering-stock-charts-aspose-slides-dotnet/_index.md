@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan menyesuaikan grafik saham menggunakan Aspose.Slides .NET dengan panduan lengkap ini. Sempurnakan presentasi keuangan Anda secara efektif."
-"title": "Menguasai Grafik Saham di Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Menguasai Grafik Saham di Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

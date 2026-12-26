@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan adhatsz hatékonyan automatikus alakzatokat és szöveget PowerPoint diákhoz az Aspose.Slides for Java használatával. Ez az oktatóanyag lépésről lépésre útmutatást nyújt a diák létrehozásának automatizálásához."
-"title": "Aspose.Slides Java elsajátítása&#58; Automatikus alakzatok és szöveg hozzáadása PowerPoint diákhoz"
+"title": "Aspose.Slides Java elsajátítása: Automatikus alakzatok és szöveg hozzáadása PowerPoint diákhoz"
 "url": "/hu/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

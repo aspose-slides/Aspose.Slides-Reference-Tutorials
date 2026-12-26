@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách ẩn tiêu đề biểu đồ, trục, chú giải và đường lưới bằng Aspose.Slides cho .NET. Tùy chỉnh giao diện chuỗi bằng các điểm đánh dấu và kiểu đường."
-"title": "Tùy chỉnh biểu đồ chính trong Aspose.Slides .NET&#58; Ẩn và tăng cường các thành phần biểu đồ"
+"title": "Tùy chỉnh biểu đồ chính trong Aspose.Slides .NET: Ẩn và tăng cường các thành phần biểu đồ"
 "url": "/vi/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

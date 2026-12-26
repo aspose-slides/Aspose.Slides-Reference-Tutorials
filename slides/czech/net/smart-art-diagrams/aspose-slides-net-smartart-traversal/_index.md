@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Zvládněte Aspose.Slides pro .NET a efektivně načíte a procházejte obrázky SmartArt v prezentacích PowerPointu. Naučte se, jak na to, s tímto komplexním průvodcem."
-"title": "Aspose.Slides .NET&#58; Načítání a procházení SmartArt v prezentacích PowerPointu"
+"title": "Aspose.Slides .NET: Načítání a procházení SmartArt v prezentacích PowerPointu"
 "url": "/cs/net/smart-art-diagrams/aspose-slides-net-smartart-traversal/"
 "weight": 1
 ---

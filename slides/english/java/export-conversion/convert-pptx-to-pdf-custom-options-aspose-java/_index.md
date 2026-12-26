@@ -1,5 +1,5 @@
 ---
-title: "Convert PPTX to Custom PDFs Using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Convert PPTX to Custom PDFs Using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to convert PowerPoint presentations into customized PDFs using Aspose.Slides for Java, including setting JPEG quality and compliance levels."
 date: "2025-04-17"
 weight: 1

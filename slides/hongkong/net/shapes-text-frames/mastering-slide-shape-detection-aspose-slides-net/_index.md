@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 使用替代文字自動在 PowerPoint 簡報中尋找特定形狀。透過我們的綜合指南提升您的文件管理技能。"
-"title": "掌握投影片形狀偵測&#58;使用 Aspose.Slides for .NET 透過替代文字找出形狀"
+"title": "掌握投影片形狀偵測:使用 Aspose.Slides for .NET 透過替代文字找出形狀"
 "url": "/zh-hant/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

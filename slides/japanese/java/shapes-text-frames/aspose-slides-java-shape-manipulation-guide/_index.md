@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java を使用して、プログラムで動的な PowerPoint プレゼンテーションを作成する方法を学びます。このガイドでは、セットアップ、図形の操作、アクセシビリティ機能について説明します。"
-"title": "Aspose.Slides for Java でのマスター シェイプ操作&#58; 動的なプレゼンテーション作成の総合ガイド"
+"title": "Aspose.Slides for Java でのマスター シェイプ操作: 動的なプレゼンテーション作成の総合ガイド"
 "url": "/ja/java/shapes-text-frames/aspose-slides-java-shape-manipulation-guide/"
 "weight": 1
 ---

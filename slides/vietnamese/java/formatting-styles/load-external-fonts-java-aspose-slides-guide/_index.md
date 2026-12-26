@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tải phông chữ tùy chỉnh vào bài thuyết trình Java của bạn bằng Aspose.Slides. Hướng dẫn này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất để tăng cường sức hấp dẫn trực quan cho bài thuyết trình của bạn."
-"title": "Cách tải phông chữ bên ngoài trong Java bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Cách tải phông chữ bên ngoài trong Java bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/java/formatting-styles/load-external-fonts-java-aspose-slides-guide/"
 "weight": 1
 ---

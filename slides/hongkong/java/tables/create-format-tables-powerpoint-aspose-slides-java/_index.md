@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中建立和格式化表格。本指南涵蓋了從設定到進階表格操作的所有內容。"
-"title": "使用 Aspose.Slides Java 在 PowerPoint 中建立和格式化表格&#58;綜合指南"
+"title": "使用 Aspose.Slides Java 在 PowerPoint 中建立和格式化表格:綜合指南"
 "url": "/zh-hant/java/tables/create-format-tables-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

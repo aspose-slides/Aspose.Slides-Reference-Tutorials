@@ -1,5 +1,5 @@
 ---
-title: "Master Normal View in Presentations with Aspose.Slides for Python&#58; A Comprehensive Guide to Slide Operations"
+title: "Master Normal View in Presentations with Aspose.Slides for Python: A Comprehensive Guide to Slide Operations"
 description: "Learn how to manipulate normal view settings in presentations using Aspose.Slides for Python. Enhance slide management and improve user experience with this detailed guide."
 date: "2025-04-23"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe u tekststijlen uit PowerPoint-presentaties kunt extraheren met Aspose.Slides voor Python. Automatiseer uw documentworkflows en verbeter de verwerkingsmogelijkheden van presentaties."
-"title": "Tekststijlen uit PowerPoint extraheren met Aspose.Slides voor Python&#58; een complete gids"
+"title": "Tekststijlen uit PowerPoint extraheren met Aspose.Slides voor Python: een complete gids"
 "url": "/nl/python-net/formatting-styles/aspose-slides-python-extract-text-styles-powerpoint/"
 "weight": 1
 ---

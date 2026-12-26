@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à convertir des présentations PowerPoint en HTML responsive avec Aspose.Slides pour .NET. Suivez ce guide étape par étape pour améliorer l'accessibilité et l'engagement sur tous les appareils."
-"title": "Convertir PowerPoint en HTML réactif à l'aide d'Aspose.Slides .NET &#58; un guide étape par étape"
+"title": "Convertir PowerPoint en HTML réactif à l'aide d'Aspose.Slides .NET: un guide étape par étape"
 "url": "/fr/net/presentation-operations/convert-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

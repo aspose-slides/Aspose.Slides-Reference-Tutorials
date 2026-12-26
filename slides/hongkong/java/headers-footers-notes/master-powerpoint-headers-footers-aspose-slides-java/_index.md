@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 有效管理 PowerPoint 簡報中的頁首、頁尾、投影片編號和日期。請按照本逐步指南進行操作。"
-"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 頁首和頁尾&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 掌握 PowerPoint 頁首和頁尾:綜合指南"
 "url": "/zh-hant/java/headers-footers-notes/master-powerpoint-headers-footers-aspose-slides-java/"
 "weight": 1
 ---

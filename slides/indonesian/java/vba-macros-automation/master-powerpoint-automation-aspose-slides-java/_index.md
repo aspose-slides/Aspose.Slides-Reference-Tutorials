@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengotomatiskan presentasi PowerPoint dengan Aspose.Slides Java, mulai dari memuat dan mengedit grafik SmartArt hingga menyimpan pekerjaan Anda secara efisien. Sempurna bagi pengembang yang mencari solusi presentasi yang tangguh."
-"title": "Otomatisasi PowerPoint Menjadi Mudah&#58; Kuasai Java Aspose.Slides untuk Manajemen Presentasi yang Lancar"
+"title": "Otomatisasi PowerPoint Menjadi Mudah: Kuasai Java Aspose.Slides untuk Manajemen Presentasi yang Lancar"
 "url": "/id/java/vba-macros-automation/master-powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

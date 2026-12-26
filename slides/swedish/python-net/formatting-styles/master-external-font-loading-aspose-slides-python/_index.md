@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Lär dig hur du laddar externa teckensnitt med Aspose.Slides för Python. Den här guiden behandlar bästa praxis, steg-för-steg-instruktioner och prestandatips."
-"title": "Ladda externa teckensnitt i Python-presentationer med Aspose.Slides &#5; En omfattande guide"
+"title": "Ladda externa teckensnitt i Python-presentationer med Aspose.Slides: En omfattande guide"
 "url": "/sv/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ bằng Aspose.Slides cho .NET, bao gồm hiển thị phần trăm dưới dạng nhãn dữ liệu. Làm theo hướng dẫn từng bước này."
-"title": "Cách tạo và tùy chỉnh biểu đồ với Aspose.Slides .NET&#58; Hiển thị phần trăm dưới dạng nhãn"
+"title": "Cách tạo và tùy chỉnh biểu đồ với Aspose.Slides .NET: Hiển thị phần trăm dưới dạng nhãn"
 "url": "/vi/net/charts-graphs/create-customize-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

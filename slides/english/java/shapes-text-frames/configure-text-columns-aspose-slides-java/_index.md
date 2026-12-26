@@ -1,5 +1,5 @@
 ---
-title: "How to Configure Text Columns in Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "How to Configure Text Columns in Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently configure text columns in Aspose.Slides for Java. This step-by-step guide covers adding text frames, setting column counts and spacing, and saving presentations."
 date: "2025-04-18"
 weight: 1

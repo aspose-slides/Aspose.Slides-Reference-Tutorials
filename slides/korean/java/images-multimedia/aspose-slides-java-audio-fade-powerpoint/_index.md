@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 오디오 페이드 시간을 추가하고 사용자 지정하는 방법을 알아보세요. 부드러운 전환 효과로 슬라이드를 더욱 돋보이게 하세요."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 오디오 페이드 효과 마스터하기&#58; 포괄적인 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint에서 오디오 페이드 효과 마스터하기: 포괄적인 가이드"
 "url": "/ko/java/images-multimedia/aspose-slides-java-audio-fade-powerpoint/"
 "weight": 1
 ---

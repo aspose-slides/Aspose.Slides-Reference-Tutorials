@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java के साथ बुलेट पॉइंट के रूप में छवियों का उपयोग करना सीखें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और प्रस्तुतियों को प्रभावी ढंग से सहेजने को कवर करती है।"
-"title": "Aspose.Slides for Java में इमेज बुलेट पॉइंट जोड़ें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java में इमेज बुलेट पॉइंट जोड़ें: एक व्यापक गाइड"
 "url": "/hi/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

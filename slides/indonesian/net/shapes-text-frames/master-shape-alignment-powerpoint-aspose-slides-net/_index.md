@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan penyelarasan bentuk dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini membahas manajemen bentuk slide dan grup yang efisien."
-"title": "Menguasai Penyelarasan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Pengembang"
+"title": "Menguasai Penyelarasan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Pengembang"
 "url": "/id/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

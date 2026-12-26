@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "जावा के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में बड़ी छवियों को कुशलतापूर्वक एम्बेड करना सीखें, मेमोरी उपयोग को अनुकूलित करें और प्रस्तुति की गुणवत्ता को बढ़ाएं।"
-"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में बड़ी छवियाँ एम्बेड करें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में बड़ी छवियाँ एम्बेड करें: एक संपूर्ण गाइड"
 "url": "/hi/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

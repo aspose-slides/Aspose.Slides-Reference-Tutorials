@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Μάθετε πώς να δημιουργείτε, να προσαρμόζετε και να διαχειρίζεστε παρουσιάσεις PowerPoint μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Slides για Java. Αυτός ο οδηγός καλύπτει τα πάντα, από την εγκατάσταση έως τις προηγμένες λειτουργίες."
-"title": "Δημιουργία παρουσίασης master σε Java με το Aspose.Slides™&#58; Οδηγός βήμα προς βήμα"
+"title": "Δημιουργία παρουσίασης master σε Java με το Aspose.Slides™: Οδηγός βήμα προς βήμα"
 "url": "/el/java/getting-started/aspose-slides-java-presentation-creation-guide/"
 "weight": 1
 ---

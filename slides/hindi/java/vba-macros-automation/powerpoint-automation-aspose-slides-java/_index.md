@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों को स्वचालित करने का तरीका जानें। यह मार्गदर्शिका लोडिंग, आकृतियों तक पहुँच और प्रदर्शन को अनुकूलित करने को कवर करती है।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को स्वचालित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को स्वचालित करें: एक व्यापक गाइड"
 "url": "/hi/java/vba-macros-automation/powerpoint-automation-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách tự động sao chép slide giữa các bài thuyết trình bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
-"title": "Cách sao chép Slide trong .NET bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Cách sao chép Slide trong .NET bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/net/slide-management/slide-cloning-aspose-slides-net-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 設定 PowerPoint 簡報中的線條格式。使用可自訂的線條樣式增強投影片的視覺吸引力。"
-"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 中的行格式&#58;完整指南"
+"title": "使用 Aspose.Slides for Python 掌握 PowerPoint 中的行格式:完整指南"
 "url": "/zh-hant/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a crear y personalizar presentaciones con Aspose.Slides para Python. Esta guía abarca los fondos de diapositivas, las secciones y los marcos de zoom."
-"title": "Domine la creación de presentaciones con Aspose.Slides para Python&#58; una guía completa"
+"title": "Domine la creación de presentaciones con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/getting-started/aspose-slides-python-presentation-creation/"
 "weight": 1
 ---

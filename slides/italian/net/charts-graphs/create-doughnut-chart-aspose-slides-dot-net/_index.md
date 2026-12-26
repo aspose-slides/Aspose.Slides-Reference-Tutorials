@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come creare e personalizzare facilmente grafici a ciambella nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Migliora la tua presentazione visiva dei dati con questa guida completa."
-"title": "Come creare un grafico ad anello in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Come creare un grafico ad anello in PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/charts-graphs/create-doughnut-chart-aspose-slides-dot-net/"
 "weight": 1
 ---

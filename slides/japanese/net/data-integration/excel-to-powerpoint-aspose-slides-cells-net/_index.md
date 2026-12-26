@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.CellsとAspose.Slides for .NETを使用して、Excelスプレッドシートを高品質のPowerPointプレゼンテーションに変換する方法を学びましょう。今すぐデータ統合プロセスを効率化しましょう。"
-"title": "Excel から PowerPoint への変換 &#58; Aspose.Slides と Cells for .NET の統合"
+"title": "Excel から PowerPoint への変換: Aspose.Slides と Cells for .NET の統合"
 "url": "/ja/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

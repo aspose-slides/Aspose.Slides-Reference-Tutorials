@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menyempurnakan presentasi Anda dengan bagan dinamis menggunakan Aspose.Slides untuk Python. Ikuti panduan lengkap kami untuk menambahkan dan menyesuaikan bagan dengan mudah."
-"title": "Cara Menambahkan Grafik ke Slide Menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menambahkan Grafik ke Slide Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/add-charts-aspose-slides-python/"
 "weight": 1
 ---

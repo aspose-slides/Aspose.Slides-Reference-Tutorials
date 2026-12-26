@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการผสานการเปลี่ยนภาพแบบ Morph เข้ากับงานนำเสนอ PowerPoint ได้อย่างราบรื่นโดยใช้ Aspose.Slides สำหรับ .NET ปรับปรุงสไลด์ของคุณด้วยแอนิเมชั่นที่ราบรื่น"
-"title": "เรียนรู้การเปลี่ยนผ่าน Morph ใน PPTX&#58; Aspose.Slides สำหรับคู่มือ .NET"
+"title": "เรียนรู้การเปลี่ยนผ่าน Morph ใน PPTX: Aspose.Slides สำหรับคู่มือ .NET"
 "url": "/th/net/animations-transitions/master-morph-transitions-aspose-slides-net/"
 "weight": 1
 ---

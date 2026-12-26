@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Μάθετε πώς να συμπιέζετε ενσωματωμένες γραμματοσειρές σε παρουσιάσεις με το Aspose.Slides για .NET, μειώνοντας το μέγεθος των αρχείων και βελτιώνοντας την απόδοση."
-"title": "Βελτιστοποίηση παρουσιάσεων PowerPoint&#58; Συμπίεση ενσωματωμένων γραμματοσειρών χρησιμοποιώντας το Aspose.Slides για .NET"
+"title": "Βελτιστοποίηση παρουσιάσεων PowerPoint: Συμπίεση ενσωματωμένων γραμματοσειρών χρησιμοποιώντας το Aspose.Slides για .NET"
 "url": "/el/net/performance-optimization/compress-embedded-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

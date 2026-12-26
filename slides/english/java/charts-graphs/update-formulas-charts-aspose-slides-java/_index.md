@@ -1,5 +1,5 @@
 ---
-title: "How to Update Formulas in Charts Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "How to Update Formulas in Charts Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to update formulas in charts using Aspose.Slides for Java with this step-by-step guide. Enhance data visualization and automate report generation."
 date: "2025-04-17"
 weight: 1

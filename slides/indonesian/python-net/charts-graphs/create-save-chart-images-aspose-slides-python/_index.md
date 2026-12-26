@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara membuat dan menyimpan gambar bagan secara terprogram menggunakan Aspose.Slides untuk Python. Panduan langkah demi langkah ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Cara Membuat dan Menyimpan Gambar Bagan Menggunakan Aspose.Slides di Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat dan Menyimpan Gambar Bagan Menggunakan Aspose.Slides di Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/create-save-chart-images-aspose-slides-python/"
 "weight": 1
 ---

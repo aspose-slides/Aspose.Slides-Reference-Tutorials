@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menggunakan Aspose.Slides untuk Java untuk membuat dan menghubungkan bentuk dinamis dalam presentasi PowerPoint. Sempurnakan slide Anda dengan elips, persegi panjang, dan konektor."
-"title": "Menguasai Bentuk PowerPoint di Java dengan Aspose.Slides&#58; Membuat dan Menghubungkan Bentuk untuk Presentasi Dinamis"
+"title": "Menguasai Bentuk PowerPoint di Java dengan Aspose.Slides: Membuat dan Menghubungkan Bentuk untuk Presentasi Dinamis"
 "url": "/id/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

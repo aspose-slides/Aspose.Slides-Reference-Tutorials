@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menghapus bentuk secara dinamis dari slide PowerPoint menggunakan teks alternatif dengan Aspose.Slides untuk Python. Sederhanakan presentasi Anda secara efisien."
-"title": "Cara Menghapus Bentuk dengan Teks Alt Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Menghapus Bentuk dengan Teks Alt Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/aspose-slides-python-remove-shapes-alt-text/"
 "weight": 1
 ---

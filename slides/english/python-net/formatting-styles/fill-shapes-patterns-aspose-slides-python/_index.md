@@ -1,5 +1,5 @@
 ---
-title: "Fill Shapes with Patterns in Aspose.Slides for Python&#58; A Complete Guide to Enhancing Presentations"
+title: "Fill Shapes with Patterns in Aspose.Slides for Python: A Complete Guide to Enhancing Presentations"
 description: "Learn how to fill shapes with patterns using Aspose.Slides for Python. This comprehensive guide covers setup, implementation, and practical applications."
 date: "2025-04-23"
 weight: 1

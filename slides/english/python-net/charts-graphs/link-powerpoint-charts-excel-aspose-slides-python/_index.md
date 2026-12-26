@@ -1,5 +1,5 @@
 ---
-title: "Link PowerPoint Charts to Excel Using Aspose.Slides for Python&#58; A Step-by-Step Guide"
+title: "Link PowerPoint Charts to Excel Using Aspose.Slides for Python: A Step-by-Step Guide"
 description: "Learn how to link PowerPoint charts to Excel using Aspose.Slides for Python. Automate chart data updates and create dynamic presentations with ease."
 date: "2025-04-23"
 weight: 1

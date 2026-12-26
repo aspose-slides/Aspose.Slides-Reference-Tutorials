@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 PowerPoint 簡報無縫轉換為 PDF。按照我們的逐步指南，了解程式碼範例和實際應用。"
-"title": "使用 Aspose.Slides for Python 將 PowerPoint 轉換為 PDF&#58;完整指南"
+"title": "使用 Aspose.Slides for Python 將 PowerPoint 轉換為 PDF:完整指南"
 "url": "/zh-hant/python-net/presentation-management/convert-powerpoint-pdf-aspose-slides-python/"
 "weight": 1
 ---

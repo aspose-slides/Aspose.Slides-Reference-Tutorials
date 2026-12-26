@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 透過自訂字體增強您的簡報。本指南涵蓋從記憶體和目錄載入字體，確保品牌一致性和設計靈活性。"
-"title": "如何在 Aspose.Slides for Java 中實作自訂字體&#58;綜合指南"
+"title": "如何在 Aspose.Slides for Java 中實作自訂字體:綜合指南"
 "url": "/zh-hant/java/formatting-styles/implement-custom-fonts-aspose-slides-java/"
 "weight": 1
 ---

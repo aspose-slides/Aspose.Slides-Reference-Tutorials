@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как создавать и сохранять профессиональные организационные диаграммы в PowerPoint с помощью Aspose.Slides для Python. Это руководство охватывает настройку, реализацию и устранение неполадок."
-"title": "Как создать организационную диаграмму с помощью Aspose.Slides для Python&#58; пошаговое руководство"
+"title": "Как создать организационную диаграмму с помощью Aspose.Slides для Python: пошаговое руководство"
 "url": "/ru/python-net/smart-art-diagrams/create-organization-chart-aspose-slides-python/"
 "weight": 1
 ---

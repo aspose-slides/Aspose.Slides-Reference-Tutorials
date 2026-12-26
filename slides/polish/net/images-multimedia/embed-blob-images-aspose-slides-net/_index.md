@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak bezproblemowo osadzać obrazy blob w prezentacjach programu PowerPoint za pomocą Aspose.Slides for .NET, co pozwoli Ci zapewnić efektywne zarządzanie zasobami i wysoką jakość wizualizacji."
-"title": "Osadzanie obrazów Blob w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Osadzanie obrazów Blob w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

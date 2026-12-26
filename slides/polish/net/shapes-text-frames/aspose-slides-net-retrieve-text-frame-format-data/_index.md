@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak pobierać skuteczne właściwości ramki tekstowej za pomocą Aspose.Slides dla .NET. Z łatwością automatyzuj prezentacje PowerPoint, zapewniając spójne formatowanie i zgodność z marką."
-"title": "Master Aspose.Slides .NET&#58; Pobieranie i zarządzanie efektywnymi danymi formatu ramki tekstowej w programie PowerPoint"
+"title": "Master Aspose.Slides .NET: Pobieranie i zarządzanie efektywnymi danymi formatu ramki tekstowej w programie PowerPoint"
 "url": "/pl/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

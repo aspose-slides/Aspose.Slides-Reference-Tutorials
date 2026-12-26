@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menganimasikan diagram PowerPoint dengan Aspose.Slides for .NET. Panduan ini mencakup pemuatan presentasi, penerapan animasi, dan pengoptimalan kinerja."
-"title": "Animasikan Bagan PowerPoint menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Animasikan Bagan PowerPoint menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/animate-ppt-charts-aspose-slides-net/"
 "weight": 1
 ---

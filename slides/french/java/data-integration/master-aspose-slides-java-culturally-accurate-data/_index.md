@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à définir vos cultures préférées et à calculer avec précision des formules de tableur dans vos présentations avec Aspose.Slides Java. Améliorez vos présentations basées sur les données grâce à des calculs culturellement précis."
-"title": "Maîtriser Aspose.Slides Java pour des données culturellement précises &#58; un guide complet"
+"title": "Maîtriser Aspose.Slides Java pour des données culturellement précises: un guide complet"
 "url": "/fr/java/data-integration/master-aspose-slides-java-culturally-accurate-data/"
 "weight": 1
 ---

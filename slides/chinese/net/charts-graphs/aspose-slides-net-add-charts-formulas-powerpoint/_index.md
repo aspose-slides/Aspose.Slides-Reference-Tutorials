@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中添加动态图表和自定义公式。本指南涵盖如何使用 C# 创建、自定义和保存演示文稿。"
-"title": "Aspose.Slides .NET&#58; 如何在 PowerPoint 中添加动态图表和公式"
+"title": "Aspose.Slides .NET: 如何在 PowerPoint 中添加动态图表和公式"
 "url": "/zh/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

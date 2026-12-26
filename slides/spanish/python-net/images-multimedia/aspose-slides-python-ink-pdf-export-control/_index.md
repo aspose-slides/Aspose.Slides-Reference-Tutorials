@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a gestionar las opciones de tinta durante las exportaciones de PDF con Aspose.Slides para Python. Esta guía explica cómo ocultar y mostrar anotaciones, optimizar la configuración de renderizado y ofrece aplicaciones prácticas."
-"title": "Controlar la tinta en las exportaciones PDF con Aspose.Slides para Python&#58; una guía completa"
+"title": "Controlar la tinta en las exportaciones PDF con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/images-multimedia/aspose-slides-python-ink-pdf-export-control/"
 "weight": 1
 ---

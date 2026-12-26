@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как получить эффективные свойства текстовой рамки с помощью Aspose.Slides для .NET. Автоматизируйте презентации PowerPoint с легкостью, гарантируя единообразное форматирование и соответствие бренду."
-"title": "Мастер Aspose.Slides .NET&#58; Извлечение и управление данными эффективного формата текстового фрейма в PowerPoint"
+"title": "Мастер Aspose.Slides .NET: Извлечение и управление данными эффективного формата текстового фрейма в PowerPoint"
 "url": "/ru/net/shapes-text-frames/aspose-slides-net-retrieve-text-frame-format-data/"
 "weight": 1
 ---

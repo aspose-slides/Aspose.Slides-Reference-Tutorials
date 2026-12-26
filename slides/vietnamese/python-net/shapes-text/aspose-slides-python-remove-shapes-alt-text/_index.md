@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách xóa hình dạng động khỏi slide PowerPoint bằng văn bản thay thế với Aspose.Slides for Python. Sắp xếp hợp lý các bài thuyết trình của bạn một cách hiệu quả."
-"title": "Cách xóa hình dạng theo văn bản thay thế bằng Aspose.Slides cho Python&#58; Hướng dẫn đầy đủ"
+"title": "Cách xóa hình dạng theo văn bản thay thế bằng Aspose.Slides cho Python: Hướng dẫn đầy đủ"
 "url": "/vi/python-net/shapes-text/aspose-slides-python-remove-shapes-alt-text/"
 "weight": 1
 ---

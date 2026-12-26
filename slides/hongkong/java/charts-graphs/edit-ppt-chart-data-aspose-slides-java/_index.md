@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 有效地編輯 PowerPoint 簡報中的圖表資料。本指南涵蓋設定、程式碼範例和最佳實踐。"
-"title": "如何使用 Aspose.Slides for Java 編輯 PowerPoint 圖表資料&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Java 編輯 PowerPoint 圖表資料:綜合指南"
 "url": "/zh-hant/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/"
 "weight": 1
 ---

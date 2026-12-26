@@ -1,5 +1,5 @@
 ---
-title: "How to Export PPTX to PDF with Aspose.Slides for Java&#58; Achieve A1a, A1b, and UA Compliance"
+title: "How to Export PPTX to PDF with Aspose.Slides for Java: Achieve A1a, A1b, and UA Compliance"
 description: "Learn how to convert PowerPoint presentations to compliant PDF formats using Aspose.Slides for Java. Ensure your documents meet PDF/A-1a, A1b, and PDF/UA standards."
 date: "2025-04-17"
 weight: 1

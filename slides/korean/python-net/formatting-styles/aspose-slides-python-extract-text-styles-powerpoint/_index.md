@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 텍스트 스타일을 추출하는 방법을 알아보세요. 문서 워크플로를 자동화하고 프레젠테이션 처리 기능을 향상시켜 보세요."
-"title": "Aspose.Slides for Python을 사용하여 PowerPoint에서 텍스트 스타일 추출하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for Python을 사용하여 PowerPoint에서 텍스트 스타일 추출하기: 완벽한 가이드"
 "url": "/ko/python-net/formatting-styles/aspose-slides-python-extract-text-styles-powerpoint/"
 "weight": 1
 ---

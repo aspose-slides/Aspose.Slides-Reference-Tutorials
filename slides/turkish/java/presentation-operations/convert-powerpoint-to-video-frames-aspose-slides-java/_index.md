@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarını zahmetsizce video karelerine nasıl dönüştüreceğinizi öğrenin. Bu ayrıntılı kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides Java&#58;yı Kullanarak PowerPoint'i Video Karelerine Dönüştürün Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak PowerPoint'i Video Karelerine Dönüştürün Kapsamlı Bir Kılavuz"
 "url": "/tr/java/presentation-operations/convert-powerpoint-to-video-frames-aspose-slides-java/"
 "weight": 1
 ---

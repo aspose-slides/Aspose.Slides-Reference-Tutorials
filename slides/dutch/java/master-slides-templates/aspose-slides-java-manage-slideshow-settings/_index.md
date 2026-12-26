@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je diavoorstellingsinstellingen beheert met Aspose.Slides in Java. Configureer diatiming, kloon dia's, stel weergavebereiken in en sla presentaties effectief op."
-"title": "Master Aspose.Slides voor Java&#58; beheer diavoorstellingsinstellingen en sjablonen efficiënt"
+"title": "Master Aspose.Slides voor Java: beheer diavoorstellingsinstellingen en sjablonen efficiënt"
 "url": "/nl/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

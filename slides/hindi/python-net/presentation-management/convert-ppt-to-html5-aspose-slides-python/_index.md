@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट प्रस्तुतियों को इंटरैक्टिव HTML5 में कैसे परिवर्तित किया जाए, एनिमेशन और संक्रमण को संरक्षित करते हुए।"
-"title": "पायथन में Aspose.Slides का उपयोग करके PPT को HTML5 में बदलें&#58; एक संपूर्ण गाइड"
+"title": "पायथन में Aspose.Slides का उपयोग करके PPT को HTML5 में बदलें: एक संपूर्ण गाइड"
 "url": "/hi/python-net/presentation-management/convert-ppt-to-html5-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "เรียนรู้วิธีปรับระยะห่างระหว่างบรรทัดในงานนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ Java เพิ่มความสามารถในการอ่านและความน่าสนใจของสไลด์ของคุณด้วยคู่มือทีละขั้นตอนนี้"
-"title": "การควบคุมระยะห่างระหว่างบรรทัดใน PowerPoint โดยใช้ Aspose.Slides Java&#58; คู่มือฉบับสมบูรณ์"
+"title": "การควบคุมระยะห่างระหว่างบรรทัดใน PowerPoint โดยใช้ Aspose.Slides Java: คู่มือฉบับสมบูรณ์"
 "url": "/th/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

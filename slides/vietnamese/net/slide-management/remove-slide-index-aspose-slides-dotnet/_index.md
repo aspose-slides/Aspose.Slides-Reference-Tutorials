@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách xóa slide khỏi bản trình bày PowerPoint hiệu quả bằng Aspose.Slides for .NET. Làm theo hướng dẫn từng bước của chúng tôi để tự động quản lý slide một cách dễ dàng."
-"title": "Xóa một Slide theo Index trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Xóa một Slide theo Index trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

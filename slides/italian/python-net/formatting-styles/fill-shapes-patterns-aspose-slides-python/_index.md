@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come riempire le forme con pattern usando Aspose.Slides per Python. Questa guida completa illustra configurazione, implementazione e applicazioni pratiche."
-"title": "Riempi le forme con i pattern in Aspose.Slides per Python&#58; una guida completa per migliorare le presentazioni"
+"title": "Riempi le forme con i pattern in Aspose.Slides per Python: una guida completa per migliorare le presentazioni"
 "url": "/it/python-net/formatting-styles/fill-shapes-patterns-aspose-slides-python/"
 "weight": 1
 ---

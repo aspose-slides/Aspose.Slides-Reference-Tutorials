@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 將 3D 旋轉效果套用至 PowerPoint 簡報中的形狀。本指南涵蓋設定、實施和實際應用。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中實作 3D 旋轉&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中實作 3D 旋轉:綜合指南"
 "url": "/zh-hant/python-net/animations-transitions/3d-rotation-aspose-slides-python-tutorial/"
 "weight": 1
 ---

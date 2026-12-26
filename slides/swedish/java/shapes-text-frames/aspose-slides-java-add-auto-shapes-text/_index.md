@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du effektivt lägger till automatiska former och text i PowerPoint-bilder med Aspose.Slides för Java. Den här handledningen ger steg-för-steg-vägledning om hur du automatiserar skapandet av bilder."
-"title": "Behärska Aspose.Slides Java &#50; Lägga till autoformer och text i PowerPoint-bilder"
+"title": "Behärska Aspose.Slides Java: Lägga till autoformer och text i PowerPoint-bilder"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

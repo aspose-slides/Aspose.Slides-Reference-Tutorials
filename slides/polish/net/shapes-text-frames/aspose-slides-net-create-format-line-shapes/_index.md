@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć, formatować i zapisywać kształty linii za pomocą Aspose.Slides dla .NET, korzystając z tego kompleksowego samouczka."
-"title": "Jak tworzyć i formatować kształty linii w Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Jak tworzyć i formatować kształty linii w Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/aspose-slides-net-create-format-line-shapes/"
 "weight": 1
 ---

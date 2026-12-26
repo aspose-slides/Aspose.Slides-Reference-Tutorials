@@ -1,5 +1,5 @@
 ---
-title: "Edit SmartArt in Java using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Edit SmartArt in Java using Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to efficiently edit SmartArt shapes in PowerPoint presentations with Aspose.Slides for Java. This guide covers loading, modifying, and saving presentations seamlessly."
 date: "2025-04-18"
 weight: 1

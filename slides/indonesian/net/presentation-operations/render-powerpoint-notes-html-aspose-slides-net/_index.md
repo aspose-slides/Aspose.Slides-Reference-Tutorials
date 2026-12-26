@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonversi catatan PowerPoint ke HTML dengan mudah menggunakan Aspose.Slides untuk .NET, yang meningkatkan aksesibilitas dokumen dan penerbitan web."
-"title": "Mengonversi Catatan PowerPoint ke HTML Menggunakan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Mengonversi Catatan PowerPoint ke HTML Menggunakan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/presentation-operations/render-powerpoint-notes-html-aspose-slides-net/"
 "weight": 1
 ---

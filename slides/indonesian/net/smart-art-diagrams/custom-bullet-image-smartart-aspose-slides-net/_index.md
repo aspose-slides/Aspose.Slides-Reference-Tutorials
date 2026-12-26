@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan mengatur gambar poin khusus dalam grafik SmartArt menggunakan Aspose.Slides untuk .NET."
-"title": "Gambar Bullet Kustom di SmartArt Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Gambar Bullet Kustom di SmartArt Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/smart-art-diagrams/custom-bullet-image-smartart-aspose-slides-net/"
 "weight": 1
 ---

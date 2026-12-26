@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a incrustar imágenes blob en presentaciones de PowerPoint sin problemas con Aspose.Slides para .NET, garantizando una gestión eficiente de los recursos y elementos visuales de alta calidad."
-"title": "Incrustar imágenes de blobs en PowerPoint con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Incrustar imágenes de blobs en PowerPoint con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/images-multimedia/embed-blob-images-aspose-slides-net/"
 "weight": 1
 ---

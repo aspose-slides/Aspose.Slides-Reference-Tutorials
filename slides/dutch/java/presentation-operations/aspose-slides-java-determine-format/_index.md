@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u presentatiebestandsformaten kunt identificeren met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Bepaal presentatiebestandsindelingen met Aspose.Slides voor Java&#58; een complete gids"
+"title": "Bepaal presentatiebestandsindelingen met Aspose.Slides voor Java: een complete gids"
 "url": "/nl/java/presentation-operations/aspose-slides-java-determine-format/"
 "weight": 1
 ---

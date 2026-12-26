@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come personalizzare facilmente le etichette dei grafici nelle tue presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Questa guida completa copre tutto, dalla configurazione alla personalizzazione avanzata."
-"title": "Personalizzazione delle etichette dei grafici di PowerPoint con Aspose.Slides .NET&#58; una guida completa"
+"title": "Personalizzazione delle etichette dei grafici di PowerPoint con Aspose.Slides .NET: una guida completa"
 "url": "/it/net/charts-graphs/customize-chart-labels-aspose-slides-net/"
 "weight": 1
 ---

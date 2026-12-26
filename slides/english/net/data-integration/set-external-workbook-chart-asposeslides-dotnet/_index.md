@@ -1,5 +1,5 @@
 ---
-title: "How to Set an External Workbook for a Chart in Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "How to Set an External Workbook for a Chart in Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to enhance presentations by linking external Excel data with Aspose.Slides for .NET. This guide walks you through setting up, configuring, and implementing dynamic charts."
 date: "2025-04-15"
 weight: 1

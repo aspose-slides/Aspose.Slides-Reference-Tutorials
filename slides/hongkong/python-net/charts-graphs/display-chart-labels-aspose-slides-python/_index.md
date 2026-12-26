@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何透過使用 Aspose.Slides for Python 新增圖表標籤來增強您的 PowerPoint 簡報。請按照本逐步指南來改進資料視覺化。"
-"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中顯示圖表標籤&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中顯示圖表標籤:綜合指南"
 "url": "/zh-hant/python-net/charts-graphs/display-chart-labels-aspose-slides-python/"
 "weight": 1
 ---

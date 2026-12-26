@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a mejorar sus presentaciones de PowerPoint aplicando rellenos degradados a las formas con Aspose.Slides para .NET. Esta guía paso a paso abarca la integración, la implementación y las aplicaciones prácticas."
-"title": "Cómo aplicar relleno degradado a formas con Aspose.Slides para .NET&#58; una guía completa"
+"title": "Cómo aplicar relleno degradado a formas con Aspose.Slides para .NET: una guía completa"
 "url": "/es/net/shapes-text-frames/apply-gradient-fill-shapes-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как настроить легенды диаграмм и вертикальные оси в PowerPoint с помощью Aspose.Slides для Python. Улучшите свои презентации с помощью специализированных визуализаций данных."
-"title": "Настройте диаграммы PowerPoint с помощью Aspose.Slides для Python&#58; настройте легенды и оси"
+"title": "Настройте диаграммы PowerPoint с помощью Aspose.Slides для Python: настройте легенды и оси"
 "url": "/ru/python-net/charts-graphs/customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

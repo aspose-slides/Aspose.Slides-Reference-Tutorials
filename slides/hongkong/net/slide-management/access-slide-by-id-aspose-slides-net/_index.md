@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 透過 PowerPoint 簡報中的唯一 ID 有效地擷取和操作投影片。"
-"title": "使用 Aspose.Slides for .NET&#58; 在 PowerPoint 中透過 ID 存取投影片逐步指南"
+"title": "使用 Aspose.Slides for .NET: 在 PowerPoint 中透過 ID 存取投影片逐步指南"
 "url": "/zh-hant/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je een binnenschaduweffect toepast op tekstvakken in PowerPoint met Aspose.Slides voor Python. Verbeter je presentaties eenvoudig en professioneel."
-"title": "Inner Shadow toepassen in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Inner Shadow toepassen in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/shapes-text/apply-inner-shadow-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

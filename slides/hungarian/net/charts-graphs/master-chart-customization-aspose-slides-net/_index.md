@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan rejtheted el a diagramcímeket, tengelyeket, jelmagyarázatokat és rácsvonalakat az Aspose.Slides for .NET segítségével. Testreszabhatod a sorozatok megjelenését jelölőkkel és vonalstílusokkal."
-"title": "Fődiagram testreszabása az Aspose.Slides .NET-ben&#58; Diagramelemek elrejtése és javítása"
+"title": "Fődiagram testreszabása az Aspose.Slides .NET-ben: Diagramelemek elrejtése és javítása"
 "url": "/hu/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

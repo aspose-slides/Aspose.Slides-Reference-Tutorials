@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à charger et convertir efficacement des présentations avec Aspose.Slides pour Java. Optimisez votre flux de travail en automatisant les tâches de présentation."
-"title": "Maîtrisez la gestion des présentations &#58; chargez et convertissez des présentations avec Aspose.Slides pour Java"
+"title": "Maîtrisez la gestion des présentations: chargez et convertissez des présentations avec Aspose.Slides pour Java"
 "url": "/fr/java/presentation-operations/aspose-slides-java-load-convert-presentations/"
 "weight": 1
 ---

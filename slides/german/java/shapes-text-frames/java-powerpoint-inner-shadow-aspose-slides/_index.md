@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Java einen inneren Schatteneffekt auf Text in PowerPoint-Präsentationen anwenden. Steigern Sie die visuelle Attraktivität Ihrer Folien mit dieser umfassenden Anleitung."
-"title": "Java PowerPoint&#58; Wenden Sie den inneren Schatteneffekt mit Aspose.Slides an"
+"title": "Java PowerPoint: Wenden Sie den inneren Schatteneffekt mit Aspose.Slides an"
 "url": "/de/java/shapes-text-frames/java-powerpoint-inner-shadow-aspose-slides/"
 "weight": 1
 ---

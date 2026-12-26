@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak obsługiwać przerwy w sposób elegancki w Aspose.Slides for Java, używając tokenów przerwania. Zoptymalizuj wydajność i popraw wrażenia użytkownika dzięki naszemu kompleksowemu przewodnikowi."
-"title": "Aspose.Slides Java&#58; Implementacja tokenów przerwania w celu płynnego zarządzania zadaniami"
+"title": "Aspose.Slides Java: Implementacja tokenów przerwania w celu płynnego zarządzania zadaniami"
 "url": "/pl/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

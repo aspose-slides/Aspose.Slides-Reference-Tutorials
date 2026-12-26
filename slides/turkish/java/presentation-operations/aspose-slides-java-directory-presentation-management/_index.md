@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak dizinleri nasıl yöneteceğinizi ve dinamik sunumlar nasıl oluşturacağınızı öğrenin. Java projelerinizi güçlü sunum özellikleriyle geliştirin."
-"title": "Aspose.Slides Java&#58; Ana Dizin ve Sunum Yönetimi"
+"title": "Aspose.Slides Java: Ana Dizin ve Sunum Yönetimi"
 "url": "/tr/java/presentation-operations/aspose-slides-java-directory-presentation-management/"
 "weight": 1
 ---

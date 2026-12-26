@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 新增和刪除視訊字幕。利用易於理解、引人入勝的內容來增強您的簡報效果。"
-"title": "在 Aspose.Slides .NET&#58; 中新增和刪除視訊字幕綜合指南"
+"title": "在 Aspose.Slides .NET: 中新增和刪除視訊字幕綜合指南"
 "url": "/zh-hant/net/images-multimedia/aspose-slides-net-video-captions-add-remove/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 표 생성 및 서식 지정을 자동화하는 방법을 알아보세요. 이 가이드에서는 설정, 코드 예제 및 실제 적용 사례를 다룹니다."
-"title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 테이블 생성 자동화하기&#58; 단계별 가이드"
+"title": "Python용 Aspose.Slides를 사용하여 PowerPoint에서 테이블 생성 자동화하기: 단계별 가이드"
 "url": "/ko/python-net/tables/automate-table-creation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

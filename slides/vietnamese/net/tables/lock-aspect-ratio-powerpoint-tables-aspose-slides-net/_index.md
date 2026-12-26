@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách khóa hoặc mở khóa tỷ lệ khung hình của hình dạng bảng trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET, đảm bảo thiết kế nhất quán trên các trang chiếu của bạn."
-"title": "Khóa Tỷ lệ Khung hình trong Bảng PowerPoint Sử dụng Aspose.Slides cho .NET&#58; Hướng dẫn Toàn diện"
+"title": "Khóa Tỷ lệ Khung hình trong Bảng PowerPoint Sử dụng Aspose.Slides cho .NET: Hướng dẫn Toàn diện"
 "url": "/vi/net/tables/lock-aspect-ratio-powerpoint-tables-aspose-slides-net/"
 "weight": 1
 ---

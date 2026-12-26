@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarını yüksek kaliteli TIFF görüntülerine nasıl dönüştüreceğinizi öğrenin. Bu kılavuz kurulum, dönüştürme adımları ve sorun gidermeyi kapsar."
-"title": "Aspose.Slides for Java Kullanarak PowerPoint'i TIFF'e Dönüştürün&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java Kullanarak PowerPoint'i TIFF'e Dönüştürün: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/presentation-operations/convert-powerpoint-tiff-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 슬라이드쇼 모드에서 미디어 컨트롤을 활성화하는 방법을 알아보세요. 프레젠테이션의 상호작용성과 사용자 경험을 손쉽게 향상시켜 보세요."
-"title": "Aspose.Slides for Java를 사용하여 슬라이드쇼 모드에서 미디어 컨트롤을 활성화하는 방법&#58; 완전한 가이드"
+"title": "Aspose.Slides for Java를 사용하여 슬라이드쇼 모드에서 미디어 컨트롤을 활성화하는 방법: 완전한 가이드"
 "url": "/ko/java/images-multimedia/enable-media-controls-slideshow-aspose-slides-java/"
 "weight": 1
 ---

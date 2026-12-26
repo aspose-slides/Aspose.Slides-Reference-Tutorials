@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarından animasyon efektlerini nasıl yükleyeceğinizi ve alacağınızı öğrenin. Bu kılavuz kurulumu, kod örneklerini ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for .NET Nasıl Kullanılır&#58; PowerPoint Sunumlarında Animasyon Efektlerini Yükleme ve Alma"
+"title": "Aspose.Slides for .NET Nasıl Kullanılır: PowerPoint Sunumlarında Animasyon Efektlerini Yükleme ve Alma"
 "url": "/tr/net/animations-transitions/implement-aspose-slides-net-load-retrieve-animation-effects/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengontrol format teks di PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini membahas cara memodifikasi properti 'keep_text_flat' untuk menyempurnakan presentasi Anda."
-"title": "Menguasai Aspose.Slides di Python&#58; Cara Memodifikasi Properti 'Keep Text Flat' untuk Bentuk dan Teks PowerPoint"
+"title": "Menguasai Aspose.Slides di Python: Cara Memodifikasi Properti 'Keep Text Flat' untuk Bentuk dan Teks PowerPoint"
 "url": "/id/python-net/shapes-text/aspose-slides-python-keep-text-flat-powerpoint/"
 "weight": 1
 ---

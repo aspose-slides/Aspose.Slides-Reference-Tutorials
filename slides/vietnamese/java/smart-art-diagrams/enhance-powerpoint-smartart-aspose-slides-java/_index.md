@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo và tùy chỉnh sơ đồ SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, tùy chỉnh và lưu công việc của bạn bằng các ứng dụng thực tế."
-"title": "Cải thiện sơ đồ PowerPoint SmartArt bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cải thiện sơ đồ PowerPoint SmartArt bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/smart-art-diagrams/enhance-powerpoint-smartart-aspose-slides-java/"
 "weight": 1
 ---

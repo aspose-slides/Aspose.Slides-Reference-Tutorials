@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как экспортировать фигуры из слайдов PowerPoint в высококачественный формат SVG с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, реализацию и практическое применение."
-"title": "Экспорт фигур PowerPoint в SVG с помощью Aspose.Slides .NET&#58; Полное руководство"
+"title": "Экспорт фигур PowerPoint в SVG с помощью Aspose.Slides .NET: Полное руководство"
 "url": "/ru/net/export-conversion/export-shapes-to-svg-aspose-slides-net/"
 "weight": 1
 ---

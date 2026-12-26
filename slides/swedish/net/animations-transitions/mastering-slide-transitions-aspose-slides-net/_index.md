@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du programmatiskt tillämpar dynamiska bildövergångar i PowerPoint-presentationer med Aspose.Slides för .NET, vilket förbättrar visuell attraktionskraft och konsekvens."
-"title": "Bemästra bildövergångar i PowerPoint med Aspose.Slides .NET &#5; En omfattande guide"
+"title": "Bemästra bildövergångar i PowerPoint med Aspose.Slides .NET: En omfattande guide"
 "url": "/sv/net/animations-transitions/mastering-slide-transitions-aspose-slides-net/"
 "weight": 1
 ---

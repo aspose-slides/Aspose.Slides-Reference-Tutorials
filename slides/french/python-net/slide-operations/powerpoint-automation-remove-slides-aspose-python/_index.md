@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à automatiser la suppression de diapositives dans vos présentations PowerPoint grâce à la bibliothèque Aspose.Slides en Python. Simplifiez efficacement votre processus d'édition."
-"title": "Automatiser la suppression de diapositives PowerPoint avec Aspose.Slides en Python &#58; un guide étape par étape"
+"title": "Automatiser la suppression de diapositives PowerPoint avec Aspose.Slides en Python: un guide étape par étape"
 "url": "/fr/python-net/slide-operations/powerpoint-automation-remove-slides-aspose-python/"
 "weight": 1
 ---

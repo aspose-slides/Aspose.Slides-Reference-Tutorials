@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come estrarre e gestire i collegamenti ipertestuali nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python. Garantisci l'integrità dei collegamenti e migliora la gestione dei documenti."
-"title": "Estrarre e gestire i collegamenti ipertestuali in PowerPoint con Aspose.Slides per Python&#58; una guida completa"
+"title": "Estrarre e gestire i collegamenti ipertestuali in PowerPoint con Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/advanced-text-processing/extract-manage-hyperlinks-aspose-slides-python/"
 "weight": 1
 ---

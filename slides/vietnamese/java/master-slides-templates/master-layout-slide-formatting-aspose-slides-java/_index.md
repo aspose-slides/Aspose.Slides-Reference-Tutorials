@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Học cách cải thiện slide thuyết trình của bạn bằng Aspose.Slides for Java. Truy cập, sửa đổi định dạng tô và dòng theo chương trình với hướng dẫn toàn diện này."
-"title": "Bố cục chính Định dạng Slide trong Aspose.Slides Java&#58; Truy cập và Sửa đổi Định dạng Điền & Dòng"
+"title": "Bố cục chính Định dạng Slide trong Aspose.Slides Java: Truy cập và Sửa đổi Định dạng Điền & Dòng"
 "url": "/vi/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

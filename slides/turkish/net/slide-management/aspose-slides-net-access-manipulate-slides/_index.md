@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak sunumlardaki slaytlara nasıl etkili bir şekilde erişeceğinizi ve bunları nasıl düzenleyeceğinizi öğrenin. Bu kılavuz kurulum, temel özellikler ve performans ipuçlarını kapsar."
-"title": "Master Aspose.Slides .NET&#58; Sunum Slaytlarına Verimli Şekilde Erişim Sağlayın ve Bunları Düzenleyin"
+"title": "Master Aspose.Slides .NET: Sunum Slaytlarına Verimli Şekilde Erişim Sağlayın ve Bunları Düzenleyin"
 "url": "/tr/net/slide-management/aspose-slides-net-access-manipulate-slides/"
 "weight": 1
 ---

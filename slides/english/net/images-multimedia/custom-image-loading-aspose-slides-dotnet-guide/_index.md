@@ -1,5 +1,5 @@
 ---
-title: "Custom Image Loading with Aspose.Slides for .NET&#58; Comprehensive Guide to Managing Presentation Images"
+title: "Custom Image Loading with Aspose.Slides for .NET: Comprehensive Guide to Managing Presentation Images"
 description: "Learn how to customize image loading in Aspose.Slides for .NET presentations, ensuring visual integrity and performance. Discover best practices for managing images effectively."
 date: "2025-04-15"
 weight: 1

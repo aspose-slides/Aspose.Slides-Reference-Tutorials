@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách quản lý và chỉnh sửa hiệu quả các bài thuyết trình PowerPoint lớn bằng Aspose.Slides cho Python với mức sử dụng bộ nhớ tối thiểu."
-"title": "Làm chủ các bài thuyết trình PowerPoint lớn&#58; Aspose.Slides cho Python"
+"title": "Làm chủ các bài thuyết trình PowerPoint lớn: Aspose.Slides cho Python"
 "url": "/vi/python-net/presentation-management/efficient-ppt-management-aspose-slides-python/"
 "weight": 1
 ---

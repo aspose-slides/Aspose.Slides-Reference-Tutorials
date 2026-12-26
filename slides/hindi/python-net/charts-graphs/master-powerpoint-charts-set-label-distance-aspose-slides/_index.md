@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint चार्ट में लेबल की दूरी कैसे समायोजित करें। इस चरण-दर-चरण मार्गदर्शिका के साथ चार्ट की स्पष्टता और प्रस्तुति की गुणवत्ता को बढ़ाएँ।"
-"title": "मास्टर पावरपॉइंट चार्ट्स&#58; पायथन के लिए Aspose.Slides का उपयोग करके श्रेणी अक्ष लेबल दूरी सेट करें"
+"title": "मास्टर पावरपॉइंट चार्ट्स: पायथन के लिए Aspose.Slides का उपयोग करके श्रेणी अक्ष लेबल दूरी सेट करें"
 "url": "/hi/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

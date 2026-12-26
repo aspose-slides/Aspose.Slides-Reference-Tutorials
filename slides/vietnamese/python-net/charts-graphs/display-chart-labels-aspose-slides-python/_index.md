@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng cách thêm nhãn biểu đồ với Aspose.Slides for Python. Làm theo hướng dẫn từng bước này để cải thiện khả năng trực quan hóa dữ liệu."
-"title": "Cách hiển thị nhãn biểu đồ trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Cách hiển thị nhãn biểu đồ trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/charts-graphs/display-chart-labels-aspose-slides-python/"
 "weight": 1
 ---

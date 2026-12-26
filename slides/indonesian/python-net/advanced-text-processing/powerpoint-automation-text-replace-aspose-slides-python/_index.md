@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengotomatiskan penggantian teks dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Perbarui slide secara efisien sambil menerapkan gaya font khusus."
-"title": "Otomatiskan Penggantian Teks PowerPoint&#58; Temukan dan Ganti dengan Aspose.Slides untuk Python"
+"title": "Otomatiskan Penggantian Teks PowerPoint: Temukan dan Ganti dengan Aspose.Slides untuk Python"
 "url": "/id/python-net/advanced-text-processing/powerpoint-automation-text-replace-aspose-slides-python/"
 "weight": 1
 ---

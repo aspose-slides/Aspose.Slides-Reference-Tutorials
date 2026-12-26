@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a generar de manera eficiente imágenes en miniatura de tamaño personalizado a partir de diapositivas de presentaciones utilizando Aspose.Slides para Java, con instrucciones detalladas de configuración e implementación."
-"title": "Generar miniaturas de dimensiones personalizadas en Java con Aspose.Slides&#58; una guía completa"
+"title": "Generar miniaturas de dimensiones personalizadas en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/images-multimedia/generate-thumbnails-custom-dimensions-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 웹 친화적인 HTML로 변환하는 방법을 알아보세요. 이 포괄적인 가이드를 통해 접근성과 협업을 강화하세요."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint를 HTML로 변환하는 방법&#58; 단계별 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint를 HTML로 변환하는 방법: 단계별 가이드"
 "url": "/ko/java/export-conversion/convert-powerpoint-html-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Add Custom Prompt Text to PowerPoint Slides Using Aspose.Slides Java&#58; A Step-by-Step Guide"
+title: "Add Custom Prompt Text to PowerPoint Slides Using Aspose.Slides Java: A Step-by-Step Guide"
 description: "Learn how to automate adding custom prompt text to PowerPoint slides using Aspose.Slides for Java. Streamline your presentation updates with this comprehensive guide."
 date: "2025-04-18"
 weight: 1

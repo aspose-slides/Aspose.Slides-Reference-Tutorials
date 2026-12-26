@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "学习如何使用 Aspose.Slides for Java 自动化 PowerPoint 演示文稿。本指南涵盖表格和文本操作，确保高效处理 PPTX 文件。"
-"title": "Aspose.Slides for Java&#58; 掌握 PowerPoint 演示文稿中的 PPTX 表格和文本操作"
+"title": "Aspose.Slides for Java: 掌握 PowerPoint 演示文稿中的 PPTX 表格和文本操作"
 "url": "/zh/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/"
 "weight": 1
 ---

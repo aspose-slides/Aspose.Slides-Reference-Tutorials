@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du styr bläckanteckningar under PDF-export med Aspose.Slides för .NET. Bemästra hur du döljer/visar bläckobjekt och konfigurerar ROP-inställningar."
-"title": "Aspose.Slides .NET&#56; Hur man döljer eller visar bläckannoteringar i PDF-exporter"
+"title": "Aspose.Slides .NET: Hur man döljer eller visar bläckannoteringar i PDF-exporter"
 "url": "/sv/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

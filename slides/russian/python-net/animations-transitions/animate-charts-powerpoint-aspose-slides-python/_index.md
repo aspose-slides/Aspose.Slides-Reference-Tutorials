@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как анимировать диаграммы в презентациях PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматривается загрузка слайдов, анимация элементов диаграммы и сохранение вашей работы."
-"title": "Как анимировать диаграммы в PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Как анимировать диаграммы в PowerPoint с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/animations-transitions/animate-charts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

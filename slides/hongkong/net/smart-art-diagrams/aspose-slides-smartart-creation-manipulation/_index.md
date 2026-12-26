@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立和操作 SmartArt。本指南涵蓋設定、編碼技術和增強簡報的實際應用。"
-"title": "掌握使用 Aspose.Slides for .NET&#58; 進行 SmartArt 建立與操作綜合指南"
+"title": "掌握使用 Aspose.Slides for .NET: 進行 SmartArt 建立與操作綜合指南"
 "url": "/zh-hant/net/smart-art-diagrams/aspose-slides-smartart-creation-manipulation/"
 "weight": 1
 ---

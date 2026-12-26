@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как задать размер слайда в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство содержит пошаговые инструкции и практические приложения."
-"title": "Как задать размер слайда с помощью Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Как задать размер слайда с помощью Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/slide-management/set-slide-size-aspose-slides-dotnet-guide/"
 "weight": 1
 ---

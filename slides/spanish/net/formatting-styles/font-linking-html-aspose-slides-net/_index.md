@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda cómo garantizar una representación de fuentes consistente al convertir presentaciones a HTML usando Aspose.Slides para .NET insertando fuentes directamente."
-"title": "Cómo vincular fuentes en HTML con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo vincular fuentes en HTML con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/formatting-styles/font-linking-html-aspose-slides-net/"
 "weight": 1
 ---

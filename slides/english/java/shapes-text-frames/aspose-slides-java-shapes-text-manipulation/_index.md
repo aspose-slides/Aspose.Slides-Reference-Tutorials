@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides for Java&#58; Advanced Shapes & Text Manipulation in PowerPoint"
+title: "Mastering Aspose.Slides for Java: Advanced Shapes & Text Manipulation in PowerPoint"
 description: "Learn how to use Aspose.Slides for Java to programmatically manipulate shapes and text in PowerPoint presentations. Enhance your slides with dynamic content."
 date: "2025-04-18"
 weight: 1

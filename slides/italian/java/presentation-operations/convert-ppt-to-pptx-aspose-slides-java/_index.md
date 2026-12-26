@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come convertire facilmente i file PowerPoint PPT nel formato PPTX avanzato utilizzando Aspose.Slides per Java. Questa guida illustra la configurazione, i passaggi di conversione e i suggerimenti."
-"title": "Come convertire PPT in PPTX utilizzando Aspose.Slides per Java&#58; guida per sviluppatori"
+"title": "Come convertire PPT in PPTX utilizzando Aspose.Slides per Java: guida per sviluppatori"
 "url": "/it/java/presentation-operations/convert-ppt-to-pptx-aspose-slides-java/"
 "weight": 1
 ---

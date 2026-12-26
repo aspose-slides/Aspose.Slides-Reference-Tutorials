@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションに画像の箇条書きを追加する方法を学びます。このガイドでは、インストール、セットアップ、そして実用的なユースケースについて説明します。"
-"title": "Aspose.Slides Python&#58; PowerPoint PPTに画像の箇条書きを追加する方法"
+"title": "Aspose.Slides Python: PowerPoint PPTに画像の箇条書きを追加する方法"
 "url": "/ja/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak dodawać linie strzałek w prezentacjach PowerPoint za pomocą Aspose.Slides for Java dzięki temu szczegółowemu przewodnikowi. Ulepszaj swoje slajdy bez wysiłku."
-"title": "Jak dodać linie strzałek w programie PowerPoint za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Jak dodać linie strzałek w programie PowerPoint za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-arrow-lines-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 將 Excel 電子表格嵌入和自訂為 PowerPoint 中的互動式 OLE 物件。使用動態內容增強您的簡報。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入 Excel&#58; OLE 物件框架完整指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入 Excel: OLE 物件框架完整指南"
 "url": "/zh-hant/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

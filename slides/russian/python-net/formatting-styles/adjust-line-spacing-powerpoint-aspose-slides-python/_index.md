@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Узнайте, как настроить межстрочный интервал в слайдах PowerPoint с помощью Aspose.Slides для Python. Повысьте читабельность и профессионализм ваших презентаций."
-"title": "Отрегулируйте межстрочный интервал в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Отрегулируйте межстрочный интервал в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/formatting-styles/adjust-line-spacing-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

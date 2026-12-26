@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как вращать фигуры в презентациях PowerPoint с помощью Aspose.Slides для .NET с помощью этого пошагового руководства. Улучшайте свои слайды без усилий."
-"title": "Поворот фигур в PowerPoint с помощью Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Поворот фигур в PowerPoint с помощью Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

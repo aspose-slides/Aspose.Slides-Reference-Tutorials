@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint गुणों को प्रोग्रामेटिक रूप से बदलने का तरीका जानें, जिसमें लेखक, शीर्षक और बहुत कुछ शामिल है। सहज मेटाडेटा प्रबंधन के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "Aspose.Slides for Java का उपयोग करके PowerPoint गुणों को कैसे संशोधित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके PowerPoint गुणों को कैसे संशोधित करें: एक व्यापक गाइड"
 "url": "/hi/java/custom-properties-metadata/modify-powerpoint-properties-aspose-slides-java/"
 "weight": 1
 ---

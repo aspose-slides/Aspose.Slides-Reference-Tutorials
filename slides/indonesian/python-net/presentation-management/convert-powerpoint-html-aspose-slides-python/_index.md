@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengonversi presentasi PowerPoint ke HTML menggunakan Aspose.Slides untuk Python, dengan opsi untuk menyematkan gambar. Sempurna untuk meningkatkan aksesibilitas web dan berbagi slide secara daring."
-"title": "Konversi PowerPoint ke HTML Menggunakan Aspose.Slides untuk Python&#58; Dengan atau Tanpa Gambar Tertanam"
+"title": "Konversi PowerPoint ke HTML Menggunakan Aspose.Slides untuk Python: Dengan atau Tanpa Gambar Tertanam"
 "url": "/id/python-net/presentation-management/convert-powerpoint-html-aspose-slides-python/"
 "weight": 1
 ---

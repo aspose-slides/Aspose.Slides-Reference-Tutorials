@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách chuyển đổi bảng tính Excel thành bản trình bày PowerPoint chất lượng cao bằng Aspose.Cells và Aspose.Slides cho .NET. Đơn giản hóa quy trình tích hợp dữ liệu của bạn ngay hôm nay."
-"title": "Chuyển đổi Excel sang PowerPoint&#58; Aspose.Slides & Cells để tích hợp .NET"
+"title": "Chuyển đổi Excel sang PowerPoint: Aspose.Slides & Cells để tích hợp .NET"
 "url": "/vi/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีรักษาความสม่ำเสมอของแบรนด์โดยการโหลดแบบอักษรที่กำหนดเองในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคำแนะนำนี้เพื่อผสานการตั้งค่าแบบอักษรเฉพาะอย่างมีประสิทธิภาพ"
-"title": "โหลดงานนำเสนอ PowerPoint ด้วยแบบอักษรที่กำหนดเองโดยใช้ Aspose.Slides สำหรับ .NET&#58; คู่มือฉบับสมบูรณ์"
+"title": "โหลดงานนำเสนอ PowerPoint ด้วยแบบอักษรที่กำหนดเองโดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์"
 "url": "/th/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

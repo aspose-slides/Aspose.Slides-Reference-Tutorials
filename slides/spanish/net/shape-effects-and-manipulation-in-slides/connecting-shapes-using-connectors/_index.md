@@ -2,7 +2,7 @@
 "description": "Explora el poder de Aspose.Slides para .NET y conecta formas fácilmente en tus presentaciones. Mejora tus diapositivas con conectores dinámicos."
 "linktitle": "Conexión de formas mediante conectores en la presentación"
 "second_title": "API de procesamiento de PowerPoint Aspose.Slides .NET"
-"title": "Aspose.Slides&#58; conecta formas sin problemas en .NET"
+"title": "Aspose.Slides: conecta formas sin problemas en .NET"
 "url": "/es/net/shape-effects-and-manipulation-in-slides/connecting-shapes-using-connectors/"
 "weight": 29
 ---

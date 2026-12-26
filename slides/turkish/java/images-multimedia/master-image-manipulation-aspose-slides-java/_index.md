@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java ile sunumlara resim eklemeyi ve düzenlemeyi öğrenin. Bu kılavuz kurulumdan çalışmanızı kaydetmeye kadar her şeyi kapsar."
-"title": "Aspose.Slides&#58;ı Kullanarak Java'da Görüntü İşlemede Ustalaşın Tam Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Java'da Görüntü İşlemede Ustalaşın Tam Bir Kılavuz"
 "url": "/tr/java/images-multimedia/master-image-manipulation-aspose-slides-java/"
 "weight": 1
 ---

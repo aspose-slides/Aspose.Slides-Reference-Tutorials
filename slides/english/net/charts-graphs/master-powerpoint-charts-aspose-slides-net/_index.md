@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint Charts with Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Master PowerPoint Charts with Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to create dynamic PowerPoint charts using Aspose.Slides for .NET. This guide covers everything from setup to customization."
 date: "2025-04-15"
 weight: 1

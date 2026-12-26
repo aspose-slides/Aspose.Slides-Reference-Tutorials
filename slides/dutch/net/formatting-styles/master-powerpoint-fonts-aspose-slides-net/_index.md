@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u uw PowerPoint-presentaties kunt verbeteren door lettertypewijzigingen onder de knie te krijgen met Aspose.Slides voor .NET. Volg deze handleiding om de leesbaarheid en interactie te verbeteren."
-"title": "PowerPoint-lettertypen onder de knie krijgen&#58; een uitgebreide handleiding voor het wijzigen van alinea's met Aspose.Slides .NET"
+"title": "PowerPoint-lettertypen onder de knie krijgen: een uitgebreide handleiding voor het wijzigen van alinea's met Aspose.Slides .NET"
 "url": "/nl/net/formatting-styles/master-powerpoint-fonts-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Add Picture Frames with Relative Scaling in Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "How to Add Picture Frames with Relative Scaling in Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to add picture frames with relative scaling using Aspose.Slides for .NET. This guide covers setup, image handling, and scaling techniques."
 date: "2025-04-15"
 weight: 1

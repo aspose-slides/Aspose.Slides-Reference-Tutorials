@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách bảo vệ bài thuyết trình PowerPoint của bạn bằng cách đặt chúng thành 'Đề xuất chỉ đọc' bằng Aspose.Slides for Java. Tăng cường bảo mật bài thuyết trình trong khi vẫn duy trì khả năng truy cập."
-"title": "Thiết lập PowerPoint Chỉ đọc được khuyến nghị với Aspose.Slides Java&#58; Bảo mật bài thuyết trình của bạn dễ dàng"
+"title": "Thiết lập PowerPoint Chỉ đọc được khuyến nghị với Aspose.Slides Java: Bảo mật bài thuyết trình của bạn dễ dàng"
 "url": "/vi/java/security-protection/aspose-slides-java-read-only-recommended-presentation/"
 "weight": 1
 ---

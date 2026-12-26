@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a automatizar la configuración de la vista Patrón de diapositivas en presentaciones de PowerPoint con Aspose.Slides para .NET. Optimice su flujo de trabajo y garantice la coherencia entre diapositivas."
-"title": "Cómo configurar la vista Patrón de diapositivas en PPTX con Aspose.Slides .NET&#58; una guía completa"
+"title": "Cómo configurar la vista Patrón de diapositivas en PPTX con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

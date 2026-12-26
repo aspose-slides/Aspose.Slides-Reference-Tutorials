@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 自動建立圖表。本指南涵蓋安裝、建立簇狀長條圖、驗證佈局和檢索繪圖區域尺寸。"
-"title": "使用 Python 中的 Aspose.Slides 自動建立圖表&#58;建立和驗證圖表的完整指南"
+"title": "使用 Python 中的 Aspose.Slides 自動建立圖表:建立和驗證圖表的完整指南"
 "url": "/zh-hant/python-net/charts-graphs/aspose-slides-python-chart-automation/"
 "weight": 1
 ---

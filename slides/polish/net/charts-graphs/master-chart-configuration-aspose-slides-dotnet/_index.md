@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naucz się konfigurować tytuły wykresów, osie i legendy za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje wszystko, od podstawowej konfiguracji po zaawansowaną personalizację."
-"title": "Konfiguracja wykresu głównego w .NET z Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Konfiguracja wykresu głównego w .NET z Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/net/charts-graphs/master-chart-configuration-aspose-slides-dotnet/"
 "weight": 1
 ---

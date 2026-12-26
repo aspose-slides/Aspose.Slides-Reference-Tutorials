@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u PowerPoint-presentaties veilig kunt opslaan zonder JavaScript-hyperlinks met Aspose.Slides voor .NET, zodat u uw documenten veilig kunt delen."
-"title": "Veilige PowerPoint-presentaties&#58; JavaScript-koppelingen verwijderen met Aspose.Slides voor .NET"
+"title": "Veilige PowerPoint-presentaties: JavaScript-koppelingen verwijderen met Aspose.Slides voor .NET"
 "url": "/nl/net/presentation-operations/save-pptx-no-javascript-links-aspose-slides-net/"
 "weight": 1
 ---

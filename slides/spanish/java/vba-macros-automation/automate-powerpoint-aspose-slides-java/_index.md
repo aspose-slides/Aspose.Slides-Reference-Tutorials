@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a automatizar presentaciones de PowerPoint con Aspose.Slides para Java. Esta guía explica cómo cargar, modificar y guardar diapositivas mediante programación."
-"title": "Automatiza presentaciones de PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Automatiza presentaciones de PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/vba-macros-automation/automate-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

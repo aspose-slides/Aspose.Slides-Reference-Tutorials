@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint to PDF Conversion with Aspose.Slides for Python&#58; Ensure Compliance and Accessibility"
+title: "Master PowerPoint to PDF Conversion with Aspose.Slides for Python: Ensure Compliance and Accessibility"
 description: "Learn how to convert PowerPoint presentations to compliant PDFs using Aspose.Slides for Python, ensuring accessibility and long-term preservation."
 date: "2025-04-23"
 weight: 1

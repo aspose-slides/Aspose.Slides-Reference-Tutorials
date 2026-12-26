@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak programowo zarządzać układami slajdów w prezentacjach, używając Aspose.Slides dla .NET. Ten przewodnik obejmuje pobieranie i dodawanie slajdów układu, optymalizując efektywnie swój przepływ pracy."
-"title": "Opanowanie układów slajdów za pomocą Aspose.Slides .NET&#58; Kompletny przewodnik dla programistów"
+"title": "Opanowanie układów slajdów za pomocą Aspose.Slides .NET: Kompletny przewodnik dla programistów"
 "url": "/pl/net/master-slides-templates/mastering-slide-layouts-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách sao chép slide PowerPoint bằng Aspose.Slides for Python. Hợp lý hóa quy trình làm việc của bạn bằng cách chuyển slide giữa các bài thuyết trình một cách hiệu quả."
-"title": "Sao chép các slide PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Sao chép các slide PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/slide-operations/clone-powerpoint-slides-aspose-python/"
 "weight": 1
 ---

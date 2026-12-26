@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint Shapes to SVG Using Aspose.Slides Java&#58; A Complete Guide"
+title: "Convert PowerPoint Shapes to SVG Using Aspose.Slides Java: A Complete Guide"
 description: "Learn how to convert PowerPoint shapes into scalable vector graphics (SVG) using Aspose.Slides for Java. Follow this step-by-step guide to enhance your Java projects with efficient SVG conversion."
 date: "2025-04-17"
 weight: 1

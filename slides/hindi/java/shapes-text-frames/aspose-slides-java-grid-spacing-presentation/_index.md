@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में ग्रिड स्पेसिंग सेट करना सीखें। यह मार्गदर्शिका सेटअप, कार्यान्वयन और अनुकूलन युक्तियों को कवर करती है।"
-"title": "Aspose.Slides for Java के साथ PowerPoint में ग्रिड स्पेसिंग में महारत हासिल करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java के साथ PowerPoint में ग्रिड स्पेसिंग में महारत हासिल करें: एक व्यापक गाइड"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-grid-spacing-presentation/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python용 Aspose.Slides를 사용하여 PowerPoint 도형을 복제하는 방법을 알아보세요. 이 가이드에서는 프레젠테이션 워크플로를 개선하기 위한 설치, 설정 및 실제 예제를 다룹니다."
-"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 도형 복제하기&#58; 포괄적인 가이드"
+"title": "Python에서 Aspose.Slides를 사용하여 PowerPoint 도형 복제하기: 포괄적인 가이드"
 "url": "/ko/python-net/shapes-text/clone-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

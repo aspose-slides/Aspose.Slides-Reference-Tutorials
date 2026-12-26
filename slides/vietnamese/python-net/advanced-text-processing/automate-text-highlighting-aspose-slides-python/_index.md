@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách tự động tô sáng văn bản trong bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Đơn giản hóa quy trình chỉnh sửa bài thuyết trình của bạn với hướng dẫn nâng cao này."
-"title": "Tự động tô sáng văn bản trong PowerPoint với Aspose.Slides&#58; Hướng dẫn Python"
+"title": "Tự động tô sáng văn bản trong PowerPoint với Aspose.Slides: Hướng dẫn Python"
 "url": "/vi/python-net/advanced-text-processing/automate-text-highlighting-aspose-slides-python/"
 "weight": 1
 ---

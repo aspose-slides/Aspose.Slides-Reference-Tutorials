@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट अक्ष शीर्षकों को घुमाना सीखें। इस विस्तृत चरण-दर-चरण मार्गदर्शिका के साथ अपनी प्रस्तुतियों की पठनीयता और सौंदर्य को बढ़ाएँ।"
-"title": "जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट अक्ष शीर्षकों को कैसे घुमाएं&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट अक्ष शीर्षकों को कैसे घुमाएं: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/"
 "weight": 1
 ---

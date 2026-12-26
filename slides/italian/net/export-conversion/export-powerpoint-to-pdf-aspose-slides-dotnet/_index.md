@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come esportare le presentazioni di PowerPoint in PDF compatibili utilizzando Aspose.Slides per .NET. Garantisci l'integrità e l'accessibilità dei documenti su tutte le piattaforme."
-"title": "Esportare PowerPoint in PDF con Aspose.Slides per .NET&#58; una guida completa alla conformità"
+"title": "Esportare PowerPoint in PDF con Aspose.Slides per .NET: una guida completa alla conformità"
 "url": "/it/net/export-conversion/export-powerpoint-to-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak przekształcić standardowe kształty w szkice za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, implementację i techniki zapisywania."
-"title": "Tworzenie szkicowanych kształtów w .NET za pomocą Aspose.Slides&#58; Przewodnik krok po kroku"
+"title": "Tworzenie szkicowanych kształtów w .NET za pomocą Aspose.Slides: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

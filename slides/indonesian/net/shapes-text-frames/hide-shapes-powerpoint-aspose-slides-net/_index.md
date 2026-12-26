@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyembunyikan bentuk tertentu dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini untuk menyesuaikan slide Anda secara dinamis."
-"title": "Cara Menyembunyikan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menyembunyikan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/hide-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

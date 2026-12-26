@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan menambahkan label bagan menggunakan Aspose.Slides untuk Python. Ikuti panduan langkah demi langkah ini untuk menyempurnakan visualisasi data."
-"title": "Cara Menampilkan Label Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Menampilkan Label Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/charts-graphs/display-chart-labels-aspose-slides-python/"
 "weight": 1
 ---

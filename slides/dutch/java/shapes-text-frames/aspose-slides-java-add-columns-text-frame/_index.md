@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u kolommen toevoegt aan tekstkaders in PowerPoint met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, implementatie en aanbevolen procedures."
-"title": "Kolommen toevoegen in tekstkaders met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "Kolommen toevoegen in tekstkaders met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-add-columns-text-frame/"
 "weight": 1
 ---

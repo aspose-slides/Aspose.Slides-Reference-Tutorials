@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как применять захватывающие 3D-эффекты вращения к прямоугольным фигурам в презентациях PowerPoint с помощью Aspose.Slides для Java, легко повышая визуальную привлекательность."
-"title": "Освоение 3D-эффектов&#58; применение 3D-вращения к фигурам с помощью Aspose.Slides для Java"
+"title": "Освоение 3D-эффектов: применение 3D-вращения к фигурам с помощью Aspose.Slides для Java"
 "url": "/ru/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

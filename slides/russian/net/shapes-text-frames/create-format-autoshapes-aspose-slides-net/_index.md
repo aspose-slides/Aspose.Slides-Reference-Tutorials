@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как создавать и форматировать AutoShapes в презентациях PowerPoint с помощью Aspose.Slides для .NET. В этом руководстве рассматривается добавление фигур, форматирование текста и практические приложения."
-"title": "Создание и форматирование автофигур в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Создание и форматирование автофигур в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

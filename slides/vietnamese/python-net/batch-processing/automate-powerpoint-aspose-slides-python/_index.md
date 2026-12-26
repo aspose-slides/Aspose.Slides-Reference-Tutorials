@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm xử lý hàng loạt, thêm slide theo chương trình và tối ưu hóa quy trình làm việc của bạn với các ví dụ mã chi tiết."
-"title": "Tự động hóa bài thuyết trình PowerPoint bằng Aspose.Slides Python&#58; Hướng dẫn xử lý hàng loạt"
+"title": "Tự động hóa bài thuyết trình PowerPoint bằng Aspose.Slides Python: Hướng dẫn xử lý hàng loạt"
 "url": "/vi/python-net/batch-processing/automate-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

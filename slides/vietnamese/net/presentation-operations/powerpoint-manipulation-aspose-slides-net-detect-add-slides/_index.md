@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách quản lý tệp PowerPoint hiệu quả bằng Aspose.Slides cho .NET. Khám phá các phương pháp phát hiện định dạng tệp và thêm slide liền mạch, nâng cao quy trình trình bày của bạn."
-"title": "Quản lý tập tin PowerPoint chuyên nghiệp với Aspose.Slides .NET&#58; Phát hiện định dạng và thêm slide dễ dàng"
+"title": "Quản lý tập tin PowerPoint chuyên nghiệp với Aspose.Slides .NET: Phát hiện định dạng và thêm slide dễ dàng"
 "url": "/vi/net/presentation-operations/powerpoint-manipulation-aspose-slides-net-detect-add-slides/"
 "weight": 1
 ---

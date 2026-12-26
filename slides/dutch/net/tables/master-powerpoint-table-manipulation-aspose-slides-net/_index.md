@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u tabellen in PowerPoint kunt automatiseren met Aspose.Slides voor .NET, inclusief installatie-, toegangs- en wijzigingstechnieken."
-"title": "Automatiseer PowerPoint-tabelmanipulatie met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Automatiseer PowerPoint-tabelmanipulatie met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/tables/master-powerpoint-table-manipulation-aspose-slides-net/"
 "weight": 1
 ---

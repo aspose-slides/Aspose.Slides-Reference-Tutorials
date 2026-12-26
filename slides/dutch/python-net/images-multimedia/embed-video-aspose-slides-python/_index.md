@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je videoframes naadloos in PowerPoint-dia's kunt insluiten met Aspose.Slides voor Python. Deze handleiding behandelt alle stappen, van installatie tot implementatie."
-"title": "Videoframes in PowerPoint-dia's insluiten met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Videoframes in PowerPoint-dia's insluiten met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/images-multimedia/embed-video-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du automatiserar skapandet av bilder med Aspose.Slides för .NET. Den här guiden behandlar installation, dynamisk tillägg av bilder och optimering av presentationsarbetsflöden."
-"title": "Bemästra dynamiska presentationer med Aspose.Slides .NET &#5; Automatisera skapandet av bildspel"
+"title": "Bemästra dynamiska presentationer med Aspose.Slides .NET: Automatisera skapandet av bildspel"
 "url": "/sv/net/animations-transitions/dynamic-presentations-aspose-slides-net/"
 "weight": 1
 ---

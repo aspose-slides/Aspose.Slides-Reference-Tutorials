@@ -1,5 +1,5 @@
 ---
-title: "Determine Presentation File Formats Using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Determine Presentation File Formats Using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to identify presentation file formats with Aspose.Slides for Java. This guide covers setup, implementation, and practical applications."
 date: "2025-04-17"
 weight: 1

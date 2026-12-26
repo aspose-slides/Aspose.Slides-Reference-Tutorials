@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách truy cập và thao tác các nút SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, ví dụ về mã và các biện pháp thực hành tốt nhất."
-"title": "Master Aspose.Slides cho SmartArt Node Access trong .NET&#58; Hướng dẫn toàn diện"
+"title": "Master Aspose.Slides cho SmartArt Node Access trong .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/smart-art-diagrams/master-aspose-slides-smartart-node-access-dotnet/"
 "weight": 1
 ---

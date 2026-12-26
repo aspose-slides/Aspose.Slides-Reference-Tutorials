@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come convertire fogli di calcolo Excel in presentazioni PowerPoint di alta qualità utilizzando Aspose.Cells e Aspose.Slides per .NET. Semplifica il tuo processo di integrazione dati oggi stesso."
-"title": "Conversione da Excel a PowerPoint&#58; Aspose.Slides e Cells per l'integrazione .NET"
+"title": "Conversione da Excel a PowerPoint: Aspose.Slides e Cells per l'integrazione .NET"
 "url": "/it/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

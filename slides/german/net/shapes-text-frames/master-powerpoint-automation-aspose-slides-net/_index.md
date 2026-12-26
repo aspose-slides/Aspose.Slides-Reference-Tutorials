@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie PowerPoint-Aufgaben mit Aspose.Slides .NET automatisieren. Erstellen Sie ganz einfach Verzeichnisse und Präsentationen und fügen Sie Formen mit Schatteneffekten hinzu."
-"title": "Automatisieren Sie die PowerPoint-Erstellung mit Aspose.Slides .NET&#58; Verzeichnisse, Präsentationen und Formen mit Schatten"
+"title": "Automatisieren Sie die PowerPoint-Erstellung mit Aspose.Slides .NET: Verzeichnisse, Präsentationen und Formen mit Schatten"
 "url": "/de/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

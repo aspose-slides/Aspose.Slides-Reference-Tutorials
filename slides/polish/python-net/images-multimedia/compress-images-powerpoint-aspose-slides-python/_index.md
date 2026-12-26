@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak skutecznie kompresować obrazy w prezentacjach PowerPoint za pomocą Aspose.Slides dla Pythona. Zmniejsz rozmiary plików i zwiększ wydajność."
-"title": "Jak kompresować obrazy w programie PowerPoint za pomocą Aspose.Slides Python&#58; Przewodnik krok po kroku"
+"title": "Jak kompresować obrazy w programie PowerPoint za pomocą Aspose.Slides Python: Przewodnik krok po kroku"
 "url": "/pl/python-net/images-multimedia/compress-images-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

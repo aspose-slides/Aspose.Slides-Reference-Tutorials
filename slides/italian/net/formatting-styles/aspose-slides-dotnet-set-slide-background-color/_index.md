@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come cambiare lo sfondo delle diapositive nelle presentazioni di PowerPoint con Aspose.Slides per .NET. Segui questa guida per migliorare efficacemente l'aspetto visivo delle tue diapositive."
-"title": "Come impostare il colore di sfondo delle diapositive in PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Come impostare il colore di sfondo delle diapositive in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/formatting-styles/aspose-slides-dotnet-set-slide-background-color/"
 "weight": 1
 ---

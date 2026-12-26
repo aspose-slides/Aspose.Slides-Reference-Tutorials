@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint'te ızgara özelliklerinin nasıl ayarlanacağını öğrenin. Slaytlarınızın görsel çekiciliğini ve sunum akışını zahmetsizce geliştirin."
-"title": "Aspose.Slides Python ile PowerPoint Izgaralarını Optimize Edin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides Python ile PowerPoint Izgaralarını Optimize Edin: Adım Adım Kılavuz"
 "url": "/tr/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как автоматизировать PowerPoint, находя фигуры с помощью альтернативного текста с Aspose.Slides для Python. Улучшайте свои презентации эффективно."
-"title": "Автоматизируйте PowerPoint&#58; находите и управляйте фигурами на слайдах с помощью Aspose.Slides для Python"
+"title": "Автоматизируйте PowerPoint: находите и управляйте фигурами на слайдах с помощью Aspose.Slides для Python"
 "url": "/ru/python-net/shapes-text/automate-powerpoint-locate-shapes-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách bảo vệ bằng mật khẩu cho bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn này để bảo vệ thuộc tính tài liệu một cách hiệu quả."
-"title": "Bảo mật và bảo vệ các tệp PPTX bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Bảo mật và bảo vệ các tệp PPTX bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/security-protection/secure-pptx-aspose-slides-net/"
 "weight": 1
 ---

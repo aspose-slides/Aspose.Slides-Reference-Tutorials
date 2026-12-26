@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Impara a creare e personalizzare tabelle di PowerPoint a livello di codice con Aspose.Slides per Python. Automatizza la progettazione delle presentazioni senza sforzo."
-"title": "Creare tabelle PPTX in Python usando Aspose.Slides&#58; una guida completa"
+"title": "Creare tabelle PPTX in Python usando Aspose.Slides: una guida completa"
 "url": "/it/python-net/tables/aspose-slides-python-create-pptx-tables/"
 "weight": 1
 ---

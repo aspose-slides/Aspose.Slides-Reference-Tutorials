@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как использовать Aspose.Slides для .NET для рендеринга слайдов PowerPoint в виде изображений и управления встроенными шрифтами с легкостью. Улучшите свои приложения C# сегодня."
-"title": "Aspose.Slides for .NET&#58; эффективно визуализирует слайды PowerPoint и управляет шрифтами"
+"title": "Aspose.Slides for .NET: эффективно визуализирует слайды PowerPoint и управляет шрифтами"
 "url": "/ru/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

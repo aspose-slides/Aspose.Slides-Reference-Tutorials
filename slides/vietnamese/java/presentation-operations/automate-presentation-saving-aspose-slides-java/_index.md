@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tối ưu hóa quy trình trình bày của bạn bằng Aspose.Slides for Java. Tìm hiểu cách tự động tạo thư mục và lưu bản trình bày hiệu quả."
-"title": "Tự động lưu bản trình bày trong Java với Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Tự động lưu bản trình bày trong Java với Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/java/presentation-operations/automate-presentation-saving-aspose-slides-java/"
 "weight": 1
 ---

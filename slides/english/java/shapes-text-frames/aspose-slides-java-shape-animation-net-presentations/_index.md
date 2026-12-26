@@ -1,5 +1,5 @@
 ---
-title: "Mastering Aspose.Slides for Java&#58; Creating and Animating Shapes in .NET Presentations"
+title: "Mastering Aspose.Slides for Java: Creating and Animating Shapes in .NET Presentations"
 description: "Learn how to create and animate shapes in .NET presentations using Aspose.Slides for Java. This guide covers everything from setup to advanced animations."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 旋轉 PowerPoint 投影片中的文字。按照本逐步指南可以創造性地增強您的簡報。"
-"title": "使用 Aspose.Slides for Java 在 PowerPoint 中旋轉文字&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 在 PowerPoint 中旋轉文字:綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/rotate-text-ppt-aspose-slides-java/"
 "weight": 1
 ---

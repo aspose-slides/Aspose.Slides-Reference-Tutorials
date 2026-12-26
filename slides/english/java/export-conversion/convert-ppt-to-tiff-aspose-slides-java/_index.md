@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint to TIFF Using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Convert PowerPoint to TIFF Using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to effortlessly convert PowerPoint presentations into high-quality TIFF images using Aspose.Slides for Java. Follow our step-by-step guide and optimize your document conversion process."
 date: "2025-04-17"
 weight: 1

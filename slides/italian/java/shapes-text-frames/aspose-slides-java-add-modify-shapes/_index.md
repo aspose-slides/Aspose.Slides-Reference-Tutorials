@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come automatizzare la creazione di diapositive e la manipolazione delle forme utilizzando Aspose.Slides per Java. Ottimizza le tue presentazioni con potenti esempi di codice Java."
-"title": "Aspose.Slides per Java&#58; aggiunta e modifica di forme nelle diapositive di PowerPoint"
+"title": "Aspose.Slides per Java: aggiunta e modifica di forme nelle diapositive di PowerPoint"
 "url": "/it/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

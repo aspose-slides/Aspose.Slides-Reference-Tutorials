@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Lär dig hur du skapar och anpassar diagram med Aspose.Slides för .NET, inklusive hur du visar procentsatser som dataetiketter. Följ den här steg-för-steg-guiden."
-"title": "Hur man skapar och anpassar diagram med Aspose.Slides .NET&#5; Visa procentandelar som etiketter"
+"title": "Hur man skapar och anpassar diagram med Aspose.Slides .NET: Visa procentandelar som etiketter"
 "url": "/sv/net/charts-graphs/create-customize-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

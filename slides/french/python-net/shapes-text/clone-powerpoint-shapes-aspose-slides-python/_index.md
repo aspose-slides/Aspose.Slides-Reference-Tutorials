@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à cloner des formes PowerPoint avec Aspose.Slides pour Python. Ce guide couvre l'installation, la configuration et des exemples pratiques pour optimiser vos flux de travail de présentation."
-"title": "Cloner des formes PowerPoint avec Aspose.Slides en Python &#58; un guide complet"
+"title": "Cloner des formes PowerPoint avec Aspose.Slides en Python: un guide complet"
 "url": "/fr/python-net/shapes-text/clone-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

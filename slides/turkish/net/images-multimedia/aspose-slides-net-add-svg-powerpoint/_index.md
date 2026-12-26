@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarına sorunsuz bir şekilde yüksek kaliteli, ölçeklenebilir vektör grafikleri (SVG) eklemeyi öğrenin. Bu adım adım kılavuz, kurulum, uygulama ve optimizasyonu kapsar."
-"title": "Aspose.Slides .NET Eğitimi&#58; PowerPoint Sunumlarına SVG Ekleme"
+"title": "Aspose.Slides .NET Eğitimi: PowerPoint Sunumlarına SVG Ekleme"
 "url": "/tr/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come regolare le distanze delle etichette nei grafici di PowerPoint utilizzando Aspose.Slides per Python. Migliora la chiarezza dei grafici e la qualità delle presentazioni con questa guida passo passo."
-"title": "Padroneggia i grafici di PowerPoint&#58; imposta la distanza delle etichette degli assi delle categorie utilizzando Aspose.Slides per Python"
+"title": "Padroneggia i grafici di PowerPoint: imposta la distanza delle etichette degli assi delle categorie utilizzando Aspose.Slides per Python"
 "url": "/it/python-net/charts-graphs/master-powerpoint-charts-set-label-distance-aspose-slides/"
 "weight": 1
 ---

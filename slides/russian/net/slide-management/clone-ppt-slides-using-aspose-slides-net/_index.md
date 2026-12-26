@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как клонировать слайды с помощью Aspose.Slides для .NET. Освойте манипуляции с презентациями и повысьте производительность при управлении слайдами."
-"title": "Клонируйте слайды PowerPoint с помощью Aspose.Slides .NET&#58; Полное руководство по управлению слайдами"
+"title": "Клонируйте слайды PowerPoint с помощью Aspose.Slides .NET: Полное руководство по управлению слайдами"
 "url": "/ru/net/slide-management/clone-ppt-slides-using-aspose-slides-net/"
 "weight": 1
 ---

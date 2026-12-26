@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "掌握如何使用 Aspose.Slides for Python 開啟受密碼保護的 PowerPoint 簡報。請按照本指南取得逐步說明和實際應用。"
-"title": "使用 Python 中的 Aspose.Slides 解鎖受密碼保護的 PPT&#58;逐步指南"
+"title": "使用 Python 中的 Aspose.Slides 解鎖受密碼保護的 PPT:逐步指南"
 "url": "/zh-hant/python-net/security-protection/aspose-slides-python-open-password-protected-ppt/"
 "weight": 1
 ---

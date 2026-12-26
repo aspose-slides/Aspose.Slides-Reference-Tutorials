@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как объединить ячейки в таблицах PowerPoint с помощью Aspose.Slides .NET для улучшенного дизайна презентаций. В этом руководстве рассматриваются настройка, реализация и передовые методы."
-"title": "Как объединить ячейки в таблицах PowerPoint с помощью Aspose.Slides .NET&#58; Подробное руководство"
+"title": "Как объединить ячейки в таблицах PowerPoint с помощью Aspose.Slides .NET: Подробное руководство"
 "url": "/ru/net/tables/merge-cells-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

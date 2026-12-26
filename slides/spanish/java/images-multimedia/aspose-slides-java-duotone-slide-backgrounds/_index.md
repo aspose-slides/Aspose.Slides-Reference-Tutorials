@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a usar Aspose.Slides para Java para añadir imágenes personalizadas y elegantes efectos duotono como fondo de diapositivas. Perfeccione sus habilidades de presentación con esta guía completa."
-"title": "Domine Aspose.Slides Java&#58; Mejore sus diapositivas con efectos de fondo de duotono"
+"title": "Domine Aspose.Slides Java: Mejore sus diapositivas con efectos de fondo de duotono"
 "url": "/es/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

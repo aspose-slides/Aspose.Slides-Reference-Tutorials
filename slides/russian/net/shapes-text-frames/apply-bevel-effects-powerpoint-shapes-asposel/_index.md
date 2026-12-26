@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как применять эффекты скоса к фигурам в PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому пошаговому руководству, чтобы улучшить свои слайды."
-"title": "Улучшите презентации PowerPoint с помощью Aspose.Slides .NET&#58; Применение эффектов скоса к фигурам"
+"title": "Улучшите презентации PowerPoint с помощью Aspose.Slides .NET: Применение эффектов скоса к фигурам"
 "url": "/ru/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---

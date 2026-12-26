@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u PowerPoint-tabellen programmatisch kunt bijwerken met Aspose.Slides voor Java. Deze handleiding behandelt het laden van presentaties, het openen van dia's en tabellen, het bijwerken van inhoud en het efficiënt opslaan van wijzigingen."
-"title": "PowerPoint-tabellen bijwerken met Aspose.Slides in Java&#58; een uitgebreide handleiding"
+"title": "PowerPoint-tabellen bijwerken met Aspose.Slides in Java: een uitgebreide handleiding"
 "url": "/nl/java/tables/update-powerpoint-tables-aspose-slides-java/"
 "weight": 1
 ---

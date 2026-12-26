@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan menyesuaikan bagan di .NET dengan Aspose.Slides. Panduan ini mencakup bagan kolom berkelompok, label data, dan bentuk untuk presentasi yang lebih baik."
-"title": "Membuat Bagan Kustom di .NET Menggunakan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Membuat Bagan Kustom di .NET Menggunakan Aspose.Slides: Panduan Lengkap"
 "url": "/id/net/charts-graphs/create-custom-charts-net-aspose-slides/"
 "weight": 1
 ---

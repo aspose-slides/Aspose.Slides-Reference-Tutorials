@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách quản lý bài thuyết trình nâng cao với Aspose.Slides for Java. Tự động tạo slide, quản lý thư mục và tùy chỉnh văn bản hiệu quả."
-"title": "Làm chủ Aspose.Slides Java&#58; Kỹ thuật quản lý văn bản và trình bày nâng cao"
+"title": "Làm chủ Aspose.Slides Java: Kỹ thuật quản lý văn bản và trình bày nâng cao"
 "url": "/vi/java/presentation-operations/aspose-slides-java-advanced-presentation-management/"
 "weight": 1
 ---

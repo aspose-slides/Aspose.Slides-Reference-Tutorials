@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách sao chép hình dạng PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cài đặt, thiết lập và các ví dụ thực tế để nâng cao quy trình trình bày của bạn."
-"title": "Sao chép hình dạng PowerPoint bằng Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Sao chép hình dạng PowerPoint bằng Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/clone-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

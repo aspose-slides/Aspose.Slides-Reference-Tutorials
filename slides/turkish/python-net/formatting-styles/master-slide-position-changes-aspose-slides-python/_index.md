@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarında slayt yeniden sıralamasının nasıl otomatikleştirileceğini öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Slayt Pozisyonlarını Değiştirme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'te Slayt Pozisyonlarını Değiştirme: Adım Adım Kılavuz"
 "url": "/tr/python-net/formatting-styles/master-slide-position-changes-aspose-slides-python/"
 "weight": 1
 ---

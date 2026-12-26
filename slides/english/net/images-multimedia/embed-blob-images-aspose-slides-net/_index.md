@@ -1,5 +1,5 @@
 ---
-title: "Embed Blob Images in PowerPoint using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Embed Blob Images in PowerPoint using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to embed blob images into PowerPoint presentations seamlessly with Aspose.Slides for .NET, ensuring efficient resource management and high-quality visuals."
 date: "2025-04-15"
 weight: 1

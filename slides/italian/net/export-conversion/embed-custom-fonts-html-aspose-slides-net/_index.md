@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come incorporare font personalizzati nei file HTML delle presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Garantisci una tipografia coerente e migliora le tue presentazioni web."
-"title": "Incorporare font personalizzati in HTML utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Incorporare font personalizzati in HTML utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

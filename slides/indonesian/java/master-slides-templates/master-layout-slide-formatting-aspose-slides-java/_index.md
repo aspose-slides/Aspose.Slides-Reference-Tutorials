@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menyempurnakan slide presentasi Anda menggunakan Aspose.Slides untuk Java. Akses, ubah format isian dan garis secara terprogram dengan panduan lengkap ini."
-"title": "Tata Letak Utama Pemformatan Slide di Aspose.Slides Java&#58; Access dan Modifikasi Format Isi & Garis"
+"title": "Tata Letak Utama Pemformatan Slide di Aspose.Slides Java: Access dan Modifikasi Format Isi & Garis"
 "url": "/id/java/master-slides-templates/master-layout-slide-formatting-aspose-slides-java/"
 "weight": 1
 ---

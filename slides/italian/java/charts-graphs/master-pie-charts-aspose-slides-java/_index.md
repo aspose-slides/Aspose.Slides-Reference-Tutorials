@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Impara a creare grafici a torta dinamici con etichette personalizzate utilizzando Aspose.Slides per Java. Migliora le tue capacità di presentazione con la nostra guida passo passo."
-"title": "Padroneggiare i grafici a torta in Java usando Aspose.Slides&#58; una guida completa"
+"title": "Padroneggiare i grafici a torta in Java usando Aspose.Slides: una guida completa"
 "url": "/it/java/charts-graphs/master-pie-charts-aspose-slides-java/"
 "weight": 1
 ---

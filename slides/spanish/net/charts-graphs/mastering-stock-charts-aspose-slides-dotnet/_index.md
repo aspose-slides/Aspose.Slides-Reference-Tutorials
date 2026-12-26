@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear y personalizar gráficos bursátiles con Aspose.Slides .NET con esta guía completa. Mejore sus presentaciones financieras eficazmente."
-"title": "Dominar los gráficos bursátiles en Aspose.Slides .NET&#58; una guía completa"
+"title": "Dominar los gráficos bursátiles en Aspose.Slides .NET: una guía completa"
 "url": "/es/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

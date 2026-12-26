@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak gömülü nesneler içeren PowerPoint sunumlarını ayrıntıları koruyarak PDF'lere nasıl dönüştüreceğinizi öğrenin. OLE verilerini etkili bir şekilde yönetmek için bu kapsamlı kılavuzu izleyin."
-"title": "Aspose.Slides'ı Python'da Kullanarak OLE Verilerini PDF'e Aktarma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides'ı Python'da Kullanarak OLE Verilerini PDF'e Aktarma: Adım Adım Kılavuz"
 "url": "/tr/python-net/ole-objects-embedding/export-ole-data-to-pdf-aspose-slides-python/"
 "weight": 1
 ---

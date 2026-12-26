@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Pelajari cara mengakses simpul anak di SmartArt secara terprogram menggunakan Aspose.Slides untuk Java. Tingkatkan keterampilan otomatisasi presentasi dan ekstraksi data Anda."
-"title": "Mengakses Node Anak SmartArt dengan Aspose.Slides untuk Java&#58; Panduan Langkah demi Langkah"
+"title": "Mengakses Node Anak SmartArt dengan Aspose.Slides untuk Java: Panduan Langkah demi Langkah"
 "url": "/id/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

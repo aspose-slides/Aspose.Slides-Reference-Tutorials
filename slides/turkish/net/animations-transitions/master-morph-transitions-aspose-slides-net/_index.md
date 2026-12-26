@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET'i kullanarak PowerPoint sunumlarınıza morph türü geçişlerini sorunsuz bir şekilde nasıl entegre edeceğinizi öğrenin. Slaytlarınızı akıcı animasyonlarla geliştirin."
-"title": "PPTX&#58;te Morph Geçişlerinde Ustalaşma&#58; Aspose.Slides for .NET Kılavuzu"
+"title": "PPTX:te Morph Geçişlerinde Ustalaşma: Aspose.Slides for .NET Kılavuzu"
 "url": "/tr/net/animations-transitions/master-morph-transitions-aspose-slides-net/"
 "weight": 1
 ---

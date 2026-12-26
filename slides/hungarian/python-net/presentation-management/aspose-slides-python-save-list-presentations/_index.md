@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tanuld meg, hogyan menthetsz Aspose.Slides prezentációkat és listázhatsz fájlokat egy könyvtárban Pythonban. Fejleszd prezentációkezelési készségeidet."
-"title": "Aspose.Slides Pythonban&#58; Hogyan mentsünk és listázzunk prezentációkat hatékonyan"
+"title": "Aspose.Slides Pythonban: Hogyan mentsünk és listázzunk prezentációkat hatékonyan"
 "url": "/hu/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

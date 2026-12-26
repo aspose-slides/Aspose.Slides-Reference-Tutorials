@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Узнайте, как автоматизировать формулы диаграмм с помощью Aspose.Slides для Python. Оптимизируйте анализ данных и создание презентаций с помощью динамических вычислений."
-"title": "Автоматизируйте формулы диаграмм в Python с помощью Aspose.Slides&#58; Полное руководство"
+"title": "Автоматизируйте формулы диаграмм в Python с помощью Aspose.Slides: Полное руководство"
 "url": "/ru/python-net/charts-graphs/automate-formulas-chart-aspose-slides-python/"
 "weight": 1
 ---

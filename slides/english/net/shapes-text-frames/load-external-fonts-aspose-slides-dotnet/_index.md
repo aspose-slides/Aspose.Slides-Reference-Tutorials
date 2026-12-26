@@ -1,5 +1,5 @@
 ---
-title: "How to Load External Fonts in Presentations Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Load External Fonts in Presentations Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to enhance your presentations by loading external fonts using Aspose.Slides for .NET. This guide covers setup, integration, and practical applications."
 date: "2025-04-16"
 weight: 1

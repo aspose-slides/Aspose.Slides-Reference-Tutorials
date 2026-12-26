@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 有效壓縮 PowerPoint 簡報中的圖片。透過我們全面的教程，在保持品質的同時減少檔案大小。"
-"title": "使用 Aspose.Slides for Java 壓縮 PowerPoint 中的圖片&#58;逐步指南"
+"title": "使用 Aspose.Slides for Java 壓縮 PowerPoint 中的圖片:逐步指南"
 "url": "/zh-hant/java/images-multimedia/compress-images-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

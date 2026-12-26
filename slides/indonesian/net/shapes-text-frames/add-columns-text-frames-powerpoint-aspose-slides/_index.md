@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menambahkan kolom ke bingkai teks di PowerPoint dengan mudah menggunakan Aspose.Slides for .NET. Panduan ini mencakup semuanya mulai dari pengaturan hingga penerapan."
-"title": "Cara Menambahkan Kolom ke Bingkai Teks di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Cara Menambahkan Kolom ke Bingkai Teks di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/shapes-text-frames/add-columns-text-frames-powerpoint-aspose-slides/"
 "weight": 1
 ---

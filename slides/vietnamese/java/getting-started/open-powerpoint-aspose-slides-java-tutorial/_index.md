@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tự động mở và thao tác các bài thuyết trình PowerPoint trong Java bằng Aspose.Slides. Hướng dẫn này bao gồm thiết lập, cách sử dụng cơ bản và các ứng dụng thực tế."
-"title": "Mở PowerPoint trong Java bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Mở PowerPoint trong Java bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/getting-started/open-powerpoint-aspose-slides-java-tutorial/"
 "weight": 1
 ---

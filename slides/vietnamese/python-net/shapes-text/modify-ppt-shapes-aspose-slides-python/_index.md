@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách sửa đổi các điều chỉnh hình dạng trong PowerPoint bằng Aspose.Slides cho Python. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến tùy chỉnh nâng cao."
-"title": "Sửa đổi hình dạng PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Sửa đổi hình dạng PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1
 ---

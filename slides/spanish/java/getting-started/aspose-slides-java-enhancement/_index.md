@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a mejorar sus aplicaciones Java creando presentaciones dinámicas con Aspose.Slides para Java. Personalice la diapositiva maestra, organice las secciones y utilice la función de zoom."
-"title": "Mejore sus aplicaciones Java con Aspose.Slides&#58; cree y personalice presentaciones"
+"title": "Mejore sus aplicaciones Java con Aspose.Slides: cree y personalice presentaciones"
 "url": "/es/java/getting-started/aspose-slides-java-enhancement/"
 "weight": 1
 ---

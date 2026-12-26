@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 輕鬆調整 PowerPoint 簡報中的矩形和箭頭形狀。輕鬆透過專業自訂增強您的幻燈片。"
-"title": "使用 Aspose.Slides for Java 調整 PowerPoint 中的形狀&#58;綜合指南"
+"title": "使用 Aspose.Slides for Java 調整 PowerPoint 中的形狀:綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/"
 "weight": 1
 ---

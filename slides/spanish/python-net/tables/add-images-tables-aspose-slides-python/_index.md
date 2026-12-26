@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a integrar imágenes sin problemas en las celdas de una tabla de PowerPoint usando Aspose.Slides con Python. Mejore sus presentaciones con elementos visuales dinámicos."
-"title": "Agregar imágenes a tablas de PowerPoint con Aspose.Slides y Python&#58; guía paso a paso"
+"title": "Agregar imágenes a tablas de PowerPoint con Aspose.Slides y Python: guía paso a paso"
 "url": "/es/python-net/tables/add-images-tables-aspose-slides-python/"
 "weight": 1
 ---

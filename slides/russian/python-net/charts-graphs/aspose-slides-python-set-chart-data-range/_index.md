@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как динамически обновлять диапазоны данных диаграммы в презентациях PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматриваются настройка, реализация и оптимизация."
-"title": "Как задать диапазон данных диаграммы в PowerPoint с помощью Aspose.Slides для Python&#58; Подробное руководство"
+"title": "Как задать диапазон данных диаграммы в PowerPoint с помощью Aspose.Slides для Python: Подробное руководство"
 "url": "/ru/python-net/charts-graphs/aspose-slides-python-set-chart-data-range/"
 "weight": 1
 ---

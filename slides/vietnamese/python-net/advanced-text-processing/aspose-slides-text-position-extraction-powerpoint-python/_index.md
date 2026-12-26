@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách trích xuất vị trí văn bản từ các slide PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cài đặt, ví dụ mã và ứng dụng thực tế."
-"title": "Trích xuất vị trí văn bản từ PowerPoint bằng Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Trích xuất vị trí văn bản từ PowerPoint bằng Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/advanced-text-processing/aspose-slides-text-position-extraction-powerpoint-python/"
 "weight": 1
 ---

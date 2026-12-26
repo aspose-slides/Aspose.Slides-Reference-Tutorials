@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak tworzyć profesjonalne prezentacje z punktami akapitowymi za pomocą Aspose.Slides w Javie. Postępuj zgodnie z tym przewodnikiem, aby skutecznie wdrożyć symbole i numerowane punkty wypunktowania."
-"title": "Opanowanie punktów akapitu w Javie przy użyciu Aspose.Slides&#58; Kompleksowy przewodnik po ulepszonych prezentacjach"
+"title": "Opanowanie punktów akapitu w Javie przy użyciu Aspose.Slides: Kompleksowy przewodnik po ulepszonych prezentacjach"
 "url": "/pl/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

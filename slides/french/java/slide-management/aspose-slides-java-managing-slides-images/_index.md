@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Apprenez à gérer les diapositives et les images dans vos présentations PowerPoint avec Aspose.Slides pour Java. Ce guide complet couvre l'initialisation, l'ajout, la mise en forme et l'enregistrement des diapositives."
-"title": "Maîtriser Aspose.Slides Java &#58; gérer efficacement les diapositives et les images"
+"title": "Maîtriser Aspose.Slides Java: gérer efficacement les diapositives et les images"
 "url": "/fr/java/slide-management/aspose-slides-java-managing-slides-images/"
 "weight": 1
 ---

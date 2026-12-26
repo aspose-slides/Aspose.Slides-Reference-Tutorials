@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo và định dạng bảng trong bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến thao tác bảng nâng cao."
-"title": "Tạo và định dạng bảng trong PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo và định dạng bảng trong PowerPoint bằng Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/tables/create-format-tables-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

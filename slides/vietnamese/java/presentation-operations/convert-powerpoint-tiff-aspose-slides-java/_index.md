@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi bản trình bày PowerPoint thành hình ảnh TIFF chất lượng cao bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, các bước chuyển đổi và khắc phục sự cố."
-"title": "Chuyển đổi PowerPoint sang TIFF bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PowerPoint sang TIFF bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/presentation-operations/convert-powerpoint-tiff-aspose-slides-java/"
 "weight": 1
 ---

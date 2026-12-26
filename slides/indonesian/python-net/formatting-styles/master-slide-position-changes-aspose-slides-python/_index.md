@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara mengotomatiskan penataan ulang slide dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis."
-"title": "Mengubah Posisi Slide di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Mengubah Posisi Slide di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/formatting-styles/master-slide-position-changes-aspose-slides-python/"
 "weight": 1
 ---

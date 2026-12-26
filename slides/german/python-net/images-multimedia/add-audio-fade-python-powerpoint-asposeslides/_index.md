@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für Python dynamische Audio-Ein- und Ausblendeffekte in PowerPoint-Präsentationen einfügen. Diese Anleitung deckt alles von der Einrichtung bis zur Implementierung ab."
-"title": "Verbessern Sie PowerPoint-Präsentationen&#58; Fügen Sie Audio-Ein-/Ausblendungen mit Aspose.Slides für Python hinzu"
+"title": "Verbessern Sie PowerPoint-Präsentationen: Fügen Sie Audio-Ein-/Ausblendungen mit Aspose.Slides für Python hinzu"
 "url": "/de/python-net/images-multimedia/add-audio-fade-python-powerpoint-asposeslides/"
 "weight": 1
 ---

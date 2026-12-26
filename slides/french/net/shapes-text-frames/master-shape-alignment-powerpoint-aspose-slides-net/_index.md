@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à automatiser l'alignement des formes dans vos présentations PowerPoint avec Aspose.Slides pour .NET. Ce guide explique comment gérer efficacement les formes des diapositives et des groupes."
-"title": "Maîtriser l'alignement des formes dans PowerPoint à l'aide d'Aspose.Slides pour .NET &#58; Guide du développeur"
+"title": "Maîtriser l'alignement des formes dans PowerPoint à l'aide d'Aspose.Slides pour .NET: Guide du développeur"
 "url": "/fr/net/shapes-text-frames/master-shape-alignment-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

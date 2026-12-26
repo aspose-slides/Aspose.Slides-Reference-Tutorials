@@ -1,5 +1,5 @@
 ---
-title: "Create Composite Shapes in .NET Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Create Composite Shapes in .NET Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to create composite shapes with Aspose.Slides for .NET. This step-by-step guide covers setup, code implementation, and practical applications."
 date: "2025-04-16"
 weight: 1

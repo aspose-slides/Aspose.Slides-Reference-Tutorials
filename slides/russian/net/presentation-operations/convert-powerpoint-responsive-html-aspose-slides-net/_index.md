@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как преобразовать презентации PowerPoint в адаптивный HTML с помощью Aspose.Slides для .NET. Следуйте этому пошаговому руководству, чтобы улучшить доступность и взаимодействие на разных устройствах."
-"title": "Преобразование PowerPoint в адаптивный HTML с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Преобразование PowerPoint в адаптивный HTML с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/presentation-operations/convert-powerpoint-responsive-html-aspose-slides-net/"
 "weight": 1
 ---

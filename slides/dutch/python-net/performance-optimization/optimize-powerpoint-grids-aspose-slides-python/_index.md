@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je rastereigenschappen in PowerPoint aanpast met Aspose.Slides voor Python. Verbeter de visuele aantrekkingskracht en presentatieflow van je dia's moeiteloos."
-"title": "Optimaliseer PowerPoint-rasters met Aspose.Slides Python&#58; een stapsgewijze handleiding"
+"title": "Optimaliseer PowerPoint-rasters met Aspose.Slides Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/performance-optimization/optimize-powerpoint-grids-aspose-slides-python/"
 "weight": 1
 ---

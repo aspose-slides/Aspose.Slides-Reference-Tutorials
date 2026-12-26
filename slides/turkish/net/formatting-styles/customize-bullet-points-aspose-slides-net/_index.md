@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint slaytlarındaki madde işaretlerini dinamik olarak nasıl özelleştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Slaytlardaki Madde İşaretlerini Aspose.Slides .NET&#58; ile Özelleştirin Etkili Doldurma Verilerini Almak ve Görüntülemek İçin Adım Adım Kılavuz"
+"title": "Slaytlardaki Madde İşaretlerini Aspose.Slides .NET: ile Özelleştirin Etkili Doldurma Verilerini Almak ve Görüntülemek İçin Adım Adım Kılavuz"
 "url": "/tr/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

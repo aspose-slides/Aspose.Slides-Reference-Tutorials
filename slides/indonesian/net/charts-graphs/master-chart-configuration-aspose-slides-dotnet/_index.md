@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengonfigurasi judul, sumbu, dan legenda bagan menggunakan Aspose.Slides for .NET. Panduan ini mencakup semuanya mulai dari pengaturan dasar hingga penyesuaian tingkat lanjut."
-"title": "Konfigurasi Bagan Utama di .NET dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Konfigurasi Bagan Utama di .NET dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/net/charts-graphs/master-chart-configuration-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je dynamische en interactieve presentaties maakt met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, animaties, vormen en meer."
-"title": "Boeiende presentaties maken met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Boeiende presentaties maken met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting-styles/engaging-presentations-aspose-slides-java/"
 "weight": 1
 ---

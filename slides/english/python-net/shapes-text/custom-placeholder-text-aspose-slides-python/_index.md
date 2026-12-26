@@ -1,5 +1,5 @@
 ---
-title: "Custom Placeholder Text in PowerPoint Using Aspose.Slides for Python&#58; A Complete Guide"
+title: "Custom Placeholder Text in PowerPoint Using Aspose.Slides for Python: A Complete Guide"
 description: "Learn how to add and customize placeholder text in PowerPoint presentations with Aspose.Slides for Python, enhancing interactivity and branding."
 date: "2025-04-24"
 weight: 1

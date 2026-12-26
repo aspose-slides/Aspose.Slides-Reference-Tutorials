@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как эффективно конвертировать презентации PowerPoint в Markdown с помощью библиотеки Aspose.Slides в Python. Следуйте этому всеобъемлющему руководству для бесшовной интеграции в ваши проекты."
-"title": "Как преобразовать PowerPoint в Markdown с помощью Aspose.Slides для Python&#58; пошаговое руководство"
+"title": "Как преобразовать PowerPoint в Markdown с помощью Aspose.Slides для Python: пошаговое руководство"
 "url": "/ru/python-net/presentation-management/convert-ppt-to-markdown-aspose-slides-python/"
 "weight": 1
 ---

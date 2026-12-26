@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak tworzyć i dostosowywać wykresy radarowe w Javie za pomocą Aspose.Slides. Ten przewodnik obejmuje konfigurację, dostosowywanie wykresów i konfigurację danych."
-"title": "Tworzenie wykresów radarowych w Javie przy użyciu Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Tworzenie wykresów radarowych w Javie przy użyciu Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/java/charts-graphs/java-aspose-slides-create-radar-chart/"
 "weight": 1
 ---

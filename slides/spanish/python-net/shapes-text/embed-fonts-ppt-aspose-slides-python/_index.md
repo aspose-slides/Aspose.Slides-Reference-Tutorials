@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprenda a incrustar fuentes en presentaciones de PowerPoint usando Aspose.Slides para Python para garantizar una visualización uniforme de fuentes en todos los dispositivos."
-"title": "Incrustar fuentes en PowerPoint con Aspose.Slides Python&#58; guía paso a paso"
+"title": "Incrustar fuentes en PowerPoint con Aspose.Slides Python: guía paso a paso"
 "url": "/es/python-net/shapes-text/embed-fonts-ppt-aspose-slides-python/"
 "weight": 1
 ---

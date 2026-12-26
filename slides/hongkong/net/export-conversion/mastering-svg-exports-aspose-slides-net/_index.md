@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將投影片匯出為 SVG 檔案。本指南涵蓋自訂形狀和文字格式、效能最佳化和實際應用。"
-"title": "使用 Aspose.Slides for .NET&#58; 掌握 SVG 匯出形狀和文字格式指南"
+"title": "使用 Aspose.Slides for .NET: 掌握 SVG 匯出形狀和文字格式指南"
 "url": "/zh-hant/net/export-conversion/mastering-svg-exports-aspose-slides-net/"
 "weight": 1
 ---

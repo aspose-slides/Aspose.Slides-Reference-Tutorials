@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki slaytlar arasında şekilleri etkili bir şekilde nasıl klonlayacağınızı öğrenin. Bu ayrıntılı geliştirici kılavuzuyla iş akışınızı kolaylaştırın."
-"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Ana Şekil Klonlama&#58; Geliştiricinin Kılavuzu"
+"title": "Aspose.Slides for .NET Kullanarak PowerPoint'te Ana Şekil Klonlama: Geliştiricinin Kılavuzu"
 "url": "/tr/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

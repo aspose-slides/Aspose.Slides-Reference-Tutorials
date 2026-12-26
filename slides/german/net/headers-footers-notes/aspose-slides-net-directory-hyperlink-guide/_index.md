@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für .NET automatisieren, einschließlich Verzeichniseinrichtung und Hyperlinkverwaltung."
-"title": "Aspose.Slides .NET&#58; Beherrschung der Verzeichnis- und Hyperlink-Funktionalität in Präsentationen"
+"title": "Aspose.Slides .NET: Beherrschung der Verzeichnis- und Hyperlink-Funktionalität in Präsentationen"
 "url": "/de/net/headers-footers-notes/aspose-slides-net-directory-hyperlink-guide/"
 "weight": 1
 ---

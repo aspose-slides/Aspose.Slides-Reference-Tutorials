@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a animar gráficos en presentaciones de PowerPoint con Aspose.Slides para .NET. Esta guía abarca la configuración, la manipulación de gráficos y la aplicación de animaciones."
-"title": "Guía para desarrolladores de Aspose.Slides para .NET&#58; Cómo animar gráficos de PowerPoint"
+"title": "Guía para desarrolladores de Aspose.Slides para .NET: Cómo animar gráficos de PowerPoint"
 "url": "/es/net/charts-graphs/animate-powerpoint-charts-asposeslides-net/"
 "weight": 1
 ---

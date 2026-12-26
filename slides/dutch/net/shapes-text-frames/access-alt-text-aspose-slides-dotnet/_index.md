@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u alternatieve tekst in groepsvormen in PowerPoint-presentaties kunt openen en beheren met Aspose.Slides voor .NET. Verbeter de toegankelijkheid met deze uitgebreide handleiding."
-"title": "Toegang tot alternatieve tekst in groepsvormen met Aspose.Slides .NET&#58; een stapsgewijze handleiding"
+"title": "Toegang tot alternatieve tekst in groepsvormen met Aspose.Slides .NET: een stapsgewijze handleiding"
 "url": "/nl/net/shapes-text-frames/access-alt-text-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "How to Enable Media Controls in Slideshow Mode Using Aspose.Slides for Java&#58; A Complete Guide"
+title: "How to Enable Media Controls in Slideshow Mode Using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to enable media controls during slideshow mode with Aspose.Slides for Java. Enhance your presentations' interactivity and user experience effortlessly."
 date: "2025-04-17"
 weight: 1

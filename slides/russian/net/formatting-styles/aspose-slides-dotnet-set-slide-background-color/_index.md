@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как изменить фон слайдов в презентациях PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому руководству, чтобы эффективно улучшить визуальную привлекательность слайдов."
-"title": "Как установить цвет фона слайда в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Как установить цвет фона слайда в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/formatting-styles/aspose-slides-dotnet-set-slide-background-color/"
 "weight": 1
 ---

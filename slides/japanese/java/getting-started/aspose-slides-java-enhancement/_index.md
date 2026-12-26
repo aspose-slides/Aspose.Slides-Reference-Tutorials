@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Javaを使用して動的なプレゼンテーションを作成し、Javaアプリケーションを強化する方法を学びます。スライドのカスタマイズ、セクションの構成、ズーム機能を習得します。"
-"title": "Aspose.Slides で Java アプリケーションを強化&#58; プレゼンテーションの作成とカスタマイズ"
+"title": "Aspose.Slides で Java アプリケーションを強化: プレゼンテーションの作成とカスタマイズ"
 "url": "/ja/java/getting-started/aspose-slides-java-enhancement/"
 "weight": 1
 ---

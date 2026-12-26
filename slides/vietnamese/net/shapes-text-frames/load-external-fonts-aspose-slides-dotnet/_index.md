@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách nâng cao bài thuyết trình của bạn bằng cách tải phông chữ bên ngoài bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm thiết lập, tích hợp và ứng dụng thực tế."
-"title": "Cách tải phông chữ bên ngoài vào bài thuyết trình bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tải phông chữ bên ngoài vào bài thuyết trình bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/load-external-fonts-aspose-slides-dotnet/"
 "weight": 1
 ---

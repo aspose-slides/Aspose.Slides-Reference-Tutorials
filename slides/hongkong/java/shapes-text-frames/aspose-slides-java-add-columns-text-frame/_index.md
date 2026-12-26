@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 在 PowerPoint 中新增欄位至文字方塊。本指南涵蓋設定、實施和最佳實務。"
-"title": "如何使用 Aspose.Slides for Java 在文字方塊中新增列&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Java 在文字方塊中新增列:逐步指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-add-columns-text-frame/"
 "weight": 1
 ---

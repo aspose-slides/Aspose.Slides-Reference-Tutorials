@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear gráficos de burbujas dinámicos con Aspose.Slides para .NET. Esta guía abarca la instalación, configuración y aplicaciones prácticas."
-"title": "Gráficos de burbujas dinámicos en .NET con Aspose.Slides&#58; una guía completa"
+"title": "Gráficos de burbujas dinámicos en .NET con Aspose.Slides: una guía completa"
 "url": "/es/net/charts-graphs/aspose-slides-net-dynamic-bubble-charts/"
 "weight": 1
 ---

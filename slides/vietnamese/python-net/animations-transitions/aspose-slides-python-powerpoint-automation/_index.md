@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động hóa hoạt ảnh PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm tải bản trình bày và trích xuất hiệu ứng hoạt ảnh hiệu quả."
-"title": "Tự động hóa hoạt ảnh PowerPoint với Aspose.Slides cho Python&#58; Tải và trích xuất dễ dàng"
+"title": "Tự động hóa hoạt ảnh PowerPoint với Aspose.Slides cho Python: Tải và trích xuất dễ dàng"
 "url": "/vi/python-net/animations-transitions/aspose-slides-python-powerpoint-automation/"
 "weight": 1
 ---

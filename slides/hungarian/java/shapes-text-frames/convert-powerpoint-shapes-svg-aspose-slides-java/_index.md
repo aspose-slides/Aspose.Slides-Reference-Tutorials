@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Ismerje meg, hogyan konvertálhat PowerPoint alakzatokat méretezhető vektorgrafikává (SVG) az Aspose.Slides for Java segítségével. Kövesse ezt a lépésről lépésre szóló útmutatót, hogy hatékony SVG-konvertálással fejlessze Java-projektjeit."
-"title": "PowerPoint alakzatok konvertálása SVG-vé az Aspose.Slides Java használatával&#58; Teljes körű útmutató"
+"title": "PowerPoint alakzatok konvertálása SVG-vé az Aspose.Slides Java használatával: Teljes körű útmutató"
 "url": "/hu/java/shapes-text-frames/convert-powerpoint-shapes-svg-aspose-slides-java/"
 "weight": 1
 ---

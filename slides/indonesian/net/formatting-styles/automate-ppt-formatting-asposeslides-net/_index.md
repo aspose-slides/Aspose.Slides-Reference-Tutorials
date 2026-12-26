@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan pemformatan PowerPoint dengan Aspose.Slides untuk .NET. Panduan ini mencakup pembuatan direktori, pemformatan teks, dan aplikasi praktis."
-"title": "Mengotomatiskan Pemformatan PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Mengotomatiskan Pemformatan PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/formatting-styles/automate-ppt-formatting-asposeslides-net/"
 "weight": 1
 ---

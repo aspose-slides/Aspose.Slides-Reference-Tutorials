@@ -1,5 +1,5 @@
 ---
-title: "Master Dynamic Tables in PowerPoint using Aspose.Slides for Java&#58; Step-by-Step Guide"
+title: "Master Dynamic Tables in PowerPoint using Aspose.Slides for Java: Step-by-Step Guide"
 description: "Learn to create and format dynamic tables in PowerPoint presentations with Aspose.Slides for Java. Follow this step-by-step guide for clear, visually appealing data presentation."
 date: "2025-04-18"
 weight: 1

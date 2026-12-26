@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat dan mengonfigurasi slide presentasi profesional menggunakan Aspose.Slides for .NET. Panduan ini mencakup pengaturan, pemformatan teks, dan praktik terbaik."
-"title": "Menguasai Slide Presentasi dengan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Slide Presentasi dengan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/master-slides-templates/master-presentation-slides-aspose-slides-dotnet/"
 "weight": 1
 ---

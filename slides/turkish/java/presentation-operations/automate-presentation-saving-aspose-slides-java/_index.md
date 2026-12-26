@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak sunum iş akışınızı kolaylaştırın. Dizin oluşturmayı otomatikleştirmeyi ve sunumları verimli bir şekilde kaydetmeyi öğrenin."
-"title": "Aspose.Slides ile Java'da Sunum Kaydetmeyi Otomatikleştirin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ile Java'da Sunum Kaydetmeyi Otomatikleştirin: Adım Adım Kılavuz"
 "url": "/tr/java/presentation-operations/automate-presentation-saving-aspose-slides-java/"
 "weight": 1
 ---

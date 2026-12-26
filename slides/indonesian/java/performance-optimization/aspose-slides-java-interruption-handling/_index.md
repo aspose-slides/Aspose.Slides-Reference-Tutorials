@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara menangani interupsi dengan baik di Aspose.Slides untuk Java menggunakan token interupsi. Optimalkan kinerja dan tingkatkan pengalaman pengguna dengan panduan lengkap kami."
-"title": "Aspose.Slides Java&#58; Menerapkan Token Interupsi untuk Manajemen Tugas yang Anggun"
+"title": "Aspose.Slides Java: Menerapkan Token Interupsi untuk Manajemen Tugas yang Anggun"
 "url": "/id/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

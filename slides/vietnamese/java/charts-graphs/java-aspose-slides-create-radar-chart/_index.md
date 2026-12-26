@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ radar trong Java với Aspose.Slides. Hướng dẫn này bao gồm thiết lập, tùy chỉnh biểu đồ và cấu hình dữ liệu."
-"title": "Tạo biểu đồ radar trong Java bằng Aspose.Slides&#58; Hướng dẫn toàn diện"
+"title": "Tạo biểu đồ radar trong Java bằng Aspose.Slides: Hướng dẫn toàn diện"
 "url": "/vi/java/charts-graphs/java-aspose-slides-create-radar-chart/"
 "weight": 1
 ---

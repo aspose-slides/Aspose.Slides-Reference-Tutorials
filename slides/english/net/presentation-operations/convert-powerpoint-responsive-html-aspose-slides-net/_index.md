@@ -1,5 +1,5 @@
 ---
-title: "Convert PowerPoint to Responsive HTML Using Aspose.Slides .NET&#58; A Step-by-Step Guide"
+title: "Convert PowerPoint to Responsive HTML Using Aspose.Slides .NET: A Step-by-Step Guide"
 description: "Learn how to convert PowerPoint presentations into responsive HTML using Aspose.Slides for .NET. Follow this step-by-step guide to enhance accessibility and engagement across devices."
 date: "2025-04-15"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je vormen kunt maken en animeren met Faded Zoom-effecten in presentaties met Aspose.Slides voor Python. Volg deze stapsgewijze handleiding om je dia's dynamisch te verbeteren."
-"title": "Vormen animeren in presentaties met Aspose.Slides en Python&#58; een stapsgewijze handleiding"
+"title": "Vormen animeren in presentaties met Aspose.Slides en Python: een stapsgewijze handleiding"
 "url": "/nl/python-net/animations-transitions/animate-shapes-aspose-slides-python/"
 "weight": 1
 ---

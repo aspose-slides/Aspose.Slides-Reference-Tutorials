@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak zautomatyzować zamianę czcionek w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik zawiera instrukcje krok po kroku i przykłady kodu."
-"title": "Automatyzacja zamiany czcionek w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja zamiany czcionek w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/shapes-text-frames/automate-font-replacement-aspose-slides-dotnet/"
 "weight": 1
 ---

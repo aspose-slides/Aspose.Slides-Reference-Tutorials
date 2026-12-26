@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Apprenez à convertir des expressions mathématiques complexes issues de présentations au format LaTeX avec Aspose.Slides pour Python. Simplifiez votre travail de rédaction académique et technique grâce à ce tutoriel détaillé."
-"title": "Exporter des expressions mathématiques vers LaTeX à l'aide d'Aspose.Slides pour Python &#58; un guide complet"
+"title": "Exporter des expressions mathématiques vers LaTeX à l'aide d'Aspose.Slides pour Python: un guide complet"
 "url": "/fr/python-net/math-equations/export-math-paragraphs-latex-asposeslides-python/"
 "weight": 1
 ---

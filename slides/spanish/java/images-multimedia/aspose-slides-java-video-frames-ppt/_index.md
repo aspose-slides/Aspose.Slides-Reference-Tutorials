@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a añadir fotogramas de vídeo a diapositivas de PowerPoint sin problemas con Aspose.Slides para Java. Mejore sus presentaciones con contenido multimedia dinámico."
-"title": "Agregar fotogramas de vídeo a diapositivas de PowerPoint con Aspose.Slides Java&#58; una guía completa"
+"title": "Agregar fotogramas de vídeo a diapositivas de PowerPoint con Aspose.Slides Java: una guía completa"
 "url": "/es/java/images-multimedia/aspose-slides-java-video-frames-ppt/"
 "weight": 1
 ---

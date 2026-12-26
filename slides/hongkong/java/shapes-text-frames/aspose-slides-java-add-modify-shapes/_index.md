@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 自動建立投影片和進行形狀操作。使用強大的 Java 程式碼範例簡化您的演示。"
-"title": "Aspose.Slides for Java&#58;在 PowerPoint 投影片中新增和修改形狀"
+"title": "Aspose.Slides for Java:在 PowerPoint 投影片中新增和修改形狀"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

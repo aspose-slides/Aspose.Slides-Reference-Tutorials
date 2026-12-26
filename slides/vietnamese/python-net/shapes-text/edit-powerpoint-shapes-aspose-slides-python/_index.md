@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách chỉnh sửa và thao tác các hình dạng PowerPoint bằng lớp ShapeUtil trong Aspose.Slides cho Python. Nâng cao bài thuyết trình của bạn bằng các đường dẫn đồ họa tùy chỉnh."
-"title": "Chỉnh sửa hình dạng PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện về ShapeUtil"
+"title": "Chỉnh sửa hình dạng PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện về ShapeUtil"
 "url": "/vi/python-net/shapes-text/edit-powerpoint-shapes-aspose-slides-python/"
 "weight": 1
 ---

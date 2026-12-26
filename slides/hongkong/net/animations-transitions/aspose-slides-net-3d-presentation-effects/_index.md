@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何整合和使用 Aspose.Slides for .NET 在簡報中加入令人驚嘆的 3D 旋轉效果，增強視覺吸引力和參與度。"
-"title": "使用 Aspose.Slides .NET&#58; 掌握 3D 簡報效果使用令人驚嘆的 3D 旋轉增強您的幻燈片"
+"title": "使用 Aspose.Slides .NET: 掌握 3D 簡報效果使用令人驚嘆的 3D 旋轉增強您的幻燈片"
 "url": "/zh-hant/net/animations-transitions/aspose-slides-net-3d-presentation-effects/"
 "weight": 1
 ---

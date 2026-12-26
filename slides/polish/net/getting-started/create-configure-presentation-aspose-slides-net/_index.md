@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak tworzyć i konfigurować prezentacje PowerPoint przy użyciu Aspose.Slides dla .NET. Zautomatyzuj tworzenie slajdów, dostosuj tła i dodaj zaawansowane funkcje, takie jak SummaryZoomFrames."
-"title": "Tworzenie i konfiguracja prezentacji za pomocą Aspose.Slides .NET&#58; Kompleksowy przewodnik"
+"title": "Tworzenie i konfiguracja prezentacji za pomocą Aspose.Slides .NET: Kompleksowy przewodnik"
 "url": "/pl/net/getting-started/create-configure-presentation-aspose-slides-net/"
 "weight": 1
 ---

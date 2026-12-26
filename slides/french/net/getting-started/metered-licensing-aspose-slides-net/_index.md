@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment implémenter des licences mesurées avec Aspose.Slides pour .NET. Surveillez et gérez efficacement l'utilisation des API, optimisez les coûts et rationalisez la gestion des ressources."
-"title": "Implémentation des licences mesurées dans Aspose.Slides pour .NET &#58; Guide du développeur"
+"title": "Implémentation des licences mesurées dans Aspose.Slides pour .NET: Guide du développeur"
 "url": "/fr/net/getting-started/metered-licensing-aspose-slides-net/"
 "weight": 1
 ---

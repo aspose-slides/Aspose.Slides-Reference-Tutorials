@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 自動化 PowerPoint 簡報。本教學將引導您有效地建立、自訂和儲存投影片。"
-"title": "掌握 PowerPoint 自動化&#58;使用 Aspose.Slides for .NET 建立和自訂簡報"
+"title": "掌握 PowerPoint 自動化:使用 Aspose.Slides for .NET 建立和自訂簡報"
 "url": "/zh-hant/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

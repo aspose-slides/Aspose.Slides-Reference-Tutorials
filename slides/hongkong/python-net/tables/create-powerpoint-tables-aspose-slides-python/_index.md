@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 建立 PowerPoint 表格。本逐步指南簡化了流程，確保了簡報的一致性。"
-"title": "使用 Aspose.Slides 和 Python 建立 PowerPoint 表格&#58;逐步指南"
+"title": "使用 Aspose.Slides 和 Python 建立 PowerPoint 表格:逐步指南"
 "url": "/zh-hant/python-net/tables/create-powerpoint-tables-aspose-slides-python/"
 "weight": 1
 ---

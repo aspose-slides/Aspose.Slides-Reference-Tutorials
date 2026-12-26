@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se automatizovat a vylepšit proces tvorby prezentací pomocí Aspose.Slides pro Javu. Tato příručka zahrnuje vše od nastavení adresářů až po ukládání prezentací."
-"title": "Zvládnutí tvorby slidů s Aspose.Slides pro Javu&#58; Komplexní průvodce"
+"title": "Zvládnutí tvorby slidů s Aspose.Slides pro Javu: Komplexní průvodce"
 "url": "/cs/java/slide-management/mastering-slide-creation-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a crear y personalizar gráficos de embudo en PowerPoint con Aspose.Slides para .NET. Mejore sus presentaciones con visualización dinámica de datos."
-"title": "Cómo crear gráficos de embudo en PowerPoint con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo crear gráficos de embudo en PowerPoint con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

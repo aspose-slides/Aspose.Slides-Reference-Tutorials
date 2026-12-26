@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Java&#58; Enhance Slides with Duotone Background Effects"
+title: "Master Aspose.Slides Java: Enhance Slides with Duotone Background Effects"
 description: "Learn how to use Aspose.Slides for Java to add custom images and stylish duotone effects as slide backgrounds. Perfect your presentation skills with this comprehensive guide."
 date: "2025-04-17"
 weight: 1

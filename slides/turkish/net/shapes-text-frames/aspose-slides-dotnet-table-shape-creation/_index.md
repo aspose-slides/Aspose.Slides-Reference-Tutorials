@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarında dinamik tablolar ve şekiller oluşturmayı öğrenin. Gelişmiş görsel çekicilik için adım adım kılavuzumuzu izleyin."
-"title": "Aspose.Slides for .NET ile PowerPoint'te Tablolar ve Şekiller Oluşturma&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET ile PowerPoint'te Tablolar ve Şekiller Oluşturma: Adım Adım Kılavuz"
 "url": "/tr/net/shapes-text-frames/aspose-slides-dotnet-table-shape-creation/"
 "weight": 1
 ---

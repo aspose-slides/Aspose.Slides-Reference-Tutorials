@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak PowerPoint slaytlarını nasıl yeniden düzenleyeceğinizi öğrenin. Bu kılavuz kurulum, kod uygulaması ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides for Java ile Slayt Pozisyonlarını Değiştirin&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Java ile Slayt Pozisyonlarını Değiştirin: Kapsamlı Bir Kılavuz"
 "url": "/tr/java/slide-management/change-slide-positions-aspose-slides-java/"
 "weight": 1
 ---

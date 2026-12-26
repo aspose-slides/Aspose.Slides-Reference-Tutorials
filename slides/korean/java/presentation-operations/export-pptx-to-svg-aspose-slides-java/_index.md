@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드를 정확한 서식을 적용한 사용자 지정 SVG로 내보내는 방법을 알아보세요. 이 가이드에서는 설정, 사용자 지정 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Slides for Java를 사용하여 PowerPoint PPTX를 사용자 지정 SVG로 내보내기&#58; 단계별 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PowerPoint PPTX를 사용자 지정 SVG로 내보내기: 단계별 가이드"
 "url": "/ko/java/presentation-operations/export-pptx-to-svg-aspose-slides-java/"
 "weight": 1
 ---

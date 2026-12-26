@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách truy cập theo chương trình các nút con trong SmartArt bằng Aspose.Slides cho Java. Nâng cao kỹ năng tự động hóa bản trình bày và trích xuất dữ liệu của bạn."
-"title": "Truy cập các nút con SmartArt với Aspose.Slides cho Java&#58; Hướng dẫn từng bước"
+"title": "Truy cập các nút con SmartArt với Aspose.Slides cho Java: Hướng dẫn từng bước"
 "url": "/vi/java/smart-art-diagrams/access-smartart-child-nodes-aspose-slidess-java/"
 "weight": 1
 ---

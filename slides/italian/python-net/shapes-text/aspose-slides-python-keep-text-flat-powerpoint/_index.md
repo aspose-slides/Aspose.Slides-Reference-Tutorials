@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Scopri come controllare la formattazione del testo in PowerPoint utilizzando Aspose.Slides per Python. Questa guida illustra come modificare la proprietà \"keep_text_flat\" per migliorare le tue presentazioni."
-"title": "Padroneggiare Aspose.Slides in Python&#58; come modificare la proprietà \"Mantieni il testo piatto\" per forme e testo di PowerPoint"
+"title": "Padroneggiare Aspose.Slides in Python: come modificare la proprietà \"Mantieni il testo piatto\" per forme e testo di PowerPoint"
 "url": "/it/python-net/shapes-text/aspose-slides-python-keep-text-flat-powerpoint/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "เรียนรู้วิธีใช้ Aspose.Slides สำหรับ Java เพื่อโหลดและแปลงงานนำเสนอ PowerPoint เป็นกราฟิกเวกเตอร์แบบปรับขนาดได้ (SVG) เพื่อการบูรณาการเว็บที่ราบรื่น เรียนรู้การโหลด การส่งออก และการจัดรูปแบบสไลด์แบบกำหนดเอง"
-"title": "บทช่วยสอน Java ของ Aspose.Slides &#58; แปลง PPTX เป็น SVG สำหรับการบูรณาการเว็บ"
+"title": "บทช่วยสอน Java ของ Aspose.Slides: แปลง PPTX เป็น SVG สำหรับการบูรณาการเว็บ"
 "url": "/th/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

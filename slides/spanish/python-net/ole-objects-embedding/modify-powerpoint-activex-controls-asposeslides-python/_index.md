@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprende a modificar el texto de los cuadros de texto, los títulos de los botones y las imágenes en PowerPoint usando Aspose.Slides con Python. Mejora tus presentaciones con elementos interactivos."
-"title": "Domine Aspose.Slides para Python&#58; modifique fácilmente los controles ActiveX de PowerPoint"
+"title": "Domine Aspose.Slides para Python: modifique fácilmente los controles ActiveX de PowerPoint"
 "url": "/es/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

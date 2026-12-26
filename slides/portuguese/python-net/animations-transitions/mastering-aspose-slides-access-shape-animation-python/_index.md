@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a acessar e gerenciar efeitos de animação de formas em apresentações do PowerPoint usando o Aspose.Slides para Python. Este guia aborda tudo, desde a configuração até as aplicações práticas."
-"title": "Acessando efeitos de animação de formas em Python com Aspose.Slides&#58; um guia completo"
+"title": "Acessando efeitos de animação de formas em Python com Aspose.Slides: um guia completo"
 "url": "/pt/python-net/animations-transitions/mastering-aspose-slides-access-shape-animation-python/"
 "weight": 1
 ---

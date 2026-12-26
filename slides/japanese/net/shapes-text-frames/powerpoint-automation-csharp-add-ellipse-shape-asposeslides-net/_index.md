@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して楕円図形を追加し、C# で PowerPoint プレゼンテーションを自動化する方法を学びましょう。この包括的なガイドでワークフローを効率化しましょう。"
-"title": "C# PowerPoint オートメーション&#58; Aspose.Slides .NET を使用して楕円形を追加する"
+"title": "C# PowerPoint オートメーション: Aspose.Slides .NET を使用して楕円形を追加する"
 "url": "/ja/net/shapes-text-frames/powerpoint-automation-csharp-add-ellipse-shape-asposeslides-net/"
 "weight": 1
 ---

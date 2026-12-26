@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak şekilleri dinamik olarak nasıl bağlayacağınızı ve ekleyeceğinizi öğrenin. Sunumlarınızı hassas şekil bağlantılarıyla geliştirin."
-"title": "Aspose.Slides .NET&#58;te Şekilleri Bağlama Dinamik Sunum Teknikleri"
+"title": "Aspose.Slides .NET:te Şekilleri Bağlama Dinamik Sunum Teknikleri"
 "url": "/tr/net/shapes-text-frames/dynamic-presentations-aspose-slides-net-connect-shapes/"
 "weight": 1
 ---

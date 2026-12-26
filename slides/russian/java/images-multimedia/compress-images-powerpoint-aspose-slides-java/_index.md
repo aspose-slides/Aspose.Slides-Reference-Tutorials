@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как эффективно сжимать изображения в презентациях PowerPoint с помощью Aspose.Slides для Java. Уменьшайте размеры файлов, сохраняя качество, с помощью нашего всеобъемлющего руководства."
-"title": "Сжатие изображений в PowerPoint с помощью Aspose.Slides для Java&#58; пошаговое руководство"
+"title": "Сжатие изображений в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство"
 "url": "/ru/java/images-multimedia/compress-images-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как эффективно извлекать аудио из временных шкал слайдов PowerPoint с помощью Aspose.Slides для Java. Автоматизируйте свои презентации с легкостью и точностью."
-"title": "Как извлечь аудио из временных шкал PowerPoint с помощью Aspose.Slides Java&#58; Пошаговое руководство"
+"title": "Как извлечь аудио из временных шкал PowerPoint с помощью Aspose.Slides Java: Пошаговое руководство"
 "url": "/ru/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/"
 "weight": 1
 ---

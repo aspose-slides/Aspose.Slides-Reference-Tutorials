@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprende a crear gráficos circulares dinámicos con etiquetas personalizadas con Aspose.Slides para Java. Mejora tus habilidades de presentación con nuestra guía paso a paso."
-"title": "Domine los gráficos circulares en Java con Aspose.Slides&#58; una guía completa"
+"title": "Domine los gráficos circulares en Java con Aspose.Slides: una guía completa"
 "url": "/es/java/charts-graphs/master-pie-charts-aspose-slides-java/"
 "weight": 1
 ---

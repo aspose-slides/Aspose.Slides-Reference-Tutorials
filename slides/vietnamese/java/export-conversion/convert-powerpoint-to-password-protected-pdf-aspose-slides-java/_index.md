@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách chuyển đổi an toàn các bài thuyết trình PowerPoint thành PDF được bảo vệ bằng mật khẩu bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước này để tăng cường bảo mật tài liệu."
-"title": "Chuyển đổi PowerPoint sang PDF được bảo vệ bằng mật khẩu với Aspose.Slides Java&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi PowerPoint sang PDF được bảo vệ bằng mật khẩu với Aspose.Slides Java: Hướng dẫn toàn diện"
 "url": "/vi/java/export-conversion/convert-powerpoint-to-password-protected-pdf-aspose-slides-java/"
 "weight": 1
 ---

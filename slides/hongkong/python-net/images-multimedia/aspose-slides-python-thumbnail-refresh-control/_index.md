@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 控制 PowerPoint 簡報中的縮圖刷新，從而優化效能和資源使用情況。"
-"title": "掌握 Aspose.Slides Python&#58;有效控制 PowerPoint 簡報中的縮圖刷新"
+"title": "掌握 Aspose.Slides Python:有效控制 PowerPoint 簡報中的縮圖刷新"
 "url": "/zh-hant/python-net/images-multimedia/aspose-slides-python-thumbnail-refresh-control/"
 "weight": 1
 ---

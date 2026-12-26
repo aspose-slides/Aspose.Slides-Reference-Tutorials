@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come incorporare video nelle presentazioni di PowerPoint utilizzando Java e Aspose.Slides. Questa guida illustra la creazione di directory, le tecniche di incorporamento video e le best practice."
-"title": "Incorpora video nelle diapositive di PowerPoint utilizzando Java e Aspose.Slides&#58; una guida completa"
+"title": "Incorpora video nelle diapositive di PowerPoint utilizzando Java e Aspose.Slides: una guida completa"
 "url": "/it/java/images-multimedia/embed-videos-ppt-slides-java-asposeslides/"
 "weight": 1
 ---

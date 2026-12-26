@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách trích xuất các giá trị trục dọc và trục ngang từ biểu đồ trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Làm theo hướng dẫn từng bước này."
-"title": "Cách trích xuất giá trị trục biểu đồ bằng Aspose.Slides cho Python&#58; Hướng dẫn từng bước"
+"title": "Cách trích xuất giá trị trục biểu đồ bằng Aspose.Slides cho Python: Hướng dẫn từng bước"
 "url": "/vi/python-net/charts-graphs/extract-chart-axis-values-aspose-slides-python/"
 "weight": 1
 ---

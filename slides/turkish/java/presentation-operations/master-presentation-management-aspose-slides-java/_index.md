@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak PowerPoint sunumlarını verimli bir şekilde nasıl yöneteceğinizi öğrenin; dosyaları yükleme ve kaydetme seçeneklerini yapılandırmaktan slaytları temizleme ve sunumları kaydetmeye kadar."
-"title": "Aspose.Slides ile Java'da Usta Sunum Yönetimi&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides ile Java'da Usta Sunum Yönetimi: Tam Bir Kılavuz"
 "url": "/tr/java/presentation-operations/master-presentation-management-aspose-slides-java/"
 "weight": 1
 ---

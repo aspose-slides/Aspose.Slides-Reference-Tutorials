@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用して、図形にカスタムパターンを塗りつぶし、PowerPoint プレゼンテーションを強化する方法を学びます。このガイドでは、セットアップ、実装、そして実践的な応用例について説明します。"
-"title": "Aspose.Slides .NET を使用した PowerPoint のマスターパターン塗りつぶし&#58; 開発者とデザイナー向けの包括的なガイド"
+"title": "Aspose.Slides .NET を使用した PowerPoint のマスターパターン塗りつぶし: 開発者とデザイナー向けの包括的なガイド"
 "url": "/ja/net/master-slides-templates/master-pattern-fills-ppt-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe je grafiekastitels in PowerPoint roteert met Aspose.Slides voor Java. Verbeter de leesbaarheid en esthetiek van je presentaties met deze gedetailleerde stapsgewijze handleiding."
-"title": "Hoe u grafiek-astitels in PowerPoint roteert met Aspose.Slides voor Java&#58; een stapsgewijze handleiding"
+"title": "Hoe u grafiek-astitels in PowerPoint roteert met Aspose.Slides voor Java: een stapsgewijze handleiding"
 "url": "/nl/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/"
 "weight": 1
 ---

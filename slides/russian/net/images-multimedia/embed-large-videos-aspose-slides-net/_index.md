@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как легко встраивать большие видеофайлы в презентации PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает все шаги от настройки до внедрения."
-"title": "Как встроить большие видео в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Как встроить большие видео в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/images-multimedia/embed-large-videos-aspose-slides-net/"
 "weight": 1
 ---

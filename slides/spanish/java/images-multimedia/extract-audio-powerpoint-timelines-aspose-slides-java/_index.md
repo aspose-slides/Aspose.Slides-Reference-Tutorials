@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprende a extraer audio de las líneas de tiempo de las diapositivas de PowerPoint de forma eficiente con Aspose.Slides para Java. Automatiza tus presentaciones con facilidad y precisión."
-"title": "Cómo extraer audio de líneas de tiempo de PowerPoint con Aspose.Slides Java&#58; guía paso a paso"
+"title": "Cómo extraer audio de líneas de tiempo de PowerPoint con Aspose.Slides Java: guía paso a paso"
 "url": "/es/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/"
 "weight": 1
 ---

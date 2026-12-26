@@ -1,5 +1,5 @@
 ---
-title: "Set PDF Page Size in Java Using Aspose.Slides&#58; A Complete Guide"
+title: "Set PDF Page Size in Java Using Aspose.Slides: A Complete Guide"
 description: "Learn how to set custom PDF page sizes for presentations using Aspose.Slides for Java. Ensure your documents meet specific formatting requirements with this step-by-step guide."
 date: "2025-04-18"
 weight: 1

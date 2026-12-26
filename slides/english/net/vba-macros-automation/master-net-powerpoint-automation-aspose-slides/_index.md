@@ -1,5 +1,5 @@
 ---
-title: "Master .NET PowerPoint Automation with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Master .NET PowerPoint Automation with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to automate PowerPoint presentations using Aspose.Slides for .NET. Enhance your skills in loading, saving, and manipulating SmartArt shapes."
 date: "2025-04-16"
 weight: 1

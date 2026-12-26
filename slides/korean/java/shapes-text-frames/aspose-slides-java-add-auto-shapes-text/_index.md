@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 자동 도형과 텍스트를 효율적으로 추가하는 방법을 알아보세요. 이 튜토리얼에서는 슬라이드 생성 자동화에 대한 단계별 지침을 제공합니다."
-"title": "Aspose.Slides Java 마스터하기&#58; PowerPoint 슬라이드에 자동 모양 및 텍스트 추가"
+"title": "Aspose.Slides Java 마스터하기: PowerPoint 슬라이드에 자동 모양 및 텍스트 추가"
 "url": "/ko/java/shapes-text-frames/aspose-slides-java-add-auto-shapes-text/"
 "weight": 1
 ---

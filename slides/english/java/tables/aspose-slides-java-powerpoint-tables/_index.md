@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Customize PowerPoint Tables with Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "How to Create and Customize PowerPoint Tables with Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to efficiently create and customize PowerPoint tables using Aspose.Slides for Java. This step-by-step guide will help you enhance your presentations programmatically."
 date: "2025-04-18"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Узнайте, как улучшить презентации PowerPoint с помощью Aspose.Slides для Python. В этом руководстве рассматривается эффективное создание, форматирование и оптимизация фигур SmartArt."
-"title": "Освойте SmartArt в PowerPoint с помощью Aspose.Slides для Python&#58; Полное руководство"
+"title": "Освойте SmartArt в PowerPoint с помощью Aspose.Slides для Python: Полное руководство"
 "url": "/ru/python-net/smart-art-diagrams/aspose-slides-python-smartart-presentation-guide/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Convert SVG to Shapes in Aspose.Slides Java&#58; A Complete Guide"
+title: "Convert SVG to Shapes in Aspose.Slides Java: A Complete Guide"
 description: "Master converting SVG images into editable shapes using Aspose.Slides for Java. Learn step-by-step with code examples and optimization tips."
 date: "2025-04-17"
 weight: 1

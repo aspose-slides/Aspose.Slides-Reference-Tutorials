@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 대용량 비디오 파일을 PowerPoint 프레젠테이션에 원활하게 포함하는 방법을 알아보세요. 이 가이드에서는 설정부터 구현까지 모든 단계를 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 대용량 비디오를 포함하는 방법&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 대용량 비디오를 포함하는 방법: 종합 가이드"
 "url": "/ko/net/images-multimedia/embed-large-videos-aspose-slides-net/"
 "weight": 1
 ---

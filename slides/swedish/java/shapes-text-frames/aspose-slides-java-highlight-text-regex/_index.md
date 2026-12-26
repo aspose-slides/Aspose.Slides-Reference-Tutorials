@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig automatisera textmarkering i PowerPoint-presentationer med Aspose.Slides, Java och regex. Den här guiden behandlar hur man laddar, kompilerar mönster, tillämpar markeringar och sparar filer."
-"title": "Bemästra Aspose.Slides Java&#50; Markera text i PowerPoint med hjälp av Regex"
+"title": "Bemästra Aspose.Slides Java: Markera text i PowerPoint med hjälp av Regex"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-highlight-text-regex/"
 "weight": 1
 ---

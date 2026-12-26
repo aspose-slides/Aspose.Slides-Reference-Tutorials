@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides .NET을 사용하여 주식 차트를 만들고 맞춤 설정하는 방법을 이 종합 가이드를 통해 알아보세요. 재무 프레젠테이션을 효과적으로 개선해 보세요."
-"title": "Aspose.Slides .NET에서 주식 차트 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides .NET에서 주식 차트 마스터하기: 종합 가이드"
 "url": "/ko/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

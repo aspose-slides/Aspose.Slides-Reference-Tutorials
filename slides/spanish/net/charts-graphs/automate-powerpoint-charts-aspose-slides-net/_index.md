@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a automatizar la manipulación de gráficos de PowerPoint utilizando Aspose.Slides para .NET, ahorrando tiempo y reduciendo errores en las presentaciones."
-"title": "Automatizar gráficos de PowerPoint con Aspose.Slides .NET&#58; una guía completa"
+"title": "Automatizar gráficos de PowerPoint con Aspose.Slides .NET: una guía completa"
 "url": "/es/net/charts-graphs/automate-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

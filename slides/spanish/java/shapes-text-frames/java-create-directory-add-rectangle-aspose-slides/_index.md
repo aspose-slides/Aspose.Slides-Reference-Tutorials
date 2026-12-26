@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a crear directorios y a añadir formas rectangulares en presentaciones Java con Aspose.Slides. Esta guía paso a paso explica los prerrequisitos, la implementación y las prácticas recomendadas."
-"title": "Java&#58; Crear directorio y añadir forma rectangular con Aspose.Slides | Guía completa"
+"title": "Java: Crear directorio y añadir forma rectangular con Aspose.Slides | Guía completa"
 "url": "/es/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/"
 "weight": 1
 ---

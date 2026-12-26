@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarına özel yazı tipleri yükleyerek marka tutarlılığını nasıl koruyacağınızı öğrenin. Belirli yazı tipi ayarlarını etkili bir şekilde entegre etmek için bu kılavuzu izleyin."
-"title": "Aspose.Slides for .NET Kullanarak Özel Yazı Tipleriyle PowerPoint Sunumlarını Yükleme&#58; Tam Bir Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak Özel Yazı Tipleriyle PowerPoint Sunumlarını Yükleme: Tam Bir Kılavuz"
 "url": "/tr/net/presentation-operations/aspose-slides-load-custom-fonts-powerpoint/"
 "weight": 1
 ---

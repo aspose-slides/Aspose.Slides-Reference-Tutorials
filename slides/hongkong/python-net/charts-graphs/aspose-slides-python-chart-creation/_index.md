@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 中自動建立圖表。本指南涵蓋設定、餅圖和工作表整合。"
-"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 投影片中建立圖表&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 投影片中建立圖表:綜合指南"
 "url": "/zh-hant/python-net/charts-graphs/aspose-slides-python-chart-creation/"
 "weight": 1
 ---

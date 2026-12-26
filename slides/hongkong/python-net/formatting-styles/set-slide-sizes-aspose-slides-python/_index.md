@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 自訂 PowerPoint 簡報中的投影片大小。本指南涵蓋內容適合和 A4 格式設定以及設定技巧。"
-"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中設定投影片大小&#58;綜合指南"
+"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中設定投影片大小:綜合指南"
 "url": "/zh-hant/python-net/formatting-styles/set-slide-sizes-aspose-slides-python/"
 "weight": 1
 ---

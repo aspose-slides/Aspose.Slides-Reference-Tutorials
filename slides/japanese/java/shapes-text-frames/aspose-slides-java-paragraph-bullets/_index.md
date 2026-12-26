@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "JavaでAspose.Slidesを使って段落の箇条書きを使ったプロフェッショナルなプレゼンテーションを作成する方法を学びましょう。このガイドに従って、記号と番号付きの箇条書きを効果的に実装しましょう。"
-"title": "Aspose.Slides を使用した Java での段落箇条書きの習得&#58; プレゼンテーション強化のための総合ガイド"
+"title": "Aspose.Slides を使用した Java での段落箇条書きの習得: プレゼンテーション強化のための総合ガイド"
 "url": "/ja/java/shapes-text-frames/aspose-slides-java-paragraph-bullets/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как эффективно управлять каталогами шрифтов с помощью Aspose.Slides для .NET, обеспечивая единообразное отображение презентаций в различных системах."
-"title": "Как извлечь папки шрифтов в Aspose.Slides для .NET&#58; Полное руководство"
+"title": "Как извлечь папки шрифтов в Aspose.Slides для .NET: Полное руководство"
 "url": "/ru/net/formatting-styles/guide-retrieving-font-folders-aspose-slides-net/"
 "weight": 1
 ---

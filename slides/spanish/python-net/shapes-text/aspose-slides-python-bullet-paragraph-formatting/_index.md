@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aprende a usar Aspose.Slides para Python para mejorar tus presentaciones con sangría precisa de viñetas y formato de párrafo. Mejora la profesionalidad de tus diapositivas hoy mismo."
-"title": "Domine Aspose.Slides Python&#58; Mejore las diapositivas con sangría de viñetas y formato de párrafo"
+"title": "Domine Aspose.Slides Python: Mejore las diapositivas con sangría de viñetas y formato de párrafo"
 "url": "/es/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

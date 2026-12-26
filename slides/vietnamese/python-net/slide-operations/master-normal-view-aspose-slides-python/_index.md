@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách thao tác cài đặt chế độ xem bình thường trong bài thuyết trình bằng Aspose.Slides for Python. Nâng cao khả năng quản lý slide và cải thiện trải nghiệm người dùng với hướng dẫn chi tiết này."
-"title": "Làm chủ chế độ xem Normal trong bài thuyết trình với Aspose.Slides cho Python&#58; Hướng dẫn toàn diện về thao tác Slide"
+"title": "Làm chủ chế độ xem Normal trong bài thuyết trình với Aspose.Slides cho Python: Hướng dẫn toàn diện về thao tác Slide"
 "url": "/vi/python-net/slide-operations/master-normal-view-aspose-slides-python/"
 "weight": 1
 ---

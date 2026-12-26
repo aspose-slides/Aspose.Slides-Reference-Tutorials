@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Python&#58; Modify PowerPoint ActiveX Controls Easily"
+title: "Master Aspose.Slides for Python: Modify PowerPoint ActiveX Controls Easily"
 description: "Learn how to modify TextBox text, button captions, and images in PowerPoint using Aspose.Slides with Python. Enhance your presentations with interactive elements."
 date: "2025-04-22"
 weight: 1

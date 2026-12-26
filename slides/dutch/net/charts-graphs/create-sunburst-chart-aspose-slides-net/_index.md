@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u dynamische sunburst-diagrammen maakt voor hiërarchische datavisualisatie met Aspose.Slides met behulp van deze uitgebreide handleiding."
-"title": "Hoe u een Sunburst-grafiek in .NET maakt met Aspose.Slides&#58; een stapsgewijze handleiding"
+"title": "Hoe u een Sunburst-grafiek in .NET maakt met Aspose.Slides: een stapsgewijze handleiding"
 "url": "/nl/net/charts-graphs/create-sunburst-chart-aspose-slides-net/"
 "weight": 1
 ---

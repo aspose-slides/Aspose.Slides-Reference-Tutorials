@@ -1,5 +1,5 @@
 ---
-title: "How to Reverse SmartArt State Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Reverse SmartArt State Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to reverse the state of a SmartArt graphic in PowerPoint presentations using Aspose.Slides for .NET. This guide covers installation, setup, and step-by-step implementation."
 date: "2025-04-16"
 weight: 1

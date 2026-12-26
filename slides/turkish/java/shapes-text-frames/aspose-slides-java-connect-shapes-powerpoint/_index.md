@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java ile bağlayıcıları kullanarak şekilleri nasıl bağlayacağınızı öğrenin ve PowerPoint sunumlarınızı programlı olarak geliştirin."
-"title": "Master Aspose.Slides Java&#58; Şekilleri PowerPoint'te Verimli Şekilde Bağlayın"
+"title": "Master Aspose.Slides Java: Şekilleri PowerPoint'te Verimli Şekilde Bağlayın"
 "url": "/tr/java/shapes-text-frames/aspose-slides-java-connect-shapes-powerpoint/"
 "weight": 1
 ---

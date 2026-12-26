@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak zautomatyzować dodawanie niestandardowego tekstu monitu do slajdów programu PowerPoint za pomocą Aspose.Slides for Java. Usprawnij aktualizacje prezentacji dzięki temu kompleksowemu przewodnikowi."
-"title": "Dodawanie niestandardowego tekstu monitu do slajdów programu PowerPoint za pomocą Aspose.Slides Java&#58; Przewodnik krok po kroku"
+"title": "Dodawanie niestandardowego tekstu monitu do slajdów programu PowerPoint za pomocą Aspose.Slides Java: Przewodnik krok po kroku"
 "url": "/pl/java/shapes-text-frames/add-custom-prompt-text-to-slides-aspose-slides-java/"
 "weight": 1
 ---

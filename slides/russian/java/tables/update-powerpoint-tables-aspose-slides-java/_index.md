@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как программно обновлять таблицы PowerPoint с помощью Aspose.Slides для Java. В этом руководстве рассматривается загрузка презентаций, доступ к слайдам и таблицам, обновление контента и эффективное сохранение изменений."
-"title": "Обновление таблиц PowerPoint с помощью Aspose.Slides в Java&#58; Полное руководство"
+"title": "Обновление таблиц PowerPoint с помощью Aspose.Slides в Java: Полное руководство"
 "url": "/ru/java/tables/update-powerpoint-tables-aspose-slides-java/"
 "weight": 1
 ---

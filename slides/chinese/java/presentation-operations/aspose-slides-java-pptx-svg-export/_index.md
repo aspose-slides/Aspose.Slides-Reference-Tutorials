@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "学习如何使用 Aspose.Slides for Java 加载 PowerPoint 演示文稿并将其转换为可缩放矢量图形 (SVG)，以实现无缝的 Web 集成。掌握幻灯片的加载、导出和自定义格式。"
-"title": "Aspose.Slides Java 教程&#58;将 PPTX 转换为 SVG 以实现 Web 集成"
+"title": "Aspose.Slides Java 教程:将 PPTX 转换为 SVG 以实现 Web 集成"
 "url": "/zh/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

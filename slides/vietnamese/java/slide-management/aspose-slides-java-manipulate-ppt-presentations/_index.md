@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động hóa và cải thiện các bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Hướng dẫn này bao gồm tải slide, truy cập các thành phần, thao tác SmartArt và trích xuất văn bản."
-"title": "Master Aspose.Slides for Java&#58; Tự động hóa thao tác PowerPoint và chỉnh sửa SmartArt"
+"title": "Master Aspose.Slides for Java: Tự động hóa thao tác PowerPoint và chỉnh sửa SmartArt"
 "url": "/vi/java/slide-management/aspose-slides-java-manipulate-ppt-presentations/"
 "weight": 1
 ---

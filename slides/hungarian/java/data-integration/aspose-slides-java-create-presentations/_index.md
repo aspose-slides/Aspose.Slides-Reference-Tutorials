@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides for Java programot dinamikus prezentációk létrehozásához. Ez az útmutató a beállítást, a diák testreszabását és a mentési technikákat ismerteti."
-"title": "Az Aspose.Slides elsajátítása Java-ban&#58; Dinamikus prezentációk készítése"
+"title": "Az Aspose.Slides elsajátítása Java-ban: Dinamikus prezentációk készítése"
 "url": "/hu/java/data-integration/aspose-slides-java-create-presentations/"
 "weight": 1
 ---

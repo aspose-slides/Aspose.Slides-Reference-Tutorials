@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 프레젠테이션을 프로그래밍 방식으로 만들고, 관리하고, 저장하는 방법을 알아보세요. 이 자세한 가이드를 통해 .NET 프로젝트 워크플로를 간소화하세요."
-"title": "Aspose.Slides for .NET을 사용하여 프레젠테이션을 만드는 방법&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 프레젠테이션을 만드는 방법: 종합 가이드"
 "url": "/ko/net/getting-started/creating-presentations-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menambahkan catatan khusus ke slide PowerPoint menggunakan Aspose.Slides untuk .NET, menyempurnakan presentasi Anda dengan anotasi yang dipersonalisasi."
-"title": "Menambahkan Catatan Kustom ke Slide PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Menambahkan Catatan Kustom ke Slide PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/headers-footers-notes/add-custom-notes-ppt-aspose-slides-net/"
 "weight": 1
 ---

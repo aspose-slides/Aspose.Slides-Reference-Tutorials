@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 YouTube 影片無縫嵌入到您的 PowerPoint 簡報中。本指南涵蓋了從設定到最佳化的所有內容。"
-"title": "使用 Aspose.Slides for Java 在 PowerPoint 中嵌入 YouTube 影片&#58;完整指南"
+"title": "使用 Aspose.Slides for Java 在 PowerPoint 中嵌入 YouTube 影片:完整指南"
 "url": "/zh-hant/java/images-multimedia/embed-youtube-videos-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách nhúng hình ảnh lớn vào bài thuyết trình hiệu quả bằng Aspose.Slides for Java, tối ưu hóa việc sử dụng bộ nhớ và nâng cao chất lượng bài thuyết trình."
-"title": "Nhúng hình ảnh lớn vào bài thuyết trình bằng Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ"
+"title": "Nhúng hình ảnh lớn vào bài thuyết trình bằng Aspose.Slides cho Java: Hướng dẫn đầy đủ"
 "url": "/vi/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

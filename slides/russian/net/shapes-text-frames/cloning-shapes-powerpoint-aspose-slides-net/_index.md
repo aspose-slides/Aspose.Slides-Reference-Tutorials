@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как эффективно клонировать фигуры между слайдами в презентациях PowerPoint с помощью Aspose.Slides для .NET. Оптимизируйте свой рабочий процесс с помощью этого подробного руководства для разработчиков."
-"title": "Клонирование мастер-фигур в PowerPoint с использованием Aspose.Slides для .NET&#58; Руководство разработчика"
+"title": "Клонирование мастер-фигур в PowerPoint с использованием Aspose.Slides для .NET: Руководство разработчика"
 "url": "/ru/net/shapes-text-frames/cloning-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

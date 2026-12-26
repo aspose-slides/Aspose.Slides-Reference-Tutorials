@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách tự động hóa thao tác slide PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm cách truy cập slide, tạo bài thuyết trình và thêm văn bản hiệu quả."
-"title": "Tự động hóa bài thuyết trình PowerPoint với Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Tự động hóa bài thuyết trình PowerPoint với Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/batch-processing/powerpoint-automation-aspose-slides-python/"
 "weight": 1
 ---

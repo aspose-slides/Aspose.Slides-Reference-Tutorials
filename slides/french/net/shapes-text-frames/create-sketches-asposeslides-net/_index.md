@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Apprenez à transformer des formes standard en croquis avec Aspose.Slides pour .NET. Ce guide couvre les techniques de configuration, de mise en œuvre et d'enregistrement."
-"title": "Créez des formes esquissées dans .NET avec Aspose.Slides &#58; un guide étape par étape"
+"title": "Créez des formes esquissées dans .NET avec Aspose.Slides: un guide étape par étape"
 "url": "/fr/net/shapes-text-frames/create-sketches-asposeslides-net/"
 "weight": 1
 ---

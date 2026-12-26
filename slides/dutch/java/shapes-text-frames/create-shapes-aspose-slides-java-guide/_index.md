@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Beheers de kunst van het creëren en aanpassen van vormen in presentaties met Aspose.Slides voor Java. Leer hoe u nieuwe vormen toevoegt, geometrische paden configureert en uw werk efficiënt opslaat."
-"title": "Vormen maken met Aspose.Slides voor Java&#58; een complete gids voor aangepast presentatieontwerp"
+"title": "Vormen maken met Aspose.Slides voor Java: een complete gids voor aangepast presentatieontwerp"
 "url": "/nl/java/shapes-text-frames/create-shapes-aspose-slides-java-guide/"
 "weight": 1
 ---

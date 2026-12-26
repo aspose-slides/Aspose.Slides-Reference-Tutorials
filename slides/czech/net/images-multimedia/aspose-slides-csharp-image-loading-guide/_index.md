@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak bezproblémově integrovat obrázky do vašich prezentací v PowerPointu pomocí Aspose.Slides a C#. Efektivně vylepšete snímky vizuálními prvky."
-"title": "Jak načíst obrázky do Aspose.Slides pomocí C#&#58; Podrobný návod pro .NET vývojáře"
+"title": "Jak načíst obrázky do Aspose.Slides pomocí C#: Podrobný návod pro .NET vývojáře"
 "url": "/cs/net/images-multimedia/aspose-slides-csharp-image-loading-guide/"
 "weight": 1
 ---

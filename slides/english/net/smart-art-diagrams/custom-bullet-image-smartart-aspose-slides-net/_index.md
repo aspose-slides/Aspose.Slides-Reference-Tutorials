@@ -1,5 +1,5 @@
 ---
-title: "Custom Bullet Image in SmartArt Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Custom Bullet Image in SmartArt Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to enhance your PowerPoint presentations by setting custom bullet images in SmartArt graphics using Aspose.Slides for .NET."
 date: "2025-04-16"
 weight: 1

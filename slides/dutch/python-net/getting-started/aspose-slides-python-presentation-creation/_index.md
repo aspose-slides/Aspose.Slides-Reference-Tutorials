@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je presentaties maakt en aanpast met Aspose.Slides voor Python. Deze handleiding behandelt dia-achtergronden, secties en zoomkaders."
-"title": "Beheers het maken van presentaties met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Beheers het maken van presentaties met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/getting-started/aspose-slides-python-presentation-creation/"
 "weight": 1
 ---

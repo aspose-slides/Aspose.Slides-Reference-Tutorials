@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak vytvářet a upravovat grafiku SmartArt pomocí Aspose.Slides pro Javu. Tato příručka se zabývá nastavením, přizpůsobením a ukládáním prezentací."
-"title": "Zvládněte Aspose.Slides v Javě&#58; Vytvářejte a upravujte SmartArt v prezentacích"
+"title": "Zvládněte Aspose.Slides v Javě: Vytvářejte a upravujte SmartArt v prezentacích"
 "url": "/cs/java/smart-art-diagrams/aspose-slides-java-smartart-tutorial/"
 "weight": 1
 ---

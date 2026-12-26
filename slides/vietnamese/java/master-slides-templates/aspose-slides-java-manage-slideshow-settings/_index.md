@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Học cách quản lý cài đặt trình chiếu với Aspose.Slides trong Java. Cấu hình thời gian trình chiếu, sao chép slide, đặt phạm vi hiển thị và lưu bản trình bày hiệu quả."
-"title": "Master Aspose.Slides for Java&#58; Quản lý hiệu quả các thiết lập trình chiếu và mẫu"
+"title": "Master Aspose.Slides for Java: Quản lý hiệu quả các thiết lập trình chiếu và mẫu"
 "url": "/vi/java/master-slides-templates/aspose-slides-java-manage-slideshow-settings/"
 "weight": 1
 ---

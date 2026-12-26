@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 차트를 수정하는 방법을 알아보세요. 이 가이드에서는 설정, 데이터 수정 등에 대해 다룹니다."
-"title": "Java 차트 수정 마스터하기&#58; Java용 Aspose.Slides 사용에 대한 포괄적인 가이드"
+"title": "Java 차트 수정 마스터하기: Java용 Aspose.Slides 사용에 대한 포괄적인 가이드"
 "url": "/ko/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

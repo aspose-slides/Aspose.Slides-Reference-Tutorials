@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Cells ve Aspose.Slides for .NET kullanarak Excel elektronik tablolarını yüksek kaliteli PowerPoint sunumlarına nasıl dönüştüreceğinizi öğrenin. Veri bütünleştirme sürecinizi bugün hızlandırın."
-"title": "Excel'den PowerPoint'e Dönüştürme&#58; Aspose.Slides & Cells for .NET Entegrasyonu"
+"title": "Excel'den PowerPoint'e Dönüştürme: Aspose.Slides & Cells for .NET Entegrasyonu"
 "url": "/tr/net/data-integration/excel-to-powerpoint-aspose-slides-cells-net/"
 "weight": 1
 ---

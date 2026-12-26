@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengotomatiskan pengulangan bentuk dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup pengaturan, identifikasi bentuk, dan aplikasi praktis."
-"title": "Mengotomatiskan Iterasi Bentuk PowerPoint dengan Aspose.Slides .NET&#58; Panduan Pengembang"
+"title": "Mengotomatiskan Iterasi Bentuk PowerPoint dengan Aspose.Slides .NET: Panduan Pengembang"
 "url": "/id/net/shapes-text-frames/iterate-over-presentation-shapes-aspose-slides-net/"
 "weight": 1
 ---

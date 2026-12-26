@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chỉnh sửa các đối tượng OLE trong bản trình bày PowerPoint bằng Aspose.Slides .NET. Hướng dẫn này bao gồm trích xuất, sửa đổi và cập nhật bảng tính Excel nhúng trong slide."
-"title": "Chỉnh sửa đối tượng OLE trong PowerPoint bằng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Chỉnh sửa đối tượng OLE trong PowerPoint bằng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

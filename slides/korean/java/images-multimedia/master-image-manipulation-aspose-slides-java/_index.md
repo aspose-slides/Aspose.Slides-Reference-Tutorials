@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 프레젠테이션에 이미지를 추가하고 조작하는 방법을 알아보세요. 이 가이드에서는 설정부터 작업 저장까지 모든 것을 다룹니다."
-"title": "Aspose.Slides를 활용한 Java 이미지 조작 마스터하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides를 활용한 Java 이미지 조작 마스터하기: 완벽한 가이드"
 "url": "/ko/java/images-multimedia/master-image-manipulation-aspose-slides-java/"
 "weight": 1
 ---

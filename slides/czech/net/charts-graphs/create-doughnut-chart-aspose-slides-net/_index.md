@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Naučte se, jak vytvářet dynamické prstencové grafy pomocí Aspose.Slides pro .NET. Postupujte podle této příručky, která obsahuje podrobné pokyny, včetně nastavení a pokročilých funkcí."
-"title": "Podrobný návod&#58; Vytvořte prstencový graf pomocí Aspose.Slides .NET | Grafy a tabulky"
+"title": "Podrobný návod: Vytvořte prstencový graf pomocí Aspose.Slides .NET | Grafy a tabulky"
 "url": "/cs/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

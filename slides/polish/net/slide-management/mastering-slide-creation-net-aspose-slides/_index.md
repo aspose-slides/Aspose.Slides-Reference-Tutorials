@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak programowo tworzyć dynamiczne prezentacje przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, tworzenie slajdów i zaawansowane formatowanie."
-"title": "Opanowanie tworzenia slajdów w .NET z Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Opanowanie tworzenia slajdów w .NET z Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/net/slide-management/mastering-slide-creation-net-aspose-slides/"
 "weight": 1
 ---

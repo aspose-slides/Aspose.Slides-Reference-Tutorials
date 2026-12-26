@@ -1,5 +1,5 @@
 ---
-title: "Embed Large Images in Presentations Using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Embed Large Images in Presentations Using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to efficiently embed large images into presentations using Aspose.Slides for Java, optimizing memory usage and enhancing presentation quality."
 date: "2025-04-17"
 weight: 1

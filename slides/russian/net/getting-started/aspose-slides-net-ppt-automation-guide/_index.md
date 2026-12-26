@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как автоматизировать презентации PowerPoint с помощью Aspose.Slides для .NET. Это руководство поможет вам эффективно создавать, настраивать и сохранять слайды."
-"title": "Мастер автоматизации PowerPoint&#58; создание и настройка презентаций с помощью Aspose.Slides для .NET"
+"title": "Мастер автоматизации PowerPoint: создание и настройка презентаций с помощью Aspose.Slides для .NET"
 "url": "/ru/net/getting-started/aspose-slides-net-ppt-automation-guide/"
 "weight": 1
 ---

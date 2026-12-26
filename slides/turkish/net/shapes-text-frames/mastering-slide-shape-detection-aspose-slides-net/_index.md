@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET ile alternatif metin kullanarak PowerPoint sunumlarında belirli şekilleri bulmayı otomatikleştirmeyi öğrenin. Kapsamlı kılavuzumuzla belge yönetimi becerilerinizi geliştirin."
-"title": "Slayt Şekil Algılamada Ustalaşma&#58; .NET için Aspose.Slides Kullanarak Alternatif Metinle Şekilleri Bulma"
+"title": "Slayt Şekil Algılamada Ustalaşma: .NET için Aspose.Slides Kullanarak Alternatif Metinle Şekilleri Bulma"
 "url": "/tr/net/shapes-text-frames/mastering-slide-shape-detection-aspose-slides-net/"
 "weight": 1
 ---

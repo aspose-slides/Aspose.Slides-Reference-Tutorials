@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a manter a consistência da sua marca personalizando cabeçalhos HTML e incorporando fontes usando o Aspose.Slides para Java. Siga este tutorial passo a passo."
-"title": "Cabeçalho HTML personalizado e incorporação de fontes em Java com Aspose.Slides&#58; um guia completo"
+"title": "Cabeçalho HTML personalizado e incorporação de fontes em Java com Aspose.Slides: um guia completo"
 "url": "/pt/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

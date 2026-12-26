@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中製作動畫圖表。本指南涵蓋了幻燈片的載入、圖表元素的動畫以及工作保存。"
-"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中製作動畫圖表&#58;完整指南"
+"title": "如何使用 Aspose.Slides for Python 在 PowerPoint 中製作動畫圖表:完整指南"
 "url": "/zh-hant/python-net/animations-transitions/animate-charts-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

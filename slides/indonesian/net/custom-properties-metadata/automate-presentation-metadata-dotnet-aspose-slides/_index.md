@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengotomatiskan pembaruan metadata dalam presentasi PowerPoint menggunakan .NET dan Aspose.Slides. Sederhanakan alur kerja Anda dengan properti dokumen yang konsisten."
-"title": "Mengotomatiskan Metadata PowerPoint dengan .NET & Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Mengotomatiskan Metadata PowerPoint dengan .NET & Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/net/custom-properties-metadata/automate-presentation-metadata-dotnet-aspose-slides/"
 "weight": 1
 ---

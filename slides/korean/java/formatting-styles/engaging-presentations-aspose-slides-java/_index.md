@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 역동적이고 인터랙티브한 프레젠테이션을 만드는 방법을 알아보세요. 이 가이드에서는 설정, 애니메이션, 도형 등에 대한 자세한 내용을 다룹니다."
-"title": "Aspose.Slides for Java를 사용하여 매력적인 프레젠테이션 만들기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 사용하여 매력적인 프레젠테이션 만들기: 종합 가이드"
 "url": "/ko/java/formatting-styles/engaging-presentations-aspose-slides-java/"
 "weight": 1
 ---

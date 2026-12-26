@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使用してスライド作成を自動化する方法を学びましょう。このガイドでは、セットアップ、スライドの動的な追加、プレゼンテーションワークフローの最適化について説明します。"
-"title": "Aspose.Slides .NET でダイナミックなプレゼンテーションをマスターする&#58; スライド作成の自動化"
+"title": "Aspose.Slides .NET でダイナミックなプレゼンテーションをマスターする: スライド作成の自動化"
 "url": "/ja/net/animations-transitions/dynamic-presentations-aspose-slides-net/"
 "weight": 1
 ---

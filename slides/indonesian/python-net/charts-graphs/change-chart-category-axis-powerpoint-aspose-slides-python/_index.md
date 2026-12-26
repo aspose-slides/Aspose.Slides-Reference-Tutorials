@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara mengubah sumbu kategori bagan dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Panduan langkah demi langkah ini meningkatkan kejelasan presentasi data."
-"title": "Cara Mengubah Sumbu Kategori Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mengubah Sumbu Kategori Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/change-chart-category-axis-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

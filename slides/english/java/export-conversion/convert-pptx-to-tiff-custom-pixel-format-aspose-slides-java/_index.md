@@ -1,5 +1,5 @@
 ---
-title: "Convert PPTX to TIFF in Java&#58; Custom Pixel Format with Aspose.Slides"
+title: "Convert PPTX to TIFF in Java: Custom Pixel Format with Aspose.Slides"
 description: "Learn how to convert PowerPoint presentations to high-quality TIFF images using custom pixel formats in Aspose.Slides for Java. Master presentation conversion techniques."
 date: "2025-04-17"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come gestire le opzioni di inchiostro durante le esportazioni PDF con Aspose.Slides per Python. Questa guida illustra come nascondere e visualizzare le annotazioni, ottimizzare le impostazioni di rendering e applicazioni pratiche."
-"title": "Controllo dell'inchiostro nelle esportazioni PDF tramite Aspose.Slides per Python&#58; una guida completa"
+"title": "Controllo dell'inchiostro nelle esportazioni PDF tramite Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/images-multimedia/aspose-slides-python-ink-pdf-export-control/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách truy cập và thao tác hiệu quả các slide trong bài thuyết trình bằng Aspose.Slides for .NET. Hướng dẫn này bao gồm thiết lập, các tính năng chính và mẹo về hiệu suất."
-"title": "Master Aspose.Slides .NET&#58; Truy cập và thao tác hiệu quả các slide trình bày"
+"title": "Master Aspose.Slides .NET: Truy cập và thao tác hiệu quả các slide trình bày"
 "url": "/vi/net/slide-management/aspose-slides-net-access-manipulate-slides/"
 "weight": 1
 ---

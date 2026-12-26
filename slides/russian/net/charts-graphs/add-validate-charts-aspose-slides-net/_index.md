@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как добавлять и проверять диаграммы в презентациях PowerPoint с помощью Aspose.Slides для .NET. Освойте интеграцию динамических диаграмм с помощью этого пошагового руководства."
-"title": "Добавление и проверка диаграмм в PowerPoint с помощью Aspose.Slides для .NET&#58; Подробное руководство"
+"title": "Добавление и проверка диаграмм в PowerPoint с помощью Aspose.Slides для .NET: Подробное руководство"
 "url": "/ru/net/charts-graphs/add-validate-charts-aspose-slides-net/"
 "weight": 1
 ---

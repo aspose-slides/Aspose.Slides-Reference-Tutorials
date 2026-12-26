@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động tạo slide và chỉnh sửa hình dạng bằng Aspose.Slides for Java. Làm cho bài thuyết trình của bạn trở nên hợp lý với các ví dụ mã Java mạnh mẽ."
-"title": "Aspose.Slides for Java&#58; Thêm và Sửa đổi Hình dạng trong Slide PowerPoint"
+"title": "Aspose.Slides for Java: Thêm và Sửa đổi Hình dạng trong Slide PowerPoint"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

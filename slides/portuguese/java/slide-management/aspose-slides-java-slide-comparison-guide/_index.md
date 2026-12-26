@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a comparar slides mestres em diferentes apresentações usando o Aspose.Slides para Java. Garanta consistência e uniformidade nos seus designs do PowerPoint com este tutorial detalhado."
-"title": "Dominando comparações de slides em Java com Aspose.Slides&#58; um guia completo"
+"title": "Dominando comparações de slides em Java com Aspose.Slides: um guia completo"
 "url": "/pt/java/slide-management/aspose-slides-java-slide-comparison-guide/"
 "weight": 1
 ---

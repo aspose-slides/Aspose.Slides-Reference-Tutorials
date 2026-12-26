@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u efficiënt presentaties kunt maken, aanpassen en automatiseren met Aspose.Slides voor Java. Ga aan de slag met instellingen, vormen, teksteffecten en meer."
-"title": "Presentaties maken en aanpassen met Aspose.Slides voor Java&#58; een beginnershandleiding"
+"title": "Presentaties maken en aanpassen met Aspose.Slides voor Java: een beginnershandleiding"
 "url": "/nl/java/getting-started/create-customize-presentations-aspose-slides-java/"
 "weight": 1
 ---

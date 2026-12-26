@@ -1,5 +1,5 @@
 ---
-title: "Automate Presentations with Aspose.Slides&#58; Set Text Language & Add Shapes for Multilingual Content"
+title: "Automate Presentations with Aspose.Slides: Set Text Language & Add Shapes for Multilingual Content"
 description: "Learn how to automate presentation creation by setting default text language and adding shapes using Aspose.Slides for .NET. Perfect for multilingual and dynamic content."
 date: "2025-04-16"
 weight: 1

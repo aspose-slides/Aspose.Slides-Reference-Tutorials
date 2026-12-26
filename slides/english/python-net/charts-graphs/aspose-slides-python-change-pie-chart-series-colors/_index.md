@@ -1,5 +1,5 @@
 ---
-title: "How to Change Pie Chart Series Colors in Python Using Aspose.Slides&#58; A Step-by-Step Guide"
+title: "How to Change Pie Chart Series Colors in Python Using Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to customize pie chart series colors in Python with Aspose.Slides. Enhance your data visualization skills and make your presentations stand out."
 date: "2025-04-23"
 weight: 1

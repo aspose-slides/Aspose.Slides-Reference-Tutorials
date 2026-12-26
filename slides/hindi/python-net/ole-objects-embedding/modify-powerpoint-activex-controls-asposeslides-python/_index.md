@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "जानें कि पायथन के साथ Aspose.Slides का उपयोग करके PowerPoint में TextBox टेक्स्ट, बटन कैप्शन और छवियों को कैसे संशोधित किया जाए। इंटरैक्टिव तत्वों के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ।"
-"title": "मास्टर Aspose.Slides for Python&#58; PowerPoint ActiveX नियंत्रणों को आसानी से संशोधित करें"
+"title": "मास्टर Aspose.Slides for Python: PowerPoint ActiveX नियंत्रणों को आसानी से संशोधित करें"
 "url": "/hi/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak używać Aspose.Slides for Java do automatyzowania dodawania slajdów, dostosowywania tła, wstawiania pól tekstowych, stosowania ramek powiększania i efektywnego zapisywania prezentacji."
-"title": "Opanuj tworzenie prezentacji w języku Java&#58; Aspose.Slides - samouczek dotyczący dodawania i dostosowywania slajdów"
+"title": "Opanuj tworzenie prezentacji w języku Java: Aspose.Slides - samouczek dotyczący dodawania i dostosowywania slajdów"
 "url": "/pl/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

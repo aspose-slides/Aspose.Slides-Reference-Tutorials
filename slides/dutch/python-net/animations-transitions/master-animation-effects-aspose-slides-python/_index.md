@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer dynamische presentaties maken met animatie-effecten met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen."
-"title": "Beheers animatie-effecten in Python met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Beheers animatie-effecten in Python met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/animations-transitions/master-animation-effects-aspose-slides-python/"
 "weight": 1
 ---

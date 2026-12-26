@@ -2,7 +2,7 @@
 "description": "Découvrez les options de rendu d'Aspose.Slides pour .NET. Personnalisez les polices, la mise en page et bien plus encore pour des présentations captivantes. Améliorez vos diapositives sans effort."
 "linktitle": "Explorer les options de rendu des diapositives de présentation dans Aspose.Slides"
 "second_title": "API de traitement PowerPoint Aspose.Slides .NET"
-"title": "Options de rendu Aspose.Slides &#58; Améliorez vos présentations"
+"title": "Options de rendu Aspose.Slides: Améliorez vos présentations"
 "url": "/fr/net/printing-and-rendering-in-slides/presentation-render-options/"
 "weight": 15
 ---

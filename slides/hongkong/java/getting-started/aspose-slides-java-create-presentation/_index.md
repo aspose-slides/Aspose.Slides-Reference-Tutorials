@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 自動新增投影片、自訂背景、插入文字方塊、套用縮放框以及有效儲存簡報。"
-"title": "掌握 Java 簡報創作&#58; Aspose.Slides 新增和自訂投影片教學"
+"title": "掌握 Java 簡報創作: Aspose.Slides 新增和自訂投影片教學"
 "url": "/zh-hant/java/getting-started/aspose-slides-java-create-presentation/"
 "weight": 1
 ---

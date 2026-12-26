@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarını PDF/A'ya nasıl dönüştüreceğinizi ve slaytları resim olarak nasıl dışa aktaracağınızı öğrenin. Belge yönetimi iş akışlarını verimli bir şekilde geliştirin."
-"title": "Aspose.Slides for Python ile PowerPoint Dönüşümünde Ustalaşın&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python ile PowerPoint Dönüşümünde Ustalaşın: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/presentation-management/aspose-slides-pptx-conversion-guide/"
 "weight": 1
 ---

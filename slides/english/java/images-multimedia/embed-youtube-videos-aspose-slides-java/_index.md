@@ -1,5 +1,5 @@
 ---
-title: "Embed YouTube Videos in PowerPoint Using Aspose.Slides for Java&#58; A Complete Guide"
+title: "Embed YouTube Videos in PowerPoint Using Aspose.Slides for Java: A Complete Guide"
 description: "Learn how to seamlessly embed YouTube videos into your PowerPoint presentations using Aspose.Slides for Java. This guide covers everything from setup to optimization."
 date: "2025-04-17"
 weight: 1

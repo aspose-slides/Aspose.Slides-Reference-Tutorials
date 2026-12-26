@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 輕鬆地從 PowerPoint 簡報中刪除超連結。請按照本逐步指南來簡化您的文件準備。"
-"title": "如何使用 Aspose.Slides Java 從 PowerPoint 中刪除超連結&#58;逐步指南"
+"title": "如何使用 Aspose.Slides Java 從 PowerPoint 中刪除超連結:逐步指南"
 "url": "/zh-hant/java/presentation-operations/remove-hyperlinks-aspose-slides-java/"
 "weight": 1
 ---

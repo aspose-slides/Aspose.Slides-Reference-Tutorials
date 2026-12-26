@@ -2,7 +2,7 @@
 "description": "Découvrez comment améliorer vos applications .NET avec Aspose.Slides. Ce tutoriel vous guide dans l'ajout de segments à des formes géométriques pour des présentations captivantes."
 "linktitle": "Ajout de segments à une forme géométrique dans une présentation avec Aspose.Slides"
 "second_title": "API de traitement PowerPoint Aspose.Slides .NET"
-"title": "Maîtriser les visuels &#58; ajouter des segments avec Aspose.Slides dans .NET"
+"title": "Maîtriser les visuels: ajouter des segments avec Aspose.Slides dans .NET"
 "url": "/fr/net/shape-geometry-and-positioning-in-slides/adding-segments-geometry-shape/"
 "weight": 13
 ---

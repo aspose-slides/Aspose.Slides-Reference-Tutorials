@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 압축 형식을 포함한 EMF 이미지를 PowerPoint 프레젠테이션에 원활하게 통합하는 방법을 알아보세요. 고품질 시각 자료로 디지털 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 EMF 이미지를 추가하는 방법&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에 EMF 이미지를 추가하는 방법: 종합 가이드"
 "url": "/ko/net/images-multimedia/add-emf-images-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

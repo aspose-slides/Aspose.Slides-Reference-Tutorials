@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách nhúng video vào bài thuyết trình PowerPoint của bạn bằng Aspose.Slides cho .NET với các điều khiển ActiveX. Hướng dẫn này cung cấp hướng dẫn từng bước để tích hợp liền mạch nội dung đa phương tiện."
-"title": "Nhúng Video vào PowerPoint Sử dụng Aspose.Slides và ActiveX Controls&#58; Hướng dẫn từng bước"
+"title": "Nhúng Video vào PowerPoint Sử dụng Aspose.Slides và ActiveX Controls: Hướng dẫn từng bước"
 "url": "/vi/net/images-multimedia/embed-videos-powerpoint-aspose-slides-activex/"
 "weight": 1
 ---

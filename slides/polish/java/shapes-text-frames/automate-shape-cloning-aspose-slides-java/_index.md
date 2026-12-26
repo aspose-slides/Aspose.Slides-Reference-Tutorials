@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak skutecznie automatyzować klonowanie kształtów między slajdami w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java. Usprawnij swój przepływ pracy i zwiększ produktywność dzięki naszemu przewodnikowi krok po kroku."
-"title": "Automatyzacja klonowania kształtów w programie PowerPoint za pomocą Aspose.Slides Java&#58; Kompleksowy przewodnik"
+"title": "Automatyzacja klonowania kształtów w programie PowerPoint za pomocą Aspose.Slides Java: Kompleksowy przewodnik"
 "url": "/pl/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/"
 "weight": 1
 ---

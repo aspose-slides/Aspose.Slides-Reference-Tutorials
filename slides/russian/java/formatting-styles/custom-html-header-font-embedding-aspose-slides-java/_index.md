@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как поддерживать единообразие бренда, настраивая заголовки HTML и встраивая шрифты с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству."
-"title": "Пользовательский HTML-заголовок и встраивание шрифтов в Java с помощью Aspose.Slides&#58; Полное руководство"
+"title": "Пользовательский HTML-заголовок и встраивание шрифтов в Java с помощью Aspose.Slides: Полное руководство"
 "url": "/ru/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

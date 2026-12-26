@@ -1,5 +1,5 @@
 ---
-title: "Customize Bullet Points in Slides with Aspose.Slides .NET&#58; A Step-by-Step Guide to Retrieve and Display Effective Fill Data"
+title: "Customize Bullet Points in Slides with Aspose.Slides .NET: A Step-by-Step Guide to Retrieve and Display Effective Fill Data"
 description: "Learn how to dynamically customize bullet points in PowerPoint slides using Aspose.Slides for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-16"
 weight: 1

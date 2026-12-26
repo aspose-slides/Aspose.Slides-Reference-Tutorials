@@ -1,5 +1,5 @@
 ---
-title: "How to Create and Format Shapes in Java with Aspose.Slides&#58; A Comprehensive Guide"
+title: "How to Create and Format Shapes in Java with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to use Aspose.Slides for Java to create directories, instantiate presentations, and format shapes like ellipses efficiently. Perfect for software developers automating presentation creation."
 date: "2025-04-18"
 weight: 1

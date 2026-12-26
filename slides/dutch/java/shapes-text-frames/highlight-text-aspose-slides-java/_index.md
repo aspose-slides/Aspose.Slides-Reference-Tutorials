@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je tekstmarkering in PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding om je dia's moeiteloos te verbeteren."
-"title": "Tekst markeren in PowerPoint-dia's met Aspose.Slides Java&#58; een stapsgewijze handleiding"
+"title": "Tekst markeren in PowerPoint-dia's met Aspose.Slides Java: een stapsgewijze handleiding"
 "url": "/nl/java/shapes-text-frames/highlight-text-aspose-slides-java/"
 "weight": 1
 ---

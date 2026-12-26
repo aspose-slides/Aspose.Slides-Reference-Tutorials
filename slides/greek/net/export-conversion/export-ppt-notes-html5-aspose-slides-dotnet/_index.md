@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Μάθετε πώς να εξάγετε παρουσιάσεις και σημειώσεις από το PowerPoint σε HTML5 χρησιμοποιώντας το Aspose.Slides για .NET. Κατακτήστε τα βήματα για να βελτιώσετε την προσβασιμότητα σε όλες τις πλατφόρμες."
-"title": "Εξαγωγή σημειώσεων PowerPoint σε HTML5 με το Aspose.Slides για .NET™&#58; Ένας οδηγός βήμα προς βήμα"
+"title": "Εξαγωγή σημειώσεων PowerPoint σε HTML5 με το Aspose.Slides για .NET™: Ένας οδηγός βήμα προς βήμα"
 "url": "/el/net/export-conversion/export-ppt-notes-html5-aspose-slides-dotnet/"
 "weight": 1
 ---

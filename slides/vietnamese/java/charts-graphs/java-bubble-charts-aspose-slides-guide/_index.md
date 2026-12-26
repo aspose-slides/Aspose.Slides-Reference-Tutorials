@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Học cách tạo biểu đồ bong bóng động trong Java bằng Aspose.Slides. Hướng dẫn toàn diện dành cho người mới bắt đầu và chuyên gia."
-"title": "Làm chủ Biểu đồ bong bóng Java với Aspose.Slides&#58; Hướng dẫn đầy đủ của bạn"
+"title": "Làm chủ Biểu đồ bong bóng Java với Aspose.Slides: Hướng dẫn đầy đủ của bạn"
 "url": "/vi/java/charts-graphs/java-bubble-charts-aspose-slides-guide/"
 "weight": 1
 ---

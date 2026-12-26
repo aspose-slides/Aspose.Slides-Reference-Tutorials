@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách nhúng bảng tính Excel vào bản trình bày PowerPoint một cách liền mạch với Aspose.Slides for .NET. Làm theo hướng dẫn chi tiết này để cải thiện bản trình chiếu của bạn."
-"title": "Nhúng Excel vào PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Nhúng Excel vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

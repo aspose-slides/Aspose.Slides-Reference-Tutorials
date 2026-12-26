@@ -1,5 +1,5 @@
 ---
-title: "Enhance PowerPoint SmartArt Diagrams Using Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Enhance PowerPoint SmartArt Diagrams Using Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to create and customize SmartArt diagrams in PowerPoint presentations using Aspose.Slides for Java. This guide covers setup, customization, and saving your work with practical applications."
 date: "2025-04-18"
 weight: 1

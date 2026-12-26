@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Java 和 Aspose.Slides 將 SVG 影像無縫整合到 PowerPoint 簡報中。輕鬆使用可縮放向量圖形增強您的投影片。"
-"title": "如何使用 Aspose.Slides&#58; 在 Java 中將 SVG 新增至 PPTX逐步指南"
+"title": "如何使用 Aspose.Slides: 在 Java 中將 SVG 新增至 PPTX逐步指南"
 "url": "/zh-hant/java/images-multimedia/java-svg-pptx-aspose-slides-tutorial/"
 "weight": 1
 ---

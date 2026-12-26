@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 透過 VBA 巨集自動化 PowerPoint 簡報。本指南涵蓋設定、新增模組以及儲存啟用巨集的簡報。"
-"title": "如何使用 Aspose.Slides .NET&#58; 將 VBA 巨集新增至 PowerPoint逐步指南"
+"title": "如何使用 Aspose.Slides .NET: 將 VBA 巨集新增至 PowerPoint逐步指南"
 "url": "/zh-hant/net/vba-macros-automation/add-vbamacros-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

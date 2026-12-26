@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Μάθετε πώς να προσθέτετε κάθετους και οριζόντιους οδηγούς σχεδίασης στο PowerPoint χρησιμοποιώντας το Aspose.Slides με Python. Βελτιώστε τα σχέδια των παρουσιάσεών σας με ακριβή ευθυγράμμιση."
-"title": "Προσθήκη οδηγών σχεδίασης στο PowerPoint χρησιμοποιώντας Aspose.Slides & Python&#58; Οδηγός βήμα προς βήμα"
+"title": "Προσθήκη οδηγών σχεδίασης στο PowerPoint χρησιμοποιώντας Aspose.Slides & Python: Οδηγός βήμα προς βήμα"
 "url": "/el/python-net/shapes-text/add-drawing-guides-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tanuld meg, hogyan használhatod az Aspose.Slides for .NET-et Excel cellaértékek dinamikus címkékként való integrálásához PowerPoint diagramokba. Lépésről lépésre útmutatóval gazdagíthatod prezentációidat."
-"title": "Aspose.Slides .NET-hez&#5; Excel cellacímkék PowerPoint-diagramokban | Lépésről lépésre útmutató"
+"title": "Aspose.Slides .NET-hez: Excel cellacímkék PowerPoint-diagramokban | Lépésről lépésre útmutató"
 "url": "/hu/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tải và chuyển đổi bài thuyết trình hiệu quả bằng Aspose.Slides for Java. Hợp lý hóa quy trình làm việc của bạn bằng cách tự động hóa các tác vụ thuyết trình."
-"title": "Quản lý bài thuyết trình chuyên nghiệp&#58; Tải và chuyển đổi bài thuyết trình với Aspose.Slides cho Java"
+"title": "Quản lý bài thuyết trình chuyên nghiệp: Tải và chuyển đổi bài thuyết trình với Aspose.Slides cho Java"
 "url": "/vi/java/presentation-operations/aspose-slides-java-load-convert-presentations/"
 "weight": 1
 ---

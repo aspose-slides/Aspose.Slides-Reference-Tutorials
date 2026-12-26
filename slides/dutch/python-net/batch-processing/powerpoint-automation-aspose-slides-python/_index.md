@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je PowerPoint-diabewerking automatiseert met Aspose.Slides voor Python. Deze handleiding behandelt het openen van dia's, het maken van presentaties en het efficiënt toevoegen van tekst."
-"title": "Automatiseer PowerPoint-presentaties met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Automatiseer PowerPoint-presentaties met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/batch-processing/powerpoint-automation-aspose-slides-python/"
 "weight": 1
 ---

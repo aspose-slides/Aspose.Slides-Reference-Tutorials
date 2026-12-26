@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je eenvoudig videoblobs in je PowerPoint-presentaties kunt integreren met Aspose.Slides voor Python. Deze handleiding behandelt de installatie, het insluiten van video's en praktische toepassingen."
-"title": "Een videoblob toevoegen aan PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Een videoblob toevoegen aan PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/images-multimedia/add-video-blob-aspose-slides-python/"
 "weight": 1
 ---

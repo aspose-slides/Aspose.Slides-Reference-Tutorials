@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET PowerPoint-Folien als Bilder rendern und eingebettete Schriftarten mühelos verwalten. Optimieren Sie Ihre C#-Anwendungen noch heute."
-"title": "Aspose.Slides für .NET&#58; PowerPoint-Folien rendern und Schriftarten effektiv verwalten"
+"title": "Aspose.Slides für .NET: PowerPoint-Folien rendern und Schriftarten effektiv verwalten"
 "url": "/de/net/printing-rendering/aspose-slides-dotnet-render-manage-fonts/"
 "weight": 1
 ---

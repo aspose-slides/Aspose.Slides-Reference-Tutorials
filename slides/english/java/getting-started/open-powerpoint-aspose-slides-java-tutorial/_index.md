@@ -1,5 +1,5 @@
 ---
-title: "Open PowerPoint in Java Using Aspose.Slides&#58; A Comprehensive Guide"
+title: "Open PowerPoint in Java Using Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to automate opening and manipulating PowerPoint presentations in Java using Aspose.Slides. This guide covers setup, basic usage, and practical applications."
 date: "2025-04-17"
 weight: 1

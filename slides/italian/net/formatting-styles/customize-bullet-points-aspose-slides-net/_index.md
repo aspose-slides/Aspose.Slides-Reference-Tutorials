@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come personalizzare dinamicamente gli elenchi puntati nelle diapositive di PowerPoint utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, l'implementazione e le applicazioni pratiche."
-"title": "Personalizza i punti elenco nelle diapositive con Aspose.Slides .NET&#58; una guida passo passo per recuperare e visualizzare dati di riempimento efficaci"
+"title": "Personalizza i punti elenco nelle diapositive con Aspose.Slides .NET: una guida passo passo per recuperare e visualizzare dati di riempimento efficaci"
 "url": "/it/net/formatting-styles/customize-bullet-points-aspose-slides-net/"
 "weight": 1
 ---

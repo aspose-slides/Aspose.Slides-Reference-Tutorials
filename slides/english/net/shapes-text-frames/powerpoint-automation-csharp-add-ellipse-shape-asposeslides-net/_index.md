@@ -1,5 +1,5 @@
 ---
-title: "C# PowerPoint Automation&#58; Add Ellipse Shape Using Aspose.Slides .NET"
+title: "C# PowerPoint Automation: Add Ellipse Shape Using Aspose.Slides .NET"
 description: "Learn how to automate PowerPoint presentations in C# by adding ellipse shapes using Aspose.Slides for .NET. Streamline your workflow with this comprehensive guide."
 date: "2025-04-16"
 weight: 1

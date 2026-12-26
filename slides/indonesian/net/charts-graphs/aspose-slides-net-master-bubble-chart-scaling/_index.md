@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menskalakan ukuran gelembung secara efektif dengan Aspose.Slides untuk .NET, yang memastikan visualisasi data yang akurat dan berdampak dalam presentasi PowerPoint Anda."
-"title": "Menguasai Penskalaan Bagan Gelembung di Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Menguasai Penskalaan Bagan Gelembung di Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/aspose-slides-net-master-bubble-chart-scaling/"
 "weight": 1
 ---

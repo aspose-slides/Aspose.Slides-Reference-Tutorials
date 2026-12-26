@@ -1,5 +1,5 @@
 ---
-title: "Rotate Shapes in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Rotate Shapes in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to dynamically rotate shapes in PowerPoint presentations using Aspose.Slides for Python. Enhance your slides with creative transformations effortlessly."
 date: "2025-04-23"
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Master 3D Presentation Effects with Aspose.Slides .NET&#58; Enhance Your Slides with Stunning 3D Rotations"
+title: "Master 3D Presentation Effects with Aspose.Slides .NET: Enhance Your Slides with Stunning 3D Rotations"
 description: "Learn how to integrate and use Aspose.Slides for .NET to add stunning 3D rotation effects in your presentations, enhancing visual appeal and engagement."
 date: "2025-04-15"
 weight: 1

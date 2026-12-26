@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "تعرف على كيفية تعيين الخطوط الافتراضية في عروض PowerPoint باستخدام Aspose.Slides for Java، وتحويلها إلى تنسيقات مختلفة مثل PDF وXPS باستخدام هذا الدليل الشامل."
-"title": "إتقان استخدام لغة جافا في Aspose.Slides&#58; ضبط الخطوط الافتراضية وتحويل العروض التقديمية"
+"title": "إتقان استخدام لغة جافا في Aspose.Slides: ضبط الخطوط الافتراضية وتحويل العروض التقديمية"
 "url": "/ar/java/export-conversion/aspose-slides-java-default-fonts-conversion/"
 "weight": 1
 ---

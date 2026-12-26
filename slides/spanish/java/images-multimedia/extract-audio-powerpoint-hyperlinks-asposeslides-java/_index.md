@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a extraer audio de hipervínculos en presentaciones de PowerPoint con Aspose.Slides para Java. Esta guía abarca la configuración, la extracción y la gestión de recursos."
-"title": "Extraer audio de hipervínculos de PowerPoint con Aspose.Slides para Java&#58; una guía completa"
+"title": "Extraer audio de hipervínculos de PowerPoint con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/"
 "weight": 1
 ---

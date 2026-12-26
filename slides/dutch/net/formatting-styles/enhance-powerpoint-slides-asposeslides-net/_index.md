@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u PowerPoint-dia's kunt verbeteren door fotokaders toe te voegen en op te maken met Aspose.Slides voor .NET. Volg deze stapsgewijze handleiding voor een visueel aantrekkelijke presentatie."
-"title": "Verbeter PowerPoint-dia's met Aspose.Slides .NET&#58; fotolijsten toevoegen en opmaken"
+"title": "Verbeter PowerPoint-dia's met Aspose.Slides .NET: fotolijsten toevoegen en opmaken"
 "url": "/nl/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

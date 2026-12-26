@@ -1,5 +1,5 @@
 ---
-title: "How to Implement Set Macro Hyperlink Click in Aspose.Slides Using Python&#58; A Step-by-Step Guide"
+title: "How to Implement Set Macro Hyperlink Click in Aspose.Slides Using Python: A Step-by-Step Guide"
 description: "Learn how to enhance your PowerPoint presentations by implementing macro hyperlink clicks using Aspose.Slides for Python. This guide covers setup, implementation, and troubleshooting."
 date: "2025-04-23"
 weight: 1

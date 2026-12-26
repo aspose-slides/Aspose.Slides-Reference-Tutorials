@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak odwrócić stan grafiki SmartArt w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje instalację, konfigurację i implementację krok po kroku."
-"title": "Jak odwrócić stan SmartArt za pomocą Aspose.Slides dla .NET&#58; Przewodnik krok po kroku"
+"title": "Jak odwrócić stan SmartArt za pomocą Aspose.Slides dla .NET: Przewodnik krok po kroku"
 "url": "/pl/net/smart-art-diagrams/reverse-smartart-state-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a incrustar vídeos en presentaciones de PowerPoint con Java y Aspose.Slides. Esta guía abarca la creación de directorios, técnicas de incrustación de vídeos y las mejores prácticas."
-"title": "Incrustar vídeos en diapositivas de PowerPoint con Java y Aspose.Slides&#58; una guía completa"
+"title": "Incrustar vídeos en diapositivas de PowerPoint con Java y Aspose.Slides: una guía completa"
 "url": "/es/java/images-multimedia/embed-videos-ppt-slides-java-asposeslides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u efficiënt organigrammen maakt met Aspose.Slides voor .NET. Deze handleiding behandelt het instellen, toevoegen van SmartArt en aanpassen van lay-outs in C#."
-"title": "Organigrammen maken met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Organigrammen maken met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/smart-art-diagrams/create-organization-chart-aspose-slides-net/"
 "weight": 1
 ---

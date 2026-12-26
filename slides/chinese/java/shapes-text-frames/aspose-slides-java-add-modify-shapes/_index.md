@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "学习如何使用 Aspose.Slides for Java 自动创建幻灯片并进行形状操作。使用强大的 Java 代码示例简化您的演示文稿。"
-"title": "Aspose.Slides for Java&#58; 在 PowerPoint 幻灯片中添加和修改形状"
+"title": "Aspose.Slides for Java: 在 PowerPoint 幻灯片中添加和修改形状"
 "url": "/zh/java/shapes-text-frames/aspose-slides-java-add-modify-shapes/"
 "weight": 1
 ---

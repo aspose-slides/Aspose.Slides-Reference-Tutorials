@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET PowerPoint-Präsentationen ohne JavaScript-Hyperlinks sicher speichern und so eine sichere Dokumentfreigabe gewährleisten."
-"title": "Sichere PowerPoint-Präsentationen&#58; Entfernen von JavaScript-Links mit Aspose.Slides für .NET"
+"title": "Sichere PowerPoint-Präsentationen: Entfernen von JavaScript-Links mit Aspose.Slides für .NET"
 "url": "/de/net/presentation-operations/save-pptx-no-javascript-links-aspose-slides-net/"
 "weight": 1
 ---

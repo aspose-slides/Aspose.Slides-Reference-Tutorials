@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "PowerPoint sunumlarının yazmaya karşı korumalı olup olmadığını veya parola gerektirip gerektirmediğini kontrol etmek için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin. Adım adım kılavuzlarla belge güvenliğini sağlayın."
-"title": "Aspose.Slides Java&#58; Sunum Yazma Koruması ve Parola Güvenliği Nasıl Kontrol Edilir"
+"title": "Aspose.Slides Java: Sunum Yazma Koruması ve Parola Güvenliği Nasıl Kontrol Edilir"
 "url": "/tr/java/security-protection/aspose-slides-java-check-write-protection/"
 "weight": 1
 ---

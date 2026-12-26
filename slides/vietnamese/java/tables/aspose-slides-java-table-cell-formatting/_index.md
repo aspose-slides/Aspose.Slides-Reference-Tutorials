@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Cải thiện bảng PowerPoint của bạn với Aspose.Slides for Java. Tìm hiểu cách thiết lập chiều cao phông chữ, căn chỉnh văn bản và kiểu dọc theo chương trình."
-"title": "Aspose.Slides Java&#58; Định dạng ô bảng chính trong PowerPoint"
+"title": "Aspose.Slides Java: Định dạng ô bảng chính trong PowerPoint"
 "url": "/vi/java/tables/aspose-slides-java-table-cell-formatting/"
 "weight": 1
 ---

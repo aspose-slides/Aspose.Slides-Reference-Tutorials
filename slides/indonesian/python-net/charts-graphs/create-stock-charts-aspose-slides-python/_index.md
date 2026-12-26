@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara membuat grafik saham yang efektif menggunakan pustaka Aspose.Slides untuk Python. Panduan ini mencakup instalasi, penyesuaian grafik, dan aplikasi praktis."
-"title": "Membuat Grafik Saham dalam Python dengan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Grafik Saham dalam Python dengan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

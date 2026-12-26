@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe je naadloos afbeeldingen in tabelcellen in PowerPoint-presentaties kunt insluiten met Aspose.Slides voor .NET. Verbeter je dia's met deze eenvoudige tutorial."
-"title": "Afbeeldingen insluiten in PowerPoint-tabelcellen met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Afbeeldingen insluiten in PowerPoint-tabelcellen met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/tables/embedding-images-in-table-cells-aspose-slides-net/"
 "weight": 1
 ---

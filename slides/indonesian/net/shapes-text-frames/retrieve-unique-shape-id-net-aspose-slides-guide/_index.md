@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara mengambil ID bentuk unik secara terprogram dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan lengkap ini untuk meningkatkan keterampilan manipulasi presentasi Anda."
-"title": "Cara Mendapatkan ID Bentuk Unik di .NET Menggunakan Aspose.Slides&#58; Panduan Langkah demi Langkah"
+"title": "Cara Mendapatkan ID Bentuk Unik di .NET Menggunakan Aspose.Slides: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

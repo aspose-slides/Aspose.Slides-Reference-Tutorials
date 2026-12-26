@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig hur du upprätthåller varumärkeskonsekvens genom att anpassa HTML-rubriker och bädda in teckensnitt med Aspose.Slides för Java. Följ den här steg-för-steg-handledningen."
-"title": "Anpassad HTML-rubrik och teckensnittsinbäddning i Java med Aspose.Slides &#50; En omfattande guide"
+"title": "Anpassad HTML-rubrik och teckensnittsinbäddning i Java med Aspose.Slides: En omfattande guide"
 "url": "/sv/java/formatting-styles/custom-html-header-font-embedding-aspose-slides-java/"
 "weight": 1
 ---

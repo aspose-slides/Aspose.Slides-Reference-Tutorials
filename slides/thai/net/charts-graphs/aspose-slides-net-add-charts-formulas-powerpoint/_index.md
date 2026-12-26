@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีการเพิ่มแผนภูมิแบบไดนามิกและสูตรที่กำหนดเองใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงการสร้าง ปรับแต่ง และบันทึกการนำเสนอด้วย C#"
-"title": "Aspose.Slides .NET&#58; วิธีการเพิ่มแผนภูมิและสูตรแบบไดนามิกใน PowerPoint"
+"title": "Aspose.Slides .NET: วิธีการเพิ่มแผนภูมิและสูตรแบบไดนามิกใน PowerPoint"
 "url": "/th/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

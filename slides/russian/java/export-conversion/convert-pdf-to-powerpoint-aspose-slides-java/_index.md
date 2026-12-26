@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Оптимизируйте процесс преобразования документов с помощью нашего руководства по преобразованию PDF-файлов в презентации PowerPoint с помощью Aspose.Slides для Java."
-"title": "Конвертируйте PDF в PowerPoint на Java с помощью Aspose.Slides&#58; Подробное руководство"
+"title": "Конвертируйте PDF в PowerPoint на Java с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/java/export-conversion/convert-pdf-to-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

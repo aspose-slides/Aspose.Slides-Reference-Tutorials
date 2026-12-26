@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "學習使用 Aspose.Slides .NET 自動執行 PowerPoint 任務。輕鬆建立目錄、簡報並添加具有陰影效果的形狀。"
-"title": "使用 Aspose.Slides .NET 自動建立 PowerPoint&#58;目錄、簡報和帶有陰影的形狀"
+"title": "使用 Aspose.Slides .NET 自動建立 PowerPoint:目錄、簡報和帶有陰影的形狀"
 "url": "/zh-hant/net/shapes-text-frames/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

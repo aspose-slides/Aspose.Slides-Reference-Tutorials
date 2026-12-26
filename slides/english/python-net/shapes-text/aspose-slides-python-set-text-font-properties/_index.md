@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Python&#58; How to Set Text Font Properties in PowerPoint Presentations"
+title: "Master Aspose.Slides for Python: How to Set Text Font Properties in PowerPoint Presentations"
 description: "Learn how to use Aspose.Slides for Python to set text font properties like bold, italic, and color in PowerPoint presentations. Enhance your slides with these powerful customization techniques."
 date: "2025-04-24"
 weight: 1

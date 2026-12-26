@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides .NET で、スプリッターバーの状態やアウトラインアイコンなど、通常のビュー設定を構成する方法を学びましょう。この詳細なガイドで、プレゼンテーション管理を強化しましょう。"
-"title": "Aspose.Slides .NET での通常ビューの設定&#58; プレゼンテーションのための総合ガイド"
+"title": "Aspose.Slides .NET での通常ビューの設定: プレゼンテーションのための総合ガイド"
 "url": "/ja/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

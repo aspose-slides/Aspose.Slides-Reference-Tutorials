@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe u lettertype-eigenschappen in PowerPoint-presentaties programmatisch kunt wijzigen met Aspose.Slides voor Python. Pas lettertypen, stijlen en kleuren effectief aan."
-"title": "Master Aspose.Slides voor Python&#58; PowerPoint-lettertype-eigenschappen programmatisch wijzigen"
+"title": "Master Aspose.Slides voor Python: PowerPoint-lettertype-eigenschappen programmatisch wijzigen"
 "url": "/nl/python-net/shapes-text/aspose-slides-python-change-font-properties/"
 "weight": 1
 ---

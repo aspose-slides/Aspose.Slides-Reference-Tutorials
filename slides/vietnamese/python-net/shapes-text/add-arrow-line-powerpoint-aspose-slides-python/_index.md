@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách thêm các đường hình mũi tên trong PowerPoint bằng Aspose.Slides for Python. Hướng dẫn này bao gồm các tùy chọn tùy chỉnh cho kiểu dáng, màu sắc và nhiều hơn nữa."
-"title": "Thêm dòng mũi tên vào PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Thêm dòng mũi tên vào PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/add-arrow-line-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "जानें कि .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में डायनामिक चार्ट और कस्टम फ़ॉर्मूले कैसे जोड़ें। यह गाइड C# के साथ प्रेजेंटेशन बनाने, कस्टमाइज़ करने और सहेजने के बारे में बताती है।"
-"title": "Aspose.Slides .NET&#58; PowerPoint में डायनामिक चार्ट और सूत्र कैसे जोड़ें"
+"title": "Aspose.Slides .NET: PowerPoint में डायनामिक चार्ट और सूत्र कैसे जोड़ें"
 "url": "/hi/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

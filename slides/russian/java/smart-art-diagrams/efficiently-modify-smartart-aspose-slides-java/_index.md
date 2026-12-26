@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как программно изменять SmartArt в презентациях PowerPoint с помощью Aspose.Slides для Java. В этом руководстве рассматриваются настройка, доступ к слайдам и изменение свойств SmartArt."
-"title": "Мастер Aspose.Slides для Java&#58; эффективное изменение SmartArt в презентациях PowerPoint"
+"title": "Мастер Aspose.Slides для Java: эффективное изменение SmartArt в презентациях PowerPoint"
 "url": "/ru/java/smart-art-diagrams/efficiently-modify-smartart-aspose-slides-java/"
 "weight": 1
 ---

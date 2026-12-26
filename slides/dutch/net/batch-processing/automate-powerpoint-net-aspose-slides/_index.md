@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u PowerPoint-presentaties kunt automatiseren met .NET en Aspose.Slides. Deze handleiding behandelt het laden, animeren van dia's en het beheren van vormen voor het efficiënt maken van presentaties."
-"title": "Beheers PowerPoint-automatisering in .NET met Aspose.Slides&#58; dia's programmatisch laden en animeren"
+"title": "Beheers PowerPoint-automatisering in .NET met Aspose.Slides: dia's programmatisch laden en animeren"
 "url": "/nl/net/batch-processing/automate-powerpoint-net-aspose-slides/"
 "weight": 1
 ---

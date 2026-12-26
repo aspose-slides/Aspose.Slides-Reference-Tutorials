@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách thay đổi kích thước slide PowerPoint thành khổ A4 bằng Aspose.Slides cho Python, đảm bảo tính toàn vẹn của nội dung với hướng dẫn từng bước."
-"title": "Thay đổi kích thước Slide PowerPoint thành A4 bằng Aspose.Slides trong Python&#58; Hướng dẫn toàn diện"
+"title": "Thay đổi kích thước Slide PowerPoint thành A4 bằng Aspose.Slides trong Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/presentation-management/resize-powerpoint-a4-aspose-slides-python/"
 "weight": 1
 ---

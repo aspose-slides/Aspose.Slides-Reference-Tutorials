@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides with Python kullanarak PowerPoint'te tablo hücrelerine görselleri sorunsuz bir şekilde nasıl entegre edeceğinizi öğrenin. Sunumlarınızı dinamik görsellerle geliştirin."
-"title": "Aspose.Slides ve Python Kullanarak PowerPoint Tablolarına Resim Ekleme&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ve Python Kullanarak PowerPoint Tablolarına Resim Ekleme: Adım Adım Kılavuz"
 "url": "/tr/python-net/tables/add-images-tables-aspose-slides-python/"
 "weight": 1
 ---

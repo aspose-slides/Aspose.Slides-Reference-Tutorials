@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將 Excel 儲存格值作為動態標籤整合到 PowerPoint 圖表中。透過逐步指導來增強您的簡報效果。"
-"title": "Aspose.Slides for .NET&#58; PowerPoint 圖表中的 Excel 儲存格標籤 |逐步指南"
+"title": "Aspose.Slides for .NET: PowerPoint 圖表中的 Excel 儲存格標籤 |逐步指南"
 "url": "/zh-hant/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

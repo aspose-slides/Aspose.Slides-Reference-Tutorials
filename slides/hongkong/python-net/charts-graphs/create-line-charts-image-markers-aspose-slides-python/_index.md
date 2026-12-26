@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 在 PowerPoint 簡報中建立和自訂帶有圖像標記的折線圖。輕鬆提升您的資料視覺化技能。"
-"title": "使用 Aspose.Slides for Python 建立帶有圖像標記的折線圖&#58;逐步指南"
+"title": "使用 Aspose.Slides for Python 建立帶有圖像標記的折線圖:逐步指南"
 "url": "/zh-hant/python-net/charts-graphs/create-line-charts-image-markers-aspose-slides-python/"
 "weight": 1
 ---

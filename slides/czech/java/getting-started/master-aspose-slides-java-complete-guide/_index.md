@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se, jak ovládat Aspose.Slides pro Javu, od vytváření prezentací až po přidávání obrázků a tvarů. Ideální pro vývojáře v Javě, kteří hledají robustní řešení pro správu prezentací."
-"title": "Aspose.Slides pro Javu&#58; Zvládnutí tvorby prezentací a správy snímků v aplikacích Java"
+"title": "Aspose.Slides pro Javu: Zvládnutí tvorby prezentací a správy snímků v aplikacích Java"
 "url": "/cs/java/getting-started/master-aspose-slides-java-complete-guide/"
 "weight": 1
 ---

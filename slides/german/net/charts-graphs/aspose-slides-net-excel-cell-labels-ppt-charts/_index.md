@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie mit Aspose.Slides für .NET Excel-Zellenwerte als dynamische Beschriftungen in PowerPoint-Diagramme integrieren. Optimieren Sie Ihre Präsentationen mit einer Schritt-für-Schritt-Anleitung."
-"title": "Aspose.Slides für .NET&#58; Excel-Zellenbeschriftungen in PowerPoint-Diagrammen | Schritt-für-Schritt-Anleitung"
+"title": "Aspose.Slides für .NET: Excel-Zellenbeschriftungen in PowerPoint-Diagrammen | Schritt-für-Schritt-Anleitung"
 "url": "/de/net/charts-graphs/aspose-slides-net-excel-cell-labels-ppt-charts/"
 "weight": 1
 ---

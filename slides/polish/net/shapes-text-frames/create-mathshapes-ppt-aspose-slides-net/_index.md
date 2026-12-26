@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak integrować złożone równania matematyczne w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym kompleksowym przewodnikiem, aby ulepszyć swoje slajdy."
-"title": "Tworzenie kształtów matematycznych w programie PowerPoint za pomocą Aspose.Slides .NET&#58; Przewodnik krok po kroku"
+"title": "Tworzenie kształtów matematycznych w programie PowerPoint za pomocą Aspose.Slides .NET: Przewodnik krok po kroku"
 "url": "/pl/net/shapes-text-frames/create-mathshapes-ppt-aspose-slides-net/"
 "weight": 1
 ---

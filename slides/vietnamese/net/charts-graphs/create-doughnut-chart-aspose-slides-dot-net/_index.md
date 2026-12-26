@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ hình tròn dễ dàng trong bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Nâng cao bài thuyết trình dữ liệu trực quan của bạn với hướng dẫn toàn diện này."
-"title": "Cách tạo biểu đồ hình bánh rán trong PowerPoint bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Cách tạo biểu đồ hình bánh rán trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/create-doughnut-chart-aspose-slides-dot-net/"
 "weight": 1
 ---

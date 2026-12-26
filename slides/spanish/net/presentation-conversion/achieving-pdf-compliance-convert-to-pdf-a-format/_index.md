@@ -1,6 +1,6 @@
 ---
 "description": "Aprenda a cumplir con los requisitos de PDF convirtiendo presentaciones de PowerPoint al formato PDF/A con Aspose.Slides para .NET. Garantice la longevidad y la accesibilidad de los documentos."
-"linktitle": "Conseguir la conformidad con PDF&#58; Convertir al formato PDF/A"
+"linktitle": "Conseguir la conformidad con PDF: Convertir al formato PDF/A"
 "second_title": "API de procesamiento de PowerPoint Aspose.Slides .NET"
 "title": "Convierte PowerPoint a PDF/A con Aspose.Slides para .NET"
 "url": "/es/net/presentation-conversion/achieving-pdf-compliance-convert-to-pdf-a-format/"

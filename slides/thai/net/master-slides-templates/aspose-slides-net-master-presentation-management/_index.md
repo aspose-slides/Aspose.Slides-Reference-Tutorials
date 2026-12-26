@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการจัดการการนำเสนอ PowerPoint อัตโนมัติโดยใช้ Aspose.Slides สำหรับ .NET คู่มือนี้ครอบคลุมถึงการโหลด การแก้ไข และการบันทึกการนำเสนออย่างมีประสิทธิภาพ"
-"title": "คู่มือครอบคลุมสำหรับการจัดการการนำเสนอด้วย Aspose.Slides .NET&#58; การโหลดและการบันทึกสไลด์"
+"title": "คู่มือครอบคลุมสำหรับการจัดการการนำเสนอด้วย Aspose.Slides .NET: การโหลดและการบันทึกสไลด์"
 "url": "/th/net/master-slides-templates/aspose-slides-net-master-presentation-management/"
 "weight": 1
 ---

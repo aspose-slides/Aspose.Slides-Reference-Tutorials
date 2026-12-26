@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET ile metin bölümü koordinatlarını alarak PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz kurulum, uygulama ve pratik uygulamaları kapsar."
-"title": "Aspose.Slides .NET&#58; Kullanarak Metin Bölümü Koordinatlarını Nasıl Alırsınız? Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides .NET: Kullanarak Metin Bölümü Koordinatlarını Nasıl Alırsınız? Kapsamlı Bir Kılavuz"
 "url": "/tr/net/shapes-text-frames/retrieve-text-coordinates-aspose-slides-net/"
 "weight": 1
 ---

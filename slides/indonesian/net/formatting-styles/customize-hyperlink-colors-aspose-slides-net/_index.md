@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyesuaikan warna hyperlink di PowerPoint menggunakan Aspose.Slides for .NET. Sempurnakan presentasi Anda dengan tautan yang menarik dan dapat diklik."
-"title": "Kuasai Aspose.Slides untuk .NET&#58; Sesuaikan Warna Hyperlink di PowerPoint"
+"title": "Kuasai Aspose.Slides untuk .NET: Sesuaikan Warna Hyperlink di PowerPoint"
 "url": "/id/net/formatting-styles/customize-hyperlink-colors-aspose-slides-net/"
 "weight": 1
 ---

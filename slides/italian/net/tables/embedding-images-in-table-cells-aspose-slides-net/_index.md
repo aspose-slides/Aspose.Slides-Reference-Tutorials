@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come incorporare perfettamente le immagini nelle celle delle tabelle nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Migliora le tue diapositive con questo semplice tutorial."
-"title": "Come incorporare immagini nelle celle di una tabella di PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida passo passo"
+"title": "Come incorporare immagini nelle celle di una tabella di PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo"
 "url": "/it/net/tables/embedding-images-in-table-cells-aspose-slides-net/"
 "weight": 1
 ---

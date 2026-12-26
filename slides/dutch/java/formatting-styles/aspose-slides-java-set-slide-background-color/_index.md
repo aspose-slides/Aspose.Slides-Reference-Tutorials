@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u achtergrondkleuren voor dia's in PowerPoint-presentaties instelt met Aspose.Slides voor Java. Automatiseer presentatieontwerp eenvoudig en efficiënt."
-"title": "Achtergrondkleur van dia's instellen met Aspose.Slides Java&#58; een uitgebreide handleiding"
+"title": "Achtergrondkleur van dia's instellen met Aspose.Slides Java: een uitgebreide handleiding"
 "url": "/nl/java/formatting-styles/aspose-slides-java-set-slide-background-color/"
 "weight": 1
 ---

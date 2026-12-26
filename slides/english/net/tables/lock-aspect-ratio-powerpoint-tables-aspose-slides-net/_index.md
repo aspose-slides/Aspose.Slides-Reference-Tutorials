@@ -1,5 +1,5 @@
 ---
-title: "Lock Aspect Ratio in PowerPoint Tables Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Lock Aspect Ratio in PowerPoint Tables Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to lock or unlock the aspect ratio of table shapes in PowerPoint presentations using Aspose.Slides for .NET, ensuring consistent design across your slides."
 date: "2025-04-16"
 weight: 1

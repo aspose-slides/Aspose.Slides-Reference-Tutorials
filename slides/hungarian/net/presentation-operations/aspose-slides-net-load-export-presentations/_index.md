@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tanuld meg az Aspose.Slides for .NET használatát prezentációk egyéni betűtípusokkal történő kezeléséhez, miniatűrök létrehozásához és PDF/XPS formátumba exportálásához. Ideális a platformok közötti konzisztencia biztosításához."
-"title": "Aspose.Slides .NET mesterképzés&#58; Hatékonyan tölthet be és exportálhat prezentációkat egyéni betűtípusokkal"
+"title": "Aspose.Slides .NET mesterképzés: Hatékonyan tölthet be és exportálhat prezentációkat egyéni betűtípusokkal"
 "url": "/hu/net/presentation-operations/aspose-slides-net-load-export-presentations/"
 "weight": 1
 ---

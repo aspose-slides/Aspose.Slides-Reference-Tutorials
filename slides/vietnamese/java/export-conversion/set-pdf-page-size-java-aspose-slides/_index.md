@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách thiết lập kích thước trang PDF tùy chỉnh cho bài thuyết trình bằng Aspose.Slides for Java. Đảm bảo tài liệu của bạn đáp ứng các yêu cầu định dạng cụ thể với hướng dẫn từng bước này."
-"title": "Thiết lập kích thước trang PDF trong Java bằng Aspose.Slides&#58; Hướng dẫn đầy đủ"
+"title": "Thiết lập kích thước trang PDF trong Java bằng Aspose.Slides: Hướng dẫn đầy đủ"
 "url": "/vi/java/export-conversion/set-pdf-page-size-java-aspose-slides/"
 "weight": 1
 ---

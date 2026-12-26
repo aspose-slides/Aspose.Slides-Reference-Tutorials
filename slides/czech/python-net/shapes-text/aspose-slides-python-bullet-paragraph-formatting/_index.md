@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Naučte se, jak používat Aspose.Slides pro Python k vylepšení vašich prezentací pomocí přesného odsazení odrážek a formátování odstavců. Zvyšte profesionalitu svých slidů ještě dnes."
-"title": "Zvládněte Aspose.Slides v Pythonu&#58; Vylepšete snímky pomocí odsazení odrážek a formátování odstavců"
+"title": "Zvládněte Aspose.Slides v Pythonu: Vylepšete snímky pomocí odsazení odrážek a formátování odstavců"
 "url": "/cs/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u dia's in uw presentaties efficiënt kunt openen en bewerken met behulp van Aspose.Slides voor Java. Stroomlijn uw workflow met deze gedetailleerde handleiding."
-"title": "Toegang tot dia's via index met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Toegang tot dia's via index met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/slide-management/access-slide-by-index-aspose-slides-java/"
 "weight": 1
 ---

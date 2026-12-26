@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java का उपयोग करके SVG छवियों को संपादन योग्य आकृतियों में परिवर्तित करना सीखें। कोड उदाहरणों और अनुकूलन युक्तियों के साथ चरण-दर-चरण सीखें।"
-"title": "Aspose.Slides Java में SVG को आकृतियों में बदलें&#58; एक संपूर्ण गाइड"
+"title": "Aspose.Slides Java में SVG को आकृतियों में बदलें: एक संपूर्ण गाइड"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-svg-to-shapes-conversion/"
 "weight": 1
 ---

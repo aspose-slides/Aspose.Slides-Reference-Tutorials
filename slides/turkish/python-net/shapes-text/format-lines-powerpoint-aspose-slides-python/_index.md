@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki satırları nasıl biçimlendireceğinizi öğrenin. Özelleştirilebilir satır stilleriyle slaytlarınızın görsel çekiciliğini artırın."
-"title": "Aspose.Slides for Python ile PowerPoint'te Satır Biçimlendirmede Ustalaşma&#58; Eksiksiz Bir Kılavuz"
+"title": "Aspose.Slides for Python ile PowerPoint'te Satır Biçimlendirmede Ustalaşma: Eksiksiz Bir Kılavuz"
 "url": "/tr/python-net/shapes-text/format-lines-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

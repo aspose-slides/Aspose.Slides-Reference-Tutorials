@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides kullanarak şekiller, metin ve animasyonlar ekleyerek PowerPoint sunumlarını Python ile nasıl otomatikleştireceğinizi öğrenin. Sunum becerilerinizi zahmetsizce geliştirin."
-"title": "Aspose.Slides Kullanarak Python&#58; Şekilleri ve Animasyonları ile PowerPoint'i Otomatikleştirin"
+"title": "Aspose.Slides Kullanarak Python: Şekilleri ve Animasyonları ile PowerPoint'i Otomatikleştirin"
 "url": "/tr/python-net/animations-transitions/powerpoint-automation-python-aspose-slides/"
 "weight": 1
 ---

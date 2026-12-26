@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách chuyển đổi giữa các định dạng tệp FODP và PPTX một cách dễ dàng bằng Aspose.Slides cho .NET. Hoàn hảo cho các nhà phát triển và chuyên gia đang tìm kiếm các giải pháp quản lý bản trình bày hiệu quả."
-"title": "Chuyển đổi FODP sang PPTX và ngược lại bằng Aspose.Slides cho .NET&#58; Hướng dẫn toàn diện"
+"title": "Chuyển đổi FODP sang PPTX và ngược lại bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/presentation-operations/convert-fodp-to-pptx-back-aspose-slides/"
 "weight": 1
 ---

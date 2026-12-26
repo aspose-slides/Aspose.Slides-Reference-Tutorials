@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u op efficiënte wijze ingesloten video's uit PowerPoint-presentaties kunt extraheren met Aspose.Slides voor .NET met deze uitgebreide, stapsgewijze handleiding."
-"title": "Hoe u ingesloten video's uit PowerPoint kunt extraheren met Aspose.Slides voor .NET&#58; een stapsgewijze handleiding"
+"title": "Hoe u ingesloten video's uit PowerPoint kunt extraheren met Aspose.Slides voor .NET: een stapsgewijze handleiding"
 "url": "/nl/net/images-multimedia/extract-embedded-videos-aspose-slides-net/"
 "weight": 1
 ---

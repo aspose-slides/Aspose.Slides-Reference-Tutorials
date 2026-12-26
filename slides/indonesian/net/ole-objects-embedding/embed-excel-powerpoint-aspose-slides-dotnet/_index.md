@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menyematkan dan menyesuaikan lembar kerja Excel sebagai objek OLE interaktif di PowerPoint menggunakan Aspose.Slides for .NET. Sempurnakan presentasi Anda dengan konten yang dinamis."
-"title": "Sematkan Excel di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap untuk Bingkai Objek OLE"
+"title": "Sematkan Excel di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap untuk Bingkai Objek OLE"
 "url": "/id/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

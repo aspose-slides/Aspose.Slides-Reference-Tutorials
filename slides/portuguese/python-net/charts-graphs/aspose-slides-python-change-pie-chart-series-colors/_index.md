@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aprenda a personalizar as cores das séries de gráficos de pizza em Python com Aspose.Slides. Aprimore suas habilidades de visualização de dados e destaque suas apresentações."
-"title": "Como alterar as cores de uma série de gráficos de pizza em Python usando Aspose.Slides&#58; um guia passo a passo"
+"title": "Como alterar as cores de uma série de gráficos de pizza em Python usando Aspose.Slides: um guia passo a passo"
 "url": "/pt/python-net/charts-graphs/aspose-slides-python-change-pie-chart-series-colors/"
 "weight": 1
 ---

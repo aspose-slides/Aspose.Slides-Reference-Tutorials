@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 테이블 조작을 자동화하는 방법을 알아보세요. 여기에는 설정, 액세스 및 수정 기술이 포함됩니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 표 조작 자동화&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 표 조작 자동화: 종합 가이드"
 "url": "/ko/net/tables/master-powerpoint-table-manipulation-aspose-slides-net/"
 "weight": 1
 ---

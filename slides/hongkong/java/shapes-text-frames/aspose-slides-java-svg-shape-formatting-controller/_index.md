@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides 在 Java 中實作自訂 SVG 形狀格式，以便精確控制演示設計。使用本綜合指南增強您的 Java 應用程式。"
-"title": "使用 Aspose.Slides 在 Java 中自訂 SVG 形狀格式&#58;完整指南"
+"title": "使用 Aspose.Slides 在 Java 中自訂 SVG 形狀格式:完整指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-svg-shape-formatting-controller/"
 "weight": 1
 ---

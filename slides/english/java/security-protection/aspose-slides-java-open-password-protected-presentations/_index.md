@@ -1,5 +1,5 @@
 ---
-title: "How to Open Password-Protected Presentations in Java with Aspose.Slides&#58; A Complete Guide"
+title: "How to Open Password-Protected Presentations in Java with Aspose.Slides: A Complete Guide"
 description: "Learn how to access password-protected presentations using Aspose.Slides for Java. This guide covers setup, implementation, and practical applications."
 date: "2025-04-17"
 weight: 1

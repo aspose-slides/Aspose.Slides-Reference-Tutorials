@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как эффективно редактировать фигуры SmartArt в презентациях PowerPoint с помощью Aspose.Slides для Java. В этом руководстве описывается простая загрузка, изменение и сохранение презентаций."
-"title": "Редактировать SmartArt в Java с помощью Aspose.Slides&#58; Подробное руководство"
+"title": "Редактировать SmartArt в Java с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/java/smart-art-diagrams/edit-smartart-java-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak dodawać dynamiczne wykresy i niestandardowe formuły w programie PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje tworzenie, dostosowywanie i zapisywanie prezentacji za pomocą języka C#."
-"title": "Aspose.Slides .NET&#58; Jak dodawać dynamiczne wykresy i formuły w programie PowerPoint"
+"title": "Aspose.Slides .NET: Jak dodawać dynamiczne wykresy i formuły w programie PowerPoint"
 "url": "/pl/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

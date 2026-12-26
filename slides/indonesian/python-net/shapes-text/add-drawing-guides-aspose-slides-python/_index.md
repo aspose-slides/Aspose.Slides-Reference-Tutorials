@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menambahkan panduan gambar vertikal dan horizontal di PowerPoint menggunakan Aspose.Slides dengan Python. Sempurnakan desain presentasi Anda dengan penyelarasan yang tepat."
-"title": "Menambahkan Panduan Menggambar di PowerPoint Menggunakan Aspose.Slides & Python&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Panduan Menggambar di PowerPoint Menggunakan Aspose.Slides & Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/shapes-text/add-drawing-guides-aspose-slides-python/"
 "weight": 1
 ---

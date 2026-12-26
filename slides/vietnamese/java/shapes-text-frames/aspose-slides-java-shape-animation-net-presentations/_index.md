@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tạo và hoạt hình hóa hình dạng trong bài thuyết trình .NET bằng Aspose.Slides for Java. Hướng dẫn này bao gồm mọi thứ từ thiết lập đến hoạt hình nâng cao."
-"title": "Làm chủ Aspose.Slides cho Java&#58; Tạo và hoạt hình hóa hình dạng trong bài thuyết trình .NET"
+"title": "Làm chủ Aspose.Slides cho Java: Tạo và hoạt hình hóa hình dạng trong bài thuyết trình .NET"
 "url": "/vi/java/shapes-text-frames/aspose-slides-java-shape-animation-net-presentations/"
 "weight": 1
 ---

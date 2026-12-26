@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как автоматизировать форматирование PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает создание каталогов, форматирование текста и практические приложения."
-"title": "Автоматизируйте форматирование PowerPoint с помощью Aspose.Slides .NET&#58; Пошаговое руководство"
+"title": "Автоматизируйте форматирование PowerPoint с помощью Aspose.Slides .NET: Пошаговое руководство"
 "url": "/ru/net/formatting-styles/automate-ppt-formatting-asposeslides-net/"
 "weight": 1
 ---

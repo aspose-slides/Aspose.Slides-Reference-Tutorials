@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "了解如何使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為自訂 PDF，包括設定 JPEG 品質和合規等級。"
-"title": "使用 Aspose.Slides for Java&#58; 將 PPTX 轉換為自訂 PDF完整指南"
+"title": "使用 Aspose.Slides for Java: 將 PPTX 轉換為自訂 PDF完整指南"
 "url": "/zh-hant/java/export-conversion/convert-pptx-to-pdf-custom-options-aspose-java/"
 "weight": 1
 ---

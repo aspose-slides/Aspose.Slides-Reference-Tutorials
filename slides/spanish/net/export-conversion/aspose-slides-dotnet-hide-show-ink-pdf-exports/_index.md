@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a controlar las anotaciones de tinta durante las exportaciones de PDF con Aspose.Slides para .NET. Domine la función de ocultar/mostrar objetos de tinta y la configuración de ROP."
-"title": "Aspose.Slides .NET&#58; Cómo ocultar o mostrar anotaciones de tinta en exportaciones PDF"
+"title": "Aspose.Slides .NET: Cómo ocultar o mostrar anotaciones de tinta en exportaciones PDF"
 "url": "/es/net/export-conversion/aspose-slides-dotnet-hide-show-ink-pdf-exports/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Lär dig hur du lägger till platshållare för innehåll, diagram, tabeller och text till Java-bilder med hjälp av Aspose.Slides. Den här guiden behandlar installation, kodexempel och bästa praxis."
-"title": "Lägg till platshållare till Java-bilder med Aspose.Slides &#56; En omfattande guide för utvecklare"
+"title": "Lägg till platshållare till Java-bilder med Aspose.Slides: En omfattande guide för utvecklare"
 "url": "/sv/java/shapes-text-frames/aspose-slides-java-add-placeholders/"
 "weight": 1
 ---

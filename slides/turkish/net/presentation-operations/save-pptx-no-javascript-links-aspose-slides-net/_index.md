@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak JavaScript köprü metinleri olmadan PowerPoint sunumlarını güvenli bir şekilde nasıl kaydedeceğinizi öğrenin ve güvenli belge paylaşımını garantileyin."
-"title": "Güvenli PowerPoint Sunumları&#58; Aspose.Slides for .NET ile JavaScript Bağlantılarını Kaldırma"
+"title": "Güvenli PowerPoint Sunumları: Aspose.Slides for .NET ile JavaScript Bağlantılarını Kaldırma"
 "url": "/tr/net/presentation-operations/save-pptx-no-javascript-links-aspose-slides-net/"
 "weight": 1
 ---

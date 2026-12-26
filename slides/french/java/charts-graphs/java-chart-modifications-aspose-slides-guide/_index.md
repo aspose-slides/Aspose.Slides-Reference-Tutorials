@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à modifier les graphiques de vos présentations PowerPoint avec Aspose.Slides pour Java. Ce guide couvre la configuration, la modification des données et bien plus encore."
-"title": "Maîtriser les modifications de graphiques Java &#58; un guide complet sur l'utilisation d'Aspose.Slides pour Java"
+"title": "Maîtriser les modifications de graphiques Java: un guide complet sur l'utilisation d'Aspose.Slides pour Java"
 "url": "/fr/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

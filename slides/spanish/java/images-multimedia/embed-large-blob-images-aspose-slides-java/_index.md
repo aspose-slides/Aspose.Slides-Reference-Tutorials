@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a incrustar eficientemente imágenes grandes en presentaciones usando Aspose.Slides para Java, optimizando el uso de memoria y mejorando la calidad de la presentación."
-"title": "Incrustar imágenes grandes en presentaciones con Aspose.Slides para Java&#58; una guía completa"
+"title": "Incrustar imágenes grandes en presentaciones con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/images-multimedia/embed-large-blob-images-aspose-slides-java/"
 "weight": 1
 ---

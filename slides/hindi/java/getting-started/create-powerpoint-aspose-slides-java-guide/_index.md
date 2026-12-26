@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके गतिशील प्रस्तुतियाँ बनाना सीखें। यह मार्गदर्शिका सेटअप, स्लाइड अनुकूलन और PPTX प्रारूप में सहेजने को कवर करती है।"
-"title": "Aspose.Slides for Java के साथ पावरपॉइंट निर्माण में महारत हासिल करें&#58; एक चरण-दर-चरण मार्गदर्शिका"
+"title": "Aspose.Slides for Java के साथ पावरपॉइंट निर्माण में महारत हासिल करें: एक चरण-दर-चरण मार्गदर्शिका"
 "url": "/hi/java/getting-started/create-powerpoint-aspose-slides-java-guide/"
 "weight": 1
 ---

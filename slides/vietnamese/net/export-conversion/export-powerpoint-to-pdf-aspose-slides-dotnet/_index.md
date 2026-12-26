@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xuất bản trình bày PowerPoint dưới dạng PDF tuân thủ bằng Aspose.Slides cho .NET. Đảm bảo tính toàn vẹn và khả năng truy cập của tài liệu trên nhiều nền tảng."
-"title": "Xuất PowerPoint sang PDF bằng Aspose.Slides cho .NET&#58; Hướng dẫn tuân thủ toàn diện"
+"title": "Xuất PowerPoint sang PDF bằng Aspose.Slides cho .NET: Hướng dẫn tuân thủ toàn diện"
 "url": "/vi/net/export-conversion/export-powerpoint-to-pdf-aspose-slides-dotnet/"
 "weight": 1
 ---

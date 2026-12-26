@@ -1,5 +1,5 @@
 ---
-title: "Control Ink in PDF Exports Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Control Ink in PDF Exports Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to manage ink options during PDF exports with Aspose.Slides for Python. This guide covers hiding and displaying annotations, optimizing rendering settings, and practical applications."
 date: "2025-04-23"
 weight: 1

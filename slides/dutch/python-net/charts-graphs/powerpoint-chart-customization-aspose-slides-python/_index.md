@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe je PowerPoint-grafieken kunt automatiseren en aanpassen met Aspose.Slides voor Python. Verbeter je presentaties met gedetailleerde stappen voor het maken van grafieken, het aanpassen van datapunten en meer."
-"title": "Beheers het aanpassen van PowerPoint-grafieken met Aspose.Slides voor Python&#58; uw stapsgewijze handleiding"
+"title": "Beheers het aanpassen van PowerPoint-grafieken met Aspose.Slides voor Python: uw stapsgewijze handleiding"
 "url": "/nl/python-net/charts-graphs/powerpoint-chart-customization-aspose-slides-python/"
 "weight": 1
 ---

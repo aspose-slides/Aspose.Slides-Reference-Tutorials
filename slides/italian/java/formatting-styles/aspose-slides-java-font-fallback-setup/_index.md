@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Scopri come implementare regole di fallback personalizzate per i font in Aspose.Slides per Java, assicurando un rendering del testo fluido nelle presentazioni con diversi set di caratteri."
-"title": "Padroneggiare il fallback dei font in Aspose.Slides Java&#58; una guida passo passo"
+"title": "Padroneggiare il fallback dei font in Aspose.Slides Java: una guida passo passo"
 "url": "/it/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

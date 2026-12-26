@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Erfahren Sie, wie Sie Diagrammtitel, Achsen, Legenden und Rasterlinien mit Aspose.Slides für .NET ausblenden. Passen Sie das Erscheinungsbild von Serien mit Markierungen und Linienstilen an."
-"title": "Master-Diagrammanpassung in Aspose.Slides .NET&#58; Ausblenden und Verbessern von Diagrammelementen"
+"title": "Master-Diagrammanpassung in Aspose.Slides .NET: Ausblenden und Verbessern von Diagrammelementen"
 "url": "/de/net/charts-graphs/master-chart-customization-aspose-slides-net/"
 "weight": 1
 ---

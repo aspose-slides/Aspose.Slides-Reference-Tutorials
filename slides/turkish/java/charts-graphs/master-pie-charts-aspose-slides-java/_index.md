@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java kullanarak özelleştirilmiş etiketlerle dinamik pasta grafikleri oluşturmayı öğrenin. Adım adım kılavuzumuzla sunum becerilerinizi geliştirin."
-"title": "Aspose.Slides&#58;ı Kullanarak Java'da Pasta Grafiklerinde Ustalaşın Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Java'da Pasta Grafiklerinde Ustalaşın Kapsamlı Bir Kılavuz"
 "url": "/tr/java/charts-graphs/master-pie-charts-aspose-slides-java/"
 "weight": 1
 ---

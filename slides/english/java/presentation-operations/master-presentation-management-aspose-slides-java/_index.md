@@ -1,5 +1,5 @@
 ---
-title: "Master Presentation Management in Java with Aspose.Slides&#58; A Complete Guide"
+title: "Master Presentation Management in Java with Aspose.Slides: A Complete Guide"
 description: "Learn how to efficiently manage PowerPoint presentations using Aspose.Slides for Java, from loading files and configuring save options to clearing slides and saving presentations."
 date: "2025-04-17"
 weight: 1

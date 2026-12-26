@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Ulepsz swoje tabele PowerPoint za pomocą Aspose.Slides dla Java. Naucz się programowo ustawiać wysokość czcionek, wyrównanie tekstu i typy pionowe."
-"title": "Aspose.Slides Java&#58; Formatowanie komórek tabeli głównej w programie PowerPoint"
+"title": "Aspose.Slides Java: Formatowanie komórek tabeli głównej w programie PowerPoint"
 "url": "/pl/java/tables/aspose-slides-java-table-cell-formatting/"
 "weight": 1
 ---

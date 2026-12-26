@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à connecter et ajouter des formes dynamiquement avec Aspose.Slides pour .NET. Améliorez vos présentations grâce à des connexions de formes précises."
-"title": "Connexion de formes dans Aspose.Slides .NET &#58; Techniques de présentation dynamique"
+"title": "Connexion de formes dans Aspose.Slides .NET: Techniques de présentation dynamique"
 "url": "/fr/net/shapes-text-frames/dynamic-presentations-aspose-slides-net-connect-shapes/"
 "weight": 1
 ---

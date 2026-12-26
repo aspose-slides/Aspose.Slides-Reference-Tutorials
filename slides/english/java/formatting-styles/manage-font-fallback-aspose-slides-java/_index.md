@@ -1,5 +1,5 @@
 ---
-title: "Manage Font Fall-Back in Java Using Aspose.Slides&#58; A Complete Guide"
+title: "Manage Font Fall-Back in Java Using Aspose.Slides: A Complete Guide"
 description: "Learn how to manage font fall-back rules in Java with Aspose.Slides for consistent presentation appearance across platforms. This guide covers setup, rule creation, and practical applications."
 date: "2025-04-18"
 weight: 1

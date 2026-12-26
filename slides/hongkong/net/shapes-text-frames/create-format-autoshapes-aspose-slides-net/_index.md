@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "了解如何使用 Aspose.Slides for .NET 在 PowerPoint 簡報中建立和格式化自選圖形。本指南涵蓋添加形狀、格式化文字和實際應用。"
-"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中建立和格式化自選圖形&#58;逐步指南"
+"title": "使用 Aspose.Slides for .NET 在 PowerPoint 中建立和格式化自選圖形:逐步指南"
 "url": "/zh-hant/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u SmartArt-afbeeldingen kunt maken en aanpassen met Aspose.Slides voor Java. Deze handleiding behandelt het instellen, aanpassen en opslaan van uw presentaties."
-"title": "Master Aspose.Slides Java&#58; SmartArt in presentaties maken en aanpassen"
+"title": "Master Aspose.Slides Java: SmartArt in presentaties maken en aanpassen"
 "url": "/nl/java/smart-art-diagrams/aspose-slides-java-smartart-tutorial/"
 "weight": 1
 ---

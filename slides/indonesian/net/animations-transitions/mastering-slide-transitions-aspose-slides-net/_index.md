@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara menerapkan transisi slide dinamis secara terprogram dalam presentasi PowerPoint menggunakan Aspose.Slides untuk .NET, meningkatkan daya tarik visual dan konsistensi."
-"title": "Menguasai Transisi Slide di PowerPoint dengan Aspose.Slides .NET&#58; Panduan Lengkap"
+"title": "Menguasai Transisi Slide di PowerPoint dengan Aspose.Slides .NET: Panduan Lengkap"
 "url": "/id/net/animations-transitions/mastering-slide-transitions-aspose-slides-net/"
 "weight": 1
 ---

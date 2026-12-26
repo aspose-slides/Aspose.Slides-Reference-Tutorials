@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a criar gráficos de rosca dinâmicos usando o Aspose.Slides para .NET. Siga este guia para obter instruções passo a passo, incluindo configuração e recursos avançados."
-"title": "Guia passo a passo&#58; como criar um gráfico de rosca com Aspose.Slides .NET | Gráficos e tabelas"
+"title": "Guia passo a passo: como criar um gráfico de rosca com Aspose.Slides .NET | Gráficos e tabelas"
 "url": "/pt/net/charts-graphs/create-doughnut-chart-aspose-slides-net/"
 "weight": 1
 ---

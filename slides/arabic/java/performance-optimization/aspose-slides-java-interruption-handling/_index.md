@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "تعلّم كيفية التعامل مع المقاطعات بسلاسة في Aspose.Slides لجافا باستخدام رموز المقاطعة. حسّن الأداء وحسّن تجربة المستخدم مع دليلنا الشامل."
-"title": "Aspose.Slides Java&#58; تنفيذ رموز المقاطعة لإدارة المهام بسلاسة"
+"title": "Aspose.Slides Java: تنفيذ رموز المقاطعة لإدارة المهام بسلاسة"
 "url": "/ar/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides .NET 編輯 PowerPoint 簡報中的 OLE 物件。本指南涵蓋擷取、修改和更新投影片中嵌入的 Excel 電子表格。"
-"title": "使用 Aspose.Slides .NET 在 PowerPoint 中編輯 OLE 物件&#58;逐步指南"
+"title": "使用 Aspose.Slides .NET 在 PowerPoint 中編輯 OLE 物件:逐步指南"
 "url": "/zh-hant/net/ole-objects-embedding/edit-ole-objects-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

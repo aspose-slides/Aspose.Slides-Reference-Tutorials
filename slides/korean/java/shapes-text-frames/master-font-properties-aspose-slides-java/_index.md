@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 글꼴 속성을 조정하는 방법을 알아보세요. 이 튜토리얼에서는 향상된 프레젠테이션 디자인을 위해 글꼴, 스타일, 색상을 변경하는 방법을 다룹니다."
-"title": "Aspose.Slides for Java를 사용하여 PPTX에서 글꼴 속성 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides for Java를 사용하여 PPTX에서 글꼴 속성 마스터하기: 종합 가이드"
 "url": "/ko/java/shapes-text-frames/master-font-properties-aspose-slides-java/"
 "weight": 1
 ---

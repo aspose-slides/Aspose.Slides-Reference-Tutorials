@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat presentasi dinamis secara terprogram menggunakan Aspose.Slides for .NET. Panduan ini mencakup penyiapan, pembuatan slide, dan pemformatan tingkat lanjut."
-"title": "Menguasai Pembuatan Slide di .NET dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Menguasai Pembuatan Slide di .NET dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/net/slide-management/mastering-slide-creation-net-aspose-slides/"
 "weight": 1
 ---

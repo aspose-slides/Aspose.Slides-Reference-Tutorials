@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan memvalidasi diagram area di PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup penyiapan, penerapan, dan aplikasi praktis."
-"title": "Membuat Bagan Area di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Membuat Bagan Area di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/charts-graphs/create-area-chart-ppt-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

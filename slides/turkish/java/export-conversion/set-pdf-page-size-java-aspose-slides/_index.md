@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java kullanarak sunumlar için özel PDF sayfa boyutlarının nasıl ayarlanacağını öğrenin. Bu adım adım kılavuzla belgelerinizin belirli biçimlendirme gereksinimlerini karşıladığından emin olun."
-"title": "Aspose.Slides&#58;ı Kullanarak Java'da PDF Sayfa Boyutunu Ayarlama Tam Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Java'da PDF Sayfa Boyutunu Ayarlama Tam Bir Kılavuz"
 "url": "/tr/java/export-conversion/set-pdf-page-size-java-aspose-slides/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Python'daki Aspose.Slides kütüphanesini kullanarak PowerPoint sunumlarında slayt kaldırmayı otomatikleştirmeyi öğrenin. Düzenleme sürecinizi verimli bir şekilde kolaylaştırın."
-"title": "Aspose.Slides ile PowerPoint Slayt Kaldırmayı Python&#58;da Otomatikleştirin&#58; Adım Adım Kılavuz"
+"title": "Aspose.Slides ile PowerPoint Slayt Kaldırmayı Python:da Otomatikleştirin: Adım Adım Kılavuz"
 "url": "/tr/python-net/slide-operations/powerpoint-automation-remove-slides-aspose-python/"
 "weight": 1
 ---

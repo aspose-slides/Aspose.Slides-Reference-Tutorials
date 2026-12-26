@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ trong bài thuyết trình Java bằng Aspose.Slides. Hướng dẫn này bao gồm mọi thứ từ thiết lập môi trường đến lưu bài thuyết trình của bạn."
-"title": "Tạo biểu đồ chính trong Java với Aspose.Slides&#58; Hướng dẫn toàn diện cho nhà phát triển"
+"title": "Tạo biểu đồ chính trong Java với Aspose.Slides: Hướng dẫn toàn diện cho nhà phát triển"
 "url": "/vi/java/charts-graphs/java-aspose-slides-chart-creation/"
 "weight": 1
 ---

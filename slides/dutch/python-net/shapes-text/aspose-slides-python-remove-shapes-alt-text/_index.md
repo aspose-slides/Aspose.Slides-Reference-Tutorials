@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je dynamisch vormen uit PowerPoint-dia's verwijdert met behulp van alternatieve tekst met Aspose.Slides voor Python. Stroomlijn je presentaties efficiënt."
-"title": "Vormen verwijderen met behulp van Alt-tekst met Aspose.Slides voor Python&#58; een complete gids"
+"title": "Vormen verwijderen met behulp van Alt-tekst met Aspose.Slides voor Python: een complete gids"
 "url": "/nl/python-net/shapes-text/aspose-slides-python-remove-shapes-alt-text/"
 "weight": 1
 ---

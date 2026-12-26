@@ -1,5 +1,5 @@
 ---
-title: "Excel to PowerPoint Conversion&#58; Aspose.Slides & Cells for .NET Integration"
+title: "Excel to PowerPoint Conversion: Aspose.Slides & Cells for .NET Integration"
 description: "Learn how to convert Excel spreadsheets into high-quality PowerPoint presentations using Aspose.Cells and Aspose.Slides for .NET. Streamline your data integration process today."
 date: "2025-04-16"
 weight: 1

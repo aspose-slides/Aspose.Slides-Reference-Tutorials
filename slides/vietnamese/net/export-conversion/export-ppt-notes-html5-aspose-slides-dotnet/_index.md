@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách xuất bản trình bày và ghi chú từ PowerPoint sang HTML5 bằng Aspose.Slides cho .NET. Nắm vững các bước để nâng cao khả năng truy cập trên nhiều nền tảng."
-"title": "Xuất Ghi chú PowerPoint sang HTML5 bằng Aspose.Slides cho .NET&#58; Hướng dẫn từng bước"
+"title": "Xuất Ghi chú PowerPoint sang HTML5 bằng Aspose.Slides cho .NET: Hướng dẫn từng bước"
 "url": "/vi/net/export-conversion/export-ppt-notes-html5-aspose-slides-dotnet/"
 "weight": 1
 ---

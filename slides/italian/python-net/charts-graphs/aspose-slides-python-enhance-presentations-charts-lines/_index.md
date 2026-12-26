@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come migliorare le tue presentazioni PowerPoint con grafici e linee personalizzate utilizzando Aspose.Slides per Python. Segui questa guida passo passo per migliorare efficacemente le tue presentazioni."
-"title": "Migliora le presentazioni di PowerPoint&#58; aggiungi grafici e linee personalizzate utilizzando Aspose.Slides Python"
+"title": "Migliora le presentazioni di PowerPoint: aggiungi grafici e linee personalizzate utilizzando Aspose.Slides Python"
 "url": "/it/python-net/charts-graphs/aspose-slides-python-enhance-presentations-charts-lines/"
 "weight": 1
 ---

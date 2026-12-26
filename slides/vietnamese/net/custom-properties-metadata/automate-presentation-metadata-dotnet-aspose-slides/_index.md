@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tự động cập nhật siêu dữ liệu trong bản trình bày PowerPoint bằng .NET và Aspose.Slides. Hợp lý hóa quy trình làm việc của bạn với các thuộc tính tài liệu nhất quán."
-"title": "Tự động hóa siêu dữ liệu PowerPoint với .NET & Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Tự động hóa siêu dữ liệu PowerPoint với .NET & Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/net/custom-properties-metadata/automate-presentation-metadata-dotnet-aspose-slides/"
 "weight": 1
 ---

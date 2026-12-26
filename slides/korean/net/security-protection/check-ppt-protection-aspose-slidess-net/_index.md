@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 보호를 확인하는 방법을 알아보세요. PPT 파일의 쓰기 및 열기 보호를 효율적으로 확인하는 방법을 알아보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PPT 보호 확인하기&#58; 종합 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PPT 보호 확인하기: 종합 가이드"
 "url": "/ko/net/security-protection/check-ppt-protection-aspose-slidess-net/"
 "weight": 1
 ---

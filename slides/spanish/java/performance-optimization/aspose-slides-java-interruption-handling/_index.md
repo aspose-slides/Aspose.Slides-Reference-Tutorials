@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a gestionar las interrupciones correctamente en Aspose.Slides para Java mediante tokens de interrupción. Optimice el rendimiento y mejore la experiencia del usuario con nuestra guía completa."
-"title": "Aspose.Slides Java&#58; Implementación de tokens de interrupción para una gestión de tareas eficiente"
+"title": "Aspose.Slides Java: Implementación de tokens de interrupción para una gestión de tareas eficiente"
 "url": "/es/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

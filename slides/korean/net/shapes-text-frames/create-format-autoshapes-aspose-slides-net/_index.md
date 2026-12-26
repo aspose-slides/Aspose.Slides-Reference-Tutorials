@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 자동 도형을 만들고 서식을 지정하는 방법을 알아보세요. 이 가이드에서는 도형 추가, 텍스트 서식 지정 및 실제 적용 방법을 다룹니다."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 자동 도형 만들기 및 서식 지정하기&#58; 단계별 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 자동 도형 만들기 및 서식 지정하기: 단계별 가이드"
 "url": "/ko/net/shapes-text-frames/create-format-autoshapes-aspose-slides-net/"
 "weight": 1
 ---

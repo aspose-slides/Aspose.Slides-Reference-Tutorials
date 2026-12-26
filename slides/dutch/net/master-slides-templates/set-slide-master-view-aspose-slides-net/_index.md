@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u de diamasterweergave in PowerPoint-presentaties automatisch kunt instellen met Aspose.Slides voor .NET. Stroomlijn uw workflow en zorg voor consistentie tussen dia's."
-"title": "Diamasterweergave instellen in PPTX met Aspose.Slides .NET&#58; een uitgebreide handleiding"
+"title": "Diamasterweergave instellen in PPTX met Aspose.Slides .NET: een uitgebreide handleiding"
 "url": "/nl/net/master-slides-templates/set-slide-master-view-aspose-slides-net/"
 "weight": 1
 ---

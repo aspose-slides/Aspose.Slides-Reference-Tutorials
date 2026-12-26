@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 HTML5로 프레젠테이션과 노트를 내보내는 방법을 알아보세요. 다양한 플랫폼에서 접근성을 향상시키는 방법을 익혀보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 노트를 HTML5로 내보내기&#58; 단계별 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint 노트를 HTML5로 내보내기: 단계별 가이드"
 "url": "/ko/net/export-conversion/export-ppt-notes-html5-aspose-slides-dotnet/"
 "weight": 1
 ---

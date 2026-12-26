@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как освоить манипуляцию слайдами в Java с помощью Aspose.Slides. От настройки до продвинутых методов, улучшайте свои навыки презентации без усилий."
-"title": "Aspose.Slides для Java&#58; Мастер-методы работы со слайдами"
+"title": "Aspose.Slides для Java: Мастер-методы работы со слайдами"
 "url": "/ru/java/slide-management/aspose-slides-java-slide-manipulation-tutorial/"
 "weight": 1
 ---

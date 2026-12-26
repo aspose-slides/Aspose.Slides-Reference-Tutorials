@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 차트를 자동화하고 사용자 지정하는 방법을 알아보세요. 차트 생성, 데이터 포인트 사용자 지정 등에 대한 자세한 단계를 통해 프레젠테이션을 더욱 풍성하게 만들어 보세요."
-"title": "Python용 Aspose.Slides를 활용한 PowerPoint 차트 사용자 지정 마스터하기&#58; 단계별 가이드"
+"title": "Python용 Aspose.Slides를 활용한 PowerPoint 차트 사용자 지정 마스터하기: 단계별 가이드"
 "url": "/ko/python-net/charts-graphs/powerpoint-chart-customization-aspose-slides-python/"
 "weight": 1
 ---

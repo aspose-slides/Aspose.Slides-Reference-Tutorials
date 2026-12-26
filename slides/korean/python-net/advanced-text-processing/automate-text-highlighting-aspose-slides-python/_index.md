@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션의 텍스트 강조 표시를 자동화하는 방법을 알아보세요. 이 고급 가이드를 통해 프레젠테이션 편집 프로세스를 간소화하세요."
-"title": "Aspose.Slides를 사용하여 PowerPoint에서 텍스트 강조 표시 자동화하기&#58; Python 가이드"
+"title": "Aspose.Slides를 사용하여 PowerPoint에서 텍스트 강조 표시 자동화하기: Python 가이드"
 "url": "/ko/python-net/advanced-text-processing/automate-text-highlighting-aspose-slides-python/"
 "weight": 1
 ---

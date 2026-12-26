@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET kullanarak sunumları ve notları PowerPoint'ten HTML5'e nasıl aktaracağınızı öğrenin. Platformlar arası erişilebilirliği artırma adımlarında ustalaşın."
-"title": "PowerPoint Notlarını Aspose.Slides for .NET ile HTML5'e Aktarın&#58; Adım Adım Kılavuz"
+"title": "PowerPoint Notlarını Aspose.Slides for .NET ile HTML5'e Aktarın: Adım Adım Kılavuz"
 "url": "/tr/net/export-conversion/export-ppt-notes-html5-aspose-slides-dotnet/"
 "weight": 1
 ---

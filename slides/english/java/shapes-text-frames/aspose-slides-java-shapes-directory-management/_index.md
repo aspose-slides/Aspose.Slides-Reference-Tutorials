@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Java&#58; Add Shapes & Manage Directories in Presentations"
+title: "Master Aspose.Slides Java: Add Shapes & Manage Directories in Presentations"
 description: "Learn how to add shapes and manage directories using Aspose.Slides for Java. Create presentations programmatically with ease."
 date: "2025-04-18"
 weight: 1

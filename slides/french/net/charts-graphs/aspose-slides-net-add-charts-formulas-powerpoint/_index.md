@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Découvrez comment ajouter des graphiques dynamiques et des formules personnalisées dans PowerPoint avec Aspose.Slides pour .NET. Ce guide explique comment créer, personnaliser et enregistrer des présentations avec C#."
-"title": "Aspose.Slides .NET &#58; Comment ajouter des graphiques et des formules dynamiques dans PowerPoint"
+"title": "Aspose.Slides .NET: Comment ajouter des graphiques et des formules dynamiques dans PowerPoint"
 "url": "/fr/net/charts-graphs/aspose-slides-net-add-charts-formulas-powerpoint/"
 "weight": 1
 ---

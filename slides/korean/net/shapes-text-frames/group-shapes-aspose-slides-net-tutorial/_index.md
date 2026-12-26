@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET에서 그룹 셰이프를 만들고 관리하는 방법을 배우고, 체계적인 콘텐츠로 프레젠테이션을 더욱 풍성하게 만들어 보세요. C# 및 Visual Studio를 사용하는 개발자에게 적합합니다."
-"title": "Aspose.Slides .NET에서 그룹 모양 마스터하기&#58; 포괄적인 튜토리얼"
+"title": "Aspose.Slides .NET에서 그룹 모양 마스터하기: 포괄적인 튜토리얼"
 "url": "/ko/net/shapes-text-frames/group-shapes-aspose-slides-net-tutorial/"
 "weight": 1
 ---

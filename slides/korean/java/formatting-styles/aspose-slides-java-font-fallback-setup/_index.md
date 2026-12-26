@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "다양한 문자 집합을 사용하는 프레젠테이션에서 원활한 텍스트 렌더링을 보장하는 Aspose.Slides for Java에서 사용자 정의 글꼴 대체 규칙을 구현하는 방법을 알아보세요."
-"title": "Aspose.Slides Java에서 글꼴 대체 기능 마스터하기&#58; 단계별 가이드"
+"title": "Aspose.Slides Java에서 글꼴 대체 기능 마스터하기: 단계별 가이드"
 "url": "/ko/java/formatting-styles/aspose-slides-java-font-fallback-setup/"
 "weight": 1
 ---

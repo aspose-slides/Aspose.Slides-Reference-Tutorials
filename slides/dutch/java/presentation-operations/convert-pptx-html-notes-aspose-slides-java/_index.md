@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u PowerPoint-presentaties kunt converteren naar webvriendelijke HTML-formaten met behoud van sprekersnotities met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding voor naadloze integratie."
-"title": "Converteer PPTX naar HTML met sprekersnotities met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Converteer PPTX naar HTML met sprekersnotities met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/presentation-operations/convert-pptx-html-notes-aspose-slides-java/"
 "weight": 1
 ---

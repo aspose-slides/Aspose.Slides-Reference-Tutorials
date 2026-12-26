@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 自動建立簡報。本指南介紹使用 C# 設定、新增 SmartArt 造型和儲存簡報。"
-"title": "如何使用 Aspose.Slides .NET&#58; 建立和儲存簡報逐步指南"
+"title": "如何使用 Aspose.Slides .NET: 建立和儲存簡報逐步指南"
 "url": "/zh-hant/net/getting-started/create-save-presentations-asposeslides-net/"
 "weight": 1
 ---

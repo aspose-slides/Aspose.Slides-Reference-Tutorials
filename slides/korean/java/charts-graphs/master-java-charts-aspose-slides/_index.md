@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides를 사용하여 Java 프레젠테이션에서 차트를 만들고 관리하는 방법을 알아보세요. 이 가이드에서는 효과적인 데이터 시각화를 위한 설정, 차트 생성, 데이터 관리 및 최적화 방법을 다룹니다."
-"title": "Aspose.Slides를 활용한 Java 차트 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides를 활용한 Java 차트 마스터하기: 종합 가이드"
 "url": "/ko/java/charts-graphs/master-java-charts-aspose-slides/"
 "weight": 1
 ---

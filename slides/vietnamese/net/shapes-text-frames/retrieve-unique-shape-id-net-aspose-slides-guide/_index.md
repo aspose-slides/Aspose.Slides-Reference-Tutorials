@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách lập trình để lấy ID hình dạng duy nhất trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn toàn diện này để nâng cao kỹ năng thao tác bản trình bày của bạn."
-"title": "Cách lấy ID hình dạng duy nhất trong .NET bằng Aspose.Slides&#58; Hướng dẫn từng bước"
+"title": "Cách lấy ID hình dạng duy nhất trong .NET bằng Aspose.Slides: Hướng dẫn từng bước"
 "url": "/vi/net/shapes-text-frames/retrieve-unique-shape-id-net-aspose-slides-guide/"
 "weight": 1
 ---

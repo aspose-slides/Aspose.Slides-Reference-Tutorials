@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak ustawiać i pobierać numery slajdów za pomocą Aspose.Slides dla Java. Ulepsz zarządzanie prezentacjami dzięki temu kompleksowemu przewodnikowi."
-"title": "Master Aspose.Slides dla Java&#58; Ustawianie i pobieranie numerów slajdów w prezentacjach"
+"title": "Master Aspose.Slides dla Java: Ustawianie i pobieranie numerów slajdów w prezentacjach"
 "url": "/pl/java/headers-footers-notes/aspose-slides-java-slide-numbers/"
 "weight": 1
 ---

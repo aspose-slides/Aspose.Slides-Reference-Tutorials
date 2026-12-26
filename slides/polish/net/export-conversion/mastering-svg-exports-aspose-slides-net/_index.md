@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak eksportować slajdy jako pliki SVG za pomocą Aspose.Slides dla .NET. Ten przewodnik obejmuje niestandardowe formatowanie kształtów i tekstu, optymalizację wydajności i praktyczne zastosowania."
-"title": "Opanuj eksportowanie SVG za pomocą Aspose.Slides dla .NET&#58; Przewodnik po formatowaniu kształtów i tekstu"
+"title": "Opanuj eksportowanie SVG za pomocą Aspose.Slides dla .NET: Przewodnik po formatowaniu kształtów i tekstu"
 "url": "/pl/net/export-conversion/mastering-svg-exports-aspose-slides-net/"
 "weight": 1
 ---

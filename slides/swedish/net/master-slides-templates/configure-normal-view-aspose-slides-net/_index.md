@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Lär dig hur du konfigurerar normala vyinställningar i Aspose.Slides .NET, inklusive delningsstaplar och konturikoner. Förbättra din presentationshantering med den här detaljerade guiden."
-"title": "Konfigurera normalvyn i Aspose.Slides .NET &#58; En omfattande guide för presentationer"
+"title": "Konfigurera normalvyn i Aspose.Slides .NET: En omfattande guide för presentationer"
 "url": "/sv/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

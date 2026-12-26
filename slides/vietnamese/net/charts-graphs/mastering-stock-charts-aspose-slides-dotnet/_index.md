@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo và tùy chỉnh biểu đồ chứng khoán bằng Aspose.Slides .NET với hướng dẫn toàn diện này. Nâng cao hiệu quả bài thuyết trình tài chính của bạn."
-"title": "Làm chủ biểu đồ chứng khoán trong Aspose.Slides .NET&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ biểu đồ chứng khoán trong Aspose.Slides .NET: Hướng dẫn toàn diện"
 "url": "/vi/net/charts-graphs/mastering-stock-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "เรียนรู้วิธีการเรียกค้นและจัดการสไลด์อย่างมีประสิทธิภาพโดยใช้ ID เฉพาะในงานนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ .NET"
-"title": "เข้าถึงสไลด์ตาม ID ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET&#58; คำแนะนำทีละขั้นตอน"
+"title": "เข้าถึงสไลด์ตาม ID ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คำแนะนำทีละขั้นตอน"
 "url": "/th/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

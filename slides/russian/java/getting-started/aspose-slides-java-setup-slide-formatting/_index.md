@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Узнайте, как настроить Aspose.Slides для Java для управления каталогами документов, инициализации презентаций и эффективного форматирования слайдов. Оптимизируйте процесс создания презентаций."
-"title": "Aspose.Slides Java Tutorial&#58; Настройка, форматирование слайдов и управление документами"
+"title": "Aspose.Slides Java Tutorial: Настройка, форматирование слайдов и управление документами"
 "url": "/ru/java/getting-started/aspose-slides-java-setup-slide-formatting/"
 "weight": 1
 ---

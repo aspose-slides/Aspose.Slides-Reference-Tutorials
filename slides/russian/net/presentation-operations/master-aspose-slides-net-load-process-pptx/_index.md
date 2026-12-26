@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как эффективно загружать, получать доступ и обрабатывать презентации PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает настройку, манипуляцию слайдами и расчеты направления линий."
-"title": "Освоение Aspose.Slides .NET&#58; Эффективная загрузка и обработка файлов PPTX"
+"title": "Освоение Aspose.Slides .NET: Эффективная загрузка и обработка файлов PPTX"
 "url": "/ru/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

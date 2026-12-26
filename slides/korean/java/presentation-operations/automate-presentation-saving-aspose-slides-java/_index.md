@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java를 사용하여 프레젠테이션 워크플로를 간소화하세요. 디렉터리 생성을 자동화하고 프레젠테이션을 효율적으로 저장하는 방법을 알아보세요."
-"title": "Aspose.Slides를 사용하여 Java로 프레젠테이션 저장 자동화하기&#58; 단계별 가이드"
+"title": "Aspose.Slides를 사용하여 Java로 프레젠테이션 저장 자동화하기: 단계별 가이드"
 "url": "/ko/java/presentation-operations/automate-presentation-saving-aspose-slides-java/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Enhance Presentations with Aspose.Slides for Python&#58; Mastering Chart Creation and Formatting"
+title: "Enhance Presentations with Aspose.Slides for Python: Mastering Chart Creation and Formatting"
 description: "Learn how to add, format, and customize charts in your presentations using Aspose.Slides for Python. This guide covers everything from chart titles to axis formatting."
 date: "2025-04-22"
 weight: 1

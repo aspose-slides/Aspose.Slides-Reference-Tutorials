@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je video's naadloos kunt inkorten en insluiten in PowerPoint-presentaties met de krachtige Aspose.Slides-bibliotheek voor Python. Verrijk je dia's moeiteloos met dynamische videocontent."
-"title": "Video's bijsnijden en insluiten in PowerPoint met Aspose.Slides Python&#58; een complete handleiding"
+"title": "Video's bijsnijden en insluiten in PowerPoint met Aspose.Slides Python: een complete handleiding"
 "url": "/nl/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

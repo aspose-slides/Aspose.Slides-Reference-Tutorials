@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как встраивать пользовательские шрифты в файлы HTML из презентаций PowerPoint с помощью Aspose.Slides для .NET. Обеспечьте единообразие типографики и улучшите свои веб-презентации."
-"title": "Встраивание пользовательских шрифтов в HTML с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Встраивание пользовательских шрифтов в HTML с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/export-conversion/embed-custom-fonts-html-aspose-slides-net/"
 "weight": 1
 ---

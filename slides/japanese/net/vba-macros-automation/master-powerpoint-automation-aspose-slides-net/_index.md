@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET を使って PowerPoint の自動化をマスターしましょう。プレゼンテーションにテキストや図形を組み込んだ動的なスライドを作成、カスタマイズ、保存する方法を学びます。"
-"title": "Aspose.Slides for .NET を使用した PowerPoint の自動化&#58; プログラムで動的なスライドを作成する"
+"title": "Aspose.Slides for .NET を使用した PowerPoint の自動化: プログラムで動的なスライドを作成する"
 "url": "/ja/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

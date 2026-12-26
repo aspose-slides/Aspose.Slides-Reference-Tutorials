@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "इस चरण-दर-चरण मार्गदर्शिका के साथ Aspose.Slides for Java का उपयोग करके चार्ट में फ़ॉर्मूले अपडेट करना सीखें। डेटा विज़ुअलाइज़ेशन को बेहतर बनाएँ और रिपोर्ट जनरेशन को स्वचालित करें।"
-"title": "Aspose.Slides for Java का उपयोग करके चार्ट में सूत्रों को कैसे अपडेट करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Java का उपयोग करके चार्ट में सूत्रों को कैसे अपडेट करें: एक व्यापक गाइड"
 "url": "/hi/java/charts-graphs/update-formulas-charts-aspose-slides-java/"
 "weight": 1
 ---

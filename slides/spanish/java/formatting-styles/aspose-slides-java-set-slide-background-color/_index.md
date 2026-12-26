@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a configurar los colores de fondo de las diapositivas en presentaciones de PowerPoint con Aspose.Slides para Java. Automatice el diseño de presentaciones de forma fácil y eficiente."
-"title": "Establecer el color de fondo de una diapositiva con Aspose.Slides Java&#58; una guía completa"
+"title": "Establecer el color de fondo de una diapositiva con Aspose.Slides Java: una guía completa"
 "url": "/es/java/formatting-styles/aspose-slides-java-set-slide-background-color/"
 "weight": 1
 ---

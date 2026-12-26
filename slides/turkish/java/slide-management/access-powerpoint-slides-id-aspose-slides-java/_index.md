@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java ile benzersiz kimliklerini kullanarak bir PowerPoint sunumundaki belirli slaytlara nasıl etkili bir şekilde erişeceğinizi öğrenin. Slayt yönetimi görevlerinizi kolaylaştırın."
-"title": "Aspose.Slides Java&#58;yı Kullanarak Kimliğe Göre PowerPoint Slaytlarına Erişim Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides Java:yı Kullanarak Kimliğe Göre PowerPoint Slaytlarına Erişim Kapsamlı Bir Kılavuz"
 "url": "/tr/java/slide-management/access-powerpoint-slides-id-aspose-slides-java/"
 "weight": 1
 ---

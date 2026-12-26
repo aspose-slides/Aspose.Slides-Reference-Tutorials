@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u verschillende PowerPoint-formaten kunt detecteren en beheren met Aspose.Slides voor Java. Zorg voor compatibiliteit en stroomlijn uw documentverwerkingsprocessen."
-"title": "PowerPoint-indelingen detecteren met Aspose.Slides in Java&#58; een handleiding voor ontwikkelaars"
+"title": "PowerPoint-indelingen detecteren met Aspose.Slides in Java: een handleiding voor ontwikkelaars"
 "url": "/nl/java/presentation-operations/detect-powerpoint-format-aspose-slides-java/"
 "weight": 1
 ---

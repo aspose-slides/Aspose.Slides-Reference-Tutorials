@@ -1,5 +1,5 @@
 ---
-title: "Mastering Line Formatting in PowerPoint with Aspose.Slides for Python&#58; A Complete Guide"
+title: "Mastering Line Formatting in PowerPoint with Aspose.Slides for Python: A Complete Guide"
 description: "Learn how to format lines in PowerPoint presentations using Aspose.Slides for Python. Enhance your slides' visual appeal with customizable line styles."
 date: "2025-04-23"
 weight: 1

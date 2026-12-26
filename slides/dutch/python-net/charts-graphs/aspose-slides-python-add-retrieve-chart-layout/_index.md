@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Leer hoe u programmatisch diagramdimensies kunt toevoegen en ophalen met Aspose.Slides voor Python. Verbeter uw presentaties met dynamische grafieken."
-"title": "Master Aspose.Slides voor Python&#58; afmetingen voor diagramindelingen toevoegen en ophalen"
+"title": "Master Aspose.Slides voor Python: afmetingen voor diagramindelingen toevoegen en ophalen"
 "url": "/nl/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

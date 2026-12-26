@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aspose.Slides for Java के साथ PowerPoint में TreeMap चार्ट बनाना और कस्टमाइज़ करना सीखें। उन्नत डेटा विज़ुअलाइज़ेशन तकनीकों के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ।"
-"title": "जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में ट्रीमैप चार्ट मास्टर करें&#58; एक व्यापक गाइड"
+"title": "जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में ट्रीमैप चार्ट मास्टर करें: एक व्यापक गाइड"
 "url": "/hi/java/charts-graphs/master-treemap-charts-ppt-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

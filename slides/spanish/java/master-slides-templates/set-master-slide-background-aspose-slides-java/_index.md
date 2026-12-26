@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aprenda a configurar el color de fondo de la diapositiva maestra en presentaciones de PowerPoint con Aspose.Slides para Java. Esta guía abarca la integración, la implementación y las mejores prácticas."
-"title": "Establecer el fondo de la diapositiva maestra con Aspose.Slides para Java&#58; una guía completa"
+"title": "Establecer el fondo de la diapositiva maestra con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/master-slides-templates/set-master-slide-background-aspose-slides-java/"
 "weight": 1
 ---

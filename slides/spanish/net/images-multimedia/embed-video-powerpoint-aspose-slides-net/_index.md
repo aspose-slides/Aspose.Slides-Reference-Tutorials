@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a incrustar videos en diapositivas de PowerPoint con Aspose.Slides para .NET. Esta guía abarca la configuración, la implementación y la reproducción con ejemplos de código."
-"title": "Incrustar vídeo en PowerPoint con Aspose.Slides .NET&#58; Guía paso a paso"
+"title": "Incrustar vídeo en PowerPoint con Aspose.Slides .NET: Guía paso a paso"
 "url": "/es/net/images-multimedia/embed-video-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

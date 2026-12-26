@@ -1,5 +1,5 @@
 ---
-title: "How to Add Arrow Lines in PowerPoint Using Aspose.Slides Java&#58; A Comprehensive Guide"
+title: "How to Add Arrow Lines in PowerPoint Using Aspose.Slides Java: A Comprehensive Guide"
 description: "Learn how to add arrow lines in PowerPoint presentations using Aspose.Slides for Java with this detailed guide. Enhance your slides effortlessly."
 date: "2025-04-17"
 weight: 1

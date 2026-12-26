@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Узнайте, как использовать Aspose.Slides для Java для загрузки и преобразования презентаций PowerPoint в масштабируемую векторную графику (SVG) для бесшовной веб-интеграции. Освойте загрузку, экспорт и пользовательское форматирование слайдов."
-"title": "Aspose.Slides Java Tutorial&#58; Преобразование PPTX в SVG для веб-интеграции"
+"title": "Aspose.Slides Java Tutorial: Преобразование PPTX в SVG для веб-интеграции"
 "url": "/ru/java/presentation-operations/aspose-slides-java-pptx-svg-export/"
 "weight": 1
 ---

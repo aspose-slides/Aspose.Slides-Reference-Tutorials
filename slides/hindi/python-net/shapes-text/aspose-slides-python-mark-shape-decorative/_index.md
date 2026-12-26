@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "जानें कि पायथन के लिए Aspose.Slides का उपयोग करके आकृतियों को सजावटी के रूप में प्रभावी ढंग से कैसे चिह्नित किया जाए। स्थिर डिज़ाइन तत्वों के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ।"
-"title": "Aspose.Slides for Python में आकृतियों को सजावटी के रूप में कैसे चिह्नित करें&#58; एक व्यापक गाइड"
+"title": "Aspose.Slides for Python में आकृतियों को सजावटी के रूप में कैसे चिह्नित करें: एक व्यापक गाइड"
 "url": "/hi/python-net/shapes-text/aspose-slides-python-mark-shape-decorative/"
 "weight": 1
 ---

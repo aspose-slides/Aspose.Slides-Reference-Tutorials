@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách thay đổi thuộc tính PowerPoint theo chương trình bằng Aspose.Slides for Java, bao gồm tác giả, tiêu đề và nhiều hơn nữa. Làm theo hướng dẫn từng bước này để quản lý siêu dữ liệu liền mạch."
-"title": "Cách sửa đổi thuộc tính PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Cách sửa đổi thuộc tính PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/custom-properties-metadata/modify-powerpoint-properties-aspose-slides-java/"
 "weight": 1
 ---

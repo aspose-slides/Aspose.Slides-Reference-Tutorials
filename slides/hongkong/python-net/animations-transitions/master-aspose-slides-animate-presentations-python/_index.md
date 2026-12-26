@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 以程式設計方式製作動畫並管理 PowerPoint 簡報。非常適合自動更新或將幻燈片整合到您的軟體中。"
-"title": "掌握 Aspose.Slides&#58;使用 Python 製作 PowerPoint 簡報動畫"
+"title": "掌握 Aspose.Slides:使用 Python 製作 PowerPoint 簡報動畫"
 "url": "/zh-hant/python-net/animations-transitions/master-aspose-slides-animate-presentations-python/"
 "weight": 1
 ---

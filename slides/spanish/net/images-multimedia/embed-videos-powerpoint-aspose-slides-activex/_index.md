@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aprenda a incrustar vídeos en sus presentaciones de PowerPoint con Aspose.Slides para .NET y controles ActiveX. Esta guía proporciona instrucciones paso a paso para una integración fluida de contenido multimedia."
-"title": "Incrustar vídeos en PowerPoint con Aspose.Slides y controles ActiveX&#58; guía paso a paso"
+"title": "Incrustar vídeos en PowerPoint con Aspose.Slides y controles ActiveX: guía paso a paso"
 "url": "/es/net/images-multimedia/embed-videos-powerpoint-aspose-slides-activex/"
 "weight": 1
 ---

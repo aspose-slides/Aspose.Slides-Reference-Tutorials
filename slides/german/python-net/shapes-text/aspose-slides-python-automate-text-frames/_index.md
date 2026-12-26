@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Erfahren Sie, wie Sie Folientextrahmen mit Aspose.Slides für Python automatisieren und anpassen. Optimieren Sie Ihre Präsentationen mit AutoFit-Funktionen und Formanpassung."
-"title": "Folientextrahmen in Python automatisieren&#58; Aspose.Slides für automatische Anpassung und Anpassung beherrschen"
+"title": "Folientextrahmen in Python automatisieren: Aspose.Slides für automatische Anpassung und Anpassung beherrschen"
 "url": "/de/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

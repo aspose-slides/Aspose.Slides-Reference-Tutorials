@@ -1,5 +1,5 @@
 ---
-title: "How to Create Shape Thumbnails in Java with Aspose.Slides&#58; A Step-by-Step Guide"
+title: "How to Create Shape Thumbnails in Java with Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to generate shape thumbnails from PowerPoint slides using Aspose.Slides for Java. This step-by-step guide covers setup, implementation, and practical applications."
 date: "2025-04-17"
 weight: 1

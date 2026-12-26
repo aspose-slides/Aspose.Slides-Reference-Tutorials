@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 도형을 회전하는 방법을 단계별 가이드를 통해 알아보세요. 손쉽게 슬라이드를 개선해 보세요."
-"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 도형 회전하기&#58; 완벽한 가이드"
+"title": "Aspose.Slides for .NET을 사용하여 PowerPoint에서 도형 회전하기: 완벽한 가이드"
 "url": "/ko/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

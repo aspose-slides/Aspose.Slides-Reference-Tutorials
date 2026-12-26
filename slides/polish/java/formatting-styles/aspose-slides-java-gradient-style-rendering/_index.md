@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak renderować style gradientu w prezentacjach PowerPoint za pomocą Aspose.Slides for Java. Ten przewodnik obejmuje konfigurację, implementację i techniki optymalizacji."
-"title": "Renderowanie stylu gradientu w programie PowerPoint przy użyciu Aspose.Slides for Java&#58; Kompleksowy przewodnik"
+"title": "Renderowanie stylu gradientu w programie PowerPoint przy użyciu Aspose.Slides for Java: Kompleksowy przewodnik"
 "url": "/pl/java/formatting-styles/aspose-slides-java-gradient-style-rendering/"
 "weight": 1
 ---

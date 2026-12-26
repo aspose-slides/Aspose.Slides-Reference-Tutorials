@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come aggiungere guide di disegno verticali e orizzontali in PowerPoint utilizzando Aspose.Slides con Python. Migliora il design delle tue presentazioni con un allineamento preciso."
-"title": "Aggiungere guide di disegno in PowerPoint utilizzando Aspose.Slides e Python&#58; una guida passo passo"
+"title": "Aggiungere guide di disegno in PowerPoint utilizzando Aspose.Slides e Python: una guida passo passo"
 "url": "/it/python-net/shapes-text/add-drawing-guides-aspose-slides-python/"
 "weight": 1
 ---

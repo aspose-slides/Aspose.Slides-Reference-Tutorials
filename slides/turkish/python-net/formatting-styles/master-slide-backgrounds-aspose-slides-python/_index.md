@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile slayt arka planlarına nasıl erişeceğinizi ve bunları nasıl değiştireceğinizi öğrenin. PowerPoint sunumlarınızı ayrıntılı adımlar, örnekler ve pratik uygulamalarla geliştirin."
-"title": "Aspose.Slides&#58;ı Kullanarak Python'da Ana Slayt Arka Planları Oluşturun Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides:ı Kullanarak Python'da Ana Slayt Arka Planları Oluşturun Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/formatting-styles/master-slide-backgrounds-aspose-slides-python/"
 "weight": 1
 ---

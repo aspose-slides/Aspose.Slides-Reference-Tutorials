@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak ulepszyć swoje prezentacje .NET, odwracając kolory wypełnienia dla wartości ujemnych na wykresach za pomocą Aspose.Slides."
-"title": "Odwróć kolor wypełnienia na wykresach .NET za pomocą Aspose.Slides&#58; Podręcznik programisty"
+"title": "Odwróć kolor wypełnienia na wykresach .NET za pomocą Aspose.Slides: Podręcznik programisty"
 "url": "/pl/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

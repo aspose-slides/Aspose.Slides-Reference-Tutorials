@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Sunumları HTML formatına verimli bir şekilde yüklemek ve dönüştürmek için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin. Bu adım adım kılavuzla içerik dağıtımını geliştirin."
-"title": "Master Aspose.Slides Java&#58; Sunumları HTML'ye Dönüştür"
+"title": "Master Aspose.Slides Java: Sunumları HTML'ye Dönüştür"
 "url": "/tr/java/presentation-operations/aspose-slides-java-load-export-html/"
 "weight": 1
 ---

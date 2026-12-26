@@ -1,5 +1,5 @@
 ---
-title: "Custom HTML Header & Font Embedding in Java with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Custom HTML Header & Font Embedding in Java with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to maintain brand consistency by customizing HTML headers and embedding fonts using Aspose.Slides for Java. Follow this step-by-step tutorial."
 date: "2025-04-17"
 weight: 1

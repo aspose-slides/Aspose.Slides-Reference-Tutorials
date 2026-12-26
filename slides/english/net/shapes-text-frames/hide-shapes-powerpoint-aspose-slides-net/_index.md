@@ -1,5 +1,5 @@
 ---
-title: "How to Hide Shapes in PowerPoint Using Aspose.Slides for .NET&#58; A Step-by-Step Guide"
+title: "How to Hide Shapes in PowerPoint Using Aspose.Slides for .NET: A Step-by-Step Guide"
 description: "Learn how to hide specific shapes in PowerPoint presentations using Aspose.Slides for .NET. Follow this step-by-step guide to tailor your slides dynamically."
 date: "2025-04-16"
 weight: 1

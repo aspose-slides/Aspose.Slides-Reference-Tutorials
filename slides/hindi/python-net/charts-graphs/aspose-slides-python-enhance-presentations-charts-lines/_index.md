@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "जानें कि Aspose.Slides for Python का उपयोग करके चार्ट और कस्टम लाइनों के साथ अपने PowerPoint प्रेजेंटेशन को कैसे बेहतर बनाया जाए। प्रभावी प्रेजेंटेशन सुधारों के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।"
-"title": "पावरपॉइंट प्रेजेंटेशन को बेहतर बनाएं&#58; Aspose.Slides Python का उपयोग करके चार्ट और कस्टम लाइन्स जोड़ें"
+"title": "पावरपॉइंट प्रेजेंटेशन को बेहतर बनाएं: Aspose.Slides Python का उपयोग करके चार्ट और कस्टम लाइन्स जोड़ें"
 "url": "/hi/python-net/charts-graphs/aspose-slides-python-enhance-presentations-charts-lines/"
 "weight": 1
 ---

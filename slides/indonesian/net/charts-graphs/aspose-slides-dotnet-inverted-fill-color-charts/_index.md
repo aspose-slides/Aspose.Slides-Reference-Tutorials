@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyempurnakan presentasi .NET Anda dengan membalikkan warna isian untuk nilai negatif dalam bagan menggunakan Aspose.Slides."
-"title": "Membalikkan Warna Isian dalam Bagan .NET dengan Aspose.Slides&#58; Panduan Pengembang"
+"title": "Membalikkan Warna Isian dalam Bagan .NET dengan Aspose.Slides: Panduan Pengembang"
 "url": "/id/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

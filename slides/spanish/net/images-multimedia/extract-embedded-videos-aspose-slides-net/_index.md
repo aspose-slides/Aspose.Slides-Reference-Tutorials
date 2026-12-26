@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a extraer de manera eficiente videos incrustados de presentaciones de PowerPoint usando Aspose.Slides para .NET con esta completa guía paso a paso."
-"title": "Cómo extraer vídeos incrustados de PowerPoint con Aspose.Slides para .NET&#58; guía paso a paso"
+"title": "Cómo extraer vídeos incrustados de PowerPoint con Aspose.Slides para .NET: guía paso a paso"
 "url": "/es/net/images-multimedia/extract-embedded-videos-aspose-slides-net/"
 "weight": 1
 ---

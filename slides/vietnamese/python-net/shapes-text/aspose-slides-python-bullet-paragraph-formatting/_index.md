@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Python để nâng cao bài thuyết trình của bạn với thụt lề đầu dòng chính xác và định dạng đoạn văn. Nâng cao tính chuyên nghiệp cho slide của bạn ngay hôm nay."
-"title": "Master Aspose.Slides Python&#58; Nâng cao Slides với Định dạng thụt đầu dòng và đoạn văn"
+"title": "Master Aspose.Slides Python: Nâng cao Slides với Định dạng thụt đầu dòng và đoạn văn"
 "url": "/vi/python-net/shapes-text/aspose-slides-python-bullet-paragraph-formatting/"
 "weight": 1
 ---

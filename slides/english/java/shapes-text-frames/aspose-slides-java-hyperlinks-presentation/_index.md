@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides for Java&#58; Adding Hyperlinks in Presentations"
+title: "Master Aspose.Slides for Java: Adding Hyperlinks in Presentations"
 description: "Learn how to add and format hyperlinks in PowerPoint presentations using Aspose.Slides for Java, enhancing interactivity with clear steps."
 date: "2025-04-18"
 weight: 1

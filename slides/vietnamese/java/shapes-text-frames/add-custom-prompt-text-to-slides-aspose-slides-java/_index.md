@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động thêm văn bản nhắc nhở tùy chỉnh vào slide PowerPoint bằng Aspose.Slides for Java. Tối ưu hóa bản cập nhật bài thuyết trình của bạn với hướng dẫn toàn diện này."
-"title": "Thêm văn bản nhắc nhở tùy chỉnh vào trang chiếu PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn từng bước"
+"title": "Thêm văn bản nhắc nhở tùy chỉnh vào trang chiếu PowerPoint bằng Aspose.Slides Java: Hướng dẫn từng bước"
 "url": "/vi/java/shapes-text-frames/add-custom-prompt-text-to-slides-aspose-slides-java/"
 "weight": 1
 ---

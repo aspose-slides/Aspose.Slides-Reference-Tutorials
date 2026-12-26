@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Tìm hiểu cách cải thiện slide PowerPoint bằng cách thêm và định dạng khung hình ảnh bằng Aspose.Slides for .NET. Làm theo hướng dẫn từng bước này để có bài thuyết trình hấp dẫn về mặt hình ảnh."
-"title": "Cải thiện Slide PowerPoint với Aspose.Slides .NET&#58; Thêm và Định dạng Khung ảnh"
+"title": "Cải thiện Slide PowerPoint với Aspose.Slides .NET: Thêm và Định dạng Khung ảnh"
 "url": "/vi/net/formatting-styles/enhance-powerpoint-slides-asposeslides-net/"
 "weight": 1
 ---

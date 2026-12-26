@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách làm chủ bố cục slide PowerPoint bằng Aspose.Slides for Python với hướng dẫn toàn diện này. Nâng cao bài thuyết trình của bạn một cách dễ dàng."
-"title": "Làm chủ bố cục slide PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Làm chủ bố cục slide PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/formatting-styles/master-powerpoint-layout-aspose-slides-python/"
 "weight": 1
 ---

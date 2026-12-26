@@ -1,6 +1,6 @@
 ---
 "date": "2025-04-16"
-"description": "Узнайте, как автоматизировать создание таблиц в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает все&#58; от настройки до форматирования."
+"description": "Узнайте, как автоматизировать создание таблиц в презентациях PowerPoint с помощью Aspose.Slides для .NET. Это руководство охватывает все: от настройки до форматирования."
 "title": "Как создавать и форматировать таблицы в PowerPoint с помощью Aspose.Slides для .NET"
 "url": "/ru/net/tables/create-format-tables-powerpoint-aspose-slides-net/"
 "weight": 1

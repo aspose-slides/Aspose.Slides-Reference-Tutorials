@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Apprenez à créer des graphiques à bulles dynamiques en Java avec Aspose.Slides. Un guide complet pour débutants et experts."
-"title": "Maîtriser les graphiques à bulles Java avec Aspose.Slides &#58; votre guide complet"
+"title": "Maîtriser les graphiques à bulles Java avec Aspose.Slides: votre guide complet"
 "url": "/fr/java/charts-graphs/java-bubble-charts-aspose-slides-guide/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je audioclips in PowerPoint-presentaties naadloos kunt inkorten met Aspose.Slides voor Java. Verbeter je multimediacontent met onze stapsgewijze handleiding."
-"title": "Audio trimmen in PowerPoint met Aspose.Slides voor Java&#58; een uitgebreide handleiding"
+"title": "Audio trimmen in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding"
 "url": "/nl/java/images-multimedia/trim-audio-powerpoint-aspose-slides-java/"
 "weight": 1
 ---

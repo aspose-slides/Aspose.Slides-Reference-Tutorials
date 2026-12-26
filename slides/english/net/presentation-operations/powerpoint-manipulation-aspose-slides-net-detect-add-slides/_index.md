@@ -1,5 +1,5 @@
 ---
-title: "Master PowerPoint File Management with Aspose.Slides .NET&#58; Detect Formats and Add Slides Easily"
+title: "Master PowerPoint File Management with Aspose.Slides .NET: Detect Formats and Add Slides Easily"
 description: "Learn how to efficiently manage PowerPoint files using Aspose.Slides for .NET. Discover methods to detect file formats and seamlessly add slides, enhancing your presentation workflows."
 date: "2025-04-16"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Tìm hiểu cách triển khai cấp phép theo mét với Aspose.Slides trong Python. Theo dõi mức tiêu thụ API, quản lý tài nguyên hiệu quả và đảm bảo tuân thủ giới hạn cấp phép."
-"title": "Triển khai cấp phép theo mét trong Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Triển khai cấp phép theo mét trong Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

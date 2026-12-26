@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u dia-achtergronden in PowerPoint-presentaties kunt wijzigen met Aspose.Slides voor .NET. Volg deze handleiding om de visuele aantrekkingskracht van uw dia's efficiënt te verbeteren."
-"title": "Hoe u de achtergrondkleur van dia's in PowerPoint instelt met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Hoe u de achtergrondkleur van dia's in PowerPoint instelt met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/formatting-styles/aspose-slides-dotnet-set-slide-background-color/"
 "weight": 1
 ---

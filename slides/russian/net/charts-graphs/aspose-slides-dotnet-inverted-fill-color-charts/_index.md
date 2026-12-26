@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как улучшить презентации .NET, инвертируя цвета заливки для отрицательных значений в диаграммах с помощью Aspose.Slides."
-"title": "Инвертируйте цвет заливки в диаграммах .NET с помощью Aspose.Slides&#58; Руководство разработчика"
+"title": "Инвертируйте цвет заливки в диаграммах .NET с помощью Aspose.Slides: Руководство разработчика"
 "url": "/ru/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

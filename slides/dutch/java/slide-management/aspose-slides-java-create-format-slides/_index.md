@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe je dia's in Java kunt maken en opmaken met Aspose.Slides. Deze tutorial behandelt de installatie, het maken van dia's, de tekstopmaak en het opslaan van presentaties."
-"title": "Aspose.Slides Java Tutorial&#58; Dia's programmatisch maken en opmaken"
+"title": "Aspose.Slides Java Tutorial: Dia's programmatisch maken en opmaken"
 "url": "/nl/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

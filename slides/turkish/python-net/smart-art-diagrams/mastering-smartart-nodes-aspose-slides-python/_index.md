@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python ile PowerPoint sunumlarındaki SmartArt düğümlerini nasıl yöneteceğinizi öğrenin. Veri görselleştirme ve sunum becerilerinizi zahmetsizce geliştirin."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'te SmartArt Düğümlerinde Ustalaşma&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'te SmartArt Düğümlerinde Ustalaşma: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/smart-art-diagrams/mastering-smartart-nodes-aspose-slides-python/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Узнайте, как автоматизировать обработку диаграмм PowerPoint с помощью Aspose.Slides для .NET, экономя время и сокращая количество ошибок в презентациях."
-"title": "Автоматизация диаграмм PowerPoint с помощью Aspose.Slides .NET&#58; Подробное руководство"
+"title": "Автоматизация диаграмм PowerPoint с помощью Aspose.Slides .NET: Подробное руководство"
 "url": "/ru/net/charts-graphs/automate-powerpoint-charts-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come bloccare o sbloccare le proporzioni delle forme delle tabelle nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET, assicurando un design coerente in tutte le diapositive."
-"title": "Bloccare le proporzioni nelle tabelle di PowerPoint utilizzando Aspose.Slides per .NET&#58; una guida completa"
+"title": "Bloccare le proporzioni nelle tabelle di PowerPoint utilizzando Aspose.Slides per .NET: una guida completa"
 "url": "/it/net/tables/lock-aspect-ratio-powerpoint-tables-aspose-slides-net/"
 "weight": 1
 ---

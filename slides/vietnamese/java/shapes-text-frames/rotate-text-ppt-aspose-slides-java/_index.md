@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách xoay văn bản trong slide PowerPoint bằng Aspose.Slides for Java. Thực hiện theo hướng dẫn từng bước này để nâng cao bài thuyết trình của bạn một cách sáng tạo."
-"title": "Xoay văn bản trong PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Xoay văn bản trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/shapes-text-frames/rotate-text-ppt-aspose-slides-java/"
 "weight": 1
 ---

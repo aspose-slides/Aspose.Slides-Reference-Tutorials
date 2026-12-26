@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके आकृतियाँ जोड़ना और निर्देशिकाएँ प्रबंधित करना सीखें। आसानी से प्रोग्रामेटिक रूप से प्रस्तुतियाँ बनाएँ।"
-"title": "मास्टर Aspose.Slides Java&#58; प्रस्तुतियों में आकृतियाँ जोड़ें और निर्देशिकाएँ प्रबंधित करें"
+"title": "मास्टर Aspose.Slides Java: प्रस्तुतियों में आकृतियाँ जोड़ें और निर्देशिकाएँ प्रबंधित करें"
 "url": "/hi/java/shapes-text-frames/aspose-slides-java-shapes-directory-management/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Scopri come aggiungere cornici con ridimensionamento relativo utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, la gestione delle immagini e le tecniche di ridimensionamento."
-"title": "Come aggiungere cornici con ridimensionamento relativo in Aspose.Slides .NET&#58; una guida passo passo"
+"title": "Come aggiungere cornici con ridimensionamento relativo in Aspose.Slides .NET: una guida passo passo"
 "url": "/it/net/images-multimedia/aspose-slides-net-picture-frame-relative-scaling/"
 "weight": 1
 ---

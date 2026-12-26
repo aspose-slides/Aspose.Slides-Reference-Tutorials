@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 自動化和自訂投影片文字方塊。使用自動調整功能和形狀自訂來增強您的簡報。"
-"title": "使用 Python 自動化投影片文字框架&#58;掌握 Aspose.Slides 的自動調整和自訂功能"
+"title": "使用 Python 自動化投影片文字框架:掌握 Aspose.Slides 的自動調整和自訂功能"
 "url": "/zh-hant/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

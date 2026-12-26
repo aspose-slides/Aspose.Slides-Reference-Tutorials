@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a crear gráficos de anillos con Python y Aspose.Slides. Esta guía paso a paso explica la configuración, la personalización y las mejores prácticas para mejorar sus presentaciones."
-"title": "Cómo crear gráficos de anillos en Python con Aspose.Slides&#58; guía paso a paso"
+"title": "Cómo crear gráficos de anillos en Python con Aspose.Slides: guía paso a paso"
 "url": "/es/python-net/charts-graphs/python-aspose-slides-doughnut-chart-tutorial/"
 "weight": 1
 ---

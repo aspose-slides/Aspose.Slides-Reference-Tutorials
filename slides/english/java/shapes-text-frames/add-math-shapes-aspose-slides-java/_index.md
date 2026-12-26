@@ -1,5 +1,5 @@
 ---
-title: "Enhance Presentations&#58; Add Math Shapes to Slides Using Aspose.Slides for Java"
+title: "Enhance Presentations: Add Math Shapes to Slides Using Aspose.Slides for Java"
 description: "Learn how to effortlessly integrate math shapes into PowerPoint slides with Aspose.Slides for Java, enhancing your presentations."
 date: "2025-04-18"
 weight: 1

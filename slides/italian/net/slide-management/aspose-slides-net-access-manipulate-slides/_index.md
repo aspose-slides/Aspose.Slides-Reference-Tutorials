@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Scopri come accedere e manipolare in modo efficiente le diapositive nelle presentazioni utilizzando Aspose.Slides per .NET. Questa guida illustra la configurazione, le funzionalità principali e suggerimenti per le prestazioni."
-"title": "Master Aspose.Slides .NET&#58; accesso e manipolazione efficienti delle diapositive delle presentazioni"
+"title": "Master Aspose.Slides .NET: accesso e manipolazione efficienti delle diapositive delle presentazioni"
 "url": "/it/net/slide-management/aspose-slides-net-access-manipulate-slides/"
 "weight": 1
 ---

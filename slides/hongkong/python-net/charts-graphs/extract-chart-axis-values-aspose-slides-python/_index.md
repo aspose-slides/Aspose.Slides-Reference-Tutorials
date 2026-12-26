@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 從 PowerPoint 簡報中的圖表中提取垂直軸和水平軸值。請按照本逐步教程進行操作。"
-"title": "如何使用 Aspose.Slides for Python 擷取圖表軸值&#58;逐步指南"
+"title": "如何使用 Aspose.Slides for Python 擷取圖表軸值:逐步指南"
 "url": "/zh-hant/python-net/charts-graphs/extract-chart-axis-values-aspose-slides-python/"
 "weight": 1
 ---

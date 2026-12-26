@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menandai bentuk secara efektif sebagai hiasan menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan elemen desain yang stabil."
-"title": "Cara Menandai Bentuk sebagai Dekoratif di Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Cara Menandai Bentuk sebagai Dekoratif di Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/aspose-slides-python-mark-shape-decorative/"
 "weight": 1
 ---

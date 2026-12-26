@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengotomatiskan dan menyesuaikan bingkai teks slide menggunakan Aspose.Slides untuk Python. Sempurnakan presentasi Anda dengan fitur penyesuaian otomatis dan penyesuaian bentuk."
-"title": "Mengotomatiskan Bingkai Teks Slide dalam Python&#58; Menguasai Aspose.Slides untuk Penyesuaian Otomatis dan Kustomisasi"
+"title": "Mengotomatiskan Bingkai Teks Slide dalam Python: Menguasai Aspose.Slides untuk Penyesuaian Otomatis dan Kustomisasi"
 "url": "/id/python-net/shapes-text/aspose-slides-python-automate-text-frames/"
 "weight": 1
 ---

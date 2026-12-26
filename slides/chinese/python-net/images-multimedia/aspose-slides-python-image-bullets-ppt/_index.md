@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "学习如何使用 Aspose.Slides for Python 为 PowerPoint 演示文稿添加图片项目符号。本指南涵盖安装、设置和实际用例。"
-"title": "Aspose.Slides Python&#58; 如何在 PowerPoint PPT 中添加图片项目符号"
+"title": "Aspose.Slides Python: 如何在 PowerPoint PPT 中添加图片项目符号"
 "url": "/zh/python-net/images-multimedia/aspose-slides-python-image-bullets-ppt/"
 "weight": 1
 ---

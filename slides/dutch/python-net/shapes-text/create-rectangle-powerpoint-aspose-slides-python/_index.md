@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Leer hoe je het maken van rechthoeken in PowerPoint-presentaties automatiseert met Aspose.Slides voor Python. Verbeter je diavoorstellingen moeiteloos."
-"title": "Een rechthoek maken in PowerPoint met Aspose.Slides voor Python&#58; een uitgebreide handleiding"
+"title": "Een rechthoek maken in PowerPoint met Aspose.Slides voor Python: een uitgebreide handleiding"
 "url": "/nl/python-net/shapes-text/create-rectangle-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

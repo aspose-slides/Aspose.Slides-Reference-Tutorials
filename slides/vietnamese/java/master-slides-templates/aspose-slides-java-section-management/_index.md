@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách tự động quản lý phần trình bày bằng Aspose.Slides for Java, bao gồm sắp xếp lại, xóa và thêm phần."
-"title": "Master Aspose.Slides for Java&#58; Quản lý phần trình bày hiệu quả"
+"title": "Master Aspose.Slides for Java: Quản lý phần trình bày hiệu quả"
 "url": "/vi/java/master-slides-templates/aspose-slides-java-section-management/"
 "weight": 1
 ---

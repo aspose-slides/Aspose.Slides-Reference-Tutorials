@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u programmatisch dynamische PowerPoint-presentaties maakt met Aspose.Slides voor Java. Deze handleiding behandelt de installatie, vormmanipulatie en toegankelijkheidsfuncties."
-"title": "Master Vormmanipulatie in Aspose.Slides voor Java&#58; een uitgebreide handleiding voor het maken van dynamische presentaties"
+"title": "Master Vormmanipulatie in Aspose.Slides voor Java: een uitgebreide handleiding voor het maken van dynamische presentaties"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-shape-manipulation-guide/"
 "weight": 1
 ---

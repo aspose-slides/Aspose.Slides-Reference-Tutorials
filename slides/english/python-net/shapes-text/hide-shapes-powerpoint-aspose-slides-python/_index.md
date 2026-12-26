@@ -1,5 +1,5 @@
 ---
-title: "Hide Shapes in PowerPoint Using Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Hide Shapes in PowerPoint Using Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to hide shapes in PowerPoint slides using Aspose.Slides for Python. This guide covers loading presentations, managing shapes, and controlling visibility with alternative text."
 date: "2025-04-23"
 weight: 1

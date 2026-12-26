@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara membuat dan menyesuaikan diagram corong di PowerPoint menggunakan Aspose.Slides for .NET. Sempurnakan presentasi Anda dengan visualisasi data yang dinamis."
-"title": "Cara Membuat Grafik Corong di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Grafik Corong di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/aspose-slides-funnel-charts-powerpoint/"
 "weight": 1
 ---

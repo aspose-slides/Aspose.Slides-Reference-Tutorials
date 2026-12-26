@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Tìm hiểu cách sử dụng Aspose.Slides for Java để tải và chuyển đổi hiệu quả các bài thuyết trình sang định dạng HTML. Nâng cao khả năng phân phối nội dung với hướng dẫn từng bước này."
-"title": "Master Aspose.Slides Java&#58; Chuyển đổi bài thuyết trình sang HTML"
+"title": "Master Aspose.Slides Java: Chuyển đổi bài thuyết trình sang HTML"
 "url": "/vi/java/presentation-operations/aspose-slides-java-load-export-html/"
 "weight": 1
 ---

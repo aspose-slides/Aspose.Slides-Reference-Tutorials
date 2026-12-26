@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Erfahren Sie, wie Sie Unterbrechungen in Aspose.Slides für Java mithilfe von Unterbrechungstoken effizient bewältigen. Optimieren Sie die Leistung und verbessern Sie das Benutzererlebnis mit unserem umfassenden Leitfaden."
-"title": "Aspose.Slides Java&#58; Implementierung von Unterbrechungstoken für eine reibungslose Aufgabenverwaltung"
+"title": "Aspose.Slides Java: Implementierung von Unterbrechungstoken für eine reibungslose Aufgabenverwaltung"
 "url": "/de/java/performance-optimization/aspose-slides-java-interruption-handling/"
 "weight": 1
 ---

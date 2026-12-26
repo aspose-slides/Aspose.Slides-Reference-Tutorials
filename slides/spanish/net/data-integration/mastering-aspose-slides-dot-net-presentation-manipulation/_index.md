@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a mejorar sus presentaciones con Aspose.Slides .NET. Agregue hipervínculos, administre diapositivas dinámicamente con C# y mejore su productividad."
-"title": "Domine Aspose.Slides .NET para presentaciones dinámicas&#58; hipervínculos y gestión de diapositivas en C#"
+"title": "Domine Aspose.Slides .NET para presentaciones dinámicas: hipervínculos y gestión de diapositivas en C#"
 "url": "/es/net/data-integration/mastering-aspose-slides-dot-net-presentation-manipulation/"
 "weight": 1
 ---

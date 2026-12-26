@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Узнайте, как эффективно извлекать и обрабатывать слайды по их уникальным идентификаторам в презентациях PowerPoint с помощью Aspose.Slides для .NET."
-"title": "Доступ к слайду по идентификатору в PowerPoint с помощью Aspose.Slides для .NET&#58; Пошаговое руководство"
+"title": "Доступ к слайду по идентификатору в PowerPoint с помощью Aspose.Slides для .NET: Пошаговое руководство"
 "url": "/ru/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

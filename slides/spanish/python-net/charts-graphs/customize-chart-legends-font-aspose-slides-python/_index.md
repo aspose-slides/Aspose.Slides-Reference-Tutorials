@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a personalizar las propiedades de fuente de las leyendas de gráficos con Aspose.Slides para Python. Mejore sus presentaciones con fuentes en negrita, cursiva y de color para cada entrada de la leyenda."
-"title": "Personalizar la fuente de las leyendas de los gráficos con Aspose.Slides para Python&#58; una guía completa"
+"title": "Personalizar la fuente de las leyendas de los gráficos con Aspose.Slides para Python: una guía completa"
 "url": "/es/python-net/charts-graphs/customize-chart-legends-font-aspose-slides-python/"
 "weight": 1
 ---

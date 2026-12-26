@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara membuat dan memanipulasi bagan PowerPoint dengan Aspose.Slides untuk Python, tingkatkan presentasi Anda dengan pembuatan dan penyesuaian bagan otomatis."
-"title": "Membuat Bagan PowerPoint Menggunakan Aspose.Slides untuk Python&#58; Panduan Lengkap"
+"title": "Membuat Bagan PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Lengkap"
 "url": "/id/python-net/charts-graphs/create-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

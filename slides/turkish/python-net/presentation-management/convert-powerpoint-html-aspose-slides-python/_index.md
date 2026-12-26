@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Aspose.Slides for Python kullanarak PowerPoint sunumlarını HTML'ye nasıl dönüştüreceğinizi öğrenin, görselleri yerleştirme seçenekleriyle. Web erişilebilirliğini geliştirmek ve slaytları çevrimiçi paylaşmak için mükemmeldir."
-"title": "Aspose.Slides for Python Kullanarak PowerPoint'i HTML'ye Dönüştürün&#58; Gömülü Resimlerle veya Resimsiz"
+"title": "Aspose.Slides for Python Kullanarak PowerPoint'i HTML'ye Dönüştürün: Gömülü Resimlerle veya Resimsiz"
 "url": "/tr/python-net/presentation-management/convert-powerpoint-html-aspose-slides-python/"
 "weight": 1
 ---

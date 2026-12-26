@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Aprenda a crear presentaciones dinámicas e interactivas con Aspose.Slides para Java. Esta guía abarca la configuración, las animaciones, las formas y mucho más."
-"title": "Creación de presentaciones atractivas con Aspose.Slides para Java&#58; una guía completa"
+"title": "Creación de presentaciones atractivas con Aspose.Slides para Java: una guía completa"
 "url": "/es/java/formatting-styles/engaging-presentations-aspose-slides-java/"
 "weight": 1
 ---

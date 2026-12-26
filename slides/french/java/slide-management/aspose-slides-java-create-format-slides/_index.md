@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Maîtrisez la création et la mise en forme de diapositives en Java avec Aspose.Slides. Ce tutoriel couvre la configuration, la création de diapositives, la mise en forme du texte et l'enregistrement des présentations."
-"title": "Tutoriel Java Aspose.Slides &#58; Créer et formater des diapositives par programmation"
+"title": "Tutoriel Java Aspose.Slides: Créer et formater des diapositives par programmation"
 "url": "/fr/java/slide-management/aspose-slides-java-create-format-slides/"
 "weight": 1
 ---

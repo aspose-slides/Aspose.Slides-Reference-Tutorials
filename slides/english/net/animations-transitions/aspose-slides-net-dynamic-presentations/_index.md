@@ -1,5 +1,5 @@
 ---
-title: "Dynamic Presentations with Aspose.Slides&#58; Adding Slides & Zoom in .NET"
+title: "Dynamic Presentations with Aspose.Slides: Adding Slides & Zoom in .NET"
 description: "Learn how to enhance presentations programmatically using Aspose.Slides for .NET, focusing on adding slides and section zoom."
 date: "2025-04-15"
 weight: 1

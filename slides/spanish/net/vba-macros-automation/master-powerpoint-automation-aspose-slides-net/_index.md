@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Domina la automatización de PowerPoint con Aspose.Slides para .NET. Aprende a crear, personalizar y guardar diapositivas dinámicas con texto y formas en tus presentaciones."
-"title": "Automatización de PowerPoint con Aspose.Slides para .NET&#58; Cree diapositivas dinámicas mediante programación"
+"title": "Automatización de PowerPoint con Aspose.Slides para .NET: Cree diapositivas dinámicas mediante programación"
 "url": "/es/net/vba-macros-automation/master-powerpoint-automation-aspose-slides-net/"
 "weight": 1
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Master Aspose.Slides Java for Dynamic PowerPoint Presentations&#58; A Comprehensive Guide"
+title: "Master Aspose.Slides Java for Dynamic PowerPoint Presentations: A Comprehensive Guide"
 description: "Learn how to use Aspose.Slides for Java to create dynamic, automated PowerPoint presentations without Microsoft Office. Perfect for data integration and report automation."
 date: "2025-04-18"
 weight: 1

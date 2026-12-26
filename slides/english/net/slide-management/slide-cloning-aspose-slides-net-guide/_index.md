@@ -1,5 +1,5 @@
 ---
-title: "How to Clone Slides in .NET Using Aspose.Slides&#58; A Step-by-Step Guide"
+title: "How to Clone Slides in .NET Using Aspose.Slides: A Step-by-Step Guide"
 description: "Learn how to automate slide cloning between presentations using Aspose.Slides for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-04-16"
 weight: 1

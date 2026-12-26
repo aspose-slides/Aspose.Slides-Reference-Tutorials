@@ -1,5 +1,5 @@
 ---
-title: "Rotate Chart Texts in Java with Aspose.Slides&#58; A Comprehensive Guide"
+title: "Rotate Chart Texts in Java with Aspose.Slides: A Comprehensive Guide"
 description: "Learn how to rotate chart texts using Aspose.Slides for Java. This guide covers setup, customization, and best practices for enhancing your presentations."
 date: "2025-04-18"
 weight: 1

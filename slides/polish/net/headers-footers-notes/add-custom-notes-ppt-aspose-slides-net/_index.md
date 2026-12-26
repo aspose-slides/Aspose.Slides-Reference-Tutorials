@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak dodawać niestandardowe notatki do slajdów programu PowerPoint za pomocą pakietu Aspose.Slides for .NET. Dzięki temu możesz wzbogacić swoje prezentacje o spersonalizowane adnotacje."
-"title": "Dodawanie niestandardowych notatek do slajdów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET&#58; Kompleksowy przewodnik"
+"title": "Dodawanie niestandardowych notatek do slajdów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: Kompleksowy przewodnik"
 "url": "/pl/net/headers-footers-notes/add-custom-notes-ppt-aspose-slides-net/"
 "weight": 1
 ---

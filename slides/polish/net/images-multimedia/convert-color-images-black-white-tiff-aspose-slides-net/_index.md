@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Dowiedz się, jak konwertować kolorowe obrazy na czarno-białe pliki TIFF za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym samouczkiem krok po kroku, aby ulepszyć przetwarzanie obrazów w swoich projektach."
-"title": "Konwersja kolorowych obrazów do czarno-białych TIFF za pomocą Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Konwersja kolorowych obrazów do czarno-białych TIFF za pomocą Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/images-multimedia/convert-color-images-black-white-tiff-aspose-slides-net/"
 "weight": 1
 ---

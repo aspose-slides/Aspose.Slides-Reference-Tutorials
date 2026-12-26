@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Lär dig hur du använder Aspose.Slides för Java för att skapa och koppla ihop dynamiska former i PowerPoint-presentationer. Förbättra dina bilder med ellipser, rektanglar och kopplingar."
-"title": "Bemästra PowerPoint-former i Java med Aspose.Slides&#58; Skapa och koppla ihop former för dynamiska presentationer"
+"title": "Bemästra PowerPoint-former i Java med Aspose.Slides: Skapa och koppla ihop former för dynamiska presentationer"
 "url": "/sv/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/"
 "weight": 1
 ---

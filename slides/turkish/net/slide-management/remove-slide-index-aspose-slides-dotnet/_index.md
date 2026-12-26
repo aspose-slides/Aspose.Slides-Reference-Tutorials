@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak PowerPoint sunumlarından slaytları etkili bir şekilde nasıl kaldıracağınızı öğrenin. Slayt yönetimini kolaylıkla otomatikleştirmek için adım adım kılavuzumuzu izleyin."
-"title": "Aspose.Slides for .NET&#58; kullanarak PowerPoint'te Dizinle Bir Slaytı Kaldırma Adım Adım Kılavuz"
+"title": "Aspose.Slides for .NET: kullanarak PowerPoint'te Dizinle Bir Slaytı Kaldırma Adım Adım Kılavuz"
 "url": "/tr/net/slide-management/remove-slide-index-aspose-slides-dotnet/"
 "weight": 1
 ---

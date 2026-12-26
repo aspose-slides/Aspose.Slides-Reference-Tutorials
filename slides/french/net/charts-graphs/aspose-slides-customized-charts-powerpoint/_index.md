@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Apprenez à créer des présentations PowerPoint attrayantes avec des marqueurs d'image personnalisés dans des graphiques en courbes grâce à Aspose.Slides pour .NET. Améliorez vos visualisations de données sans effort."
-"title": "Graphiques PowerPoint personnalisés dans .NET à l'aide d'Aspose.Slides &#58; ajouter des marqueurs d'image aux graphiques linéaires"
+"title": "Graphiques PowerPoint personnalisés dans .NET à l'aide d'Aspose.Slides: ajouter des marqueurs d'image aux graphiques linéaires"
 "url": "/fr/net/charts-graphs/aspose-slides-customized-charts-powerpoint/"
 "weight": 1
 ---

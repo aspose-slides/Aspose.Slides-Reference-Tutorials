@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Leer hoe u uw .NET-presentaties kunt verbeteren door opvulkleuren voor negatieve waarden in diagrammen om te keren met behulp van Aspose.Slides."
-"title": "Omkeren van vulkleur in .NET-grafieken met Aspose.Slides&#58; een handleiding voor ontwikkelaars"
+"title": "Omkeren van vulkleur in .NET-grafieken met Aspose.Slides: een handleiding voor ontwikkelaars"
 "url": "/nl/net/charts-graphs/aspose-slides-dotnet-inverted-fill-color-charts/"
 "weight": 1
 ---

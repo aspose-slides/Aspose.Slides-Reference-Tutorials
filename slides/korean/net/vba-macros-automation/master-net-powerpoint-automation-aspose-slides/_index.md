@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 자동화하는 방법을 알아보세요. SmartArt 도형을 불러오고, 저장하고, 조작하는 기술을 향상시키세요."
-"title": "Aspose.Slides를 활용한 .NET PowerPoint 자동화 마스터하기&#58; 종합 가이드"
+"title": "Aspose.Slides를 활용한 .NET PowerPoint 자동화 마스터하기: 종합 가이드"
 "url": "/ko/net/vba-macros-automation/master-net-powerpoint-automation-aspose-slides/"
 "weight": 1
 ---

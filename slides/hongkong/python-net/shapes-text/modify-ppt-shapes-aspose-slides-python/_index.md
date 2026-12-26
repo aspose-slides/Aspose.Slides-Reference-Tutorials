@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "了解如何使用 Aspose.Slides for Python 修改 PowerPoint 中的形狀調整。本指南涵蓋了從設定到高級自訂的所有內容。"
-"title": "使用 Aspose.Slides for Python 修改 PowerPoint 形狀&#58;綜合指南"
+"title": "使用 Aspose.Slides for Python 修改 PowerPoint 形狀:綜合指南"
 "url": "/zh-hant/python-net/shapes-text/modify-ppt-shapes-aspose-slides-python/"
 "weight": 1
 ---

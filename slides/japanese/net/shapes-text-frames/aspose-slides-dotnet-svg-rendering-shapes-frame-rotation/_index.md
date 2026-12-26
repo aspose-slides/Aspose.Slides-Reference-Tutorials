@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides .NET を使用して、フレームのサイズと回転を維持しながら、プレゼンテーションの図形をスケーラブル ベクター グラフィックス (SVG) に変換する方法を学習します。これにより、高品質のプレゼンテーションが実現します。"
-"title": "Aspose.Slides .NET で図形を SVG にレンダリングする&#58; フレームのサイズと回転ガイド"
+"title": "Aspose.Slides .NET で図形を SVG にレンダリングする: フレームのサイズと回転ガイド"
 "url": "/ja/net/shapes-text-frames/aspose-slides-dotnet-svg-rendering-shapes-frame-rotation/"
 "weight": 1
 ---

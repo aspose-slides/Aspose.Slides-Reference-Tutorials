@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak skonfigurować ustawienia widoku normalnego w Aspose.Slides .NET, w tym stany paska podziału i ikony konspektu. Ulepsz zarządzanie prezentacją dzięki temu szczegółowemu przewodnikowi."
-"title": "Konfigurowanie widoku normalnego w Aspose.Slides .NET&#58; Kompleksowy przewodnik po prezentacjach"
+"title": "Konfigurowanie widoku normalnego w Aspose.Slides .NET: Kompleksowy przewodnik po prezentacjach"
 "url": "/pl/net/master-slides-templates/configure-normal-view-aspose-slides-net/"
 "weight": 1
 ---

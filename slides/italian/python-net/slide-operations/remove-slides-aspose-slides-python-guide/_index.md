@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Scopri come rimuovere le diapositive dalle presentazioni PowerPoint tramite Aspose.Slides per Python. Questa guida completa illustra installazione, implementazione e applicazioni pratiche."
-"title": "Come rimuovere le diapositive usando Aspose.Slides per Python&#58; una guida completa"
+"title": "Come rimuovere le diapositive usando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/slide-operations/remove-slides-aspose-slides-python-guide/"
 "weight": 1
 ---

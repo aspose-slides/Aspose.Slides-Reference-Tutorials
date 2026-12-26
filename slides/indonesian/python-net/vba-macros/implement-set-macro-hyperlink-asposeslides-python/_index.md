@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan menerapkan klik hyperlink makro menggunakan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, penerapan, dan pemecahan masalah."
-"title": "Cara Menerapkan Set Macro Hyperlink Click di Aspose.Slides Menggunakan Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Menerapkan Set Macro Hyperlink Click di Aspose.Slides Menggunakan Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/vba-macros/implement-set-macro-hyperlink-asposeslides-python/"
 "weight": 1
 ---

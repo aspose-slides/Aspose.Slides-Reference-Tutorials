@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Özel görseller ve şık çift ton efektlerini slayt arka planları olarak eklemek için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrenin. Bu kapsamlı kılavuzla sunum becerilerinizi mükemmelleştirin."
-"title": "Master Aspose.Slides Java&#58; Slaytları Duotone Arkaplan Efektleriyle Geliştirin"
+"title": "Master Aspose.Slides Java: Slaytları Duotone Arkaplan Efektleriyle Geliştirin"
 "url": "/tr/java/images-multimedia/aspose-slides-java-duotone-slide-backgrounds/"
 "weight": 1
 ---

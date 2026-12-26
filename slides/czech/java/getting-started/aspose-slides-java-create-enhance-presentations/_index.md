@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Naučte se vytvářet, otevírat a upravovat prezentace v PowerPointu pomocí Aspose.Slides pro Javu s tímto podrobným návodem. Ideální pro automatizaci generování reportů nebo obchodních dashboardů."
-"title": "Zvládnutí Aspose.Slides v Javě&#58; Efektivní tvorba a vylepšování prezentací"
+"title": "Zvládnutí Aspose.Slides v Javě: Efektivní tvorba a vylepšování prezentací"
 "url": "/cs/java/getting-started/aspose-slides-java-create-enhance-presentations/"
 "weight": 1
 ---

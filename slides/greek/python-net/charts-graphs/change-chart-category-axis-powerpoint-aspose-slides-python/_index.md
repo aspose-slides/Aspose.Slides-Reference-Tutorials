@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Μάθετε πώς να τροποποιείτε τους άξονες κατηγοριών γραφημάτων σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτός ο οδηγός βήμα προς βήμα βελτιώνει τη σαφήνεια της παρουσίασης δεδομένων."
-"title": "Πώς να αλλάξετε τον άξονα κατηγορίας γραφήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python&#58; Οδηγός βήμα προς βήμα"
+"title": "Πώς να αλλάξετε τον άξονα κατηγορίας γραφήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Οδηγός βήμα προς βήμα"
 "url": "/el/python-net/charts-graphs/change-chart-category-axis-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

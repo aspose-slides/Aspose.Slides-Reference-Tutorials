@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara menyempurnakan presentasi Anda dengan diagram sebar menggunakan Aspose.Slides for .NET. Ikuti panduan lengkap ini untuk membuat dan menyesuaikan diagram secara efektif."
-"title": "Menambahkan Bagan Sebar ke Presentasi Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Menambahkan Bagan Sebar ke Presentasi Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/charts-graphs/aspose-slides-net-scatter-charts-presentation-guide/"
 "weight": 1
 ---

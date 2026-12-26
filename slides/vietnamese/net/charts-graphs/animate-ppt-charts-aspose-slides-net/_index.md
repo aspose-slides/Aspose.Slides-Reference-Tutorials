@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Tìm hiểu cách tạo hiệu ứng động cho biểu đồ PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này bao gồm cách tải bài thuyết trình, áp dụng hiệu ứng động và tối ưu hóa hiệu suất."
-"title": "Hoạt hình biểu đồ PowerPoint bằng Aspose.Slides .NET&#58; Hướng dẫn từng bước"
+"title": "Hoạt hình biểu đồ PowerPoint bằng Aspose.Slides .NET: Hướng dẫn từng bước"
 "url": "/vi/net/charts-graphs/animate-ppt-charts-aspose-slides-net/"
 "weight": 1
 ---

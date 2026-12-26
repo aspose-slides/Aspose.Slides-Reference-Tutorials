@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Tìm hiểu cách xoay hình dạng động trong bản trình bày PowerPoint bằng Aspose.Slides for Python. Nâng cao slide của bạn bằng các chuyển đổi sáng tạo một cách dễ dàng."
-"title": "Xoay hình dạng trong PowerPoint bằng Aspose.Slides cho Python&#58; Hướng dẫn toàn diện"
+"title": "Xoay hình dạng trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn toàn diện"
 "url": "/vi/python-net/shapes-text/rotate-shapes-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

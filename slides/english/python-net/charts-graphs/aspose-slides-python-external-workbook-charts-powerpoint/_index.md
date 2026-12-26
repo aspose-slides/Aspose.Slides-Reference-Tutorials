@@ -1,5 +1,5 @@
 ---
-title: "Create External Workbook Charts in PowerPoint with Aspose.Slides for Python&#58; A Comprehensive Guide"
+title: "Create External Workbook Charts in PowerPoint with Aspose.Slides for Python: A Comprehensive Guide"
 description: "Learn how to integrate Excel data into your PowerPoint presentations using Aspose.Slides for Python. Create dynamic charts linked to external workbooks and elevate your data presentation."
 date: "2025-04-22"
 weight: 1

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak obracać teksty wykresów za pomocą Aspose.Slides dla Java. Ten przewodnik obejmuje konfigurację, dostosowywanie i najlepsze praktyki ulepszania prezentacji."
-"title": "Obracanie tekstów wykresów w Javie za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Obracanie tekstów wykresów w Javie za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/java/charts-graphs/rotate-chart-texts-aspose-slides-java/"
 "weight": 1
 ---

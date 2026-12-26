@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aprenda a recuperar y manipular de manera eficiente diapositivas por sus identificadores únicos en presentaciones de PowerPoint con Aspose.Slides para .NET."
-"title": "Acceder a diapositivas por ID en PowerPoint con Aspose.Slides para .NET&#58; Guía paso a paso"
+"title": "Acceder a diapositivas por ID en PowerPoint con Aspose.Slides para .NET: Guía paso a paso"
 "url": "/es/net/slide-management/access-slide-by-id-aspose-slides-net/"
 "weight": 1
 ---

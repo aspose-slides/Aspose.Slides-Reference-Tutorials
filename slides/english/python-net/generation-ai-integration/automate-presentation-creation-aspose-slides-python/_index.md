@@ -1,5 +1,5 @@
 ---
-title: "Automate Presentation Creation with Aspose.Slides in Python&#58; A Comprehensive Guide"
+title: "Automate Presentation Creation with Aspose.Slides in Python: A Comprehensive Guide"
 description: "Learn how to automate PowerPoint presentations using Aspose.Slides for Python, featuring image tiling and shape customization."
 date: "2025-04-23"
 weight: 1

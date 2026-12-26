@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Dowiedz się, jak używać obrazów jako punktów wypunktowania w Aspose.Slides dla Java. Ten przewodnik obejmuje konfigurację, implementację i skuteczne zapisywanie prezentacji."
-"title": "Dodawanie punktów wypunktowania obrazów w Aspose.Slides dla Java&#58; Kompleksowy przewodnik"
+"title": "Dodawanie punktów wypunktowania obrazów w Aspose.Slides dla Java: Kompleksowy przewodnik"
 "url": "/pl/java/images-multimedia/aspose-slides-java-image-bullet-points/"
 "weight": 1
 ---

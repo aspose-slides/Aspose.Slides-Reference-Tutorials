@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Pelajari cara mengakses dan memanipulasi slide tata letak secara efisien menggunakan Aspose.Slides for .NET. Panduan ini mencakup format isian, format garis, dan menyediakan contoh praktis."
-"title": "Mengakses Format Tata Letak di .NET dengan Aspose.Slides&#58; Panduan Lengkap"
+"title": "Mengakses Format Tata Letak di .NET dengan Aspose.Slides: Panduan Lengkap"
 "url": "/id/net/master-slides-templates/access-layout-formats-aspose-slides-net/"
 "weight": 1
 ---

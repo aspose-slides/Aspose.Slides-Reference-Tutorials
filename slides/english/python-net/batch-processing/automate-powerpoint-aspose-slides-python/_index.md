@@ -1,5 +1,5 @@
 ---
-title: "Automate PowerPoint Presentations Using Aspose.Slides Python&#58; A Batch Processing Guide"
+title: "Automate PowerPoint Presentations Using Aspose.Slides Python: A Batch Processing Guide"
 description: "Learn how to automate PowerPoint presentations using Aspose.Slides for Python. This guide covers batch processing, adding slides programmatically, and optimizing your workflow with detailed code examples."
 date: "2025-04-23"
 weight: 1

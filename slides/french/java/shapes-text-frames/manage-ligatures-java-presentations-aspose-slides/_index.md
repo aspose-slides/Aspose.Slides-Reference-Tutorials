@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Maîtrisez la gestion des ligatures dans vos présentations Java avec Aspose.Slides pour Java. Apprenez à activer ou désactiver les ligatures de police lors de l'exportation au format HTML."
-"title": "Gérer les ligatures dans les présentations Java &#58; Guide d'Aspose.Slides"
+"title": "Gérer les ligatures dans les présentations Java: Guide d'Aspose.Slides"
 "url": "/fr/java/shapes-text-frames/manage-ligatures-java-presentations-aspose-slides/"
 "weight": 1
 ---

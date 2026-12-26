@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Aspose.Slides for .NET을 사용하여 차트를 만들고 사용자 지정하는 방법(백분율을 데이터 레이블로 표시하는 방법 포함)을 알아보세요. 이 단계별 가이드를 따라 해 보세요."
-"title": "Aspose.Slides .NET을 사용하여 차트를 만들고 사용자 지정하는 방법&#58; 백분율을 레이블로 표시"
+"title": "Aspose.Slides .NET을 사용하여 차트를 만들고 사용자 지정하는 방법: 백분율을 레이블로 표시"
 "url": "/ko/net/charts-graphs/create-customize-charts-aspose-slides-dotnet/"
 "weight": 1
 ---

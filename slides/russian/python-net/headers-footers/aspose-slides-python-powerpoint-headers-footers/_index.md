@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Научитесь управлять верхними и нижними колонтитулами в слайдах PowerPoint с помощью Aspose.Slides для Python. Эффективно повышайте профессионализм своих презентаций."
-"title": "Управление верхними и нижними колонтитулами PowerPoint на Python с помощью Aspose.Slides&#58; Подробное руководство"
+"title": "Управление верхними и нижними колонтитулами PowerPoint на Python с помощью Aspose.Slides: Подробное руководство"
 "url": "/ru/python-net/headers-footers/aspose-slides-python-powerpoint-headers-footers/"
 "weight": 1
 ---

@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Pelajari cara mengotomatiskan pengaturan bahasa untuk teks dalam bentuk PowerPoint menggunakan Aspose.Slides Python. Sempurnakan presentasi Anda dengan dukungan multibahasa secara efisien."
-"title": "Mengatur Bahasa dalam Bentuk PowerPoint Menggunakan Aspose.Slides Python&#58; Panduan Lengkap"
+"title": "Mengatur Bahasa dalam Bentuk PowerPoint Menggunakan Aspose.Slides Python: Panduan Lengkap"
 "url": "/id/python-net/shapes-text/aspose-slides-python-language-settings-presentation-shapes/"
 "weight": 1
 ---

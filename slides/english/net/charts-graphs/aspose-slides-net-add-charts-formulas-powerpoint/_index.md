@@ -1,5 +1,5 @@
 ---
-title: "Aspose.Slides .NET&#58; How to Add Dynamic Charts and Formulas in PowerPoint"
+title: "Aspose.Slides .NET: How to Add Dynamic Charts and Formulas in PowerPoint"
 description: "Learn how to add dynamic charts and custom formulas in PowerPoint using Aspose.Slides for .NET. This guide covers creating, customizing, and saving presentations with C#."
 date: "2025-04-15"
 weight: 1

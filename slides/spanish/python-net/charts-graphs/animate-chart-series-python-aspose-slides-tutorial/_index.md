@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a animar elementos de series de gráficos en presentaciones de PowerPoint con Aspose.Slides para Python. Mejore sus visualizaciones de datos y capte la atención de su audiencia eficazmente."
-"title": "Animar series de gráficos de PowerPoint con Python&#58; una guía con Aspose.Slides"
+"title": "Animar series de gráficos de PowerPoint con Python: una guía con Aspose.Slides"
 "url": "/es/python-net/charts-graphs/animate-chart-series-python-aspose-slides-tutorial/"
 "weight": 1
 ---

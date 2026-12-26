@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Pelajari cara memodifikasi bagan dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Panduan ini mencakup penyiapan, modifikasi data, dan banyak lagi."
-"title": "Menguasai Modifikasi Bagan Java&#58; Panduan Lengkap Menggunakan Aspose.Slides untuk Java"
+"title": "Menguasai Modifikasi Bagan Java: Panduan Lengkap Menggunakan Aspose.Slides untuk Java"
 "url": "/id/java/charts-graphs/java-chart-modifications-aspose-slides-guide/"
 "weight": 1
 ---

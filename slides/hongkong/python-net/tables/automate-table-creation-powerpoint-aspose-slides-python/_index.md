@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Aspose.Slides for Python 自動在 PowerPoint 簡報中建立和格式化表格。本指南涵蓋設定、程式碼範例和實際應用。"
-"title": "使用 Aspose.Slides for Python 在 PowerPoint 中自動建立表格&#58;逐步指南"
+"title": "使用 Aspose.Slides for Python 在 PowerPoint 中自動建立表格:逐步指南"
 "url": "/zh-hant/python-net/tables/automate-table-creation-powerpoint-aspose-slides-python/"
 "weight": 1
 ---

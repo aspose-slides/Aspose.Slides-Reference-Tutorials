@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Dowiedz się, jak tworzyć i zarządzać wykresami w prezentacjach Java przy użyciu Aspose.Slides. Ten przewodnik obejmuje konfigurację, tworzenie wykresów, zarządzanie danymi i optymalizację w celu efektywnej wizualizacji danych."
-"title": "Opanowanie wykresów Java za pomocą Aspose.Slides&#58; Kompleksowy przewodnik"
+"title": "Opanowanie wykresów Java za pomocą Aspose.Slides: Kompleksowy przewodnik"
 "url": "/pl/java/charts-graphs/master-java-charts-aspose-slides/"
 "weight": 1
 ---

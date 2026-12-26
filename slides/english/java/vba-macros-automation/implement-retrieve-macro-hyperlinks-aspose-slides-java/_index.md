@@ -1,5 +1,5 @@
 ---
-title: "Implement and Retrieve Macro Hyperlinks in Aspose.Slides for Java&#58; A Comprehensive Guide"
+title: "Implement and Retrieve Macro Hyperlinks in Aspose.Slides for Java: A Comprehensive Guide"
 description: "Learn how to implement and retrieve macro hyperlinks in Aspose.Slides for Java with this step-by-step guide. Enhance your presentations' interactivity today."
 date: "2025-04-18"
 weight: 1

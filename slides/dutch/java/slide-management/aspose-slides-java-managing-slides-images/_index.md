@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Leer hoe u dia's en afbeeldingen in PowerPoint-presentaties beheert met Aspose.Slides voor Java. Deze uitgebreide handleiding behandelt het initialiseren, toevoegen, opmaken en opslaan van dia's."
-"title": "Aspose.Slides Java onder de knie krijgen&#58; dia's en afbeeldingen effectief beheren"
+"title": "Aspose.Slides Java onder de knie krijgen: dia's en afbeeldingen effectief beheren"
 "url": "/nl/java/slide-management/aspose-slides-java-managing-slides-images/"
 "weight": 1
 ---

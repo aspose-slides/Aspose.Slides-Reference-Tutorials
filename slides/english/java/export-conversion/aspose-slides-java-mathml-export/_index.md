@@ -1,5 +1,5 @@
 ---
-title: "How to Export MathML with Aspose.Slides for Java&#58; A Step-by-Step Guide"
+title: "How to Export MathML with Aspose.Slides for Java: A Step-by-Step Guide"
 description: "Learn how to create and export mathematical expressions as MathML using Aspose.Slides for Java. Enhance your presentations with dynamic math features."
 date: "2025-04-17"
 weight: 1

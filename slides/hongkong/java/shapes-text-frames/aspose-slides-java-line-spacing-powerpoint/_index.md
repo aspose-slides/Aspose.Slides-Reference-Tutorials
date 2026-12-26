@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "了解如何使用 Aspose.Slides for Java 調整 PowerPoint 簡報中的行距。透過本逐步指南增強投影片的可讀性和視覺吸引力。"
-"title": "使用 Aspose.Slides Java&#58; 在 PowerPoint 中掌握行距綜合指南"
+"title": "使用 Aspose.Slides Java: 在 PowerPoint 中掌握行距綜合指南"
 "url": "/zh-hant/java/shapes-text-frames/aspose-slides-java-line-spacing-powerpoint/"
 "weight": 1
 ---

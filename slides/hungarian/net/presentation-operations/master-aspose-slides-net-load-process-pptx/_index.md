@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Ismerje meg, hogyan tölthet be, érhet el és dolgozhat fel hatékonyan PowerPoint-bemutatókat az Aspose.Slides for .NET segítségével. Ez az útmutató a beállítást, a diák kezelését és a vonalirány kiszámítását ismerteti."
-"title": "Az Aspose.Slides .NET elsajátítása&#58; PPTX fájlok hatékony betöltése és feldolgozása"
+"title": "Az Aspose.Slides .NET elsajátítása: PPTX fájlok hatékony betöltése és feldolgozása"
 "url": "/hu/net/presentation-operations/master-aspose-slides-net-load-process-pptx/"
 "weight": 1
 ---

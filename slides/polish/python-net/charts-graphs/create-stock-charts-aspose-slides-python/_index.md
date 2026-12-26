@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak tworzyć efektywne wykresy giełdowe za pomocą biblioteki Aspose.Slides dla Pythona. Ten przewodnik obejmuje instalację, dostosowywanie wykresów i praktyczne zastosowania."
-"title": "Tworzenie wykresów giełdowych w Pythonie za pomocą Aspose.Slides&#58; Przewodnik krok po kroku"
+"title": "Tworzenie wykresów giełdowych w Pythonie za pomocą Aspose.Slides: Przewodnik krok po kroku"
 "url": "/pl/python-net/charts-graphs/create-stock-charts-aspose-slides-python/"
 "weight": 1
 ---

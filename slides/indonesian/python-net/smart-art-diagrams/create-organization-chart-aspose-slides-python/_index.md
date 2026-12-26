@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Pelajari cara membuat dan menyimpan bagan organisasi profesional di PowerPoint dengan Aspose.Slides untuk Python. Panduan ini mencakup penyiapan, penerapan, dan pemecahan masalah."
-"title": "Cara Membuat Bagan Organisasi menggunakan Aspose.Slides untuk Python&#58; Panduan Langkah demi Langkah"
+"title": "Cara Membuat Bagan Organisasi menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah"
 "url": "/id/python-net/smart-art-diagrams/create-organization-chart-aspose-slides-python/"
 "weight": 1
 ---

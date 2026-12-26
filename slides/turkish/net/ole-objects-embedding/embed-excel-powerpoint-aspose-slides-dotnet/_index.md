@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Aspose.Slides for .NET kullanarak Excel elektronik tablolarını PowerPoint'te etkileşimli OLE nesneleri olarak nasıl yerleştireceğinizi ve özelleştireceğinizi öğrenin. Sunumlarınızı dinamik içeriklerle geliştirin."
-"title": "Aspose.Slides for .NET Kullanarak Excel'i PowerPoint'e Gömün&#58; OLE Nesne Çerçevelerine İlişkin Tam Kılavuz"
+"title": "Aspose.Slides for .NET Kullanarak Excel'i PowerPoint'e Gömün: OLE Nesne Çerçevelerine İlişkin Tam Kılavuz"
 "url": "/tr/net/ole-objects-embedding/embed-excel-powerpoint-aspose-slides-dotnet/"
 "weight": 1
 ---

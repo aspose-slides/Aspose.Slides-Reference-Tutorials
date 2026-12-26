@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Dowiedz się, jak tworzyć i konfigurować profesjonalne slajdy prezentacji przy użyciu Aspose.Slides dla .NET. Ten przewodnik obejmuje konfigurację, formatowanie tekstu i najlepsze praktyki."
-"title": "Opanuj slajdy prezentacji dzięki Aspose.Slides dla .NET&#58; Kompleksowy przewodnik"
+"title": "Opanuj slajdy prezentacji dzięki Aspose.Slides dla .NET: Kompleksowy przewodnik"
 "url": "/pl/net/master-slides-templates/master-presentation-slides-aspose-slides-dotnet/"
 "weight": 1
 ---

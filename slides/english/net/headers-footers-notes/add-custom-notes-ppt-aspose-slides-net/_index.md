@@ -1,5 +1,5 @@
 ---
-title: "Add Custom Notes to PowerPoint Slides Using Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Add Custom Notes to PowerPoint Slides Using Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to add custom notes to PowerPoint slides using Aspose.Slides for .NET, enhancing your presentations with personalized annotations."
 date: "2025-04-16"
 weight: 1

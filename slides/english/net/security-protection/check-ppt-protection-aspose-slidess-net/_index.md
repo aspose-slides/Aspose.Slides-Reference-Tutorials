@@ -1,5 +1,5 @@
 ---
-title: "Check PPT Protection with Aspose.Slides for .NET&#58; A Comprehensive Guide"
+title: "Check PPT Protection with Aspose.Slides for .NET: A Comprehensive Guide"
 description: "Learn how to check PowerPoint protection using Aspose.Slides for .NET. Discover techniques to verify write and open protection in PPT files efficiently."
 date: "2025-04-15"
 weight: 1

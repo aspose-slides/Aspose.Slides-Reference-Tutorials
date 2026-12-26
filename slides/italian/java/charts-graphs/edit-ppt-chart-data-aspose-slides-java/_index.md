@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come modificare in modo efficiente i dati dei grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Questa guida illustra la configurazione, esempi di codice e le best practice."
-"title": "Come modificare i dati dei grafici di PowerPoint utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Come modificare i dati dei grafici di PowerPoint utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/"
 "weight": 1
 ---

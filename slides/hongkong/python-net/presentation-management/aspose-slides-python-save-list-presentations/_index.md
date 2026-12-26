@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "了解如何使用 Python 將 Aspose.Slides 簡報和清單檔案儲存在目錄中。提升您的簡報管理技能。"
-"title": "Aspose.Slides Python&#58;如何有效地保存和列出簡報"
+"title": "Aspose.Slides Python:如何有效地保存和列出簡報"
 "url": "/zh-hant/python-net/presentation-management/aspose-slides-python-save-list-presentations/"
 "weight": 1
 ---

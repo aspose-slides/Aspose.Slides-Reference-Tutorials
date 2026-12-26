@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara membuat dan menyesuaikan persegi panjang dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Panduan ini mencakup praktik instalasi, pengaturan, dan pengodean."
-"title": "Membuat Persegi Panjang di PowerPoint Menggunakan Aspose.Slides .NET&#58; Panduan Langkah demi Langkah"
+"title": "Membuat Persegi Panjang di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah"
 "url": "/id/net/shapes-text-frames/aspose-slides-net-create-rectangle-powerpoint/"
 "weight": 1
 ---

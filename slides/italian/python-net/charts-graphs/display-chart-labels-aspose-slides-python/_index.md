@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come migliorare le tue presentazioni PowerPoint aggiungendo etichette ai grafici con Aspose.Slides per Python. Segui questa guida passo passo per migliorare la visualizzazione dei dati."
-"title": "Come visualizzare le etichette dei grafici in PowerPoint utilizzando Aspose.Slides per Python&#58; una guida completa"
+"title": "Come visualizzare le etichette dei grafici in PowerPoint utilizzando Aspose.Slides per Python: una guida completa"
 "url": "/it/python-net/charts-graphs/display-chart-labels-aspose-slides-python/"
 "weight": 1
 ---

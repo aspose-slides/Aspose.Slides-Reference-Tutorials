@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "了解如何使用 Aspose.Slides for .NET 將數學運算式匯出為 MathML。本指南涵蓋設定、程式碼實作和實際應用。"
-"title": "如何使用 Aspose.Slides .NET 從簡報中匯出 MathML&#58;逐步指南"
+"title": "如何使用 Aspose.Slides .NET 從簡報中匯出 MathML:逐步指南"
 "url": "/zh-hant/net/export-conversion/export-mathml-asposeslides-net-guide/"
 "weight": 1
 ---

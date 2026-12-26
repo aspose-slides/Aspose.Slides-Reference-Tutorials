@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Aprenda a personalizar las leyendas de gráficos y los ejes verticales en PowerPoint con Aspose.Slides para Python. Mejore sus presentaciones con visualizaciones de datos personalizadas."
-"title": "Personalice gráficos de PowerPoint con Aspose.Slides para Python&#58; adapte leyendas y ejes"
+"title": "Personalice gráficos de PowerPoint con Aspose.Slides para Python: adapte leyendas y ejes"
 "url": "/es/python-net/charts-graphs/customize-powerpoint-charts-aspose-slides-python/"
 "weight": 1
 ---

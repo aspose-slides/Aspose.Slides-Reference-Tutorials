@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "了解如何使用 Aspose.Slides for Python 以程式設計方式建立和儲存圖表影像。本逐步指南涵蓋設定、實施和實際應用。"
-"title": "如何在 Python 中使用 Aspose.Slides 建立和保存圖表圖像&#58;逐步指南"
+"title": "如何在 Python 中使用 Aspose.Slides 建立和保存圖表圖像:逐步指南"
 "url": "/zh-hant/python-net/charts-graphs/create-save-chart-images-aspose-slides-python/"
 "weight": 1
 ---

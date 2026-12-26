@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Scopri come integrare perfettamente i video di YouTube nelle tue presentazioni PowerPoint utilizzando Aspose.Slides per Java. Questa guida copre tutto, dalla configurazione all'ottimizzazione."
-"title": "Incorpora video di YouTube in PowerPoint utilizzando Aspose.Slides per Java&#58; una guida completa"
+"title": "Incorpora video di YouTube in PowerPoint utilizzando Aspose.Slides per Java: una guida completa"
 "url": "/it/java/images-multimedia/embed-youtube-videos-aspose-slides-java/"
 "weight": 1
 ---

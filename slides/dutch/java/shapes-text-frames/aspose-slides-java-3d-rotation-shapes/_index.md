@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Leer hoe u met Aspose.Slides voor Java aantrekkelijke 3D-rotatie-effecten kunt toepassen op rechthoekige vormen in PowerPoint-presentaties. Zo vergroot u moeiteloos de visuele aantrekkingskracht."
-"title": "3D-effecten onder de knie krijgen&#58; 3D-rotatie toepassen op vormen met Aspose.Slides voor Java"
+"title": "3D-effecten onder de knie krijgen: 3D-rotatie toepassen op vormen met Aspose.Slides voor Java"
 "url": "/nl/java/shapes-text-frames/aspose-slides-java-3d-rotation-shapes/"
 "weight": 1
 ---

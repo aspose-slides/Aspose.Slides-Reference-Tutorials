@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Pelajari cara memutar bentuk dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET dengan panduan langkah demi langkah ini. Sempurnakan slide Anda dengan mudah."
-"title": "Memutar Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET&#58; Panduan Lengkap"
+"title": "Memutar Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap"
 "url": "/id/net/shapes-text-frames/rotate-shapes-powerpoint-aspose-slides-net/"
 "weight": 1
 ---

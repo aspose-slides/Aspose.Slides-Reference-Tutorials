@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "Μάθετε πώς να προσθέτετε απρόσκοπτα υψηλής ποιότητας, κλιμακούμενα διανυσματικά γραφικά (SVG) σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Αυτός ο οδηγός βήμα προς βήμα καλύπτει την εγκατάσταση, την υλοποίηση και τη βελτιστοποίηση."
-"title": "Εκμάθηση Aspose.Slides .NET&#58; Προσθήκη SVG σε παρουσιάσεις PowerPoint"
+"title": "Εκμάθηση Aspose.Slides .NET: Προσθήκη SVG σε παρουσιάσεις PowerPoint"
 "url": "/el/net/images-multimedia/aspose-slides-net-add-svg-powerpoint/"
 "weight": 1
 ---

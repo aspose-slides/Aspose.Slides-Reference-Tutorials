@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-17"
 "description": "Tìm hiểu cách tạo bài thuyết trình động và tương tác bằng Aspose.Slides for Java. Hướng dẫn này bao gồm thiết lập, hoạt ảnh, hình dạng và nhiều hơn nữa."
-"title": "Tạo bài thuyết trình hấp dẫn với Aspose.Slides cho Java&#58; Hướng dẫn toàn diện"
+"title": "Tạo bài thuyết trình hấp dẫn với Aspose.Slides cho Java: Hướng dẫn toàn diện"
 "url": "/vi/java/formatting-styles/engaging-presentations-aspose-slides-java/"
 "weight": 1
 ---

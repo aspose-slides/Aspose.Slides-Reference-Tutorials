@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "ActiveX 컨트롤을 사용하는 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 비디오를 포함하는 방법을 알아보세요. 이 가이드는 멀티미디어 콘텐츠를 원활하게 통합하는 단계별 지침을 제공합니다."
-"title": "Aspose.Slides 및 ActiveX 컨트롤을 사용하여 PowerPoint에 비디오 삽입하기&#58; 단계별 가이드"
+"title": "Aspose.Slides 및 ActiveX 컨트롤을 사용하여 PowerPoint에 비디오 삽입하기: 단계별 가이드"
 "url": "/ko/net/images-multimedia/embed-videos-powerpoint-aspose-slides-activex/"
 "weight": 1
 ---

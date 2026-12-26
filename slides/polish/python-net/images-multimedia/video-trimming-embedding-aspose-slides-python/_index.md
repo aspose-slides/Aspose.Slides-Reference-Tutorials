@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-23"
 "description": "Dowiedz się, jak bezproblemowo przycinać i osadzać filmy w prezentacjach PowerPoint, korzystając z potężnej biblioteki Aspose.Slides dla języka Python. Ulepszaj swoje slajdy dynamiczną zawartością wideo bez wysiłku."
-"title": "Przycinanie i osadzanie filmów w programie PowerPoint za pomocą Aspose.Slides Python&#58; Kompletny przewodnik"
+"title": "Przycinanie i osadzanie filmów w programie PowerPoint za pomocą Aspose.Slides Python: Kompletny przewodnik"
 "url": "/pl/python-net/images-multimedia/video-trimming-embedding-aspose-slides-python/"
 "weight": 1
 ---

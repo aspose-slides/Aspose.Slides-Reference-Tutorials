@@ -1,5 +1,5 @@
 ---
-title: "Clone Slides in Presentations Using Aspose.Slides .NET&#58; A Comprehensive Guide"
+title: "Clone Slides in Presentations Using Aspose.Slides .NET: A Comprehensive Guide"
 description: "Learn how to efficiently clone slides within sections of a presentation using Aspose.Slides for .NET, saving time and reducing errors."
 date: "2025-04-16"
 weight: 1

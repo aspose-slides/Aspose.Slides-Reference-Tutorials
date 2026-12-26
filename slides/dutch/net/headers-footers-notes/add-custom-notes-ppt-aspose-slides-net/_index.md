@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-16"
 "description": "Leer hoe u met Aspose.Slides voor .NET aangepaste notities aan PowerPoint-dia's kunt toevoegen en uw presentaties kunt verbeteren met gepersonaliseerde aantekeningen."
-"title": "Aangepaste notities toevoegen aan PowerPoint-dia's met Aspose.Slides voor .NET&#58; een uitgebreide handleiding"
+"title": "Aangepaste notities toevoegen aan PowerPoint-dia's met Aspose.Slides voor .NET: een uitgebreide handleiding"
 "url": "/nl/net/headers-footers-notes/add-custom-notes-ppt-aspose-slides-net/"
 "weight": 1
 ---

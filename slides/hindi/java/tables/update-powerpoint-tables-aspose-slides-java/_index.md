@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-18"
 "description": "Aspose.Slides for Java का उपयोग करके PowerPoint तालिकाओं को प्रोग्रामेटिक रूप से अपडेट करना सीखें। यह मार्गदर्शिका प्रस्तुतियाँ लोड करना, स्लाइड और तालिकाओं तक पहुँचना, सामग्री अपडेट करना और परिवर्तनों को कुशलतापूर्वक सहेजना शामिल करती है।"
-"title": "Java में Aspose.Slides के साथ PowerPoint टेबल्स को अपडेट करें&#58; एक व्यापक गाइड"
+"title": "Java में Aspose.Slides के साथ PowerPoint टेबल्स को अपडेट करें: एक व्यापक गाइड"
 "url": "/hi/java/tables/update-powerpoint-tables-aspose-slides-java/"
 "weight": 1
 ---

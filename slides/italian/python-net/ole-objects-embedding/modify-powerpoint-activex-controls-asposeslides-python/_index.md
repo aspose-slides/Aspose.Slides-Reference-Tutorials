@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Scopri come modificare il testo delle caselle di testo, le didascalie dei pulsanti e le immagini in PowerPoint utilizzando Aspose.Slides con Python. Arricchisci le tue presentazioni con elementi interattivi."
-"title": "Master Aspose.Slides per Python&#58; modifica facilmente i controlli ActiveX di PowerPoint"
+"title": "Master Aspose.Slides per Python: modifica facilmente i controlli ActiveX di PowerPoint"
 "url": "/it/python-net/ole-objects-embedding/modify-powerpoint-activex-controls-asposeslides-python/"
 "weight": 1
 ---

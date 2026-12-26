@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-24"
 "description": "Leer hoe je externe lettertypen laadt met Aspose.Slides voor Python. Deze handleiding bevat best practices, stapsgewijze instructies en prestatietips."
-"title": "Externe lettertypen laden in Python-presentaties met Aspose.Slides&#58; een uitgebreide handleiding"
+"title": "Externe lettertypen laden in Python-presentaties met Aspose.Slides: een uitgebreide handleiding"
 "url": "/nl/python-net/formatting-styles/master-external-font-loading-aspose-slides-python/"
 "weight": 1
 ---

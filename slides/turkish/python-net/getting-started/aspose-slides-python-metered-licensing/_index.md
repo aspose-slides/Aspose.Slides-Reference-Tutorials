@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python'da Aspose.Slides ile ölçülü lisanslamayı nasıl uygulayacağınızı öğrenin. API tüketimini takip edin, kaynakları verimli bir şekilde yönetin ve lisans sınırlarına uyumu sağlayın."
-"title": "Aspose.Slides for Python'da Ölçülü Lisanslamanın Uygulanması&#58; Kapsamlı Bir Kılavuz"
+"title": "Aspose.Slides for Python'da Ölçülü Lisanslamanın Uygulanması: Kapsamlı Bir Kılavuz"
 "url": "/tr/python-net/getting-started/aspose-slides-python-metered-licensing/"
 "weight": 1
 ---

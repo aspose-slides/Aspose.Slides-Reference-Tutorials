@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-22"
 "description": "Python için Aspose.Slides'ı kullanarak grafik düzen boyutlarını programlı olarak nasıl ekleyeceğinizi ve alacağınızı öğrenin. Sunumlarınızı dinamik grafiklerle geliştirin."
-"title": "Python için Aspose.Slides'ı Yönetin&#58; Grafik Düzeni Boyutlarını Ekleyin ve Alın"
+"title": "Python için Aspose.Slides'ı Yönetin: Grafik Düzeni Boyutlarını Ekleyin ve Alın"
 "url": "/tr/python-net/charts-graphs/aspose-slides-python-add-retrieve-chart-layout/"
 "weight": 1
 ---

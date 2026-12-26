@@ -1,7 +1,7 @@
 ---
 "date": "2025-04-15"
 "description": "เรียนรู้วิธีใช้เอฟเฟ็กต์เอียงกับรูปร่างใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อปรับปรุงสไลด์ของคุณ"
-"title": "เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ด้วย Aspose.Slides .NET&#58; การใช้เอฟเฟกต์เอียงกับรูปร่าง"
+"title": "เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ด้วย Aspose.Slides .NET: การใช้เอฟเฟกต์เอียงกับรูปร่าง"
 "url": "/th/net/shapes-text-frames/apply-bevel-effects-powerpoint-shapes-asposel/"
 "weight": 1
 ---
