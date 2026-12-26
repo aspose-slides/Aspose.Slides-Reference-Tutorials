@@ -196,7 +196,7 @@ presentation.save(resultPath, SaveFormat.Pptx);
 
 ## 常見問答
 
-### 如何在新專案中安裝 Aspose.Slides？
+**如何在新專案中安裝 Aspose.Slides？**
 
 請依照「設定 Aspose.Slides for Java」中的步驟操作，並確保已滿足所有先決條件。
 

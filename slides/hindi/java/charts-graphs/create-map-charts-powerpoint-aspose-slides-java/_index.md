@@ -203,7 +203,7 @@ Aspose.Slides for Java का उपयोग करके PowerPoint में 
 
 ## FAQ सेक्शन
 
-### नए प्रोजेक्ट के लिए Aspose.Slides कैसे इंस्टॉल करें?
+**नए प्रोजेक्ट के लिए Aspose.Slides कैसे इंस्टॉल करें?**
 
 `Setting Up Aspose.Slides for Java` के तहत सेटअप चरणों का पालन करें और सभी पूर्वापेक्षाएँ पूरी हों यह सुनिश्चित करें।
 

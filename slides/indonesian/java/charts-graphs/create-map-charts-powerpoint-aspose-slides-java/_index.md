@@ -195,7 +195,7 @@ Membuat diagram peta di PowerPoint menggunakan Aspose.Slides untuk Java menjadi 
 
 ## Bagian FAQ
 
-### Bagaimana cara menginstal Aspose.Slides untuk proyek baru?
+**Bagaimana cara menginstal Aspose.Slides untuk proyek baru?**  
 Ikuti langkah-langkah penyiapan di bawah "Setting Up Aspose.Slides for Java" dan pastikan semua prasyarat terpenuhi.
 
 **Q: Bisakah saya menambahkan beberapa diagram peta ke slide yang sama?**  

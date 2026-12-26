@@ -196,7 +196,7 @@ Das Erstellen eines Karten‑Diagramms in PowerPoint mit Aspose.Slides für Java
 
 ## FAQ‑Abschnitt
 
-### Wie installiere ich Aspose.Slides für ein neues Projekt?
+**Wie installiere ich Aspose.Slides für ein neues Projekt?**  
 Befolgen Sie die Einrichtungsschritte unter „Aspose.Slides für Java einrichten“ und stellen Sie sicher, dass alle Voraussetzungen erfüllt sind.
 
 **F: Kann ich mehrere Karten‑Diagramme auf derselben Folie hinzufügen?**  

@@ -196,7 +196,7 @@ presentation.save(resultPath, SaveFormat.Pptx);
 
 ## ส่วนคำถามที่พบบ่อย
 
-### วิธีการติดตั้ง Aspose.Slides สำหรับโปรเจคใหม่?
+**วิธีการติดตั้ง Aspose.Slides สำหรับโปรเจคใหม่?**
 
 ทำตามขั้นตอนการตั้งค่าภายใต้ “Setting Up Aspose.Slides for Java” และตรวจสอบให้แน่ใจว่าตรงตามข้อกำหนดทั้งหมด.
 

@@ -194,7 +194,7 @@ Aspose.Slides for Java를 이용해 PowerPoint에 지도 차트를 만드는 과
 
 ## FAQ 섹션
 
-### Aspose.Slides를 새 프로젝트에 설치하려면 어떻게 해야 하나요?
+**Aspose.Slides를 새 프로젝트에 설치하려면 어떻게 해야 하나요?**  
 "Setting Up Aspose.Slides for Java" 섹션의 설정 단계를 따라 모든 사전 요구 사항을 충족하십시오.
 
 **Q: 동일 슬라이드에 여러 지도 차트를 추가할 수 있나요?**  

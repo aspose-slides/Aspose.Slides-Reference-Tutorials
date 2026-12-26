@@ -195,7 +195,7 @@ Creare un grafico cartografico in PowerPoint usando Aspose.Slides per Java è se
 
 ## Sezione FAQ
 
-### Come installo Aspose.Slides per un nuovo progetto?
+**Come installo Aspose.Slides per un nuovo progetto?**  
 Segui i passaggi di configurazione nella sezione "Configurare Aspose.Slides per Java" e assicurati che tutti i prerequisiti siano soddisfatti.
 
 **D: Posso aggiungere più grafici cartografici alla stessa diapositiva?**  

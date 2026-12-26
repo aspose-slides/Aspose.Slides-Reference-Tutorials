@@ -195,7 +195,7 @@ Việc tạo biểu đồ bản đồ trong PowerPoint bằng Aspose.Slides cho 
 
 ## Phần Câu hỏi thường gặp
 
-### Làm sao tôi cài đặt Aspose.Slides cho một dự án mới?
+**Làm sao tôi cài đặt Aspose.Slides cho một dự án mới?**  
 Thực hiện các bước thiết lập trong mục “Cài đặt Aspose.Slides cho Java” và đảm bảo mọi yêu cầu trước đã được đáp ứng.
 
 **Q: Tôi có thể thêm nhiều biểu đồ bản đồ vào cùng một slide không?**  

@@ -197,7 +197,7 @@ Tworzenie wykresu mapy w PowerPoint przy użyciu Aspose.Slides for Java jest pro
 
 ## Sekcja FAQ
 
-### Jak zainstalować Aspose.Slides w nowym projekcie?
+**Jak zainstalować Aspose.Slides w nowym projekcie?**
 
 Postępuj zgodnie z krokami konfiguracji w sekcji „Konfiguracja Aspose.Slides for Java” i upewnij się, że wszystkie wymagania wstępne są spełnione.
 

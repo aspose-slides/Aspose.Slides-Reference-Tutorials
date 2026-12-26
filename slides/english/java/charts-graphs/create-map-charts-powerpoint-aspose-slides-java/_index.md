@@ -193,7 +193,7 @@ Creating a map chart in PowerPoint using Aspose.Slides for Java is straightforwa
 
 ## FAQ Section
 
-### How do I install Aspose.Slides for a new project?
+**How do I install Aspose.Slides for a new project?**  
 Follow the setup steps under "Setting Up Aspose.Slides for Java" and ensure all prerequisites are met.
 
 **Q: Can I add multiple map charts to the same slide?**  

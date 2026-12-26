@@ -195,7 +195,7 @@ Criar um gráfico de mapa no PowerPoint usando Aspose.Slides para Java é simple
 
 ## Seção de Perguntas Frequentes
 
-### Como instalo o Aspose.Slides em um novo projeto?
+**Como instalo o Aspose.Slides em um novo projeto?**  
 Siga as etapas de configuração em "Configurando Aspose.Slides para Java" e certifique‑se de que todos os pré‑requisitos estejam atendidos.
 
 **P: Posso adicionar vários gráficos de mapa ao mesmo slide?**  

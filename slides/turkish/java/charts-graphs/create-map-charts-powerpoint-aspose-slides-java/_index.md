@@ -195,7 +195,7 @@ Aspose.Slides for Java kullanarak PowerPoint'te bir harita grafiği oluşturmak,
 
 ## SSS Bölümü
 
-### Aspose.Slides'ı yeni bir projeye nasıl kurarım?
+**Aspose.Slides'ı yeni bir projeye nasıl kurarım?**  
 "Aspose.Slides for Java Kurulumu" bölümündeki adımları izleyin ve tüm önkoşulların karşılandığından emin olun.
 
 **S: Aynı slayta birden fazla harita grafiği ekleyebilir miyim?**  

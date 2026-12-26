@@ -196,7 +196,7 @@ A térképes diagram létrehozása PowerPointban az Aspose.Slides for Java‑val
 
 ## Gyakran Ismételt Kérdések
 
-### Hogyan telepítem az Aspose.Slides‑t egy új projekthez?
+**Hogyan telepítem az Aspose.Slides‑t egy új projekthez?**  
 Kövesse a „Setting Up Aspose.Slides for Java” részben leírt lépéseket, és győződjön meg róla, hogy minden előfeltétel teljesül.
 
 **Q: Hozzáadhatok több térképes diagramot ugyanahhoz a diához?**  
