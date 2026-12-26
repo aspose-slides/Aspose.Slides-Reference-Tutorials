@@ -151,20 +151,20 @@ I passaggi successivi potrebbero includere l'esplorazione di manipolazioni di di
 
 ## Sezione FAQ
 
-**D1: Qual è lo scopo principale del recupero delle proprietà efficaci delle cornici di testo?**
-- R: Consente un controllo dettagliato sulla formattazione del testo nelle diapositive di PowerPoint, garantendo la coerenza tra le presentazioni.
+**D1: Qual è lo scopo principale del recupero delle proprietà efficaci delle cornici di testo?**  
+Consente un controllo dettagliato sulla formattazione del testo nelle diapositive di PowerPoint, garantendo la coerenza tra le presentazioni.
 
-**D2: Posso utilizzare Aspose.Slides senza acquistare subito una licenza?**
-- R: Sì, puoi iniziare con una prova gratuita o una licenza temporanea per valutarne le capacità.
+**D2: Posso utilizzare Aspose.Slides senza acquistare subito una licenza?**  
+Sì, puoi iniziare con una prova gratuita o una licenza temporanea per valutarne le capacità.
 
-**D3: Come faccio a gestire più cornici di testo in una singola diapositiva?**
-- A: scorrere la raccolta di forme e applicare una logica simile a ciascuna `IAutoShape`.
+**D3: Come faccio a gestire più cornici di testo in una singola diapositiva?**  
+scorrere la raccolta di forme e applicare una logica simile a ciascuna `IAutoShape`.
 
-**D4: Cosa dovrei considerare quando utilizzo Aspose.Slides in applicazioni su larga scala?**
-- A: Prestare attenzione alla gestione della memoria, utilizzare strutture dati efficienti e sfruttare l'elaborazione batch ove possibile.
+**D4: Cosa dovrei considerare quando utilizzo Aspose.Slides in applicazioni su larga scala?**  
+Prestare attenzione alla gestione della memoria, utilizzare strutture dati efficienti e sfruttare l'elaborazione batch ove possibile.
 
-**D5: Esistono librerie alternative per la manipolazione di PowerPoint in Java?**
-- R: Sì, ma Aspose.Slides offre un set completo di funzionalità che risulta particolarmente potente per le soluzioni di livello aziendale.
+**D5: Esistono librerie alternative per la manipolazione di PowerPoint in Java?**  
+Sì, ma Aspose.Slides offre un set completo di funzionalità che risulta particolarmente potente per le soluzioni di livello aziendale.
 
 ## Risorse
 

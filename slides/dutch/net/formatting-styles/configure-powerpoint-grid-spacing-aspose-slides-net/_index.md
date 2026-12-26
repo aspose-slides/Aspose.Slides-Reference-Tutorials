@@ -135,20 +135,20 @@ Klaar om het uit te proberen? Implementeer de oplossing in uw volgende project e
 
 ## FAQ-sectie
 
-**Vraag 1:** Wat is rasterafstand in PowerPoint?
-- **A:** Met rasterafstand wordt de afstand bedoeld tussen de lijnen in het lay-outraster van een dia. Hiermee kunnen ontwerpers elementen consistent uitlijnen.
+**Vraag 1: Wat is rasterafstand in PowerPoint?**  
+Met rasterafstand wordt de afstand bedoeld tussen de lijnen in het lay-outraster van een dia. Hiermee kunnen ontwerpers elementen consistent uitlijnen.
 
-**Vraag 2:** Hoe gaat Aspose.Slides om met grote presentaties?
-- **A:** Het beheert bronnen efficiënt, maar let wel altijd op het geheugengebruik voor zeer grote bestanden.
+**Vraag 2: Hoe gaat Aspose.Slides om met grote presentaties?**  
+Het beheert bronnen efficiënt, maar let wel altijd op het geheugengebruik voor zeer grote bestanden.
 
-**Vraag 3:** Kan ik voor elke dia een andere rasterafstand instellen?
-- **A:** Ja, u kunt indien nodig voor elke dia afzonderlijk instellingen configureren.
+**Vraag 3: Kan ik voor elke dia een andere rasterafstand instellen?**  
+Ja, u kunt indien nodig voor elke dia afzonderlijk instellingen configureren.
 
-**Vraag 4:** Welke formaten worden door Aspose.Slides ondersteund voor het opslaan van presentaties?
-- **A:** Het ondersteunt verschillende formaten, waaronder PPTX, PDF en meer.
+**Vraag 4: Welke formaten worden door Aspose.Slides ondersteund voor het opslaan van presentaties?**  
+Het ondersteunt verschillende formaten, waaronder PPTX, PDF en meer.
 
-**Vraag 5:** Is er ondersteuning beschikbaar als ik problemen ondervind?
-- **A:** Ja, Aspose biedt uitgebreide documentatie en een ondersteunend communityforum voor het oplossen van problemen.
+**Vraag 5: Is er ondersteuning beschikbaar als ik problemen ondervind?**  
+Ja, Aspose biedt uitgebreide documentatie en een ondersteunend communityforum voor het oplossen van problemen.
 
 ## Bronnen
 

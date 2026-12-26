@@ -112,16 +112,22 @@ När du arbetar med Aspose.Slides:
 Genom att följa den här guiden har du lärt dig hur du renderar bilder med anteckningar och kommentarer med hjälp av Aspose.Slides för Java. Den här funktionen förbättrar din förmåga att visualisera feedback direkt på bilderna, vilket effektiviserar granskningsprocessen.
 För att utforska Aspose.Slides funktioner ytterligare, överväg att experimentera med olika layoutkonfigurationer eller integrera dessa renderingar i större arbetsflöden.
 ## FAQ-sektion
-**F1: Vad är Aspose.Slides för Java?**
-- A1: Det är ett bibliotek som låter dig skapa och manipulera PowerPoint-presentationer programmatiskt i Java.
-**F2: Hur ändrar jag färgen på kommentarer i min bildrendering?**
-- A2: Användning `notesOptions.setCommentsAreaColor(Color.RED);` för att ställa in önskad färg.
-**F3: Kan jag rendera alla bilder samtidigt?**
-- A3: Ja, du kan loopa igenom varje bild och tillämpa liknande renderingslogik som visas ovan.
-**F4: Vad händer om mitt kommentarsområde är för brett?**
-- A4: Justera bredden med hjälp av `notesOptions.setCommentsAreaWidth(200);` till din önskade storlek.
-**F5: Hur hanterar jag stora presentationer effektivt?**
-- A5: Se till att du gör dig av med resurserna `pres.dispose();` och använda effektiva datahanteringsmetoder i Java.
+
+**F1: Vad är Aspose.Slides för Java?**  
+Det är ett bibliotek som låter dig skapa och manipulera PowerPoint-presentationer programmatiskt i Java.
+
+**F2: Hur ändrar jag färgen på kommentarer i min bildrendering?**  
+Användning `notesOptions.setCommentsAreaColor(Color.RED);` för att ställa in önskad färg.
+
+**F3: Kan jag rendera alla bilder samtidigt?**  
+Ja, du kan loopa igenom varje bild och tillämpa liknande renderingslogik som visas ovan.
+
+**F4: Vad händer om mitt kommentarsområde är för brett?**  
+Justera bredden med hjälp av `notesOptions.setCommentsAreaWidth(200);` till din önskade storlek.
+
+**F5: Hur hanterar jag stora presentationer effektivt?**  
+Se till att du gör dig av med resurserna `pres.dispose();` och använda effektiva datahanteringsmetoder i Java.
+
 ## Resurser
 - **Dokumentation:** Utforska mer på [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/).
 - **Ladda ner:** Hämta den senaste versionen från [Nedladdningar av Aspose.Slides](https://releases.aspose.com/slides/java/).

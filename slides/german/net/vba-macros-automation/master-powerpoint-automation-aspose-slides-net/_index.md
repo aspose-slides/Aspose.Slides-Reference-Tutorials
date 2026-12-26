@@ -139,20 +139,21 @@ In diesem Tutorial haben Sie gelernt, wie Sie Präsentationen mit Aspose.Slides 
 Versuchen Sie noch heute, diese Funktionen in Ihrem Projekt zu implementieren!
 
 ## FAQ-Bereich
-**F1: Welche .NET Framework-Version ist mindestens für Aspose.Slides erforderlich?**
-- A1: Aspose.Slides unterstützt verschiedene Versionen, für optimale Kompatibilität wird jedoch die Verwendung von .NET Framework 4.6.1 oder höher empfohlen.
 
-**F2: Kann ich Folien mit anderen Formen als Rechtecken erstellen?**
-- A2: Ja, Aspose.Slides unterstützt eine Vielzahl von Formtypen, darunter Kreise, Linien und komplexere Grafiken.
+**F1: Welche .NET Framework-Version ist mindestens für Aspose.Slides erforderlich?**  
+Aspose.Slides unterstützt verschiedene Versionen, für optimale Kompatibilität wird jedoch die Verwendung von .NET Framework 4.6.1 oder höher empfohlen.
 
-**F3: Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**
-- A3: Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, die während des Speichervorgangs auftreten können.
+**F2: Kann ich Folien mit anderen Formen als Rechtecken erstellen?**  
+Ja, Aspose.Slides unterstützt eine Vielzahl von Formtypen, darunter Kreise, Linien und komplexere Grafiken.
 
-**F4: Gibt es eine Möglichkeit, mehrere PowerPoint-Dateien mit Aspose.Slides stapelweise zu verarbeiten?**
-- A4: Ja, Sie können Verzeichnisse durchlaufen und Transformationen anwenden oder Folien in großen Mengen generieren.
+**F3: Wie gehe ich mit Ausnahmen beim Speichern von Präsentationen um?**  
+Verwenden Sie Try-Catch-Blöcke, um Ausnahmen zu verwalten, die während des Speichervorgangs auftreten können.
 
-**F5: Was ist, wenn ich meinen Formen Bilder hinzufügen muss?**
-- A5: Sie können die `PictureFrame` Klasse in Aspose.Slides, um einfach Bilder in Ihre Formen einzufügen.
+**F4: Gibt es eine Möglichkeit, mehrere PowerPoint-Dateien mit Aspose.Slides stapelweise zu verarbeiten?**  
+Ja, Sie können Verzeichnisse durchlaufen und Transformationen anwenden oder Folien in großen Mengen generieren.
+
+**F5: Was ist, wenn ich meinen Formen Bilder hinzufügen muss?**  
+Sie können die `PictureFrame` Klasse in Aspose.Slides, um einfach Bilder in Ihre Formen einzufügen.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

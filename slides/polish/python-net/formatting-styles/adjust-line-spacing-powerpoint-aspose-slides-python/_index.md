@@ -168,20 +168,20 @@ Ten samouczek wyposażył Cię w umiejętności dostosowywania odstępów międz
 
 ## Sekcja FAQ
 
-**P1: Jak radzić sobie z wieloma akapitami na jednym slajdzie?**
-- Powtórz każdy akapit za pomocą pętli.
+**P1: Jak radzić sobie z wieloma akapitami na jednym slajdzie?**  
+Powtórz każdy akapit za pomocą pętli.
 
-**P2: Czy mogę dostosować odstępy między wierszami dla wszystkich slajdów jednocześnie?**
-- Tak, poprzez przewijanie wszystkich slajdów w celu wprowadzenia uniwersalnych zmian.
+**P2: Czy mogę dostosować odstępy między wierszami dla wszystkich slajdów jednocześnie?**  
+Tak, poprzez przewijanie wszystkich slajdów w celu wprowadzenia uniwersalnych zmian.
 
-**P3: Co zrobić, jeśli moja prezentacja nie zawiera żadnych kształtów z ramkami tekstowymi?**
-- Wdrożenie obsługi błędów w celu sprawdzania i zarządzania takimi przypadkami.
+**P3: Co zrobić, jeśli moja prezentacja nie zawiera żadnych kształtów z ramkami tekstowymi?**  
+Wdrożenie obsługi błędów w celu sprawdzania i zarządzania takimi przypadkami.
 
-**P4: Jak mogę cofnąć zmiany wprowadzone przez ten skrypt?**
-- Zachowaj kopię zapasową oryginalnego pliku lub zaimplementuj funkcję cofania zmian w swoim przepływie pracy.
+**P4: Jak mogę cofnąć zmiany wprowadzone przez ten skrypt?**  
+Zachowaj kopię zapasową oryginalnego pliku lub zaimplementuj funkcję cofania zmian w swoim przepływie pracy.
 
-**P5: Czy Aspose.Slides obsługuje inne formaty prezentacji?**
-- Tak, obsługuje formaty PPTX, PDF i inne.
+**P5: Czy Aspose.Slides obsługuje inne formaty prezentacji?**  
+Tak, obsługuje formaty PPTX, PDF i inne.
 
 ## Zasoby
 

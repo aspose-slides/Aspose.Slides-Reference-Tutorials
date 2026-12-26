@@ -139,20 +139,21 @@ Sie haben nun gelernt, wie Sie Tabellen in PowerPoint mit Aspose.Slides für Jav
 Bereit für den nächsten Schritt? Versuchen Sie, diese Lösung in einem realen Projekt zu implementieren und sehen Sie, wie sie Ihren Workflow verändert!
 
 ## FAQ-Bereich
-**1. Wie installiere ich Aspose.Slides für Java?**
-- Sie können Maven, Gradle verwenden oder direkt von der [Aspose-Website](https://releases.aspose.com/slides/java/).
 
-**2. Kann ich nur bestimmte Ränder einer Zelle formatieren?**
-- Ja, Sie können jeden Rahmen individuell anpassen mit `getCellFormat().getBorderTop()`, `getBorderBottom()`, usw.
+**1. Wie installiere ich Aspose.Slides für Java?**  
+Sie können Maven, Gradle verwenden oder direkt von der [Aspose-Website](https://releases.aspose.com/slides/java/).
 
-**3. Was passiert, wenn meine Tabellendaten den Folienplatz überschreiten?**
-- Erwägen Sie, die Spaltenbreiten anzupassen oder die Daten zur besseren Lesbarkeit auf mehrere Folien aufzuteilen.
+**2. Kann ich nur bestimmte Ränder einer Zelle formatieren?**  
+Ja, Sie können jeden Rahmen individuell anpassen mit `getCellFormat().getBorderTop()`, `getBorderBottom()`, usw.
 
-**4. Wie ändere ich die Hintergrundfarbe einer Zelle?**
-- Verwenden `cell.getFillFormat().setFillType(FillType.Solid)` und stellen Sie die gewünschte Farbe mit `getSolidFillColor().setColor()`.
+**3. Was passiert, wenn meine Tabellendaten den Folienplatz überschreiten?**  
+Erwägen Sie, die Spaltenbreiten anzupassen oder die Daten zur besseren Lesbarkeit auf mehrere Folien aufzuteilen.
 
-**5. Gibt es Einschränkungen bei der Verwendung von Aspose.Slides für Java in kommerziellen Projekten?**
-- Stellen Sie sicher, dass Sie über eine entsprechende Lizenz verfügen, wenn Sie das Programm über den Testzeitraum hinaus oder für kommerzielle Zwecke verwenden.
+**4. Wie ändere ich die Hintergrundfarbe einer Zelle?**  
+Verwenden `cell.getFillFormat().setFillType(FillType.Solid)` und stellen Sie die gewünschte Farbe mit `getSolidFillColor().setColor()`.
+
+**5. Gibt es Einschränkungen bei der Verwendung von Aspose.Slides für Java in kommerziellen Projekten?**  
+Stellen Sie sicher, dass Sie über eine entsprechende Lizenz verfügen, wenn Sie das Programm über den Testzeitraum hinaus oder für kommerzielle Zwecke verwenden.
 
 ## Ressourcen
 Weitere Informationen finden Sie in diesen Ressourcen:

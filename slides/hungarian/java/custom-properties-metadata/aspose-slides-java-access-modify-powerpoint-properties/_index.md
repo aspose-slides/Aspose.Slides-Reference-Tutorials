@@ -150,20 +150,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan férhetsz hozzá és módos
 A következő lépések közé tartozik az Aspose.Slides fejlettebb funkcióinak feltárása, vagy ezen képességek integrálása nagyobb alkalmazásokba. Miért ne próbálná meg megvalósítani ezt a megoldást a következő projektjében?
 
 ## GYIK szekció
-**1. kérdés: Mik azok az egyéni tulajdonságok a PowerPointban?**
-- A1: Az egyéni tulajdonságok lehetővé teszik további metaadatok tárolását egy prezentáción belül, amelyek különféle automatizálási és adatkezelési feladatokhoz használhatók.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**
-- A2: Függőség hozzáadása a következőhöz: `pom.xml` ahogy az a jelen oktatóanyag beállítási részében látható.
+**1. kérdés: Mik azok az egyéni tulajdonságok a PowerPointban?**  
+Az egyéni tulajdonságok lehetővé teszik további metaadatok tárolását egy prezentáción belül, amelyek különféle automatizálási és adatkezelési feladatokhoz használhatók.
 
-**3. kérdés: A beépített tulajdonságokat is módosíthatom?**
-- A3: Igen, a beépített tulajdonságokat, például a szerzőt vagy a címet, hasonló módszerekkel érheti el és módosíthatja.
+**2. kérdés: Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**  
+Függőség hozzáadása a következőhöz: `pom.xml` ahogy az a jelen oktatóanyag beállítási részében látható.
 
-**4. kérdés: Mi van, ha a prezentációmnak nincsenek egyéni tulajdonságai?**
-- A4: Új tulajdonságokat úgy adhat hozzá, hogy értékeket ad a nem létező tulajdonságnevekhez, ami automatikusan létrehozza őket.
+**3. kérdés: A beépített tulajdonságokat is módosíthatom?**  
+Igen, a beépített tulajdonságokat, például a szerzőt vagy a címet, hasonló módszerekkel érheti el és módosíthatja.
 
-**5. kérdés: Vannak-e korlátozások a beállítható egyéni tulajdonságok számára vonatkozóan?**
-- V5: Bár az Aspose.Slides jelentős számú egyéni tulajdonságot támogat, mindig ügyeljen az erőforrások hatékony kezelésére a teljesítményproblémák megelőzése érdekében.
+**4. kérdés: Mi van, ha a prezentációmnak nincsenek egyéni tulajdonságai?**  
+Új tulajdonságokat úgy adhat hozzá, hogy értékeket ad a nem létező tulajdonságnevekhez, ami automatikusan létrehozza őket.
+
+**5. kérdés: Vannak-e korlátozások a beállítható egyéni tulajdonságok számára vonatkozóan?**  
+Bár az Aspose.Slides jelentős számú egyéni tulajdonságot támogat, mindig ügyeljen az erőforrások hatékony kezelésére a teljesítményproblémák megelőzése érdekében.
 
 ## Erőforrás
 További információkért és támogatásért:

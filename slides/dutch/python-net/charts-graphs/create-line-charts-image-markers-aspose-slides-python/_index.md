@@ -190,20 +190,20 @@ Je weet nu hoe je lijndiagrammen met afbeeldingsmarkeringen kunt maken met Aspos
 
 ## FAQ-sectie
 
-**V1: Hoe installeer ik Aspose.Slides voor Python?**
-- Installeren met behulp van `pip install aspose.slides`.
+**V1: Hoe installeer ik Aspose.Slides voor Python?**  
+Installeren met behulp van `pip install aspose.slides`.
 
-**V2: Kan ik afbeeldingen in elk formaat gebruiken als markeringen?**
-- Ja, zorg ervoor dat de afbeeldingspaden correct zijn en door uw omgeving worden ondersteund.
+**V2: Kan ik afbeeldingen in elk formaat gebruiken als markeringen?**  
+Ja, zorg ervoor dat de afbeeldingspaden correct zijn en door uw omgeving worden ondersteund.
 
-**V3: Wat als mijn presentatiebestand niet goed wordt opgeslagen?**
-- Controleer de directorymachtigingen en valideer de gebruikte bestandspaden.
+**V3: Wat als mijn presentatiebestand niet goed wordt opgeslagen?**  
+Controleer de directorymachtigingen en valideer de gebruikte bestandspaden.
 
-**V4: Hoe verkrijg ik een licentie voor Aspose.Slides?**
-- Bezoek [Aspose's aankooppagina](https://purchase.aspose.com/buy) of vraag hier een tijdelijke licentie aan: [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
+**V4: Hoe verkrijg ik een licentie voor Aspose.Slides?**  
+Bezoek [Aspose's aankooppagina](https://purchase.aspose.com/buy) of vraag hier een tijdelijke licentie aan: [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 
-**V5: Zijn er beperkingen aan het aantal grafieken in een presentatie?**
-- Prestaties kunnen variëren afhankelijk van systeembronnen; optimaliseer het grafiekgebruik dienovereenkomstig.
+**V5: Zijn er beperkingen aan het aantal grafieken in een presentatie?**  
+Prestaties kunnen variëren afhankelijk van systeembronnen; optimaliseer het grafiekgebruik dienovereenkomstig.
 
 ## Bronnen
 

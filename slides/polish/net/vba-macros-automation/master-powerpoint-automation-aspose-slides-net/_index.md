@@ -139,20 +139,21 @@ tym samouczku nauczyłeś się, jak tworzyć prezentacje za pomocą Aspose.Slide
 Wypróbuj już dziś wdrożenie tych funkcji w swoim projekcie!
 
 ## Sekcja FAQ
-**P1: Jaka jest minimalna wersja .NET Framework wymagana dla Aspose.Slides?**
-- A1: Aspose.Slides obsługuje różne wersje, ale w celu uzyskania optymalnej zgodności zaleca się korzystanie z .NET Framework 4.6.1 lub nowszego.
 
-**P2: Czy mogę tworzyć slajdy o innych kształtach niż prostokąty?**
-- A2: Tak, Aspose.Slides obsługuje różnorodne typy kształtów, w tym okręgi, linie i bardziej złożoną grafikę.
+**P1: Jaka jest minimalna wersja .NET Framework wymagana dla Aspose.Slides?**  
+Aspose.Slides obsługuje różne wersje, ale w celu uzyskania optymalnej zgodności zaleca się korzystanie z .NET Framework 4.6.1 lub nowszego.
 
-**P3: Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**
-- A3: Użyj bloków try-catch do zarządzania wyjątkami, które mogą wystąpić podczas operacji zapisywania.
+**P2: Czy mogę tworzyć slajdy o innych kształtach niż prostokąty?**  
+Tak, Aspose.Slides obsługuje różnorodne typy kształtów, w tym okręgi, linie i bardziej złożoną grafikę.
 
-**P4: Czy istnieje możliwość przetwarzania wsadowego wielu plików programu PowerPoint za pomocą Aspose.Slides?**
-- A4: Tak, można iterować po katalogach i stosować transformacje lub generować slajdy masowo.
+**P3: Jak radzić sobie z wyjątkami podczas zapisywania prezentacji?**  
+Użyj bloków try-catch do zarządzania wyjątkami, które mogą wystąpić podczas operacji zapisywania.
 
-**P5: Co zrobić, jeśli muszę dodać obrazy do moich kształtów?**
-- A5: Możesz użyć `PictureFrame` Klasa w Aspose.Slides umożliwiająca łatwe wstawianie obrazów do kształtów.
+**P4: Czy istnieje możliwość przetwarzania wsadowego wielu plików programu PowerPoint za pomocą Aspose.Slides?**  
+Tak, można iterować po katalogach i stosować transformacje lub generować slajdy masowo.
+
+**P5: Co zrobić, jeśli muszę dodać obrazy do moich kształtów?**  
+Możesz użyć `PictureFrame` Klasa w Aspose.Slides umożliwiająca łatwe wstawianie obrazów do kształtów.
 
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -151,20 +151,20 @@ Langkah selanjutnya mungkin termasuk mengeksplorasi manipulasi slide yang lebih 
 
 ## Bagian FAQ
 
-**Q1: Apa kegunaan utama dari pengambilan properti bingkai teks yang efektif?**
-- A: Memungkinkan kontrol terperinci atas pemformatan teks dalam slide PowerPoint, memastikan konsistensi di seluruh presentasi.
+**Q1: Apa kegunaan utama dari pengambilan properti bingkai teks yang efektif?**  
+Memungkinkan kontrol terperinci atas pemformatan teks dalam slide PowerPoint, memastikan konsistensi di seluruh presentasi.
 
-**Q2: Dapatkah saya langsung menggunakan Aspose.Slides tanpa harus membeli lisensi?**
-- A: Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk mengevaluasi kemampuannya.
+**Q2: Dapatkah saya langsung menggunakan Aspose.Slides tanpa harus membeli lisensi?**  
+Ya, Anda dapat memulai dengan uji coba gratis atau lisensi sementara untuk mengevaluasi kemampuannya.
 
-**Q3: Bagaimana cara menangani beberapa bingkai teks dalam satu slide?**
-- A: Ulangi koleksi bentuk dan terapkan logika serupa ke masing-masing `IAutoShape`.
+**Q3: Bagaimana cara menangani beberapa bingkai teks dalam satu slide?**  
+Ulangi koleksi bentuk dan terapkan logika serupa ke masing-masing `IAutoShape`.
 
-**Q4: Apa yang harus saya pertimbangkan saat menggunakan Aspose.Slides dalam aplikasi berskala besar?**
-- A: Perhatikan manajemen memori, gunakan struktur data yang efisien, dan manfaatkan pemrosesan batch jika memungkinkan.
+**Q4: Apa yang harus saya pertimbangkan saat menggunakan Aspose.Slides dalam aplikasi berskala besar?**  
+Perhatikan manajemen memori, gunakan struktur data yang efisien, dan manfaatkan pemrosesan batch jika memungkinkan.
 
-**Q5: Apakah ada pustaka alternatif untuk manipulasi PowerPoint di Java?**
-- A: Ya, tetapi Aspose.Slides menawarkan rangkaian fitur komprehensif yang sangat hebat untuk solusi tingkat perusahaan.
+**Q5: Apakah ada pustaka alternatif untuk manipulasi PowerPoint di Java?**  
+Ya, tetapi Aspose.Slides menawarkan rangkaian fitur komprehensif yang sangat hebat untuk solusi tingkat perusahaan.
 
 ## Sumber daya
 

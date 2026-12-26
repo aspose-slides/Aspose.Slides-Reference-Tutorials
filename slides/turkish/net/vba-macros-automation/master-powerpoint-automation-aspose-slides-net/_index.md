@@ -139,20 +139,21 @@ Bu eğitimde, .NET için Aspose.Slides kullanarak sunumlar oluşturmayı öğren
 Bu özellikleri bugün projenizde uygulamaya çalışın!
 
 ## SSS Bölümü
-**S1: Aspose.Slides için gereken minimum .NET framework sürümü nedir?**
-- C1: Aspose.Slides çeşitli sürümleri destekler, ancak optimum uyumluluk için .NET Framework 4.6.1 veya üzeri kullanılması önerilir.
 
-**S2: Dikdörtgen dışında başka şekillerle de slayt oluşturabilir miyim?**
-- C2: Evet, Aspose.Slides daireler, çizgiler ve daha karmaşık grafikler de dahil olmak üzere çeşitli şekil türlerini destekler.
+**S1: Aspose.Slides için gereken minimum .NET framework sürümü nedir?**  
+Aspose.Slides çeşitli sürümleri destekler, ancak optimum uyumluluk için .NET Framework 4.6.1 veya üzeri kullanılması önerilir.
 
-**S3: Sunumları kaydederken istisnaları nasıl ele alabilirim?**
-- C3: Kaydetme işlemi sırasında oluşabilecek istisnaları yönetmek için try-catch bloklarını kullanın.
+**S2: Dikdörtgen dışında başka şekillerle de slayt oluşturabilir miyim?**  
+Evet, Aspose.Slides daireler, çizgiler ve daha karmaşık grafikler de dahil olmak üzere çeşitli şekil türlerini destekler.
 
-**S4: Aspose.Slides ile birden fazla PowerPoint dosyasını toplu olarak işlemenin bir yolu var mı?**
-- C4: Evet, dizinler arasında gezinebilir, dönüşümler uygulayabilir veya slaytları toplu olarak oluşturabilirsiniz.
+**S3: Sunumları kaydederken istisnaları nasıl ele alabilirim?**  
+Kaydetme işlemi sırasında oluşabilecek istisnaları yönetmek için try-catch bloklarını kullanın.
 
-**S5: Şekillerime resim eklemem gerekirse ne olur?**
-- A5: Şunu kullanabilirsiniz: `PictureFrame` Şekillerinize kolayca resim eklemek için Aspose.Slides'daki sınıfı kullanın.
+**S4: Aspose.Slides ile birden fazla PowerPoint dosyasını toplu olarak işlemenin bir yolu var mı?**  
+Evet, dizinler arasında gezinebilir, dönüşümler uygulayabilir veya slaytları toplu olarak oluşturabilirsiniz.
+
+**S5: Şekillerime resim eklemem gerekirse ne olur?**  
+Şunu kullanabilirsiniz: `PictureFrame` Şekillerinize kolayca resim eklemek için Aspose.Slides'daki sınıfı kullanın.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

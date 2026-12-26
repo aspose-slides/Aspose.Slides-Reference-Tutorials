@@ -139,20 +139,21 @@ pres.save("output.pptx", SaveFormat.Pptx);
 準備好進行下一步了嗎？嘗試在實際專案中實施此解決方案，看看它如何改變您的工作流程！
 
 ## 常見問題部分
-**1. 如何安裝 Aspose.Slides for Java？**
-- 您可以使用 Maven、Gradle，或直接從 [Aspose 網站](https://releases。aspose.com/slides/java/).
 
-**2. 我可以只格式化儲存格的特定邊框嗎？**
-- 是的，您可以使用以下方式單獨自訂每個邊框 `getCellFormat().getBorderTop()`， `getBorderBottom()`， ETC。
+**1. 如何安裝 Aspose.Slides for Java？**  
+您可以使用 Maven、Gradle，或直接從 [Aspose 網站](https://releases。aspose.com/slides/java/).
 
-**3. 如果我的表格資料超出了投影片空間怎麼辦？**
-- 考慮調整列寬或將資料拆分到多張投影片上，以提高可讀性。
+**2. 我可以只格式化儲存格的特定邊框嗎？**  
+是的，您可以使用以下方式單獨自訂每個邊框 `getCellFormat().getBorderTop()`， `getBorderBottom()`， ETC。
 
-**4. 如何更改儲存格背景的顏色？**
-- 使用 `cell.getFillFormat().setFillType(FillType.Solid)` 並使用 `getSolidFillColor()。setColor()`.
+**3. 如果我的表格資料超出了投影片空間怎麼辦？**  
+考慮調整列寬或將資料拆分到多張投影片上，以提高可讀性。
 
-**5. 在商業專案中使用 Aspose.Slides for Java 有什麼限制嗎？**
-- 如果您在試用期之後或出於商業目的使用它，請確保您擁有適當的許可證。
+**4. 如何更改儲存格背景的顏色？**  
+使用 `cell.getFillFormat().setFillType(FillType.Solid)` 並使用 `getSolidFillColor()。setColor()`.
+
+**5. 在商業專案中使用 Aspose.Slides for Java 有什麼限制嗎？**  
+如果您在試用期之後或出於商業目的使用它，請確保您擁有適當的許可證。
 
 ## 資源
 有關詳細信息，請參閱以下資源：

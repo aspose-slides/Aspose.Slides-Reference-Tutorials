@@ -168,20 +168,20 @@ Tutorial ini membekali Anda dengan keterampilan untuk menyesuaikan spasi baris d
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani beberapa paragraf dalam satu slide?**
-- Ulangi setiap paragraf menggunakan loop.
+**Q1: Bagaimana cara menangani beberapa paragraf dalam satu slide?**  
+Ulangi setiap paragraf menggunakan loop.
 
-**Q2: Dapatkah saya menyesuaikan spasi baris untuk semua slide sekaligus?**
-- Ya, dengan mengulang semua slide untuk menerapkan perubahan secara universal.
+**Q2: Dapatkah saya menyesuaikan spasi baris untuk semua slide sekaligus?**  
+Ya, dengan mengulang semua slide untuk menerapkan perubahan secara universal.
 
-**Q3: Bagaimana jika presentasi saya tidak memiliki bentuk dengan bingkai teks?**
-- Terapkan penanganan kesalahan untuk memeriksa dan mengelola kasus tersebut.
+**Q3: Bagaimana jika presentasi saya tidak memiliki bentuk dengan bingkai teks?**  
+Terapkan penanganan kesalahan untuk memeriksa dan mengelola kasus tersebut.
 
-**Q4: Bagaimana saya dapat mengembalikan perubahan yang dibuat oleh skrip ini?**
-- Simpan cadangan file asli atau terapkan fitur batal dalam alur kerja Anda.
+**Q4: Bagaimana saya dapat mengembalikan perubahan yang dibuat oleh skrip ini?**  
+Simpan cadangan file asli atau terapkan fitur batal dalam alur kerja Anda.
 
-**Q5: Apakah Aspose.Slides mendukung format presentasi lain?**
-- Ya, mendukung PPTX, PDF, dan banyak lagi.
+**Q5: Apakah Aspose.Slides mendukung format presentasi lain?**  
+Ya, mendukung PPTX, PDF, dan banyak lagi.
 
 ## Sumber daya
 

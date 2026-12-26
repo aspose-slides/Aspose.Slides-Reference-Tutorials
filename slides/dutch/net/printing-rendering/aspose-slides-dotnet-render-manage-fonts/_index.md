@@ -145,20 +145,20 @@ Als volgende stap kunt u overwegen om nog meer functies van Aspose.Slides te ver
 
 ## FAQ-sectie
 
-**V1: Kan ik dia's in andere formaten dan PNG weergeven?**
-- Ja, u kunt verschillende afbeeldingsformaten gebruiken, zoals JPEG of BMP, met behulp van de `ImageFormat` klas.
+**V1: Kan ik dia's in andere formaten dan PNG weergeven?**  
+Ja, u kunt verschillende afbeeldingsformaten gebruiken, zoals JPEG of BMP, met behulp van de `ImageFormat` klas.
 
-**V2: Hoe kan ik grote presentaties efficiënt verzorgen?**
-- Optimaliseer door alleen de benodigde dia's te renderen en het geheugengebruik zorgvuldig te beheren.
+**V2: Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Optimaliseer door alleen de benodigde dia's te renderen en het geheugengebruik zorgvuldig te beheren.
 
-**V3: Is het mogelijk om aangepaste lettertypen in mijn presentatie te integreren?**
-- Absoluut. Met Aspose.Slides kunt u nieuwe ingesloten lettertypen toevoegen met behulp van de `AddEmbeddedFont()` methode.
+**V3: Is het mogelijk om aangepaste lettertypen in mijn presentatie te integreren?**  
+Absoluut. Met Aspose.Slides kunt u nieuwe ingesloten lettertypen toevoegen met behulp van de `AddEmbeddedFont()` methode.
 
-**V4: Wat moet ik doen als een lettertype niet beschikbaar is op mijn systeem?**
-- Met de functionaliteit van Aspose.Slides kunt u lettertypen rechtstreeks in uw presentaties insluiten en beheren.
+**V4: Wat moet ik doen als een lettertype niet beschikbaar is op mijn systeem?**  
+Met de functionaliteit van Aspose.Slides kunt u lettertypen rechtstreeks in uw presentaties insluiten en beheren.
 
-**V5: Hoe lang is de gratis proeflicentie geldig?**
-- Met de tijdelijke licentie hebt u doorgaans 30 dagen lang volledige toegang, zodat u ruim de tijd hebt om het product te evalueren.
+**V5: Hoe lang is de gratis proeflicentie geldig?**  
+Met de tijdelijke licentie hebt u doorgaans 30 dagen lang volledige toegang, zodat u ruim de tijd hebt om het product te evalueren.
 
 ## Bronnen
 Ontdek meer over Aspose.Slides:

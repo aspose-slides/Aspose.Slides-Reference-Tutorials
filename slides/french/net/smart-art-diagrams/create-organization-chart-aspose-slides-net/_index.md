@@ -105,20 +105,21 @@ Vous savez maintenant comment créer un organigramme simple avec Aspose.Slides p
 Pour une exploration plus approfondie, envisagez d'explorer des mises en page SmartArt plus complexes et de les intégrer à d'autres systèmes ou bases de données.
 
 ## Section FAQ
-**Q1 : Puis-je personnaliser les couleurs de mon organigramme ?**
-- Oui, Aspose.Slides permet la personnalisation des styles de nœuds, y compris les couleurs.
 
-**Q2 : Comment puis-je ajouter plusieurs niveaux à mon organigramme ?**
-- Vous pouvez ajouter davantage de nœuds et définir des relations parent-enfant par programmation.
+**Q1: Puis-je personnaliser les couleurs de mon organigramme ?**  
+Oui, Aspose.Slides permet la personnalisation des styles de nœuds, y compris les couleurs.
 
-**Q3 : Est-il possible d'exporter vers d'autres formats que PPTX ?**
-- Absolument ! Explorez différentes `SaveFormat` des options telles que les formats PDF ou image.
+**Q2: Comment puis-je ajouter plusieurs niveaux à mon organigramme ?**  
+Vous pouvez ajouter davantage de nœuds et définir des relations parent-enfant par programmation.
 
-**Q4 : Que se passe-t-il si la structure de mon organisation change fréquemment ?**
-- Automatisez les mises à jour en les intégrant aux systèmes RH pour la récupération de données en temps réel.
+**Q3: Est-il possible d'exporter vers d'autres formats que PPTX ?**  
+Absolument ! Explorez différentes `SaveFormat` des options telles que les formats PDF ou image.
 
-**Q5 : Comment puis-je résoudre les erreurs lors de la création de SmartArt ?**
-- Consultez les diapositives Aspose. [documentation](https://reference.aspose.com/slides/net/) et des forums pour des conseils de dépannage.
+**Q4: Que se passe-t-il si la structure de mon organisation change fréquemment ?**  
+Automatisez les mises à jour en les intégrant aux systèmes RH pour la récupération de données en temps réel.
+
+**Q5: Comment puis-je résoudre les erreurs lors de la création de SmartArt ?**  
+Consultez les diapositives Aspose. [documentation](https://reference.aspose.com/slides/net/) et des forums pour des conseils de dépannage.
 
 ## Ressources
 Pour des informations plus détaillées, explorez ces ressources :

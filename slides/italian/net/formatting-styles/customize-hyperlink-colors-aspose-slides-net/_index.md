@@ -164,20 +164,20 @@ Esplora altre funzionalità di Aspose.Slides per personalizzare e automatizzare 
 
 ## Sezione FAQ
 
-**D1: Posso usare Aspose.Slides senza licenza?**
-- A1: Sì, ma con limitazioni di funzionalità durante il periodo di prova.
+**D1: Posso usare Aspose.Slides senza licenza?**  
+Sì, ma con limitazioni di funzionalità durante il periodo di prova.
 
-**D2: Come posso aggiornare il colore di un collegamento ipertestuale esistente?**
-- Q2: Recupera la forma e la porzione, quindi regola `PortionFormat.FillFormat.SolidFillColor.Color`.
+**D2: Come posso aggiornare il colore di un collegamento ipertestuale esistente?**  
+Recupera la forma e la porzione, quindi regola `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**D3: È possibile applicare colori diversi a più collegamenti ipertestuali in una diapositiva?**
-- A3: Assolutamente! Ripeti semplicemente il processo per ogni collegamento ipertestuale con le impostazioni di colore desiderate.
+**D3: È possibile applicare colori diversi a più collegamenti ipertestuali in una diapositiva?**  
+Assolutamente! Ripeti semplicemente il processo per ogni collegamento ipertestuale con le impostazioni di colore desiderate.
 
-**D4: Quali sono i problemi più comuni quando si impostano i colori dei collegamenti ipertestuali?**
-- A4: I problemi comuni includono impostazioni di proprietà errate o mancata specificazione `ColorSource` correttamente.
+**D4: Quali sono i problemi più comuni quando si impostano i colori dei collegamenti ipertestuali?**  
+I problemi comuni includono impostazioni di proprietà errate o mancata specificazione `ColorSource` correttamente.
 
-**D5: Come posso garantire che la mia presentazione rimanga efficiente in termini di performance?**
-- A5: Utilizzare pratiche efficienti di gestione della memoria e ottimizzare l'utilizzo delle risorse gestendo correttamente gli oggetti.
+**D5: Come posso garantire che la mia presentazione rimanga efficiente in termini di performance?**  
+Utilizzare pratiche efficienti di gestione della memoria e ottimizzare l'utilizzo delle risorse gestendo correttamente gli oggetti.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/net/)

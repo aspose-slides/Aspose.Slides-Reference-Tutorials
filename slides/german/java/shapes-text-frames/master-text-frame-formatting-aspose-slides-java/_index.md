@@ -151,20 +151,20 @@ Zu den nächsten Schritten könnte die Erforschung komplexerer Folienmanipulatio
 
 ## FAQ-Bereich
 
-**F1: Was ist der Hauptzweck des Abrufens effektiver Textrahmeneigenschaften?**
-- A: Es ermöglicht eine detaillierte Kontrolle über die Textformatierung in PowerPoint-Folien und stellt so die Konsistenz zwischen Präsentationen sicher.
+**F1: Was ist der Hauptzweck des Abrufens effektiver Textrahmeneigenschaften?**  
+Es ermöglicht eine detaillierte Kontrolle über die Textformatierung in PowerPoint-Folien und stellt so die Konsistenz zwischen Präsentationen sicher.
 
-**F2: Kann ich Aspose.Slides verwenden, ohne sofort eine Lizenz zu erwerben?**
-- A: Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, um die Funktionen zu testen.
+**F2: Kann ich Aspose.Slides verwenden, ohne sofort eine Lizenz zu erwerben?**  
+Ja, Sie können mit einer kostenlosen Testversion oder einer temporären Lizenz beginnen, um die Funktionen zu testen.
 
-**F3: Wie gehe ich mit mehreren Textrahmen in einer einzelnen Folie um?**
-- A: Durchlaufen Sie die Formensammlung und wenden Sie auf jede eine ähnliche Logik an. `IAutoShape`.
+**F3: Wie gehe ich mit mehreren Textrahmen in einer einzelnen Folie um?**  
+Durchlaufen Sie die Formensammlung und wenden Sie auf jede eine ähnliche Logik an. `IAutoShape`.
 
-**F4: Was muss ich bei der Verwendung von Aspose.Slides in groß angelegten Anwendungen beachten?**
-- A: Achten Sie auf die Speicherverwaltung, verwenden Sie effiziente Datenstrukturen und nutzen Sie, wo möglich, die Stapelverarbeitung.
+**F4: Was muss ich bei der Verwendung von Aspose.Slides in groß angelegten Anwendungen beachten?**  
+Achten Sie auf die Speicherverwaltung, verwenden Sie effiziente Datenstrukturen und nutzen Sie, wo möglich, die Stapelverarbeitung.
 
-**F5: Gibt es alternative Bibliotheken zur PowerPoint-Bearbeitung in Java?**
-- A: Ja, aber Aspose.Slides bietet einen umfassenden Funktionsumfang, der besonders leistungsstark für Lösungen auf Unternehmensebene ist.
+**F5: Gibt es alternative Bibliotheken zur PowerPoint-Bearbeitung in Java?**  
+Ja, aber Aspose.Slides bietet einen umfassenden Funktionsumfang, der besonders leistungsstark für Lösungen auf Unternehmensebene ist.
 
 ## Ressourcen
 

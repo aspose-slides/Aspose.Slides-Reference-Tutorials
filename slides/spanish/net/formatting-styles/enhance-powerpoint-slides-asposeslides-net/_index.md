@@ -145,20 +145,20 @@ Siguiendo este tutorial, aprendiste a agregar y formatear marcos de imagen en di
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo instalo Aspose.Slides en un sistema Linux?**
-- Utilice .NET Core, que es compatible con varias plataformas. Siga los pasos anteriores para agregar el paquete.
+**¿Cómo instalo Aspose.Slides en un sistema Linux?**  
+Utilice .NET Core, que es compatible con varias plataformas. Siga los pasos anteriores para agregar el paquete.
 
-**P2: ¿Puedo formatear otras formas usando Aspose.Slides?**
-- Sí, puedes aplicar formato a varias formas más allá de los marcos de imagen utilizando los métodos de Aspose.Slides.
+**¿Puedo formatear otras formas usando Aspose.Slides?**  
+Sí, puedes aplicar formato a varias formas más allá de los marcos de imagen utilizando los métodos de Aspose.Slides.
 
-**P3: ¿Hay alguna forma de automatizar la creación de diapositivas en masa?**
-- Por supuesto. Use bucles y defina programáticamente las propiedades de cada diapositiva para automatizar el proceso.
+**¿Hay alguna forma de automatizar la creación de diapositivas en masa?**  
+Por supuesto. Use bucles y defina programáticamente las propiedades de cada diapositiva para automatizar el proceso.
 
-**P4: ¿Qué pasa si mi archivo de imagen no se carga correctamente?**
-- Asegúrese de que la ruta de la imagen sea correcta y que el formato del archivo sea compatible con PowerPoint.
+**¿Qué pasa si mi archivo de imagen no se carga correctamente?**  
+Asegúrese de que la ruta de la imagen sea correcta y que el formato del archivo sea compatible con PowerPoint.
 
-**Q5: ¿Puedo aplicar diferentes ángulos de rotación dinámicamente según el contenido?**
-- Sí, puedes establecer lógica condicional en tu código para ajustar el ángulo de rotación según criterios específicos.
+**¿Puedo aplicar diferentes ángulos de rotación dinámicamente según el contenido?**  
+Sí, puedes establecer lógica condicional en tu código para ajustar el ángulo de rotación según criterios específicos.
 
 ## Recursos
 Para más aprendizaje y apoyo:

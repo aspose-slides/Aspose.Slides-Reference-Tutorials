@@ -117,16 +117,22 @@ When working with Aspose.Slides:
 By following this guide, you’ve learned how to render slides with notes and comments using Aspose.Slides for Java. This feature enhances your ability to visualize feedback directly on slides, streamlining the review process.
 To further explore Aspose.Slides capabilities, consider experimenting with different layout configurations or integrating these renders into larger workflows.
 ## FAQ Section
-**Q1: What is Aspose.Slides for Java?**
-- A1: It's a library that enables you to create and manipulate PowerPoint presentations programmatically in Java.
-**Q2: How do I change the color of comments in my slide render?**
-- A2: Use `notesOptions.setCommentsAreaColor(Color.RED);` to set your desired color.
-**Q3: Can I render all slides at once?**
-- A3: Yes, you can loop through each slide and apply similar rendering logic as shown above.
-**Q4: What if my comments area is too wide?**
-- A4: Adjust the width using `notesOptions.setCommentsAreaWidth(200);` to your preferred size.
-**Q5: How do I manage large presentations efficiently?**
-- A5: Ensure you dispose of resources with `pres.dispose();` and use efficient data handling practices in Java.
+
+**Q1: What is Aspose.Slides for Java?**  
+It's a library that enables you to create and manipulate PowerPoint presentations programmatically in Java.
+
+**Q2: How do I change the color of comments in my slide render?**  
+Use `notesOptions.setCommentsAreaColor(Color.RED);` to set your desired color.
+
+**Q3: Can I render all slides at once?**  
+Yes, you can loop through each slide and apply similar rendering logic as shown above.
+
+**Q4: What if my comments area is too wide?**  
+Adjust the width using `notesOptions.setCommentsAreaWidth(200);` to your preferred size.
+
+**Q5: How do I manage large presentations efficiently?**  
+Ensure you dispose of resources with `pres.dispose();` and use efficient data handling practices in Java.
+
 ## Resources
 - **Documentation:** Explore more at [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/).
 - **Download:** Get the latest version from [Aspose.Slides Downloads](https://releases.aspose.com/slides/java/).

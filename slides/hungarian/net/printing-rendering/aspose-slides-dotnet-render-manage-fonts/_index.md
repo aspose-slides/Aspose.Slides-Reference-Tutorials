@@ -145,20 +145,20 @@ Következő lépésként érdemes lehet az Aspose.Slides által kínált tovább
 
 ## GYIK szekció
 
-**1. kérdés: Megjeleníthetem a diákat a PNG-től eltérő formátumban?**
-- Igen, különféle képformátumokat, például JPEG-et vagy BMP-t használhat a `ImageFormat` osztály.
+**1. kérdés: Megjeleníthetem a diákat a PNG-től eltérő formátumban?**  
+Igen, különféle képformátumokat, például JPEG-et vagy BMP-t használhat a `ImageFormat` osztály.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-- Optimalizálj úgy, hogy csak a szükséges diákat jeleníted meg, és gondosan kezeled a memóriahasználatot.
+**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizálj úgy, hogy csak a szükséges diákat jeleníted meg, és gondosan kezeled a memóriahasználatot.
 
-**3. kérdés: Lehetséges egyéni betűtípusokat beágyazni a prezentációmba?**
-- Teljesen. Az Aspose.Slides lehetővé teszi új beágyazott betűtípusok hozzáadását a `AddEmbeddedFont()` módszer.
+**3. kérdés: Lehetséges egyéni betűtípusokat beágyazni a prezentációmba?**  
+Teljesen. Az Aspose.Slides lehetővé teszi új beágyazott betűtípusok hozzáadását a `AddEmbeddedFont()` módszer.
 
-**4. kérdés: Mit tegyek, ha egy betűtípus nem érhető el a rendszeremen?**
-- Az Aspose.Slides funkcióival közvetlenül beágyazhatod és kezelheted a betűtípusokat a prezentációidban.
+**4. kérdés: Mit tegyek, ha egy betűtípus nem érhető el a rendszeremen?**  
+Az Aspose.Slides funkcióival közvetlenül beágyazhatod és kezelheted a betűtípusokat a prezentációidban.
 
-**5. kérdés: Mennyi ideig érvényes az ingyenes próbalicenc?**
-- Az ideiglenes licenc jellemzően 30 napos teljes hozzáférést biztosít, így elegendő időt biztosít a termék kiértékelésére.
+**5. kérdés: Mennyi ideig érvényes az ingyenes próbalicenc?**  
+Az ideiglenes licenc jellemzően 30 napos teljes hozzáférést biztosít, így elegendő időt biztosít a termék kiértékelésére.
 
 ## Erőforrás
 Tudj meg többet az Aspose.Slides-ről:

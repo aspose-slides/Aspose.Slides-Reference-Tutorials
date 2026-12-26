@@ -112,16 +112,22 @@ Quando si lavora con Aspose.Slides:
 Seguendo questa guida, hai imparato a visualizzare le diapositive con note e commenti utilizzando Aspose.Slides per Java. Questa funzionalità migliora la possibilità di visualizzare il feedback direttamente sulle diapositive, semplificando il processo di revisione.
 Per esplorare ulteriormente le funzionalità di Aspose.Slides, potresti provare a sperimentare diverse configurazioni di layout o a integrare questi rendering in flussi di lavoro più ampi.
 ## Sezione FAQ
-**D1: Che cos'è Aspose.Slides per Java?**
-- A1: È una libreria che consente di creare e manipolare presentazioni PowerPoint a livello di programmazione in Java.
-**D2: Come faccio a cambiare il colore dei commenti nel rendering delle mie diapositive?**
-- A2: Utilizzare `notesOptions.setCommentsAreaColor(Color.RED);` per impostare il colore desiderato.
-**D3: Posso visualizzare tutte le diapositive contemporaneamente?**
-- R3: Sì, puoi scorrere ogni diapositiva e applicare una logica di rendering simile a quella mostrata sopra.
-**D4: Cosa succede se l'area dei miei commenti è troppo ampia?**
-- A4: Regola la larghezza utilizzando `notesOptions.setCommentsAreaWidth(200);` nella misura che preferisci.
-**D5: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-- A5: Assicurati di smaltire le risorse con `pres.dispose();` e utilizzare pratiche efficienti di gestione dei dati in Java.
+
+**D1: Che cos'è Aspose.Slides per Java?**  
+È una libreria che consente di creare e manipolare presentazioni PowerPoint a livello di programmazione in Java.
+
+**D2: Come faccio a cambiare il colore dei commenti nel rendering delle mie diapositive?**  
+Utilizzare `notesOptions.setCommentsAreaColor(Color.RED);` per impostare il colore desiderato.
+
+**D3: Posso visualizzare tutte le diapositive contemporaneamente?**  
+Sì, puoi scorrere ogni diapositiva e applicare una logica di rendering simile a quella mostrata sopra.
+
+**D4: Cosa succede se l'area dei miei commenti è troppo ampia?**  
+Regola la larghezza utilizzando `notesOptions.setCommentsAreaWidth(200);` nella misura che preferisci.
+
+**D5: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Assicurati di smaltire le risorse con `pres.dispose();` e utilizzare pratiche efficienti di gestione dei dati in Java.
+
 ## Risorse
 - **Documentazione:** Scopri di più su [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
 - **Scaricamento:** Ottieni l'ultima versione da [Download di Aspose.Slides](https://releases.aspose.com/slides/java/).

@@ -114,20 +114,20 @@ Pronto para experimentar? Explore os recursos abaixo ou experimente diferentes a
 
 ## Seção de perguntas frequentes
 
-**P1: Como lidar com apresentações sem formas 3D?**
-- **UM**: Verifique os tipos de formas antes de acessar suas propriedades; nem todas as formas têm formatos 3D.
+**Como lidar com apresentações sem formas 3D?**  
+**UM**: Verifique os tipos de formas antes de acessar suas propriedades; nem todas as formas têm formatos 3D.
 
-**P2: Posso modificar as configurações da câmera programaticamente?**
-- **UM**:Sim, você pode definir novos valores usando o `set_field` métodos disponíveis no `three_d_format` objeto.
+**Posso modificar as configurações da câmera programaticamente?**  
+**UM**:Sim, você pode definir novos valores usando o `set_field` métodos disponíveis no `three_d_format` objeto.
 
-**Q3: O Aspose.Slides para Python é compatível com outras linguagens de programação?**
-- **UM**:Embora este tutorial se concentre em Python, o Aspose.Slides também está disponível para ambientes .NET e Java.
+**O Aspose.Slides para Python é compatível com outras linguagens de programação?**  
+**UM**:Embora este tutorial se concentre em Python, o Aspose.Slides também está disponível para ambientes .NET e Java.
 
-**P4: O que acontece se eu encontrar um erro de licença durante a configuração?**
-- **UM**: Certifique-se de que seu arquivo de licença de teste ou temporária esteja corretamente colocado no diretório de trabalho e carregado em seu script.
+**O que acontece se eu encontrar um erro de licença durante a configuração?**  
+**UM**: Certifique-se de que seu arquivo de licença de teste ou temporária esteja corretamente colocado no diretório de trabalho e carregado em seu script.
 
-**P5: Há limitações para acessar as propriedades da câmera?**
-- **UM**: O acesso a essas propriedades é simples, mas certifique-se de tratar exceções quando as formas não tiverem configurações 3D.
+**Há limitações para acessar as propriedades da câmera?**  
+**UM**: O acesso a essas propriedades é simples, mas certifique-se de tratar exceções quando as formas não tiverem configurações 3D.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)

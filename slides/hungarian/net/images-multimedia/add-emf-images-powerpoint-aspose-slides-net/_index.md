@@ -116,20 +116,21 @@ Ebben az oktatóanyagban megtanultad, hogyan adhatsz hozzá EMF képeket PowerPo
 Készen állsz a továbblépésre? Fedezd fel az Aspose.Slides haladóbb funkcióit, és kísérletezz különböző képformátumokkal.
 
 ## GYIK szekció
-**1. Ingyenesen használhatom az Aspose.Slides-t?**
-- Kezdheted egy ingyenes próbaverzióval, de a teljes funkcionalitásért érdemes lehet licencet vásárolni.
 
-**2. Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-- Optimalizáld a képeket, mielőtt hozzáadod őket a prezentációdhoz, és kezeld hatékonyan az erőforrásokat.
+**1. Ingyenesen használhatom az Aspose.Slides-t?**  
+Kezdheted egy ingyenes próbaverzióval, de a teljes funkcionalitásért érdemes lehet licencet vásárolni.
 
-**3. Mi van, ha az .emz fájlom nem jelenik meg megfelelően?**
-- Ellenőrizd a fájl elérési útját, és győződj meg róla, hogy nem sérült. Azt is ellenőrizd, hogy az Aspose.Slides naprakész-e.
+**2. Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Optimalizáld a képeket, mielőtt hozzáadod őket a prezentációdhoz, és kezeld hatékonyan az erőforrásokat.
 
-**4. Hozzáadhatok más képformátumokat az Aspose.Slides segítségével?**
-- Igen, az Aspose.Slides különféle képformátumokat támogat, beleértve a PNG-t, JPEG-et, BMP-t stb.
+**3. Mi van, ha az .emz fájlom nem jelenik meg megfelelően?**  
+Ellenőrizd a fájl elérési útját, és győződj meg róla, hogy nem sérült. Azt is ellenőrizd, hogy az Aspose.Slides naprakész-e.
 
-**5. Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-- Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
+**4. Hozzáadhatok más képformátumokat az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides különféle képformátumokat támogat, beleértve a PNG-t, JPEG-et, BMP-t stb.
+
+**5. Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

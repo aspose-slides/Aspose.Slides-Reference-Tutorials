@@ -145,20 +145,20 @@ Anda kini telah menguasai cara mengekstrak dan mengelola makro VBA menggunakan A
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya mengekstrak makro VBA dari presentasi tanpa menyimpannya?**
-- **A**: Ya, Anda dapat bekerja dengan presentasi langsung di memori menggunakan aliran.
+**Q1: Dapatkah saya mengekstrak makro VBA dari presentasi tanpa menyimpannya?**  
+**A**: Ya, Anda dapat bekerja dengan presentasi langsung di memori menggunakan aliran.
 
-**Q2: Bagaimana jika presentasi saya tidak memiliki modul VBA?**
-- **A**:Kode tersebut akan melewati pemrosesan karena `pres.VbaProject` akan menjadi nol.
+**Q2: Bagaimana jika presentasi saya tidak memiliki modul VBA?**  
+**A**:Kode tersebut akan melewati pemrosesan karena `pres.VbaProject` akan menjadi nol.
 
-**Q3: Bagaimana cara menangani file PowerPoint terenkripsi yang berisi makro?**
-- **A**Gunakan fitur dekripsi Aspose.Slides untuk membuka kunci file sebelum ekstraksi.
+**Q3: Bagaimana cara menangani file PowerPoint terenkripsi yang berisi makro?**  
+**A**Gunakan fitur dekripsi Aspose.Slides untuk membuka kunci file sebelum ekstraksi.
 
-**Q4: Apakah ada batasan jumlah makro yang dapat saya ekstrak sekaligus?**
-- **A**: Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan koleksi makro yang sangat besar.
+**Q4: Apakah ada batasan jumlah makro yang dapat saya ekstrak sekaligus?**  
+**A**: Tidak ada batasan yang melekat, tetapi kinerja dapat bervariasi dengan koleksi makro yang sangat besar.
 
-**Q5: Apa saja kesalahan umum saat mengekstrak makro VBA?**
-- **A**Masalah umum termasuk jalur file yang salah dan referensi Aspose.Slides yang hilang.
+**Q5: Apa saja kesalahan umum saat mengekstrak makro VBA?**  
+**A**Masalah umum termasuk jalur file yang salah dan referensi Aspose.Slides yang hilang.
 
 ## Sumber daya
 

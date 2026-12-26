@@ -145,20 +145,20 @@ Vous maîtrisez désormais l'extraction et la gestion des macros VBA avec Aspose
 
 ## Section FAQ
 
-**Q1 : Puis-je extraire des macros VBA à partir de présentations sans les enregistrer ?**
-- **UN**:Oui, vous pouvez travailler avec des présentations directement en mémoire à l'aide de flux.
+**Q1: Puis-je extraire des macros VBA à partir de présentations sans les enregistrer ?**  
+**UN**:Oui, vous pouvez travailler avec des présentations directement en mémoire à l'aide de flux.
 
-**Q2 : Que faire si ma présentation ne contient aucun module VBA ?**
-- **UN**: Le code ignorera simplement le traitement puisque `pres.VbaProject` serait nul.
+**Q2: Que faire si ma présentation ne contient aucun module VBA ?**  
+**UN**: Le code ignorera simplement le traitement puisque `pres.VbaProject` serait nul.
 
-**Q3 : Comment gérer les fichiers PowerPoint cryptés contenant des macros ?**
-- **UN**:Utilisez les fonctionnalités de décryptage d'Aspose.Slides pour déverrouiller le fichier avant l'extraction.
+**Q3: Comment gérer les fichiers PowerPoint cryptés contenant des macros ?**  
+**UN**:Utilisez les fonctionnalités de décryptage d'Aspose.Slides pour déverrouiller le fichier avant l'extraction.
 
-**Q4 : Existe-t-il une limite au nombre de macros que je peux extraire en une seule fois ?**
-- **UN**:Il n'y a pas de limite inhérente, mais les performances peuvent varier avec de très grandes collections de macros.
+**Q4: Existe-t-il une limite au nombre de macros que je peux extraire en une seule fois ?**  
+**UN**:Il n'y a pas de limite inhérente, mais les performances peuvent varier avec de très grandes collections de macros.
 
-**Q5 : Quelles sont les erreurs courantes lors de l’extraction de macros VBA ?**
-- **UN**:Les problèmes courants incluent des chemins de fichiers incorrects et des références Aspose.Slides manquantes.
+**Q5: Quelles sont les erreurs courantes lors de l’extraction de macros VBA ?**  
+**UN**:Les problèmes courants incluent des chemins de fichiers incorrects et des références Aspose.Slides manquantes.
 
 ## Ressources
 

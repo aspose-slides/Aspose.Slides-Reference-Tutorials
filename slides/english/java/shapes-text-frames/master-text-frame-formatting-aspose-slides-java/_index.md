@@ -156,20 +156,20 @@ Next steps might include exploring more complex slide manipulations or integrati
 
 ## FAQ Section
 
-**Q1: What is the primary use of retrieving effective text frame properties?**
-- A: It allows for detailed control over text formatting within PowerPoint slides, ensuring consistency across presentations.
+**Q1: What is the primary use of retrieving effective text frame properties?**  
+It allows for detailed control over text formatting within PowerPoint slides, ensuring consistency across presentations.
 
-**Q2: Can I use Aspose.Slides without purchasing a license immediately?**
-- A: Yes, you can start with a free trial or temporary license to evaluate its capabilities.
+**Q2: Can I use Aspose.Slides without purchasing a license immediately?**  
+Yes, you can start with a free trial or temporary license to evaluate its capabilities.
 
-**Q3: How do I handle multiple text frames in a single slide?**
-- A: Iterate through the shapes collection and apply similar logic to each `IAutoShape`.
+**Q3: How do I handle multiple text frames in a single slide?**  
+Iterate through the shapes collection and apply similar logic to each `IAutoShape`.
 
-**Q4: What should I consider when using Aspose.Slides in large-scale applications?**
-- A: Pay attention to memory management, use efficient data structures, and leverage batch processing where possible.
+**Q4: What should I consider when using Aspose.Slides in large-scale applications?**  
+Pay attention to memory management, use efficient data structures, and leverage batch processing where possible.
 
-**Q5: Are there alternative libraries for PowerPoint manipulation in Java?**
-- A: Yes, but Aspose.Slides offers a comprehensive feature set that is particularly powerful for enterprise-level solutions.
+**Q5: Are there alternative libraries for PowerPoint manipulation in Java?**  
+Yes, but Aspose.Slides offers a comprehensive feature set that is particularly powerful for enterprise-level solutions.
 
 ## Resources
 

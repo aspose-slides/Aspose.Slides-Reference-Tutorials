@@ -145,20 +145,20 @@ Bir sonraki adım olarak, sunumlarınızı daha da zenginleştirmek için Aspose
 
 ## SSS Bölümü
 
-**S1: Slaytları PNG dışındaki formatlarda da oluşturabilir miyim?**
-- Evet, JPEG veya BMP gibi çeşitli görüntü biçimlerini kullanabilirsiniz. `ImageFormat` sınıf.
+**S1: Slaytları PNG dışındaki formatlarda da oluşturabilir miyim?**  
+Evet, JPEG veya BMP gibi çeşitli görüntü biçimlerini kullanabilirsiniz. `ImageFormat` sınıf.
 
-**S2: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-- Sadece gerekli slaytları işleyerek ve bellek kullanımını dikkatli bir şekilde yöneterek optimize edin.
+**S2: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Sadece gerekli slaytları işleyerek ve bellek kullanımını dikkatli bir şekilde yöneterek optimize edin.
 
-**S3: Sunumuma özel yazı tipleri yerleştirmem mümkün mü?**
-- Kesinlikle. Aspose.Slides, yeni gömülü yazı tiplerini şu şekilde eklemenize olanak tanır: `AddEmbeddedFont()` yöntem.
+**S3: Sunumuma özel yazı tipleri yerleştirmem mümkün mü?**  
+Kesinlikle. Aspose.Slides, yeni gömülü yazı tiplerini şu şekilde eklemenize olanak tanır: `AddEmbeddedFont()` yöntem.
 
-**S4: Sistemimde bir yazı tipi yoksa ne yapmalıyım?**
-- Sunumlarınıza doğrudan yazı tiplerini yerleştirmek ve yönetmek için Aspose.Slides'ın işlevselliğini kullanın.
+**S4: Sistemimde bir yazı tipi yoksa ne yapmalıyım?**  
+Sunumlarınıza doğrudan yazı tiplerini yerleştirmek ve yönetmek için Aspose.Slides'ın işlevselliğini kullanın.
 
-**S5: Ücretsiz deneme lisansı ne kadar süre geçerlidir?**
-- Geçici lisans genellikle 30 gün boyunca tam erişim sağlar ve bu da size ürünü değerlendirmeniz için yeterli zaman tanır.
+**S5: Ücretsiz deneme lisansı ne kadar süre geçerlidir?**  
+Geçici lisans genellikle 30 gün boyunca tam erişim sağlar ve bu da size ürünü değerlendirmeniz için yeterli zaman tanır.
 
 ## Kaynaklar
 Aspose.Slides hakkında daha fazla bilgi edinin:

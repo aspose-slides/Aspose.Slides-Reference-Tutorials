@@ -136,20 +136,21 @@ Has añadido correctamente un gráfico TreeMap a tu presentación con Aspose.Sli
 ¿Listo para dar el siguiente paso? ¡Prueba a implementar esta solución en tus proyectos y descubre la diferencia!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo puedo asegurarme de que mi gráfico TreeMap sea visualmente atractivo?**
-- Personalice colores y fuentes utilizando las opciones de estilo de Aspose.Slides.
 
-**P2: ¿Puedo agregar varios gráficos en una sola presentación?**
-- Sí, puede agregar tantos gráficos como necesite repitiendo los pasos para cada nueva diapositiva o sección.
+**¿Cómo puedo asegurarme de que mi gráfico TreeMap sea visualmente atractivo?**  
+Personalice colores y fuentes utilizando las opciones de estilo de Aspose.Slides.
 
-**P3: ¿Qué pasa si mis datos exceden los límites del gráfico?**
-- Considere dividir los datos en varios gráficos o resumir conjuntos de datos complejos.
+**¿Puedo agregar varios gráficos en una sola presentación?**  
+Sí, puede agregar tantos gráficos como necesite repitiendo los pasos para cada nueva diapositiva o sección.
 
-**P4: ¿Existe soporte para funciones interactivas en los gráficos de TreeMap?**
-- Aspose.Slides se centra en la creación de presentaciones; la interactividad es limitada pero se puede mejorar con herramientas externas.
+**¿Qué pasa si mis datos exceden los límites del gráfico?**  
+Considere dividir los datos en varios gráficos o resumir conjuntos de datos complejos.
 
-**Q5: ¿Cómo manejo los errores durante la implementación?**
-- Consulte la documentación de Aspose.Slides y los foros de la comunidad para obtener sugerencias para la solución de problemas.
+**¿Existe soporte para funciones interactivas en los gráficos de TreeMap?**  
+Aspose.Slides se centra en la creación de presentaciones; la interactividad es limitada pero se puede mejorar con herramientas externas.
+
+**¿Cómo manejo los errores durante la implementación?**  
+Consulte la documentación de Aspose.Slides y los foros de la comunidad para obtener sugerencias para la solución de problemas.
 
 ## Recursos
 Para obtener más información y recursos, explora:

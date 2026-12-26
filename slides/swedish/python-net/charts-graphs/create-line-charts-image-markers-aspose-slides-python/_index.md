@@ -190,20 +190,20 @@ Nu vet du hur man skapar linjediagram med bildmarkörer med Aspose.Slides för P
 
 ## FAQ-sektion
 
-**F1: Hur installerar jag Aspose.Slides för Python?**
-- Installera med `pip install aspose.slides`.
+**F1: Hur installerar jag Aspose.Slides för Python?**  
+Installera med `pip install aspose.slides`.
 
-**F2: Kan jag använda bilder i vilket format som helst som markörer?**
-- Ja, se till att bildsökvägarna är korrekta och stöds av din miljö.
+**F2: Kan jag använda bilder i vilket format som helst som markörer?**  
+Ja, se till att bildsökvägarna är korrekta och stöds av din miljö.
 
-**F3: Vad händer om min presentationsfil inte sparas korrekt?**
-- Kontrollera katalogbehörigheter och validera använda filsökvägar.
+**F3: Vad händer om min presentationsfil inte sparas korrekt?**  
+Kontrollera katalogbehörigheter och validera använda filsökvägar.
 
-**F4: Hur får jag en licens för Aspose.Slides?**
-- Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller begär en tillfällig licens här: [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/).
+**F4: Hur får jag en licens för Aspose.Slides?**  
+Besök [Asposes köpsida](https://purchase.aspose.com/buy) eller begär en tillfällig licens här: [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/).
 
-**F5: Finns det begränsningar för antalet diagram i en presentation?**
-- Prestandan kan variera beroende på systemresurser; optimera diagramanvändningen därefter.
+**F5: Finns det begränsningar för antalet diagram i en presentation?**  
+Prestandan kan variera beroende på systemresurser; optimera diagramanvändningen därefter.
 
 ## Resurser
 

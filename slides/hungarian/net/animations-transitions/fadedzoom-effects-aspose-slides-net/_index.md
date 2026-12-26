@@ -152,20 +152,21 @@ Az optimális teljesítmény biztosítása érdekében:
 Az útmutató követésével megtanultad, hogyan teheted teljessé PowerPoint-bemutatóidat a FadedZoom effektussal az Aspose.Slides for .NET segítségével. Ezek a technikák a statikus diákat dinamikus történetmesélő eszközökké alakíthatják, hatékonyan megragadva a közönség figyelmét. Az Aspose.Slides képességeinek további felfedezéséhez érdemes mélyebben belemerülni a dokumentációjába, és kísérletezni a különböző animációs effektusokkal.
 
 ## GYIK szekció
-**1. kérdés: Alkalmazhatok több animációt egyetlen alakzatra?**
-- Igen, több effektust is hozzáadhatsz a szekvenciához a hívás meghívásával. `AddEffect` ismételten különböző animációkhoz.
 
-**2. kérdés: Hogyan indíthatok el animációkat automatikusan a kattintásra való helyett?**
-- Változás `EffectTriggerType.OnClick` egy másik triggertípusra, például `AfterPrevious` vagy `WithPrevious`.
+**1. kérdés: Alkalmazhatok több animációt egyetlen alakzatra?**  
+Igen, több effektust is hozzáadhatsz a szekvenciához a hívás meghívásával. `AddEffect` ismételten különböző animációkhoz.
 
-**3. kérdés: Mi történik, ha a prezentációs fájlom nagy?**
-- A nagy fájlok befolyásolhatják a teljesítményt; érdemes lehet optimalizálni a tartalom és az effektek használatát.
+**2. kérdés: Hogyan indíthatok el animációkat automatikusan a kattintásra való helyett?**  
+Változás `EffectTriggerType.OnClick` egy másik triggertípusra, például `AfterPrevious` vagy `WithPrevious`.
 
-**4. kérdés: Ezek az animációk kompatibilisek az összes PowerPoint verzióval?**
-- Az Aspose.Slides célja a kompatibilitás a főbb PowerPoint verziókkal, de mindig tesztelje az adott felhasználási esetet.
+**3. kérdés: Mi történik, ha a prezentációs fájlom nagy?**  
+A nagy fájlok befolyásolhatják a teljesítményt; érdemes lehet optimalizálni a tartalom és az effektek használatát.
 
-**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
-- Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítséget kérni a közösség tagjaitól és a szakértőktől.
+**4. kérdés: Ezek az animációk kompatibilisek az összes PowerPoint verzióval?**  
+Az Aspose.Slides célja a kompatibilitás a főbb PowerPoint verziókkal, de mindig tesztelje az adott felhasználási esetet.
+
+**5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítséget kérni a közösség tagjaitól és a szakértőktől.
 
 ## Erőforrás
 Az Aspose.Slides használatához további ismereteket a következő forrásokban talál:

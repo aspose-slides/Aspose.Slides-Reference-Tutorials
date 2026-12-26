@@ -114,20 +114,20 @@ Denemeye hazır mısınız? Aşağıdaki kaynaklara göz atın veya işinizde bu
 
 ## SSS Bölümü
 
-**S1: 3D şekiller olmadan sunumları nasıl yaparım?**
-- **A**: Özelliklerine erişmeden önce şekil türlerini kontrol edin; tüm şekillerin 3B biçimi yoktur.
+**S1: 3D şekiller olmadan sunumları nasıl yaparım?**  
+**A**: Özelliklerine erişmeden önce şekil türlerini kontrol edin; tüm şekillerin 3B biçimi yoktur.
 
-**S2: Kamera ayarlarını program aracılığıyla değiştirebilir miyim?**
-- **A**: Evet, kullanarak yeni değerler ayarlayabilirsiniz. `set_field` mevcut yöntemler `three_d_format` nesne.
+**S2: Kamera ayarlarını program aracılığıyla değiştirebilir miyim?**  
+**A**: Evet, kullanarak yeni değerler ayarlayabilirsiniz. `set_field` mevcut yöntemler `three_d_format` nesne.
 
-**S3: Aspose.Slides for Python diğer programlama dilleriyle uyumlu mudur?**
-- **A**: Bu eğitim Python'a odaklansa da, Aspose.Slides .NET ve Java ortamları için de mevcuttur.
+**S3: Aspose.Slides for Python diğer programlama dilleriyle uyumlu mudur?**  
+**A**: Bu eğitim Python'a odaklansa da, Aspose.Slides .NET ve Java ortamları için de mevcuttur.
 
-**S4: Kurulum sırasında lisans hatasıyla karşılaşırsam ne olur?**
-- **A**:Deneme veya geçici lisans dosyanızın çalışma dizinine doğru şekilde yerleştirildiğinden ve betiğinize yüklendiğinden emin olun.
+**S4: Kurulum sırasında lisans hatasıyla karşılaşırsam ne olur?**  
+**A**:Deneme veya geçici lisans dosyanızın çalışma dizinine doğru şekilde yerleştirildiğinden ve betiğinize yüklendiğinden emin olun.
 
-**S5: Kamera özelliklerine erişimde sınırlamalar var mı?**
-- **A**: Bu özelliklere erişim basittir, ancak şekillerin 3B yapılandırmaları olmadığında istisnaları ele aldığınızdan emin olun.
+**S5: Kamera özelliklerine erişimde sınırlamalar var mı?**  
+**A**: Bu özelliklere erişim basittir, ancak şekillerin 3B yapılandırmaları olmadığında istisnaları ele aldığınızdan emin olun.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)

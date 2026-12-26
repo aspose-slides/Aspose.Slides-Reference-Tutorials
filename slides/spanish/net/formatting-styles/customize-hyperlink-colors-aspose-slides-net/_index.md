@@ -164,20 +164,20 @@ Explora otras funciones de Aspose.Slides para personalizar y automatizar aún m�
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo usar Aspose.Slides sin una licencia?**
-- A1: Sí, pero con limitaciones de funcionalidad durante el período de prueba.
+**P1: ¿Puedo usar Aspose.Slides sin una licencia?**  
+Sí, pero con limitaciones de funcionalidad durante el período de prueba.
 
-**P2: ¿Cómo actualizo el color de un hipervínculo existente?**
-- P2: Recupere la forma y la porción, luego ajuste `PortionFormat.FillFormat.SolidFillColor.Color`.
+**P2: ¿Cómo actualizo el color de un hipervínculo existente?**  
+Recupere la forma y la porción, luego ajuste `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**P3: ¿Es posible aplicar diferentes colores a múltiples hipervínculos en una diapositiva?**
-- A3: ¡Por supuesto! Simplemente repita el proceso para cada hipervínculo con la configuración de color deseada.
+**P3: ¿Es posible aplicar diferentes colores a múltiples hipervínculos en una diapositiva?**  
+¡Por supuesto! Simplemente repita el proceso para cada hipervínculo con la configuración de color deseada.
 
-**P4: ¿Cuáles son los problemas comunes al configurar los colores de los hipervínculos?**
-- A4: Los problemas comunes incluyen configuraciones de propiedades incorrectas o no especificar `ColorSource` correctamente.
+**P4: ¿Cuáles son los problemas comunes al configurar los colores de los hipervínculos?**  
+Los problemas comunes incluyen configuraciones de propiedades incorrectas o no especificar `ColorSource` correctamente.
 
-**P5: ¿Cómo puedo garantizar que mi presentación siga siendo eficiente en términos de rendimiento?**
-- A5: Utilice prácticas de gestión de memoria eficientes y optimice el uso de recursos manejando los objetos correctamente.
+**P5: ¿Cómo puedo garantizar que mi presentación siga siendo eficiente en términos de rendimiento?**  
+Utilice prácticas de gestión de memoria eficientes y optimice el uso de recursos manejando los objetos correctamente.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/net/)

@@ -121,20 +121,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm và định d
 Các bước tiếp theo có thể bao gồm khám phá thêm nhiều tính năng khác của Aspose.Slides, chẳng hạn như biểu đồ hoặc hình ảnh động tùy chỉnh, để làm phong phú thêm bài thuyết trình của bạn.
 
 ## Phần Câu hỏi thường gặp
-**1. Aspose.Slides là gì?**
-- Aspose.Slides for Python là một thư viện cho phép tạo và chỉnh sửa bản trình bày PowerPoint theo chương trình.
 
-**2. Tôi có thể thêm các bảng có kiểu khác nhau vào một slide không?**
-- Có, tạo nhiều bảng trên cùng một slide, mỗi bảng có cài đặt kiểu riêng.
+**1. Aspose.Slides là gì?**  
+Aspose.Slides for Python là một thư viện cho phép tạo và chỉnh sửa bản trình bày PowerPoint theo chương trình.
 
-**3. Làm sao để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-- Tập trung vào việc tối ưu hóa việc tải dữ liệu và cân nhắc việc chia nhỏ các slide phức tạp thành các thành phần đơn giản hơn.
+**2. Tôi có thể thêm các bảng có kiểu khác nhau vào một slide không?**  
+Có, tạo nhiều bảng trên cùng một slide, mỗi bảng có cài đặt kiểu riêng.
 
-**4. Những lỗi thường gặp khi sử dụng Aspose.Slides cho Python là gì?**
-- Các vấn đề thường gặp bao gồm thông số đường dẫn không chính xác hoặc thiết lập thư viện không đúng cách.
+**3. Làm sao để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tập trung vào việc tối ưu hóa việc tải dữ liệu và cân nhắc việc chia nhỏ các slide phức tạp thành các thành phần đơn giản hơn.
 
-**5. Aspose.Slides có thể tích hợp với các thư viện Python khác không?**
-- Có, nó có thể hoạt động cùng với các thư viện xử lý dữ liệu như Pandas để tự động tạo bảng từ các tập dữ liệu.
+**4. Những lỗi thường gặp khi sử dụng Aspose.Slides cho Python là gì?**  
+Các vấn đề thường gặp bao gồm thông số đường dẫn không chính xác hoặc thiết lập thư viện không đúng cách.
+
+**5. Aspose.Slides có thể tích hợp với các thư viện Python khác không?**  
+Có, nó có thể hoạt động cùng với các thư viện xử lý dữ liệu như Pandas để tự động tạo bảng từ các tập dữ liệu.
 
 ## Tài nguyên
 - **Tài liệu:** [Aspose.Slides cho Tài liệu Python](https://reference.aspose.com/slides/python-net/)

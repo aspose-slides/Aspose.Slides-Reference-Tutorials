@@ -115,20 +115,21 @@ Neste tutorial, exploramos como usar o Aspose.Slides para Python para gerar mini
 Os próximos passos podem incluir explorar recursos mais avançados do Aspose.Slides ou integrar essa funcionalidade a um aplicativo maior. Incentivamos você a experimentar os recursos da biblioteca!
 
 ## Seção de perguntas frequentes
-**P1: Posso gerar miniaturas para todos os slides de uma apresentação?**
-- Sim, faça um loop `pres.slides` e aplique o mesmo processo para cada slide.
 
-**P2: Como posso lidar com apresentações grandes sem ficar sem memória?**
-- Processe os slides um de cada vez e libere recursos explicitamente quando concluídos.
+**Posso gerar miniaturas para todos os slides de uma apresentação?**  
+Sim, faça um loop `pres.slides` e aplique o mesmo processo para cada slide.
 
-**Q3: É possível personalizar as dimensões das miniaturas?**
-- Com certeza! Modifique os parâmetros em `get_image()` para definir o tamanho desejado.
+**Como posso lidar com apresentações grandes sem ficar sem memória?**  
+Processe os slides um de cada vez e libere recursos explicitamente quando concluídos.
 
-**T4: É possível gerar miniaturas a partir de arquivos protegidos por senha?**
-- Sim, forneça a senha ao carregar a apresentação usando `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**É possível personalizar as dimensões das miniaturas?**  
+Com certeza! Modifique os parâmetros em `get_image()` para definir o tamanho desejado.
 
-**P5: Há alguma limitação nos formatos de imagem para salvar miniaturas?**
-- Embora JPEG seja comumente usado, você pode explorar outros formatos, como PNG, alterando o parâmetro do método.
+**É possível gerar miniaturas a partir de arquivos protegidos por senha?**  
+Sim, forneça a senha ao carregar a apresentação usando `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**Há alguma limitação nos formatos de imagem para salvar miniaturas?**  
+Embora JPEG seja comumente usado, você pode explorar outros formatos, como PNG, alterando o parâmetro do método.
 
 ## Recursos
 Para mais exploração e suporte:

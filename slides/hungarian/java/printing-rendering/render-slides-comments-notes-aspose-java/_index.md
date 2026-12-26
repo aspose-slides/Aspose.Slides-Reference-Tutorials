@@ -112,16 +112,22 @@ Az Aspose.Slides használatakor:
 Az útmutató követésével megtanultad, hogyan jeleníthetsz meg diákat jegyzetekkel és megjegyzésekkel az Aspose.Slides for Java segítségével. Ez a funkció javítja a visszajelzések közvetlen diákon történő vizualizálásának képességét, egyszerűsítve az ellenőrzési folyamatot.
 Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet kísérletezni különböző elrendezési konfigurációkkal, vagy integrálni ezeket a rendereléseket nagyobb munkafolyamatokba.
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-- A1: Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását és kezelését Java nyelven.
-**2. kérdés: Hogyan módosíthatom a megjegyzések színét a dia renderelésekor?**
-- A2: Használat `notesOptions.setCommentsAreaColor(Color.RED);` a kívánt szín beállításához.
-**3. kérdés: Megjeleníthetem az összes diát egyszerre?**
-- A3: Igen, végigmehetsz az egyes diákon, és a fent láthatóhoz hasonló renderelési logikát alkalmazhatsz.
-**4. kérdés: Mi van, ha túl széles a hozzászólási területem?**
-- A4: Állítsa be a szélességet a következővel: `notesOptions.setCommentsAreaWidth(200);` a kívánt méretre.
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-- A5: Gondoskodjon arról, hogy az erőforrásokat a lehető legjobban ártalmatlanítsa. `pres.dispose();` és hatékony adatkezelési gyakorlatokat alkalmazzon Java nyelven.
+
+**1. kérdés: Mi az Aspose.Slides Java-hoz?**  
+Ez egy olyan könyvtár, amely lehetővé teszi PowerPoint-bemutatók programozott létrehozását és kezelését Java nyelven.
+
+**2. kérdés: Hogyan módosíthatom a megjegyzések színét a dia renderelésekor?**  
+Használat `notesOptions.setCommentsAreaColor(Color.RED);` a kívánt szín beállításához.
+
+**3. kérdés: Megjeleníthetem az összes diát egyszerre?**  
+Igen, végigmehetsz az egyes diákon, és a fent láthatóhoz hasonló renderelési logikát alkalmazhatsz.
+
+**4. kérdés: Mi van, ha túl széles a hozzászólási területem?**  
+Állítsa be a szélességet a következővel: `notesOptions.setCommentsAreaWidth(200);` a kívánt méretre.
+
+**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Gondoskodjon arról, hogy az erőforrásokat a lehető legjobban ártalmatlanítsa. `pres.dispose();` és hatékony adatkezelési gyakorlatokat alkalmazzon Java nyelven.
+
 ## Erőforrás
 - **Dokumentáció:** Fedezzen fel többet itt: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
 - **Letöltés:** Szerezd meg a legújabb verziót innen: [Aspose.Slides letöltések](https://releases.aspose.com/slides/java/).

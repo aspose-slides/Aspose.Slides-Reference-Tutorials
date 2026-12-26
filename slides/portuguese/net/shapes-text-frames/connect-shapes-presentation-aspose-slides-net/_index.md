@@ -132,20 +132,20 @@ Próximos passos: considere explorar recursos avançados, como animações ou el
 
 ## Seção de perguntas frequentes
 
-**P1: Que tipos de formas posso conectar?**
-- R1: Você pode conectar qualquer forma suportada pelo Aspose.Slides, incluindo formas personalizadas.
+**Que tipos de formas posso conectar?**  
+Você pode conectar qualquer forma suportada pelo Aspose.Slides, incluindo formas personalizadas.
 
-**P2: Como soluciono problemas de conector?**
-- A2: Certifique-se de que os conectores estejam corretamente vinculados às suas respectivas formas inicial e final. Use o `Reroute` método para busca automática de caminhos.
+**Como soluciono problemas de conector?**  
+Certifique-se de que os conectores estejam corretamente vinculados às suas respectivas formas inicial e final. Use o `Reroute` método para busca automática de caminhos.
 
-**T3: Posso automatizar a criação de apresentações com o Aspose.Slides?**
-- R3: Sim, você pode criar scripts de apresentações para gerar slides com base em entradas de dados programaticamente.
+**Posso automatizar a criação de apresentações com o Aspose.Slides?**  
+Sim, você pode criar scripts de apresentações para gerar slides com base em entradas de dados programaticamente.
 
-**T4: Há algum impacto no desempenho ao adicionar muitos conectores?**
-- R4: O desempenho pode diminuir com formas excessivas ou conexões complexas; otimize mantendo os designs simples.
+**Há algum impacto no desempenho ao adicionar muitos conectores?**  
+O desempenho pode diminuir com formas excessivas ou conexões complexas; otimize mantendo os designs simples.
 
-**P5: Como obtenho uma licença temporária para acesso total?**
-- R5: Acesse o site da Aspose para solicitar uma licença temporária, que fornece acesso completo sem limitações.
+**Como obtenho uma licença temporária para acesso total?**  
+Acesse o site da Aspose para solicitar uma licença temporária, que fornece acesso completo sem limitações.
 
 ## Recursos
 

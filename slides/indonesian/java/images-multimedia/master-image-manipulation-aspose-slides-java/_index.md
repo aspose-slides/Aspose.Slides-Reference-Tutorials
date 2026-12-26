@@ -184,20 +184,20 @@ Siap untuk menerapkan keterampilan baru Anda? Pelajari lebih dalam Aspose.Slides
 
 ## Bagian FAQ
 
-**Q1: Apa itu Aspose.Slides untuk Java?**
-- **A**: Ini adalah pustaka yang memungkinkan Anda membuat, memodifikasi, dan menyimpan presentasi secara terprogram menggunakan Java.
+**Q1: Apa itu Aspose.Slides untuk Java?**  
+**A**: Ini adalah pustaka yang memungkinkan Anda membuat, memodifikasi, dan menyimpan presentasi secara terprogram menggunakan Java.
 
-**Q2: Bagaimana cara menginstal Aspose.Slides menggunakan Maven?**
-- **A**: Tambahkan ketergantungan di `pom.xml` berkas seperti yang ditunjukkan di atas.
+**Q2: Bagaimana cara menginstal Aspose.Slides menggunakan Maven?**  
+**A**: Tambahkan ketergantungan di `pom.xml` berkas seperti yang ditunjukkan di atas.
 
-**Q3: Dapatkah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-- **A**: Ya, Aspose menawarkan pustaka untuk .NET, C++, dan lainnya. Periksa pustaka mereka [dokumentasi](https://reference.aspose.com/) untuk rinciannya.
+**Q3: Dapatkah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+**A**: Ya, Aspose menawarkan pustaka untuk .NET, C++, dan lainnya. Periksa pustaka mereka [dokumentasi](https://reference.aspose.com/) untuk rinciannya.
 
-**Q4: Bagaimana cara menangani presentasi besar secara efisien?**
-- **A**Optimalkan kode Anda dengan mengelola sumber daya secara efektif dan menggunakan struktur data yang efisien.
+**Q4: Bagaimana cara menangani presentasi besar secara efisien?**  
+**A**Optimalkan kode Anda dengan mengelola sumber daya secara efektif dan menggunakan struktur data yang efisien.
 
-**Q5: Apakah ada versi gratis Aspose.Slides?**
-- **A**:Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/slides/java/) untuk menguji fitur-fiturnya.
+**Q5: Apakah ada versi gratis Aspose.Slides?**  
+**A**:Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/slides/java/) untuk menguji fitur-fiturnya.
 
 ## Sumber daya
 

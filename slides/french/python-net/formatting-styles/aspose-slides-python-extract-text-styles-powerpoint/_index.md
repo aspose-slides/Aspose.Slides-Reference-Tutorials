@@ -129,20 +129,21 @@ Félicitations ! Vous avez appris à extraire les informations de style de text
 Prêt à l'essayer ? Implémentez la solution dans votre prochain projet et profitez d'une gestion simplifiée des présentations !
 
 ## Section FAQ
-**Q1 : Puis-je extraire le style de texte d’autres diapositives que la première ?**
-- Oui, ajustez l'index de la diapositive dans `pres.slides[0]` pour cibler une diapositive différente.
 
-**Q2 : Comment gérer les présentations sans formes sur une diapositive ?**
-- Incluez des vérifications avant d'accéder aux formes pour éviter les erreurs si une diapositive n'en a pas.
+**Q1: Puis-je extraire le style de texte d’autres diapositives que la première ?**  
+Oui, ajustez l'index de la diapositive dans `pres.slides[0]` pour cibler une diapositive différente.
 
-**Q3 : Que faire si mon format de présentation n’est pas pris en charge ?**
-- Aspose.Slides prend en charge différents formats ; assurez-vous que votre fichier est conforme à ces normes.
+**Q2: Comment gérer les présentations sans formes sur une diapositive ?**  
+Incluez des vérifications avant d'accéder aux formes pour éviter les erreurs si une diapositive n'en a pas.
 
-**Q4 : L’extraction du style de texte peut-elle être automatisée pour plusieurs fichiers ?**
-- Oui, implémentez le traitement par lots en boucle pour gérer efficacement plusieurs présentations.
+**Q3: Que faire si mon format de présentation n’est pas pris en charge ?**  
+Aspose.Slides prend en charge différents formats ; assurez-vous que votre fichier est conforme à ces normes.
 
-**Q5 : Existe-t-il des limites quant au nombre de diapositives ou de styles que je peux traiter ?**
-- Il n'y a pas de limites spécifiques, mais les performances dépendent des ressources système et de la complexité de la présentation.
+**Q4: L’extraction du style de texte peut-elle être automatisée pour plusieurs fichiers ?**  
+Oui, implémentez le traitement par lots en boucle pour gérer efficacement plusieurs présentations.
+
+**Q5: Existe-t-il des limites quant au nombre de diapositives ou de styles que je peux traiter ?**  
+Il n'y a pas de limites spécifiques, mais les performances dépendent des ressources système et de la complexité de la présentation.
 
 ## Ressources
 Pour des informations plus détaillées et des ressources supplémentaires :

@@ -145,20 +145,20 @@ Most már elsajátítottad a VBA-makrók kinyerését és kezelését az Aspose.
 
 ## GYIK szekció
 
-**1. kérdés: Kinyerhetek VBA-makrókat a prezentációkból mentés nélkül?**
-- **Egy**Igen, közvetlenül a memóriában tárolt prezentációkkal is dolgozhatsz streamek segítségével.
+**1. kérdés: Kinyerhetek VBA-makrókat a prezentációkból mentés nélkül?**  
+**Egy**Igen, közvetlenül a memóriában tárolt prezentációkkal is dolgozhatsz streamek segítségével.
 
-**2. kérdés: Mi van, ha a prezentációmban nincsenek VBA modulok?**
-- **Egy**A kód egyszerűen kihagyja a feldolgozást, mivel `pres.VbaProject` nulla lenne.
+**2. kérdés: Mi van, ha a prezentációmban nincsenek VBA modulok?**  
+**Egy**A kód egyszerűen kihagyja a feldolgozást, mivel `pres.VbaProject` nulla lenne.
 
-**3. kérdés: Hogyan kezelhetem a makrókat tartalmazó titkosított PowerPoint-fájlokat?**
-- **Egy**Az Aspose.Slides visszafejtési funkcióival oldd fel a fájl zárolását a kibontás előtt.
+**3. kérdés: Hogyan kezelhetem a makrókat tartalmazó titkosított PowerPoint-fájlokat?**  
+**Egy**Az Aspose.Slides visszafejtési funkcióival oldd fel a fájl zárolását a kibontás előtt.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány makrót tudok egyszerre kinyerni?**
-- **Egy**Nincsenek inherens korlátok, de a teljesítmény változhat nagyon nagy makrógyűjtemények esetén.
+**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány makrót tudok egyszerre kinyerni?**  
+**Egy**Nincsenek inherens korlátok, de a teljesítmény változhat nagyon nagy makrógyűjtemények esetén.
 
-**5. kérdés: Milyen gyakori hibák fordulnak elő VBA-makrók kinyerésekor?**
-- **Egy**Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a hiányzó Aspose.Slides hivatkozások.
+**5. kérdés: Milyen gyakori hibák fordulnak elő VBA-makrók kinyerésekor?**  
+**Egy**Gyakori problémák közé tartoznak a helytelen fájlelérési utak és a hiányzó Aspose.Slides hivatkozások.
 
 ## Erőforrás
 

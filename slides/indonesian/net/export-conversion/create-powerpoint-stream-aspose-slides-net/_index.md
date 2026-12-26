@@ -160,20 +160,21 @@ Anda kini telah mempelajari cara membuat presentasi PowerPoint menggunakan Aspos
 Siap untuk memulai? Cobalah menerapkan solusi ini di proyek .NET Anda berikutnya dan jelajahi berbagai kemampuan yang ditawarkan Aspose.Slides!
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-- Ya, Aspose.Slides tersedia untuk Java, Python, dan lainnya.
 
-**Q2: Bagaimana cara menangani presentasi besar secara efisien?**
-- Pertimbangkan untuk memproses slide dalam beberapa bagian dan menggunakan metode asinkron untuk mengelola sumber daya dengan lebih baik.
+**Q1: Dapatkah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+Ya, Aspose.Slides tersedia untuk Java, Python, dan lainnya.
 
-**Q3: Apakah ada cara untuk menambahkan gambar ke presentasi?**
-- Tentu saja! Gunakan `presentation.Slides[0].Shapes.AddPictureFrame()` dengan aliran berkas gambar Anda.
+**Q2: Bagaimana cara menangani presentasi besar secara efisien?**  
+Pertimbangkan untuk memproses slide dalam beberapa bagian dan menggunakan metode asinkron untuk mengelola sumber daya dengan lebih baik.
 
-**Q4: Format apa saja yang dapat saya gunakan untuk menyimpan presentasi, selain PPTX?**
-- Aspose.Slides mendukung penyimpanan dalam berbagai format seperti PDF dan ODP.
+**Q3: Apakah ada cara untuk menambahkan gambar ke presentasi?**  
+Tentu saja! Gunakan `presentation.Slides[0].Shapes.AddPictureFrame()` dengan aliran berkas gambar Anda.
 
-**Q5: Bagaimana cara memecahkan masalah umum pada aliran?**
-- Pastikan pembuangan aliran sungai dengan benar menggunakan `using` pernyataan untuk mencegah kebocoran memori atau pelanggaran akses.
+**Q4: Format apa saja yang dapat saya gunakan untuk menyimpan presentasi, selain PPTX?**  
+Aspose.Slides mendukung penyimpanan dalam berbagai format seperti PDF dan ODP.
+
+**Q5: Bagaimana cara memecahkan masalah umum pada aliran?**  
+Pastikan pembuangan aliran sungai dengan benar menggunakan `using` pernyataan untuk mencegah kebocoran memori atau pelanggaran akses.
 
 ## Sumber daya
 Jelajahi sumber daya ini untuk informasi dan dukungan lebih lanjut:

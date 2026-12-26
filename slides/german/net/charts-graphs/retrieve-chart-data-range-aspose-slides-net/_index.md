@@ -121,20 +121,20 @@ In diesem Tutorial wurde das Abrufen von Diagrammdatenbereichen mit Aspose.Slide
 
 ## FAQ-Bereich
 
-**Frage 1:** Was sind die Systemanforderungen für die Verwendung von Aspose.Slides .NET?
-- **A:** Eine kompatible .NET-Umgebung und grundlegende C#-Programmierkenntnisse sind erforderlich.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides .NET?**  
+Eine kompatible .NET-Umgebung und grundlegende C#-Programmierkenntnisse sind erforderlich.
 
-**Frage 2:** Wie verarbeite ich große Datensätze in Diagrammen ohne Leistungseinbußen?
-- **A:** Verwenden Sie effiziente Datenstrukturen und verwalten Sie den Speicher, indem Sie Objekte umgehend entsorgen.
+**Wie verarbeite ich große Datensätze in Diagrammen ohne Leistungseinbußen?**  
+Verwenden Sie effiziente Datenstrukturen und verwalten Sie den Speicher, indem Sie Objekte umgehend entsorgen.
 
-**Frage 3:** Kann Aspose.Slides mit Präsentationen arbeiten, die mehrere Diagrammtypen enthalten?
-- **A:** Ja, es werden verschiedene Diagrammtypen unterstützt. Stellen Sie sicher, dass Sie die richtige `ChartType` beim Hinzufügen von Diagrammen.
+**Kann Aspose.Slides mit Präsentationen arbeiten, die mehrere Diagrammtypen enthalten?**  
+Ja, es werden verschiedene Diagrammtypen unterstützt. Stellen Sie sicher, dass Sie die richtige `ChartType` beim Hinzufügen von Diagrammen.
 
-**Frage 4:** Was passiert, wenn beim Abrufen von Datenbereichen Fehler auftreten?
-- **A:** Überprüfen Sie, ob das Diagramm richtig ausgefüllt wurde und auf der Folie vorhanden ist.
+**Was passiert, wenn beim Abrufen von Datenbereichen Fehler auftreten?**  
+Überprüfen Sie, ob das Diagramm richtig ausgefüllt wurde und auf der Folie vorhanden ist.
 
-**F5:** Wie aktualisiere ich Diagrammdaten programmgesteuert?
-- **A:** Verwenden Sie Aspose.Slides-Methoden, um Diagrammdatenobjekte direkt in Ihrem Code zu bearbeiten.
+**Wie aktualisiere ich Diagrammdaten programmgesteuert?**  
+Verwenden Sie Aspose.Slides-Methoden, um Diagrammdatenobjekte direkt in Ihrem Code zu bearbeiten.
 
 ## Ressourcen
 

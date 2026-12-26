@@ -171,20 +171,20 @@ Hai imparato a creare elenchi puntati multilivello in una presentazione utilizza
 
 ## Sezione FAQ
 
-**D1: Qual è il numero massimo di livelli di proiettile supportati?**
-- Aspose.Slides consente diversi livelli di nidificazione; tuttavia, la chiarezza visiva dovrebbe guidare il numero di livelli da utilizzare nella pratica.
+**D1: Qual è il numero massimo di livelli di proiettile supportati?**  
+Aspose.Slides consente diversi livelli di nidificazione; tuttavia, la chiarezza visiva dovrebbe guidare il numero di livelli da utilizzare nella pratica.
 
-**D2: Posso personalizzare i colori e le forme dei punti elenco?**
-- Sì, puoi impostare sia il colore che la forma dei punti elenco utilizzando varie proprietà disponibili in Aspose.Slides.
+**D2: Posso personalizzare i colori e le forme dei punti elenco?**  
+Sì, puoi impostare sia il colore che la forma dei punti elenco utilizzando varie proprietà disponibili in Aspose.Slides.
 
-**D3: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-- Adottare pratiche che consentano di utilizzare in modo efficiente la memoria, come la cancellazione delle risorse inutilizzate e la strutturazione del codice per ridurre al minimo l'utilizzo delle risorse.
+**D3: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Adottare pratiche che consentano di utilizzare in modo efficiente la memoria, come la cancellazione delle risorse inutilizzate e la strutturazione del codice per ridurre al minimo l'utilizzo delle risorse.
 
-**D4: È possibile integrare Aspose.Slides con altre librerie Python?**
-- Sì, puoi combinarlo con librerie come Pandas per la generazione di diapositive basate sui dati o Matplotlib per le visualizzazioni.
+**D4: È possibile integrare Aspose.Slides con altre librerie Python?**  
+Sì, puoi combinarlo con librerie come Pandas per la generazione di diapositive basate sui dati o Matplotlib per le visualizzazioni.
 
-**D5: Dove posso trovare altri esempi di funzionalità avanzate in Aspose.Slides?**
-- Controllare il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/) ed esplora i forum della community per scoprire i suggerimenti di altri utenti.
+**D5: Dove posso trovare altri esempi di funzionalità avanzate in Aspose.Slides?**  
+Controllare il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/) ed esplora i forum della community per scoprire i suggerimenti di altri utenti.
 
 ## Risorse
 

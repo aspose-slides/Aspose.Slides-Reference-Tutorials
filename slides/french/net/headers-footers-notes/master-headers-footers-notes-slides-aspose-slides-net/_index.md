@@ -119,11 +119,12 @@ En maîtrisant les paramètres d'en-tête et de pied de page avec Aspose.Slides 
 Découvrez davantage de fonctionnalités offertes par Aspose.Slides, telles que les transitions de diapositives ou les effets d'animation, pour enrichir davantage vos présentations.
 
 ## Section FAQ
-**Q1 :** Comment personnaliser le texte des différentes sections de ma présentation ?
-- **A1 :** Utilisez le `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`, et des méthodes similaires avec des paramètres spécifiques pour chaque section.
 
-**Q2 :** Puis-je utiliser Aspose.Slides sans licence ?
-- **A2:** Oui, mais avec certaines limitations. Envisagez de commencer par un essai gratuit ou une licence temporaire.
+**Q1: Comment personnaliser le texte des différentes sections de ma présentation ?**  
+Utilisez le `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`, et des méthodes similaires avec des paramètres spécifiques pour chaque section.
+
+**Q2: Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec certaines limitations. Envisagez de commencer par un essai gratuit ou une licence temporaire.
 
 ## Ressources
 Pour plus de lectures et d’outils :

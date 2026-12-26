@@ -114,20 +114,20 @@ Sẵn sàng thử chưa? Hãy khám phá các tài nguyên bên dưới hoặc t
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để xử lý bài thuyết trình không có hình dạng 3D?**
-- **MỘT**: Kiểm tra loại hình dạng trước khi truy cập vào thuộc tính của chúng; không phải tất cả các hình dạng đều có định dạng 3D.
+**Câu hỏi 1: Làm thế nào để xử lý bài thuyết trình không có hình dạng 3D?**  
+**MỘT**: Kiểm tra loại hình dạng trước khi truy cập vào thuộc tính của chúng; không phải tất cả các hình dạng đều có định dạng 3D.
 
-**Câu hỏi 2: Tôi có thể thay đổi cài đặt camera theo chương trình không?**
-- **MỘT**: Có, bạn có thể thiết lập các giá trị mới bằng cách sử dụng `set_field` phương pháp có sẵn trên `three_d_format` sự vật.
+**Câu hỏi 2: Tôi có thể thay đổi cài đặt camera theo chương trình không?**  
+**MỘT**: Có, bạn có thể thiết lập các giá trị mới bằng cách sử dụng `set_field` phương pháp có sẵn trên `three_d_format` sự vật.
 
-**Câu hỏi 3: Aspose.Slides cho Python có tương thích với các ngôn ngữ lập trình khác không?**
-- **MỘT**:Mặc dù hướng dẫn này tập trung vào Python, Aspose.Slides cũng có sẵn cho môi trường .NET và Java.
+**Câu hỏi 3: Aspose.Slides cho Python có tương thích với các ngôn ngữ lập trình khác không?**  
+**MỘT**:Mặc dù hướng dẫn này tập trung vào Python, Aspose.Slides cũng có sẵn cho môi trường .NET và Java.
 
-**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi giấy phép trong quá trình thiết lập?**
-- **MỘT**: Đảm bảo tệp giấy phép dùng thử hoặc tạm thời của bạn được đặt đúng vị trí trong thư mục làm việc và được tải vào tập lệnh của bạn.
+**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi giấy phép trong quá trình thiết lập?**  
+**MỘT**: Đảm bảo tệp giấy phép dùng thử hoặc tạm thời của bạn được đặt đúng vị trí trong thư mục làm việc và được tải vào tập lệnh của bạn.
 
-**Câu hỏi 5: Có giới hạn nào khi truy cập vào thuộc tính của camera không?**
-- **MỘT**: Việc truy cập các thuộc tính này rất đơn giản, nhưng hãy đảm bảo bạn xử lý các trường hợp ngoại lệ khi hình dạng không có cấu hình 3D.
+**Câu hỏi 5: Có giới hạn nào khi truy cập vào thuộc tính của camera không?**  
+**MỘT**: Việc truy cập các thuộc tính này rất đơn giản, nhưng hãy đảm bảo bạn xử lý các trường hợp ngoại lệ khi hình dạng không có cấu hình 3D.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)

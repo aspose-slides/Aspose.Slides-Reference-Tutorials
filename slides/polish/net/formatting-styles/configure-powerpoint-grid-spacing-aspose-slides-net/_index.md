@@ -135,20 +135,20 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie i d
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Czym jest odstęp siatki w programie PowerPoint?
-- **A:** Odstępy siatki odnoszą się do odległości między liniami na siatce układu slajdu, co ułatwia projektantom spójne rozmieszczanie elementów.
+**Pytanie 1: Czym jest odstęp siatki w programie PowerPoint?**  
+Odstępy siatki odnoszą się do odległości między liniami na siatce układu slajdu, co ułatwia projektantom spójne rozmieszczanie elementów.
 
-**Pytanie 2:** W jaki sposób Aspose.Slides radzi sobie z dużymi prezentacjami?
-- **A:** Efektywnie zarządza zasobami, jednak w przypadku bardzo dużych plików należy zawsze monitorować wykorzystanie pamięci.
+**Pytanie 2: W jaki sposób Aspose.Slides radzi sobie z dużymi prezentacjami?**  
+Efektywnie zarządza zasobami, jednak w przypadku bardzo dużych plików należy zawsze monitorować wykorzystanie pamięci.
 
-**Pytanie 3:** Czy mogę ustawić różne odstępy siatki dla każdego slajdu?
-- **A:** Tak, możesz skonfigurować ustawienia osobno dla każdego slajdu, jeśli zajdzie taka potrzeba.
+**Pytanie 3: Czy mogę ustawić różne odstępy siatki dla każdego slajdu?**  
+Tak, możesz skonfigurować ustawienia osobno dla każdego slajdu, jeśli zajdzie taka potrzeba.
 
-**Pytanie 4:** Jakie formaty są obsługiwane przez Aspose.Slides przy zapisywaniu prezentacji?
-- **A:** Obsługuje wiele formatów, m.in. PPTX, PDF i inne.
+**Pytanie 4: Jakie formaty są obsługiwane przez Aspose.Slides przy zapisywaniu prezentacji?**  
+Obsługuje wiele formatów, m.in. PPTX, PDF i inne.
 
-**Pytanie 5:** Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?
-- **A:** Tak, Aspose udostępnia kompleksową dokumentację i forum społecznościowe służące rozwiązywaniu problemów.
+**Pytanie 5: Czy mogę liczyć na pomoc, jeśli wystąpią jakieś problemy?**  
+Tak, Aspose udostępnia kompleksową dokumentację i forum społecznościowe służące rozwiązywaniu problemów.
 
 ## Zasoby
 

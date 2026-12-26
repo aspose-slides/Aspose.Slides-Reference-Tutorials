@@ -106,16 +106,22 @@ pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 ## 结论
 在本指南中，您学习了如何使用 Aspose.Slides for .NET 创建复合自定义形状。按照概述的步骤，您可以根据自己的需求定制复杂的设计，从而增强演示文稿的效果。如果您觉得本教程对您有所帮助，欢迎深入了解 Aspose.Slides 的更多功能，深入了解其 [文档](https://reference。aspose.com/slides/net/).
 ## 常见问题解答部分
-**Q1：Aspose.Slides 中的复合形状是什么？**
-- 复合形状将多个几何路径组合成一个自定义设计。
-**问题2：如何安装 Aspose.Slides for .NET？**
-- 使用 .NET CLI、包管理器控制台或 NuGet 包管理器将包添加到您的项目。
-**问题3：我可以在商业项目中使用Aspose.Slides吗？**
-- 是的，但需要有效的许可证。如果您想了解其功能，可以先免费试用。
-**Q4：创建复合形状时常见问题有哪些？**
-- 确保路径定义正确且兼容合并；检查许可错误。
-**问题5：如何优化我的 Aspose.Slides 应用程序的性能？**
-- 使用高效的数据处理方法，保持库更新，并有效地管理内存使用情况。
+
+**Aspose.Slides 中的复合形状是什么？**  
+复合形状将多个几何路径组合成一个自定义设计。
+
+**如何安装 Aspose.Slides for .NET？**  
+使用 .NET CLI、包管理器控制台或 NuGet 包管理器将包添加到您的项目。
+
+**我可以在商业项目中使用Aspose.Slides吗？**  
+是的，但需要有效的许可证。如果您想了解其功能，可以先免费试用。
+
+**创建复合形状时常见问题有哪些？**  
+确保路径定义正确且兼容合并；检查许可错误。
+
+**如何优化我的 Aspose.Slides 应用程序的性能？**  
+使用高效的数据处理方法，保持库更新，并有效地管理内存使用情况。
+
 ## 资源
 有关详细信息，请参阅：
 - **文档**： [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

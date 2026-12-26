@@ -150,20 +150,21 @@ Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki özel
 Sonraki adımlar arasında Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmek veya bu yetenekleri daha büyük uygulamalara entegre etmek yer alıyor. Bu çözümü bir sonraki projenizde uygulamaya neden çalışmıyorsunuz?
 
 ## SSS Bölümü
-**S1: PowerPoint'te özel özellikler nelerdir?**
-- C1: Özel özellikler, bir sunum içinde çeşitli otomasyon ve veri yönetimi görevlerinde kullanılabilen ek meta verileri depolamanıza olanak tanır.
 
-**S2: Maven kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**
-- A2: Bağımlılığı şuraya ekleyin: `pom.xml` Bu eğitimin kurulum bölümünde gösterildiği gibi.
+**S1: PowerPoint'te özel özellikler nelerdir?**  
+Özel özellikler, bir sunum içinde çeşitli otomasyon ve veri yönetimi görevlerinde kullanılabilen ek meta verileri depolamanıza olanak tanır.
 
-**S3: Yerleşik özellikleri de değiştirebilir miyim?**
-- C3: Evet, benzer yöntemleri kullanarak yazar veya başlık gibi yerleşik özelliklere erişebilir ve bunları değiştirebilirsiniz.
+**S2: Maven kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**  
+Bağımlılığı şuraya ekleyin: `pom.xml` Bu eğitimin kurulum bölümünde gösterildiği gibi.
 
-**S4: Sunumumun herhangi bir özel özelliği yoksa ne olur?**
-- C4: Var olmayan özellik adlarına değerler atayarak yenilerini ekleyebilirsiniz, bu sayede otomatik olarak oluşturulacaktır.
+**S3: Yerleşik özellikleri de değiştirebilir miyim?**  
+Evet, benzer yöntemleri kullanarak yazar veya başlık gibi yerleşik özelliklere erişebilir ve bunları değiştirebilirsiniz.
 
-**S5: Ayarlayabileceğim özel özelliklerin sayısında bir sınırlama var mı?**
-- C5: Aspose.Slides çok sayıda özel özelliği desteklese de performans sorunlarını önlemek için kaynakları her zaman verimli bir şekilde yönettiğinizden emin olun.
+**S4: Sunumumun herhangi bir özel özelliği yoksa ne olur?**  
+Var olmayan özellik adlarına değerler atayarak yenilerini ekleyebilirsiniz, bu sayede otomatik olarak oluşturulacaktır.
+
+**S5: Ayarlayabileceğim özel özelliklerin sayısında bir sınırlama var mı?**  
+Aspose.Slides çok sayıda özel özelliği desteklese de performans sorunlarını önlemek için kaynakları her zaman verimli bir şekilde yönettiğinizden emin olun.
 
 ## Kaynaklar
 Daha fazla araştırma ve destek için:

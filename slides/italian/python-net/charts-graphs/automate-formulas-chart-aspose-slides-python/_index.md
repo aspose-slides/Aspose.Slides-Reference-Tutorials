@@ -157,20 +157,20 @@ Sentiti libero di approfondire le risorse e la documentazione aggiuntive disponi
 
 ## Sezione FAQ
 
-**1. Come posso iniziare a usare Aspose.Slides Python?**
-- Installa tramite pip, ottieni una licenza temporanea per un utilizzo di prova e segui tutorial come questo.
+**1. Come posso iniziare a usare Aspose.Slides Python?**  
+Installa tramite pip, ottieni una licenza temporanea per un utilizzo di prova e segui tutorial come questo.
 
-**2. Posso impostare formule complesse nelle celle dei dati del grafico?**
-- Sì, sono supportate sia la notazione standard che quella R1C1 per una creazione versatile di formule.
+**2. Posso impostare formule complesse nelle celle dei dati del grafico?**  
+Sì, sono supportate sia la notazione standard che quella R1C1 per una creazione versatile di formule.
 
-**3. Quali tipi di grafici possono utilizzare queste formule?**
-- Aspose.Slides supporta vari tipi di grafici, tra cui grafici a barre, a colonne, a torta, ecc., consentendo ampie possibilità di applicazione.
+**3. Quali tipi di grafici possono utilizzare queste formule?**  
+Aspose.Slides supporta vari tipi di grafici, tra cui grafici a barre, a colonne, a torta, ecc., consentendo ampie possibilità di applicazione.
 
-**4. Ci sono delle limitazioni di cui dovrei essere a conoscenza quando utilizzo le formule nelle diapositive?**
-- Prestare attenzione ai riferimenti agli intervalli di dati e assicurarsi che siano all'interno del set di dati del grafico.
+**4. Ci sono delle limitazioni di cui dovrei essere a conoscenza quando utilizzo le formule nelle diapositive?**  
+Prestare attenzione ai riferimenti agli intervalli di dati e assicurarsi che siano all'interno del set di dati del grafico.
 
-**5. Come posso risolvere i problemi relativi ai calcoli delle formule che non vengono visualizzati correttamente?**
-- Controlla attentamente la sintassi della formula, gli intervalli di dati e assicurati che tutte le librerie necessarie siano installate e importate correttamente.
+**5. Come posso risolvere i problemi relativi ai calcoli delle formule che non vengono visualizzati correttamente?**  
+Controlla attentamente la sintassi della formula, gli intervalli di dati e assicurati che tutte le librerie necessarie siano installate e importate correttamente.
 
 ## Risorse
 

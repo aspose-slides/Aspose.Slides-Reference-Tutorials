@@ -151,20 +151,20 @@ Các bước tiếp theo có thể bao gồm khám phá các thao tác trượt 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Công dụng chính của việc lấy các thuộc tính khung văn bản hiệu quả là gì?**
-- A: Nó cho phép kiểm soát chi tiết định dạng văn bản trong các trang chiếu PowerPoint, đảm bảo tính nhất quán giữa các bài thuyết trình.
+**Câu hỏi 1: Công dụng chính của việc lấy các thuộc tính khung văn bản hiệu quả là gì?**  
+Nó cho phép kiểm soát chi tiết định dạng văn bản trong các trang chiếu PowerPoint, đảm bảo tính nhất quán giữa các bài thuyết trình.
 
-**Câu hỏi 2: Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép ngay lập tức không?**
-- A: Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá khả năng của phần mềm.
+**Câu hỏi 2: Tôi có thể sử dụng Aspose.Slides mà không cần mua giấy phép ngay lập tức không?**  
+Có, bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc giấy phép tạm thời để đánh giá khả năng của phần mềm.
 
-**Câu hỏi 3: Làm thế nào để xử lý nhiều khung văn bản trong một slide?**
-- A: Lặp lại bộ sưu tập hình dạng và áp dụng logic tương tự cho từng hình dạng `IAutoShape`.
+**Câu hỏi 3: Làm thế nào để xử lý nhiều khung văn bản trong một slide?**  
+Lặp lại bộ sưu tập hình dạng và áp dụng logic tương tự cho từng hình dạng `IAutoShape`.
 
-**Câu hỏi 4: Tôi nên cân nhắc điều gì khi sử dụng Aspose.Slides trong các ứng dụng quy mô lớn?**
-- A: Hãy chú ý đến việc quản lý bộ nhớ, sử dụng cấu trúc dữ liệu hiệu quả và tận dụng xử lý hàng loạt khi có thể.
+**Câu hỏi 4: Tôi nên cân nhắc điều gì khi sử dụng Aspose.Slides trong các ứng dụng quy mô lớn?**  
+Hãy chú ý đến việc quản lý bộ nhớ, sử dụng cấu trúc dữ liệu hiệu quả và tận dụng xử lý hàng loạt khi có thể.
 
-**Câu hỏi 5: Có thư viện thay thế nào để thao tác PowerPoint bằng Java không?**
-- A: Có, nhưng Aspose.Slides cung cấp một bộ tính năng toàn diện đặc biệt mạnh mẽ cho các giải pháp cấp doanh nghiệp.
+**Câu hỏi 5: Có thư viện thay thế nào để thao tác PowerPoint bằng Java không?**  
+Có, nhưng Aspose.Slides cung cấp một bộ tính năng toàn diện đặc biệt mạnh mẽ cho các giải pháp cấp doanh nghiệp.
 
 ## Tài nguyên
 

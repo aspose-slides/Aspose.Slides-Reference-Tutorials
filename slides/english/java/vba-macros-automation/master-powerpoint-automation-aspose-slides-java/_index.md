@@ -218,17 +218,17 @@ Try applying these techniques in a real project or explore more advanced feature
 
 ## FAQ Section
 
-**Q1:** How do I handle exceptions with Aspose.Slides?
-- **A:** Use try-catch blocks to manage runtime exceptions during presentation processing.
+**Q1: How do I handle exceptions with Aspose.Slides?**  
+Use try-catch blocks to manage runtime exceptions during presentation processing.
 
-**Q2:** Can I modify PowerPoint files without Microsoft Office installed?
-- **A:** Yes, Aspose.Slides works independently of Microsoft Office installations.
+**Q2: Can I modify PowerPoint files without Microsoft Office installed?**  
+Yes, Aspose.Slides works independently of Microsoft Office installations.
 
-**Q3:** What are the system requirements for using Aspose.Slides Java?
-- **A:** A compatible JDK and either Maven or Gradle set up in your project environment are required.
+**Q3: What are the system requirements for using Aspose.Slides Java?**  
+A compatible JDK and either Maven or Gradle set up in your project environment are required.
 
-**Q4:** How do I add text to shapes in my presentation?
-- **A:** Use `getTextFrame().setText()` on the shape object to modify its text content.
+**Q4: How do I add text to shapes in my presentation?**  
+Use `getTextFrame().setText()` on the shape object to modify its text content.
 
-**Q5:** Is it possible to automate slide transitions with Aspose.Slides Java?
-- **A:** Yes, you can set and automate slide transitions programmatically using Aspose.Slides features.
+**Q5: Is it possible to automate slide transitions with Aspose.Slides Java?**  
+Yes, you can set and automate slide transitions programmatically using Aspose.Slides features.

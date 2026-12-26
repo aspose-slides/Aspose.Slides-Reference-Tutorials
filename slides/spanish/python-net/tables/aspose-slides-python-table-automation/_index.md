@@ -121,20 +121,21 @@ En este tutorial, exploramos cómo agregar y formatear tablas en diapositivas de
 Los próximos pasos podrían incluir explorar más funciones de Aspose.Slides, como gráficos o animaciones personalizadas, para enriquecer aún más sus presentaciones.
 
 ## Sección de preguntas frecuentes
-**1. ¿Qué es Aspose.Slides?**
-- Aspose.Slides para Python es una biblioteca que permite la creación y manipulación de presentaciones de PowerPoint mediante programación.
 
-**2. ¿Puedo agregar tablas con diferentes estilos en una diapositiva?**
-- Sí, crea varias tablas en la misma diapositiva, cada una con su configuración de estilo.
+**1. ¿Qué es Aspose.Slides?**  
+Aspose.Slides para Python es una biblioteca que permite la creación y manipulación de presentaciones de PowerPoint mediante programación.
 
-**3. ¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-- Concéntrese en optimizar la carga de datos y considere dividir las diapositivas complejas en componentes más simples.
+**2. ¿Puedo agregar tablas con diferentes estilos en una diapositiva?**  
+Sí, crea varias tablas en la misma diapositiva, cada una con su configuración de estilo.
 
-**4. ¿Cuáles son los errores comunes al usar Aspose.Slides para Python?**
-- Los problemas comunes incluyen especificaciones de ruta incorrectas o configuración incorrecta de la biblioteca.
+**3. ¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Concéntrese en optimizar la carga de datos y considere dividir las diapositivas complejas en componentes más simples.
 
-**5. ¿Puede Aspose.Slides integrarse con otras bibliotecas de Python?**
-- Sí, puede funcionar junto con bibliotecas de procesamiento de datos como Pandas para automatizar la generación de tablas a partir de conjuntos de datos.
+**4. ¿Cuáles son los errores comunes al usar Aspose.Slides para Python?**  
+Los problemas comunes incluyen especificaciones de ruta incorrectas o configuración incorrecta de la biblioteca.
+
+**5. ¿Puede Aspose.Slides integrarse con otras bibliotecas de Python?**  
+Sí, puede funcionar junto con bibliotecas de procesamiento de datos como Pandas para automatizar la generación de tablas a partir de conjuntos de datos.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides para Python](https://reference.aspose.com/slides/python-net/)

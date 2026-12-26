@@ -129,20 +129,21 @@ Para un rendimiento eficiente al usar Aspose.Slides con Python:
 ¿Listo para probarlo? ¡Implementa la solución en tu próximo proyecto y disfruta de una gestión de presentaciones optimizada!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo extraer el estilo del texto de otras diapositivas además de la primera?**
-- Sí, ajuste el índice de la diapositiva en `pres.slides[0]` para apuntar a una diapositiva diferente.
 
-**P2: ¿Cómo puedo manejar presentaciones sin formas en una diapositiva?**
-- Incluya comprobaciones antes de acceder a las formas para evitar errores si una diapositiva no tiene ninguno.
+**P1: ¿Puedo extraer el estilo del texto de otras diapositivas además de la primera?**  
+Sí, ajuste el índice de la diapositiva en `pres.slides[0]` para apuntar a una diapositiva diferente.
 
-**P3: ¿Qué pasa si mi formato de presentación no es compatible?**
-- Aspose.Slides admite varios formatos; asegúrese de que su archivo cumpla con estos estándares.
+**P2: ¿Cómo puedo manejar presentaciones sin formas en una diapositiva?**  
+Incluya comprobaciones antes de acceder a las formas para evitar errores si una diapositiva no tiene ninguno.
 
-**P4: ¿Se puede automatizar la extracción del estilo de texto para varios archivos?**
-- Sí, implemente el procesamiento por lotes en un bucle para manejar múltiples presentaciones de manera eficiente.
+**P3: ¿Qué pasa si mi formato de presentación no es compatible?**  
+Aspose.Slides admite varios formatos; asegúrese de que su archivo cumpla con estos estándares.
 
-**P5: ¿Existe algún límite en la cantidad de diapositivas o estilos que puedo procesar?**
-- No hay límites específicos, pero el rendimiento depende de los recursos del sistema y de la complejidad de la presentación.
+**P4: ¿Se puede automatizar la extracción del estilo de texto para varios archivos?**  
+Sí, implemente el procesamiento por lotes en un bucle para manejar múltiples presentaciones de manera eficiente.
+
+**P5: ¿Existe algún límite en la cantidad de diapositivas o estilos que puedo procesar?**  
+No hay límites específicos, pero el rendimiento depende de los recursos del sistema y de la complejidad de la presentación.
 
 ## Recursos
 Para obtener información más detallada y recursos adicionales:

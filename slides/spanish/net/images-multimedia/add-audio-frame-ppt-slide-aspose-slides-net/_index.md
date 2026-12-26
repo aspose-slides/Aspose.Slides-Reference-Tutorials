@@ -143,20 +143,20 @@ Siguiendo este tutorial, aprendiste a agregar un marco de audio a una diapositiv
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Cómo agrego varios archivos de audio a una sola diapositiva?
-- Llamar `AddAudioFrameEmbedded` para cada archivo de audio que desee incrustar, ajustando sus coordenadas según corresponda.
+**Pregunta 1: ¿Cómo agrego varios archivos de audio a una sola diapositiva?**  
+Llamar `AddAudioFrameEmbedded` para cada archivo de audio que desee incrustar, ajustando sus coordenadas según corresponda.
 
-**Pregunta 2:** ¿Puedo utilizar diferentes formatos de audio con Aspose.Slides .NET?
-- Sí, Aspose.Slides admite varios formatos de audio. Para comprobar la compatibilidad, consulte la documentación.
+**Pregunta 2: ¿Puedo utilizar diferentes formatos de audio con Aspose.Slides .NET?**  
+Sí, Aspose.Slides admite varios formatos de audio. Para comprobar la compatibilidad, consulte la documentación.
 
-**Pregunta 3:** ¿Qué pasa si mi presentación se bloquea al reproducir audio?
-- Verifique que la configuración del reproductor multimedia de su sistema sea compatible y asegúrese de que haya suficientes recursos disponibles.
+**Pregunta 3: ¿Qué pasa si mi presentación se bloquea al reproducir audio?**  
+Verifique que la configuración del reproductor multimedia de su sistema sea compatible y asegúrese de que haya suficientes recursos disponibles.
 
-**Pregunta 4:** ¿Cómo actualizo un cuadro de audio existente en una diapositiva?
-- Acceda a lo específico `IAudioFrame` objeto dentro de su colección de diapositivas y luego ajuste sus propiedades según sea necesario.
+**Pregunta 4: ¿Cómo actualizo un cuadro de audio existente en una diapositiva?**  
+Acceda a lo específico `IAudioFrame` objeto dentro de su colección de diapositivas y luego ajuste sus propiedades según sea necesario.
 
-**Pregunta 5:** ¿Puede Aspose.Slides manejar presentaciones grandes con muchos elementos multimedia?
-- Sí, pero tenga en cuenta los consejos de rendimiento y la gestión de recursos para una funcionalidad óptima.
+**Pregunta 5: ¿Puede Aspose.Slides manejar presentaciones grandes con muchos elementos multimedia?**  
+Sí, pero tenga en cuenta los consejos de rendimiento y la gestión de recursos para una funcionalidad óptima.
 
 ## Recursos
 

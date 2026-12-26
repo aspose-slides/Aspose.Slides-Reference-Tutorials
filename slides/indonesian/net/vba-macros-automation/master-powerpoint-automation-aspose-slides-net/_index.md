@@ -139,20 +139,21 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat presentasi menggunakan A
 Cobalah menerapkan fitur-fitur ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-**Q1: Berapa versi minimum .NET framework yang diperlukan untuk Aspose.Slides?**
-- A1: Aspose.Slides mendukung berbagai versi, tetapi disarankan untuk menggunakan .NET Framework 4.6.1 atau yang lebih tinggi untuk kompatibilitas optimal.
 
-**Q2: Dapatkah saya membuat slide dengan bentuk lain selain persegi panjang?**
-- A2: Ya, Aspose.Slides mendukung berbagai jenis bentuk termasuk lingkaran, garis, dan grafik yang lebih kompleks.
+**Q1: Berapa versi minimum .NET framework yang diperlukan untuk Aspose.Slides?**  
+Aspose.Slides mendukung berbagai versi, tetapi disarankan untuk menggunakan .NET Framework 4.6.1 atau yang lebih tinggi untuk kompatibilitas optimal.
 
-**Q3: Bagaimana cara menangani pengecualian saat menyimpan presentasi?**
-- A3: Gunakan blok try-catch untuk mengelola pengecualian yang mungkin terjadi selama operasi penyimpanan.
+**Q2: Dapatkah saya membuat slide dengan bentuk lain selain persegi panjang?**  
+Ya, Aspose.Slides mendukung berbagai jenis bentuk termasuk lingkaran, garis, dan grafik yang lebih kompleks.
 
-**Q4: Apakah ada cara untuk memproses beberapa file PowerPoint secara batch dengan Aspose.Slides?**
-- A4: Ya, Anda dapat mengulangi direktori dan menerapkan transformasi atau membuat slide secara massal.
+**Q3: Bagaimana cara menangani pengecualian saat menyimpan presentasi?**  
+Gunakan blok try-catch untuk mengelola pengecualian yang mungkin terjadi selama operasi penyimpanan.
 
-**Q5: Bagaimana jika saya perlu menambahkan gambar ke bentuk saya?**
-- A5: Anda dapat menggunakan `PictureFrame` kelas di Aspose.Slides untuk menyisipkan gambar ke dalam bentuk Anda dengan mudah.
+**Q4: Apakah ada cara untuk memproses beberapa file PowerPoint secara batch dengan Aspose.Slides?**  
+Ya, Anda dapat mengulangi direktori dan menerapkan transformasi atau membuat slide secara massal.
+
+**Q5: Bagaimana jika saya perlu menambahkan gambar ke bentuk saya?**  
+Anda dapat menggunakan `PictureFrame` kelas di Aspose.Slides untuk menyisipkan gambar ke dalam bentuk Anda dengan mudah.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

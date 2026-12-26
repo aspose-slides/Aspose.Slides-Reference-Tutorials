@@ -136,20 +136,20 @@ Klaar om uw presentaties naar een hoger niveau te tillen? Implementeer deze oplo
 
 ## FAQ-sectie
 
-**V1: Waarom moet ik lettertypeligaturen in HTML-exporten uitschakelen?**
-- **A**Door ligaturen uit te schakelen blijft de tekst consistent, wat vooral belangrijk is voor branding en toegankelijkheid.
+**V1: Waarom moet ik lettertypeligaturen in HTML-exporten uitschakelen?**  
+**A**Door ligaturen uit te schakelen blijft de tekst consistent, wat vooral belangrijk is voor branding en toegankelijkheid.
 
-**V2: Kan ik andere exportinstellingen wijzigen met Aspose.Slides?**
-- **A**: Ja, `HtmlOptions` biedt meerdere configuraties waarmee u uw uitvoer verder kunt aanpassen.
+**V2: Kan ik andere exportinstellingen wijzigen met Aspose.Slides?**  
+**A**: Ja, `HtmlOptions` biedt meerdere configuraties waarmee u uw uitvoer verder kunt aanpassen.
 
-**V3: Is Aspose.Slides gratis te gebruiken?**
-- **A**:Er is een proefversie beschikbaar om te testen, maar voor alle functies is een licentie vereist.
+**V3: Is Aspose.Slides gratis te gebruiken?**  
+**A**:Er is een proefversie beschikbaar om te testen, maar voor alle functies is een licentie vereist.
 
-**V4: Wat als ik fouten tegenkom tijdens het exporteren?**
-- **A**: Controleer de bestandspaden en zorg ervoor dat u de nieuwste bibliotheekversie gebruikt. Raadpleeg [Aspose's ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
+**V4: Wat als ik fouten tegenkom tijdens het exporteren?**  
+**A**: Controleer de bestandspaden en zorg ervoor dat u de nieuwste bibliotheekversie gebruikt. Raadpleeg [Aspose's ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
 
-**V5: Hoe kan ik Aspose.Slides integreren met andere systemen?**
-- **A**Gebruik de API om exports in verschillende omgevingen te automatiseren, van webapplicaties tot desktophulpprogramma's.
+**V5: Hoe kan ik Aspose.Slides integreren met andere systemen?**  
+**A**Gebruik de API om exports in verschillende omgevingen te automatiseren, van webapplicaties tot desktophulpprogramma's.
 
 ## Bronnen
 

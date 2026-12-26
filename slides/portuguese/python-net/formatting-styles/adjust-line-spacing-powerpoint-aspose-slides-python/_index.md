@@ -168,20 +168,20 @@ Este tutorial equipou você com as habilidades para ajustar o espaçamento entre
 
 ## Seção de perguntas frequentes
 
-**P1: Como lidar com vários parágrafos em um slide?**
-- Repita cada parágrafo usando um loop.
+**Como lidar com vários parágrafos em um slide?**  
+Repita cada parágrafo usando um loop.
 
-**P2: Posso ajustar o espaçamento entre linhas para todos os slides de uma só vez?**
-- Sim, percorrendo todos os slides para aplicar as alterações universalmente.
+**Posso ajustar o espaçamento entre linhas para todos os slides de uma só vez?**  
+Sim, percorrendo todos os slides para aplicar as alterações universalmente.
 
-**P3: E se minha apresentação não tiver formas com molduras de texto?**
-- Implemente o tratamento de erros para verificar e gerenciar esses casos.
+**E se minha apresentação não tiver formas com molduras de texto?**  
+Implemente o tratamento de erros para verificar e gerenciar esses casos.
 
-**T4: Como posso reverter as alterações feitas por este script?**
-- Mantenha um backup do arquivo original ou implemente um recurso de desfazer no seu fluxo de trabalho.
+**Como posso reverter as alterações feitas por este script?**  
+Mantenha um backup do arquivo original ou implemente um recurso de desfazer no seu fluxo de trabalho.
 
-**P5: O Aspose.Slides suporta outros formatos de apresentação?**
-- Sim, ele suporta PPTX, PDF e muito mais.
+**O Aspose.Slides suporta outros formatos de apresentação?**  
+Sim, ele suporta PPTX, PDF e muito mais.
 
 ## Recursos
 

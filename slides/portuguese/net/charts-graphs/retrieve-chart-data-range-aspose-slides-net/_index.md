@@ -121,20 +121,20 @@ Este tutorial explorou a recuperação de intervalos de dados de gráficos usand
 
 ## Seção de perguntas frequentes
 
-**Q1:** Quais são os requisitos de sistema para usar o Aspose.Slides .NET?
-- **UM:** É necessário um ambiente .NET compatível e conhecimento básico de programação em C#.
+**Quais são os requisitos de sistema para usar o Aspose.Slides .NET?**  
+É necessário um ambiente .NET compatível e conhecimento básico de programação em C#.
 
-**Q2:** Como lidar com grandes conjuntos de dados em gráficos sem prejudicar o desempenho?
-- **UM:** Use estruturas de dados eficientes e gerencie a memória descartando objetos prontamente.
+**Como lidar com grandes conjuntos de dados em gráficos sem prejudicar o desempenho?**  
+Use estruturas de dados eficientes e gerencie a memória descartando objetos prontamente.
 
-**T3:** O Aspose.Slides pode funcionar com apresentações que contêm vários tipos de gráficos?
-- **UM:** Sim, ele suporta vários tipos de gráficos. Certifique-se de usar o correto `ChartType` ao adicionar gráficos.
+**O Aspose.Slides pode funcionar com apresentações que contêm vários tipos de gráficos?**  
+Sim, ele suporta vários tipos de gráficos. Certifique-se de usar o correto `ChartType` ao adicionar gráficos.
 
-**T4:** E se eu encontrar erros ao recuperar intervalos de dados?
-- **UM:** Verifique se o gráfico foi preenchido corretamente e existe no slide.
+**E se eu encontrar erros ao recuperar intervalos de dados?**  
+Verifique se o gráfico foi preenchido corretamente e existe no slide.
 
-**Q5:** Como atualizo dados do gráfico programaticamente?
-- **UM:** Use os métodos Aspose.Slides para manipular objetos de dados do gráfico diretamente no seu código.
+**Como atualizo dados do gráfico programaticamente?**  
+Use os métodos Aspose.Slides para manipular objetos de dados do gráfico diretamente no seu código.
 
 ## Recursos
 

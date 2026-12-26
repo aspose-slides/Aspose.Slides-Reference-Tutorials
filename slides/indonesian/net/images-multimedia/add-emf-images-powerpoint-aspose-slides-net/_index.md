@@ -116,20 +116,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan gambar EMF ke presen
 Siap untuk melangkah lebih jauh? Jelajahi fitur-fitur Aspose.Slides yang lebih canggih dan bereksperimen dengan berbagai format gambar.
 
 ## Bagian FAQ
-**1. Dapatkah saya menggunakan Aspose.Slides secara gratis?**
-- Anda dapat memulai dengan uji coba gratis, tetapi pertimbangkan untuk membeli lisensi untuk fungsionalitas penuh.
 
-**2. Bagaimana cara menangani presentasi besar secara efisien?**
-- Optimalkan gambar sebelum menambahkannya ke presentasi Anda dan kelola sumber daya secara efektif.
+**1. Dapatkah saya menggunakan Aspose.Slides secara gratis?**  
+Anda dapat memulai dengan uji coba gratis, tetapi pertimbangkan untuk membeli lisensi untuk fungsionalitas penuh.
 
-**3. Bagaimana jika file .emz saya tidak ditampilkan dengan benar?**
-- Periksa jalur berkas dan pastikan tidak ada kerusakan. Pastikan juga Aspose.Slides sudah diperbarui.
+**2. Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan gambar sebelum menambahkannya ke presentasi Anda dan kelola sumber daya secara efektif.
 
-**4. Dapatkah saya menambahkan format gambar lain menggunakan Aspose.Slides?**
-- Ya, Aspose.Slides mendukung berbagai format gambar termasuk PNG, JPEG, BMP, dll.
+**3. Bagaimana jika file .emz saya tidak ditampilkan dengan benar?**  
+Periksa jalur berkas dan pastikan tidak ada kerusakan. Pastikan juga Aspose.Slides sudah diperbarui.
 
-**5. Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**
-- Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+**4. Dapatkah saya menambahkan format gambar lain menggunakan Aspose.Slides?**  
+Ya, Aspose.Slides mendukung berbagai format gambar termasuk PNG, JPEG, BMP, dll.
+
+**5. Bagaimana cara mendapatkan dukungan jika saya mengalami masalah?**  
+Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

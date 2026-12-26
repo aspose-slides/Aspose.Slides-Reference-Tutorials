@@ -139,20 +139,21 @@ Agora você aprendeu a criar e formatar tabelas no PowerPoint usando o Aspose.Sl
 Pronto para dar o próximo passo? Experimente implementar esta solução em um projeto real e veja como ela transforma seu fluxo de trabalho!
 
 ## Seção de perguntas frequentes
-**1. Como instalo o Aspose.Slides para Java?**
-- Você pode usar Maven, Gradle ou baixar diretamente do [Site Aspose](https://releases.aspose.com/slides/java/).
 
-**2. Posso formatar apenas bordas específicas de uma célula?**
-- Sim, você pode personalizar cada borda individualmente usando `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
+**1. Como instalo o Aspose.Slides para Java?**  
+Você pode usar Maven, Gradle ou baixar diretamente do [Site Aspose](https://releases.aspose.com/slides/java/).
 
-**3. E se os dados da minha tabela excederem o espaço do slide?**
-- Considere ajustar a largura das colunas ou dividir os dados em vários slides para melhor legibilidade.
+**2. Posso formatar apenas bordas específicas de uma célula?**  
+Sim, você pode personalizar cada borda individualmente usando `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
 
-**4. Como altero a cor do fundo de uma célula?**
-- Usar `cell.getFillFormat().setFillType(FillType.Solid)` e defina a cor desejada com `getSolidFillColor().setColor()`.
+**3. E se os dados da minha tabela excederem o espaço do slide?**  
+Considere ajustar a largura das colunas ou dividir os dados em vários slides para melhor legibilidade.
 
-**5. Há alguma limitação no uso do Aspose.Slides para Java em projetos comerciais?**
-- Certifique-se de ter uma licença apropriada se for usá-lo além do período de teste ou para fins comerciais.
+**4. Como altero a cor do fundo de uma célula?**  
+Usar `cell.getFillFormat().setFillType(FillType.Solid)` e defina a cor desejada com `getSolidFillColor().setColor()`.
+
+**5. Há alguma limitação no uso do Aspose.Slides para Java em projetos comerciais?**  
+Certifique-se de ter uma licença apropriada se for usá-lo além do período de teste ou para fins comerciais.
 
 ## Recursos
 Para mais informações, consulte estes recursos:

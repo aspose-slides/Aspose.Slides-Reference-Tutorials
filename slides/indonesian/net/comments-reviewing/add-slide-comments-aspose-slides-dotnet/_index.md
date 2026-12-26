@@ -154,20 +154,20 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Slides
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menambahkan komentar ke beberapa slide sekaligus?**
-- Ya, ulangi melalui `Slides` kumpulkan dan terapkan kode penambahan komentar untuk setiap slide sesuai kebutuhan.
+**Q1: Dapatkah saya menambahkan komentar ke beberapa slide sekaligus?**  
+Ya, ulangi melalui `Slides` kumpulkan dan terapkan kode penambahan komentar untuk setiap slide sesuai kebutuhan.
 
-**Q2: Bagaimana cara menghapus komentar?**
-- Gunakan `RemoveAt` metode pada `Comments` koleksi penulis atau slide untuk menghapus komentar tertentu.
+**Q2: Bagaimana cara menghapus komentar?**  
+Gunakan `RemoveAt` metode pada `Comments` koleksi penulis atau slide untuk menghapus komentar tertentu.
 
-**Q3: Apakah ada batasan dalam menambahkan komentar dengan Aspose.Slides?**
-- Tidak ada batasan yang berarti, tetapi perhatikan ukuran file dan kinerja saat bekerja dengan presentasi yang sangat besar.
+**Q3: Apakah ada batasan dalam menambahkan komentar dengan Aspose.Slides?**  
+Tidak ada batasan yang berarti, tetapi perhatikan ukuran file dan kinerja saat bekerja dengan presentasi yang sangat besar.
 
-**Q4: Bagaimana cara mengubah gaya font komentar?**
-- Ubah `PortionFormat` properti untuk menyesuaikan gaya font, ukuran, dan warna teks dalam komentar.
+**Q4: Bagaimana cara mengubah gaya font komentar?**  
+Ubah `PortionFormat` properti untuk menyesuaikan gaya font, ukuran, dan warna teks dalam komentar.
 
-**Q5: Bisakah Aspose.Slides berfungsi dengan versi file PowerPoint yang lama?**
-- Ya, Aspose.Slides mendukung berbagai format file, termasuk versi PowerPoint yang lebih lama.
+**Q5: Bisakah Aspose.Slides berfungsi dengan versi file PowerPoint yang lama?**  
+Ya, Aspose.Slides mendukung berbagai format file, termasuk versi PowerPoint yang lebih lama.
 
 ## Sumber daya
 Jelajahi sumber daya lebih lanjut untuk meningkatkan penguasaan Anda terhadap Aspose.Slides untuk .NET:

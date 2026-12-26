@@ -164,20 +164,20 @@ Utforska andra funktioner i Aspose.Slides för att ytterligare anpassa och autom
 
 ## FAQ-sektion
 
-**F1: Kan jag använda Aspose.Slides utan licens?**
-- A1: Ja, men med begränsningar i funktionaliteten under provperioden.
+**F1: Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar i funktionaliteten under provperioden.
 
-**F2: Hur uppdaterar jag färgen på en befintlig hyperlänk?**
-- Q2: Hämta formen och delen och justera sedan `PortionFormat.FillFormat.SolidFillColor.Color`.
+**F2: Hur uppdaterar jag färgen på en befintlig hyperlänk?**  
+Hämta formen och delen och justera sedan `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**F3: Är det möjligt att använda olika färger på flera hyperlänkar i en och samma bild?**
-- A3: Absolut! Upprepa bara processen för varje hyperlänk med dina önskade färginställningar.
+**F3: Är det möjligt att använda olika färger på flera hyperlänkar i en och samma bild?**  
+Absolut! Upprepa bara processen för varje hyperlänk med dina önskade färginställningar.
 
-**F4: Vilka är vanliga problem när man ställer in hyperlänkfärger?**
-- A4: Vanliga problem inkluderar felaktiga egenskapsinställningar eller att de inte anges `ColorSource` korrekt.
+**F4: Vilka är vanliga problem när man ställer in hyperlänkfärger?**  
+Vanliga problem inkluderar felaktiga egenskapsinställningar eller att de inte anges `ColorSource` korrekt.
 
-**F5: Hur kan jag säkerställa att min presentation förblir effektiv vad gäller prestanda?**
-- A5: Använd effektiva minneshanteringsmetoder och optimera resursanvändningen genom att hantera objekt korrekt.
+**F5: Hur kan jag säkerställa att min presentation förblir effektiv vad gäller prestanda?**  
+Använd effektiva minneshanteringsmetoder och optimera resursanvändningen genom att hantera objekt korrekt.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/net/)

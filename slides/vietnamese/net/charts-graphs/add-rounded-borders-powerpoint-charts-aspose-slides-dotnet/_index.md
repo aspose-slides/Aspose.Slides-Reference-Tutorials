@@ -147,20 +147,20 @@ Sẵn sàng thử chưa? Áp dụng các kỹ thuật này vào dự án tiếp 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Lợi ích chính của việc sử dụng đường viền bo tròn cho biểu đồ là gì?**
-- Đường viền bo tròn có thể làm cho biểu đồ hấp dẫn hơn về mặt thị giác và chuyên nghiệp hơn.
+**Câu hỏi 1: Lợi ích chính của việc sử dụng đường viền bo tròn cho biểu đồ là gì?**  
+Đường viền bo tròn có thể làm cho biểu đồ hấp dẫn hơn về mặt thị giác và chuyên nghiệp hơn.
 
-**Câu hỏi 2: Tôi có cần phiên bản đặc biệt nào của Aspose.Slides để triển khai tính năng này không?**
-- Hãy đảm bảo rằng bạn đang sử dụng phiên bản 22.x trở lên vì phiên bản này bao gồm `HasRoundedCorners` tài sản.
+**Câu hỏi 2: Tôi có cần phiên bản đặc biệt nào của Aspose.Slides để triển khai tính năng này không?**  
+Hãy đảm bảo rằng bạn đang sử dụng phiên bản 22.x trở lên vì phiên bản này bao gồm `HasRoundedCorners` tài sản.
 
-**Câu hỏi 3: Tôi có thể áp dụng đường viền bo tròn cho tất cả các loại biểu đồ trong PowerPoint không?**
-- Hướng dẫn này đặc biệt đề cập đến biểu đồ cột cụm; tuy nhiên, có thể áp dụng các phương pháp tương tự cho các loại biểu đồ khác.
+**Câu hỏi 3: Tôi có thể áp dụng đường viền bo tròn cho tất cả các loại biểu đồ trong PowerPoint không?**  
+Hướng dẫn này đặc biệt đề cập đến biểu đồ cột cụm; tuy nhiên, có thể áp dụng các phương pháp tương tự cho các loại biểu đồ khác.
 
-**Câu hỏi 4: Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-- Ghé thăm [Trang mua hàng](https://purchase.aspose.com/buy) để biết thông tin chi tiết về cấp phép hoặc bắt đầu dùng thử miễn phí để đánh giá các tính năng.
+**Câu hỏi 4: Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Ghé thăm [Trang mua hàng](https://purchase.aspose.com/buy) để biết thông tin chi tiết về cấp phép hoặc bắt đầu dùng thử miễn phí để đánh giá các tính năng.
 
-**Câu hỏi 5: Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**
-- Kiểm tra tài liệu chính thức và diễn đàn hỗ trợ được liên kết trong phần Tài nguyên bên dưới.
+**Câu hỏi 5: Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**  
+Kiểm tra tài liệu chính thức và diễn đàn hỗ trợ được liên kết trong phần Tài nguyên bên dưới.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose Slides .NET](https://reference.aspose.com/slides/net/)

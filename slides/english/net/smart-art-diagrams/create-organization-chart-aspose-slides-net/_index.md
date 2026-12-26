@@ -110,20 +110,21 @@ You've now learned how to create a basic organization chart with Aspose.Slides f
 For further exploration, consider delving into more complex SmartArt layouts and integrating them with other systems or databases.
 
 ## FAQ Section
-**Q1: Can I customize the colors of my organization chart?**
-- Yes, Aspose.Slides allows customization of node styles including colors.
 
-**Q2: How can I add multiple levels to my organization chart?**
-- You can add more nodes and define parent-child relationships programmatically.
+**Q1: Can I customize the colors of my organization chart?**  
+Yes, Aspose.Slides allows customization of node styles including colors.
 
-**Q3: Is it possible to export to formats other than PPTX?**
-- Absolutely! Explore different `SaveFormat` options like PDF or image formats.
+**Q2: How can I add multiple levels to my organization chart?**  
+You can add more nodes and define parent-child relationships programmatically.
 
-**Q4: What if my organization structure changes frequently?**
-- Automate updates by integrating with HR systems for real-time data fetching.
+**Q3: Is it possible to export to formats other than PPTX?**  
+Absolutely! Explore different `SaveFormat` options like PDF or image formats.
 
-**Q5: How can I troubleshoot errors in SmartArt creation?**
-- Check the Aspose.Slides [documentation](https://reference.aspose.com/slides/net/) and forums for troubleshooting tips.
+**Q4: What if my organization structure changes frequently?**  
+Automate updates by integrating with HR systems for real-time data fetching.
+
+**Q5: How can I troubleshoot errors in SmartArt creation?**  
+Check the Aspose.Slides [documentation](https://reference.aspose.com/slides/net/) and forums for troubleshooting tips.
 
 ## Resources
 For more detailed information, explore these resources:

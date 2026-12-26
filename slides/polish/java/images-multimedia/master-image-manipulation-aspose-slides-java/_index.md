@@ -184,20 +184,20 @@ Gotowy, aby wykorzystać swoje nowe umiejętności w praktyce? Zanurz się głę
 
 ## Sekcja FAQ
 
-**P1: Czym jest Aspose.Slides dla Java?**
-- **A**:Jest to biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zapisywanie prezentacji przy użyciu języka Java.
+**P1: Czym jest Aspose.Slides dla Java?**  
+**A**:Jest to biblioteka umożliwiająca programowe tworzenie, modyfikowanie i zapisywanie prezentacji przy użyciu języka Java.
 
-**P2: Jak zainstalować Aspose.Slides za pomocą Maven?**
-- **A**: Dodaj zależność w swoim `pom.xml` plik jak pokazano powyżej.
+**P2: Jak zainstalować Aspose.Slides za pomocą Maven?**  
+**A**: Dodaj zależność w swoim `pom.xml` plik jak pokazano powyżej.
 
-**P3: Czy mogę używać Aspose.Slides z innymi językami programowania?**
-- **A**: Tak, Aspose oferuje biblioteki dla .NET, C++ i innych. Sprawdź ich [dokumentacja](https://reference.aspose.com/) Więcej szczegółów.
+**P3: Czy mogę używać Aspose.Slides z innymi językami programowania?**  
+**A**: Tak, Aspose oferuje biblioteki dla .NET, C++ i innych. Sprawdź ich [dokumentacja](https://reference.aspose.com/) Więcej szczegółów.
 
-**P4: Jak skutecznie prowadzić długie prezentacje?**
-- **A**:Zoptymalizuj swój kod poprzez efektywne zarządzanie zasobami i użycie wydajnych struktur danych.
+**P4: Jak skutecznie prowadzić długie prezentacje?**  
+**A**:Zoptymalizuj swój kod poprzez efektywne zarządzanie zasobami i użycie wydajnych struktur danych.
 
-**P5: Czy istnieje bezpłatna wersja Aspose.Slides?**
-- **A**:Tak, możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/slides/java/) aby przetestować jego funkcje.
+**P5: Czy istnieje bezpłatna wersja Aspose.Slides?**  
+**A**:Tak, możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/slides/java/) aby przetestować jego funkcje.
 
 ## Zasoby
 

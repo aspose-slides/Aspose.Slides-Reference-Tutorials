@@ -155,20 +155,20 @@ Para explorar mais a fundo, considere experimentar outros recursos oferecidos pe
 
 ## Seção de perguntas frequentes
 
-1. **Quais versões do Aspose.Slides para .NET são compatíveis com meu ambiente?**
-   - A versão mais recente é recomendada, mas verifique as notas de compatibilidade no [documentação](https://reference.aspose.com/slides/net/).
+**Quais versões do Aspose.Slides para .NET são compatíveis com meu ambiente?**  
+A versão mais recente é recomendada, mas verifique as notas de compatibilidade no [documentação](https://reference.aspose.com/slides/net/).
 
-2. **Posso personalizar slides importados de um PDF?**
-   - Sim, após a importação, você pode modificar cada slide conforme necessário usando os recursos do Aspose.Slides.
+**Posso personalizar slides importados de um PDF?**  
+Sim, após a importação, você pode modificar cada slide conforme necessário usando os recursos do Aspose.Slides.
 
-3. **Existe um limite para o número de páginas que posso importar de uma vez?**
-   - Embora não seja explicitamente limitado, o desempenho pode variar com base nos recursos do sistema e na complexidade do PDF.
+**Existe um limite para o número de páginas que posso importar de uma vez?**  
+Embora não seja explicitamente limitado, o desempenho pode variar com base nos recursos do sistema e na complexidade do PDF.
 
-4. **Como posso solucionar erros durante a conversão?**
-   - Revise as mensagens de erro em busca de pistas; certifique-se de que todos os caminhos e dependências estejam configurados corretamente.
+**Como posso solucionar erros durante a conversão?**  
+Revise as mensagens de erro em busca de pistas; certifique-se de que todos os caminhos e dependências estejam configurados corretamente.
 
-5. **O Aspose.Slides pode ser usado em um ambiente de nuvem?**
-   - Sim, ele pode ser integrado a vários serviços de nuvem para aplicativos escaláveis.
+**O Aspose.Slides pode ser usado em um ambiente de nuvem?**  
+Sim, ele pode ser integrado a vários serviços de nuvem para aplicativos escaláveis.
 
 ## Recursos
 - **Documentação**: [Referência da API .NET do Aspose.Slides](https://reference.aspose.com/slides/net/)

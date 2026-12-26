@@ -132,20 +132,20 @@ Sonraki Adımlar: Aspose.Slides'ta animasyonlar veya etkileşimli öğeler gibi 
 
 ## SSS Bölümü
 
-**S1: Hangi tür şekilleri birbirine bağlayabilirim?**
-- C1: Özel şekiller de dahil olmak üzere Aspose.Slides tarafından desteklenen tüm şekilleri bağlayabilirsiniz.
+**S1: Hangi tür şekilleri birbirine bağlayabilirim?**  
+Özel şekiller de dahil olmak üzere Aspose.Slides tarafından desteklenen tüm şekilleri bağlayabilirsiniz.
 
-**S2: Bağlayıcı sorunlarını nasıl giderebilirim?**
-- A2: Bağlayıcıların ilgili başlangıç ve bitiş şekillerine doğru şekilde bağlandığından emin olun. `Reroute` Otomatik yol bulma yöntemi.
+**S2: Bağlayıcı sorunlarını nasıl giderebilirim?**  
+Bağlayıcıların ilgili başlangıç ve bitiş şekillerine doğru şekilde bağlandığından emin olun. `Reroute` Otomatik yol bulma yöntemi.
 
-**S3: Aspose.Slides ile sunum oluşturmayı otomatikleştirebilir miyim?**
-- C3: Evet, programatik olarak veri girişlerine dayalı slaytlar oluşturmak için sunumlar yazabilirsiniz.
+**S3: Aspose.Slides ile sunum oluşturmayı otomatikleştirebilir miyim?**  
+Evet, programatik olarak veri girişlerine dayalı slaytlar oluşturmak için sunumlar yazabilirsiniz.
 
-**S4: Çok sayıda bağlayıcı eklemenin performans üzerinde bir etkisi var mı?**
-- C4: Aşırı şekiller veya karmaşık bağlantılar performansı düşürebilir; tasarımları basit tutarak optimize edin.
+**S4: Çok sayıda bağlayıcı eklemenin performans üzerinde bir etkisi var mı?**  
+Aşırı şekiller veya karmaşık bağlantılar performansı düşürebilir; tasarımları basit tutarak optimize edin.
 
-**S5: Tam erişim için geçici lisansı nasıl alabilirim?**
-- C5: Sınırlama olmaksızın tam erişim sağlayan geçici lisans başvurusunda bulunmak için Aspose web sitesini ziyaret edin.
+**S5: Tam erişim için geçici lisansı nasıl alabilirim?**  
+Sınırlama olmaksızın tam erişim sağlayan geçici lisans başvurusunda bulunmak için Aspose web sitesini ziyaret edin.
 
 ## Kaynaklar
 

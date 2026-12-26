@@ -150,20 +150,21 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Slides für Java auf
 Die nächsten Schritte umfassen die Erkundung erweiterter Funktionen von Aspose.Slides oder die Integration dieser Funktionen in größere Anwendungen. Warum nicht diese Lösung in Ihrem nächsten Projekt implementieren?
 
 ## FAQ-Bereich
-**F1: Was sind benutzerdefinierte Eigenschaften in PowerPoint?**
-- A1: Mit benutzerdefinierten Eigenschaften können Sie zusätzliche Metadaten innerhalb einer Präsentation speichern, die für verschiedene Automatisierungs- und Datenverwaltungsaufgaben verwendet werden können.
 
-**F2: Wie installiere ich Aspose.Slides für Java mit Maven?**
-- A2: Fügen Sie die Abhängigkeit zu Ihrem `pom.xml` wie im Setup-Abschnitt dieses Tutorials gezeigt.
+**F1: Was sind benutzerdefinierte Eigenschaften in PowerPoint?**  
+Mit benutzerdefinierten Eigenschaften können Sie zusätzliche Metadaten innerhalb einer Präsentation speichern, die für verschiedene Automatisierungs- und Datenverwaltungsaufgaben verwendet werden können.
 
-**F3: Kann ich auch integrierte Eigenschaften ändern?**
-- A3: Ja, Sie können mit ähnlichen Methoden auf integrierte Eigenschaften wie Autor oder Titel zugreifen und diese ändern.
+**F2: Wie installiere ich Aspose.Slides für Java mit Maven?**  
+Fügen Sie die Abhängigkeit zu Ihrem `pom.xml` wie im Setup-Abschnitt dieses Tutorials gezeigt.
 
-**F4: Was ist, wenn meine Präsentation keine benutzerdefinierten Eigenschaften hat?**
-- A4: Sie können neue hinzufügen, indem Sie Werte für nicht vorhandene Eigenschaftsnamen festlegen, wodurch diese automatisch erstellt werden.
+**F3: Kann ich auch integrierte Eigenschaften ändern?**  
+Ja, Sie können mit ähnlichen Methoden auf integrierte Eigenschaften wie Autor oder Titel zugreifen und diese ändern.
 
-**F5: Gibt es Beschränkungen hinsichtlich der Anzahl der benutzerdefinierten Eigenschaften, die ich festlegen kann?**
-- A5: Obwohl Aspose.Slides eine beträchtliche Anzahl benutzerdefinierter Eigenschaften unterstützt, sollten Sie immer darauf achten, dass Sie die Ressourcen effizient verwalten, um Leistungsprobleme zu vermeiden.
+**F4: Was ist, wenn meine Präsentation keine benutzerdefinierten Eigenschaften hat?**  
+Sie können neue hinzufügen, indem Sie Werte für nicht vorhandene Eigenschaftsnamen festlegen, wodurch diese automatisch erstellt werden.
+
+**F5: Gibt es Beschränkungen hinsichtlich der Anzahl der benutzerdefinierten Eigenschaften, die ich festlegen kann?**  
+Obwohl Aspose.Slides eine beträchtliche Anzahl benutzerdefinierter Eigenschaften unterstützt, sollten Sie immer darauf achten, dass Sie die Ressourcen effizient verwalten, um Leistungsprobleme zu vermeiden.
 
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung:

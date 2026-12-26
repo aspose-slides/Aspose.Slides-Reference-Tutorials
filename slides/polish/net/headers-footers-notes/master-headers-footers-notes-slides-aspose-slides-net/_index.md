@@ -119,11 +119,12 @@ Opanowując ustawienia nagłówka i stopki za pomocą Aspose.Slides dla .NET, za
 Poznaj dodatkowe funkcje oferowane przez Aspose.Slides, takie jak przejścia slajdów i efekty animacji, aby jeszcze bardziej wzbogacić swoje prezentacje.
 
 ## Sekcja FAQ
-**Pytanie 1:** Jak dostosować tekst do różnych sekcji prezentacji?
-- **A1:** Użyj `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`i podobne metody z określonymi parametrami dla każdej sekcji.
 
-**Pytanie 2:** Czy mogę używać Aspose.Slides bez licencji?
-- **A2:** Tak, ale z ograniczeniami. Rozważ rozpoczęcie od bezpłatnej wersji próbnej lub tymczasowej licencji.
+**Pytanie 1: Jak dostosować tekst do różnych sekcji prezentacji?**  
+Użyj `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`i podobne metody z określonymi parametrami dla każdej sekcji.
+
+**Pytanie 2: Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami. Rozważ rozpoczęcie od bezpłatnej wersji próbnej lub tymczasowej licencji.
 
 ## Zasoby
 Dalsze informacje i narzędzia:

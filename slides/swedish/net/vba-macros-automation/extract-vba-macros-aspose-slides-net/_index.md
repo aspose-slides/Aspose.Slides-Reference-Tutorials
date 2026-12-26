@@ -145,20 +145,20 @@ Du har nu bemästrat hur man extraherar och hanterar VBA-makron med hjälp av As
 
 ## FAQ-sektion
 
-**F1: Kan jag extrahera VBA-makron från presentationer utan att spara dem?**
-- **En**Ja, du kan arbeta med presentationer direkt i minnet med hjälp av strömmar.
+**F1: Kan jag extrahera VBA-makron från presentationer utan att spara dem?**  
+**En**Ja, du kan arbeta med presentationer direkt i minnet med hjälp av strömmar.
 
-**F2: Vad händer om min presentation inte har några VBA-moduler?**
-- **En**Koden kommer helt enkelt att hoppa över bearbetningen eftersom `pres.VbaProject` skulle vara noll.
+**F2: Vad händer om min presentation inte har några VBA-moduler?**  
+**En**Koden kommer helt enkelt att hoppa över bearbetningen eftersom `pres.VbaProject` skulle vara noll.
 
-**F3: Hur hanterar jag krypterade PowerPoint-filer som innehåller makron?**
-- **En**Använd Aspose.Slides dekrypteringsfunktioner för att låsa upp filen före extrahering.
+**F3: Hur hanterar jag krypterade PowerPoint-filer som innehåller makron?**  
+**En**Använd Aspose.Slides dekrypteringsfunktioner för att låsa upp filen före extrahering.
 
-**F4: Finns det en gräns för antalet makron jag kan extrahera samtidigt?**
-- **En**Det finns ingen inneboende gräns, men prestandan kan variera med mycket stora makrosamlingar.
+**F4: Finns det en gräns för antalet makron jag kan extrahera samtidigt?**  
+**En**Det finns ingen inneboende gräns, men prestandan kan variera med mycket stora makrosamlingar.
 
-**F5: Vilka är några vanliga fel vid extrahering av VBA-makron?**
-- **En**Vanliga problem inkluderar felaktiga sökvägar och saknade Aspose.Slides-referenser.
+**F5: Vilka är några vanliga fel vid extrahering av VBA-makron?**  
+**En**Vanliga problem inkluderar felaktiga sökvägar och saknade Aspose.Slides-referenser.
 
 ## Resurser
 

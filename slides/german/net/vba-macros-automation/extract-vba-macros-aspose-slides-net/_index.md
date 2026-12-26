@@ -145,20 +145,20 @@ Sie beherrschen nun das Extrahieren und Verwalten von VBA-Makros mit Aspose.Slid
 
 ## FAQ-Bereich
 
-**F1: Kann ich VBA-Makros aus Präsentationen extrahieren, ohne sie zu speichern?**
-- **A**: Ja, Sie können mithilfe von Streams direkt im Speicher mit Präsentationen arbeiten.
+**F1: Kann ich VBA-Makros aus Präsentationen extrahieren, ohne sie zu speichern?**  
+**A**: Ja, Sie können mithilfe von Streams direkt im Speicher mit Präsentationen arbeiten.
 
-**F2: Was ist, wenn meine Präsentation keine VBA-Module enthält?**
-- **A**: Der Code überspringt die Verarbeitung einfach, da `pres.VbaProject` wäre null.
+**F2: Was ist, wenn meine Präsentation keine VBA-Module enthält?**  
+**A**: Der Code überspringt die Verarbeitung einfach, da `pres.VbaProject` wäre null.
 
-**F3: Wie gehe ich mit verschlüsselten PowerPoint-Dateien um, die Makros enthalten?**
-- **A**Verwenden Sie die Entschlüsselungsfunktionen von Aspose.Slides, um die Datei vor dem Extrahieren zu entsperren.
+**F3: Wie gehe ich mit verschlüsselten PowerPoint-Dateien um, die Makros enthalten?**  
+**A**Verwenden Sie die Entschlüsselungsfunktionen von Aspose.Slides, um die Datei vor dem Extrahieren zu entsperren.
 
-**F4: Gibt es eine Begrenzung für die Anzahl der Makros, die ich auf einmal extrahieren kann?**
-- **A**: Es gibt keine inhärente Begrenzung, aber die Leistung kann bei sehr großen Makrosammlungen variieren.
+**F4: Gibt es eine Begrenzung für die Anzahl der Makros, die ich auf einmal extrahieren kann?**  
+**A**: Es gibt keine inhärente Begrenzung, aber die Leistung kann bei sehr großen Makrosammlungen variieren.
 
-**F5: Welche häufigen Fehler treten beim Extrahieren von VBA-Makros auf?**
-- **A**: Zu den häufigsten Problemen zählen falsche Dateipfade und fehlende Aspose.Slides-Referenzen.
+**F5: Welche häufigen Fehler treten beim Extrahieren von VBA-Makros auf?**  
+**A**: Zu den häufigsten Problemen zählen falsche Dateipfade und fehlende Aspose.Slides-Referenzen.
 
 ## Ressourcen
 

@@ -115,20 +115,21 @@ Bu eğitimde, PowerPoint slaytlarından küçük resimler oluşturmak için Pyth
 Sonraki adımlar Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi veya bu işlevselliği daha büyük bir uygulamaya entegre etmeyi içerebilir. Kütüphanenin yeteneklerini denemenizi öneririz!
 
 ## SSS Bölümü
-**S1: Bir sunumdaki tüm slaytlar için küçük resim oluşturabilir miyim?**
-- Evet, döngü `pres.slides` ve her slayt için aynı işlemi uygulayın.
 
-**S2: Bellek tükenmeden büyük sunumları nasıl yönetebilirim?**
-- Slaytları tek tek işleyin ve işiniz bittiğinde kaynakları açıkça serbest bırakın.
+**S1: Bir sunumdaki tüm slaytlar için küçük resim oluşturabilir miyim?**  
+Evet, döngü `pres.slides` ve her slayt için aynı işlemi uygulayın.
 
-**S3: Küçük resim boyutlarını özelleştirmek mümkün mü?**
-- Kesinlikle! Parametreleri değiştirin `get_image()` İstediğiniz boyutu ayarlamak için.
+**S2: Bellek tükenmeden büyük sunumları nasıl yönetebilirim?**  
+Slaytları tek tek işleyin ve işiniz bittiğinde kaynakları açıkça serbest bırakın.
 
-**S4: Parola korumalı dosyalardan küçük resimler oluşturulabilir mi?**
-- Evet, sunumu yüklerken şifreyi girin `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**S3: Küçük resim boyutlarını özelleştirmek mümkün mü?**  
+Kesinlikle! Parametreleri değiştirin `get_image()` İstediğiniz boyutu ayarlamak için.
 
-**S5: Küçük resimleri kaydetmek için resim formatlarında herhangi bir sınırlama var mı?**
-- JPEG yaygın olarak kullanılsa da, yöntem parametresini değiştirerek PNG gibi diğer formatları da keşfedebilirsiniz.
+**S4: Parola korumalı dosyalardan küçük resimler oluşturulabilir mi?**  
+Evet, sunumu yüklerken şifreyi girin `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**S5: Küçük resimleri kaydetmek için resim formatlarında herhangi bir sınırlama var mı?**  
+JPEG yaygın olarak kullanılsa da, yöntem parametresini değiştirerek PNG gibi diğer formatları da keşfedebilirsiniz.
 
 ## Kaynaklar
 Daha fazla araştırma ve destek için:

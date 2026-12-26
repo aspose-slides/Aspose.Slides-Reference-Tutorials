@@ -142,20 +142,20 @@ Explore características adicionales de Aspose.Slides, como agregar elementos mu
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Cómo instalo Aspose.Slides para Python?
-- **A:** Usar `pip install aspose.slides` en su interfaz de línea de comandos.
+**Pregunta 1: ¿Cómo instalo Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` en su interfaz de línea de comandos.
 
-**Pregunta 2:** ¿Se pueden agregar comentarios a cualquier diapositiva?
-- **A:** Sí, puede especificar la diapositiva de destino por su índice.
+**Pregunta 2: ¿Se pueden agregar comentarios a cualquier diapositiva?**  
+Sí, puede especificar la diapositiva de destino por su índice.
 
-**Pregunta 3:** ¿Existen limitaciones en el número de comentarios?
-- **A:** No existen límites estrictos, pero considere las implicaciones de rendimiento con números muy grandes.
+**Pregunta 3: ¿Existen limitaciones en el número de comentarios?**  
+No existen límites estrictos, pero considere las implicaciones de rendimiento con números muy grandes.
 
-**Pregunta 4:** ¿Cómo manejo los errores al agregar comentarios?
-- **A:** Asegúrese de que todos los parámetros estén configurados correctamente y verifique que los índices de diapositivas sean válidos.
+**Pregunta 4: ¿Cómo manejo los errores al agregar comentarios?**  
+Asegúrese de que todos los parámetros estén configurados correctamente y verifique que los índices de diapositivas sean válidos.
 
-**Pregunta 5:** ¿Puedo cambiar las posiciones de los comentarios dinámicamente?
-- **A:** Sí, ajusta el `PointF` Parámetro para reposicionar los comentarios según sea necesario.
+**Pregunta 5: ¿Puedo cambiar las posiciones de los comentarios dinámicamente?**  
+Sí, ajusta el `PointF` Parámetro para reposicionar los comentarios según sea necesario.
 
 ## Recursos
 

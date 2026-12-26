@@ -133,20 +133,20 @@ Erkunden Sie im nächsten Schritt erweiterte Funktionen von Aspose.Slides, indem
 
 ## FAQ-Bereich
 
-**1. Wie gehe ich mit Ausnahmen beim Erstellen von Verzeichnissen um?**
-- Verwenden `try-catch` Blöcke um Ihren Verzeichniserstellungscode, um potenzielle Ausnahmen wie nicht autorisierten Zugriff oder Pfadprobleme zu verwalten.
+**1. Wie gehe ich mit Ausnahmen beim Erstellen von Verzeichnissen um?**  
+Verwenden `try-catch` Blöcke um Ihren Verzeichniserstellungscode, um potenzielle Ausnahmen wie nicht autorisierten Zugriff oder Pfadprobleme zu verwalten.
 
-**2. Kann Aspose.Slides PowerPoint-Dateien im laufenden Betrieb in einer Webanwendung erstellen?**
-- Ja, dies ist durch die Integration von Aspose.Slides in ASP.NET-Anwendungen möglich, wodurch eine dynamische Dateigenerierung basierend auf Benutzereingaben ermöglicht wird.
+**2. Kann Aspose.Slides PowerPoint-Dateien im laufenden Betrieb in einer Webanwendung erstellen?**  
+Ja, dies ist durch die Integration von Aspose.Slides in ASP.NET-Anwendungen möglich, wodurch eine dynamische Dateigenerierung basierend auf Benutzereingaben ermöglicht wird.
 
-**3. Gibt es eine Begrenzung für die Anzahl der Folien, denen ich mit dieser Methode Formen hinzufügen kann?**
-- Die Haupteinschränkung ist Ihr Systemspeicher. Aspose.Slides verwaltet die Ressourcen jedoch effizient, sodass Sie mit den richtigen Codierungspraktiken große Präsentationen bewältigen können sollten.
+**3. Gibt es eine Begrenzung für die Anzahl der Folien, denen ich mit dieser Methode Formen hinzufügen kann?**  
+Die Haupteinschränkung ist Ihr Systemspeicher. Aspose.Slides verwaltet die Ressourcen jedoch effizient, sodass Sie mit den richtigen Codierungspraktiken große Präsentationen bewältigen können sollten.
 
-**4. Wie passe ich das Erscheinungsbild hinzugefügter Formen an?**
-- Verwenden Sie Methoden wie `FillFormat` Und `LineFormat` auf Formobjekten, um Farben, Ränder und mehr anzupassen.
+**4. Wie passe ich das Erscheinungsbild hinzugefügter Formen an?**  
+Verwenden Sie Methoden wie `FillFormat` Und `LineFormat` auf Formobjekten, um Farben, Ränder und mehr anzupassen.
 
-**5. Welche anderen Formen kann ich mit Aspose.Slides hinzufügen?**
-- Zusätzlich zu Ellipsen können Sie Rechtecke, Linien, Textfelder, Bilder und verschiedene vordefinierte oder benutzerdefinierte Formen hinzufügen.
+**5. Welche anderen Formen kann ich mit Aspose.Slides hinzufügen?**  
+Zusätzlich zu Ellipsen können Sie Rechtecke, Linien, Textfelder, Bilder und verschiedene vordefinierte oder benutzerdefinierte Formen hinzufügen.
 
 ## Ressourcen
 

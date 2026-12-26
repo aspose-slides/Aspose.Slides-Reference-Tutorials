@@ -162,20 +162,20 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için daha gelişmiş öze
 
 ## SSS Bölümü
 
-**S1: Aspose.Slides için minimum sürüm gereksinimi nedir?**
-- A: .NET framework'ünüzle uyumlu en azından güncel ve kararlı bir sürüme sahip olduğunuzdan emin olun.
+**S1: Aspose.Slides için minimum sürüm gereksinimi nedir?**  
+.NET framework'ünüzle uyumlu en azından güncel ve kararlı bir sürüme sahip olduğunuzdan emin olun.
 
-**S2: Farklı sunumlar arasında şekilleri klonlayabilir miyim?**
-- C: Evet, başka bir sunum açıp şekilleri benzer şekilde aktarabilirsiniz.
+**S2: Farklı sunumlar arasında şekilleri klonlayabilir miyim?**  
+Evet, başka bir sunum açıp şekilleri benzer şekilde aktarabilirsiniz.
 
-**S3: Tüm şekilleri bir slayttan diğerine toplu olarak kopyalamanın bir yolu var mı?**
-- A: Kaynak şekil koleksiyonunda döngü oluşturun ve kullanın `AddClone` Her bir madde için.
+**S3: Tüm şekilleri bir slayttan diğerine toplu olarak kopyalamanın bir yolu var mı?**  
+Kaynak şekil koleksiyonunda döngü oluşturun ve kullanın `AddClone` Her bir madde için.
 
-**S4: Klonlama sırasında karmaşık şekil özelliklerini nasıl işlerim?**
-- A: Klonlamadan önce şekilleriniz üzerindeki özel nitelikleri veya efektleri hesaba kattığınızdan emin olun.
+**S4: Klonlama sırasında karmaşık şekil özelliklerini nasıl işlerim?**  
+Klonlamadan önce şekilleriniz üzerindeki özel nitelikleri veya efektleri hesaba kattığınızdan emin olun.
 
-**S5: Aspose.Slides'ta dikkate alınması gereken lisans ücretleri var mı?**
-- C: Ücretsiz deneme sürümü mevcut ancak ticari kullanım için lisans satın alınması gerekiyor.
+**S5: Aspose.Slides'ta dikkate alınması gereken lisans ücretleri var mı?**  
+Ücretsiz deneme sürümü mevcut ancak ticari kullanım için lisans satın alınması gerekiyor.
 
 ## Kaynaklar
 

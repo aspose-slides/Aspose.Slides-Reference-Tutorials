@@ -151,20 +151,20 @@ Nästa steg kan innefatta att utforska mer komplexa bildmanipulationer eller int
 
 ## FAQ-sektion
 
-**F1: Vad är den primära användningen av att hämta effektiva textramsegenskaper?**
-- A: Det ger detaljerad kontroll över textformatering i PowerPoint-bilder, vilket säkerställer enhetlighet i alla presentationer.
+**F1: Vad är den primära användningen av att hämta effektiva textramsegenskaper?**  
+Det ger detaljerad kontroll över textformatering i PowerPoint-bilder, vilket säkerställer enhetlighet i alla presentationer.
 
-**F2: Kan jag använda Aspose.Slides utan att köpa en licens omedelbart?**
-- A: Ja, du kan börja med en gratis provperiod eller en tillfällig licens för att utvärdera dess kapacitet.
+**F2: Kan jag använda Aspose.Slides utan att köpa en licens omedelbart?**  
+Ja, du kan börja med en gratis provperiod eller en tillfällig licens för att utvärdera dess kapacitet.
 
-**F3: Hur hanterar jag flera textramar i en enda bild?**
-- A: Iterera genom formsamlingen och tillämpa liknande logik på varje `IAutoShape`.
+**F3: Hur hanterar jag flera textramar i en enda bild?**  
+Iterera genom formsamlingen och tillämpa liknande logik på varje `IAutoShape`.
 
-**F4: Vad bör jag tänka på när jag använder Aspose.Slides i storskaliga applikationer?**
-- A: Var uppmärksam på minneshantering, använd effektiva datastrukturer och utnyttja batchbehandling där det är möjligt.
+**F4: Vad bör jag tänka på när jag använder Aspose.Slides i storskaliga applikationer?**  
+Var uppmärksam på minneshantering, använd effektiva datastrukturer och utnyttja batchbehandling där det är möjligt.
 
-**F5: Finns det alternativa bibliotek för PowerPoint-manipulation i Java?**
-- A: Ja, men Aspose.Slides erbjuder en omfattande uppsättning funktioner som är särskilt kraftfulla för lösningar på företagsnivå.
+**F5: Finns det alternativa bibliotek för PowerPoint-manipulation i Java?**  
+Ja, men Aspose.Slides erbjuder en omfattande uppsättning funktioner som är särskilt kraftfulla för lösningar på företagsnivå.
 
 ## Resurser
 

@@ -136,20 +136,21 @@ Bây giờ bạn đã thêm thành công biểu đồ TreeMap vào bản trình 
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải pháp này vào các dự án của bạn và xem sự khác biệt mà nó tạo ra!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để đảm bảo biểu đồ TreeMap của tôi có sức hấp dẫn về mặt thị giác?**
-- Tùy chỉnh màu sắc và phông chữ bằng các tùy chọn kiểu dáng của Aspose.Slides.
 
-**Câu hỏi 2: Tôi có thể thêm nhiều biểu đồ vào một bài thuyết trình không?**
-- Có, bạn có thể thêm bao nhiêu biểu đồ tùy ý bằng cách lặp lại các bước cho mỗi trang chiếu hoặc phần mới.
+**Câu hỏi 1: Làm thế nào để đảm bảo biểu đồ TreeMap của tôi có sức hấp dẫn về mặt thị giác?**  
+Tùy chỉnh màu sắc và phông chữ bằng các tùy chọn kiểu dáng của Aspose.Slides.
 
-**Câu hỏi 3: Điều gì xảy ra nếu dữ liệu của tôi vượt quá giới hạn biểu đồ?**
-- Hãy cân nhắc việc chia dữ liệu thành nhiều biểu đồ hoặc tóm tắt các tập dữ liệu phức tạp.
+**Câu hỏi 2: Tôi có thể thêm nhiều biểu đồ vào một bài thuyết trình không?**  
+Có, bạn có thể thêm bao nhiêu biểu đồ tùy ý bằng cách lặp lại các bước cho mỗi trang chiếu hoặc phần mới.
 
-**Câu hỏi 4: Có hỗ trợ tính năng tương tác trong biểu đồ TreeMap không?**
-- Aspose.Slides tập trung vào việc tạo bài thuyết trình; khả năng tương tác bị hạn chế nhưng có thể được cải thiện bằng các công cụ bên ngoài.
+**Câu hỏi 3: Điều gì xảy ra nếu dữ liệu của tôi vượt quá giới hạn biểu đồ?**  
+Hãy cân nhắc việc chia dữ liệu thành nhiều biểu đồ hoặc tóm tắt các tập dữ liệu phức tạp.
 
-**Câu hỏi 5: Tôi xử lý lỗi trong quá trình triển khai như thế nào?**
-- Kiểm tra tài liệu Aspose.Slides và diễn đàn cộng đồng để biết mẹo khắc phục sự cố.
+**Câu hỏi 4: Có hỗ trợ tính năng tương tác trong biểu đồ TreeMap không?**  
+Aspose.Slides tập trung vào việc tạo bài thuyết trình; khả năng tương tác bị hạn chế nhưng có thể được cải thiện bằng các công cụ bên ngoài.
+
+**Câu hỏi 5: Tôi xử lý lỗi trong quá trình triển khai như thế nào?**  
+Kiểm tra tài liệu Aspose.Slides và diễn đàn cộng đồng để biết mẹo khắc phục sự cố.
 
 ## Tài nguyên
 Để biết thêm thông tin và tài nguyên, hãy khám phá:

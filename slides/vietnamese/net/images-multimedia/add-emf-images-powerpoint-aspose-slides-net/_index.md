@@ -116,20 +116,21 @@ Trong hướng dẫn này, bạn đã học cách thêm hình ảnh EMF vào b�
 Sẵn sàng để tiến xa hơn? Khám phá các tính năng nâng cao hơn của Aspose.Slides và thử nghiệm với các định dạng hình ảnh khác nhau.
 
 ## Phần Câu hỏi thường gặp
-**1. Tôi có thể sử dụng Aspose.Slides miễn phí không?**
-- Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng hãy cân nhắc mua giấy phép để có đầy đủ chức năng.
 
-**2. Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-- Tối ưu hóa hình ảnh trước khi thêm vào bài thuyết trình và quản lý tài nguyên hiệu quả.
+**1. Tôi có thể sử dụng Aspose.Slides miễn phí không?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng hãy cân nhắc mua giấy phép để có đầy đủ chức năng.
 
-**3. Phải làm sao nếu tệp .emz của tôi không hiển thị đúng?**
-- Kiểm tra đường dẫn tệp và đảm bảo tệp không bị hỏng. Ngoài ra, hãy xác minh rằng Aspose.Slides đã được cập nhật.
+**2. Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa hình ảnh trước khi thêm vào bài thuyết trình và quản lý tài nguyên hiệu quả.
 
-**4. Tôi có thể thêm các định dạng hình ảnh khác bằng Aspose.Slides không?**
-- Có, Aspose.Slides hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, JPEG, BMP, v.v.
+**3. Phải làm sao nếu tệp .emz của tôi không hiển thị đúng?**  
+Kiểm tra đường dẫn tệp và đảm bảo tệp không bị hỏng. Ngoài ra, hãy xác minh rằng Aspose.Slides đã được cập nhật.
 
-**5. Tôi sẽ nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-- Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+**4. Tôi có thể thêm các định dạng hình ảnh khác bằng Aspose.Slides không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng hình ảnh bao gồm PNG, JPEG, BMP, v.v.
+
+**5. Tôi sẽ nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

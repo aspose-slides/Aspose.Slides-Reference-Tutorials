@@ -116,20 +116,21 @@ Dans ce tutoriel, vous avez appris à ajouter des images EMF à vos présentatio
 Prêt à aller plus loin ? Explorez les fonctionnalités avancées d'Aspose.Slides et testez différents formats d'image.
 
 ## Section FAQ
-**1. Puis-je utiliser Aspose.Slides gratuitement ?**
-- Vous pouvez commencer par un essai gratuit, mais envisagez d'acheter une licence pour bénéficier de toutes les fonctionnalités.
 
-**2. Comment gérer efficacement les grandes présentations ?**
-- Optimisez les images avant de les ajouter à votre présentation et gérez efficacement les ressources.
+**1. Puis-je utiliser Aspose.Slides gratuitement ?**  
+Vous pouvez commencer par un essai gratuit, mais envisagez d'acheter une licence pour bénéficier de toutes les fonctionnalités.
 
-**3. Que faire si mon fichier .emz ne s'affiche pas correctement ?**
-- Vérifiez le chemin d'accès au fichier et assurez-vous qu'il n'est pas corrompu. Vérifiez également qu'Aspose.Slides est à jour.
+**2. Comment gérer efficacement les grandes présentations ?**  
+Optimisez les images avant de les ajouter à votre présentation et gérez efficacement les ressources.
 
-**4. Puis-je ajouter d’autres formats d’image à l’aide d’Aspose.Slides ?**
-- Oui, Aspose.Slides prend en charge divers formats d'image, notamment PNG, JPEG, BMP, etc.
+**3. Que faire si mon fichier .emz ne s'affiche pas correctement ?**  
+Vérifiez le chemin d'accès au fichier et assurez-vous qu'il n'est pas corrompu. Vérifiez également qu'Aspose.Slides est à jour.
 
-**5. Comment puis-je obtenir de l'aide si je rencontre des problèmes ?**
-- Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+**4. Puis-je ajouter d’autres formats d’image à l’aide d’Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge divers formats d'image, notamment PNG, JPEG, BMP, etc.
+
+**5. Comment puis-je obtenir de l'aide si je rencontre des problèmes ?**  
+Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

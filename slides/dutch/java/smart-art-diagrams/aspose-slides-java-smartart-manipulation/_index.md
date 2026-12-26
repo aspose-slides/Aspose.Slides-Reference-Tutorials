@@ -178,20 +178,21 @@ try {
 In deze tutorial heb je geleerd hoe je Aspose.Slides voor Java kunt gebruiken om SmartArt-afbeeldingen aan je presentaties toe te voegen en te bewerken. Door deze stappen te volgen, kun je de visuele aantrekkingskracht van je dia's moeiteloos verbeteren. Om de functies van Aspose.Slides verder te verkennen, kun je de uitgebreide documentatie doornemen of experimenteren met geavanceerde aanpassingsopties.
 
 ## FAQ-sectie
-**V1: Kan ik Aspose.Slides gebruiken zonder licentie?**
-- A: Ja, maar het werkt in de evaluatiemodus met enkele beperkingen. Koop een tijdelijke of volledige licentie voor onbeperkte toegang.
 
-**Vraag 2: Hoe kan ik SmartArt-layouts verder aanpassen?**
-- A: Ontdek extra lay-outtypen en knooppunteigenschappen om uw SmartArt-afbeeldingen aan te passen.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar het werkt in de evaluatiemodus met enkele beperkingen. Koop een tijdelijke of volledige licentie voor onbeperkte toegang.
 
-**V3: Wat moet ik doen als mijn presentatiebestand beschadigd raakt na het opslaan?**
-- A: Zorg ervoor dat het opslagpad geldig is en dat u de juiste schrijfrechten hebt. Controleer de Java-geheugeninstellingen als u grote bestanden verwerkt.
+**Hoe kan ik SmartArt-layouts verder aanpassen?**  
+Ontdek extra lay-outtypen en knooppunteigenschappen om uw SmartArt-afbeeldingen aan te passen.
 
-**V4: Kan ik Aspose.Slides integreren met andere Java-bibliotheken?**
-- A: Ja, het kan naadloos worden gecombineerd met andere Java-frameworks voor verbeterde functionaliteit.
+**Wat moet ik doen als mijn presentatiebestand beschadigd raakt na het opslaan?**  
+Zorg ervoor dat het opslagpad geldig is en dat u de juiste schrijfrechten hebt. Controleer de Java-geheugeninstellingen als u grote bestanden verwerkt.
 
-**V5: Hoe ga ik om met fouten tijdens het bewerken van SmartArt?**
-- A: Gebruik try-catch-blokken om uitzonderingen en logfouten te beheren voor probleemoplossing.
+**Kan ik Aspose.Slides integreren met andere Java-bibliotheken?**  
+Ja, het kan naadloos worden gecombineerd met andere Java-frameworks voor verbeterde functionaliteit.
+
+**Hoe ga ik om met fouten tijdens het bewerken van SmartArt?**  
+Gebruik try-catch-blokken om uitzonderingen en logfouten te beheren voor probleemoplossing.
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)

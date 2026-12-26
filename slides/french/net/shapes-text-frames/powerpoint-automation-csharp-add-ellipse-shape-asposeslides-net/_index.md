@@ -133,20 +133,20 @@ Dans une prochaine étape, explorez des fonctionnalités plus avancées d’Aspo
 
 ## Section FAQ
 
-**1. Comment gérer les exceptions lors de la création de répertoires ?**
-- Utiliser `try-catch` des blocs autour de votre code de création de répertoire pour gérer les exceptions potentielles telles que les accès non autorisés ou les problèmes de chemin.
+**1. Comment gérer les exceptions lors de la création de répertoires ?**  
+Utiliser `try-catch` des blocs autour de votre code de création de répertoire pour gérer les exceptions potentielles telles que les accès non autorisés ou les problèmes de chemin.
 
-**2. Aspose.Slides peut-il créer des fichiers PowerPoint à la volée dans une application Web ?**
-- Oui, c'est possible en intégrant Aspose.Slides aux applications ASP.NET, permettant la génération de fichiers dynamiques en fonction des entrées utilisateur.
+**2. Aspose.Slides peut-il créer des fichiers PowerPoint à la volée dans une application Web ?**  
+Oui, c'est possible en intégrant Aspose.Slides aux applications ASP.NET, permettant la génération de fichiers dynamiques en fonction des entrées utilisateur.
 
-**3. Existe-t-il une limite au nombre de diapositives auxquelles je peux ajouter des formes en utilisant cette méthode ?**
-- La principale limitation est la mémoire de votre système ; cependant, Aspose.Slides gère efficacement les ressources, vous devriez donc être en mesure de gérer de grandes présentations avec des pratiques de codage appropriées.
+**3. Existe-t-il une limite au nombre de diapositives auxquelles je peux ajouter des formes en utilisant cette méthode ?**  
+La principale limitation est la mémoire de votre système ; cependant, Aspose.Slides gère efficacement les ressources, vous devriez donc être en mesure de gérer de grandes présentations avec des pratiques de codage appropriées.
 
-**4. Comment personnaliser l’apparence des formes ajoutées ?**
-- Utiliser des méthodes comme `FillFormat` et `LineFormat` sur les objets de forme pour ajuster les couleurs, les bordures et plus encore.
+**4. Comment personnaliser l’apparence des formes ajoutées ?**  
+Utiliser des méthodes comme `FillFormat` et `LineFormat` sur les objets de forme pour ajuster les couleurs, les bordures et plus encore.
 
-**5. Quelles autres formes puis-je ajouter à l’aide d’Aspose.Slides ?**
-- En plus des ellipses, vous pouvez ajouter des rectangles, des lignes, des zones de texte, des images et diverses formes prédéfinies ou personnalisées.
+**5. Quelles autres formes puis-je ajouter à l’aide d’Aspose.Slides ?**  
+En plus des ellipses, vous pouvez ajouter des rectangles, des lignes, des zones de texte, des images et diverses formes prédéfinies ou personnalisées.
 
 ## Ressources
 

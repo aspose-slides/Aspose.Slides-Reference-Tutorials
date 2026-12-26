@@ -135,20 +135,20 @@ Denemeye hazır mısınız? Çözümü bir sonraki projenizde uygulayın ve soru
 
 ## SSS Bölümü
 
-**S1:** PowerPoint'te ızgara aralığı nedir?
-- **A:** Izgara aralığı, bir slaydın düzen ızgarasındaki satırlar arasındaki mesafeyi ifade eder ve tasarımcıların öğeleri tutarlı bir şekilde hizalamasına yardımcı olur.
+**S1: PowerPoint'te ızgara aralığı nedir?**  
+Izgara aralığı, bir slaydın düzen ızgarasındaki satırlar arasındaki mesafeyi ifade eder ve tasarımcıların öğeleri tutarlı bir şekilde hizalamasına yardımcı olur.
 
-**S2:** Aspose.Slides büyük sunumları nasıl yönetir?
-- **A:** Kaynakları verimli bir şekilde yönetir; ancak çok büyük dosyalar için bellek kullanımını her zaman izler.
+**S2: Aspose.Slides büyük sunumları nasıl yönetir?**  
+Kaynakları verimli bir şekilde yönetir; ancak çok büyük dosyalar için bellek kullanımını her zaman izler.
 
-**S3:** Her slayt için farklı ızgara aralıkları ayarlayabilir miyim?
-- **A:** Evet, her slayt için ayarları ihtiyaç duyduğunuz şekilde ayrı ayrı yapılandırabilirsiniz.
+**S3: Her slayt için farklı ızgara aralıkları ayarlayabilir miyim?**  
+Evet, her slayt için ayarları ihtiyaç duyduğunuz şekilde ayrı ayrı yapılandırabilirsiniz.
 
-**S4:** Aspose.Slides sunumları kaydetmek için hangi formatları destekliyor?
-- **A:** PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
+**S4: Aspose.Slides sunumları kaydetmek için hangi formatları destekliyor?**  
+PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 
-**S5:** Sorunla karşılaşırsam destek alabileceğim bir yer var mı?
-- **A:** Evet, Aspose sorun giderme için kapsamlı dokümantasyon ve destekleyici bir topluluk forumu sunuyor.
+**S5: Sorunla karşılaşırsam destek alabileceğim bir yer var mı?**  
+Evet, Aspose sorun giderme için kapsamlı dokümantasyon ve destekleyici bir topluluk forumu sunuyor.
 
 ## Kaynaklar
 

@@ -160,20 +160,21 @@ Vous savez maintenant comment créer une présentation PowerPoint avec Aspose.Sl
 Prêt à vous lancer ? Essayez cette solution dans votre prochain projet .NET et découvrez les nombreuses fonctionnalités d'Aspose.Slides !
 
 ## Section FAQ
-**Q1 : Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-- Oui, Aspose.Slides est disponible pour Java, Python et plus encore.
 
-**Q2 : Comment gérer efficacement les présentations volumineuses ?**
-- Envisagez de traiter les diapositives par morceaux et d’utiliser des méthodes asynchrones pour mieux gérer les ressources.
+**Q1: Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, Aspose.Slides est disponible pour Java, Python et plus encore.
 
-**Q3 : Existe-t-il un moyen d’ajouter des images à la présentation ?**
-- Absolument ! Utilisez `presentation.Slides[0].Shapes.AddPictureFrame()` avec votre flux de fichiers image.
+**Q2: Comment gérer efficacement les présentations volumineuses ?**  
+Envisagez de traiter les diapositives par morceaux et d’utiliser des méthodes asynchrones pour mieux gérer les ressources.
 
-**Q4 : Dans quels formats puis-je enregistrer des présentations, en dehors de PPTX ?**
-- Aspose.Slides prend en charge l'enregistrement dans plusieurs formats tels que PDF et ODP.
+**Q3: Existe-t-il un moyen d’ajouter des images à la présentation ?**  
+Absolument ! Utilisez `presentation.Slides[0].Shapes.AddPictureFrame()` avec votre flux de fichiers image.
 
-**Q5 : Comment résoudre les problèmes courants liés aux flux ?**
-- Assurer une élimination appropriée des flux en utilisant `using` instructions pour empêcher les fuites de mémoire ou les violations d'accès.
+**Q4: Dans quels formats puis-je enregistrer des présentations, en dehors de PPTX ?**  
+Aspose.Slides prend en charge l'enregistrement dans plusieurs formats tels que PDF et ODP.
+
+**Q5: Comment résoudre les problèmes courants liés aux flux ?**  
+Assurer une élimination appropriée des flux en utilisant `using` instructions pour empêcher les fuites de mémoire ou les violations d'accès.
 
 ## Ressources
 Explorez ces ressources pour plus d’informations et de soutien :

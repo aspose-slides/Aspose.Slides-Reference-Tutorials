@@ -213,17 +213,17 @@ Spróbuj zastosować te techniki w prawdziwym projekcie lub zapoznaj się z bard
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jak obsługiwać wyjątki w Aspose.Slides?
-- **A:** Użyj bloków try-catch do zarządzania wyjątkami czasu wykonania podczas przetwarzania prezentacji.
+**Pytanie 1: Jak obsługiwać wyjątki w Aspose.Slides?**  
+Użyj bloków try-catch do zarządzania wyjątkami czasu wykonania podczas przetwarzania prezentacji.
 
-**Pytanie 2:** Czy mogę modyfikować pliki PowerPoint, nie mając zainstalowanego pakietu Microsoft Office?
-- **A:** Tak, Aspose.Slides działa niezależnie od instalacji Microsoft Office.
+**Pytanie 2: Czy mogę modyfikować pliki PowerPoint, nie mając zainstalowanego pakietu Microsoft Office?**  
+Tak, Aspose.Slides działa niezależnie od instalacji Microsoft Office.
 
-**Pytanie 3:** Jakie są wymagania systemowe dla korzystania z Aspose.Slides Java?
-- **A:** Wymagane jest kompatybilne środowisko JDK oraz skonfigurowanie Maven lub Gradle w środowisku projektu.
+**Pytanie 3: Jakie są wymagania systemowe dla korzystania z Aspose.Slides Java?**  
+Wymagane jest kompatybilne środowisko JDK oraz skonfigurowanie Maven lub Gradle w środowisku projektu.
 
-**Pytanie 4:** Jak dodać tekst do kształtów w prezentacji?
-- **A:** Używać `getTextFrame().setText()` na obiekcie kształtu, aby zmodyfikować jego zawartość tekstową.
+**Pytanie 4: Jak dodać tekst do kształtów w prezentacji?**  
+Używać `getTextFrame().setText()` na obiekcie kształtu, aby zmodyfikować jego zawartość tekstową.
 
-**Pytanie 5:** Czy można zautomatyzować przejścia między slajdami za pomocą Aspose.Slides Java?
-- **A:** Tak, możesz programowo ustawiać i automatyzować przejścia slajdów, korzystając z funkcji Aspose.Slides.
+**Pytanie 5: Czy można zautomatyzować przejścia między slajdami za pomocą Aspose.Slides Java?**  
+Tak, możesz programowo ustawiać i automatyzować przejścia slajdów, korzystając z funkcji Aspose.Slides.

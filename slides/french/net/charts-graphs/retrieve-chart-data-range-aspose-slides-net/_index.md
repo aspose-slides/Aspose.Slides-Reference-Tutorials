@@ -121,20 +121,20 @@ Ce tutoriel a exploré la récupération de plages de données de graphiques ave
 
 ## Section FAQ
 
-**Q1 :** Quelle est la configuration système requise pour utiliser Aspose.Slides .NET ?
-- **UN:** Un environnement .NET compatible et des connaissances de base en programmation C# sont requis.
+**Q1: Quelle est la configuration système requise pour utiliser Aspose.Slides .NET ?**  
+Un environnement .NET compatible et des connaissances de base en programmation C# sont requis.
 
-**Q2 :** Comment gérer de grands ensembles de données dans des graphiques sans dégradation des performances ?
-- **UN:** Utilisez des structures de données efficaces et gérez la mémoire en supprimant les objets rapidement.
+**Q2: Comment gérer de grands ensembles de données dans des graphiques sans dégradation des performances ?**  
+Utilisez des structures de données efficaces et gérez la mémoire en supprimant les objets rapidement.
 
-**Q3 :** Aspose.Slides peut-il fonctionner avec des présentations contenant plusieurs types de graphiques ?
-- **UN:** Oui, il prend en charge différents types de graphiques. Assurez-vous d'utiliser le bon `ChartType` lors de l'ajout de graphiques.
+**Q3: Aspose.Slides peut-il fonctionner avec des présentations contenant plusieurs types de graphiques ?**  
+Oui, il prend en charge différents types de graphiques. Assurez-vous d'utiliser le bon `ChartType` lors de l'ajout de graphiques.
 
-**Q4 :** Que faire si je rencontre des erreurs lors de la récupération des plages de données ?
-- **UN:** Vérifiez que le graphique a été correctement rempli et existe sur la diapositive.
+**Q4: Que faire si je rencontre des erreurs lors de la récupération des plages de données ?**  
+Vérifiez que le graphique a été correctement rempli et existe sur la diapositive.
 
-**Q5 :** Comment mettre à jour les données d'un graphique par programmation ?
-- **UN:** Utilisez les méthodes Aspose.Slides pour manipuler les objets de données de graphique directement dans votre code.
+**Q5: Comment mettre à jour les données d'un graphique par programmation ?**  
+Utilisez les méthodes Aspose.Slides pour manipuler les objets de données de graphique directement dans votre code.
 
 ## Ressources
 

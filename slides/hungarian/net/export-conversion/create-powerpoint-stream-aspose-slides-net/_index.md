@@ -160,20 +160,21 @@ Most már megtanultad, hogyan hozhatsz létre PowerPoint-bemutatót az Aspose.Sl
 Készen állsz az indulásra? Próbáld ki ezt a megoldást a következő .NET projektedben, és fedezd fel az Aspose.Slides által kínált széleskörű lehetőségeket!
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
-- Igen, az Aspose.Slides elérhető Java, Python és más nyelveken.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-- Fontolja meg a diák darabokban történő feldolgozását és aszinkron metódusok használatát az erőforrások jobb kezelése érdekében.
+**1. kérdés: Használhatom az Aspose.Slides-t más programozási nyelvekkel?**  
+Igen, az Aspose.Slides elérhető Java, Python és más nyelveken.
 
-**3. kérdés: Van mód képek hozzáadására a prezentációhoz?**
-- Feltétlenül! Használd `presentation.Slides[0].Shapes.AddPictureFrame()` a képfájl-folyamoddal.
+**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a diák darabokban történő feldolgozását és aszinkron metódusok használatát az erőforrások jobb kezelése érdekében.
 
-**4. kérdés: Milyen formátumokba menthetem a prezentációkat a PPTX mellett?**
-- Az Aspose.Slides több formátumban, például PDF-ben és ODP-ben is támogatja a mentést.
+**3. kérdés: Van mód képek hozzáadására a prezentációhoz?**  
+Feltétlenül! Használd `presentation.Slides[0].Shapes.AddPictureFrame()` a képfájl-folyamoddal.
 
-**5. kérdés: Hogyan oldhatom meg a streamekkel kapcsolatos gyakori problémákat?**
-- Biztosítsa a patakok megfelelő ártalmatlanítását a következők használatával: `using` utasítások a memóriaszivárgások vagy hozzáférés-megsértések megelőzése érdekében.
+**4. kérdés: Milyen formátumokba menthetem a prezentációkat a PPTX mellett?**  
+Az Aspose.Slides több formátumban, például PDF-ben és ODP-ben is támogatja a mentést.
+
+**5. kérdés: Hogyan oldhatom meg a streamekkel kapcsolatos gyakori problémákat?**  
+Biztosítsa a patakok megfelelő ártalmatlanítását a következők használatával: `using` utasítások a memóriaszivárgások vagy hozzáférés-megsértések megelőzése érdekében.
 
 ## Erőforrás
 További információkért és támogatásért tekintse meg ezeket a forrásokat:

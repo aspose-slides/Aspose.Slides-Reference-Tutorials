@@ -114,20 +114,20 @@ Siguiendo esta guía, ahora puede recuperar y mostrar propiedades de cámara efe
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo manejo presentaciones sin formas 3D?**
-- **A**:Verifique los tipos de formas antes de acceder a sus propiedades; no todas las formas tienen formatos 3D.
+**¿Cómo manejo presentaciones sin formas 3D?**  
+**A**:Verifique los tipos de formas antes de acceder a sus propiedades; no todas las formas tienen formatos 3D.
 
-**P2: ¿Puedo modificar la configuración de la cámara mediante programación?**
-- **A**:Sí, puedes establecer nuevos valores usando el `set_field` métodos disponibles en el `three_d_format` objeto.
+**¿Puedo modificar la configuración de la cámara mediante programación?**  
+**A**:Sí, puedes establecer nuevos valores usando el `set_field` métodos disponibles en el `three_d_format` objeto.
 
-**P3: ¿Aspose.Slides para Python es compatible con otros lenguajes de programación?**
-- **A**:Si bien este tutorial se centra en Python, Aspose.Slides también está disponible para entornos .NET y Java.
+**¿Aspose.Slides para Python es compatible con otros lenguajes de programación?**  
+**A**:Si bien este tutorial se centra en Python, Aspose.Slides también está disponible para entornos .NET y Java.
 
-**P4: ¿Qué pasa si encuentro un error de licencia durante la configuración?**
-- **A**:Asegúrese de que su archivo de licencia de prueba o temporal esté colocado correctamente en el directorio de trabajo y cargado en su script.
+**¿Qué pasa si encuentro un error de licencia durante la configuración?**  
+**A**:Asegúrese de que su archivo de licencia de prueba o temporal esté colocado correctamente en el directorio de trabajo y cargado en su script.
 
-**Q5: ¿Existen limitaciones para acceder a las propiedades de la cámara?**
-- **A**Acceder a estas propiedades es sencillo, pero asegúrese de manejar excepciones cuando las formas no tengan configuraciones 3D.
+**¿Existen limitaciones para acceder a las propiedades de la cámara?**  
+**A**Acceder a estas propiedades es sencillo, pero asegúrese de manejar excepciones cuando las formas no tengan configuraciones 3D.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)

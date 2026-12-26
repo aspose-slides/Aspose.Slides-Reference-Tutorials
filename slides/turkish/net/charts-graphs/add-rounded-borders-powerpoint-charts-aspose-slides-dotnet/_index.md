@@ -147,20 +147,20 @@ Denemeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygulayın ve s
 
 ## SSS Bölümü
 
-**S1: Grafiklerde yuvarlatılmış kenarlık kullanmanın temel faydası nedir?**
-- Yuvarlak kenarlıklar grafikleri görsel olarak daha çekici ve profesyonel hale getirebilir.
+**S1: Grafiklerde yuvarlatılmış kenarlık kullanmanın temel faydası nedir?**  
+Yuvarlak kenarlıklar grafikleri görsel olarak daha çekici ve profesyonel hale getirebilir.
 
-**S2: Bu özelliği uygulamak için Aspose.Slides'ın özel bir sürümüne ihtiyacım var mı?**
-- 22.x veya sonraki bir sürümü kullandığınızdan emin olun, çünkü bu şunları içerir: `HasRoundedCorners` mülk.
+**S2: Bu özelliği uygulamak için Aspose.Slides'ın özel bir sürümüne ihtiyacım var mı?**  
+22.x veya sonraki bir sürümü kullandığınızdan emin olun, çünkü bu şunları içerir: `HasRoundedCorners` mülk.
 
-**S3: PowerPoint'teki tüm grafik türlerine yuvarlatılmış kenarlıklar uygulayabilir miyim?**
-- Bu eğitimde özellikle kümelenmiş sütun grafikleri ele alınmaktadır; ancak benzer yöntemler diğer grafik türleri için de uyarlanabilir.
+**S3: PowerPoint'teki tüm grafik türlerine yuvarlatılmış kenarlıklar uygulayabilir miyim?**  
+Bu eğitimde özellikle kümelenmiş sütun grafikleri ele alınmaktadır; ancak benzer yöntemler diğer grafik türleri için de uyarlanabilir.
 
-**S4: Aspose.Slides için lisansı nasıl alabilirim?**
-- Ziyaret edin [Satın Alma Sayfası](https://purchase.aspose.com/buy) Lisanslama ayrıntıları için tıklayın veya özellikleri değerlendirmek için ücretsiz denemeye başlayın.
+**S4: Aspose.Slides için lisansı nasıl alabilirim?**  
+Ziyaret edin [Satın Alma Sayfası](https://purchase.aspose.com/buy) Lisanslama ayrıntıları için tıklayın veya özellikleri değerlendirmek için ücretsiz denemeye başlayın.
 
-**S5: Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**
-- Aşağıdaki Kaynaklar bölümünde bağlantıları bulunan resmi belgeleri ve destek forumlarını inceleyin.
+**S5: Aspose.Slides'ı kullanma hakkında daha fazla kaynağı nerede bulabilirim?**  
+Aşağıdaki Kaynaklar bölümünde bağlantıları bulunan resmi belgeleri ve destek forumlarını inceleyin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları .NET Referansı](https://reference.aspose.com/slides/net/)

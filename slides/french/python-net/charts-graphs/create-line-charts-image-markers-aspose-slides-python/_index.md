@@ -190,20 +190,20 @@ Vous savez maintenant créer des graphiques en courbes avec des marqueurs d'imag
 
 ## Section FAQ
 
-**Q1 : Comment installer Aspose.Slides pour Python ?**
-- Installer en utilisant `pip install aspose.slides`.
+**Q1: Comment installer Aspose.Slides pour Python ?**  
+Installer en utilisant `pip install aspose.slides`.
 
-**Q2 : Puis-je utiliser des images de n’importe quel format comme marqueurs ?**
-- Oui, assurez-vous que les chemins d’accès aux images sont corrects et pris en charge par votre environnement.
+**Q2: Puis-je utiliser des images de n’importe quel format comme marqueurs ?**  
+Oui, assurez-vous que les chemins d’accès aux images sont corrects et pris en charge par votre environnement.
 
-**Q3 : Que faire si mon fichier de présentation ne s'enregistre pas correctement ?**
-- Vérifiez les autorisations du répertoire et validez les chemins de fichiers utilisés.
+**Q3: Que faire si mon fichier de présentation ne s'enregistre pas correctement ?**  
+Vérifiez les autorisations du répertoire et validez les chemins de fichiers utilisés.
 
-**Q4 : Comment obtenir une licence pour Aspose.Slides ?**
-- Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) ou demandez une licence temporaire ici : [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/).
+**Q4: Comment obtenir une licence pour Aspose.Slides ?**  
+Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) ou demandez une licence temporaire ici : [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/).
 
-**Q5 : Existe-t-il des limites quant au nombre de graphiques dans une présentation ?**
-- Les performances peuvent varier en fonction des ressources système ; optimisez l'utilisation des graphiques en conséquence.
+**Q5: Existe-t-il des limites quant au nombre de graphiques dans une présentation ?**  
+Les performances peuvent varier en fonction des ressources système ; optimisez l'utilisation des graphiques en conséquence.
 
 ## Ressources
 

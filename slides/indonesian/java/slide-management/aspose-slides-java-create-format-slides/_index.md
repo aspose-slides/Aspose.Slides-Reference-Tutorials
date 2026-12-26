@@ -171,20 +171,21 @@ Untuk mengoptimalkan kinerja saat menggunakan Aspose.Slides:
 Membuat presentasi dengan Aspose.Slides untuk Java sangat hebat dan fleksibel. Dengan memahami dasar-dasar inisialisasi presentasi, menambahkan bentuk, memformat teks, dan menyimpan pekerjaan Anda, Anda dapat mengotomatiskan banyak aspek pembuatan slide. Bereksperimenlah lebih jauh dengan menjelajahi fitur-fitur lanjutan di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/)Apa yang akan Anda ciptakan selanjutnya?
 
 ## Bagian FAQ
-**Pertanyaan 1:** Bagaimana cara memulai dengan Aspose.Slides untuk Java?
-- **A:** Mulailah dengan menambahkan perpustakaan ke proyek Anda dan mendapatkan lisensi uji coba dari [halaman unduhan](https://releases.aspose.com/slides/java/).
 
-**Pertanyaan 2:** Bisakah saya memformat teks dalam font yang berbeda dalam paragraf yang sama?
-- **A:** Ya, Anda dapat menerapkan opsi pemformatan individual ke bagian dalam paragraf.
+**Pertanyaan 1: Bagaimana cara memulai dengan Aspose.Slides untuk Java?**  
+Mulailah dengan menambahkan perpustakaan ke proyek Anda dan mendapatkan lisensi uji coba dari [halaman unduhan](https://releases.aspose.com/slides/java/).
 
-**Pertanyaan 3:** Bagaimana cara menangani gambar di Aspose.Slides?
-- **A:** Anda dapat menambahkan gambar menggunakan `addPictureFrame()` metode pada koleksi bentuk slide.
+**Pertanyaan 2: Bisakah saya memformat teks dalam font yang berbeda dalam paragraf yang sama?**  
+Ya, Anda dapat menerapkan opsi pemformatan individual ke bagian dalam paragraf.
 
-**Pertanyaan 4:** Apakah mungkin untuk mengonversi presentasi antarformat yang berbeda?
-- **A:** Tentu saja! Gunakan `save()` metode dengan tepat `SaveFormat` pilihan.
+**Pertanyaan 3: Bagaimana cara menangani gambar di Aspose.Slides?**  
+Anda dapat menambahkan gambar menggunakan `addPictureFrame()` metode pada koleksi bentuk slide.
 
-**Pertanyaan 5:** Apa saja masalah umum saat menggunakan Aspose.Slides, dan bagaimana cara mengatasinya?
-- **A:** Pastikan versi pustaka Anda mutakhir dan periksa apakah ada dependensi yang hilang. Konsultasikan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas.
+**Pertanyaan 4: Apakah mungkin untuk mengonversi presentasi antarformat yang berbeda?**  
+Tentu saja! Gunakan `save()` metode dengan tepat `SaveFormat` pilihan.
+
+**Pertanyaan 5: Apa saja masalah umum saat menggunakan Aspose.Slides, dan bagaimana cara mengatasinya?**  
+Pastikan versi pustaka Anda mutakhir dan periksa apakah ada dependensi yang hilang. Konsultasikan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas.
 
 ## Sumber daya
 Untuk eksplorasi dan pemecahan masalah lebih lanjut, rujuk sumber daya berikut:

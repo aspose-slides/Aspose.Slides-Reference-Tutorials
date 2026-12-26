@@ -139,20 +139,21 @@ Trong hướng dẫn này, bạn đã học cách tạo bài thuyết trình b�
 Hãy thử triển khai những tính năng này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Phiên bản .NET framework tối thiểu cần có cho Aspose.Slides là bao nhiêu?**
-- A1: Aspose.Slides hỗ trợ nhiều phiên bản khác nhau, nhưng bạn nên sử dụng .NET Framework 4.6.1 trở lên để có khả năng tương thích tối ưu.
 
-**Câu hỏi 2: Tôi có thể tạo slide bằng các hình dạng khác ngoài hình chữ nhật không?**
-- A2: Có, Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau bao gồm hình tròn, đường thẳng và đồ họa phức tạp hơn.
+**Câu hỏi 1: Phiên bản .NET framework tối thiểu cần có cho Aspose.Slides là bao nhiêu?**  
+Aspose.Slides hỗ trợ nhiều phiên bản khác nhau, nhưng bạn nên sử dụng .NET Framework 4.6.1 trở lên để có khả năng tương thích tối ưu.
 
-**Câu hỏi 3: Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**
-- A3: Sử dụng khối try-catch để quản lý các ngoại lệ có thể xảy ra trong quá trình lưu.
+**Câu hỏi 2: Tôi có thể tạo slide bằng các hình dạng khác ngoài hình chữ nhật không?**  
+Có, Aspose.Slides hỗ trợ nhiều loại hình dạng khác nhau bao gồm hình tròn, đường thẳng và đồ họa phức tạp hơn.
 
-**Câu hỏi 4: Có cách nào để xử lý hàng loạt nhiều tệp PowerPoint bằng Aspose.Slides không?**
-- A4: Có, bạn có thể lặp lại các thư mục và áp dụng các chuyển đổi hoặc tạo các slide hàng loạt.
+**Câu hỏi 3: Tôi phải xử lý những trường hợp ngoại lệ khi lưu bài thuyết trình như thế nào?**  
+Sử dụng khối try-catch để quản lý các ngoại lệ có thể xảy ra trong quá trình lưu.
 
-**Câu hỏi 5: Tôi phải làm sao nếu cần thêm hình ảnh vào hình dạng của mình?**
-- A5: Bạn có thể sử dụng `PictureFrame` lớp trong Aspose.Slides để chèn hình ảnh vào hình dạng của bạn một cách dễ dàng.
+**Câu hỏi 4: Có cách nào để xử lý hàng loạt nhiều tệp PowerPoint bằng Aspose.Slides không?**  
+Có, bạn có thể lặp lại các thư mục và áp dụng các chuyển đổi hoặc tạo các slide hàng loạt.
+
+**Câu hỏi 5: Tôi phải làm sao nếu cần thêm hình ảnh vào hình dạng của mình?**  
+Bạn có thể sử dụng `PictureFrame` lớp trong Aspose.Slides để chèn hình ảnh vào hình dạng của bạn một cách dễ dàng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -152,20 +152,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách cải thiệ
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể thêm nhiều video vào một slide không?**
-- Có, bạn có thể thêm nhiều khung hình video vào bất kỳ slide nào bằng cách lặp lại `AddVideoFrame` phương pháp cho từng video.
+**Câu hỏi 1: Tôi có thể thêm nhiều video vào một slide không?**  
+Có, bạn có thể thêm nhiều khung hình video vào bất kỳ slide nào bằng cách lặp lại `AddVideoFrame` phương pháp cho từng video.
 
-**Câu hỏi 2: Định dạng tệp nào được hỗ trợ để nhúng video?**
-- Aspose.Slides hỗ trợ các định dạng video phổ biến như AVI và MP4. Kiểm tra tài liệu chính thức để biết danh sách đầy đủ.
+**Câu hỏi 2: Định dạng tệp nào được hỗ trợ để nhúng video?**  
+Aspose.Slides hỗ trợ các định dạng video phổ biến như AVI và MP4. Kiểm tra tài liệu chính thức để biết danh sách đầy đủ.
 
-**Câu hỏi 3: Làm thế nào để xử lý các tệp video dài trong bài thuyết trình?**
-- Hãy cân nhắc cắt video thành những phần cần thiết hoặc liên kết đến các nguồn phương tiện truyền thông bên ngoài nếu độ dài trở thành vấn đề.
+**Câu hỏi 3: Làm thế nào để xử lý các tệp video dài trong bài thuyết trình?**  
+Hãy cân nhắc cắt video thành những phần cần thiết hoặc liên kết đến các nguồn phương tiện truyền thông bên ngoài nếu độ dài trở thành vấn đề.
 
-**Câu hỏi 4: Có thể tùy chỉnh các nút điều khiển phát lại trong slide không?**
-- Trong khi Aspose.Slides cho phép cấu hình các cài đặt phát lại cơ bản thì việc tùy chỉnh điều khiển nâng cao có thể yêu cầu logic lập trình bổ sung.
+**Câu hỏi 4: Có thể tùy chỉnh các nút điều khiển phát lại trong slide không?**  
+Trong khi Aspose.Slides cho phép cấu hình các cài đặt phát lại cơ bản thì việc tùy chỉnh điều khiển nâng cao có thể yêu cầu logic lập trình bổ sung.
 
-**Câu hỏi 5: Tôi có thể sử dụng tính năng này trong ứng dụng web không?**
-- Có, Aspose.Slides for .NET có thể được sử dụng trong các ứng dụng phía máy chủ để tạo các bài thuyết trình có nhúng video theo chương trình.
+**Câu hỏi 5: Tôi có thể sử dụng tính năng này trong ứng dụng web không?**  
+Có, Aspose.Slides for .NET có thể được sử dụng trong các ứng dụng phía máy chủ để tạo các bài thuyết trình có nhúng video theo chương trình.
 
 ## Tài nguyên
 

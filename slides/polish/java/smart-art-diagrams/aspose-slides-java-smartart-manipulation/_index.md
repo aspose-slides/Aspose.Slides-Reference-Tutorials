@@ -178,20 +178,21 @@ try {
 W tym samouczku nauczyłeś się, jak wykorzystać Aspose.Slides for Java do dodawania i manipulowania grafiką SmartArt w swoich prezentacjach. Wykonując te kroki, możesz bez wysiłku poprawić atrakcyjność wizualną swoich slajdów. Aby lepiej poznać funkcje Aspose.Slides, zagłęb się w jego obszerną dokumentację lub poeksperymentuj z zaawansowanymi opcjami dostosowywania.
 
 ## Sekcja FAQ
-**P1: Czy mogę używać Aspose.Slides bez licencji?**
-- A: Tak, ale działa w trybie ewaluacyjnym z pewnymi ograniczeniami. Uzyskaj tymczasową lub pełną licencję, aby uzyskać nieograniczony dostęp.
 
-**P2: W jaki sposób mogę jeszcze bardziej dostosować układy SmartArt?**
-- A: Zapoznaj się z dodatkowymi typami układów i właściwościami węzłów, aby dostosować grafikę SmartArt.
+**P1: Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale działa w trybie ewaluacyjnym z pewnymi ograniczeniami. Uzyskaj tymczasową lub pełną licencję, aby uzyskać nieograniczony dostęp.
 
-**P3: Co się stanie, jeśli plik prezentacji ulegnie uszkodzeniu po zapisaniu?**
-- A: Upewnij się, że ścieżka zapisu jest prawidłowa i że masz odpowiednie uprawnienia do zapisu. Sprawdź ustawienia pamięci Java, jeśli obsługujesz duże pliki.
+**P2: W jaki sposób mogę jeszcze bardziej dostosować układy SmartArt?**  
+Zapoznaj się z dodatkowymi typami układów i właściwościami węzłów, aby dostosować grafikę SmartArt.
 
-**P4: Czy mogę zintegrować Aspose.Slides z innymi bibliotekami Java?**
-- O: Tak, można go bezproblemowo łączyć z innymi frameworkami Java w celu uzyskania większej funkcjonalności.
+**P3: Co się stanie, jeśli plik prezentacji ulegnie uszkodzeniu po zapisaniu?**  
+Upewnij się, że ścieżka zapisu jest prawidłowa i że masz odpowiednie uprawnienia do zapisu. Sprawdź ustawienia pamięci Java, jeśli obsługujesz duże pliki.
 
-**P5: Jak radzić sobie z błędami podczas manipulowania obiektami SmartArt?**
-- A: Użyj bloków try-catch do zarządzania wyjątkami i rejestrowania błędów w celu rozwiązywania problemów.
+**P4: Czy mogę zintegrować Aspose.Slides z innymi bibliotekami Java?**  
+Tak, można go bezproblemowo łączyć z innymi frameworkami Java w celu uzyskania większej funkcjonalności.
+
+**P5: Jak radzić sobie z błędami podczas manipulowania obiektami SmartArt?**  
+Użyj bloków try-catch do zarządzania wyjątkami i rejestrowania błędów w celu rozwiązywania problemów.
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)

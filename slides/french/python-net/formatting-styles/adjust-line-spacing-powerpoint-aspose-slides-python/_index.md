@@ -168,20 +168,20 @@ Ce tutoriel vous a permis d'acquérir les compétences nécessaires pour ajuster
 
 ## Section FAQ
 
-**Q1 : Comment gérer plusieurs paragraphes dans une diapositive ?**
-- Parcourez chaque paragraphe en utilisant une boucle.
+**Q1: Comment gérer plusieurs paragraphes dans une diapositive ?**  
+Parcourez chaque paragraphe en utilisant une boucle.
 
-**Q2 : Puis-je ajuster l’espacement des lignes pour toutes les diapositives à la fois ?**
-- Oui, en parcourant toutes les diapositives pour appliquer les modifications de manière universelle.
+**Q2: Puis-je ajuster l’espacement des lignes pour toutes les diapositives à la fois ?**  
+Oui, en parcourant toutes les diapositives pour appliquer les modifications de manière universelle.
 
-**Q3 : Que faire si ma présentation ne comporte aucune forme avec des cadres de texte ?**
-- Mettre en œuvre la gestion des erreurs pour vérifier et gérer de tels cas.
+**Q3: Que faire si ma présentation ne comporte aucune forme avec des cadres de texte ?**  
+Mettre en œuvre la gestion des erreurs pour vérifier et gérer de tels cas.
 
-**Q4 : Comment puis-je annuler les modifications apportées par ce script ?**
-- Conservez une sauvegarde du fichier d’origine ou implémentez une fonction d’annulation dans votre flux de travail.
+**Q4: Comment puis-je annuler les modifications apportées par ce script ?**  
+Conservez une sauvegarde du fichier d’origine ou implémentez une fonction d’annulation dans votre flux de travail.
 
-**Q5 : Aspose.Slides prend-il en charge d’autres formats de présentation ?**
-- Oui, il prend en charge PPTX, PDF et plus encore.
+**Q5: Aspose.Slides prend-il en charge d’autres formats de présentation ?**  
+Oui, il prend en charge PPTX, PDF et plus encore.
 
 ## Ressources
 

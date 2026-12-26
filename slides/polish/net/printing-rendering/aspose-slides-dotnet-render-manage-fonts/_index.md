@@ -145,20 +145,20 @@ Następnym krokiem może być zapoznanie się z dodatkowymi funkcjami oferowanym
 
 ## Sekcja FAQ
 
-**P1: Czy mogę renderować slajdy w formatach innych niż PNG?**
-- Tak, możesz używać różnych formatów obrazów, takich jak JPEG lub BMP, korzystając z `ImageFormat` klasa.
+**P1: Czy mogę renderować slajdy w formatach innych niż PNG?**  
+Tak, możesz używać różnych formatów obrazów, takich jak JPEG lub BMP, korzystając z `ImageFormat` klasa.
 
-**P2: Jak skutecznie prowadzić długie prezentacje?**
-- Zoptymalizuj, renderując tylko niezbędne slajdy i starannie zarządzaj wykorzystaniem pamięci.
+**P2: Jak skutecznie prowadzić długie prezentacje?**  
+Zoptymalizuj, renderując tylko niezbędne slajdy i starannie zarządzaj wykorzystaniem pamięci.
 
-**P3: Czy mogę osadzić w prezentacji własne czcionki?**
-- Zdecydowanie. Aspose.Slides pozwala na dodawanie nowych osadzonych czcionek za pomocą `AddEmbeddedFont()` metoda.
+**P3: Czy mogę osadzić w prezentacji własne czcionki?**  
+Zdecydowanie. Aspose.Slides pozwala na dodawanie nowych osadzonych czcionek za pomocą `AddEmbeddedFont()` metoda.
 
-**P4: Co powinienem zrobić, jeśli czcionka jest niedostępna w moim systemie?**
-- Użyj funkcji Aspose.Slides, aby osadzać czcionki i zarządzać nimi bezpośrednio w prezentacjach.
+**P4: Co powinienem zrobić, jeśli czcionka jest niedostępna w moim systemie?**  
+Użyj funkcji Aspose.Slides, aby osadzać czcionki i zarządzać nimi bezpośrednio w prezentacjach.
 
-**P5: Jak długo trwa bezpłatna licencja próbna?**
-- Licencja tymczasowa zazwyczaj zapewnia pełny dostęp przez 30 dni, dając Ci wystarczająco dużo czasu na sprawdzenie produktu.
+**P5: Jak długo trwa bezpłatna licencja próbna?**  
+Licencja tymczasowa zazwyczaj zapewnia pełny dostęp przez 30 dni, dając Ci wystarczająco dużo czasu na sprawdzenie produktu.
 
 ## Zasoby
 Dowiedz się więcej o Aspose.Slides:

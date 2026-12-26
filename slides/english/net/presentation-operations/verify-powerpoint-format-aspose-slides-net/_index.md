@@ -145,20 +145,20 @@ Consider exploring other features of Aspose.Slides such as editing and convertin
 
 ## FAQ Section
 
-**1. What is the primary benefit of verifying presentation format without loading?**
-- It reduces resource usage by eliminating the need to load entire files, making it faster and more efficient.
+**1. What is the primary benefit of verifying presentation format without loading?**  
+It reduces resource usage by eliminating the need to load entire files, making it faster and more efficient.
 
-**2. Can I check formats other than PPTX using Aspose.Slides?**
-- Yes, Aspose.Slides supports multiple formats including PPT, PPS, ODP, etc.
+**2. Can I check formats other than PPTX using Aspose.Slides?**  
+Yes, Aspose.Slides supports multiple formats including PPT, PPS, ODP, etc.
 
-**3. How do I handle unsupported file formats?**
-- If `GetPresentationInfo` returns `LoadFormat.Unknown`, the file is not in a recognized format.
+**3. How do I handle unsupported file formats?**  
+If `GetPresentationInfo` returns `LoadFormat.Unknown`, the file is not in a recognized format.
 
-**4. Is Aspose.Slides .NET compatible with all versions of .NET Core and Framework?**
-- Yes, it supports various versions; however, always check compatibility for specific features you intend to use.
+**4. Is Aspose.Slides .NET compatible with all versions of .NET Core and Framework?**  
+Yes, it supports various versions; however, always check compatibility for specific features you intend to use.
 
-**5. Can I automate this process in a web application?**
-- Absolutely, integrate the code into your server-side logic to validate uploaded files automatically.
+**5. Can I automate this process in a web application?**  
+Absolutely, integrate the code into your server-side logic to validate uploaded files automatically.
 
 ## Resources
 - **Documentation**: For detailed API references and guides, visit [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net/).

@@ -172,20 +172,20 @@ Fai il passo successivo provando queste tecniche nei tuoi progetti!
 
 ## Sezione FAQ
 
-**D1: Posso modificare le proprietà dei file PPT creati in PowerPoint 2010?**
-- **UN**: Sì, Aspose.Slides supporta un'ampia gamma di formati di file da diverse versioni di PowerPoint.
+**D1: Posso modificare le proprietà dei file PPT creati in PowerPoint 2010?**  
+**UN**: Sì, Aspose.Slides supporta un'ampia gamma di formati di file da diverse versioni di PowerPoint.
 
-**D2: Cosa succede se la mia presentazione è protetta da password?**
-- **UN**: Dovresti sbloccare la presentazione utilizzando la funzionalità integrata di Aspose.Slides per gestire la protezione tramite password.
+**D2: Cosa succede se la mia presentazione è protetta da password?**  
+**UN**: Dovresti sbloccare la presentazione utilizzando la funzionalità integrata di Aspose.Slides per gestire la protezione tramite password.
 
-**D3: Come posso aggiornare i metadati senza aprire la presentazione?**
-- **UN**:Mentre alcune proprietà richiedono il caricamento, altre potrebbero essere aggiornate direttamente dai flussi di file con metodi Aspose specifici.
+**D3: Come posso aggiornare i metadati senza aprire la presentazione?**  
+**UN**:Mentre alcune proprietà richiedono il caricamento, altre potrebbero essere aggiornate direttamente dai flussi di file con metodi Aspose specifici.
 
-**D4: Esiste un limite al numero di proprietà che posso modificare contemporaneamente?**
-- **UN**: Nessun limite pratico; tuttavia, le prestazioni possono variare in base alle risorse del sistema e alle dimensioni della presentazione.
+**D4: Esiste un limite al numero di proprietà che posso modificare contemporaneamente?**  
+**UN**: Nessun limite pratico; tuttavia, le prestazioni possono variare in base alle risorse del sistema e alle dimensioni della presentazione.
 
-**D5: Aspose.Slides può funzionare con presentazioni archiviate nel cloud?**
-- **UN**: Sì, puoi integrare Aspose.Slides con i servizi cloud utilizzando le loro API per gestire le presentazioni direttamente dal cloud.
+**D5: Aspose.Slides può funzionare con presentazioni archiviate nel cloud?**  
+**UN**: Sì, puoi integrare Aspose.Slides con i servizi cloud utilizzando le loro API per gestire le presentazioni direttamente dal cloud.
 
 ## Risorse
 

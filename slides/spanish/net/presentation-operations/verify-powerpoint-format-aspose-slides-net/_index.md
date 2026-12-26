@@ -140,20 +140,20 @@ Considere explorar otras características de Aspose.Slides, como la edición y c
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cuál es el beneficio principal de verificar el formato de una presentación sin cargarla?**
-- Reduce el uso de recursos al eliminar la necesidad de cargar archivos completos, haciéndolo más rápido y eficiente.
+**1. ¿Cuál es el beneficio principal de verificar el formato de una presentación sin cargarla?**  
+Reduce el uso de recursos al eliminar la necesidad de cargar archivos completos, haciéndolo más rápido y eficiente.
 
-**2. ¿Puedo verificar formatos distintos a PPTX usando Aspose.Slides?**
-- Sí, Aspose.Slides admite múltiples formatos, incluidos PPT, PPS, ODP, etc.
+**2. ¿Puedo verificar formatos distintos a PPTX usando Aspose.Slides?**  
+Sí, Aspose.Slides admite múltiples formatos, incluidos PPT, PPS, ODP, etc.
 
-**3. ¿Cómo puedo gestionar los formatos de archivos no compatibles?**
-- Si `GetPresentationInfo` devoluciones `LoadFormat.Unknown`, el archivo no está en un formato reconocido.
+**3. ¿Cómo puedo gestionar los formatos de archivos no compatibles?**  
+Si `GetPresentationInfo` devoluciones `LoadFormat.Unknown`, el archivo no está en un formato reconocido.
 
-**4. ¿Aspose.Slides .NET es compatible con todas las versiones de .NET Core y Framework?**
-- Sí, es compatible con varias versiones; sin embargo, verifique siempre la compatibilidad con las funciones específicas que desea utilizar.
+**4. ¿Aspose.Slides .NET es compatible con todas las versiones de .NET Core y Framework?**  
+Sí, es compatible con varias versiones; sin embargo, verifique siempre la compatibilidad con las funciones específicas que desea utilizar.
 
-**5. ¿Puedo automatizar este proceso en una aplicación web?**
-- Por supuesto, integre el código en la lógica del lado del servidor para validar los archivos cargados automáticamente.
+**5. ¿Puedo automatizar este proceso en una aplicación web?**  
+Por supuesto, integre el código en la lógica del lado del servidor para validar los archivos cargados automáticamente.
 
 ## Recursos
 - **Documentación**:Para obtener referencias y guías de API detalladas, visite [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

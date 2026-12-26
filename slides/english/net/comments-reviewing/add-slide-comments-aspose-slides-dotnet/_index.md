@@ -159,20 +159,20 @@ As next steps, consider exploring other features of Aspose.Slides like exporting
 
 ## FAQ Section
 
-**Q1: Can I add comments to multiple slides at once?**
-- Yes, iterate through the `Slides` collection and apply the comment addition code for each slide as needed.
+**Q1: Can I add comments to multiple slides at once?**  
+Yes, iterate through the `Slides` collection and apply the comment addition code for each slide as needed.
 
-**Q2: How do I remove a comment?**
-- Use the `RemoveAt` method on the `Comments` collection of an author or slide to delete specific comments.
+**Q2: How do I remove a comment?**  
+Use the `RemoveAt` method on the `Comments` collection of an author or slide to delete specific comments.
 
-**Q3: Are there any limitations in adding comments with Aspose.Slides?**
-- There are no significant limitations, but be mindful of file size and performance when working with very large presentations.
+**Q3: Are there any limitations in adding comments with Aspose.Slides?**  
+There are no significant limitations, but be mindful of file size and performance when working with very large presentations.
 
-**Q4: How do I change the font style of a comment?**
-- Modify the `PortionFormat` properties to adjust the font style, size, and color of text within comments.
+**Q4: How do I change the font style of a comment?**  
+Modify the `PortionFormat` properties to adjust the font style, size, and color of text within comments.
 
-**Q5: Can Aspose.Slides work with older versions of PowerPoint files?**
-- Yes, Aspose.Slides supports a wide range of file formats, including older versions of PowerPoint.
+**Q5: Can Aspose.Slides work with older versions of PowerPoint files?**  
+Yes, Aspose.Slides supports a wide range of file formats, including older versions of PowerPoint.
 
 ## Resources
 Explore further resources to enhance your mastery of Aspose.Slides for .NET:

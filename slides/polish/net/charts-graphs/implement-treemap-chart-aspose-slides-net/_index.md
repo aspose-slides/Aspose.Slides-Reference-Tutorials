@@ -136,20 +136,21 @@ Dodałeś wykres TreeMap do swojej prezentacji za pomocą Aspose.Slides .NET. Ta
 Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w swoich projektach i zobacz, jaką różnicę to robi!
 
 ## Sekcja FAQ
-**P1: Jak sprawić, by mój wykres TreeMap wyglądał atrakcyjnie?**
-- Dostosuj kolory i czcionki korzystając z opcji stylizacji Aspose.Slides.
 
-**P2: Czy mogę dodać wiele wykresów w jednej prezentacji?**
-- Tak, możesz dodać tyle wykresów, ile potrzebujesz, powtarzając te kroki dla każdego nowego slajdu lub sekcji.
+**P1: Jak sprawić, by mój wykres TreeMap wyglądał atrakcyjnie?**  
+Dostosuj kolory i czcionki korzystając z opcji stylizacji Aspose.Slides.
 
-**P3: Co się stanie, jeśli moje dane przekroczą limity wykresu?**
-- Rozważ podzielenie danych na kilka wykresów lub podsumowanie złożonych zestawów danych.
+**P2: Czy mogę dodać wiele wykresów w jednej prezentacji?**  
+Tak, możesz dodać tyle wykresów, ile potrzebujesz, powtarzając te kroki dla każdego nowego slajdu lub sekcji.
 
-**P4: Czy wykresy TreeMap obsługują funkcje interaktywne?**
-- Aspose.Slides skupia się na tworzeniu prezentacji. Interaktywność jest ograniczona, ale można ją zwiększyć za pomocą narzędzi zewnętrznych.
+**P3: Co się stanie, jeśli moje dane przekroczą limity wykresu?**  
+Rozważ podzielenie danych na kilka wykresów lub podsumowanie złożonych zestawów danych.
 
-**P5: Jak radzić sobie z błędami w trakcie wdrażania?**
-- Porady dotyczące rozwiązywania problemów znajdziesz w dokumentacji Aspose.Slides i na forach społeczności.
+**P4: Czy wykresy TreeMap obsługują funkcje interaktywne?**  
+Aspose.Slides skupia się na tworzeniu prezentacji. Interaktywność jest ograniczona, ale można ją zwiększyć za pomocą narzędzi zewnętrznych.
+
+**P5: Jak radzić sobie z błędami w trakcie wdrażania?**  
+Porady dotyczące rozwiązywania problemów znajdziesz w dokumentacji Aspose.Slides i na forach społeczności.
 
 ## Zasoby
 Aby uzyskać dalsze informacje i zasoby, zapoznaj się z poniższymi informacjami:

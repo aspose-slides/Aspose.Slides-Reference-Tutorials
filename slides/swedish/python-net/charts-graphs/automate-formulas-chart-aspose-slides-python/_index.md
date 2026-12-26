@@ -157,20 +157,20 @@ Fördjupa dig gärna i ytterligare resurser och dokumentation som finns tillgän
 
 ## FAQ-sektion
 
-**1. Hur kommer jag igång med Aspose.Slides Python?**
-- Installera med pip, skaffa en tillfällig licens för testanvändning och följ handledningar som den här.
+**1. Hur kommer jag igång med Aspose.Slides Python?**  
+Installera med pip, skaffa en tillfällig licens för testanvändning och följ handledningar som den här.
 
-**2. Kan jag ange komplexa formler i diagramdataceller?**
-- Ja, både standard- och R1C1-notationer stöds för mångsidig formlerskapande.
+**2. Kan jag ange komplexa formler i diagramdataceller?**  
+Ja, både standard- och R1C1-notationer stöds för mångsidig formlerskapande.
 
-**3. Vilka typer av diagram kan använda dessa formler?**
-- Aspose.Slides stöder olika diagramtyper inklusive stapeldiagram, kolumndiagram, cirkeldiagram etc., vilket möjliggör breda tillämpningsmöjligheter.
+**3. Vilka typer av diagram kan använda dessa formler?**  
+Aspose.Slides stöder olika diagramtyper inklusive stapeldiagram, kolumndiagram, cirkeldiagram etc., vilket möjliggör breda tillämpningsmöjligheter.
 
-**4. Finns det några begränsningar jag bör vara medveten om när jag använder formler i bilder?**
-- Var uppmärksam på referenser till dataintervall och se till att de finns inom diagrammets dataset.
+**4. Finns det några begränsningar jag bör vara medveten om när jag använder formler i bilder?**  
+Var uppmärksam på referenser till dataintervall och se till att de finns inom diagrammets dataset.
 
-**5. Hur felsöker jag problem med formelberäkningar som inte visas korrekt?**
-- Dubbelkolla din formelsyntax och dataintervall och se till att alla nödvändiga bibliotek är installerade och importerade korrekt.
+**5. Hur felsöker jag problem med formelberäkningar som inte visas korrekt?**  
+Dubbelkolla din formelsyntax och dataintervall och se till att alla nödvändiga bibliotek är installerade och importerade korrekt.
 
 ## Resurser
 

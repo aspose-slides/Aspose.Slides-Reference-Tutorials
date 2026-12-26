@@ -119,11 +119,12 @@ Padroneggiando le impostazioni di intestazione e piè di pagina con Aspose.Slide
 Esplora altre funzionalità offerte da Aspose.Slides, come le transizioni tra le diapositive o gli effetti di animazione, per arricchire ulteriormente le tue presentazioni.
 
 ## Sezione FAQ
-**Domanda 1:** Come posso personalizzare il testo per le diverse sezioni della mia presentazione?
-- **Risposta 1:** Utilizzare il `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`e metodi simili con parametri specifici per ciascuna sezione.
 
-**D2:** Posso usare Aspose.Slides senza licenza?
-- **A2:** Sì, ma con delle limitazioni. Valuta la possibilità di iniziare con una prova gratuita o una licenza temporanea.
+**Come posso personalizzare il testo per le diverse sezioni della mia presentazione?**  
+Utilizzare il `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`e metodi simili con parametri specifici per ciascuna sezione.
+
+**Posso usare Aspose.Slides senza licenza?**  
+Sì, ma con delle limitazioni. Valuta la possibilità di iniziare con una prova gratuita o una licenza temporanea.
 
 ## Risorse
 Per ulteriori letture e strumenti:

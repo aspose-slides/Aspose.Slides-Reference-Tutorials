@@ -154,20 +154,20 @@ Overweeg als volgende stap om andere functies van Aspose.Slides te verkennen, zo
 
 ## FAQ-sectie
 
-**V1: Kan ik opmerkingen aan meerdere dia's tegelijk toevoegen?**
-- Ja, herhaal de `Slides` verzameling en pas indien nodig de code voor het toevoegen van opmerkingen toe voor elke dia.
+**Kan ik opmerkingen aan meerdere dia's tegelijk toevoegen?**  
+Ja, herhaal de `Slides` verzameling en pas indien nodig de code voor het toevoegen van opmerkingen toe voor elke dia.
 
-**V2: Hoe verwijder ik een opmerking?**
-- Gebruik de `RemoveAt` methode op de `Comments` verzameling van een auteur of dia om specifieke opmerkingen te verwijderen.
+**Hoe verwijder ik een opmerking?**  
+Gebruik de `RemoveAt` methode op de `Comments` verzameling van een auteur of dia om specifieke opmerkingen te verwijderen.
 
-**V3: Zijn er beperkingen bij het toevoegen van opmerkingen met Aspose.Slides?**
-- Er zijn geen noemenswaardige beperkingen, maar houd rekening met de bestandsgrootte en prestaties als u met zeer grote presentaties werkt.
+**Zijn er beperkingen bij het toevoegen van opmerkingen met Aspose.Slides?**  
+Er zijn geen noemenswaardige beperkingen, maar houd rekening met de bestandsgrootte en prestaties als u met zeer grote presentaties werkt.
 
-**Vraag 4: Hoe verander ik het lettertype van een opmerking?**
-- Wijzig de `PortionFormat` Eigenschappen om het lettertype, de grootte en de kleur van tekst in opmerkingen aan te passen.
+**Hoe verander ik het lettertype van een opmerking?**  
+Wijzig de `PortionFormat` Eigenschappen om het lettertype, de grootte en de kleur van tekst in opmerkingen aan te passen.
 
-**V5: Kan Aspose.Slides werken met oudere versies van PowerPoint-bestanden?**
-- Ja, Aspose.Slides ondersteunt een breed scala aan bestandsindelingen, waaronder oudere versies van PowerPoint.
+**Kan Aspose.Slides werken met oudere versies van PowerPoint-bestanden?**  
+Ja, Aspose.Slides ondersteunt een breed scala aan bestandsindelingen, waaronder oudere versies van PowerPoint.
 
 ## Bronnen
 Ontdek meer bronnen om uw kennis van Aspose.Slides voor .NET te vergroten:

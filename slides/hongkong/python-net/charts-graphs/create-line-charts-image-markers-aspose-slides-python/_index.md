@@ -190,20 +190,20 @@ def initialize_presentation():
 
 ## 常見問題部分
 
-**問題1：如何安裝 Aspose.Slides for Python？**
-- 使用安裝 `pip install aspose。slides`.
+**如何安裝 Aspose.Slides for Python？**  
+使用安裝 `pip install aspose。slides`.
 
-**問題 2：我可以使用任何格式的圖像作為標記嗎？**
-- 是的，確保影像路徑正確且受您的環境支援。
+**我可以使用任何格式的圖像作為標記嗎？**  
+是的，確保影像路徑正確且受您的環境支援。
 
-**Q3：如果我的簡報文件無法正確保存怎麼辦？**
-- 檢查目錄權限並驗證使用的檔案路徑。
+**如果我的簡報文件無法正確保存怎麼辦？**  
+檢查目錄權限並驗證使用的檔案路徑。
 
-**Q4：如何取得 Aspose.Slides 的授權？**
-- 訪問 [Aspose 的購買頁面](https://purchase.aspose.com/buy) 或在此申請臨時許可證： [臨時許可證申請](https://purchase。aspose.com/temporary-license/).
+**如何取得 Aspose.Slides 的授權？**  
+訪問 [Aspose 的購買頁面](https://purchase.aspose.com/buy) 或在此申請臨時許可證： [臨時許可證申請](https://purchase。aspose.com/temporary-license/).
 
-**Q5：簡報中的圖表數量有限制嗎？**
-- 效能可能因係統資源而異；相應地優化圖表使用。
+**簡報中的圖表數量有限制嗎？**  
+效能可能因係統資源而異；相應地優化圖表使用。
 
 ## 資源
 

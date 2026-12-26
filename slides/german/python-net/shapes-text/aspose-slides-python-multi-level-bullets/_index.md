@@ -171,20 +171,20 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python mehrstufige Aufzählung
 
 ## FAQ-Bereich
 
-**F1: Wie viele Aufzählungsebenen werden maximal unterstützt?**
-- Aspose.Slides ermöglicht mehrere Verschachtelungsebenen. Bei der Anzahl der Verschachtelungsebenen in der Praxis sollte jedoch die visuelle Übersichtlichkeit ausschlaggebend sein.
+**F1: Wie viele Aufzählungsebenen werden maximal unterstützt?**  
+Aspose.Slides ermöglicht mehrere Verschachtelungsebenen. Bei der Anzahl der Verschachtelungsebenen in der Praxis sollte jedoch die visuelle Übersichtlichkeit ausschlaggebend sein.
 
-**F2: Kann ich die Farben und Formen der Aufzählungszeichen anpassen?**
-- Ja, Sie können sowohl Farbe als auch Form für Aufzählungszeichen mithilfe verschiedener in Aspose.Slides verfügbarer Eigenschaften festlegen.
+**F2: Kann ich die Farben und Formen der Aufzählungszeichen anpassen?**  
+Ja, Sie können sowohl Farbe als auch Form für Aufzählungszeichen mithilfe verschiedener in Aspose.Slides verfügbarer Eigenschaften festlegen.
 
-**F3: Wie bewältige ich große Präsentationen effizient?**
-- Verwenden Sie speichereffiziente Verfahren wie das Löschen nicht verwendeter Ressourcen und die Strukturierung Ihres Codes, um die Ressourcennutzung zu minimieren.
+**F3: Wie bewältige ich große Präsentationen effizient?**  
+Verwenden Sie speichereffiziente Verfahren wie das Löschen nicht verwendeter Ressourcen und die Strukturierung Ihres Codes, um die Ressourcennutzung zu minimieren.
 
-**F4: Ist es möglich, Aspose.Slides in andere Python-Bibliotheken zu integrieren?**
-- Ja, Sie können es mit Bibliotheken wie Pandas zur datengesteuerten Folienerstellung oder Matplotlib für Visualisierungen kombinieren.
+**F4: Ist es möglich, Aspose.Slides in andere Python-Bibliotheken zu integrieren?**  
+Ja, Sie können es mit Bibliotheken wie Pandas zur datengesteuerten Folienerstellung oder Matplotlib für Visualisierungen kombinieren.
 
-**F5: Wo finde ich weitere Beispiele für erweiterte Funktionen in Aspose.Slides?**
-- Überprüfen Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/python-net/) und erkunden Sie Community-Foren, um Einblicke von anderen Benutzern zu erhalten.
+**F5: Wo finde ich weitere Beispiele für erweiterte Funktionen in Aspose.Slides?**  
+Überprüfen Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/python-net/) und erkunden Sie Community-Foren, um Einblicke von anderen Benutzern zu erhalten.
 
 ## Ressourcen
 

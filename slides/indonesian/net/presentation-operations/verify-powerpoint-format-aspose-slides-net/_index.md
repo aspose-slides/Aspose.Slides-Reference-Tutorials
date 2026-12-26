@@ -140,20 +140,20 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Slides lainnya seperti mengedit dan
 
 ## Bagian FAQ
 
-**1. Apa manfaat utama memverifikasi format presentasi tanpa memuat?**
-- Ini mengurangi penggunaan sumber daya dengan menghilangkan kebutuhan untuk memuat seluruh file, menjadikannya lebih cepat dan lebih efisien.
+**1. Apa manfaat utama memverifikasi format presentasi tanpa memuat?**  
+Ini mengurangi penggunaan sumber daya dengan menghilangkan kebutuhan untuk memuat seluruh file, menjadikannya lebih cepat dan lebih efisien.
 
-**2. Dapatkah saya memeriksa format selain PPTX menggunakan Aspose.Slides?**
-- Ya, Aspose.Slides mendukung berbagai format termasuk PPT, PPS, ODP, dll.
+**2. Dapatkah saya memeriksa format selain PPTX menggunakan Aspose.Slides?**  
+Ya, Aspose.Slides mendukung berbagai format termasuk PPT, PPS, ODP, dll.
 
-**3. Bagaimana cara menangani format file yang tidak didukung?**
-- Jika `GetPresentationInfo` kembali `LoadFormat.Unknown`, berkas tidak dalam format yang dikenali.
+**3. Bagaimana cara menangani format file yang tidak didukung?**  
+Jika `GetPresentationInfo` kembali `LoadFormat.Unknown`, berkas tidak dalam format yang dikenali.
 
-**4. Apakah Aspose.Slides .NET kompatibel dengan semua versi .NET Core dan Framework?**
-- Ya, ia mendukung berbagai versi; namun, selalu periksa kompatibilitas untuk fitur tertentu yang ingin Anda gunakan.
+**4. Apakah Aspose.Slides .NET kompatibel dengan semua versi .NET Core dan Framework?**  
+Ya, ia mendukung berbagai versi; namun, selalu periksa kompatibilitas untuk fitur tertentu yang ingin Anda gunakan.
 
-**5. Dapatkah saya mengotomatiskan proses ini dalam aplikasi web?**
-- Tentu saja, integrasikan kode ke logika sisi server Anda untuk memvalidasi file yang diunggah secara otomatis.
+**5. Dapatkah saya mengotomatiskan proses ini dalam aplikasi web?**  
+Tentu saja, integrasikan kode ke logika sisi server Anda untuk memvalidasi file yang diunggah secara otomatis.
 
 ## Sumber daya
 - **Dokumentasi**:Untuk referensi dan panduan API terperinci, kunjungi [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

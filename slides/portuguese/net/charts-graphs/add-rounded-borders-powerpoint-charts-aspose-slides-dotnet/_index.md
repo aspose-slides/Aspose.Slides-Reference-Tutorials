@@ -147,20 +147,20 @@ Pronto para experimentar? Implemente essas técnicas no seu próximo projeto e v
 
 ## Seção de perguntas frequentes
 
-**P1: Qual é o principal benefício de usar bordas arredondadas para gráficos?**
-- Bordas arredondadas podem tornar os gráficos mais atraentes visualmente e profissionais.
+**Qual é o principal benefício de usar bordas arredondadas para gráficos?**  
+Bordas arredondadas podem tornar os gráficos mais atraentes visualmente e profissionais.
 
-**P2: Preciso de alguma versão especial do Aspose.Slides para implementar esse recurso?**
-- Certifique-se de que está usando a versão 22.x ou posterior, pois isso inclui o `HasRoundedCorners` propriedade.
+**Preciso de alguma versão especial do Aspose.Slides para implementar esse recurso?**  
+Certifique-se de que está usando a versão 22.x ou posterior, pois isso inclui o `HasRoundedCorners` propriedade.
 
-**P3: Posso aplicar bordas arredondadas a todos os tipos de gráficos no PowerPoint?**
-- Este tutorial aborda especificamente gráficos de colunas agrupadas; no entanto, métodos semelhantes podem ser adaptados para outros tipos de gráficos.
+**Posso aplicar bordas arredondadas a todos os tipos de gráficos no PowerPoint?**  
+Este tutorial aborda especificamente gráficos de colunas agrupadas; no entanto, métodos semelhantes podem ser adaptados para outros tipos de gráficos.
 
-**T4: Como obtenho uma licença para o Aspose.Slides?**
-- Visite o [Página de compra](https://purchase.aspose.com/buy) para obter detalhes sobre o licenciamento ou comece com um teste gratuito para avaliar os recursos.
+**Como obtenho uma licença para o Aspose.Slides?**  
+Visite o [Página de compra](https://purchase.aspose.com/buy) para obter detalhes sobre o licenciamento ou comece com um teste gratuito para avaliar os recursos.
 
-**P5: Onde posso encontrar mais recursos sobre como usar o Aspose.Slides?**
-- Confira a documentação oficial e os fóruns de suporte vinculados na seção Recursos abaixo.
+**Onde posso encontrar mais recursos sobre como usar o Aspose.Slides?**  
+Confira a documentação oficial e os fóruns de suporte vinculados na seção Recursos abaixo.
 
 ## Recursos
 - **Documentação**: [Referência do Aspose Slides .NET](https://reference.aspose.com/slides/net/)

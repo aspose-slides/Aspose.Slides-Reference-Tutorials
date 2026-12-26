@@ -168,20 +168,20 @@ Den här handledningen gav dig kunskaperna i att justera radavstånd i PowerPoin
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag flera stycken i en bild?**
-- Iterera över varje stycke med hjälp av en loop.
+**F1: Hur hanterar jag flera stycken i en bild?**  
+Iterera över varje stycke med hjälp av en loop.
 
-**F2: Kan jag justera radavståndet för alla bilder samtidigt?**
-- Ja, genom att loopa igenom alla bilder för att tillämpa ändringarna universellt.
+**F2: Kan jag justera radavståndet för alla bilder samtidigt?**  
+Ja, genom att loopa igenom alla bilder för att tillämpa ändringarna universellt.
 
-**F3: Vad händer om min presentation inte har några former med textramar?**
-- Implementera felhantering för att kontrollera och hantera sådana fall.
+**F3: Vad händer om min presentation inte har några former med textramar?**  
+Implementera felhantering för att kontrollera och hantera sådana fall.
 
-**F4: Hur kan jag återställa ändringar som gjorts av det här skriptet?**
-- Spara en säkerhetskopia av originalfilen eller implementera en ångra-funktion i ditt arbetsflöde.
+**F4: Hur kan jag återställa ändringar som gjorts av det här skriptet?**  
+Spara en säkerhetskopia av originalfilen eller implementera en ångra-funktion i ditt arbetsflöde.
 
-**F5: Stöder Aspose.Slides andra presentationsformat?**
-- Ja, den stöder PPTX, PDF och mer.
+**F5: Stöder Aspose.Slides andra presentationsformat?**  
+Ja, den stöder PPTX, PDF och mer.
 
 ## Resurser
 

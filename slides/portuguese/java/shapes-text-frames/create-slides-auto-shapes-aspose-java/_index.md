@@ -124,16 +124,22 @@ Para otimizar seu processo de criação de apresentações, considere as seguint
 ## Conclusão
 Agora você aprendeu a utilizar o Aspose.Slides para Java para criar e formatar apresentações do PowerPoint programaticamente. Este guia abordou tudo, desde a configuração do seu ambiente até o salvamento eficiente do seu trabalho. O próximo passo é experimentar essas técnicas em seus projetos ou explorar os recursos adicionais oferecidos pelo Aspose.Slides.
 ## Seção de perguntas frequentes
-**Q1:** Como adiciono imagens aos meus slides usando o Aspose.Slides?
-- **UM:** Usar `slide.getShapes().addPictureFrame()` método para inserir imagens.
-**Q2:** Posso modificar apresentações existentes com o Aspose.Slides?
-- **UM:** Sim, carregue uma apresentação existente passando o caminho do arquivo para o construtor de apresentação.
-**T3:** Como aplico fontes e cores diferentes ao texto em um slide?
-- **UM:** Usar `IPortionFormat` para personalizar as configurações de fonte e propriedades de cor.
-**T4:** Quais são os benefícios de usar o Aspose.Slides em relação a outras bibliotecas?
-- **UM:** Ele oferece recursos abrangentes, alta compatibilidade com formatos do PowerPoint e oferece suporte a ambientes Java perfeitamente.
-**Q5:** Existem limitações nas apresentações criadas com o Aspose.Slides?
-- **UM:** A principal limitação é que certas animações complexas podem não ser totalmente suportadas em todos os cenários.
+
+**Como adiciono imagens aos meus slides usando o Aspose.Slides?**  
+Usar `slide.getShapes().addPictureFrame()` método para inserir imagens.
+
+**Posso modificar apresentações existentes com o Aspose.Slides?**  
+Sim, carregue uma apresentação existente passando o caminho do arquivo para o construtor de apresentação.
+
+**Como aplico fontes e cores diferentes ao texto em um slide?**  
+Usar `IPortionFormat` para personalizar as configurações de fonte e propriedades de cor.
+
+**Quais são os benefícios de usar o Aspose.Slides em relação a outras bibliotecas?**  
+Ele oferece recursos abrangentes, alta compatibilidade com formatos do PowerPoint e oferece suporte a ambientes Java perfeitamente.
+
+**Existem limitações nas apresentações criadas com o Aspose.Slides?**  
+A principal limitação é que certas animações complexas podem não ser totalmente suportadas em todos os cenários.
+
 ## Recursos
 Para obter informações mais detalhadas e suporte:
 - **Documentação:** [Aspose Slides para Java](https://reference.aspose.com/slides/java/)

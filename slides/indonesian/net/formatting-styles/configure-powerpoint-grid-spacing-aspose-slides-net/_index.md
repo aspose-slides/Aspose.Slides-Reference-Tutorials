@@ -135,20 +135,20 @@ Siap untuk mencobanya? Terapkan solusinya di proyek Anda berikutnya dan rasakan 
 
 ## Bagian FAQ
 
-**Pertanyaan 1:** Apa itu spasi grid di PowerPoint?
-- **A:** Jarak kisi merujuk pada jarak antara garis pada kisi tata letak slide, yang membantu desainer menyelaraskan elemen secara konsisten.
+**Pertanyaan 1: Apa itu spasi grid di PowerPoint?**  
+Jarak kisi merujuk pada jarak antara garis pada kisi tata letak slide, yang membantu desainer menyelaraskan elemen secara konsisten.
 
-**Pertanyaan 2:** Bagaimana Aspose.Slides menangani presentasi besar?
-- **A:** Ia mengelola sumber daya secara efisien; namun, selalu pantau penggunaan memori untuk file yang sangat besar.
+**Pertanyaan 2: Bagaimana Aspose.Slides menangani presentasi besar?**  
+Ia mengelola sumber daya secara efisien; namun, selalu pantau penggunaan memori untuk file yang sangat besar.
 
-**Pertanyaan 3:** Dapatkah saya mengatur jarak kisi yang berbeda untuk setiap slide?
-- **A:** Ya, Anda dapat mengonfigurasi pengaturan secara individual untuk setiap slide sesuai kebutuhan.
+**Pertanyaan 3: Dapatkah saya mengatur jarak kisi yang berbeda untuk setiap slide?**  
+Ya, Anda dapat mengonfigurasi pengaturan secara individual untuk setiap slide sesuai kebutuhan.
 
-**Pertanyaan 4:** Format apa yang didukung oleh Aspose.Slides untuk menyimpan presentasi?
-- **A:** Mendukung berbagai format termasuk PPTX, PDF, dan banyak lagi.
+**Pertanyaan 4: Format apa yang didukung oleh Aspose.Slides untuk menyimpan presentasi?**  
+Mendukung berbagai format termasuk PPTX, PDF, dan banyak lagi.
 
-**Pertanyaan 5:** Apakah ada dukungan yang tersedia jika saya mengalami masalah?
-- **A:** Ya, Aspose menawarkan dokumentasi yang komprehensif dan forum komunitas yang mendukung untuk pemecahan masalah.
+**Pertanyaan 5: Apakah ada dukungan yang tersedia jika saya mengalami masalah?**  
+Ya, Aspose menawarkan dokumentasi yang komprehensif dan forum komunitas yang mendukung untuk pemecahan masalah.
 
 ## Sumber daya
 

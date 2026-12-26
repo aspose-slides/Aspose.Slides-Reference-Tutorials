@@ -106,16 +106,22 @@ Khi làm việc với các bài thuyết trình phức tạp trong .NET:
 ## Phần kết luận
 Trong hướng dẫn này, bạn đã học cách tạo các hình dạng tùy chỉnh tổng hợp bằng Aspose.Slides cho .NET. Bằng cách làm theo các bước được nêu, bạn có thể cải thiện các bài thuyết trình của mình bằng các thiết kế phức tạp phù hợp với nhu cầu của bạn. Nếu bạn thấy hướng dẫn này hữu ích, hãy khám phá thêm những gì Aspose.Slides cung cấp bằng cách tìm hiểu sâu hơn về nó [tài liệu](https://reference.aspose.com/slides/net/).
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Hình dạng tổng hợp trong Aspose.Slides là gì?**
-- Hình dạng tổng hợp kết hợp nhiều đường hình học thành một thiết kế tùy chỉnh.
-**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-- Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager để thêm gói vào dự án của bạn.
-**Câu hỏi 3: Tôi có thể sử dụng Aspose.Slides trong các dự án thương mại không?**
-- Có, nhưng cần phải có giấy phép hợp lệ. Hãy bắt đầu bằng bản dùng thử miễn phí nếu bạn muốn khám phá khả năng của nó.
-**Câu hỏi 4: Những vấn đề thường gặp khi tạo hình tổng hợp là gì?**
-- Đảm bảo đường dẫn được xác định đúng và tương thích để hợp nhất; kiểm tra lỗi cấp phép.
-**Câu hỏi 5: Làm thế nào tôi có thể tối ưu hóa hiệu suất trong ứng dụng Aspose.Slides của mình?**
-- Sử dụng các biện pháp xử lý dữ liệu hiệu quả, cập nhật thư viện và quản lý việc sử dụng bộ nhớ hiệu quả.
+
+**Câu hỏi 1: Hình dạng tổng hợp trong Aspose.Slides là gì?**  
+Hình dạng tổng hợp kết hợp nhiều đường hình học thành một thiết kế tùy chỉnh.
+
+**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+Sử dụng .NET CLI, Package Manager Console hoặc NuGet Package Manager để thêm gói vào dự án của bạn.
+
+**Câu hỏi 3: Tôi có thể sử dụng Aspose.Slides trong các dự án thương mại không?**  
+Có, nhưng cần phải có giấy phép hợp lệ. Hãy bắt đầu bằng bản dùng thử miễn phí nếu bạn muốn khám phá khả năng của nó.
+
+**Câu hỏi 4: Những vấn đề thường gặp khi tạo hình tổng hợp là gì?**  
+Đảm bảo đường dẫn được xác định đúng và tương thích để hợp nhất; kiểm tra lỗi cấp phép.
+
+**Câu hỏi 5: Làm thế nào tôi có thể tối ưu hóa hiệu suất trong ứng dụng Aspose.Slides của mình?**  
+Sử dụng các biện pháp xử lý dữ liệu hiệu quả, cập nhật thư viện và quản lý việc sử dụng bộ nhớ hiệu quả.
+
 ## Tài nguyên
 Để biết thêm thông tin, hãy tham khảo:
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)

@@ -138,20 +138,20 @@ As a next step, explore more advanced features of Aspose.Slides by delving into 
 
 ## FAQ Section
 
-**1. How do I handle exceptions when creating directories?**
-- Use `try-catch` blocks around your directory creation code to manage potential exceptions like unauthorized access or path issues.
+**1. How do I handle exceptions when creating directories?**  
+Use `try-catch` blocks around your directory creation code to manage potential exceptions like unauthorized access or path issues.
 
-**2. Can Aspose.Slides create PowerPoint files on the fly in a web application?**
-- Yes, it's possible by integrating Aspose.Slides with ASP.NET applications, allowing dynamic file generation based on user inputs.
+**2. Can Aspose.Slides create PowerPoint files on the fly in a web application?**  
+Yes, it's possible by integrating Aspose.Slides with ASP.NET applications, allowing dynamic file generation based on user inputs.
 
-**3. Is there a limit to the number of slides I can add shapes to using this method?**
-- The main limitation is your system memory; however, Aspose.Slides efficiently manages resources, so you should be able to handle large presentations with proper coding practices.
+**3. Is there a limit to the number of slides I can add shapes to using this method?**  
+The main limitation is your system memory; however, Aspose.Slides efficiently manages resources, so you should be able to handle large presentations with proper coding practices.
 
-**4. How do I customize the appearance of added shapes?**
-- Use methods like `FillFormat` and `LineFormat` on shape objects to adjust colors, borders, and more.
+**4. How do I customize the appearance of added shapes?**  
+Use methods like `FillFormat` and `LineFormat` on shape objects to adjust colors, borders, and more.
 
-**5. What other shapes can I add using Aspose.Slides?**
-- In addition to ellipses, you can add rectangles, lines, text boxes, images, and various predefined or custom shapes.
+**5. What other shapes can I add using Aspose.Slides?**  
+In addition to ellipses, you can add rectangles, lines, text boxes, images, and various predefined or custom shapes.
 
 ## Resources
 

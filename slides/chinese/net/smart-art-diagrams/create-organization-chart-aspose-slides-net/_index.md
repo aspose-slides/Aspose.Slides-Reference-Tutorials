@@ -105,20 +105,21 @@ presentation.Save(outputDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Ppt
 为了进一步探索，请考虑深入研究更复杂的 SmartArt 布局并将其与其他系统或数据库集成。
 
 ## 常见问题解答部分
-**问题 1：我可以自定义组织结构图的颜色吗？**
-- 是的，Aspose.Slides 允许自定义节点样式，包括颜色。
 
-**问题 2：如何向组织结构图添加多个级别？**
-- 您可以添加更多节点并以编程方式定义父子关系。
+**我可以自定义组织结构图的颜色吗？**  
+是的，Aspose.Slides 允许自定义节点样式，包括颜色。
 
-**Q3：是否可以导出为 PPTX 以外的格式？**
-- 当然！探索不同的 `SaveFormat` PDF 或图像格式等选项。
+**如何向组织结构图添加多个级别？**  
+您可以添加更多节点并以编程方式定义父子关系。
 
-**Q4：如果我的组织结构经常发生变化怎么办？**
-- 通过与人力资源系统集成来自动更新，以实现实时数据获取。
+**是否可以导出为 PPTX 以外的格式？**  
+当然！探索不同的 `SaveFormat` PDF 或图像格式等选项。
 
-**Q5：如何解决SmartArt创作中的错误？**
-- 检查 Aspose.Slides [文档](https://reference.aspose.com/slides/net/) 以及提供故障排除技巧的论坛。
+**如果我的组织结构经常发生变化怎么办？**  
+通过与人力资源系统集成来自动更新，以实现实时数据获取。
+
+**如何解决SmartArt创作中的错误？**  
+检查 Aspose.Slides [文档](https://reference.aspose.com/slides/net/) 以及提供故障排除技巧的论坛。
 
 ## 资源
 如需了解更多详细信息，请浏览以下资源：

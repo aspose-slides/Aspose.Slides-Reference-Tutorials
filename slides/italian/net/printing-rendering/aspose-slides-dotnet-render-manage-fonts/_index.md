@@ -145,20 +145,20 @@ Come passo successivo, valuta la possibilità di esplorare altre funzionalità o
 
 ## Sezione FAQ
 
-**D1: Posso visualizzare le diapositive in formati diversi da PNG?**
-- Sì, puoi utilizzare vari formati di immagine come JPEG o BMP utilizzando `ImageFormat` classe.
+**D1: Posso visualizzare le diapositive in formati diversi da PNG?**  
+Sì, puoi utilizzare vari formati di immagine come JPEG o BMP utilizzando `ImageFormat` classe.
 
-**D2: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-- Ottimizzare eseguendo il rendering solo delle diapositive necessarie e gestendo attentamente l'utilizzo della memoria.
+**D2: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Ottimizzare eseguendo il rendering solo delle diapositive necessarie e gestendo attentamente l'utilizzo della memoria.
 
-**D3: È possibile incorporare font personalizzati nella mia presentazione?**
-- Assolutamente. Aspose.Slides ti consente di aggiungere nuovi font incorporati utilizzando `AddEmbeddedFont()` metodo.
+**D3: È possibile incorporare font personalizzati nella mia presentazione?**  
+Assolutamente. Aspose.Slides ti consente di aggiungere nuovi font incorporati utilizzando `AddEmbeddedFont()` metodo.
 
-**D4: Cosa devo fare se un font non è disponibile sul mio sistema?**
-- Utilizza la funzionalità di Aspose.Slides per incorporare e gestire i font direttamente nelle tue presentazioni.
+**D4: Cosa devo fare se un font non è disponibile sul mio sistema?**  
+Utilizza la funzionalità di Aspose.Slides per incorporare e gestire i font direttamente nelle tue presentazioni.
 
-**D5: Quanto dura la licenza di prova gratuita?**
-- La licenza temporanea in genere garantisce l'accesso completo per 30 giorni, lasciandoti tutto il tempo necessario per valutare il prodotto.
+**D5: Quanto dura la licenza di prova gratuita?**  
+La licenza temporanea in genere garantisce l'accesso completo per 30 giorni, lasciandoti tutto il tempo necessario per valutare il prodotto.
 
 ## Risorse
 Scopri di più su Aspose.Slides:

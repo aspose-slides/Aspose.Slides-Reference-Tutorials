@@ -147,20 +147,20 @@ Prêt à essayer ? Mettez ces techniques en pratique dans votre prochain projet
 
 ## Section FAQ
 
-**Q1 : Quel est le principal avantage de l’utilisation de bordures arrondies pour les graphiques ?**
-- Les bordures arrondies peuvent rendre les graphiques plus attrayants visuellement et professionnels.
+**Q1: Quel est le principal avantage de l’utilisation de bordures arrondies pour les graphiques ?**  
+Les bordures arrondies peuvent rendre les graphiques plus attrayants visuellement et professionnels.
 
-**Q2 : Ai-je besoin d’une version spéciale d’Aspose.Slides pour implémenter cette fonctionnalité ?**
-- Assurez-vous que vous utilisez la version 22.x ou ultérieure, car cela inclut le `HasRoundedCorners` propriété.
+**Q2: Ai-je besoin d’une version spéciale d’Aspose.Slides pour implémenter cette fonctionnalité ?**  
+Assurez-vous que vous utilisez la version 22.x ou ultérieure, car cela inclut le `HasRoundedCorners` propriété.
 
-**Q3 : Puis-je appliquer des bordures arrondies à tous les types de graphiques dans PowerPoint ?**
-- Ce didacticiel aborde spécifiquement les graphiques à colonnes groupées ; cependant, des méthodes similaires peuvent être adaptées à d’autres types de graphiques.
+**Q3: Puis-je appliquer des bordures arrondies à tous les types de graphiques dans PowerPoint ?**  
+Ce didacticiel aborde spécifiquement les graphiques à colonnes groupées ; cependant, des méthodes similaires peuvent être adaptées à d’autres types de graphiques.
 
-**Q4 : Comment obtenir une licence pour Aspose.Slides ?**
-- Visitez le [Page d'achat](https://purchase.aspose.com/buy) pour plus de détails sur les licences ou commencez par un essai gratuit pour évaluer les fonctionnalités.
+**Q4: Comment obtenir une licence pour Aspose.Slides ?**  
+Visitez le [Page d'achat](https://purchase.aspose.com/buy) pour plus de détails sur les licences ou commencez par un essai gratuit pour évaluer les fonctionnalités.
 
-**Q5 : Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**
-- Consultez la documentation officielle et les forums d’assistance liés dans la section Ressources ci-dessous.
+**Q5: Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**  
+Consultez la documentation officielle et les forums d’assistance liés dans la section Ressources ci-dessous.
 
 ## Ressources
 - **Documentation**: [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)

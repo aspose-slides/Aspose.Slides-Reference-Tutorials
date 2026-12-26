@@ -143,20 +143,20 @@ Nächste Schritte? Experimentieren Sie mit verschiedenen Audioeinstellungen und 
 
 ## FAQ-Bereich
 
-**Frage 1:** Wie füge ich einer einzelnen Folie mehrere Audiodateien hinzu?
-- Anruf `AddAudioFrameEmbedded` für jede Audiodatei, die Sie einbetten möchten, und passen Sie ihre Koordinaten entsprechend an.
+**Wie füge ich einer einzelnen Folie mehrere Audiodateien hinzu?**  
+Anruf `AddAudioFrameEmbedded` für jede Audiodatei, die Sie einbetten möchten, und passen Sie ihre Koordinaten entsprechend an.
 
-**Frage 2:** Kann ich mit Aspose.Slides .NET verschiedene Audioformate verwenden?
-- Ja, Aspose.Slides unterstützt verschiedene Audioformate. Überprüfen Sie die Dokumentation, um die Kompatibilität sicherzustellen.
+**Kann ich mit Aspose.Slides .NET verschiedene Audioformate verwenden?**  
+Ja, Aspose.Slides unterstützt verschiedene Audioformate. Überprüfen Sie die Dokumentation, um die Kompatibilität sicherzustellen.
 
-**Frage 3:** Was passiert, wenn meine Präsentation beim Abspielen von Audio abstürzt?
-- Überprüfen Sie, ob die Media Player-Einstellungen Ihres Systems kompatibel sind und stellen Sie sicher, dass ausreichend Ressourcen verfügbar sind.
+**Was passiert, wenn meine Präsentation beim Abspielen von Audio abstürzt?**  
+Überprüfen Sie, ob die Media Player-Einstellungen Ihres Systems kompatibel sind und stellen Sie sicher, dass ausreichend Ressourcen verfügbar sind.
 
-**Frage 4:** Wie aktualisiere ich einen vorhandenen Audiorahmen in einer Folie?
-- Zugriff auf die spezifischen `IAudioFrame` Objekt in Ihrer Foliensammlung und passen Sie dann dessen Eigenschaften nach Bedarf an.
+**Wie aktualisiere ich einen vorhandenen Audiorahmen in einer Folie?**  
+Zugriff auf die spezifischen `IAudioFrame` Objekt in Ihrer Foliensammlung und passen Sie dann dessen Eigenschaften nach Bedarf an.
 
-**F5:** Kann Aspose.Slides große Präsentationen mit vielen Multimedia-Elementen verarbeiten?
-- Ja, aber beachten Sie Leistungstipps und Ressourcenverwaltung für optimale Funktionalität.
+**Kann Aspose.Slides große Präsentationen mit vielen Multimedia-Elementen verarbeiten?**  
+Ja, aber beachten Sie Leistungstipps und Ressourcenverwaltung für optimale Funktionalität.
 
 ## Ressourcen
 

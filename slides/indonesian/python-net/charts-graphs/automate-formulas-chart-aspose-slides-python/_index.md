@@ -157,20 +157,20 @@ Jangan ragu untuk mempelajari lebih lanjut sumber daya dan dokumentasi tambahan 
 
 ## Bagian FAQ
 
-**1. Bagaimana cara memulai dengan Aspose.Slides Python?**
-- Instal menggunakan pip, dapatkan lisensi sementara untuk penggunaan uji coba, dan ikuti tutorial seperti ini.
+**1. Bagaimana cara memulai dengan Aspose.Slides Python?**  
+Instal menggunakan pip, dapatkan lisensi sementara untuk penggunaan uji coba, dan ikuti tutorial seperti ini.
 
-**2. Dapatkah saya mengatur rumus kompleks dalam sel data bagan?**
-- Ya, notasi standar dan R1C1 didukung untuk pembuatan rumus serbaguna.
+**2. Dapatkah saya mengatur rumus kompleks dalam sel data bagan?**  
+Ya, notasi standar dan R1C1 didukung untuk pembuatan rumus serbaguna.
 
-**3. Jenis grafik apa yang dapat memanfaatkan rumus ini?**
-- Aspose.Slides mendukung berbagai jenis bagan termasuk batang, kolom, pai, dll., yang memungkinkan kemungkinan aplikasi yang luas.
+**3. Jenis grafik apa yang dapat memanfaatkan rumus ini?**  
+Aspose.Slides mendukung berbagai jenis bagan termasuk batang, kolom, pai, dll., yang memungkinkan kemungkinan aplikasi yang luas.
 
-**4. Apakah ada batasan yang perlu saya ketahui saat menggunakan rumus pada slide?**
-- Perhatikan referensi rentang data dan pastikan mereka berada dalam kumpulan data bagan.
+**4. Apakah ada batasan yang perlu saya ketahui saat menggunakan rumus pada slide?**  
+Perhatikan referensi rentang data dan pastikan mereka berada dalam kumpulan data bagan.
 
-**5. Bagaimana cara memecahkan masalah perhitungan rumus yang tidak ditampilkan dengan benar?**
-- Periksa kembali sintaksis rumus, rentang data, dan pastikan semua pustaka yang diperlukan telah diinstal dan diimpor dengan benar.
+**5. Bagaimana cara memecahkan masalah perhitungan rumus yang tidak ditampilkan dengan benar?**  
+Periksa kembali sintaksis rumus, rentang data, dan pastikan semua pustaka yang diperlukan telah diinstal dan diimpor dengan benar.
 
 ## Sumber daya
 

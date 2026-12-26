@@ -143,20 +143,21 @@ pres.save(output_directory + "shapes_add_summary_zoom_frame.pptx", slides.export
 為了進一步探索 Aspose.Slides 的功能，請考慮深入了解其廣泛的文件或嘗試動畫和過渡等附加功能。
 
 ## 常見問題部分
-**問題1：如何安裝 Aspose.Slides for Python？**
-- **一個**： 使用 `pip install aspose.slides` 在你的終端中。
 
-**問題2：我可以使用這個庫進行批次簡報嗎？**
-- **一個**：是的，您可以使用循環和函數自動執行多個文件的任務。
+**如何安裝 Aspose.Slides for Python？**  
+**一個**： 使用 `pip install aspose.slides` 在你的終端中。
 
-**Q3：Aspose.Slides Python 的主要功能是什麼？**
-- **一個**：可自訂的幻燈片背景、部分組織、摘要縮放框架等。
+**我可以使用這個庫進行批次簡報嗎？**  
+**一個**：是的，您可以使用循環和函數自動執行多個文件的任務。
 
-**問題4：使用 Aspose.Slides 需要付費嗎？**
-- **一個**：您可以使用臨時許可證免費試用。根據您的需要，可選擇購買。
+**Aspose.Slides Python 的主要功能是什麼？**  
+**一個**：可自訂的幻燈片背景、部分組織、摘要縮放框架等。
 
-**Q5：如何申請臨時駕照？**
-- **一個**：訪問 [Aspose 臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
+**使用 Aspose.Slides 需要付費嗎？**  
+**一個**：您可以使用臨時許可證免費試用。根據您的需要，可選擇購買。
+
+**如何申請臨時駕照？**  
+**一個**：訪問 [Aspose 臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 請求一個。
 
 ## 資源
 - [Aspose.Slides Python文檔](https://reference.aspose.com/slides/python-net/)

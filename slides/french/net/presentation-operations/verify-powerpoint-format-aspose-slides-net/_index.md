@@ -140,20 +140,20 @@ Envisagez d'explorer d'autres fonctionnalités d'Aspose.Slides telles que l'édi
 
 ## Section FAQ
 
-**1. Quel est le principal avantage de vérifier le format de présentation sans chargement ?**
-- Il réduit l'utilisation des ressources en éliminant le besoin de charger des fichiers entiers, ce qui le rend plus rapide et plus efficace.
+**1. Quel est le principal avantage de vérifier le format de présentation sans chargement ?**  
+Il réduit l'utilisation des ressources en éliminant le besoin de charger des fichiers entiers, ce qui le rend plus rapide et plus efficace.
 
-**2. Puis-je vérifier d’autres formats que PPTX à l’aide d’Aspose.Slides ?**
-- Oui, Aspose.Slides prend en charge plusieurs formats, notamment PPT, PPS, ODP, etc.
+**2. Puis-je vérifier d’autres formats que PPTX à l’aide d’Aspose.Slides ?**  
+Oui, Aspose.Slides prend en charge plusieurs formats, notamment PPT, PPS, ODP, etc.
 
-**3. Comment gérer les formats de fichiers non pris en charge ?**
-- Si `GetPresentationInfo` retours `LoadFormat.Unknown`, le fichier n'est pas dans un format reconnu.
+**3. Comment gérer les formats de fichiers non pris en charge ?**  
+Si `GetPresentationInfo` retours `LoadFormat.Unknown`, le fichier n'est pas dans un format reconnu.
 
-**4. Aspose.Slides .NET est-il compatible avec toutes les versions de .NET Core et Framework ?**
-- Oui, il prend en charge différentes versions ; cependant, vérifiez toujours la compatibilité des fonctionnalités spécifiques que vous avez l'intention d'utiliser.
+**4. Aspose.Slides .NET est-il compatible avec toutes les versions de .NET Core et Framework ?**  
+Oui, il prend en charge différentes versions ; cependant, vérifiez toujours la compatibilité des fonctionnalités spécifiques que vous avez l'intention d'utiliser.
 
-**5. Puis-je automatiser ce processus dans une application Web ?**
-- Absolument, intégrez le code dans votre logique côté serveur pour valider automatiquement les fichiers téléchargés.
+**5. Puis-je automatiser ce processus dans une application Web ?**  
+Absolument, intégrez le code dans votre logique côté serveur pour valider automatiquement les fichiers téléchargés.
 
 ## Ressources
 - **Documentation**: Pour des références et des guides API détaillés, visitez [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

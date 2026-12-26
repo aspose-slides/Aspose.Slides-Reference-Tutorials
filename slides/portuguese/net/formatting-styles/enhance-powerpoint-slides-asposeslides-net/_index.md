@@ -145,20 +145,20 @@ Pronto para experimentar? Explore a documentação em [Documentação Aspose](ht
 
 ## Seção de perguntas frequentes
 
-**P1: Como instalo o Aspose.Slides em um sistema Linux?**
-- Use o .NET Core, que é compatível com várias plataformas. Siga os mesmos passos acima para adicionar o pacote.
+**Como instalo o Aspose.Slides em um sistema Linux?**  
+Use o .NET Core, que é compatível com várias plataformas. Siga os mesmos passos acima para adicionar o pacote.
 
-**P2: Posso formatar outras formas usando o Aspose.Slides?**
-- Sim, você pode aplicar formatação a várias formas além de molduras de imagem usando os métodos Aspose.Slides.
+**Posso formatar outras formas usando o Aspose.Slides?**  
+Sim, você pode aplicar formatação a várias formas além de molduras de imagem usando os métodos Aspose.Slides.
 
-**T3: Existe uma maneira de automatizar a criação de slides em massa?**
-- Com certeza. Use loops e defina propriedades programadas para cada slide para automatizar o processo.
+**Existe uma maneira de automatizar a criação de slides em massa?**  
+Com certeza. Use loops e defina propriedades programadas para cada slide para automatizar o processo.
 
-**P4: E se meu arquivo de imagem não estiver carregando corretamente?**
-- Verifique se o caminho da imagem está correto e se o formato do arquivo é compatível com o PowerPoint.
+**E se meu arquivo de imagem não estiver carregando corretamente?**  
+Verifique se o caminho da imagem está correto e se o formato do arquivo é compatível com o PowerPoint.
 
-**P5: Posso aplicar diferentes ângulos de rotação dinamicamente com base no conteúdo?**
-- Sim, você pode definir lógica condicional em seu código para ajustar o ângulo de rotação de acordo com critérios específicos.
+**Posso aplicar diferentes ângulos de rotação dinamicamente com base no conteúdo?**  
+Sim, você pode definir lógica condicional em seu código para ajustar o ângulo de rotação de acordo com critérios específicos.
 
 ## Recursos
 Para mais aprendizado e suporte:

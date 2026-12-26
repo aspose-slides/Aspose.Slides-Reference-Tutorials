@@ -116,20 +116,21 @@ p.Save(outputDirectory + "Saved.pptx");
 准备好进一步了解了吗？探索 Aspose.Slides 的更多高级功能，并尝试不同的图像格式。
 
 ## 常见问题解答部分
-**1. 我可以免费使用 Aspose.Slides 吗？**
-- 您可以从免费试用开始，但考虑购买许可证以获得完整功能。
 
-**2. 如何高效地处理大型演示文稿？**
-- 在将图像添加到演示文稿之前对其进行优化并有效地管理资源。
+**1. 我可以免费使用 Aspose.Slides 吗？**  
+您可以从免费试用开始，但考虑购买许可证以获得完整功能。
 
-**3. 如果我的.emz文件无法正确显示怎么办？**
-- 检查文件路径并确保其未损坏。另外，请验证 Aspose.Slides 是否为最新版本。
+**2. 如何高效地处理大型演示文稿？**  
+在将图像添加到演示文稿之前对其进行优化并有效地管理资源。
 
-**4. 我可以使用 Aspose.Slides 添加其他图像格式吗？**
-- 是的，Aspose.Slides 支持各种图像格式，包括 PNG、JPEG、BMP 等。
+**3. 如果我的.emz文件无法正确显示怎么办？**  
+检查文件路径并确保其未损坏。另外，请验证 Aspose.Slides 是否为最新版本。
 
-**5. 如果我遇到问题，如何获得支持？**
-- 访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
+**4. 我可以使用 Aspose.Slides 添加其他图像格式吗？**  
+是的，Aspose.Slides 支持各种图像格式，包括 PNG、JPEG、BMP 等。
+
+**5. 如果我遇到问题，如何获得支持？**  
+访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
 
 ## 资源
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/net/)

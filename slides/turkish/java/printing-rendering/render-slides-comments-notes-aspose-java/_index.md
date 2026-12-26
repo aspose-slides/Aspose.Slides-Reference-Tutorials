@@ -112,16 +112,22 @@ Aspose.Slides ile çalışırken:
 Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak slaytları notlar ve yorumlarla nasıl oluşturacağınızı öğrendiniz. Bu özellik, geri bildirimleri doğrudan slaytlarda görselleştirme yeteneğinizi geliştirerek inceleme sürecini kolaylaştırır.
 Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için farklı düzen yapılandırmalarını denemeyi veya bu render'ları daha büyük iş akışlarına entegre etmeyi düşünün.
 ## SSS Bölümü
-**S1: Java için Aspose.Slides nedir?**
-- C1: Java'da PowerPoint sunumlarını programlı olarak oluşturmanızı ve düzenlemenizi sağlayan bir kütüphanedir.
-**S2: Slayt oluşturmamda yorumların rengini nasıl değiştirebilirim?**
-- A2: Kullanım `notesOptions.setCommentsAreaColor(Color.RED);` İstediğiniz rengi ayarlamak için.
-**S3: Tüm slaytları aynı anda görüntüleyebilir miyim?**
-- C3: Evet, her slaytta döngüye girebilir ve yukarıda gösterildiği gibi benzer bir işleme mantığı uygulayabilirsiniz.
-**S4: Yorum alanım çok genişse ne olur?**
-- A4: Genişliği ayarlamak için şunu kullanın: `notesOptions.setCommentsAreaWidth(200);` İstediğiniz boyuta göre.
-**S5: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-- A5: Kaynaklarınızı aşağıdakilerle elden çıkardığınızdan emin olun: `pres.dispose();` ve Java'da verimli veri işleme uygulamalarını kullanın.
+
+**S1: Java için Aspose.Slides nedir?**  
+Java'da PowerPoint sunumlarını programlı olarak oluşturmanızı ve düzenlemenizi sağlayan bir kütüphanedir.
+
+**S2: Slayt oluşturmamda yorumların rengini nasıl değiştirebilirim?**  
+Kullanım `notesOptions.setCommentsAreaColor(Color.RED);` İstediğiniz rengi ayarlamak için.
+
+**S3: Tüm slaytları aynı anda görüntüleyebilir miyim?**  
+Evet, her slaytta döngüye girebilir ve yukarıda gösterildiği gibi benzer bir işleme mantığı uygulayabilirsiniz.
+
+**S4: Yorum alanım çok genişse ne olur?**  
+Genişliği ayarlamak için şunu kullanın: `notesOptions.setCommentsAreaWidth(200);` İstediğiniz boyuta göre.
+
+**S5: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kaynaklarınızı aşağıdakilerle elden çıkardığınızdan emin olun: `pres.dispose();` ve Java'da verimli veri işleme uygulamalarını kullanın.
+
 ## Kaynaklar
 - **Belgeler:** Daha fazlasını keşfedin [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **İndirmek:** En son sürümü şu adresten edinin: [Aspose.Slides İndirmeleri](https://releases.aspose.com/slides/java/).

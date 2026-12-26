@@ -171,20 +171,20 @@ Vous avez appris à créer des puces à plusieurs niveaux dans une présentation
 
 ## Section FAQ
 
-**Q1 : Quel est le nombre maximal de niveaux de puces pris en charge ?**
-- Aspose.Slides permet plusieurs niveaux d'imbrication ; cependant, la clarté visuelle doit guider le nombre de niveaux que vous utilisez dans la pratique.
+**Q1: Quel est le nombre maximal de niveaux de puces pris en charge ?**  
+Aspose.Slides permet plusieurs niveaux d'imbrication ; cependant, la clarté visuelle doit guider le nombre de niveaux que vous utilisez dans la pratique.
 
-**Q2 : Puis-je personnaliser les couleurs et les formes des balles ?**
-- Oui, vous pouvez définir à la fois la couleur et la forme des puces à l’aide de diverses propriétés disponibles dans Aspose.Slides.
+**Q2: Puis-je personnaliser les couleurs et les formes des balles ?**  
+Oui, vous pouvez définir à la fois la couleur et la forme des puces à l’aide de diverses propriétés disponibles dans Aspose.Slides.
 
-**Q3 : Comment gérer efficacement les présentations volumineuses ?**
-- Utilisez des pratiques efficaces en termes de mémoire, comme la suppression des ressources inutilisées et la structuration de votre code pour minimiser l’utilisation des ressources.
+**Q3: Comment gérer efficacement les présentations volumineuses ?**  
+Utilisez des pratiques efficaces en termes de mémoire, comme la suppression des ressources inutilisées et la structuration de votre code pour minimiser l’utilisation des ressources.
 
-**Q4 : Est-il possible d’intégrer Aspose.Slides avec d’autres bibliothèques Python ?**
-- Oui, vous pouvez le combiner avec des bibliothèques telles que Pandas pour la génération de diapositives pilotées par les données ou Matplotlib pour les visualisations.
+**Q4: Est-il possible d’intégrer Aspose.Slides avec d’autres bibliothèques Python ?**  
+Oui, vous pouvez le combiner avec des bibliothèques telles que Pandas pour la génération de diapositives pilotées par les données ou Matplotlib pour les visualisations.
 
-**Q5 : Où puis-je trouver plus d’exemples de fonctionnalités avancées dans Aspose.Slides ?**
-- Vérifiez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/) et explorez les forums communautaires pour obtenir des informations auprès d'autres utilisateurs.
+**Q5: Où puis-je trouver plus d’exemples de fonctionnalités avancées dans Aspose.Slides ?**  
+Vérifiez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/) et explorez les forums communautaires pour obtenir des informations auprès d'autres utilisateurs.
 
 ## Ressources
 

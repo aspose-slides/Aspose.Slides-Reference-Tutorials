@@ -184,20 +184,20 @@ presentation.save(outputDir + "/Adding Picture Frame with Relative Scale_out.ppt
 
 ## 常見問題部分
 
-**問題1：什麼是 Aspose.Slides for Java？**
-- **一個**：它是一個允許您使用 Java 以程式設計方式建立、修改和保存簡報的程式庫。
+**什麼是 Aspose.Slides for Java？**  
+**一個**：它是一個允許您使用 Java 以程式設計方式建立、修改和保存簡報的程式庫。
 
-**問題2：如何使用 Maven 安裝 Aspose.Slides？**
-- **一個**：在您的 `pom.xml` 文件如上所示。
+**如何使用 Maven 安裝 Aspose.Slides？**  
+**一個**：在您的 `pom.xml` 文件如上所示。
 
-**問題3：我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-- **一個**：是的，Aspose 提供 .NET、C++ 等函式庫。檢查他們的 [文件](https://reference.aspose.com/) 了解詳情。
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+**一個**：是的，Aspose 提供 .NET、C++ 等函式庫。檢查他們的 [文件](https://reference.aspose.com/) 了解詳情。
 
-**Q4：如何有效率地處理大型簡報？**
-- **一個**：透過有效管理資源和使用高效的資料結構來優化您的程式碼。
+**如何有效率地處理大型簡報？**  
+**一個**：透過有效管理資源和使用高效的資料結構來優化您的程式碼。
 
-**Q5：Aspose.Slides 有免費版本嗎？**
-- **一個**：是的，你可以從 [免費試用](https://releases.aspose.com/slides/java/) 來測試其功能。
+**Aspose.Slides 有免費版本嗎？**  
+**一個**：是的，你可以從 [免費試用](https://releases.aspose.com/slides/java/) 來測試其功能。
 
 ## 資源
 

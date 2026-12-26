@@ -136,20 +136,21 @@ Vous avez maintenant ajouté un graphique TreeMap à votre présentation avec As
 Prêt à passer à l'étape suivante ? Essayez cette solution dans vos projets et constatez la différence !
 
 ## Section FAQ
-**Q1 : Comment puis-je m'assurer que mon graphique TreeMap est visuellement attrayant ?**
-- Personnalisez les couleurs et les polices à l'aide des options de style d'Aspose.Slides.
 
-**Q2 : Puis-je ajouter plusieurs graphiques dans une seule présentation ?**
-- Oui, vous pouvez ajouter autant de graphiques que nécessaire en répétant les étapes pour chaque nouvelle diapositive ou section.
+**Q1: Comment puis-je m'assurer que mon graphique TreeMap est visuellement attrayant ?**  
+Personnalisez les couleurs et les polices à l'aide des options de style d'Aspose.Slides.
 
-**Q3 : Que se passe-t-il si mes données dépassent les limites du graphique ?**
-- Envisagez de diviser les données sur plusieurs graphiques ou de résumer des ensembles de données complexes.
+**Q2: Puis-je ajouter plusieurs graphiques dans une seule présentation ?**  
+Oui, vous pouvez ajouter autant de graphiques que nécessaire en répétant les étapes pour chaque nouvelle diapositive ou section.
 
-**Q4 : Existe-t-il une prise en charge des fonctionnalités interactives dans les graphiques TreeMap ?**
-- Aspose.Slides se concentre sur la création de présentations ; l'interactivité est limitée mais peut être améliorée avec des outils externes.
+**Q3: Que se passe-t-il si mes données dépassent les limites du graphique ?**  
+Envisagez de diviser les données sur plusieurs graphiques ou de résumer des ensembles de données complexes.
 
-**Q5 : Comment gérer les erreurs lors de la mise en œuvre ?**
-- Consultez la documentation Aspose.Slides et les forums communautaires pour obtenir des conseils de dépannage.
+**Q4: Existe-t-il une prise en charge des fonctionnalités interactives dans les graphiques TreeMap ?**  
+Aspose.Slides se concentre sur la création de présentations ; l'interactivité est limitée mais peut être améliorée avec des outils externes.
+
+**Q5: Comment gérer les erreurs lors de la mise en œuvre ?**  
+Consultez la documentation Aspose.Slides et les forums communautaires pour obtenir des conseils de dépannage.
 
 ## Ressources
 Pour plus de lectures et de ressources, explorez :

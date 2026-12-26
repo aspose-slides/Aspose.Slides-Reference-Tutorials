@@ -129,20 +129,21 @@ Selamat! Anda telah berhasil mempelajari cara mengekstrak informasi gaya teks da
 Siap untuk mencobanya? Terapkan solusinya di proyek Anda berikutnya dan rasakan manajemen presentasi yang lebih mudah!
 
 ## Bagian FAQ
-**Q1: Bisakah saya mengekstrak gaya teks dari slide lain selain yang pertama?**
-- Ya, sesuaikan indeks slide di `pres.slides[0]` untuk menargetkan slide yang berbeda.
 
-**Q2: Bagaimana cara menangani presentasi tanpa bentuk pada slide?**
-- Sertakan pemeriksaan sebelum mengakses bentuk untuk menghindari kesalahan jika slide tidak memiliki bentuk.
+**Q1: Bisakah saya mengekstrak gaya teks dari slide lain selain yang pertama?**  
+Ya, sesuaikan indeks slide di `pres.slides[0]` untuk menargetkan slide yang berbeda.
 
-**Q3: Bagaimana jika format presentasi saya tidak didukung?**
-- Aspose.Slides mendukung berbagai format; pastikan berkas Anda mematuhi standar ini.
+**Q2: Bagaimana cara menangani presentasi tanpa bentuk pada slide?**  
+Sertakan pemeriksaan sebelum mengakses bentuk untuk menghindari kesalahan jika slide tidak memiliki bentuk.
 
-**Q4: Bisakah ekstraksi gaya teks diotomatisasi untuk beberapa file?**
-- Ya, terapkan pemrosesan batch dalam satu lingkaran untuk menangani beberapa presentasi secara efisien.
+**Q3: Bagaimana jika format presentasi saya tidak didukung?**  
+Aspose.Slides mendukung berbagai format; pastikan berkas Anda mematuhi standar ini.
 
-**Q5: Apakah ada batasan jumlah slide atau gaya yang dapat saya proses?**
-- Tidak ada batasan khusus, tetapi kinerjanya bergantung pada sumber daya sistem dan kompleksitas presentasi.
+**Q4: Bisakah ekstraksi gaya teks diotomatisasi untuk beberapa file?**  
+Ya, terapkan pemrosesan batch dalam satu lingkaran untuk menangani beberapa presentasi secara efisien.
+
+**Q5: Apakah ada batasan jumlah slide atau gaya yang dapat saya proses?**  
+Tidak ada batasan khusus, tetapi kinerjanya bergantung pada sumber daya sistem dan kompleksitas presentasi.
 
 ## Sumber daya
 Untuk informasi lebih rinci dan sumber daya tambahan:

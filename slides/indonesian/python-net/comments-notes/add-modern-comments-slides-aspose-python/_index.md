@@ -142,20 +142,20 @@ Jelajahi fitur tambahan Aspose.Slides, seperti menambahkan elemen multimedia ata
 
 ## Bagian FAQ
 
-**Pertanyaan 1:** Bagaimana cara menginstal Aspose.Slides untuk Python?
-- **A:** Menggunakan `pip install aspose.slides` di antarmuka baris perintah Anda.
+**Pertanyaan 1: Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Menggunakan `pip install aspose.slides` di antarmuka baris perintah Anda.
 
-**Pertanyaan 2:** Bisakah komentar ditambahkan ke slide mana pun?
-- **A:** Ya, Anda dapat menentukan slide target berdasarkan indeksnya.
+**Pertanyaan 2: Bisakah komentar ditambahkan ke slide mana pun?**  
+Ya, Anda dapat menentukan slide target berdasarkan indeksnya.
 
-**Pertanyaan 3:** Apakah ada batasan jumlah komentar?
-- **A:** Tidak ada batasan yang tegas, tetapi pertimbangkan implikasi kinerja dengan angka yang sangat besar.
+**Pertanyaan 3: Apakah ada batasan jumlah komentar?**  
+Tidak ada batasan yang tegas, tetapi pertimbangkan implikasi kinerja dengan angka yang sangat besar.
 
-**Pertanyaan 4:** Bagaimana cara menangani kesalahan saat menambahkan komentar?
-- **A:** Pastikan semua parameter ditetapkan dengan benar dan periksa indeks slide yang valid.
+**Pertanyaan 4: Bagaimana cara menangani kesalahan saat menambahkan komentar?**  
+Pastikan semua parameter ditetapkan dengan benar dan periksa indeks slide yang valid.
 
-**Pertanyaan 5:** Bisakah saya mengubah posisi komentar secara dinamis?
-- **A:** Ya, sesuaikan `PointF` parameter untuk memposisikan ulang komentar sesuai kebutuhan.
+**Pertanyaan 5: Bisakah saya mengubah posisi komentar secara dinamis?**  
+Ya, sesuaikan `PointF` parameter untuk memposisikan ulang komentar sesuai kebutuhan.
 
 ## Sumber daya
 

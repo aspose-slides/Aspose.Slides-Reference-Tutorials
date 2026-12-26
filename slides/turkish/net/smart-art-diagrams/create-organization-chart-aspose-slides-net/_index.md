@@ -105,20 +105,21 @@ Artık Aspose.Slides for .NET ile temel bir organizasyon şeması oluşturmayı 
 Daha detaylı araştırma için daha karmaşık SmartArt düzenlerini incelemeyi ve bunları diğer sistemlerle veya veritabanlarıyla entegre etmeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-**S1: Organizasyon şemamın renklerini özelleştirebilir miyim?**
-- Evet, Aspose.Slides renkler de dahil olmak üzere düğüm stillerinin özelleştirilmesine olanak tanır.
 
-**S2: Organizasyon şemama birden fazla seviye nasıl ekleyebilirim?**
-- Daha fazla düğüm ekleyebilir ve ebeveyn-çocuk ilişkilerini programatik olarak tanımlayabilirsiniz.
+**S1: Organizasyon şemamın renklerini özelleştirebilir miyim?**  
+Evet, Aspose.Slides renkler de dahil olmak üzere düğüm stillerinin özelleştirilmesine olanak tanır.
 
-**S3: PPTX dışındaki formatlara da aktarma yapmak mümkün müdür?**
-- Kesinlikle! Farklı keşfedin `SaveFormat` PDF veya resim formatı gibi seçenekler.
+**S2: Organizasyon şemama birden fazla seviye nasıl ekleyebilirim?**  
+Daha fazla düğüm ekleyebilir ve ebeveyn-çocuk ilişkilerini programatik olarak tanımlayabilirsiniz.
 
-**S4: Organizasyon yapım sıklıkla değişirse ne olur?**
-- Gerçek zamanlı veri alımı için İK sistemleriyle entegre olarak güncellemeleri otomatikleştirin.
+**S3: PPTX dışındaki formatlara da aktarma yapmak mümkün müdür?**  
+Kesinlikle! Farklı keşfedin `SaveFormat` PDF veya resim formatı gibi seçenekler.
 
-**S5: SmartArt oluşturma sürecinde oluşan hataları nasıl giderebilirim?**
-- Aspose.Slides'ı kontrol edin [belgeleme](https://reference.aspose.com/slides/net/) ve sorun giderme ipuçları için forumlar.
+**S4: Organizasyon yapım sıklıkla değişirse ne olur?**  
+Gerçek zamanlı veri alımı için İK sistemleriyle entegre olarak güncellemeleri otomatikleştirin.
+
+**S5: SmartArt oluşturma sürecinde oluşan hataları nasıl giderebilirim?**  
+Aspose.Slides'ı kontrol edin [belgeleme](https://reference.aspose.com/slides/net/) ve sorun giderme ipuçları için forumlar.
 
 ## Kaynaklar
 Daha detaylı bilgi için şu kaynakları inceleyin:

@@ -143,20 +143,20 @@ Langkah selanjutnya? Bereksperimenlah dengan berbagai pengaturan audio dan integ
 
 ## Bagian FAQ
 
-**Pertanyaan 1:** Bagaimana cara menambahkan beberapa berkas audio ke satu slide?
-- Panggilan `AddAudioFrameEmbedded` untuk setiap berkas audio yang ingin disematkan, sesuaikan koordinatnya.
+**Pertanyaan 1: Bagaimana cara menambahkan beberapa berkas audio ke satu slide?**  
+Panggilan `AddAudioFrameEmbedded` untuk setiap berkas audio yang ingin disematkan, sesuaikan koordinatnya.
 
-**Pertanyaan 2:** Bisakah saya menggunakan format audio yang berbeda dengan Aspose.Slides .NET?
-- Ya, Aspose.Slides mendukung berbagai format audio. Pastikan kompatibilitas dengan memeriksa dokumentasi.
+**Pertanyaan 2: Bisakah saya menggunakan format audio yang berbeda dengan Aspose.Slides .NET?**  
+Ya, Aspose.Slides mendukung berbagai format audio. Pastikan kompatibilitas dengan memeriksa dokumentasi.
 
-**Pertanyaan 3:** Bagaimana jika presentasi saya terhenti saat memutar audio?
-- Verifikasi apakah pengaturan pemutar media sistem Anda kompatibel dan pastikan sumber daya yang tersedia cukup.
+**Pertanyaan 3: Bagaimana jika presentasi saya terhenti saat memutar audio?**  
+Verifikasi apakah pengaturan pemutar media sistem Anda kompatibel dan pastikan sumber daya yang tersedia cukup.
 
-**Pertanyaan 4:** Bagaimana cara memperbarui bingkai audio yang ada dalam slide?
-- Akses spesifik `IAudioFrame` objek dalam koleksi slide Anda, lalu sesuaikan propertinya sesuai kebutuhan.
+**Pertanyaan 4: Bagaimana cara memperbarui bingkai audio yang ada dalam slide?**  
+Akses spesifik `IAudioFrame` objek dalam koleksi slide Anda, lalu sesuaikan propertinya sesuai kebutuhan.
 
-**Pertanyaan 5:** Bisakah Aspose.Slides menangani presentasi besar dengan banyak elemen multimedia?
-- Ya, tetapi pertimbangkan kiat kinerja dan manajemen sumber daya untuk fungsionalitas yang optimal.
+**Pertanyaan 5: Bisakah Aspose.Slides menangani presentasi besar dengan banyak elemen multimedia?**  
+Ya, tetapi pertimbangkan kiat kinerja dan manajemen sumber daya untuk fungsionalitas yang optimal.
 
 ## Sumber daya
 

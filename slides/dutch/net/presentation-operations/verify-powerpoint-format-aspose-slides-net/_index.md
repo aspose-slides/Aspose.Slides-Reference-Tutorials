@@ -140,20 +140,20 @@ Overweeg om andere functies van Aspose.Slides te verkennen, zoals het bewerken e
 
 ## FAQ-sectie
 
-**1. Wat is het belangrijkste voordeel van het controleren van het presentatieformaat zonder te laden?**
-- Het vermindert het resourceverbruik doordat het niet meer nodig is om hele bestanden te laden, waardoor het sneller en efficiënter verloopt.
+**1. Wat is het belangrijkste voordeel van het controleren van het presentatieformaat zonder te laden?**  
+Het vermindert het resourceverbruik doordat het niet meer nodig is om hele bestanden te laden, waardoor het sneller en efficiënter verloopt.
 
-**2. Kan ik met Aspose.Slides ook andere formaten dan PPTX controleren?**
-- Ja, Aspose.Slides ondersteunt meerdere formaten, waaronder PPT, PPS, ODP, etc.
+**2. Kan ik met Aspose.Slides ook andere formaten dan PPTX controleren?**  
+Ja, Aspose.Slides ondersteunt meerdere formaten, waaronder PPT, PPS, ODP, etc.
 
-**3. Hoe ga ik om met niet-ondersteunde bestandsformaten?**
-- Als `GetPresentationInfo` retouren `LoadFormat.Unknown`, het bestand heeft geen herkend formaat.
+**3. Hoe ga ik om met niet-ondersteunde bestandsformaten?**  
+Als `GetPresentationInfo` retouren `LoadFormat.Unknown`, het bestand heeft geen herkend formaat.
 
-**4. Is Aspose.Slides .NET compatibel met alle versies van .NET Core en Framework?**
-- Ja, er worden verschillende versies ondersteund. Controleer echter altijd de compatibiliteit voor de specifieke functies die u wilt gebruiken.
+**4. Is Aspose.Slides .NET compatibel met alle versies van .NET Core en Framework?**  
+Ja, er worden verschillende versies ondersteund. Controleer echter altijd de compatibiliteit voor de specifieke functies die u wilt gebruiken.
 
-**5. Kan ik dit proces automatiseren in een webapplicatie?**
-- Absoluut, integreer de code in uw server-side logica om geüploade bestanden automatisch te valideren.
+**5. Kan ik dit proces automatiseren in een webapplicatie?**  
+Absoluut, integreer de code in uw server-side logica om geüploade bestanden automatisch te valideren.
 
 ## Bronnen
 - **Documentatie**: Voor gedetailleerde API-referenties en handleidingen, bezoek [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/).

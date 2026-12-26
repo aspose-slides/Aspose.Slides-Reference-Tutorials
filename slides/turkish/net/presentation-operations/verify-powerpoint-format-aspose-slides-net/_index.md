@@ -140,20 +140,20 @@ Uygulamanızın işlevselliğini daha da artırmak için sunumları düzenleme v
 
 ## SSS Bölümü
 
-**1. Yüklemeden sunum formatını doğrulamanın temel faydası nedir?**
-- Tüm dosyaların yüklenmesine gerek kalmadığı için kaynak kullanımını azaltır, daha hızlı ve verimli hale getirir.
+**1. Yüklemeden sunum formatını doğrulamanın temel faydası nedir?**  
+Tüm dosyaların yüklenmesine gerek kalmadığı için kaynak kullanımını azaltır, daha hızlı ve verimli hale getirir.
 
-**2. Aspose.Slides kullanarak PPTX dışındaki formatları kontrol edebilir miyim?**
-- Evet, Aspose.Slides PPT, PPS, ODP vb. dahil olmak üzere birden fazla formatı destekler.
+**2. Aspose.Slides kullanarak PPTX dışındaki formatları kontrol edebilir miyim?**  
+Evet, Aspose.Slides PPT, PPS, ODP vb. dahil olmak üzere birden fazla formatı destekler.
 
-**3. Desteklenmeyen dosya formatlarını nasıl idare edebilirim?**
-- Eğer `GetPresentationInfo` döner `LoadFormat.Unknown`, dosya tanınan bir formatta değil.
+**3. Desteklenmeyen dosya formatlarını nasıl idare edebilirim?**  
+Eğer `GetPresentationInfo` döner `LoadFormat.Unknown`, dosya tanınan bir formatta değil.
 
-**4. Aspose.Slides .NET, .NET Core ve Framework'ün tüm sürümleriyle uyumlu mudur?**
-- Evet, çeşitli sürümleri destekliyor; ancak kullanmayı düşündüğünüz belirli özellikler için uyumluluğu her zaman kontrol edin.
+**4. Aspose.Slides .NET, .NET Core ve Framework'ün tüm sürümleriyle uyumlu mudur?**  
+Evet, çeşitli sürümleri destekliyor; ancak kullanmayı düşündüğünüz belirli özellikler için uyumluluğu her zaman kontrol edin.
 
-**5. Bu süreci bir web uygulamasında otomatikleştirebilir miyim?**
-- Kesinlikle, yüklenen dosyaları otomatik olarak doğrulamak için kodu sunucu tarafındaki mantığınıza entegre edin.
+**5. Bu süreci bir web uygulamasında otomatikleştirebilir miyim?**  
+Kesinlikle, yüklenen dosyaları otomatik olarak doğrulamak için kodu sunucu tarafındaki mantığınıza entegre edin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API referansları ve kılavuzları için şu adresi ziyaret edin: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/).

@@ -171,20 +171,20 @@ Du har lärt dig hur du skapar punktlistor i flera nivåer i en presentation med
 
 ## FAQ-sektion
 
-**F1: Vilket är det maximala antalet punktnivåer som stöds?**
-- Aspose.Slides tillåter flera kapslingsnivåer; visuell tydlighet bör dock vägleda hur många du använder i praktiken.
+**F1: Vilket är det maximala antalet punktnivåer som stöds?**  
+Aspose.Slides tillåter flera kapslingsnivåer; visuell tydlighet bör dock vägleda hur många du använder i praktiken.
 
-**F2: Kan jag anpassa kulornas färger och former?**
-- Ja, du kan ställa in både färg och form för punkter med hjälp av olika egenskaper som finns i Aspose.Slides.
+**F2: Kan jag anpassa kulornas färger och former?**  
+Ja, du kan ställa in både färg och form för punkter med hjälp av olika egenskaper som finns i Aspose.Slides.
 
-**F3: Hur hanterar jag stora presentationer effektivt?**
-- Använd minneseffektiva metoder som att rensa oanvända resurser och strukturera din kod för att minimera resursanvändningen.
+**F3: Hur hanterar jag stora presentationer effektivt?**  
+Använd minneseffektiva metoder som att rensa oanvända resurser och strukturera din kod för att minimera resursanvändningen.
 
-**F4: Är det möjligt att integrera Aspose.Slides med andra Python-bibliotek?**
-- Ja, du kan kombinera det med bibliotek som Pandas för datadriven bildgenerering eller Matplotlib för visualiseringar.
+**F4: Är det möjligt att integrera Aspose.Slides med andra Python-bibliotek?**  
+Ja, du kan kombinera det med bibliotek som Pandas för datadriven bildgenerering eller Matplotlib för visualiseringar.
 
-**F5: Var kan jag hitta fler exempel på avancerade funktioner i Aspose.Slides?**
-- Kontrollera [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/) och utforska communityforum för insikter från andra användare.
+**F5: Var kan jag hitta fler exempel på avancerade funktioner i Aspose.Slides?**  
+Kontrollera [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/) och utforska communityforum för insikter från andra användare.
 
 ## Resurser
 

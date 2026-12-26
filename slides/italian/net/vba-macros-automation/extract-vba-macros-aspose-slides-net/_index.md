@@ -145,20 +145,20 @@ Ora hai imparato a estrarre e gestire macro VBA utilizzando Aspose.Slides per .N
 
 ## Sezione FAQ
 
-**D1: Posso estrarre le macro VBA dalle presentazioni senza salvarle?**
-- **UN**: Sì, è possibile lavorare con le presentazioni direttamente nella memoria utilizzando i flussi.
+**D1: Posso estrarre le macro VBA dalle presentazioni senza salvarle?**  
+**UN**: Sì, è possibile lavorare con le presentazioni direttamente nella memoria utilizzando i flussi.
 
-**D2: Cosa succede se la mia presentazione non contiene moduli VBA?**
-- **UN**: Il codice salterà semplicemente l'elaborazione poiché `pres.VbaProject` sarebbe nullo.
+**D2: Cosa succede se la mia presentazione non contiene moduli VBA?**  
+**UN**: Il codice salterà semplicemente l'elaborazione poiché `pres.VbaProject` sarebbe nullo.
 
-**D3: Come posso gestire i file PowerPoint crittografati contenenti macro?**
-- **UN**Utilizza le funzionalità di decrittazione di Aspose.Slides per sbloccare il file prima dell'estrazione.
+**D3: Come posso gestire i file PowerPoint crittografati contenenti macro?**  
+**UN**Utilizza le funzionalità di decrittazione di Aspose.Slides per sbloccare il file prima dell'estrazione.
 
-**D4: Esiste un limite al numero di macro che posso estrarre in una volta?**
-- **UN**: Non esiste un limite intrinseco, ma le prestazioni possono variare con raccolte di macro molto grandi.
+**D4: Esiste un limite al numero di macro che posso estrarre in una volta?**  
+**UN**: Non esiste un limite intrinseco, ma le prestazioni possono variare con raccolte di macro molto grandi.
 
-**D5: Quali sono alcuni errori comuni durante l'estrazione delle macro VBA?**
-- **UN**: Tra i problemi più comuni ci sono percorsi di file errati e riferimenti Aspose.Slides mancanti.
+**D5: Quali sono alcuni errori comuni durante l'estrazione delle macro VBA?**  
+**UN**: Tra i problemi più comuni ci sono percorsi di file errati e riferimenti Aspose.Slides mancanti.
 
 ## Risorse
 

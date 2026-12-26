@@ -164,20 +164,20 @@ Découvrez les autres fonctionnalités d'Aspose.Slides pour personnaliser et aut
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Slides sans licence ?**
-- A1 : Oui, mais avec des limitations de fonctionnalités pendant la période d’essai.
+**Q1: Puis-je utiliser Aspose.Slides sans licence ?**  
+Oui, mais avec des limitations de fonctionnalités pendant la période d’essai.
 
-**Q2 : Comment mettre à jour la couleur d'un lien hypertexte existant ?**
-- Q2 : Récupérez la forme et la portion, puis ajustez `PortionFormat.FillFormat.SolidFillColor.Color`.
+**Q2: Comment mettre à jour la couleur d'un lien hypertexte existant ?**  
+Récupérez la forme et la portion, puis ajustez `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**Q3 : Est-il possible d’appliquer différentes couleurs à plusieurs hyperliens dans une diapositive ?**
-- A3 : Absolument ! Répétez simplement le processus pour chaque lien hypertexte avec les paramètres de couleur souhaités.
+**Q3: Est-il possible d’appliquer différentes couleurs à plusieurs hyperliens dans une diapositive ?**  
+Absolument ! Répétez simplement le processus pour chaque lien hypertexte avec les paramètres de couleur souhaités.
 
-**Q4 : Quels sont les problèmes courants lors de la définition des couleurs des hyperliens ?**
-- A4 : Les problèmes courants incluent des paramètres de propriété incorrects ou l’absence de spécification `ColorSource` correctement.
+**Q4: Quels sont les problèmes courants lors de la définition des couleurs des hyperliens ?**  
+Les problèmes courants incluent des paramètres de propriété incorrects ou l’absence de spécification `ColorSource` correctement.
 
-**Q5 : Comment puis-je garantir que ma présentation reste efficace en termes de performances ?**
-- A5 : Utilisez des pratiques de gestion de la mémoire efficaces et optimisez l’utilisation des ressources en gérant correctement les objets.
+**Q5: Comment puis-je garantir que ma présentation reste efficace en termes de performances ?**  
+Utilisez des pratiques de gestion de la mémoire efficaces et optimisez l’utilisation des ressources en gérant correctement les objets.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/net/)

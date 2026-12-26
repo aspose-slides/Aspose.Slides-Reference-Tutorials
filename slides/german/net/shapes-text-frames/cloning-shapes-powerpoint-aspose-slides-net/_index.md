@@ -162,20 +162,20 @@ Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, tauchen Sie in erwei
 
 ## FAQ-Bereich
 
-**F1: Was ist die Mindestversionsanforderung für Aspose.Slides?**
-- A: Stellen Sie sicher, dass Sie mindestens eine aktuelle stabile Version haben, die mit Ihrem .NET-Framework kompatibel ist.
+**F1: Was ist die Mindestversionsanforderung für Aspose.Slides?**  
+Stellen Sie sicher, dass Sie mindestens eine aktuelle stabile Version haben, die mit Ihrem .NET-Framework kompatibel ist.
 
-**F2: Kann ich Formen zwischen verschiedenen Präsentationen klonen?**
-- A: Ja, Sie können eine andere Präsentation öffnen und Formen auf die gleiche Weise übertragen.
+**F2: Kann ich Formen zwischen verschiedenen Präsentationen klonen?**  
+Ja, Sie können eine andere Präsentation öffnen und Formen auf die gleiche Weise übertragen.
 
-**F3: Gibt es eine Möglichkeit, alle Formen gleichzeitig von einer Folie auf eine andere zu klonen?**
-- A: Durchlaufen Sie die Quellformsammlung und verwenden Sie `AddClone` für jeden Artikel.
+**F3: Gibt es eine Möglichkeit, alle Formen gleichzeitig von einer Folie auf eine andere zu klonen?**  
+Durchlaufen Sie die Quellformsammlung und verwenden Sie `AddClone` für jeden Artikel.
 
-**F4: Wie gehe ich beim Klonen mit komplexen Formeigenschaften um?**
-- A: Stellen Sie sicher, dass Sie vor dem Klonen alle besonderen Eigenschaften oder Effekte Ihrer Formen berücksichtigen.
+**F4: Wie gehe ich beim Klonen mit komplexen Formeigenschaften um?**  
+Stellen Sie sicher, dass Sie vor dem Klonen alle besonderen Eigenschaften oder Effekte Ihrer Formen berücksichtigen.
 
-**F5: Sind bei Aspose.Slides Lizenzgebühren zu berücksichtigen?**
-- A: Es ist zwar eine kostenlose Testversion verfügbar, für die kommerzielle Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
+**F5: Sind bei Aspose.Slides Lizenzgebühren zu berücksichtigen?**  
+Es ist zwar eine kostenlose Testversion verfügbar, für die kommerzielle Nutzung ist jedoch der Kauf einer Lizenz erforderlich.
 
 ## Ressourcen
 

@@ -137,20 +137,20 @@ Next Steps: Consider exploring advanced features like animations or interactive 
 
 ## FAQ Section
 
-**Q1: What types of shapes can I connect?**
-- A1: You can connect any shapes supported by Aspose.Slides, including custom shapes.
+**Q1: What types of shapes can I connect?**  
+You can connect any shapes supported by Aspose.Slides, including custom shapes.
 
-**Q2: How do I troubleshoot connector issues?**
-- A2: Ensure connectors are correctly linked to their respective start and end shapes. Use the `Reroute` method for automatic pathfinding.
+**Q2: How do I troubleshoot connector issues?**  
+Ensure connectors are correctly linked to their respective start and end shapes. Use the `Reroute` method for automatic pathfinding.
 
-**Q3: Can I automate presentation creation with Aspose.Slides?**
-- A3: Yes, you can script presentations to generate slides based on data inputs programmatically.
+**Q3: Can I automate presentation creation with Aspose.Slides?**  
+Yes, you can script presentations to generate slides based on data inputs programmatically.
 
-**Q4: Is there a performance impact when adding many connectors?**
-- A4: Performance may degrade with excessive shapes or complex connections; optimize by keeping designs simple.
+**Q4: Is there a performance impact when adding many connectors?**  
+Performance may degrade with excessive shapes or complex connections; optimize by keeping designs simple.
 
-**Q5: How do I obtain a temporary license for full access?**
-- A5: Visit the Aspose website to apply for a temporary license, which provides complete access without limitations.
+**Q5: How do I obtain a temporary license for full access?**  
+Visit the Aspose website to apply for a temporary license, which provides complete access without limitations.
 
 ## Resources
 

@@ -139,20 +139,21 @@ Ora hai imparato a creare e formattare tabelle in PowerPoint utilizzando Aspose.
 Pronti a fare il passo successivo? Provate a implementare questa soluzione in un progetto reale e scoprite come trasforma il vostro flusso di lavoro!
 
 ## Sezione FAQ
-**1. Come faccio a installare Aspose.Slides per Java?**
-- Puoi utilizzare Maven, Gradle o scaricare direttamente da [Sito web di Aspose](https://releases.aspose.com/slides/java/).
 
-**2. Posso formattare solo i bordi specifici di una cella?**
-- Sì, puoi personalizzare ogni bordo individualmente utilizzando `getCellFormat().getBorderTop()`, `getBorderBottom()`, ecc.
+**1. Come faccio a installare Aspose.Slides per Java?**  
+Puoi utilizzare Maven, Gradle o scaricare direttamente da [Sito web di Aspose](https://releases.aspose.com/slides/java/).
 
-**3. Cosa succede se i dati della mia tabella superano lo spazio della diapositiva?**
-- Per una migliore leggibilità, si consiglia di modificare la larghezza delle colonne o di suddividere i dati su più diapositive.
+**2. Posso formattare solo i bordi specifici di una cella?**  
+Sì, puoi personalizzare ogni bordo individualmente utilizzando `getCellFormat().getBorderTop()`, `getBorderBottom()`, ecc.
 
-**4. Come faccio a cambiare il colore dello sfondo di una cella?**
-- Utilizzo `cell.getFillFormat().setFillType(FillType.Solid)` e imposta il colore desiderato con `getSolidFillColor().setColor()`.
+**3. Cosa succede se i dati della mia tabella superano lo spazio della diapositiva?**  
+Per una migliore leggibilità, si consiglia di modificare la larghezza delle colonne o di suddividere i dati su più diapositive.
 
-**5. Esistono limitazioni all'utilizzo di Aspose.Slides per Java in progetti commerciali?**
-- Assicurati di avere una licenza appropriata se intendi utilizzarlo oltre il periodo di prova o per scopi commerciali.
+**4. Come faccio a cambiare il colore dello sfondo di una cella?**  
+Utilizzo `cell.getFillFormat().setFillType(FillType.Solid)` e imposta il colore desiderato con `getSolidFillColor().setColor()`.
+
+**5. Esistono limitazioni all'utilizzo di Aspose.Slides per Java in progetti commerciali?**  
+Assicurati di avere una licenza appropriata se intendi utilizzarlo oltre il periodo di prova o per scopi commerciali.
 
 ## Risorse
 Per ulteriori informazioni, fare riferimento a queste risorse:

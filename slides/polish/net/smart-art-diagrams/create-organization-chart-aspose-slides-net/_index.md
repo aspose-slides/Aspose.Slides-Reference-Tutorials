@@ -105,20 +105,21 @@ Teraz wiesz, jak utworzyć podstawowy schemat organizacyjny za pomocą Aspose.Sl
 W celu dalszego zgłębiania tematu, warto rozważyć zagłębienie się w bardziej złożone układy SmartArt i zintegrowanie ich z innymi systemami lub bazami danych.
 
 ## Sekcja FAQ
-**P1: Czy mogę dostosować kolory swojego schematu organizacyjnego?**
-- Tak, Aspose.Slides pozwala na dostosowywanie stylów węzłów, łącznie z kolorami.
 
-**P2: Jak mogę dodać wiele poziomów do mojego schematu organizacyjnego?**
-- Można dodać więcej węzłów i zdefiniować relacje nadrzędny-podrzędny programowo.
+**P1: Czy mogę dostosować kolory swojego schematu organizacyjnego?**  
+Tak, Aspose.Slides pozwala na dostosowywanie stylów węzłów, łącznie z kolorami.
 
-**P3: Czy można eksportować do innych formatów niż PPTX?**
-- Oczywiście! Poznaj różne `SaveFormat` opcje takie jak formaty PDF lub obrazy.
+**P2: Jak mogę dodać wiele poziomów do mojego schematu organizacyjnego?**  
+Można dodać więcej węzłów i zdefiniować relacje nadrzędny-podrzędny programowo.
 
-**P4: Co się stanie, jeśli struktura mojej organizacji będzie ulegać częstym zmianom?**
-- Zautomatyzuj aktualizacje poprzez integrację z systemami HR w celu pobierania danych w czasie rzeczywistym.
+**P3: Czy można eksportować do innych formatów niż PPTX?**  
+Oczywiście! Poznaj różne `SaveFormat` opcje takie jak formaty PDF lub obrazy.
 
-**P5: Jak rozwiązywać problemy podczas tworzenia obiektów SmartArt?**
-- Sprawdź Aspose.Slides [dokumentacja](https://reference.aspose.com/slides/net/) oraz fora z poradami dotyczącymi rozwiązywania problemów.
+**P4: Co się stanie, jeśli struktura mojej organizacji będzie ulegać częstym zmianom?**  
+Zautomatyzuj aktualizacje poprzez integrację z systemami HR w celu pobierania danych w czasie rzeczywistym.
+
+**P5: Jak rozwiązywać problemy podczas tworzenia obiektów SmartArt?**  
+Sprawdź Aspose.Slides [dokumentacja](https://reference.aspose.com/slides/net/) oraz fora z poradami dotyczącymi rozwiązywania problemów.
 
 ## Zasoby
 Aby uzyskać bardziej szczegółowe informacje, przejrzyj poniższe zasoby:

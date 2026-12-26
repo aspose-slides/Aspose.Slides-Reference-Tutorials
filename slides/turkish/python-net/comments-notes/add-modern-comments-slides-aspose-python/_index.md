@@ -142,20 +142,20 @@ Sunumlarınızı daha da zenginleştirmek için Aspose.Slides'ın multimedya ö�
 
 ## SSS Bölümü
 
-**S1:** Python için Aspose.Slides'ı nasıl yüklerim?
-- **A:** Kullanmak `pip install aspose.slides` Komut satırı arayüzünüzde.
+**S1: Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanmak `pip install aspose.slides` Komut satırı arayüzünüzde.
 
-**S2:** Herhangi bir slayda yorum eklenebilir mi?
-- **A:** Evet, hedef slaydı indeksine göre belirtebilirsiniz.
+**S2: Herhangi bir slayda yorum eklenebilir mi?**  
+Evet, hedef slaydı indeksine göre belirtebilirsiniz.
 
-**S3:** Yorum sayısında bir sınırlama var mı?
-- **A:** Kesin sınırlar yoktur, ancak çok büyük sayılar söz konusu olduğunda performans etkilerini göz önünde bulundurun.
+**S3: Yorum sayısında bir sınırlama var mı?**  
+Kesin sınırlar yoktur, ancak çok büyük sayılar söz konusu olduğunda performans etkilerini göz önünde bulundurun.
 
-**S4:** Yorum eklerken oluşan hataları nasıl düzeltebilirim?
-- **A:** Tüm parametrelerin doğru şekilde ayarlandığından emin olun ve geçerli slayt dizinlerini kontrol edin.
+**S4: Yorum eklerken oluşan hataları nasıl düzeltebilirim?**  
+Tüm parametrelerin doğru şekilde ayarlandığından emin olun ve geçerli slayt dizinlerini kontrol edin.
 
-**S5:** Yorumların konumlarını dinamik olarak değiştirebilir miyim?
-- **A:** Evet, ayarlayın `PointF` Yorumları gerektiği gibi yeniden konumlandırmak için parametre.
+**S5: Yorumların konumlarını dinamik olarak değiştirebilir miyim?**  
+Evet, ayarlayın `PointF` Yorumları gerektiği gibi yeniden konumlandırmak için parametre.
 
 ## Kaynaklar
 

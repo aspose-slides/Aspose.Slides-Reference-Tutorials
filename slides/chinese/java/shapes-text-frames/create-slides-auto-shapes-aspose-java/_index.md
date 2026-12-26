@@ -124,16 +124,22 @@ Aspose.Slides for Java 不仅仅用于创建演示文稿；它是一个可以集
 ## 结论
 现在您已经学习了如何利用 Aspose.Slides for Java 以编程方式创建和格式化 PowerPoint 演示文稿。本指南涵盖了从设置环境到高效保存工作的所有内容。下一步是在您的项目中尝试这些技术，或探索 Aspose.Slides 提供的其他功能。
 ## 常见问题解答部分
-**问题 1：** 如何使用 Aspose.Slides 将图像添加到幻灯片中？
-- **一个：** 使用 `slide.getShapes().addPictureFrame()` 插入图像的方法。
-**问题2：** 我可以使用 Aspose.Slides 修改现有的演示文稿吗？
-- **一个：** 是的，通过将文件路径传递给 Presentation 构造函数来加载现有的演示文稿。
-**问题3：** 如何对幻灯片中的文本应用不同的字体和颜色？
-- **一个：** 使用 `IPortionFormat` 自定义字体设置和颜色属性。
-**问题4：** 与其他库相比，使用 Aspose.Slides 有哪些好处？
-- **一个：** 它提供广泛的功能、与 PowerPoint 格式的高度兼容性，并无缝支持 Java 环境。
-**问题5：** 使用 Aspose.Slides 创建的演示文稿是否有限制？
-- **一个：** 主要的限制是某些复杂的动画可能无法在所有场景中得到完全支持。
+
+**问题 1: 如何使用 Aspose.Slides 将图像添加到幻灯片中？**  
+使用 `slide.getShapes().addPictureFrame()` 插入图像的方法。
+
+**问题 2: 我可以使用 Aspose.Slides 修改现有的演示文稿吗？**  
+是的，通过将文件路径传递给 Presentation 构造函数来加载现有的演示文稿。
+
+**问题 3: 如何对幻灯片中的文本应用不同的字体和颜色？**  
+使用 `IPortionFormat` 自定义字体设置和颜色属性。
+
+**问题 4: 与其他库相比，使用 Aspose.Slides 有哪些好处？**  
+它提供广泛的功能、与 PowerPoint 格式的高度兼容性，并无缝支持 Java 环境。
+
+**问题 5: 使用 Aspose.Slides 创建的演示文稿是否有限制？**  
+主要的限制是某些复杂的动画可能无法在所有场景中得到完全支持。
+
 ## 资源
 如需更多详细信息和支持：
 - **文档：** [Java 版 Aspose Slides](https://reference.aspose.com/slides/java/)

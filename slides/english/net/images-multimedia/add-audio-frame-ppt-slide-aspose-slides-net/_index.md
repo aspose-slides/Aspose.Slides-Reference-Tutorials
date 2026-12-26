@@ -148,20 +148,20 @@ Next steps? Experiment with different audio settings and integrate this function
 
 ## FAQ Section
 
-**Q1:** How do I add multiple audio files to a single slide?
-- Call `AddAudioFrameEmbedded` for each audio file you want to embed, adjusting their coordinates accordingly.
+**Q1: How do I add multiple audio files to a single slide?**  
+Call `AddAudioFrameEmbedded` for each audio file you want to embed, adjusting their coordinates accordingly.
 
-**Q2:** Can I use different audio formats with Aspose.Slides .NET?
-- Yes, Aspose.Slides supports various audio formats. Ensure compatibility by checking the documentation.
+**Q2: Can I use different audio formats with Aspose.Slides .NET?**  
+Yes, Aspose.Slides supports various audio formats. Ensure compatibility by checking the documentation.
 
-**Q3:** What if my presentation crashes when playing audio?
-- Verify your system’s media player settings are compatible and ensure sufficient resources are available.
+**Q3: What if my presentation crashes when playing audio?**  
+Verify your system’s media player settings are compatible and ensure sufficient resources are available.
 
-**Q4:** How do I update an existing audio frame in a slide?
-- Access the specific `IAudioFrame` object within your slide collection, then adjust its properties as needed.
+**Q4: How do I update an existing audio frame in a slide?**  
+Access the specific `IAudioFrame` object within your slide collection, then adjust its properties as needed.
 
-**Q5:** Can Aspose.Slides handle large presentations with many multimedia elements?
-- Yes, but consider performance tips and resource management for optimal functionality.
+**Q5: Can Aspose.Slides handle large presentations with many multimedia elements?**  
+Yes, but consider performance tips and resource management for optimal functionality.
 
 ## Resources
 

@@ -164,20 +164,20 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre PowerPoint-Folien we
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.Slides ohne Lizenz verwenden?**
-- A1: Ja, allerdings mit Funktionseinschränkungen während der Testphase.
+**F1: Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, allerdings mit Funktionseinschränkungen während der Testphase.
 
-**F2: Wie aktualisiere ich die Farbe eines vorhandenen Hyperlinks?**
-- Q2: Rufen Sie die Form und Portion ab und passen Sie sie dann an `PortionFormat.FillFormat.SolidFillColor.Color`.
+**F2: Wie aktualisiere ich die Farbe eines vorhandenen Hyperlinks?**  
+Rufen Sie die Form und Portion ab und passen Sie sie dann an `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**F3: Ist es möglich, mehreren Hyperlinks in einer Folie unterschiedliche Farben zuzuweisen?**
-- A3: Absolut! Wiederholen Sie den Vorgang einfach für jeden Hyperlink mit den gewünschten Farbeinstellungen.
+**F3: Ist es möglich, mehreren Hyperlinks in einer Folie unterschiedliche Farben zuzuweisen?**  
+Absolut! Wiederholen Sie den Vorgang einfach für jeden Hyperlink mit den gewünschten Farbeinstellungen.
 
-**F4: Welche Probleme treten häufig beim Festlegen der Hyperlinkfarben auf?**
-- A4: Häufige Probleme sind falsche Eigenschafteneinstellungen oder das Fehlen der Angabe `ColorSource` korrekt.
+**F4: Welche Probleme treten häufig beim Festlegen der Hyperlinkfarben auf?**  
+Häufige Probleme sind falsche Eigenschafteneinstellungen oder das Fehlen der Angabe `ColorSource` korrekt.
 
-**F5: Wie kann ich sicherstellen, dass meine Präsentation hinsichtlich der Leistung effizient bleibt?**
-- A5: Verwenden Sie effiziente Speicherverwaltungsverfahren und optimieren Sie die Ressourcennutzung durch die korrekte Handhabung von Objekten.
+**F5: Wie kann ich sicherstellen, dass meine Präsentation hinsichtlich der Leistung effizient bleibt?**  
+Verwenden Sie effiziente Speicherverwaltungsverfahren und optimieren Sie die Ressourcennutzung durch die korrekte Handhabung von Objekten.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/net/)

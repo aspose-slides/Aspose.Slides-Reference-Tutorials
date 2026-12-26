@@ -132,20 +132,20 @@ Các bước tiếp theo: Cân nhắc khám phá các tính năng nâng cao như
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể kết nối những loại hình dạng nào?**
-- A1: Bạn có thể kết nối bất kỳ hình dạng nào được Aspose.Slides hỗ trợ, bao gồm cả hình dạng tùy chỉnh.
+**Câu hỏi 1: Tôi có thể kết nối những loại hình dạng nào?**  
+Bạn có thể kết nối bất kỳ hình dạng nào được Aspose.Slides hỗ trợ, bao gồm cả hình dạng tùy chỉnh.
 
-**Câu hỏi 2: Làm thế nào để khắc phục sự cố về đầu nối?**
-- A2: Đảm bảo các đầu nối được liên kết chính xác với hình dạng bắt đầu và kết thúc tương ứng của chúng. Sử dụng `Reroute` phương pháp tìm đường tự động.
+**Câu hỏi 2: Làm thế nào để khắc phục sự cố về đầu nối?**  
+Đảm bảo các đầu nối được liên kết chính xác với hình dạng bắt đầu và kết thúc tương ứng của chúng. Sử dụng `Reroute` phương pháp tìm đường tự động.
 
-**Câu hỏi 3: Tôi có thể tự động tạo bài thuyết trình bằng Aspose.Slides không?**
-- A3: Có, bạn có thể lập trình để tạo các bài thuyết trình dựa trên dữ liệu đầu vào.
+**Câu hỏi 3: Tôi có thể tự động tạo bài thuyết trình bằng Aspose.Slides không?**  
+Có, bạn có thể lập trình để tạo các bài thuyết trình dựa trên dữ liệu đầu vào.
 
-**Câu hỏi 4: Có ảnh hưởng gì đến hiệu suất khi thêm nhiều đầu nối không?**
-- A4: Hiệu suất có thể giảm sút với hình dạng quá mức hoặc kết nối phức tạp; hãy tối ưu hóa bằng cách giữ cho thiết kế đơn giản.
+**Câu hỏi 4: Có ảnh hưởng gì đến hiệu suất khi thêm nhiều đầu nối không?**  
+Hiệu suất có thể giảm sút với hình dạng quá mức hoặc kết nối phức tạp; hãy tối ưu hóa bằng cách giữ cho thiết kế đơn giản.
 
-**Câu hỏi 5: Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ?**
-- A5: Truy cập trang web Aspose để đăng ký giấy phép tạm thời, cấp quyền truy cập hoàn toàn không giới hạn.
+**Câu hỏi 5: Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ?**  
+Truy cập trang web Aspose để đăng ký giấy phép tạm thời, cấp quyền truy cập hoàn toàn không giới hạn.
 
 ## Tài nguyên
 

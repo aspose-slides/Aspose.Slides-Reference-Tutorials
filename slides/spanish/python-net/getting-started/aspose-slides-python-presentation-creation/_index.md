@@ -143,20 +143,21 @@ Has aprendido a crear presentaciones dinámicas con Aspose.Slides para Python, p
 Para explorar más a fondo las características de Aspose.Slides, considere sumergirse en su extensa documentación o experimentar con funcionalidades adicionales como animaciones y transiciones.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo instalo Aspose.Slides para Python?**
-- **A**: Usar `pip install aspose.slides` en tu terminal.
 
-**P2: ¿Puedo utilizar esta biblioteca para procesar presentaciones por lotes?**
-- **A**:Sí, puedes automatizar tareas en múltiples archivos usando bucles y funciones.
+**¿Cómo instalo Aspose.Slides para Python?**  
+**A**: Usar `pip install aspose.slides` en tu terminal.
 
-**P3: ¿Cuáles son las características clave de Aspose.Slides Python?**
-- **A**:Fondos de diapositivas personalizables, organización de secciones, marcos de zoom de resumen y más.
+**¿Puedo utilizar esta biblioteca para procesar presentaciones por lotes?**  
+**A**:Sí, puedes automatizar tareas en múltiples archivos usando bucles y funciones.
 
-**P4: ¿Tiene algún costo utilizar Aspose.Slides?**
-- **A**Puedes probarlo gratis con una licencia temporal. La compra es opcional según tus necesidades.
+**¿Cuáles son las características clave de Aspose.Slides Python?**  
+**A**:Fondos de diapositivas personalizables, organización de secciones, marcos de zoom de resumen y más.
 
-**Q5: ¿Cómo solicito una licencia temporal?**
-- **A**:Visite el [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
+**¿Tiene algún costo utilizar Aspose.Slides?**  
+**A**Puedes probarlo gratis con una licencia temporal. La compra es opcional según tus necesidades.
+
+**¿Cómo solicito una licencia temporal?**  
+**A**:Visite el [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) para solicitar uno.
 
 ## Recursos
 - [Documentación de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)

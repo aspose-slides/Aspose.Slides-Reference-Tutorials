@@ -169,20 +169,20 @@ Explore other features of Aspose.Slides to further customize and automate your P
 
 ## FAQ Section
 
-**Q1: Can I use Aspose.Slides without a license?**
-- A1: Yes, but with limitations on functionality during the trial period.
+**Q1: Can I use Aspose.Slides without a license?**  
+Yes, but with limitations on functionality during the trial period.
 
-**Q2: How do I update an existing hyperlink's color?**
-- Q2: Retrieve the shape and portion, then adjust `PortionFormat.FillFormat.SolidFillColor.Color`.
+**Q2: How do I update an existing hyperlink's color?**  
+Retrieve the shape and portion, then adjust `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**Q3: Is it possible to apply different colors to multiple hyperlinks in one slide?**
-- A3: Absolutely! Simply repeat the process for each hyperlink with your desired color settings.
+**Q3: Is it possible to apply different colors to multiple hyperlinks in one slide?**  
+Absolutely! Simply repeat the process for each hyperlink with your desired color settings.
 
-**Q4: What are common issues when setting hyperlink colors?**
-- A4: Common issues include incorrect property settings or not specifying `ColorSource` correctly.
+**Q4: What are common issues when setting hyperlink colors?**  
+Common issues include incorrect property settings or not specifying `ColorSource` correctly.
 
-**Q5: How can I ensure my presentation remains efficient in terms of performance?**
-- A5: Use efficient memory management practices and optimize resource usage by handling objects correctly.
+**Q5: How can I ensure my presentation remains efficient in terms of performance?**  
+Use efficient memory management practices and optimize resource usage by handling objects correctly.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/net/)

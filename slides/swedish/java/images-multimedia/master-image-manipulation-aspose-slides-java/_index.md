@@ -184,20 +184,20 @@ Redo att omsätta dina nya färdigheter i praktiken? Fördjupa dig i Aspose.Slid
 
 ## FAQ-sektion
 
-**F1: Vad är Aspose.Slides för Java?**
-- **En**Det är ett bibliotek som låter dig skapa, modifiera och spara presentationer programmatiskt med hjälp av Java.
+**F1: Vad är Aspose.Slides för Java?**  
+**En**Det är ett bibliotek som låter dig skapa, modifiera och spara presentationer programmatiskt med hjälp av Java.
 
-**F2: Hur installerar jag Aspose.Slides med hjälp av Maven?**
-- **En**Lägg till beroendet i din `pom.xml` filen som visas ovan.
+**F2: Hur installerar jag Aspose.Slides med hjälp av Maven?**  
+**En**Lägg till beroendet i din `pom.xml` filen som visas ovan.
 
-**F3: Kan jag använda Aspose.Slides med andra programmeringsspråk?**
-- **En**Ja, Aspose erbjuder bibliotek för .NET, C++ och mer. Kolla deras [dokumentation](https://reference.aspose.com/) för detaljer.
+**F3: Kan jag använda Aspose.Slides med andra programmeringsspråk?**  
+**En**Ja, Aspose erbjuder bibliotek för .NET, C++ och mer. Kolla deras [dokumentation](https://reference.aspose.com/) för detaljer.
 
-**F4: Hur hanterar jag stora presentationer effektivt?**
-- **En**Optimera din kod genom att hantera resurser effektivt och använda effektiva datastrukturer.
+**F4: Hur hanterar jag stora presentationer effektivt?**  
+**En**Optimera din kod genom att hantera resurser effektivt och använda effektiva datastrukturer.
 
-**F5: Finns det en gratisversion av Aspose.Slides?**
-- **En**Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/slides/java/) för att testa dess funktioner.
+**F5: Finns det en gratisversion av Aspose.Slides?**  
+**En**Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/slides/java/) för att testa dess funktioner.
 
 ## Resurser
 

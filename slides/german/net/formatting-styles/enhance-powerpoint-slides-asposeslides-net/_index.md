@@ -145,20 +145,20 @@ Bereit zum Ausprobieren? Tauchen Sie ein in die Dokumentation unter [Aspose-Doku
 
 ## FAQ-Bereich
 
-**F1: Wie installiere ich Aspose.Slides auf einem Linux-System?**
-- Verwenden Sie .NET Core, das plattformübergreifend kompatibel ist. Führen Sie ähnliche Schritte wie oben aus, um das Paket hinzuzufügen.
+**F1: Wie installiere ich Aspose.Slides auf einem Linux-System?**  
+Verwenden Sie .NET Core, das plattformübergreifend kompatibel ist. Führen Sie ähnliche Schritte wie oben aus, um das Paket hinzuzufügen.
 
-**F2: Kann ich mit Aspose.Slides andere Formen formatieren?**
-- Ja, Sie können mithilfe der Aspose.Slides-Methoden Formatierungen auf verschiedene Formen anwenden, die über Bilderrahmen hinausgehen.
+**F2: Kann ich mit Aspose.Slides andere Formen formatieren?**  
+Ja, Sie können mithilfe der Aspose.Slides-Methoden Formatierungen auf verschiedene Formen anwenden, die über Bilderrahmen hinausgehen.
 
-**F3: Gibt es eine Möglichkeit, die Folienerstellung in großen Mengen zu automatisieren?**
-- Absolut. Verwenden Sie Schleifen und definieren Sie programmgesteuert Eigenschaften für jede Folie, um den Prozess zu automatisieren.
+**F3: Gibt es eine Möglichkeit, die Folienerstellung in großen Mengen zu automatisieren?**  
+Absolut. Verwenden Sie Schleifen und definieren Sie programmgesteuert Eigenschaften für jede Folie, um den Prozess zu automatisieren.
 
-**F4: Was ist, wenn meine Bilddatei nicht richtig geladen wird?**
-- Stellen Sie sicher, dass Ihr Bildpfad korrekt ist und das Dateiformat von PowerPoint unterstützt wird.
+**F4: Was ist, wenn meine Bilddatei nicht richtig geladen wird?**  
+Stellen Sie sicher, dass Ihr Bildpfad korrekt ist und das Dateiformat von PowerPoint unterstützt wird.
 
-**F5: Kann ich je nach Inhalt dynamisch unterschiedliche Drehwinkel anwenden?**
-- Ja, Sie können in Ihrem Code eine bedingte Logik festlegen, um den Drehwinkel nach bestimmten Kriterien anzupassen.
+**F5: Kann ich je nach Inhalt dynamisch unterschiedliche Drehwinkel anwenden?**  
+Ja, Sie können in Ihrem Code eine bedingte Logik festlegen, um den Drehwinkel nach bestimmten Kriterien anzupassen.
 
 ## Ressourcen
 Für weiteres Lernen und Unterstützung:

@@ -143,20 +143,21 @@ Megtanultad, hogyan készíthetsz dinamikus prezentációkat az Aspose.Slides Py
 Az Aspose.Slides funkcióinak további felfedezéséhez érdemes áttanulmányozni a részletes dokumentációt, vagy kipróbálni további funkciókat, például animációkat és átmeneteket.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-- **Egy**Használat `pip install aspose.slides` a terminálodban.
 
-**2. kérdés: Használhatom ezt a könyvtárat kötegelt feldolgozású prezentációkhoz?**
-- **Egy**Igen, ciklusok és függvények segítségével automatizálhatsz feladatokat több fájlban.
+**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+**Egy**Használat `pip install aspose.slides` a terminálodban.
 
-**3. kérdés: Melyek az Aspose.Slides Python főbb jellemzői?**
-- **Egy**Testreszabható dia hátterek, szakaszok rendszerezése, összefoglaló nagyítási keretek és egyebek.
+**2. kérdés: Használhatom ezt a könyvtárat kötegelt feldolgozású prezentációkhoz?**  
+**Egy**Igen, ciklusok és függvények segítségével automatizálhatsz feladatokat több fájlban.
 
-**4. kérdés: Van-e költsége az Aspose.Slides használatának?**
-- **Egy**Ingyen kipróbálhatod egy ideiglenes licenccel. A vásárlás opcionális, az igényeidtől függően.
+**3. kérdés: Melyek az Aspose.Slides Python főbb jellemzői?**  
+**Egy**Testreszabható dia hátterek, szakaszok rendszerezése, összefoglaló nagyítási keretek és egyebek.
 
-**K5: Hogyan igényelhetek ideiglenes engedélyt?**
-- **Egy**Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**4. kérdés: Van-e költsége az Aspose.Slides használatának?**  
+**Egy**Ingyen kipróbálhatod egy ideiglenes licenccel. A vásárlás opcionális, az igényeidtől függően.
+
+**Hogyan igényelhetek ideiglenes engedélyt?**  
+**Egy**Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
 ## Erőforrás
 - [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)

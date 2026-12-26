@@ -171,20 +171,20 @@ Je hebt geleerd hoe je opsommingstekens met meerdere niveaus in een presentatie 
 
 ## FAQ-sectie
 
-**V1: Wat is het maximale aantal ondersteunde opsommingsniveaus?**
-- Aspose.Slides biedt verschillende nestingsniveaus; de visuele duidelijkheid is echter bepalend voor hoeveel niveaus u in de praktijk gebruikt.
+**V1: Wat is het maximale aantal ondersteunde opsommingsniveaus?**  
+Aspose.Slides biedt verschillende nestingsniveaus; de visuele duidelijkheid is echter bepalend voor hoeveel niveaus u in de praktijk gebruikt.
 
-**V2: Kan ik de kleuren en vormen van opsommingstekens aanpassen?**
-- Ja, u kunt zowel de kleur als de vorm van opsommingstekens instellen met behulp van verschillende eigenschappen die beschikbaar zijn in Aspose.Slides.
+**V2: Kan ik de kleuren en vormen van opsommingstekens aanpassen?**  
+Ja, u kunt zowel de kleur als de vorm van opsommingstekens instellen met behulp van verschillende eigenschappen die beschikbaar zijn in Aspose.Slides.
 
-**V3: Hoe kan ik grote presentaties efficiënt verzorgen?**
-- Maak gebruik van geheugenbesparende technieken, zoals het wissen van ongebruikte bronnen en het structureren van uw code om het brongebruik te minimaliseren.
+**V3: Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Maak gebruik van geheugenbesparende technieken, zoals het wissen van ongebruikte bronnen en het structureren van uw code om het brongebruik te minimaliseren.
 
-**V4: Is het mogelijk om Aspose.Slides te integreren met andere Python-bibliotheken?**
-- Ja, u kunt het combineren met bibliotheken zoals Pandas voor datagestuurde diageneratie of Matplotlib voor visualisaties.
+**V4: Is het mogelijk om Aspose.Slides te integreren met andere Python-bibliotheken?**  
+Ja, u kunt het combineren met bibliotheken zoals Pandas voor datagestuurde diageneratie of Matplotlib voor visualisaties.
 
-**V5: Waar kan ik meer voorbeelden vinden van geavanceerde functies in Aspose.Slides?**
-- Controleer de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/) en verken communityforums voor inzichten van andere gebruikers.
+**V5: Waar kan ik meer voorbeelden vinden van geavanceerde functies in Aspose.Slides?**  
+Controleer de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/) en verken communityforums voor inzichten van andere gebruikers.
 
 ## Bronnen
 

@@ -143,20 +143,21 @@ Python için Aspose.Slides ile dinamik sunumlar oluşturmayı, slayt estetiğini
 Aspose.Slides'ın özelliklerini daha ayrıntılı incelemek için kapsamlı belgelerini incelemeyi veya animasyonlar ve geçişler gibi ek işlevleri denemeyi düşünebilirsiniz.
 
 ## SSS Bölümü
-**S1: Python için Aspose.Slides'ı nasıl yüklerim?**
-- **A**: Kullanmak `pip install aspose.slides` terminalinizde.
 
-**S2: Bu kütüphaneyi toplu sunum işlemleri için kullanabilir miyim?**
-- **A**: Evet, döngüler ve fonksiyonları kullanarak birden fazla dosyadaki görevleri otomatikleştirebilirsiniz.
+**S1: Python için Aspose.Slides'ı nasıl yüklerim?**  
+**A**: Kullanmak `pip install aspose.slides` terminalinizde.
 
-**S3: Aspose.Slides Python'un temel özellikleri nelerdir?**
-- **A**: Özelleştirilebilir slayt arka planları, bölüm organizasyonu, özet yakınlaştırma çerçeveleri ve daha fazlası.
+**S2: Bu kütüphaneyi toplu sunum işlemleri için kullanabilir miyim?**  
+**A**: Evet, döngüler ve fonksiyonları kullanarak birden fazla dosyadaki görevleri otomatikleştirebilirsiniz.
 
-**S4: Aspose.Slides'ı kullanmanın bir maliyeti var mı?**
-- **A**: Geçici lisansla ücretsiz deneyebilirsiniz. Satın alma ihtiyaçlarınıza göre isteğe bağlıdır.
+**S3: Aspose.Slides Python'un temel özellikleri nelerdir?**  
+**A**: Özelleştirilebilir slayt arka planları, bölüm organizasyonu, özet yakınlaştırma çerçeveleri ve daha fazlası.
 
-**S5: Geçici lisans başvurusunu nasıl yapabilirim?**
-- **A**: Ziyaret edin [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
+**S4: Aspose.Slides'ı kullanmanın bir maliyeti var mı?**  
+**A**: Geçici lisansla ücretsiz deneyebilirsiniz. Satın alma ihtiyaçlarınıza göre isteğe bağlıdır.
+
+**S5: Geçici lisans başvurusunu nasıl yapabilirim?**  
+**A**: Ziyaret edin [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/) Birini talep etmek.
 
 ## Kaynaklar
 - [Aspose.Slides Python Belgeleri](https://reference.aspose.com/slides/python-net/)

@@ -145,20 +145,20 @@ Gotowy, aby to wypróbować? Zanurz się w dokumentacji na [Dokumentacja Aspose]
 
 ## Sekcja FAQ
 
-**P1: Jak zainstalować Aspose.Slides w systemie Linux?**
-- Użyj .NET Core, który jest kompatybilny z wieloma platformami. Wykonaj podobne kroki jak powyżej, aby dodać pakiet.
+**P1: Jak zainstalować Aspose.Slides w systemie Linux?**  
+Użyj .NET Core, który jest kompatybilny z wieloma platformami. Wykonaj podobne kroki jak powyżej, aby dodać pakiet.
 
-**P2: Czy mogę formatować inne kształty za pomocą Aspose.Slides?**
-- Tak, możesz stosować formatowanie do różnych kształtów wykraczających poza ramki obrazu, korzystając z metod Aspose.Slides.
+**P2: Czy mogę formatować inne kształty za pomocą Aspose.Slides?**  
+Tak, możesz stosować formatowanie do różnych kształtów wykraczających poza ramki obrazu, korzystając z metod Aspose.Slides.
 
-**P3: Czy istnieje sposób na zautomatyzowanie tworzenia slajdów hurtowo?**
-- Oczywiście. Użyj pętli i programowo zdefiniuj właściwości dla każdego slajdu, aby zautomatyzować proces.
+**P3: Czy istnieje sposób na zautomatyzowanie tworzenia slajdów hurtowo?**  
+Oczywiście. Użyj pętli i programowo zdefiniuj właściwości dla każdego slajdu, aby zautomatyzować proces.
 
-**P4: Co zrobić, jeśli mój plik obrazu nie ładuje się prawidłowo?**
-- Sprawdź, czy ścieżka do obrazu jest prawidłowa i czy format pliku jest obsługiwany przez program PowerPoint.
+**P4: Co zrobić, jeśli mój plik obrazu nie ładuje się prawidłowo?**  
+Sprawdź, czy ścieżka do obrazu jest prawidłowa i czy format pliku jest obsługiwany przez program PowerPoint.
 
-**P5: Czy mogę dynamicznie stosować różne kąty obrotu zależnie od zawartości?**
-- Tak, w kodzie możesz ustawić logikę warunkową, aby dostosować kąt obrotu według określonych kryteriów.
+**P5: Czy mogę dynamicznie stosować różne kąty obrotu zależnie od zawartości?**  
+Tak, w kodzie możesz ustawić logikę warunkową, aby dostosować kąt obrotu według określonych kryteriów.
 
 ## Zasoby
 Aby uzyskać dalszą naukę i wsparcie:

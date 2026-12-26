@@ -106,16 +106,22 @@ Amikor összetett prezentációkkal dolgozik .NET-ben:
 ## Következtetés
 Ebben az útmutatóban megtanultad, hogyan hozhatsz létre összetett egyéni alakzatokat az Aspose.Slides for .NET segítségével. A vázolt lépéseket követve összetett, az igényeidre szabott tervekkel gazdagíthatod prezentációidat. Ha hasznosnak találtad ezt az útmutatót, fedezd fel az Aspose.Slides további lehetőségeit a részletes elemzéssel. [dokumentáció](https://reference.aspose.com/slides/net/).
 ## GYIK szekció
-**1. kérdés: Mi az a kompozit alakzat az Aspose.Slides-ban?**
-- Egy összetett alakzat több geometriai útvonalat egyesít egyetlen egyedi dizájnná.
-**2. kérdés: Hogyan telepíthetem az Aspose.Slides for .NET programot?**
-- A csomag projekthez való hozzáadásához használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Managert.
-**3. kérdés: Használhatom az Aspose.Slides-t kereskedelmi projektekben?**
-- Igen, de érvényes licenc szükséges. Kezdje egy ingyenes próbaverzióval, ha felfedezi a lehetőségeit.
-**4. kérdés: Milyen gyakori problémák merülnek fel összetett alakzatok létrehozásakor?**
-- Győződjön meg arról, hogy az elérési utak megfelelően vannak definiálva és kompatibilisek az egyesítéssel; ellenőrizze a licencelési hibákat.
-**5. kérdés: Hogyan optimalizálhatom az Aspose.Slides alkalmazásaim teljesítményét?**
-- Használjon hatékony adatkezelési gyakorlatokat, tartsa naprakészen a könyvtárát, és kezelje hatékonyan a memóriahasználatot.
+
+**1. kérdés: Mi az a kompozit alakzat az Aspose.Slides-ban?**  
+Egy összetett alakzat több geometriai útvonalat egyesít egyetlen egyedi dizájnná.
+
+**2. kérdés: Hogyan telepíthetem az Aspose.Slides for .NET programot?**  
+A csomag projekthez való hozzáadásához használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Managert.
+
+**3. kérdés: Használhatom az Aspose.Slides-t kereskedelmi projektekben?**  
+Igen, de érvényes licenc szükséges. Kezdje egy ingyenes próbaverzióval, ha felfedezi a lehetőségeit.
+
+**4. kérdés: Milyen gyakori problémák merülnek fel összetett alakzatok létrehozásakor?**  
+Győződjön meg arról, hogy az elérési utak megfelelően vannak definiálva és kompatibilisek az egyesítéssel; ellenőrizze a licencelési hibákat.
+
+**5. kérdés: Hogyan optimalizálhatom az Aspose.Slides alkalmazásaim teljesítményét?**  
+Használjon hatékony adatkezelési gyakorlatokat, tartsa naprakészen a könyvtárát, és kezelje hatékonyan a memóriahasználatot.
+
 ## Erőforrás
 További információkért lásd:
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

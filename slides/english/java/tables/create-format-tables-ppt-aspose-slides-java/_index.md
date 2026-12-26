@@ -144,20 +144,21 @@ You've now learned how to create and format tables in PowerPoint using Aspose.Sl
 Ready to take the next step? Try implementing this solution in a real project and see how it transforms your workflow!
 
 ## FAQ Section
-**1. How do I install Aspose.Slides for Java?**
-- You can use Maven, Gradle, or download directly from the [Aspose website](https://releases.aspose.com/slides/java/).
 
-**2. Can I format only specific borders of a cell?**
-- Yes, you can customize each border individually using `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
+**1. How do I install Aspose.Slides for Java?**  
+You can use Maven, Gradle, or download directly from the [Aspose website](https://releases.aspose.com/slides/java/).
 
-**3. What if my table data exceeds the slide space?**
-- Consider adjusting column widths or splitting data across multiple slides for better readability.
+**2. Can I format only specific borders of a cell?**  
+Yes, you can customize each border individually using `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
 
-**4. How do I change the color of a cell's background?**
-- Use `cell.getFillFormat().setFillType(FillType.Solid)` and set the desired color with `getSolidFillColor().setColor()`.
+**3. What if my table data exceeds the slide space?**  
+Consider adjusting column widths or splitting data across multiple slides for better readability.
 
-**5. Are there any limitations to using Aspose.Slides for Java in commercial projects?**
-- Ensure you have an appropriate license if you're using it beyond the trial period or for commercial purposes.
+**4. How do I change the color of a cell's background?**  
+Use `cell.getFillFormat().setFillType(FillType.Solid)` and set the desired color with `getSolidFillColor().setColor()`.
+
+**5. Are there any limitations to using Aspose.Slides for Java in commercial projects?**  
+Ensure you have an appropriate license if you're using it beyond the trial period or for commercial purposes.
 
 ## Resources
 For more information, refer to these resources:

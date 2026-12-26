@@ -150,20 +150,20 @@ As a next step, consider exploring more features offered by Aspose.Slides, such 
 
 ## FAQ Section
 
-**Q1: Can I render slides in formats other than PNG?**
-- Yes, you can use various image formats like JPEG or BMP using the `ImageFormat` class.
+**Q1: Can I render slides in formats other than PNG?**  
+Yes, you can use various image formats like JPEG or BMP using the `ImageFormat` class.
 
-**Q2: How do I handle large presentations efficiently?**
-- Optimize by rendering only necessary slides and managing memory usage diligently.
+**Q2: How do I handle large presentations efficiently?**  
+Optimize by rendering only necessary slides and managing memory usage diligently.
 
-**Q3: Is it possible to embed custom fonts in my presentation?**
-- Absolutely. Aspose.Slides allows you to add new embedded fonts using the `AddEmbeddedFont()` method.
+**Q3: Is it possible to embed custom fonts in my presentation?**  
+Absolutely. Aspose.Slides allows you to add new embedded fonts using the `AddEmbeddedFont()` method.
 
-**Q4: What should I do if a font is not available on my system?**
-- Use Aspose.Slides' functionality to embed and manage fonts within your presentations directly.
+**Q4: What should I do if a font is not available on my system?**  
+Use Aspose.Slides' functionality to embed and manage fonts within your presentations directly.
 
-**Q5: How long does the free trial license last?**
-- The temporary license typically provides full access for 30 days, allowing you ample time to evaluate the product.
+**Q5: How long does the free trial license last?**  
+The temporary license typically provides full access for 30 days, allowing you ample time to evaluate the product.
 
 ## Resources
 Explore more about Aspose.Slides:

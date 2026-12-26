@@ -190,20 +190,20 @@ Sie wissen nun, wie Sie mit Aspose.Slides für Python Liniendiagramme mit Bildma
 
 ## FAQ-Bereich
 
-**F1: Wie installiere ich Aspose.Slides für Python?**
-- Installieren Sie mit `pip install aspose.slides`.
+**F1: Wie installiere ich Aspose.Slides für Python?**  
+Installieren Sie mit `pip install aspose.slides`.
 
-**F2: Kann ich Bilder in jedem Format als Markierungen verwenden?**
-- Ja, stellen Sie sicher, dass die Bildpfade korrekt sind und von Ihrer Umgebung unterstützt werden.
+**F2: Kann ich Bilder in jedem Format als Markierungen verwenden?**  
+Ja, stellen Sie sicher, dass die Bildpfade korrekt sind und von Ihrer Umgebung unterstützt werden.
 
-**F3: Was passiert, wenn meine Präsentationsdatei nicht richtig gespeichert wird?**
-- Überprüfen Sie die Verzeichnisberechtigungen und validieren Sie die verwendeten Dateipfade.
+**F3: Was passiert, wenn meine Präsentationsdatei nicht richtig gespeichert wird?**  
+Überprüfen Sie die Verzeichnisberechtigungen und validieren Sie die verwendeten Dateipfade.
 
-**F4: Wie erhalte ich eine Lizenz für Aspose.Slides?**
-- Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder fordern Sie hier eine temporäre Lizenz an: [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
+**F4: Wie erhalte ich eine Lizenz für Aspose.Slides?**  
+Besuchen [Asposes Kaufseite](https://purchase.aspose.com/buy) oder fordern Sie hier eine temporäre Lizenz an: [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 
-**F5: Gibt es Beschränkungen hinsichtlich der Anzahl der Diagramme in einer Präsentation?**
-- Die Leistung kann je nach Systemressourcen variieren. Optimieren Sie die Diagrammnutzung entsprechend.
+**F5: Gibt es Beschränkungen hinsichtlich der Anzahl der Diagramme in einer Präsentation?**  
+Die Leistung kann je nach Systemressourcen variieren. Optimieren Sie die Diagrammnutzung entsprechend.
 
 ## Ressourcen
 

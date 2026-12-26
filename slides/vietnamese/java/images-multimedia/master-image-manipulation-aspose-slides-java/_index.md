@@ -184,20 +184,20 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Hãy 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Aspose.Slides for Java là gì?**
-- **MỘT**:Đây là thư viện cho phép bạn tạo, chỉnh sửa và lưu bài thuyết trình theo chương trình bằng Java.
+**Câu hỏi 1: Aspose.Slides for Java là gì?**  
+**MỘT**:Đây là thư viện cho phép bạn tạo, chỉnh sửa và lưu bài thuyết trình theo chương trình bằng Java.
 
-**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Slides bằng Maven?**
-- **MỘT**: Thêm sự phụ thuộc vào bạn `pom.xml` tập tin như hiển thị ở trên.
+**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Slides bằng Maven?**  
+**MỘT**: Thêm sự phụ thuộc vào bạn `pom.xml` tập tin như hiển thị ở trên.
 
-**Câu hỏi 3: Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-- **MỘT**: Có, Aspose cung cấp các thư viện cho .NET, C++ và nhiều hơn nữa. Kiểm tra [tài liệu](https://reference.aspose.com/) để biết thêm chi tiết.
+**Câu hỏi 3: Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+**MỘT**: Có, Aspose cung cấp các thư viện cho .NET, C++ và nhiều hơn nữa. Kiểm tra [tài liệu](https://reference.aspose.com/) để biết thêm chi tiết.
 
-**Câu hỏi 4: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-- **MỘT**: Tối ưu hóa mã của bạn bằng cách quản lý tài nguyên hiệu quả và sử dụng cấu trúc dữ liệu hiệu quả.
+**Câu hỏi 4: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+**MỘT**: Tối ưu hóa mã của bạn bằng cách quản lý tài nguyên hiệu quả và sử dụng cấu trúc dữ liệu hiệu quả.
 
-**Câu hỏi 5: Có phiên bản miễn phí của Aspose.Slides không?**
-- **MỘT**: Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/slides/java/) để kiểm tra tính năng của nó.
+**Câu hỏi 5: Có phiên bản miễn phí của Aspose.Slides không?**  
+**MỘT**: Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/slides/java/) để kiểm tra tính năng của nó.
 
 ## Tài nguyên
 

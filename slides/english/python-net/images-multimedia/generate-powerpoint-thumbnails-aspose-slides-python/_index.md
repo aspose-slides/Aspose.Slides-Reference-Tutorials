@@ -120,20 +120,21 @@ In this tutorial, we've explored how to use Aspose.Slides for Python to generate
 Next steps could include exploring more advanced features of Aspose.Slides or integrating this functionality into a larger application. We encourage you to experiment with the library's capabilities!
 
 ## FAQ Section
-**Q1: Can I generate thumbnails for all slides in a presentation?**
-- Yes, loop through `pres.slides` and apply the same process for each slide.
 
-**Q2: How do I handle large presentations without running out of memory?**
-- Process slides one at a time and explicitly release resources when done.
+**Q1: Can I generate thumbnails for all slides in a presentation?**  
+Yes, loop through `pres.slides` and apply the same process for each slide.
 
-**Q3: Is it possible to customize thumbnail dimensions?**
-- Absolutely! Modify the parameters in `get_image()` to set your desired size.
+**Q2: How do I handle large presentations without running out of memory?**  
+Process slides one at a time and explicitly release resources when done.
 
-**Q4: Can thumbnails be generated from password-protected files?**
-- Yes, provide the password while loading the presentation using `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**Q3: Is it possible to customize thumbnail dimensions?**  
+Absolutely! Modify the parameters in `get_image()` to set your desired size.
 
-**Q5: Are there any limitations on image formats for saving thumbnails?**
-- While JPEG is commonly used, you can explore other formats like PNG by changing the method parameter.
+**Q4: Can thumbnails be generated from password-protected files?**  
+Yes, provide the password while loading the presentation using `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**Q5: Are there any limitations on image formats for saving thumbnails?**  
+While JPEG is commonly used, you can explore other formats like PNG by changing the method parameter.
 
 ## Resources
 For further exploration and support:

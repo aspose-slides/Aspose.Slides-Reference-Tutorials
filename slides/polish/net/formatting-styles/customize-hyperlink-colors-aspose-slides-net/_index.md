@@ -164,20 +164,20 @@ Poznaj inne funkcje Aspose.Slides, aby jeszcze bardziej dostosować i zautomatyz
 
 ## Sekcja FAQ
 
-**P1: Czy mogę używać Aspose.Slides bez licencji?**
-- A1: Tak, ale z ograniczeniami funkcjonalności w okresie próbnym.
+**P1: Czy mogę używać Aspose.Slides bez licencji?**  
+Tak, ale z ograniczeniami funkcjonalności w okresie próbnym.
 
-**P2: Jak zaktualizować kolor istniejącego hiperłącza?**
-- Q2: Odzyskaj kształt i porcję, a następnie dostosuj `PortionFormat.FillFormat.SolidFillColor.Color`.
+**P2: Jak zaktualizować kolor istniejącego hiperłącza?**  
+Odzyskaj kształt i porcję, a następnie dostosuj `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**P3: Czy można zastosować różne kolory do wielu hiperłączy na jednym slajdzie?**
-- A3: Oczywiście! Po prostu powtórz proces dla każdego hiperłącza z żądanymi ustawieniami kolorów.
+**P3: Czy można zastosować różne kolory do wielu hiperłączy na jednym slajdzie?**  
+Oczywiście! Po prostu powtórz proces dla każdego hiperłącza z żądanymi ustawieniami kolorów.
 
-**P4: Jakie typowe problemy występują przy ustawianiu kolorów hiperłączy?**
-- A4: Typowe problemy obejmują nieprawidłowe ustawienia właściwości lub brak określenia `ColorSource` prawidłowo.
+**P4: Jakie typowe problemy występują przy ustawianiu kolorów hiperłączy?**  
+Typowe problemy obejmują nieprawidłowe ustawienia właściwości lub brak określenia `ColorSource` prawidłowo.
 
-**P5: Jak mogę mieć pewność, że moja prezentacja pozostanie efektywna pod względem wydajności?**
-- A5: Stosuj efektywne praktyki zarządzania pamięcią i optymalizuj wykorzystanie zasobów poprzez prawidłowe zarządzanie obiektami.
+**P5: Jak mogę mieć pewność, że moja prezentacja pozostanie efektywna pod względem wydajności?**  
+Stosuj efektywne praktyki zarządzania pamięcią i optymalizuj wykorzystanie zasobów poprzez prawidłowe zarządzanie obiektami.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/net/)

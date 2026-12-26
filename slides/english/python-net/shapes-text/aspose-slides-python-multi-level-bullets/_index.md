@@ -176,20 +176,20 @@ You've learned how to create multi-level bullet points in a presentation using A
 
 ## FAQ Section
 
-**Q1: What is the maximum number of bullet levels supported?**
-- Aspose.Slides allows several nesting levels; however, visual clarity should guide how many you use in practice.
+**Q1: What is the maximum number of bullet levels supported?**  
+Aspose.Slides allows several nesting levels; however, visual clarity should guide how many you use in practice.
 
-**Q2: Can I customize bullet colors and shapes?**
-- Yes, you can set both color and shape for bullets using various properties available in Aspose.Slides.
+**Q2: Can I customize bullet colors and shapes?**  
+Yes, you can set both color and shape for bullets using various properties available in Aspose.Slides.
 
-**Q3: How do I handle large presentations efficiently?**
-- Use memory-efficient practices like clearing unused resources and structuring your code to minimize resource use.
+**Q3: How do I handle large presentations efficiently?**  
+Use memory-efficient practices like clearing unused resources and structuring your code to minimize resource use.
 
-**Q4: Is it possible to integrate Aspose.Slides with other Python libraries?**
-- Yes, you can combine it with libraries such as Pandas for data-driven slide generation or Matplotlib for visualizations.
+**Q4: Is it possible to integrate Aspose.Slides with other Python libraries?**  
+Yes, you can combine it with libraries such as Pandas for data-driven slide generation or Matplotlib for visualizations.
 
-**Q5: Where can I find more examples of advanced features in Aspose.Slides?**
-- Check the [Aspose.Slides documentation](https://reference.aspose.com/slides/python-net/) and explore community forums for insights from other users.
+**Q5: Where can I find more examples of advanced features in Aspose.Slides?**  
+Check the [Aspose.Slides documentation](https://reference.aspose.com/slides/python-net/) and explore community forums for insights from other users.
 
 ## Resources
 

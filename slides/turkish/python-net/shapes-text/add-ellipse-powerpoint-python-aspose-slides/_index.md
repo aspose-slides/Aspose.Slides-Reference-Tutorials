@@ -106,20 +106,21 @@ Bu eğitimde, bir PowerPoint slaydına elips şekli eklemek için Python için A
 Aspose.Slides'ı projelerinize entegre ederek ve kapsamlı özellik setini keşfederek deneyin.
 
 ## SSS Bölümü (H2)
-**S1: Python için Aspose.Slides'ı nasıl yüklerim?**
-- Pip'i kullanın: `pip install aspose.slides`.
 
-**S2: Elips dışında başka şekiller de ekleyebilir miyim?**
-- Evet, Aspose.Slides dikdörtgenler ve çizgiler gibi çeşitli şekilleri destekler.
+**S1: Python için Aspose.Slides'ı nasıl yüklerim?**  
+Pip'i kullanın: `pip install aspose.slides`.
 
-**S3: Lisansım düzgün çalışmıyorsa ne olur?**
-- Komut dosyanızdaki dosya yolunu iki kez kontrol edin. [destek forumu](https://forum.aspose.com/c/slides/11) yardım için.
+**S2: Elips dışında başka şekiller de ekleyebilir miyim?**  
+Evet, Aspose.Slides dikdörtgenler ve çizgiler gibi çeşitli şekilleri destekler.
 
-**S4: Sunumları farklı formatlarda nasıl kaydedebilirim?**
-- Kullanmak `pres.save` uygun şekilde `SaveFormat`PDF veya XPS gibi.
+**S3: Lisansım düzgün çalışmıyorsa ne olur?**  
+Komut dosyanızdaki dosya yolunu iki kez kontrol edin. [destek forumu](https://forum.aspose.com/c/slides/11) yardım için.
 
-**S5: Ücretsiz denemeyi kullanmada herhangi bir sınırlama var mı?**
-- Ücretsiz deneme, slaytlarda filigran içerir. Tam işlevsellik için geçici bir lisans edinmeyi düşünün.
+**S4: Sunumları farklı formatlarda nasıl kaydedebilirim?**  
+Kullanmak `pres.save` uygun şekilde `SaveFormat`PDF veya XPS gibi.
+
+**S5: Ücretsiz denemeyi kullanmada herhangi bir sınırlama var mı?**  
+Ücretsiz deneme, slaytlarda filigran içerir. Tam işlevsellik için geçici bir lisans edinmeyi düşünün.
 
 ## Kaynaklar
 Python için Aspose.Slides'ı daha derinlemesine incelemek için:

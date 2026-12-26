@@ -157,20 +157,20 @@ Merüljön el mélyebben a további forrásokban és dokumentációkban, amelyek
 
 ## GYIK szekció
 
-**1. Hogyan kezdhetek hozzá az Aspose.Slides Python használatához?**
-- Telepítsd a pip használatával, szerezz be egy ideiglenes licencet próbaverzióhoz, és kövesd az ehhez hasonló oktatóanyagokat.
+**1. Hogyan kezdhetek hozzá az Aspose.Slides Python használatához?**  
+Telepítsd a pip használatával, szerezz be egy ideiglenes licencet próbaverzióhoz, és kövesd az ehhez hasonló oktatóanyagokat.
 
-**2. Beállíthatok összetett képleteket a diagram adatcelláiban?**
-- Igen, a sokoldalú képletkészítés érdekében mind a standard, mind az R1C1 jelölésmód támogatott.
+**2. Beállíthatok összetett képleteket a diagram adatcelláiban?**  
+Igen, a sokoldalú képletkészítés érdekében mind a standard, mind az R1C1 jelölésmód támogatott.
 
-**3. Milyen típusú diagramok használhatják ezeket a képleteket?**
-- Az Aspose.Slides különféle diagramtípusokat támogat, beleértve a sáv-, oszlop- és kördiagramokat, így széleskörű alkalmazási lehetőségeket kínál.
+**3. Milyen típusú diagramok használhatják ezeket a képleteket?**  
+Az Aspose.Slides különféle diagramtípusokat támogat, beleértve a sáv-, oszlop- és kördiagramokat, így széleskörű alkalmazási lehetőségeket kínál.
 
-**4. Vannak-e korlátozások, amelyekre figyelnem kell, amikor képleteket használok a diákon?**
-- Ügyeljen az adattartomány-hivatkozásokra, és győződjön meg arról, hogy azok a diagram adatkészletén belül vannak.
+**4. Vannak-e korlátozások, amelyekre figyelnem kell, amikor képleteket használok a diákon?**  
+Ügyeljen az adattartomány-hivatkozásokra, és győződjön meg arról, hogy azok a diagram adatkészletén belül vannak.
 
-**5. Hogyan oldhatom meg a képletszámítások helytelen megjelenítésével kapcsolatos problémákat?**
-- Ellenőrizze a képlet szintaxisát és az adattartományokat, és győződjön meg arról, hogy minden szükséges könyvtár telepítve és megfelelően importálva van.
+**5. Hogyan oldhatom meg a képletszámítások helytelen megjelenítésével kapcsolatos problémákat?**  
+Ellenőrizze a képlet szintaxisát és az adattartományokat, és győződjön meg arról, hogy minden szükséges könyvtár telepítve és megfelelően importálva van.
 
 ## Erőforrás
 

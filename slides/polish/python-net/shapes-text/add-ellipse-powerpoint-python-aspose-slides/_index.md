@@ -106,20 +106,21 @@ tym samouczku nauczyłeś się, jak skutecznie używać Aspose.Slides dla Python
 Eksperymentuj z Aspose.Slides, integrując go ze swoimi projektami i poznając jego kompleksowy zestaw funkcji.
 
 ## Sekcja FAQ (H2)
-**P1: Jak zainstalować Aspose.Slides dla języka Python?**
-- Użyj pip: `pip install aspose.slides`.
 
-**P2: Czy mogę dodać inne kształty oprócz elips?**
-- Tak, Aspose.Slides obsługuje różne kształty, takie jak prostokąty i linie.
+**P1: Jak zainstalować Aspose.Slides dla języka Python?**  
+Użyj pip: `pip install aspose.slides`.
 
-**P3: Co zrobić, jeśli moja licencja nie działa prawidłowo?**
-- Sprawdź dwukrotnie ścieżkę pliku w swoim skrypcie. Odwiedź [forum wsparcia](https://forum.aspose.com/c/slides/11) po pomoc.
+**P2: Czy mogę dodać inne kształty oprócz elips?**  
+Tak, Aspose.Slides obsługuje różne kształty, takie jak prostokąty i linie.
 
-**P4: Jak zapisywać prezentacje w różnych formatach?**
-- Używać `pres.save` z odpowiednim `SaveFormat`, takich jak PDF lub XPS.
+**P3: Co zrobić, jeśli moja licencja nie działa prawidłowo?**  
+Sprawdź dwukrotnie ścieżkę pliku w swoim skrypcie. Odwiedź [forum wsparcia](https://forum.aspose.com/c/slides/11) po pomoc.
 
-**P5: Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnego okresu próbnego?**
-- Bezpłatna wersja próbna obejmuje znak wodny na slajdach. Aby uzyskać pełną funkcjonalność, rozważ uzyskanie licencji tymczasowej.
+**P4: Jak zapisywać prezentacje w różnych formatach?**  
+Używać `pres.save` z odpowiednim `SaveFormat`, takich jak PDF lub XPS.
+
+**P5: Czy istnieją jakieś ograniczenia w korzystaniu z bezpłatnego okresu próbnego?**  
+Bezpłatna wersja próbna obejmuje znak wodny na slajdach. Aby uzyskać pełną funkcjonalność, rozważ uzyskanie licencji tymczasowej.
 
 ## Zasoby
 Aby dowiedzieć się więcej o Aspose.Slides dla języka Python:

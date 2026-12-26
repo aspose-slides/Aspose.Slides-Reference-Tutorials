@@ -139,20 +139,21 @@ Teraz wiesz, jak tworzyć i formatować tabele w programie PowerPoint za pomocą
 Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w prawdziwym projekcie i zobacz, jak przekształca ono Twój przepływ pracy!
 
 ## Sekcja FAQ
-**1. Jak zainstalować Aspose.Slides dla Java?**
-- Możesz użyć Maven, Gradle lub pobrać bezpośrednio ze strony [Strona internetowa Aspose](https://releases.aspose.com/slides/java/).
 
-**2. Czy mogę sformatować tylko określone obramowania komórki?**
-- Tak, możesz dostosować każdą ramkę indywidualnie, używając `getCellFormat().getBorderTop()`, `getBorderBottom()`itd.
+**1. Jak zainstalować Aspose.Slides dla Java?**  
+Możesz użyć Maven, Gradle lub pobrać bezpośrednio ze strony [Strona internetowa Aspose](https://releases.aspose.com/slides/java/).
 
-**3. Co się stanie, jeśli dane w tabeli przekroczą limit miejsca na slajdzie?**
-- Aby zwiększyć czytelność, rozważ dostosowanie szerokości kolumn lub podzielenie danych na kilka slajdów.
+**2. Czy mogę sformatować tylko określone obramowania komórki?**  
+Tak, możesz dostosować każdą ramkę indywidualnie, używając `getCellFormat().getBorderTop()`, `getBorderBottom()`itd.
 
-**4. Jak zmienić kolor tła komórki?**
-- Używać `cell.getFillFormat().setFillType(FillType.Solid)` i ustaw żądany kolor za pomocą `getSolidFillColor().setColor()`.
+**3. Co się stanie, jeśli dane w tabeli przekroczą limit miejsca na slajdzie?**  
+Aby zwiększyć czytelność, rozważ dostosowanie szerokości kolumn lub podzielenie danych na kilka slajdów.
 
-**5. Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Slides for Java w projektach komercyjnych?**
-- Upewnij się, że posiadasz odpowiednią licencję, jeśli zamierzasz korzystać z programu po zakończeniu okresu próbnego lub w celach komercyjnych.
+**4. Jak zmienić kolor tła komórki?**  
+Używać `cell.getFillFormat().setFillType(FillType.Solid)` i ustaw żądany kolor za pomocą `getSolidFillColor().setColor()`.
+
+**5. Czy istnieją jakieś ograniczenia w korzystaniu z Aspose.Slides for Java w projektach komercyjnych?**  
+Upewnij się, że posiadasz odpowiednią licencję, jeśli zamierzasz korzystać z programu po zakończeniu okresu próbnego lub w celach komercyjnych.
 
 ## Zasoby
 Więcej informacji znajdziesz w następujących zasobach:

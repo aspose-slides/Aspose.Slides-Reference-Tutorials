@@ -106,16 +106,22 @@ Podczas pracy ze złożonymi prezentacjami w środowisku .NET:
 ## Wniosek
 W tym przewodniku dowiesz się, jak tworzyć złożone kształty niestandardowe za pomocą Aspose.Slides dla .NET. Postępując zgodnie z opisanymi krokami, możesz wzbogacić swoje prezentacje o złożone projekty dostosowane do Twoich potrzeb. Jeśli ten samouczek okazał się pomocny, odkryj więcej tego, co oferuje Aspose.Slides, zagłębiając się w jego [dokumentacja](https://reference.aspose.com/slides/net/).
 ## Sekcja FAQ
-**P1: Czym jest kształt złożony w Aspose.Slides?**
-- Kształt złożony łączy w sobie wiele ścieżek geometrycznych w jeden niestandardowy projekt.
-**P2: Jak zainstalować Aspose.Slides dla platformy .NET?**
-- Aby dodać pakiet do projektu, użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub Menedżera pakietów NuGet.
-**P3: Czy mogę używać Aspose.Slides w projektach komercyjnych?**
-- Tak, ale wymagana jest ważna licencja. Zacznij od bezpłatnego okresu próbnego, jeśli chcesz poznać jego możliwości.
-**P4: Jakie problemy najczęściej występują przy tworzeniu kształtów złożonych?**
-- Upewnij się, że ścieżki są prawidłowo zdefiniowane i kompatybilne na potrzeby scalania; sprawdź, czy nie występują błędy licencyjne.
-**P5: Jak mogę zoptymalizować wydajność aplikacji Aspose.Slides?**
-- Stosuj efektywne praktyki przetwarzania danych, aktualizuj swoją bibliotekę i efektywnie zarządzaj wykorzystaniem pamięci.
+
+**P1: Czym jest kształt złożony w Aspose.Slides?**  
+Kształt złożony łączy w sobie wiele ścieżek geometrycznych w jeden niestandardowy projekt.
+
+**P2: Jak zainstalować Aspose.Slides dla platformy .NET?**  
+Aby dodać pakiet do projektu, użyj interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub Menedżera pakietów NuGet.
+
+**P3: Czy mogę używać Aspose.Slides w projektach komercyjnych?**  
+Tak, ale wymagana jest ważna licencja. Zacznij od bezpłatnego okresu próbnego, jeśli chcesz poznać jego możliwości.
+
+**P4: Jakie problemy najczęściej występują przy tworzeniu kształtów złożonych?**  
+Upewnij się, że ścieżki są prawidłowo zdefiniowane i kompatybilne na potrzeby scalania; sprawdź, czy nie występują błędy licencyjne.
+
+**P5: Jak mogę zoptymalizować wydajność aplikacji Aspose.Slides?**  
+Stosuj efektywne praktyki przetwarzania danych, aktualizuj swoją bibliotekę i efektywnie zarządzaj wykorzystaniem pamięci.
+
 ## Zasoby
 Więcej informacji znajdziesz tutaj:
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

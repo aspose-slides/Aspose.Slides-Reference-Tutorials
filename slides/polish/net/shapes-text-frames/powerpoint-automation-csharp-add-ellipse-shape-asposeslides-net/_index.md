@@ -133,20 +133,20 @@ Następnym krokiem jest zapoznanie się z bardziej zaawansowanymi funkcjami paki
 
 ## Sekcja FAQ
 
-**1. Jak radzić sobie z wyjątkami podczas tworzenia katalogów?**
-- Używać `try-catch` bloki w kodzie tworzenia katalogu umożliwiające zarządzanie potencjalnymi wyjątkami, takimi jak nieautoryzowany dostęp lub problemy ze ścieżką.
+**1. Jak radzić sobie z wyjątkami podczas tworzenia katalogów?**  
+Używać `try-catch` bloki w kodzie tworzenia katalogu umożliwiające zarządzanie potencjalnymi wyjątkami, takimi jak nieautoryzowany dostęp lub problemy ze ścieżką.
 
-**2. Czy Aspose.Slides umożliwia tworzenie plików PowerPoint „w locie” w aplikacji internetowej?**
-- Tak, jest to możliwe dzięki zintegrowaniu Aspose.Slides z aplikacjami ASP.NET, co pozwala na dynamiczne generowanie plików na podstawie danych wprowadzonych przez użytkownika.
+**2. Czy Aspose.Slides umożliwia tworzenie plików PowerPoint „w locie” w aplikacji internetowej?**  
+Tak, jest to możliwe dzięki zintegrowaniu Aspose.Slides z aplikacjami ASP.NET, co pozwala na dynamiczne generowanie plików na podstawie danych wprowadzonych przez użytkownika.
 
-**3. Czy liczba slajdów, do których mogę dodawać kształty tą metodą, jest ograniczona?**
-- Głównym ograniczeniem jest pamięć systemowa. Jednak Aspose.Slides sprawnie zarządza zasobami, więc stosując odpowiednie praktyki kodowania, będziesz w stanie obsłużyć duże prezentacje.
+**3. Czy liczba slajdów, do których mogę dodawać kształty tą metodą, jest ograniczona?**  
+Głównym ograniczeniem jest pamięć systemowa. Jednak Aspose.Slides sprawnie zarządza zasobami, więc stosując odpowiednie praktyki kodowania, będziesz w stanie obsłużyć duże prezentacje.
 
-**4. Jak dostosować wygląd dodanych kształtów?**
-- Użyj metod takich jak `FillFormat` I `LineFormat` na obiektach kształtu, aby dostosować kolory, obramowania i inne ustawienia.
+**4. Jak dostosować wygląd dodanych kształtów?**  
+Użyj metod takich jak `FillFormat` I `LineFormat` na obiektach kształtu, aby dostosować kolory, obramowania i inne ustawienia.
 
-**5. Jakie inne kształty mogę dodać za pomocą Aspose.Slides?**
-- Oprócz elips można dodawać prostokąty, linie, pola tekstowe, obrazy i różne wstępnie zdefiniowane lub niestandardowe kształty.
+**5. Jakie inne kształty mogę dodać za pomocą Aspose.Slides?**  
+Oprócz elips można dodawać prostokąty, linie, pola tekstowe, obrazy i różne wstępnie zdefiniowane lub niestandardowe kształty.
 
 ## Zasoby
 

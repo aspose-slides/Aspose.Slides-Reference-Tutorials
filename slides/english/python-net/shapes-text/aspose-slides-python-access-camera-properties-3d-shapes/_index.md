@@ -119,20 +119,20 @@ Ready to try it? Dive into the resources below or experiment with different pres
 
 ## FAQ Section
 
-**Q1: How do I handle presentations without 3D shapes?**
-- **A**: Check for shape types before accessing their properties; not all shapes have 3D formats.
+**Q1: How do I handle presentations without 3D shapes?**  
+**A**: Check for shape types before accessing their properties; not all shapes have 3D formats.
 
-**Q2: Can I modify camera settings programmatically?**
-- **A**: Yes, you can set new values using the `set_field` methods available on the `three_d_format` object.
+**Q2: Can I modify camera settings programmatically?**  
+**A**: Yes, you can set new values using the `set_field` methods available on the `three_d_format` object.
 
-**Q3: Is Aspose.Slides for Python compatible with other programming languages?**
-- **A**: While this tutorial focuses on Python, Aspose.Slides is also available for .NET and Java environments.
+**Q3: Is Aspose.Slides for Python compatible with other programming languages?**  
+**A**: While this tutorial focuses on Python, Aspose.Slides is also available for .NET and Java environments.
 
-**Q4: What if I encounter a license error during setup?**
-- **A**: Ensure your trial or temporary license file is correctly placed in the working directory and loaded into your script.
+**Q4: What if I encounter a license error during setup?**  
+**A**: Ensure your trial or temporary license file is correctly placed in the working directory and loaded into your script.
 
-**Q5: Are there limitations to accessing camera properties?**
-- **A**: Accessing these properties is straightforward, but ensure you handle exceptions when shapes do not have 3D configurations.
+**Q5: Are there limitations to accessing camera properties?**  
+**A**: Accessing these properties is straightforward, but ensure you handle exceptions when shapes do not have 3D configurations.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

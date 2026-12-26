@@ -160,20 +160,21 @@ Agora você aprendeu a criar uma apresentação do PowerPoint usando o Aspose.Sl
 Pronto para começar? Experimente implementar esta solução no seu próximo projeto .NET e explore os amplos recursos que o Aspose.Slides oferece!
 
 ## Seção de perguntas frequentes
-**P1: Posso usar o Aspose.Slides com outras linguagens de programação?**
-- Sim, o Aspose.Slides está disponível para Java, Python e muito mais.
 
-**P2: Como lidar com apresentações grandes de forma eficiente?**
-- Considere processar slides em partes e usar métodos assíncronos para gerenciar melhor os recursos.
+**Posso usar o Aspose.Slides com outras linguagens de programação?**  
+Sim, o Aspose.Slides está disponível para Java, Python e muito mais.
 
-**P3: Existe uma maneira de adicionar imagens à apresentação?**
-- Com certeza! Use `presentation.Slides[0].Shapes.AddPictureFrame()` com seu fluxo de arquivos de imagem.
+**Como lidar com apresentações grandes de forma eficiente?**  
+Considere processar slides em partes e usar métodos assíncronos para gerenciar melhor os recursos.
 
-**T4: Em quais formatos posso salvar apresentações, além de PPTX?**
-- O Aspose.Slides suporta salvar em vários formatos, como PDF e ODP.
+**Existe uma maneira de adicionar imagens à apresentação?**  
+Com certeza! Use `presentation.Slides[0].Shapes.AddPictureFrame()` com seu fluxo de arquivos de imagem.
 
-**P5: Como soluciono problemas comuns com transmissões?**
-- Garantir o descarte adequado dos fluxos utilizando `using` instruções para evitar vazamentos de memória ou violações de acesso.
+**Em quais formatos posso salvar apresentações, além de PPTX?**  
+O Aspose.Slides suporta salvar em vários formatos, como PDF e ODP.
+
+**Como soluciono problemas comuns com transmissões?**  
+Garantir o descarte adequado dos fluxos utilizando `using` instruções para evitar vazamentos de memória ou violações de acesso.
 
 ## Recursos
 Explore estes recursos para obter mais informações e suporte:

@@ -143,20 +143,20 @@ Prochaines étapes ? Expérimentez différents paramètres audio et intégrez c
 
 ## Section FAQ
 
-**Q1 :** Comment ajouter plusieurs fichiers audio à une seule diapositive ?
-- Appel `AddAudioFrameEmbedded` pour chaque fichier audio que vous souhaitez intégrer, en ajustant leurs coordonnées en conséquence.
+**Q1: Comment ajouter plusieurs fichiers audio à une seule diapositive ?**  
+Appel `AddAudioFrameEmbedded` pour chaque fichier audio que vous souhaitez intégrer, en ajustant leurs coordonnées en conséquence.
 
-**Q2 :** Puis-je utiliser différents formats audio avec Aspose.Slides .NET ?
-- Oui, Aspose.Slides prend en charge différents formats audio. Vérifiez la compatibilité en consultant la documentation.
+**Q2: Puis-je utiliser différents formats audio avec Aspose.Slides .NET ?**  
+Oui, Aspose.Slides prend en charge différents formats audio. Vérifiez la compatibilité en consultant la documentation.
 
-**Q3 :** Que faire si ma présentation plante lors de la lecture audio ?
-- Vérifiez que les paramètres du lecteur multimédia de votre système sont compatibles et assurez-vous que des ressources suffisantes sont disponibles.
+**Q3: Que faire si ma présentation plante lors de la lecture audio ?**  
+Vérifiez que les paramètres du lecteur multimédia de votre système sont compatibles et assurez-vous que des ressources suffisantes sont disponibles.
 
-**Q4 :** Comment mettre à jour une image audio existante dans une diapositive ?
-- Accéder au spécifique `IAudioFrame` objet dans votre collection de diapositives, puis ajustez ses propriétés selon vos besoins.
+**Q4: Comment mettre à jour une image audio existante dans une diapositive ?**  
+Accéder au spécifique `IAudioFrame` objet dans votre collection de diapositives, puis ajustez ses propriétés selon vos besoins.
 
-**Q5 :** Aspose.Slides peut-il gérer de grandes présentations avec de nombreux éléments multimédias ?
-- Oui, mais tenez compte des conseils de performance et de gestion des ressources pour une fonctionnalité optimale.
+**Q5: Aspose.Slides peut-il gérer de grandes présentations avec de nombreux éléments multimédias ?**  
+Oui, mais tenez compte des conseils de performance et de gestion des ressources pour une fonctionnalité optimale.
 
 ## Ressources
 

@@ -168,20 +168,20 @@ Bu eğitim size Aspose.Slides for Python kullanarak PowerPoint slaytlarındaki s
 
 ## SSS Bölümü
 
-**S1: Bir slaytta birden fazla paragraf olması durumunda ne yapmalıyım?**
-- Her paragrafı bir döngü kullanarak yineleyin.
+**S1: Bir slaytta birden fazla paragraf olması durumunda ne yapmalıyım?**  
+Her paragrafı bir döngü kullanarak yineleyin.
 
-**S2: Tüm slaytların satır aralığını aynı anda ayarlayabilir miyim?**
-- Evet, değişiklikleri evrensel olarak uygulamak için tüm slaytlar arasında geçiş yaparak.
+**S2: Tüm slaytların satır aralığını aynı anda ayarlayabilir miyim?**  
+Evet, değişiklikleri evrensel olarak uygulamak için tüm slaytlar arasında geçiş yaparak.
 
-**S3: Sunumumda metin çerçeveli şekiller yoksa ne olur?**
-- Bu tür durumları kontrol etmek ve yönetmek için hata işlemeyi uygulayın.
+**S3: Sunumumda metin çerçeveli şekiller yoksa ne olur?**  
+Bu tür durumları kontrol etmek ve yönetmek için hata işlemeyi uygulayın.
 
-**S4: Bu betik tarafından yapılan değişiklikleri nasıl geri alabilirim?**
-- Orijinal dosyanın bir yedeğini alın veya iş akışınıza geri alma özelliğini uygulayın.
+**S4: Bu betik tarafından yapılan değişiklikleri nasıl geri alabilirim?**  
+Orijinal dosyanın bir yedeğini alın veya iş akışınıza geri alma özelliğini uygulayın.
 
-**S5: Aspose.Slides diğer sunum formatlarını destekliyor mu?**
-- Evet, PPTX, PDF ve daha fazlasını destekler.
+**S5: Aspose.Slides diğer sunum formatlarını destekliyor mu?**  
+Evet, PPTX, PDF ve daha fazlasını destekler.
 
 ## Kaynaklar
 

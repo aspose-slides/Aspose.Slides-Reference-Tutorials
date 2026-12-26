@@ -145,20 +145,20 @@ Klaar om het uit te proberen? Duik in de documentatie op [Aspose-documentatie](h
 
 ## FAQ-sectie
 
-**V1: Hoe installeer ik Aspose.Slides op een Linux-systeem?**
-- Gebruik .NET Core, dat platformonafhankelijk compatibel is. Volg dezelfde stappen als hierboven om het pakket toe te voegen.
+**V1: Hoe installeer ik Aspose.Slides op een Linux-systeem?**  
+Gebruik .NET Core, dat platformonafhankelijk compatibel is. Volg dezelfde stappen als hierboven om het pakket toe te voegen.
 
-**V2: Kan ik andere vormen opmaken met Aspose.Slides?**
-- Ja, u kunt opmaak toepassen op verschillende vormen die verder gaan dan fotolijsten met behulp van Aspose.Slides-methoden.
+**V2: Kan ik andere vormen opmaken met Aspose.Slides?**  
+Ja, u kunt opmaak toepassen op verschillende vormen die verder gaan dan fotolijsten met behulp van Aspose.Slides-methoden.
 
-**V3: Is er een manier om het maken van dia's in bulk te automatiseren?**
-- Absoluut. Gebruik lussen en definieer programmatisch eigenschappen voor elke dia om het proces te automatiseren.
+**V3: Is er een manier om het maken van dia's in bulk te automatiseren?**  
+Absoluut. Gebruik lussen en definieer programmatisch eigenschappen voor elke dia om het proces te automatiseren.
 
-**V4: Wat moet ik doen als mijn afbeelding niet goed wordt geladen?**
-- Zorg ervoor dat het pad naar de afbeelding correct is en dat de bestandsindeling door PowerPoint wordt ondersteund.
+**V4: Wat moet ik doen als mijn afbeelding niet goed wordt geladen?**  
+Zorg ervoor dat het pad naar de afbeelding correct is en dat de bestandsindeling door PowerPoint wordt ondersteund.
 
-**V5: Kan ik dynamisch verschillende rotatiehoeken toepassen op basis van de inhoud?**
-- Ja, u kunt voorwaardelijke logica in uw code instellen om de rotatiehoek aan te passen op basis van specifieke criteria.
+**V5: Kan ik dynamisch verschillende rotatiehoeken toepassen op basis van de inhoud?**  
+Ja, u kunt voorwaardelijke logica in uw code instellen om de rotatiehoek aan te passen op basis van specifieke criteria.
 
 ## Bronnen
 Voor verdere informatie en ondersteuning:

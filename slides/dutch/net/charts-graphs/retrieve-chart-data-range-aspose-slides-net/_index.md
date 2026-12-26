@@ -121,20 +121,20 @@ In deze tutorial hebben we het ophalen van grafiekgegevensbereiken onderzocht me
 
 ## FAQ-sectie
 
-**Vraag 1:** Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides .NET?
-- **A:** Een compatibele .NET-omgeving en basiskennis van C#-programmeren zijn vereist.
+**Vraag 1: Wat zijn de systeemvereisten voor het gebruik van Aspose.Slides .NET?**  
+Een compatibele .NET-omgeving en basiskennis van C#-programmeren zijn vereist.
 
-**Vraag 2:** Hoe kan ik grote datasets in diagrammen verwerken zonder dat de prestaties verslechteren?
-- **A:** Gebruik efficiënte gegevensstructuren en beheer het geheugen door objecten snel te verwijderen.
+**Vraag 2: Hoe kan ik grote datasets in diagrammen verwerken zonder dat de prestaties verslechteren?**  
+Gebruik efficiënte gegevensstructuren en beheer het geheugen door objecten snel te verwijderen.
 
-**Vraag 3:** Kan Aspose.Slides werken met presentaties die meerdere grafiektypen bevatten?
-- **A:** Ja, het ondersteunt verschillende grafiektypen. Zorg ervoor dat u de juiste gebruikt. `ChartType` bij het toevoegen van grafieken.
+**Vraag 3: Kan Aspose.Slides werken met presentaties die meerdere grafiektypen bevatten?**  
+Ja, het ondersteunt verschillende grafiektypen. Zorg ervoor dat u de juiste gebruikt. `ChartType` bij het toevoegen van grafieken.
 
-**Vraag 4:** Wat moet ik doen als er fouten optreden bij het ophalen van gegevensbereiken?
-- **A:** Controleer of de grafiek correct is ingevuld en op de dia staat.
+**Vraag 4: Wat moet ik doen als er fouten optreden bij het ophalen van gegevensbereiken?**  
+Controleer of de grafiek correct is ingevuld en op de dia staat.
 
-**Vraag 5:** Hoe kan ik grafiekgegevens programmatisch bijwerken?
-- **A:** Gebruik Aspose.Slides-methoden om grafiekgegevensobjecten rechtstreeks in uw code te manipuleren.
+**Vraag 5: Hoe kan ik grafiekgegevens programmatisch bijwerken?**  
+Gebruik Aspose.Slides-methoden om grafiekgegevensobjecten rechtstreeks in uw code te manipuleren.
 
 ## Bronnen
 

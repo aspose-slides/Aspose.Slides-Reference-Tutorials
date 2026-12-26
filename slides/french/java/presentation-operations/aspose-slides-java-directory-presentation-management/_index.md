@@ -149,20 +149,20 @@ Vous savez désormais gérer efficacement les répertoires et créer des présen
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.Slides avec d’autres frameworks Java ?**
-- Oui, il s'intègre bien avec les projets Spring Boot, Maven et Gradle.
+**Q1: Puis-je utiliser Aspose.Slides avec d’autres frameworks Java ?**  
+Oui, il s'intègre bien avec les projets Spring Boot, Maven et Gradle.
 
-**Q2 : Comment gérer des présentations volumineuses de manière efficace en termes de mémoire ?**
-- Utilisez les API de streaming fournies par Aspose pour gérer des fichiers volumineux sans les charger entièrement en mémoire.
+**Q2: Comment gérer des présentations volumineuses de manière efficace en termes de mémoire ?**  
+Utilisez les API de streaming fournies par Aspose pour gérer des fichiers volumineux sans les charger entièrement en mémoire.
 
-**Q3 : Quels sont les coûts de licence pour l'utilisation d'Aspose.Slides ?**
-- Les prix varient en fonction de l'utilisation ; visitez [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour plus de détails.
+**Q3: Quels sont les coûts de licence pour l'utilisation d'Aspose.Slides ?**  
+Les prix varient en fonction de l'utilisation ; visitez [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour plus de détails.
 
-**Q4 : Existe-t-il un support pour différents formats de fichiers en plus de PPTX ?**
-- Oui, Aspose.Slides prend en charge plusieurs formats tels que PDF, XPS, etc.
+**Q4: Existe-t-il un support pour différents formats de fichiers en plus de PPTX ?**  
+Oui, Aspose.Slides prend en charge plusieurs formats tels que PDF, XPS, etc.
 
-**Q5 : Comment puis-je modifier une diapositive existante dans une présentation ?**
-- Utilisez le `getSlides()` méthode pour accéder aux diapositives et appliquer les modifications selon les besoins.
+**Q5: Comment puis-je modifier une diapositive existante dans une présentation ?**  
+Utilisez le `getSlides()` méthode pour accéder aux diapositives et appliquer les modifications selon les besoins.
 
 ## Ressources
 

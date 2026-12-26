@@ -184,20 +184,20 @@ Siguiendo esta guía, ha aprendido a manipular imágenes eficientemente en prese
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Qué es Aspose.Slides para Java?**
-- **A**:Es una biblioteca que le permite crear, modificar y guardar presentaciones mediante programación utilizando Java.
+**P1: ¿Qué es Aspose.Slides para Java?**  
+**A**:Es una biblioteca que le permite crear, modificar y guardar presentaciones mediante programación utilizando Java.
 
-**P2: ¿Cómo instalo Aspose.Slides usando Maven?**
-- **A**:Agregue la dependencia en su `pom.xml` archivo como se muestra arriba.
+**P2: ¿Cómo instalo Aspose.Slides usando Maven?**  
+**A**:Agregue la dependencia en su `pom.xml` archivo como se muestra arriba.
 
-**P3: ¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-- **A**Sí, Aspose ofrece bibliotecas para .NET, C++ y más. Consulta sus [documentación](https://reference.aspose.com/) Para más detalles.
+**P3: ¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+**A**Sí, Aspose ofrece bibliotecas para .NET, C++ y más. Consulta sus [documentación](https://reference.aspose.com/) Para más detalles.
 
-**P4: ¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**
-- **A**:Optimice su código administrando recursos de manera efectiva y utilizando estructuras de datos eficientes.
+**P4: ¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**  
+**A**:Optimice su código administrando recursos de manera efectiva y utilizando estructuras de datos eficientes.
 
-**P5: ¿Existe una versión gratuita de Aspose.Slides?**
-- **A**:Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/slides/java/) para probar sus características.
+**P5: ¿Existe una versión gratuita de Aspose.Slides?**  
+**A**:Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/slides/java/) para probar sus características.
 
 ## Recursos
 

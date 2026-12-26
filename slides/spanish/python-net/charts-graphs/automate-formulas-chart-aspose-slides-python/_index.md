@@ -157,20 +157,20 @@ Siéntase libre de profundizar en los recursos y la documentación adicionales d
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cómo puedo empezar a utilizar Aspose.Slides Python?**
-- Instálelo usando pip, obtenga una licencia temporal para uso de prueba y siga tutoriales como este.
+**1. ¿Cómo puedo empezar a utilizar Aspose.Slides Python?**  
+Instálelo usando pip, obtenga una licencia temporal para uso de prueba y siga tutoriales como este.
 
-**2. ¿Puedo establecer fórmulas complejas en las celdas de datos del gráfico?**
-- Sí, se admiten tanto la notación estándar como la R1C1 para la creación de fórmulas versátiles.
+**2. ¿Puedo establecer fórmulas complejas en las celdas de datos del gráfico?**  
+Sí, se admiten tanto la notación estándar como la R1C1 para la creación de fórmulas versátiles.
 
-**3. ¿Qué tipos de gráficos pueden utilizar estas fórmulas?**
-- Aspose.Slides admite varios tipos de gráficos, incluidos gráficos de barras, columnas, circulares, etc., lo que permite amplias posibilidades de aplicación.
+**3. ¿Qué tipos de gráficos pueden utilizar estas fórmulas?**  
+Aspose.Slides admite varios tipos de gráficos, incluidos gráficos de barras, columnas, circulares, etc., lo que permite amplias posibilidades de aplicación.
 
-**4. ¿Existe alguna limitación que deba tener en cuenta al utilizar fórmulas en las diapositivas?**
-- Tenga en cuenta las referencias del rango de datos y asegúrese de que estén dentro del conjunto de datos del gráfico.
+**4. ¿Existe alguna limitación que deba tener en cuenta al utilizar fórmulas en las diapositivas?**  
+Tenga en cuenta las referencias del rango de datos y asegúrese de que estén dentro del conjunto de datos del gráfico.
 
-**5. ¿Cómo puedo solucionar problemas con cálculos de fórmulas que no se muestran correctamente?**
-- Verifique nuevamente la sintaxis de su fórmula, los rangos de datos y asegúrese de que todas las bibliotecas necesarias estén instaladas e importadas correctamente.
+**5. ¿Cómo puedo solucionar problemas con cálculos de fórmulas que no se muestran correctamente?**  
+Verifique nuevamente la sintaxis de su fórmula, los rangos de datos y asegúrese de que todas las bibliotecas necesarias estén instaladas e importadas correctamente.
 
 ## Recursos
 

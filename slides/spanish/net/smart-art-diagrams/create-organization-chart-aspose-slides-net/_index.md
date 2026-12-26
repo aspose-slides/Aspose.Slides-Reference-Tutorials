@@ -105,20 +105,21 @@ Ya aprendió a crear un organigrama básico con Aspose.Slides para .NET. Desde i
 Para una mayor exploración, considere profundizar en diseños SmartArt más complejos e integrarlos con otros sistemas o bases de datos.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo personalizar los colores de mi organigrama?**
-- Sí, Aspose.Slides permite la personalización de estilos de nodos, incluidos los colores.
 
-**P2: ¿Cómo puedo agregar múltiples niveles a mi organigrama?**
-- Puede agregar más nodos y definir relaciones padre-hijo mediante programación.
+**¿Puedo personalizar los colores de mi organigrama?**  
+Sí, Aspose.Slides permite la personalización de estilos de nodos, incluidos los colores.
 
-**P3: ¿Es posible exportar a otros formatos que no sean PPTX?**
-- ¡Por supuesto! Explora diferentes `SaveFormat` opciones como formatos PDF o de imagen.
+**¿Cómo puedo agregar múltiples niveles a mi organigrama?**  
+Puede agregar más nodos y definir relaciones padre-hijo mediante programación.
 
-**P4: ¿Qué pasa si la estructura de mi organización cambia con frecuencia?**
-- Automatice las actualizaciones integrándose con los sistemas de RRHH para la obtención de datos en tiempo real.
+**¿Es posible exportar a otros formatos que no sean PPTX?**  
+¡Por supuesto! Explora diferentes `SaveFormat` opciones como formatos PDF o de imagen.
 
-**Q5: ¿Cómo puedo solucionar errores en la creación de SmartArt?**
-- Consulte Aspose.Slides [documentación](https://reference.aspose.com/slides/net/) y foros para obtener sugerencias para solucionar problemas.
+**¿Qué pasa si la estructura de mi organización cambia con frecuencia?**  
+Automatice las actualizaciones integrándose con los sistemas de RRHH para la obtención de datos en tiempo real.
+
+**¿Cómo puedo solucionar errores en la creación de SmartArt?**  
+Consulte Aspose.Slides [documentación](https://reference.aspose.com/slides/net/) y foros para obtener sugerencias para solucionar problemas.
 
 ## Recursos
 Para obtener información más detallada, explore estos recursos:

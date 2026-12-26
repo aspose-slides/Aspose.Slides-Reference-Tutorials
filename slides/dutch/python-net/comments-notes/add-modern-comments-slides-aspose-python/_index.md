@@ -142,20 +142,20 @@ Ontdek de extra functies van Aspose.Slides, zoals het toevoegen van multimedia-e
 
 ## FAQ-sectie
 
-**Vraag 1:** Hoe installeer ik Aspose.Slides voor Python?
-- **A:** Gebruik `pip install aspose.slides` in uw opdrachtregelinterface.
+**Vraag 1: Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik `pip install aspose.slides` in uw opdrachtregelinterface.
 
-**Vraag 2:** Kunnen er opmerkingen aan elke dia worden toegevoegd?
-- **A:** Ja, u kunt de doeldia opgeven via de index.
+**Vraag 2: Kunnen er opmerkingen aan elke dia worden toegevoegd?**  
+Ja, u kunt de doeldia opgeven via de index.
 
-**Vraag 3:** Zijn er beperkingen aan het aantal reacties?
-- **A:** Er zijn geen vaste grenzen, maar houd er rekening mee dat grote aantallen gevolgen kunnen hebben voor de prestaties.
+**Vraag 3: Zijn er beperkingen aan het aantal reacties?**  
+Er zijn geen vaste grenzen, maar houd er rekening mee dat grote aantallen gevolgen kunnen hebben voor de prestaties.
 
-**Vraag 4:** Hoe ga ik om met fouten bij het toevoegen van opmerkingen?
-- **A:** Zorg ervoor dat alle parameters correct zijn ingesteld en controleer op geldige dia-indices.
+**Vraag 4: Hoe ga ik om met fouten bij het toevoegen van opmerkingen?**  
+Zorg ervoor dat alle parameters correct zijn ingesteld en controleer op geldige dia-indices.
 
-**Vraag 5:** Kan ik de positie van opmerkingen dynamisch wijzigen?
-- **A:** Ja, pas de `PointF` parameter om opmerkingen indien nodig opnieuw te positioneren.
+**Vraag 5: Kan ik de positie van opmerkingen dynamisch wijzigen?**  
+Ja, pas de `PointF` parameter om opmerkingen indien nodig opnieuw te positioneren.
 
 ## Bronnen
 

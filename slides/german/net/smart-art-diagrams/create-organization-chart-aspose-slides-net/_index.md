@@ -105,20 +105,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET ein einfaches Organig
 Um die Möglichkeiten weiter zu vertiefen, können Sie sich mit komplexeren SmartArt-Layouts befassen und diese in andere Systeme oder Datenbanken integrieren.
 
 ## FAQ-Bereich
-**F1: Kann ich die Farben meines Organigramms anpassen?**
-- Ja, Aspose.Slides ermöglicht die Anpassung von Knotenstilen einschließlich Farben.
 
-**F2: Wie kann ich meinem Organigramm mehrere Ebenen hinzufügen?**
-- Sie können weitere Knoten hinzufügen und Eltern-Kind-Beziehungen programmgesteuert definieren.
+**F1: Kann ich die Farben meines Organigramms anpassen?**  
+Ja, Aspose.Slides ermöglicht die Anpassung von Knotenstilen einschließlich Farben.
 
-**F3: Ist es möglich, in andere Formate als PPTX zu exportieren?**
-- Absolut! Entdecken Sie verschiedene `SaveFormat` Optionen wie PDF oder Bildformate.
+**F2: Wie kann ich meinem Organigramm mehrere Ebenen hinzufügen?**  
+Sie können weitere Knoten hinzufügen und Eltern-Kind-Beziehungen programmgesteuert definieren.
 
-**F4: Was ist, wenn sich meine Organisationsstruktur häufig ändert?**
-- Automatisieren Sie Updates durch die Integration mit HR-Systemen zum Abrufen von Daten in Echtzeit.
+**F3: Ist es möglich, in andere Formate als PPTX zu exportieren?**  
+Absolut! Entdecken Sie verschiedene `SaveFormat` Optionen wie PDF oder Bildformate.
 
-**F5: Wie kann ich Fehler bei der SmartArt-Erstellung beheben?**
-- Überprüfen Sie die Aspose.Slides [Dokumentation](https://reference.aspose.com/slides/net/) und Foren für Tipps zur Fehlerbehebung.
+**F4: Was ist, wenn sich meine Organisationsstruktur häufig ändert?**  
+Automatisieren Sie Updates durch die Integration mit HR-Systemen zum Abrufen von Daten in Echtzeit.
+
+**F5: Wie kann ich Fehler bei der SmartArt-Erstellung beheben?**  
+Überprüfen Sie die Aspose.Slides [Dokumentation](https://reference.aspose.com/slides/net/) und Foren für Tipps zur Fehlerbehebung.
 
 ## Ressourcen
 Ausführlichere Informationen finden Sie in diesen Ressourcen:

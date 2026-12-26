@@ -145,20 +145,20 @@ Dans une prochaine étape, envisagez d’explorer davantage de fonctionnalités 
 
 ## Section FAQ
 
-**Q1 : Puis-je rendre des diapositives dans des formats autres que PNG ?**
-- Oui, vous pouvez utiliser différents formats d'image comme JPEG ou BMP en utilisant le `ImageFormat` classe.
+**Q1: Puis-je rendre des diapositives dans des formats autres que PNG ?**  
+Oui, vous pouvez utiliser différents formats d'image comme JPEG ou BMP en utilisant le `ImageFormat` classe.
 
-**Q2 : Comment gérer efficacement les présentations volumineuses ?**
-- Optimisez en affichant uniquement les diapositives nécessaires et en gérant soigneusement l'utilisation de la mémoire.
+**Q2: Comment gérer efficacement les présentations volumineuses ?**  
+Optimisez en affichant uniquement les diapositives nécessaires et en gérant soigneusement l'utilisation de la mémoire.
 
-**Q3 : Est-il possible d’intégrer des polices personnalisées dans ma présentation ?**
-- Absolument. Aspose.Slides vous permet d'ajouter de nouvelles polices intégrées à l'aide de `AddEmbeddedFont()` méthode.
+**Q3: Est-il possible d’intégrer des polices personnalisées dans ma présentation ?**  
+Absolument. Aspose.Slides vous permet d'ajouter de nouvelles polices intégrées à l'aide de `AddEmbeddedFont()` méthode.
 
-**Q4 : Que dois-je faire si une police n’est pas disponible sur mon système ?**
-- Utilisez la fonctionnalité d'Aspose.Slides pour intégrer et gérer les polices directement dans vos présentations.
+**Q4: Que dois-je faire si une police n’est pas disponible sur mon système ?**  
+Utilisez la fonctionnalité d'Aspose.Slides pour intégrer et gérer les polices directement dans vos présentations.
 
-**Q5 : Quelle est la durée de la licence d'essai gratuite ?**
-- La licence temporaire fournit généralement un accès complet pendant 30 jours, vous laissant ainsi suffisamment de temps pour évaluer le produit.
+**Q5: Quelle est la durée de la licence d'essai gratuite ?**  
+La licence temporaire fournit généralement un accès complet pendant 30 jours, vous laissant ainsi suffisamment de temps pour évaluer le produit.
 
 ## Ressources
 Découvrez-en plus sur Aspose.Slides :

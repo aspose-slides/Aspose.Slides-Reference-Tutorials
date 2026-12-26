@@ -150,20 +150,21 @@ Trong hướng dẫn này, chúng ta đã khám phá cách truy cập và sửa 
 Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn của Aspose.Slides hoặc tích hợp các khả năng này vào các ứng dụng lớn hơn. Tại sao không thử triển khai giải pháp này trong dự án tiếp theo của bạn?
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Thuộc tính tùy chỉnh trong PowerPoint là gì?**
-- A1: Thuộc tính tùy chỉnh cho phép bạn lưu trữ siêu dữ liệu bổ sung trong bản trình bày, có thể được sử dụng cho nhiều tác vụ quản lý dữ liệu và tự động hóa khác nhau.
 
-**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven?**
-- A2: Thêm sự phụ thuộc vào `pom.xml` như được hiển thị trong phần thiết lập của hướng dẫn này.
+**Câu hỏi 1: Thuộc tính tùy chỉnh trong PowerPoint là gì?**  
+Thuộc tính tùy chỉnh cho phép bạn lưu trữ siêu dữ liệu bổ sung trong bản trình bày, có thể được sử dụng cho nhiều tác vụ quản lý dữ liệu và tự động hóa khác nhau.
 
-**Câu hỏi 3: Tôi có thể sửa đổi các thuộc tính tích hợp sẵn không?**
-- A3: Có, bạn có thể truy cập và thay đổi các thuộc tính tích hợp như tác giả hoặc tiêu đề bằng các phương pháp tương tự.
+**Câu hỏi 2: Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven?**  
+Thêm sự phụ thuộc vào `pom.xml` như được hiển thị trong phần thiết lập của hướng dẫn này.
 
-**Câu hỏi 4: Nếu bài thuyết trình của tôi không có bất kỳ thuộc tính tùy chỉnh nào thì sao?**
-- A4: Bạn có thể thêm tên mới bằng cách đặt giá trị cho các tên thuộc tính không tồn tại, thao tác này sẽ tự động tạo tên mới.
+**Câu hỏi 3: Tôi có thể sửa đổi các thuộc tính tích hợp sẵn không?**  
+Có, bạn có thể truy cập và thay đổi các thuộc tính tích hợp như tác giả hoặc tiêu đề bằng các phương pháp tương tự.
 
-**Câu hỏi 5: Có giới hạn nào về số lượng thuộc tính tùy chỉnh mà tôi có thể thiết lập không?**
-- A5: Mặc dù Aspose.Slides hỗ trợ nhiều thuộc tính tùy chỉnh, hãy luôn đảm bảo rằng bạn quản lý tài nguyên hiệu quả để tránh các sự cố về hiệu suất.
+**Câu hỏi 4: Nếu bài thuyết trình của tôi không có bất kỳ thuộc tính tùy chỉnh nào thì sao?**  
+Bạn có thể thêm tên mới bằng cách đặt giá trị cho các tên thuộc tính không tồn tại, thao tác này sẽ tự động tạo tên mới.
+
+**Câu hỏi 5: Có giới hạn nào về số lượng thuộc tính tùy chỉnh mà tôi có thể thiết lập không?**  
+Mặc dù Aspose.Slides hỗ trợ nhiều thuộc tính tùy chỉnh, hãy luôn đảm bảo rằng bạn quản lý tài nguyên hiệu quả để tránh các sự cố về hiệu suất.
 
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:

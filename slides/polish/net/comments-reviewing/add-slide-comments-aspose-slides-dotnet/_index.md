@@ -154,20 +154,20 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami Aspose.Slides, takim
 
 ## Sekcja FAQ
 
-**P1: Czy mogę dodawać komentarze do wielu slajdów jednocześnie?**
-- Tak, powtórz `Slides` kolekcję i zastosuj kod dodawania komentarzy dla każdego slajdu, jeśli to konieczne.
+**P1: Czy mogę dodawać komentarze do wielu slajdów jednocześnie?**  
+Tak, powtórz `Slides` kolekcję i zastosuj kod dodawania komentarzy dla każdego slajdu, jeśli to konieczne.
 
-**P2: Jak usunąć komentarz?**
-- Użyj `RemoveAt` metoda na `Comments` zbiór autorów lub slajdów w celu usunięcia konkretnych komentarzy.
+**P2: Jak usunąć komentarz?**  
+Użyj `RemoveAt` metoda na `Comments` zbiór autorów lub slajdów w celu usunięcia konkretnych komentarzy.
 
-**P3: Czy istnieją jakieś ograniczenia w dodawaniu komentarzy za pomocą Aspose.Slides?**
-- Nie ma tu żadnych znaczących ograniczeń, jednak podczas pracy z dużymi prezentacjami należy pamiętać o rozmiarze pliku i wydajności.
+**P3: Czy istnieją jakieś ograniczenia w dodawaniu komentarzy za pomocą Aspose.Slides?**  
+Nie ma tu żadnych znaczących ograniczeń, jednak podczas pracy z dużymi prezentacjami należy pamiętać o rozmiarze pliku i wydajności.
 
-**P4: Jak zmienić styl czcionki komentarza?**
-- Modyfikuj `PortionFormat` Właściwości umożliwiające dostosowanie stylu, rozmiaru i koloru czcionki tekstu w komentarzach.
+**P4: Jak zmienić styl czcionki komentarza?**  
+Modyfikuj `PortionFormat` Właściwości umożliwiające dostosowanie stylu, rozmiaru i koloru czcionki tekstu w komentarzach.
 
-**P5: Czy Aspose.Slides działa ze starszymi wersjami plików PowerPoint?**
-- Tak, Aspose.Slides obsługuje szeroką gamę formatów plików, w tym starsze wersje programu PowerPoint.
+**P5: Czy Aspose.Slides działa ze starszymi wersjami plików PowerPoint?**  
+Tak, Aspose.Slides obsługuje szeroką gamę formatów plików, w tym starsze wersje programu PowerPoint.
 
 ## Zasoby
 Przeglądaj inne zasoby, które pomogą Ci lepiej opanować Aspose.Slides dla platformy .NET:

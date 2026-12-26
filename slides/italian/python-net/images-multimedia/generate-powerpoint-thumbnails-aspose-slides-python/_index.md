@@ -115,20 +115,21 @@ In questo tutorial, abbiamo esplorato come utilizzare Aspose.Slides per Python p
 I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanzate di Aspose.Slides o l'integrazione di questa funzionalità in un'applicazione più ampia. Vi invitiamo a sperimentare le potenzialità della libreria!
 
 ## Sezione FAQ
-**D1: Posso generare miniature per tutte le diapositive di una presentazione?**
-- Sì, fai un giro `pres.slides` e applichiamo lo stesso procedimento per ogni diapositiva.
 
-**D2: Come posso gestire presentazioni di grandi dimensioni senza esaurire la memoria?**
-- Elaborare le diapositive una alla volta e rilasciare esplicitamente le risorse al termine.
+**D1: Posso generare miniature per tutte le diapositive di una presentazione?**  
+Sì, fai un giro `pres.slides` e applichiamo lo stesso procedimento per ogni diapositiva.
 
-**D3: È possibile personalizzare le dimensioni delle miniature?**
-- Assolutamente! Modifica i parametri in `get_image()` per impostare la dimensione desiderata.
+**D2: Come posso gestire presentazioni di grandi dimensioni senza esaurire la memoria?**  
+Elaborare le diapositive una alla volta e rilasciare esplicitamente le risorse al termine.
 
-**D4: È possibile generare miniature da file protetti da password?**
-- Sì, fornisci la password durante il caricamento della presentazione utilizzando `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**D3: È possibile personalizzare le dimensioni delle miniature?**  
+Assolutamente! Modifica i parametri in `get_image()` per impostare la dimensione desiderata.
 
-**D5: Esistono limitazioni sui formati immagine per il salvataggio delle miniature?**
-- Sebbene JPEG sia il formato più utilizzato, è possibile esplorare altri formati, come PNG, modificando il parametro del metodo.
+**D4: È possibile generare miniature da file protetti da password?**  
+Sì, fornisci la password durante il caricamento della presentazione utilizzando `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**D5: Esistono limitazioni sui formati immagine per il salvataggio delle miniature?**  
+Sebbene JPEG sia il formato più utilizzato, è possibile esplorare altri formati, come PNG, modificando il parametro del metodo.
 
 ## Risorse
 Per ulteriori approfondimenti e supporto:

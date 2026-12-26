@@ -145,20 +145,20 @@ Erwägen Sie als nächsten Schritt, weitere Funktionen von Aspose.Slides zu erku
 
 ## FAQ-Bereich
 
-**F1: Kann ich Folien in anderen Formaten als PNG rendern?**
-- Ja, Sie können verschiedene Bildformate wie JPEG oder BMP verwenden, indem Sie `ImageFormat` Klasse.
+**F1: Kann ich Folien in anderen Formaten als PNG rendern?**  
+Ja, Sie können verschiedene Bildformate wie JPEG oder BMP verwenden, indem Sie `ImageFormat` Klasse.
 
-**F2: Wie bewältige ich große Präsentationen effizient?**
-- Optimieren Sie, indem Sie nur die erforderlichen Folien rendern und die Speichernutzung sorgfältig verwalten.
+**F2: Wie bewältige ich große Präsentationen effizient?**  
+Optimieren Sie, indem Sie nur die erforderlichen Folien rendern und die Speichernutzung sorgfältig verwalten.
 
-**F3: Ist es möglich, benutzerdefinierte Schriftarten in meine Präsentation einzubetten?**
-- Absolut. Aspose.Slides ermöglicht Ihnen das Hinzufügen neuer eingebetteter Schriftarten mithilfe der `AddEmbeddedFont()` Verfahren.
+**F3: Ist es möglich, benutzerdefinierte Schriftarten in meine Präsentation einzubetten?**  
+Absolut. Aspose.Slides ermöglicht Ihnen das Hinzufügen neuer eingebetteter Schriftarten mithilfe der `AddEmbeddedFont()` Verfahren.
 
-**F4: Was soll ich tun, wenn eine Schriftart auf meinem System nicht verfügbar ist?**
-- Verwenden Sie die Funktionalität von Aspose.Slides, um Schriftarten direkt in Ihre Präsentationen einzubetten und zu verwalten.
+**F4: Was soll ich tun, wenn eine Schriftart auf meinem System nicht verfügbar ist?**  
+Verwenden Sie die Funktionalität von Aspose.Slides, um Schriftarten direkt in Ihre Präsentationen einzubetten und zu verwalten.
 
-**F5: Wie lange ist die kostenlose Testlizenz gültig?**
-- Die temporäre Lizenz bietet in der Regel 30 Tage lang vollen Zugriff und gibt Ihnen ausreichend Zeit, das Produkt zu testen.
+**F5: Wie lange ist die kostenlose Testlizenz gültig?**  
+Die temporäre Lizenz bietet in der Regel 30 Tage lang vollen Zugriff und gibt Ihnen ausreichend Zeit, das Produkt zu testen.
 
 ## Ressourcen
 Erfahren Sie mehr über Aspose.Slides:

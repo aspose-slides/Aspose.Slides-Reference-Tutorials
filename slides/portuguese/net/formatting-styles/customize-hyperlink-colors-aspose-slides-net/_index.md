@@ -164,20 +164,20 @@ Explore outros recursos do Aspose.Slides para personalizar e automatizar ainda m
 
 ## Seção de perguntas frequentes
 
-**P1: Posso usar o Aspose.Slides sem uma licença?**
-- R1: Sim, mas com limitações de funcionalidade durante o período de teste.
+**Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações de funcionalidade durante o período de teste.
 
-**P2: Como atualizo a cor de um hiperlink existente?**
-- Q2: Recupere a forma e a porção e ajuste `PortionFormat.FillFormat.SolidFillColor.Color`.
+**Como atualizo a cor de um hiperlink existente?**  
+Recupere a forma e a porção e ajuste `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**P3: É possível aplicar cores diferentes a vários hiperlinks em um slide?**
-- R3: Com certeza! Basta repetir o processo para cada hiperlink com as configurações de cor desejadas.
+**É possível aplicar cores diferentes a vários hiperlinks em um slide?**  
+Com certeza! Basta repetir o processo para cada hiperlink com as configurações de cor desejadas.
 
-**T4: Quais são os problemas comuns ao definir cores de hiperlinks?**
-- A4: Problemas comuns incluem configurações de propriedade incorretas ou não especificação `ColorSource` corretamente.
+**Quais são os problemas comuns ao definir cores de hiperlinks?**  
+Problemas comuns incluem configurações de propriedade incorretas ou não especificação `ColorSource` corretamente.
 
-**P5: Como posso garantir que minha apresentação permaneça eficiente em termos de desempenho?**
-- A5: Use práticas eficientes de gerenciamento de memória e otimize o uso de recursos manipulando objetos corretamente.
+**Como posso garantir que minha apresentação permaneça eficiente em termos de desempenho?**  
+Use práticas eficientes de gerenciamento de memória e otimize o uso de recursos manipulando objetos corretamente.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/net/)

@@ -157,20 +157,20 @@ Sinta-se à vontade para se aprofundar em recursos e documentação adicionais d
 
 ## Seção de perguntas frequentes
 
-**1. Como começar a usar o Aspose.Slides Python?**
-- Instale usando pip, obtenha uma licença temporária para uso de teste e siga tutoriais como este.
+**1. Como começar a usar o Aspose.Slides Python?**  
+Instale usando pip, obtenha uma licença temporária para uso de teste e siga tutoriais como este.
 
-**2. Posso definir fórmulas complexas em células de dados do gráfico?**
-- Sim, tanto a notação padrão quanto a R1C1 são suportadas para criação de fórmulas versáteis.
+**2. Posso definir fórmulas complexas em células de dados do gráfico?**  
+Sim, tanto a notação padrão quanto a R1C1 são suportadas para criação de fórmulas versáteis.
 
-**3. Que tipos de gráficos podem utilizar essas fórmulas?**
-- O Aspose.Slides suporta vários tipos de gráficos, incluindo barras, colunas, pizza, etc., permitindo amplas possibilidades de aplicação.
+**3. Que tipos de gráficos podem utilizar essas fórmulas?**  
+O Aspose.Slides suporta vários tipos de gráficos, incluindo barras, colunas, pizza, etc., permitindo amplas possibilidades de aplicação.
 
-**4. Há alguma limitação que eu deva saber ao usar fórmulas em slides?**
-- Esteja atento às referências de intervalo de dados e certifique-se de que elas estejam dentro do conjunto de dados do gráfico.
+**4. Há alguma limitação que eu deva saber ao usar fórmulas em slides?**  
+Esteja atento às referências de intervalo de dados e certifique-se de que elas estejam dentro do conjunto de dados do gráfico.
 
-**5. Como posso solucionar problemas com cálculos de fórmulas que não são exibidos corretamente?**
-- Verifique novamente a sintaxe da fórmula, os intervalos de dados e certifique-se de que todas as bibliotecas necessárias estejam instaladas e importadas corretamente.
+**5. Como posso solucionar problemas com cálculos de fórmulas que não são exibidos corretamente?**  
+Verifique novamente a sintaxe da fórmula, os intervalos de dados e certifique-se de que todas as bibliotecas necessárias estejam instaladas e importadas corretamente.
 
 ## Recursos
 

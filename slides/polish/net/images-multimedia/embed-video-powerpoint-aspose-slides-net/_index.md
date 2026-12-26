@@ -152,20 +152,20 @@ Aby jeszcze lepiej wykorzystać możliwości pakietu Aspose.Slides, rozważ inte
 
 ## Sekcja FAQ
 
-**P1: Czy mogę dodać wiele filmów do jednego slajdu?**
-- Tak, możesz dodać wiele klatek wideo do dowolnego slajdu, powtarzając `AddVideoFrame` metodę dla każdego filmu.
+**P1: Czy mogę dodać wiele filmów do jednego slajdu?**  
+Tak, możesz dodać wiele klatek wideo do dowolnego slajdu, powtarzając `AddVideoFrame` metodę dla każdego filmu.
 
-**P2: Jakie formaty plików są obsługiwane przy osadzaniu filmów?**
-- Aspose.Slides obsługuje popularne formaty wideo, takie jak AVI i MP4. Sprawdź oficjalną dokumentację, aby uzyskać pełną listę.
+**P2: Jakie formaty plików są obsługiwane przy osadzaniu filmów?**  
+Aspose.Slides obsługuje popularne formaty wideo, takie jak AVI i MP4. Sprawdź oficjalną dokumentację, aby uzyskać pełną listę.
 
-**P3: Jak radzić sobie z długimi plikami wideo w prezentacjach?**
-- Jeśli długość filmu staje się problemem, rozważ przycięcie go do niezbędnych fragmentów lub umieszczenie linków do zewnętrznych źródeł multimediów.
+**P3: Jak radzić sobie z długimi plikami wideo w prezentacjach?**  
+Jeśli długość filmu staje się problemem, rozważ przycięcie go do niezbędnych fragmentów lub umieszczenie linków do zewnętrznych źródeł multimediów.
 
-**P4: Czy można dostosować sterowanie odtwarzaniem w obrębie slajdu?**
-- Chociaż Aspose.Slides pozwala na konfigurację podstawowych ustawień odtwarzania, zaawansowana personalizacja sterowania może wymagać dodatkowej logiki programistycznej.
+**P4: Czy można dostosować sterowanie odtwarzaniem w obrębie slajdu?**  
+Chociaż Aspose.Slides pozwala na konfigurację podstawowych ustawień odtwarzania, zaawansowana personalizacja sterowania może wymagać dodatkowej logiki programistycznej.
 
-**P5: Czy mogę używać tej funkcji w aplikacji internetowej?**
-- Tak, Aspose.Slides for .NET można używać w aplikacjach serwerowych do programowego generowania prezentacji z osadzonymi filmami.
+**P5: Czy mogę używać tej funkcji w aplikacji internetowej?**  
+Tak, Aspose.Slides for .NET można używać w aplikacjach serwerowych do programowego generowania prezentacji z osadzonymi filmami.
 
 ## Zasoby
 

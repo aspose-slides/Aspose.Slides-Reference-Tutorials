@@ -106,20 +106,21 @@ def add_ellipse_to_slide():
 通过将 Aspose.Slides 集成到您的项目中并探索其全面的功能集来进行实验。
 
 ## 常见问题解答部分（H2）
-**问题1：如何安装 Aspose.Slides for Python？**
-- 使用 pip： `pip install aspose。slides`.
 
-**问题 2：除了椭圆，我还可以添加其他形状吗？**
-- 是的，Aspose.Slides 支持各种形状，如矩形和线条。
+**如何安装 Aspose.Slides for Python？**  
+使用 pip： `pip install aspose。slides`.
 
-**问题 3：如果我的许可证不能正常工作怎么办？**
-- 仔细检查脚本中的文件路径。访问 [支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
+**除了椭圆，我还可以添加其他形状吗？**  
+是的，Aspose.Slides 支持各种形状，如矩形和线条。
 
-**Q4：如何将演示文稿保存为不同的格式？**
-- 使用 `pres.save` 适当的 `SaveFormat`，例如 PDF 或 XPS。
+**如果我的许可证不能正常工作怎么办？**  
+仔细检查脚本中的文件路径。访问 [支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助。
 
-**Q5：免费试用版有什么限制吗？**
-- 免费试用版幻灯片带有水印。如需完整功能，请考虑获取临时许可证。
+**如何将演示文稿保存为不同的格式？**  
+使用 `pres.save` 适当的 `SaveFormat`，例如 PDF 或 XPS。
+
+**免费试用版有什么限制吗？**  
+免费试用版幻灯片带有水印。如需完整功能，请考虑获取临时许可证。
 
 ## 资源
 要深入了解 Aspose.Slides for Python：

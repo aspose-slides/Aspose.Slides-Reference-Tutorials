@@ -136,20 +136,20 @@ Redo att ta dina presentationer till nästa nivå? Implementera den här lösnin
 
 ## FAQ-sektion
 
-**F1: Varför inaktivera teckensnittsligaturer i HTML-exporter?**
-- **En**Att inaktivera ligaturer säkerställer textkonsekvens, vilket är särskilt viktigt för varumärkesbyggande och tillgänglighet.
+**F1: Varför inaktivera teckensnittsligaturer i HTML-exporter?**  
+**En**Att inaktivera ligaturer säkerställer textkonsekvens, vilket är särskilt viktigt för varumärkesbyggande och tillgänglighet.
 
-**F2: Kan jag ändra andra exportinställningar med Aspose.Slides?**
-- **En**Ja, `HtmlOptions` erbjuder flera konfigurationer för att ytterligare anpassa din produktion.
+**F2: Kan jag ändra andra exportinställningar med Aspose.Slides?**  
+**En**Ja, `HtmlOptions` erbjuder flera konfigurationer för att ytterligare anpassa din produktion.
 
-**F3: Är Aspose.Slides gratis att använda?**
-- **En**En testversion finns tillgänglig för testning, men ett licensköp krävs för att få tillgång till alla funktioner.
+**F3: Är Aspose.Slides gratis att använda?**  
+**En**En testversion finns tillgänglig för testning, men ett licensköp krävs för att få tillgång till alla funktioner.
 
-**F4: Vad händer om jag stöter på fel under exporten?**
-- **En**Kontrollera sökvägarna till filerna och se till att du använder den senaste biblioteksversionen. Se [Asposes supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
+**F4: Vad händer om jag stöter på fel under exporten?**  
+**En**Kontrollera sökvägarna till filerna och se till att du använder den senaste biblioteksversionen. Se [Asposes supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
 
-**F5: Hur kan jag integrera Aspose.Slides med andra system?**
-- **En**Använd dess API för att automatisera export i olika miljöer, från webbapplikationer till skrivbordsverktyg.
+**F5: Hur kan jag integrera Aspose.Slides med andra system?**  
+**En**Använd dess API för att automatisera export i olika miljöer, från webbapplikationer till skrivbordsverktyg.
 
 ## Resurser
 

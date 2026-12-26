@@ -143,20 +143,21 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python dynamische Präsentatio
 Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie in die umfangreiche Dokumentation eintauchen oder mit zusätzlichen Funktionen wie Animationen und Übergängen experimentieren.
 
 ## FAQ-Bereich
-**F1: Wie installiere ich Aspose.Slides für Python?**
-- **A**: Verwenden `pip install aspose.slides` in Ihrem Terminal.
 
-**F2: Kann ich diese Bibliothek zur Stapelverarbeitung von Präsentationen verwenden?**
-- **A**: Ja, Sie können Aufgaben über mehrere Dateien hinweg mithilfe von Schleifen und Funktionen automatisieren.
+**F1: Wie installiere ich Aspose.Slides für Python?**  
+**A**: Verwenden `pip install aspose.slides` in Ihrem Terminal.
 
-**F3: Was sind die Hauptfunktionen von Aspose.Slides Python?**
-- **A**: Anpassbare Folienhintergründe, Abschnittsorganisation, Zusammenfassungs-Zoomrahmen und mehr.
+**F2: Kann ich diese Bibliothek zur Stapelverarbeitung von Präsentationen verwenden?**  
+**A**: Ja, Sie können Aufgaben über mehrere Dateien hinweg mithilfe von Schleifen und Funktionen automatisieren.
 
-**F4: Fallen für die Nutzung von Aspose.Slides Kosten an?**
-- **A**: Sie können es mit einer temporären Lizenz kostenlos testen. Der Kauf ist optional und richtet sich nach Ihren Anforderungen.
+**F3: Was sind die Hauptfunktionen von Aspose.Slides Python?**  
+**A**: Anpassbare Folienhintergründe, Abschnittsorganisation, Zusammenfassungs-Zoomrahmen und mehr.
 
-**F5: Wie beantrage ich eine vorübergehende Lizenz?**
-- **A**: Besuchen Sie die [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
+**F4: Fallen für die Nutzung von Aspose.Slides Kosten an?**  
+**A**: Sie können es mit einer temporären Lizenz kostenlos testen. Der Kauf ist optional und richtet sich nach Ihren Anforderungen.
+
+**F5: Wie beantrage ich eine vorübergehende Lizenz?**  
+**A**: Besuchen Sie die [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/) um eines anzufordern.
 
 ## Ressourcen
 - [Aspose.Slides Python-Dokumentation](https://reference.aspose.com/slides/python-net/)

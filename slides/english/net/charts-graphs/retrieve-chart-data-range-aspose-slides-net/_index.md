@@ -126,20 +126,20 @@ This tutorial explored retrieving chart data ranges using Aspose.Slides for .NET
 
 ## FAQ Section
 
-**Q1:** What are the system requirements for using Aspose.Slides .NET?
-- **A:** A compatible .NET environment and basic C# programming knowledge are required.
+**Q1: What are the system requirements for using Aspose.Slides .NET?**  
+A compatible .NET environment and basic C# programming knowledge are required.
 
-**Q2:** How do I handle large datasets in charts without performance degradation?
-- **A:** Use efficient data structures and manage memory by disposing objects promptly.
+**Q2: How do I handle large datasets in charts without performance degradation?**  
+Use efficient data structures and manage memory by disposing objects promptly.
 
-**Q3:** Can Aspose.Slides work with presentations containing multiple chart types?
-- **A:** Yes, it supports various chart types. Ensure you use the correct `ChartType` when adding charts.
+**Q3: Can Aspose.Slides work with presentations containing multiple chart types?**  
+Yes, it supports various chart types. Ensure you use the correct `ChartType` when adding charts.
 
-**Q4:** What if I encounter errors while retrieving data ranges?
-- **A:** Check that the chart has been correctly populated and exists on the slide.
+**Q4: What if I encounter errors while retrieving data ranges?**  
+Check that the chart has been correctly populated and exists on the slide.
 
-**Q5:** How do I update chart data programmatically?
-- **A:** Use Aspose.Slides methods to manipulate chart data objects directly within your code.
+**Q5: How do I update chart data programmatically?**  
+Use Aspose.Slides methods to manipulate chart data objects directly within your code.
 
 ## Resources
 

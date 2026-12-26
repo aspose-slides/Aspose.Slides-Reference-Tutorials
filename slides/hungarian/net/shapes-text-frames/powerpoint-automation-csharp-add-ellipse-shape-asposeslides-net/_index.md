@@ -133,20 +133,20 @@ Következő lépésként fedezd fel az Aspose.Slides fejlettebb funkcióit a ré
 
 ## GYIK szekció
 
-**1. Hogyan kezeljem a kivételeket könyvtárak létrehozásakor?**
-- Használat `try-catch` blokkolja a könyvtárlétrehozási kódot a lehetséges kivételek, például a jogosulatlan hozzáférés vagy az elérési úttal kapcsolatos problémák kezelésére.
+**1. Hogyan kezeljem a kivételeket könyvtárak létrehozásakor?**  
+Használat `try-catch` blokkolja a könyvtárlétrehozási kódot a lehetséges kivételek, például a jogosulatlan hozzáférés vagy az elérési úttal kapcsolatos problémák kezelésére.
 
-**2. Az Aspose.Slides képes PowerPoint fájlokat létrehozni menet közben egy webes alkalmazásban?**
-- Igen, lehetséges az Aspose.Slides és az ASP.NET alkalmazások integrálásával, ami lehetővé teszi a dinamikus fájlgenerálást a felhasználói bemenetek alapján.
+**2. Az Aspose.Slides képes PowerPoint fájlokat létrehozni menet közben egy webes alkalmazásban?**  
+Igen, lehetséges az Aspose.Slides és az ASP.NET alkalmazások integrálásával, ami lehetővé teszi a dinamikus fájlgenerálást a felhasználói bemenetek alapján.
 
-**3. Van-e korlátja annak, hogy hány diákhoz adhatok alakzatokat ezzel a módszerrel?**
-- A fő korlátozás a rendszermemória; azonban az Aspose.Slides hatékonyan kezeli az erőforrásokat, így megfelelő kódolási gyakorlattal képesnek kell lennie a nagyméretű prezentációk kezelésére.
+**3. Van-e korlátja annak, hogy hány diákhoz adhatok alakzatokat ezzel a módszerrel?**  
+A fő korlátozás a rendszermemória; azonban az Aspose.Slides hatékonyan kezeli az erőforrásokat, így megfelelő kódolási gyakorlattal képesnek kell lennie a nagyméretű prezentációk kezelésére.
 
-**4. Hogyan szabhatom testre a hozzáadott alakzatok megjelenését?**
-- Használjon olyan módszereket, mint `FillFormat` és `LineFormat` alakzatobjektumokon a színek, szegélyek és egyebek beállításához.
+**4. Hogyan szabhatom testre a hozzáadott alakzatok megjelenését?**  
+Használjon olyan módszereket, mint `FillFormat` és `LineFormat` alakzatobjektumokon a színek, szegélyek és egyebek beállításához.
 
-**5. Milyen más alakzatokat adhatok hozzá az Aspose.Slides használatával?**
-- A kihagyások mellett téglalapokat, vonalakat, szövegdobozokat, képeket és különféle előre definiált vagy egyéni alakzatokat is hozzáadhat.
+**5. Milyen más alakzatokat adhatok hozzá az Aspose.Slides használatával?**  
+A kihagyások mellett téglalapokat, vonalakat, szövegdobozokat, képeket és különféle előre definiált vagy egyéni alakzatokat is hozzáadhat.
 
 ## Erőforrás
 

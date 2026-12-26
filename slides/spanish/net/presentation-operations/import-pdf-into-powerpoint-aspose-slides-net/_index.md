@@ -155,20 +155,20 @@ Para explorar más, considere experimentar con otras funciones de Aspose.Slides 
 
 ## Sección de preguntas frecuentes
 
-1. **¿Qué versiones de Aspose.Slides para .NET son compatibles con mi entorno?**
-   - Se recomienda la última versión, pero consulte las notas de compatibilidad en el [documentación](https://reference.aspose.com/slides/net/).
+**¿Qué versiones de Aspose.Slides para .NET son compatibles con mi entorno?**  
+Se recomienda la última versión, pero consulte las notas de compatibilidad en el [documentación](https://reference.aspose.com/slides/net/).
 
-2. **¿Puedo personalizar las diapositivas importadas desde un PDF?**
-   - Sí, después de importar, puede modificar cada diapositiva según sea necesario utilizando las funciones de Aspose.Slides.
+**¿Puedo personalizar las diapositivas importadas desde un PDF?**  
+Sí, después de importar, puede modificar cada diapositiva según sea necesario utilizando las funciones de Aspose.Slides.
 
-3. **¿Existe un límite en la cantidad de páginas que puedo importar a la vez?**
-   - Si bien no está explícitamente limitado, el rendimiento puede variar según los recursos del sistema y la complejidad del PDF.
+**¿Existe un límite en la cantidad de páginas que puedo importar a la vez?**  
+Si bien no está explícitamente limitado, el rendimiento puede variar según los recursos del sistema y la complejidad del PDF.
 
-4. **¿Cómo puedo solucionar errores durante la conversión?**
-   - Revise los mensajes de error en busca de pistas; asegúrese de que todas las rutas y dependencias estén configuradas correctamente.
+**¿Cómo puedo solucionar errores durante la conversión?**  
+Revise los mensajes de error en busca de pistas; asegúrese de que todas las rutas y dependencias estén configuradas correctamente.
 
-5. **¿Se puede utilizar Aspose.Slides en un entorno de nube?**
-   - Sí, se puede integrar con varios servicios en la nube para aplicaciones escalables.
+**¿Se puede utilizar Aspose.Slides en un entorno de nube?**  
+Sí, se puede integrar con varios servicios en la nube para aplicaciones escalables.
 
 ## Recursos
 - **Documentación**: [Referencia de la API de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

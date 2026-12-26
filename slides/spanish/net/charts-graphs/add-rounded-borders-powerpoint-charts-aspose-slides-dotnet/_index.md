@@ -147,20 +147,20 @@ Aprendió a agregar bordes redondeados a gráficos de PowerPoint con Aspose.Slid
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuál es el principal beneficio de utilizar bordes redondeados para los gráficos?**
-- Los bordes redondeados pueden hacer que los gráficos sean visualmente más atractivos y profesionales.
+**P1: ¿Cuál es el principal beneficio de utilizar bordes redondeados para los gráficos?**  
+Los bordes redondeados pueden hacer que los gráficos sean visualmente más atractivos y profesionales.
 
-**P2: ¿Necesito alguna versión especial de Aspose.Slides para implementar esta función?**
-- Asegúrese de estar utilizando la versión 22.x o posterior, ya que incluye la `HasRoundedCorners` propiedad.
+**P2: ¿Necesito alguna versión especial de Aspose.Slides para implementar esta función?**  
+Asegúrese de estar utilizando la versión 22.x o posterior, ya que incluye la `HasRoundedCorners` propiedad.
 
-**P3: ¿Puedo aplicar bordes redondeados a todos los tipos de gráficos en PowerPoint?**
-- Este tutorial aborda específicamente los gráficos de columnas agrupadas; sin embargo, se pueden adaptar métodos similares para otros tipos de gráficos.
+**P3: ¿Puedo aplicar bordes redondeados a todos los tipos de gráficos en PowerPoint?**  
+Este tutorial aborda específicamente los gráficos de columnas agrupadas; sin embargo, se pueden adaptar métodos similares para otros tipos de gráficos.
 
-**P4: ¿Cómo obtengo una licencia para Aspose.Slides?**
-- Visita el [Página de compra](https://purchase.aspose.com/buy) para obtener detalles de la licencia o comenzar con una prueba gratuita para evaluar las funciones.
+**P4: ¿Cómo obtengo una licencia para Aspose.Slides?**  
+Visita el [Página de compra](https://purchase.aspose.com/buy) para obtener detalles de la licencia o comenzar con una prueba gratuita para evaluar las funciones.
 
-**P5: ¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides?**
-- Consulta la documentación oficial y los foros de soporte vinculados en la sección Recursos a continuación.
+**P5: ¿Dónde puedo encontrar más recursos sobre el uso de Aspose.Slides?**  
+Consulta la documentación oficial y los foros de soporte vinculados en la sección Recursos a continuación.
 
 ## Recursos
 - **Documentación**: [Referencia de Aspose Slides .NET](https://reference.aspose.com/slides/net/)

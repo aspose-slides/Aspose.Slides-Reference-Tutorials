@@ -140,20 +140,20 @@ Hãy khám phá các tính năng khác của Aspose.Slides như chỉnh sửa v�
 
 ## Phần Câu hỏi thường gặp
 
-**1. Lợi ích chính của việc xác minh định dạng trình bày mà không cần tải là gì?**
-- Nó làm giảm việc sử dụng tài nguyên bằng cách loại bỏ nhu cầu phải tải toàn bộ tệp, giúp việc này nhanh hơn và hiệu quả hơn.
+**1. Lợi ích chính của việc xác minh định dạng trình bày mà không cần tải là gì?**  
+Nó làm giảm việc sử dụng tài nguyên bằng cách loại bỏ nhu cầu phải tải toàn bộ tệp, giúp việc này nhanh hơn và hiệu quả hơn.
 
-**2. Tôi có thể kiểm tra các định dạng khác ngoài PPTX bằng Aspose.Slides không?**
-- Có, Aspose.Slides hỗ trợ nhiều định dạng bao gồm PPT, PPS, ODP, v.v.
+**2. Tôi có thể kiểm tra các định dạng khác ngoài PPTX bằng Aspose.Slides không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng bao gồm PPT, PPS, ODP, v.v.
 
-**3. Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**
-- Nếu như `GetPresentationInfo` trả lại `LoadFormat.Unknown`, tệp không có định dạng được công nhận.
+**3. Tôi phải xử lý các định dạng tệp không được hỗ trợ như thế nào?**  
+Nếu như `GetPresentationInfo` trả lại `LoadFormat.Unknown`, tệp không có định dạng được công nhận.
 
-**4. Aspose.Slides .NET có tương thích với tất cả các phiên bản .NET Core và Framework không?**
-- Có, nó hỗ trợ nhiều phiên bản khác nhau; tuy nhiên, hãy luôn kiểm tra khả năng tương thích của các tính năng cụ thể mà bạn định sử dụng.
+**4. Aspose.Slides .NET có tương thích với tất cả các phiên bản .NET Core và Framework không?**  
+Có, nó hỗ trợ nhiều phiên bản khác nhau; tuy nhiên, hãy luôn kiểm tra khả năng tương thích của các tính năng cụ thể mà bạn định sử dụng.
 
-**5. Tôi có thể tự động hóa quy trình này trong ứng dụng web không?**
-- Hoàn toàn có thể, hãy tích hợp mã vào logic phía máy chủ của bạn để tự động xác thực các tệp được tải lên.
+**5. Tôi có thể tự động hóa quy trình này trong ứng dụng web không?**  
+Hoàn toàn có thể, hãy tích hợp mã vào logic phía máy chủ của bạn để tự động xác thực các tệp được tải lên.
 
 ## Tài nguyên
 - **Tài liệu**: Để biết hướng dẫn và tham khảo API chi tiết, hãy truy cập [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

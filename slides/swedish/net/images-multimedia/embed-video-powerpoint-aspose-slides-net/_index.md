@@ -152,20 +152,20 @@ För att utforska Aspose.Slides funktioner ytterligare, överväg att integrera 
 
 ## FAQ-sektion
 
-**F1: Kan jag lägga till flera videor till en enda bild?**
-- Ja, du kan lägga till flera videorutor till valfri bild genom att upprepa `AddVideoFrame` metod för varje video.
+**F1: Kan jag lägga till flera videor till en enda bild?**  
+Ja, du kan lägga till flera videorutor till valfri bild genom att upprepa `AddVideoFrame` metod för varje video.
 
-**F2: Vilka filformat stöds för inbäddning av videor?**
-- Aspose.Slides stöder vanliga videoformat som AVI och MP4. Se den officiella dokumentationen för en komplett lista.
+**F2: Vilka filformat stöds för inbäddning av videor?**  
+Aspose.Slides stöder vanliga videoformat som AVI och MP4. Se den officiella dokumentationen för en komplett lista.
 
-**F3: Hur hanterar jag långa videofiler i presentationer?**
-- Överväg att trimma videor till viktiga delar eller länka till externa mediekällor om längden blir ett problem.
+**F3: Hur hanterar jag långa videofiler i presentationer?**  
+Överväg att trimma videor till viktiga delar eller länka till externa mediekällor om längden blir ett problem.
 
-**F4: Är det möjligt att anpassa uppspelningskontrollerna i bilden?**
-- Medan Aspose.Slides tillåter konfiguration av grundläggande uppspelningsinställningar, kan avancerad kontrollanpassning kräva ytterligare programmeringslogik.
+**F4: Är det möjligt att anpassa uppspelningskontrollerna i bilden?**  
+Medan Aspose.Slides tillåter konfiguration av grundläggande uppspelningsinställningar, kan avancerad kontrollanpassning kräva ytterligare programmeringslogik.
 
-**F5: Kan jag använda den här funktionen i en webbapplikation?**
-- Ja, Aspose.Slides för .NET kan användas i serverapplikationer för att generera presentationer med inbäddade videor programmatiskt.
+**F5: Kan jag använda den här funktionen i en webbapplikation?**  
+Ja, Aspose.Slides för .NET kan användas i serverapplikationer för att generera presentationer med inbäddade videor programmatiskt.
 
 ## Resurser
 

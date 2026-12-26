@@ -121,20 +121,20 @@ Bu eğitim, sunum içerik yönetimini otomatikleştirmek için paha biçilmez ol
 
 ## SSS Bölümü
 
-**S1:** Aspose.Slides .NET'i kullanmak için sistem gereksinimleri nelerdir?
-- **A:** Uyumlu bir .NET ortamı ve temel C# programlama bilgisi gereklidir.
+**S1: Aspose.Slides .NET'i kullanmak için sistem gereksinimleri nelerdir?**  
+Uyumlu bir .NET ortamı ve temel C# programlama bilgisi gereklidir.
 
-**S2:** Performans düşüşü yaşamadan grafiklerdeki büyük veri kümelerini nasıl işlerim?
-- **A:** Verimli veri yapıları kullanın ve nesneleri hızlı bir şekilde elden çıkararak belleği yönetin.
+**S2: Performans düşüşü yaşamadan grafiklerdeki büyük veri kümelerini nasıl işlerim?**  
+Verimli veri yapıları kullanın ve nesneleri hızlı bir şekilde elden çıkararak belleği yönetin.
 
-**S3:** Aspose.Slides, birden fazla grafik türü içeren sunumlarla çalışabilir mi?
-- **A:** Evet, çeşitli grafik türlerini destekler. Doğru grafik türünü kullandığınızdan emin olun. `ChartType` Grafik eklerken.
+**S3: Aspose.Slides, birden fazla grafik türü içeren sunumlarla çalışabilir mi?**  
+Evet, çeşitli grafik türlerini destekler. Doğru grafik türünü kullandığınızdan emin olun. `ChartType` Grafik eklerken.
 
-**S4:** Veri aralıklarını alırken hatalarla karşılaşırsam ne olur?
-- **A:** Tablonun doğru şekilde doldurulduğunu ve slaytta bulunduğunu kontrol edin.
+**S4: Veri aralıklarını alırken hatalarla karşılaşırsam ne olur?**  
+Tablonun doğru şekilde doldurulduğunu ve slaytta bulunduğunu kontrol edin.
 
-**S5:** Grafik verilerini program aracılığıyla nasıl güncellerim?
-- **A:** Grafik veri nesnelerini doğrudan kodunuzda düzenlemek için Aspose.Slides yöntemlerini kullanın.
+**S5: Grafik verilerini program aracılığıyla nasıl güncellerim?**  
+Grafik veri nesnelerini doğrudan kodunuzda düzenlemek için Aspose.Slides yöntemlerini kullanın.
 
 ## Kaynaklar
 

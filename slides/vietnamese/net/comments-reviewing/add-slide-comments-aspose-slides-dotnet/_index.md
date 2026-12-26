@@ -154,20 +154,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể thêm bình luận vào nhiều slide cùng lúc không?**
-- Vâng, lặp lại thông qua `Slides` thu thập và áp dụng mã thêm chú thích cho mỗi trang chiếu khi cần.
+**Câu hỏi 1: Tôi có thể thêm bình luận vào nhiều slide cùng lúc không?**  
+Vâng, lặp lại thông qua `Slides` thu thập và áp dụng mã thêm chú thích cho mỗi trang chiếu khi cần.
 
-**Câu hỏi 2: Làm thế nào để xóa bình luận?**
-- Sử dụng `RemoveAt` phương pháp trên `Comments` tập hợp tác giả hoặc slide để xóa các bình luận cụ thể.
+**Câu hỏi 2: Làm thế nào để xóa bình luận?**  
+Sử dụng `RemoveAt` phương pháp trên `Comments` tập hợp tác giả hoặc slide để xóa các bình luận cụ thể.
 
-**Câu hỏi 3: Có hạn chế nào khi thêm bình luận bằng Aspose.Slides không?**
-- Không có hạn chế đáng kể nào, nhưng hãy lưu ý đến kích thước tệp và hiệu suất khi làm việc với các bài thuyết trình có dung lượng rất lớn.
+**Câu hỏi 3: Có hạn chế nào khi thêm bình luận bằng Aspose.Slides không?**  
+Không có hạn chế đáng kể nào, nhưng hãy lưu ý đến kích thước tệp và hiệu suất khi làm việc với các bài thuyết trình có dung lượng rất lớn.
 
-**Câu hỏi 4: Làm thế nào để thay đổi kiểu phông chữ của bình luận?**
-- Sửa đổi `PortionFormat` thuộc tính để điều chỉnh kiểu phông chữ, kích thước và màu sắc của văn bản trong bình luận.
+**Câu hỏi 4: Làm thế nào để thay đổi kiểu phông chữ của bình luận?**  
+Sửa đổi `PortionFormat` thuộc tính để điều chỉnh kiểu phông chữ, kích thước và màu sắc của văn bản trong bình luận.
 
-**Câu hỏi 5: Aspose.Slides có thể hoạt động với các phiên bản tệp PowerPoint cũ hơn không?**
-- Có, Aspose.Slides hỗ trợ nhiều định dạng tệp, bao gồm cả các phiên bản PowerPoint cũ hơn.
+**Câu hỏi 5: Aspose.Slides có thể hoạt động với các phiên bản tệp PowerPoint cũ hơn không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng tệp, bao gồm cả các phiên bản PowerPoint cũ hơn.
 
 ## Tài nguyên
 Khám phá thêm các tài nguyên khác để nâng cao khả năng thành thạo Aspose.Slides cho .NET của bạn:

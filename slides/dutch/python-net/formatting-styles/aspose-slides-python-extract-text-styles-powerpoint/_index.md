@@ -129,20 +129,21 @@ Gefeliciteerd! Je hebt succesvol geleerd hoe je tekststijlinformatie uit PowerPo
 Klaar om het uit te proberen? Implementeer de oplossing in uw volgende project en ervaar gestroomlijnd presentatiebeheer!
 
 ## FAQ-sectie
-**V1: Kan ik de tekststijl uit andere dia's dan de eerste halen?**
-- Ja, pas de dia-index aan in `pres.slides[0]` om een andere dia te targeten.
 
-**V2: Hoe ga ik om met presentaties zonder vormen op een dia?**
-- Voer controles uit voordat u de vormen opent. Zo voorkomt u fouten als een dia geen vormen heeft.
+**V1: Kan ik de tekststijl uit andere dia's dan de eerste halen?**  
+Ja, pas de dia-index aan in `pres.slides[0]` om een andere dia te targeten.
 
-**V3: Wat als mijn presentatieformaat niet wordt ondersteund?**
-- Aspose.Slides ondersteunt verschillende formaten; zorg ervoor dat uw bestand aan deze normen voldoet.
+**V2: Hoe ga ik om met presentaties zonder vormen op een dia?**  
+Voer controles uit voordat u de vormen opent. Zo voorkomt u fouten als een dia geen vormen heeft.
 
-**V4: Kan de extractie van tekststijlen voor meerdere bestanden worden geautomatiseerd?**
-- Ja, u kunt batchverwerking in een lus implementeren om meerdere presentaties efficiënt te verwerken.
+**V3: Wat als mijn presentatieformaat niet wordt ondersteund?**  
+Aspose.Slides ondersteunt verschillende formaten; zorg ervoor dat uw bestand aan deze normen voldoet.
 
-**V5: Zijn er beperkingen aan het aantal dia's of stijlen dat ik kan verwerken?**
-- Er zijn geen specifieke limieten, maar de prestaties zijn afhankelijk van de systeembronnen en de complexiteit van de presentatie.
+**V4: Kan de extractie van tekststijlen voor meerdere bestanden worden geautomatiseerd?**  
+Ja, u kunt batchverwerking in een lus implementeren om meerdere presentaties efficiënt te verwerken.
+
+**V5: Zijn er beperkingen aan het aantal dia's of stijlen dat ik kan verwerken?**  
+Er zijn geen specifieke limieten, maar de prestaties zijn afhankelijk van de systeembronnen en de complexiteit van de presentatie.
 
 ## Bronnen
 Voor meer gedetailleerde informatie en aanvullende bronnen:

@@ -164,20 +164,20 @@ Khám phá các tính năng khác của Aspose.Slides để tùy chỉnh và t�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-- A1: Có, nhưng có giới hạn về chức năng trong thời gian dùng thử.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng có giới hạn về chức năng trong thời gian dùng thử.
 
-**Câu hỏi 2: Làm thế nào để cập nhật màu của siêu liên kết hiện có?**
-- Câu 2: Lấy lại hình dạng và phần, sau đó điều chỉnh `PortionFormat.FillFormat.SolidFillColor.Color`.
+**Câu hỏi 2: Làm thế nào để cập nhật màu của siêu liên kết hiện có?**  
+Lấy lại hình dạng và phần, sau đó điều chỉnh `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**Câu hỏi 3: Có thể áp dụng nhiều màu khác nhau cho nhiều siêu liên kết trong một slide không?**
-- A3: Hoàn toàn đúng! Chỉ cần lặp lại quy trình cho mỗi siêu liên kết với cài đặt màu mong muốn của bạn.
+**Câu hỏi 3: Có thể áp dụng nhiều màu khác nhau cho nhiều siêu liên kết trong một slide không?**  
+Hoàn toàn đúng! Chỉ cần lặp lại quy trình cho mỗi siêu liên kết với cài đặt màu mong muốn của bạn.
 
-**Câu hỏi 4: Những vấn đề thường gặp khi thiết lập màu siêu liên kết là gì?**
-- A4: Các vấn đề phổ biến bao gồm cài đặt thuộc tính không chính xác hoặc không chỉ định `ColorSource` một cách chính xác.
+**Câu hỏi 4: Những vấn đề thường gặp khi thiết lập màu siêu liên kết là gì?**  
+Các vấn đề phổ biến bao gồm cài đặt thuộc tính không chính xác hoặc không chỉ định `ColorSource` một cách chính xác.
 
-**Câu hỏi 5: Làm thế nào để đảm bảo bài thuyết trình của tôi vẫn hiệu quả về mặt hiệu suất?**
-- A5: Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tối ưu hóa việc sử dụng tài nguyên bằng cách xử lý các đối tượng một cách chính xác.
+**Câu hỏi 5: Làm thế nào để đảm bảo bài thuyết trình của tôi vẫn hiệu quả về mặt hiệu suất?**  
+Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và tối ưu hóa việc sử dụng tài nguyên bằng cách xử lý các đối tượng một cách chính xác.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/net/)

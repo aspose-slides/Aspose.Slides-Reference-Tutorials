@@ -152,20 +152,20 @@ Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie die Integrat
 
 ## FAQ-Bereich
 
-**F1: Kann ich einer einzelnen Folie mehrere Videos hinzufügen?**
-- Ja, Sie können jeder Folie mehrere Videobilder hinzufügen, indem Sie die `AddVideoFrame` Methode für jedes Video.
+**F1: Kann ich einer einzelnen Folie mehrere Videos hinzufügen?**  
+Ja, Sie können jeder Folie mehrere Videobilder hinzufügen, indem Sie die `AddVideoFrame` Methode für jedes Video.
 
-**F2: Welche Dateiformate werden zum Einbetten von Videos unterstützt?**
-- Aspose.Slides unterstützt gängige Videoformate wie AVI und MP4. Eine vollständige Liste finden Sie in der offiziellen Dokumentation.
+**F2: Welche Dateiformate werden zum Einbetten von Videos unterstützt?**  
+Aspose.Slides unterstützt gängige Videoformate wie AVI und MP4. Eine vollständige Liste finden Sie in der offiziellen Dokumentation.
 
-**F3: Wie gehe ich mit langen Videodateien in Präsentationen um?**
-- Wenn die Länge ein Problem darstellt, können Sie Videos auf die wesentlichen Teile kürzen oder auf externe Medienquellen verlinken.
+**F3: Wie gehe ich mit langen Videodateien in Präsentationen um?**  
+Wenn die Länge ein Problem darstellt, können Sie Videos auf die wesentlichen Teile kürzen oder auf externe Medienquellen verlinken.
 
-**F4: Ist es möglich, die Wiedergabesteuerung innerhalb der Folie anzupassen?**
-- Während Aspose.Slides die Konfiguration grundlegender Wiedergabeeinstellungen ermöglicht, kann für die erweiterte Steuerungsanpassung zusätzliche Programmierlogik erforderlich sein.
+**F4: Ist es möglich, die Wiedergabesteuerung innerhalb der Folie anzupassen?**  
+Während Aspose.Slides die Konfiguration grundlegender Wiedergabeeinstellungen ermöglicht, kann für die erweiterte Steuerungsanpassung zusätzliche Programmierlogik erforderlich sein.
 
-**F5: Kann ich diese Funktion in einer Webanwendung verwenden?**
-- Ja, Aspose.Slides für .NET kann in serverseitigen Anwendungen verwendet werden, um programmgesteuert Präsentationen mit eingebetteten Videos zu erstellen.
+**F5: Kann ich diese Funktion in einer Webanwendung verwenden?**  
+Ja, Aspose.Slides für .NET kann in serverseitigen Anwendungen verwendet werden, um programmgesteuert Präsentationen mit eingebetteten Videos zu erstellen.
 
 ## Ressourcen
 

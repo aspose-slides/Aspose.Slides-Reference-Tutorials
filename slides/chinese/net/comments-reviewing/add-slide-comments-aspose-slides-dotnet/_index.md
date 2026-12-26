@@ -154,20 +154,20 @@ IComment comment = author.Comments.AddComment(para, slide, DateTime.Now);
 
 ## 常见问题解答部分
 
-**问题 1：我可以一次向多张幻灯片添加评论吗？**
-- 是的，迭代 `Slides` 收集并根据需要为每张幻灯片应用评论添加代码。
+**我可以一次向多张幻灯片添加评论吗？**  
+是的，迭代 `Slides` 收集并根据需要为每张幻灯片应用评论添加代码。
 
-**Q2：如何删除评论？**
-- 使用 `RemoveAt` 方法 `Comments` 集合某个作者或幻灯片来删除特定的评论。
+**如何删除评论？**  
+使用 `RemoveAt` 方法 `Comments` 集合某个作者或幻灯片来删除特定的评论。
 
-**Q3：使用 Aspose.Slides 添加评论有什么限制吗？**
-- 没有明显的限制，但在处理非常大的演示文稿时要注意文件大小和性能。
+**使用 Aspose.Slides 添加评论有什么限制吗？**  
+没有明显的限制，但在处理非常大的演示文稿时要注意文件大小和性能。
 
-**Q4：如何更改评论的字体样式？**
-- 修改 `PortionFormat` 属性来调整注释中文本的字体样式、大小和颜色。
+**如何更改评论的字体样式？**  
+修改 `PortionFormat` 属性来调整注释中文本的字体样式、大小和颜色。
 
-**Q5：Aspose.Slides 可以与旧版本的 PowerPoint 文件一起使用吗？**
-- 是的，Aspose.Slides 支持多种文件格式，包括旧版本的 PowerPoint。
+**Aspose.Slides 可以与旧版本的 PowerPoint 文件一起使用吗？**  
+是的，Aspose.Slides 支持多种文件格式，包括旧版本的 PowerPoint。
 
 ## 资源
 探索更多资源来增强您对 Aspose.Slides for .NET 的掌握：

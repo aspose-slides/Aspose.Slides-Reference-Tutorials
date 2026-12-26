@@ -119,11 +119,12 @@ Aspose.Slides for .NET kullanarak başlık ve altbilgi ayarlarında ustalaşarak
 Sunumlarınızı daha da zenginleştirmek için Aspose.Slides'ın sunduğu slayt geçişleri veya animasyon efektleri gibi diğer özellikleri keşfedin.
 
 ## SSS Bölümü
-**S1:** Sunumumun farklı bölümleri için metni nasıl özelleştirebilirim?
-- **A1:** Kullanın `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`ve her bölüm için özel parametrelere sahip benzer yöntemler.
 
-**S2:** Lisans olmadan Aspose.Slides'ı kullanabilir miyim?
-- **A2:** Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisansla başlamayı düşünün.
+**S1: Sunumumun farklı bölümleri için metni nasıl özelleştirebilirim?**  
+Kullanın `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`ve her bölüm için özel parametrelere sahip benzer yöntemler.
+
+**S2: Lisans olmadan Aspose.Slides'ı kullanabilir miyim?**  
+Evet, ancak sınırlamalarla. Ücretsiz deneme veya geçici lisansla başlamayı düşünün.
 
 ## Kaynaklar
 Daha fazla okuma ve araçlar için:

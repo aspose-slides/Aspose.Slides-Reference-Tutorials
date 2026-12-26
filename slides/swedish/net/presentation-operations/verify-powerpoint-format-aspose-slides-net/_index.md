@@ -140,20 +140,20 @@ Vi har utforskat hur man effektivt verifierar presentationsformat med Aspose.Sli
 
 ## FAQ-sektion
 
-**1. Vilken är den främsta fördelen med att verifiera presentationsformatet utan att ladda?**
-- Det minskar resursanvändningen genom att eliminera behovet av att läsa in hela filer, vilket gör det snabbare och effektivare.
+**1. Vilken är den främsta fördelen med att verifiera presentationsformatet utan att ladda?**  
+Det minskar resursanvändningen genom att eliminera behovet av att läsa in hela filer, vilket gör det snabbare och effektivare.
 
-**2. Kan jag kontrollera andra format än PPTX med Aspose.Slides?**
-- Ja, Aspose.Slides stöder flera format inklusive PPT, PPS, ODP, etc.
+**2. Kan jag kontrollera andra format än PPTX med Aspose.Slides?**  
+Ja, Aspose.Slides stöder flera format inklusive PPT, PPS, ODP, etc.
 
-**3. Hur hanterar jag filformat som inte stöds?**
-- Om `GetPresentationInfo` returer `LoadFormat.Unknown`, filen är inte i ett igenkänt format.
+**3. Hur hanterar jag filformat som inte stöds?**  
+Om `GetPresentationInfo` returer `LoadFormat.Unknown`, filen är inte i ett igenkänt format.
 
-**4. Är Aspose.Slides .NET kompatibelt med alla versioner av .NET Core och Framework?**
-- Ja, den stöder olika versioner; kontrollera dock alltid kompatibiliteten för specifika funktioner du tänker använda.
+**4. Är Aspose.Slides .NET kompatibelt med alla versioner av .NET Core och Framework?**  
+Ja, den stöder olika versioner; kontrollera dock alltid kompatibiliteten för specifika funktioner du tänker använda.
 
-**5. Kan jag automatisera den här processen i en webbapplikation?**
-- Absolut, integrera koden i din serversideslogik för att validera uppladdade filer automatiskt.
+**5. Kan jag automatisera den här processen i en webbapplikation?**  
+Absolut, integrera koden i din serversideslogik för att validera uppladdade filer automatiskt.
 
 ## Resurser
 - **Dokumentation**För detaljerade API-referenser och guider, besök [Aspose.Slides .NET-dokumentation](https://reference.aspose.com/slides/net/).

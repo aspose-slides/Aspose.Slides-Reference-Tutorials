@@ -149,20 +149,20 @@ Nauczyłeś się, jak skutecznie zarządzać katalogami i tworzyć dynamiczne pr
 
 ## Sekcja FAQ
 
-**P1: Czy mogę używać Aspose.Slides z innymi frameworkami Java?**
-- Tak, dobrze integruje się z projektami Spring Boot, Maven i Gradle.
+**P1: Czy mogę używać Aspose.Slides z innymi frameworkami Java?**  
+Tak, dobrze integruje się z projektami Spring Boot, Maven i Gradle.
 
-**P2: Jak radzić sobie z długimi prezentacjami, oszczędzając przy tym pamięć?**
-- Użyj interfejsów API przesyłania strumieniowego udostępnianych przez Aspose, aby obsługiwać duże pliki bez konieczności ładowania ich w całości do pamięci.
+**P2: Jak radzić sobie z długimi prezentacjami, oszczędzając przy tym pamięć?**  
+Użyj interfejsów API przesyłania strumieniowego udostępnianych przez Aspose, aby obsługiwać duże pliki bez konieczności ładowania ich w całości do pamięci.
 
-**P3: Jakie są koszty licencji na korzystanie z Aspose.Slides?**
-- Ceny różnią się w zależności od sposobu użytkowania; odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Więcej szczegółów.
+**P3: Jakie są koszty licencji na korzystanie z Aspose.Slides?**  
+Ceny różnią się w zależności od sposobu użytkowania; odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Więcej szczegółów.
 
-**P4: Czy są obsługiwane inne formaty plików poza PPTX?**
-- Tak, Aspose.Slides obsługuje wiele formatów, takich jak PDF, XPS i inne.
+**P4: Czy są obsługiwane inne formaty plików poza PPTX?**  
+Tak, Aspose.Slides obsługuje wiele formatów, takich jak PDF, XPS i inne.
 
-**P5: Jak mogę zmodyfikować istniejący slajd w prezentacji?**
-- Użyj `getSlides()` metoda dostępu do slajdów i wprowadzania zmian w razie potrzeby.
+**P5: Jak mogę zmodyfikować istniejący slajd w prezentacji?**  
+Użyj `getSlides()` metoda dostępu do slajdów i wprowadzania zmian w razie potrzeby.
 
 ## Zasoby
 

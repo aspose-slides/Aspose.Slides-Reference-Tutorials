@@ -124,11 +124,12 @@ By mastering header and footer settings using Aspose.Slides for .NET, you ensure
 Explore more features offered by Aspose.Slides, such as slide transitions or animation effects, to further enrich your presentations.
 
 ## FAQ Section
-**Q1:** How do I customize text for different sections of my presentation?
-- **A1:** Use the `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`, and similar methods with specific parameters for each section.
 
-**Q2:** Can I use Aspose.Slides without a license?
-- **A2:** Yes, but with limitations. Consider starting with a free trial or temporary license.
+**Q1: How do I customize text for different sections of my presentation?**  
+Use the `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`, and similar methods with specific parameters for each section.
+
+**Q2: Can I use Aspose.Slides without a license?**  
+Yes, but with limitations. Consider starting with a free trial or temporary license.
 
 ## Resources
 For further reading and tools:

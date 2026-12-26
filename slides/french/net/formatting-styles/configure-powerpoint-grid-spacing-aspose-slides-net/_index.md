@@ -135,20 +135,20 @@ Prêt à l'essayer ? Implémentez la solution dans votre prochain projet et pro
 
 ## Section FAQ
 
-**Q1 :** Qu'est-ce que l'espacement de la grille dans PowerPoint ?
-- **UN:** L'espacement de la grille fait référence à la distance entre les lignes de la grille de mise en page d'une diapositive, aidant les concepteurs à aligner les éléments de manière cohérente.
+**Q1: Qu'est-ce que l'espacement de la grille dans PowerPoint ?**  
+L'espacement de la grille fait référence à la distance entre les lignes de la grille de mise en page d'une diapositive, aidant les concepteurs à aligner les éléments de manière cohérente.
 
-**Q2 :** Comment Aspose.Slides gère-t-il les grandes présentations ?
-- **UN:** Il gère efficacement les ressources ; cependant, surveillez toujours l'utilisation de la mémoire pour les fichiers très volumineux.
+**Q2: Comment Aspose.Slides gère-t-il les grandes présentations ?**  
+Il gère efficacement les ressources ; cependant, surveillez toujours l'utilisation de la mémoire pour les fichiers très volumineux.
 
-**Q3 :** Puis-je définir des espacements de grille différents pour chaque diapositive ?
-- **UN:** Oui, vous pouvez configurer les paramètres individuellement pour chaque diapositive selon vos besoins.
+**Q3: Puis-je définir des espacements de grille différents pour chaque diapositive ?**  
+Oui, vous pouvez configurer les paramètres individuellement pour chaque diapositive selon vos besoins.
 
-**Q4 :** Quels formats sont pris en charge par Aspose.Slides pour l'enregistrement des présentations ?
-- **UN:** Il prend en charge une variété de formats, notamment PPTX, PDF, etc.
+**Q4: Quels formats sont pris en charge par Aspose.Slides pour l'enregistrement des présentations ?**  
+Il prend en charge une variété de formats, notamment PPTX, PDF, etc.
 
-**Q5 :** Existe-t-il une assistance disponible si je rencontre des problèmes ?
-- **UN:** Oui, Aspose propose une documentation complète et un forum communautaire de soutien pour le dépannage.
+**Q5: Existe-t-il une assistance disponible si je rencontre des problèmes ?**  
+Oui, Aspose propose une documentation complète et un forum communautaire de soutien pour le dépannage.
 
 ## Ressources
 

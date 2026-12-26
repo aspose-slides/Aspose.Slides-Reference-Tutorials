@@ -213,17 +213,17 @@ Aspose.Slides 可用於各種場景：
 
 ## 常見問題部分
 
-**問題 1：** 如何使用 Aspose.Slides 處理異常？
-- **一個：** 使用 try-catch 區塊來管理演示處理期間的執行時期異常。
+**問題 1: 如何使用 Aspose.Slides 處理異常？**  
+使用 try-catch 區塊來管理演示處理期間的執行時期異常。
 
-**問題2：** 我可以在沒有安裝 Microsoft Office 的情況下修改 PowerPoint 文件嗎？
-- **一個：** 是的，Aspose.Slides 獨立於 Microsoft Office 安裝運作。
+**問題 2: 我可以在沒有安裝 Microsoft Office 的情況下修改 PowerPoint 文件嗎？**  
+是的，Aspose.Slides 獨立於 Microsoft Office 安裝運作。
 
-**問題3：** 使用 Aspose.Slides Java 的系統需求是什麼？
-- **一個：** 需要在您的專案環境中設定相容的 JDK 和 Maven 或 Gradle。
+**問題 3: 使用 Aspose.Slides Java 的系統需求是什麼？**  
+需要在您的專案環境中設定相容的 JDK 和 Maven 或 Gradle。
 
-**問題4：** 如何在簡報中的形狀新增文字？
-- **一個：** 使用 `getTextFrame().setText()` 在形狀物件上修改其文字內容。
+**問題 4: 如何在簡報中的形狀新增文字？**  
+使用 `getTextFrame().setText()` 在形狀物件上修改其文字內容。
 
-**問題5：** 是否可以使用 Aspose.Slides Java 自動實作投影片切換？
-- **一個：** 是的，您可以使用 Aspose.Slides 功能以程式設定和自動化投影片切換。
+**問題 5: 是否可以使用 Aspose.Slides Java 自動實作投影片切換？**  
+是的，您可以使用 Aspose.Slides 功能以程式設定和自動化投影片切換。

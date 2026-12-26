@@ -172,20 +172,20 @@ Zrób kolejny krok i wypróbuj te techniki we własnych projektach!
 
 ## Sekcja FAQ
 
-**P1: Czy mogę modyfikować właściwości plików PPT utworzonych w programie PowerPoint 2010?**
-- **A**:Tak, Aspose.Slides obsługuje szeroką gamę formatów plików z różnych wersji programu PowerPoint.
+**P1: Czy mogę modyfikować właściwości plików PPT utworzonych w programie PowerPoint 2010?**  
+**A**:Tak, Aspose.Slides obsługuje szeroką gamę formatów plików z różnych wersji programu PowerPoint.
 
-**P2: Co zrobić, jeśli moja prezentacja jest chroniona hasłem?**
-- **A**:Należy odblokować prezentację korzystając z wbudowanej funkcji Aspose.Slides, która obsługuje ochronę hasłem.
+**P2: Co zrobić, jeśli moja prezentacja jest chroniona hasłem?**  
+**A**:Należy odblokować prezentację korzystając z wbudowanej funkcji Aspose.Slides, która obsługuje ochronę hasłem.
 
-**P3: Jak mogę zaktualizować metadane bez otwierania prezentacji?**
-- **A**:Podczas gdy niektóre właściwości wymagają załadowania, inne mogą być aktualizowane bezpośrednio ze strumieni plików przy użyciu określonych metod Aspose.
+**P3: Jak mogę zaktualizować metadane bez otwierania prezentacji?**  
+**A**:Podczas gdy niektóre właściwości wymagają załadowania, inne mogą być aktualizowane bezpośrednio ze strumieni plików przy użyciu określonych metod Aspose.
 
-**P4: Czy istnieje limit na liczbę właściwości, które mogę zmienić jednocześnie?**
-- **A**:Brak praktycznych ograniczeń, jednak wydajność może się różnić w zależności od zasobów systemowych i rozmiaru prezentacji.
+**P4: Czy istnieje limit na liczbę właściwości, które mogę zmienić jednocześnie?**  
+**A**:Brak praktycznych ograniczeń, jednak wydajność może się różnić w zależności od zasobów systemowych i rozmiaru prezentacji.
 
-**P5: Czy Aspose.Slides może współpracować z prezentacjami przechowywanymi w chmurze?**
-- **A**:Tak, możesz zintegrować Aspose.Slides z usługami w chmurze za pomocą ich interfejsów API, aby zarządzać prezentacjami bezpośrednio z chmury.
+**P5: Czy Aspose.Slides może współpracować z prezentacjami przechowywanymi w chmurze?**  
+**A**:Tak, możesz zintegrować Aspose.Slides z usługami w chmurze za pomocą ich interfejsów API, aby zarządzać prezentacjami bezpośrednio z chmury.
 
 ## Zasoby
 

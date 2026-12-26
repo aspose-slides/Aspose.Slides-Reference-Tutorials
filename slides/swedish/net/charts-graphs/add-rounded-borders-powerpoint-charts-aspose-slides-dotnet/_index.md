@@ -147,20 +147,20 @@ Redo att prova? Implementera dessa tekniker i ditt nästa projekt och se dina pr
 
 ## FAQ-sektion
 
-**F1: Vilken är den största fördelen med att använda rundade kanter för diagram?**
-- Rundade kanter kan göra diagram mer visuellt tilltalande och professionella.
+**F1: Vilken är den största fördelen med att använda rundade kanter för diagram?**  
+Rundade kanter kan göra diagram mer visuellt tilltalande och professionella.
 
-**F2: Behöver jag någon speciell version av Aspose.Slides för att implementera den här funktionen?**
-- Se till att du använder version 22.x eller senare, eftersom detta inkluderar `HasRoundedCorners` egendom.
+**F2: Behöver jag någon speciell version av Aspose.Slides för att implementera den här funktionen?**  
+Se till att du använder version 22.x eller senare, eftersom detta inkluderar `HasRoundedCorners` egendom.
 
-**F3: Kan jag använda rundade kanter på alla diagramtyper i PowerPoint?**
-- Den här handledningen behandlar specifikt klustrade stapeldiagram; liknande metoder kan dock anpassas för andra diagramtyper.
+**F3: Kan jag använda rundade kanter på alla diagramtyper i PowerPoint?**  
+Den här handledningen behandlar specifikt klustrade stapeldiagram; liknande metoder kan dock anpassas för andra diagramtyper.
 
-**F4: Hur får jag en licens för Aspose.Slides?**
-- Besök [Köpsida](https://purchase.aspose.com/buy) för licensinformation eller börja med en gratis provperiod för att utvärdera funktionerna.
+**F4: Hur får jag en licens för Aspose.Slides?**  
+Besök [Köpsida](https://purchase.aspose.com/buy) för licensinformation eller börja med en gratis provperiod för att utvärdera funktionerna.
 
-**F5: Var kan jag hitta fler resurser om hur man använder Aspose.Slides?**
-- Kolla in den officiella dokumentationen och supportforumen som är länkade i avsnittet Resurser nedan.
+**F5: Var kan jag hitta fler resurser om hur man använder Aspose.Slides?**  
+Kolla in den officiella dokumentationen och supportforumen som är länkade i avsnittet Resurser nedan.
 
 ## Resurser
 - **Dokumentation**: [Aspose Slides .NET-referens](https://reference.aspose.com/slides/net/)

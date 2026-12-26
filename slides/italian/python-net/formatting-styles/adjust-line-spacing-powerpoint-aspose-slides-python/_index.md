@@ -168,20 +168,20 @@ Questo tutorial ti ha fornito le competenze per regolare l'interlinea nelle diap
 
 ## Sezione FAQ
 
-**D1: Come faccio a gestire più paragrafi in una diapositiva?**
-- Ripeti ogni paragrafo utilizzando un ciclo.
+**D1: Come faccio a gestire più paragrafi in una diapositiva?**  
+Ripeti ogni paragrafo utilizzando un ciclo.
 
-**D2: Posso regolare la spaziatura delle righe per tutte le diapositive contemporaneamente?**
-- Sì, eseguendo un ciclo su tutte le diapositive per applicare le modifiche in modo universale.
+**D2: Posso regolare la spaziatura delle righe per tutte le diapositive contemporaneamente?**  
+Sì, eseguendo un ciclo su tutte le diapositive per applicare le modifiche in modo universale.
 
-**D3: Cosa succede se la mia presentazione non contiene forme con cornici di testo?**
-- Implementare la gestione degli errori per controllare e gestire tali casi.
+**D3: Cosa succede se la mia presentazione non contiene forme con cornici di testo?**  
+Implementare la gestione degli errori per controllare e gestire tali casi.
 
-**D4: Come posso annullare le modifiche apportate da questo script?**
-- Conserva un backup del file originale o implementa una funzione di annullamento nel tuo flusso di lavoro.
+**D4: Come posso annullare le modifiche apportate da questo script?**  
+Conserva un backup del file originale o implementa una funzione di annullamento nel tuo flusso di lavoro.
 
-**D5: Aspose.Slides supporta altri formati di presentazione?**
-- Sì, supporta PPTX, PDF e altri.
+**D5: Aspose.Slides supporta altri formati di presentazione?**  
+Sì, supporta PPTX, PDF e altri.
 
 ## Risorse
 

@@ -155,20 +155,20 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur la
 
 ## Bagian FAQ
 
-1. **Versi Aspose.Slides untuk .NET apa yang kompatibel dengan lingkungan saya?**
-   - Versi terbaru direkomendasikan, tetapi periksa catatan kompatibilitas di [dokumentasi](https://reference.aspose.com/slides/net/).
+**Versi Aspose.Slides untuk .NET apa yang kompatibel dengan lingkungan saya?**  
+Versi terbaru direkomendasikan, tetapi periksa catatan kompatibilitas di [dokumentasi](https://reference.aspose.com/slides/net/).
 
-2. **Bisakah saya menyesuaikan slide yang diimpor dari PDF?**
-   - Ya, setelah mengimpor, Anda dapat memodifikasi setiap slide sesuai kebutuhan menggunakan fitur Aspose.Slides.
+**Bisakah saya menyesuaikan slide yang diimpor dari PDF?**  
+Ya, setelah mengimpor, Anda dapat memodifikasi setiap slide sesuai kebutuhan menggunakan fitur Aspose.Slides.
 
-3. **Apakah ada batasan jumlah halaman yang dapat saya impor sekaligus?**
-   - Meskipun tidak dibatasi secara eksplisit, kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas PDF.
+**Apakah ada batasan jumlah halaman yang dapat saya impor sekaligus?**  
+Meskipun tidak dibatasi secara eksplisit, kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas PDF.
 
-4. **Bagaimana cara memecahkan masalah kesalahan selama konversi?**
-   - Tinjau pesan kesalahan untuk mencari petunjuk; pastikan semua jalur dan dependensi dikonfigurasi dengan benar.
+**Bagaimana cara memecahkan masalah kesalahan selama konversi?**  
+Tinjau pesan kesalahan untuk mencari petunjuk; pastikan semua jalur dan dependensi dikonfigurasi dengan benar.
 
-5. **Bisakah Aspose.Slides digunakan di lingkungan cloud?**
-   - Ya, dapat diintegrasikan dengan berbagai layanan cloud untuk aplikasi yang dapat diskalakan.
+**Bisakah Aspose.Slides digunakan di lingkungan cloud?**  
+Ya, dapat diintegrasikan dengan berbagai layanan cloud untuk aplikasi yang dapat diskalakan.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi API Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

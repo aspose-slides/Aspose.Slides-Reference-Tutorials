@@ -147,20 +147,20 @@ Gotowy, aby spróbować? Wdróż te techniki w swoim kolejnym projekcie i zobacz
 
 ## Sekcja FAQ
 
-**P1: Jaka jest główna zaleta stosowania zaokrąglonych krawędzi wykresów?**
-- Zaokrąglone krawędzie mogą sprawić, że wykresy będą bardziej atrakcyjne wizualnie i profesjonalne.
+**P1: Jaka jest główna zaleta stosowania zaokrąglonych krawędzi wykresów?**  
+Zaokrąglone krawędzie mogą sprawić, że wykresy będą bardziej atrakcyjne wizualnie i profesjonalne.
 
-**P2: Czy potrzebuję jakiejś specjalnej wersji Aspose.Slides, aby wdrożyć tę funkcję?**
-- Upewnij się, że używasz wersji 22.x lub nowszej, ponieważ obejmuje ona: `HasRoundedCorners` nieruchomość.
+**P2: Czy potrzebuję jakiejś specjalnej wersji Aspose.Slides, aby wdrożyć tę funkcję?**  
+Upewnij się, że używasz wersji 22.x lub nowszej, ponieważ obejmuje ona: `HasRoundedCorners` nieruchomość.
 
-**P3: Czy mogę zastosować zaokrąglone obramowania do wszystkich typów wykresów w programie PowerPoint?**
-- W tym samouczku omówiono konkretnie wykresy kolumnowe, jednak podobne metody można zastosować do innych typów wykresów.
+**P3: Czy mogę zastosować zaokrąglone obramowania do wszystkich typów wykresów w programie PowerPoint?**  
+W tym samouczku omówiono konkretnie wykresy kolumnowe, jednak podobne metody można zastosować do innych typów wykresów.
 
-**P4: Jak uzyskać licencję na Aspose.Slides?**
-- Odwiedź [Strona zakupu](https://purchase.aspose.com/buy) Aby uzyskać szczegółowe informacje na temat licencjonowania lub rozpocząć bezpłatny okres próbny i zapoznać się z funkcjami.
+**P4: Jak uzyskać licencję na Aspose.Slides?**  
+Odwiedź [Strona zakupu](https://purchase.aspose.com/buy) Aby uzyskać szczegółowe informacje na temat licencjonowania lub rozpocząć bezpłatny okres próbny i zapoznać się z funkcjami.
 
-**P5: Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**
-- Zapoznaj się z oficjalną dokumentacją i forami wsparcia, do których linki znajdują się w sekcji Zasoby poniżej.
+**P5: Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**  
+Zapoznaj się z oficjalną dokumentacją i forami wsparcia, do których linki znajdują się w sekcji Zasoby poniżej.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose Slides .NET Referencje](https://reference.aspose.com/slides/net/)

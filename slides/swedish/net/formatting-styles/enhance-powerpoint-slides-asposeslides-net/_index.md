@@ -145,20 +145,20 @@ Redo att testa det? Läs mer i dokumentationen på [Aspose-dokumentation](https:
 
 ## FAQ-sektion
 
-**F1: Hur installerar jag Aspose.Slides på ett Linux-system?**
-- Använd .NET Core, som är kompatibelt med flera plattformar. Följ liknande steg som ovan för att lägga till paketet.
+**F1: Hur installerar jag Aspose.Slides på ett Linux-system?**  
+Använd .NET Core, som är kompatibelt med flera plattformar. Följ liknande steg som ovan för att lägga till paketet.
 
-**F2: Kan jag formatera andra former med Aspose.Slides?**
-- Ja, du kan formatera olika former utöver bildramar med hjälp av Aspose.Slides-metoder.
+**F2: Kan jag formatera andra former med Aspose.Slides?**  
+Ja, du kan formatera olika former utöver bildramar med hjälp av Aspose.Slides-metoder.
 
-**F3: Finns det ett sätt att automatisera skapandet av bilder i bulk?**
-- Absolut. Använd loopar och definiera programmatiskt egenskaper för varje bild för att automatisera processen.
+**F3: Finns det ett sätt att automatisera skapandet av bilder i bulk?**  
+Absolut. Använd loopar och definiera programmatiskt egenskaper för varje bild för att automatisera processen.
 
-**F4: Vad händer om min bildfil inte laddas korrekt?**
-- Se till att din bildsökväg är korrekt och att filformatet stöds av PowerPoint.
+**F4: Vad händer om min bildfil inte laddas korrekt?**  
+Se till att din bildsökväg är korrekt och att filformatet stöds av PowerPoint.
 
-**F5: Kan jag tillämpa olika rotationsvinklar dynamiskt baserat på innehåll?**
-- Ja, du kan ställa in villkorlig logik i din kod för att justera rotationsvinkeln enligt specifika kriterier.
+**F5: Kan jag tillämpa olika rotationsvinklar dynamiskt baserat på innehåll?**  
+Ja, du kan ställa in villkorlig logik i din kod för att justera rotationsvinkeln enligt specifika kriterier.
 
 ## Resurser
 För vidare lärande och stöd:

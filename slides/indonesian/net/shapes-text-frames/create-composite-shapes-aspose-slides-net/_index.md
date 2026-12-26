@@ -106,16 +106,22 @@ Saat bekerja dengan presentasi kompleks di .NET:
 ## Kesimpulan
 Dalam panduan ini, Anda telah mempelajari cara membuat bentuk kustom komposit menggunakan Aspose.Slides untuk .NET. Dengan mengikuti langkah-langkah yang diuraikan, Anda dapat menyempurnakan presentasi Anda dengan desain kompleks yang disesuaikan dengan kebutuhan Anda. Jika Anda merasa tutorial ini bermanfaat, jelajahi lebih lanjut apa yang ditawarkan Aspose.Slides dengan mempelajarinya [dokumentasi](https://reference.aspose.com/slides/net/).
 ## Bagian FAQ
-**Q1: Apa itu bentuk komposit di Aspose.Slides?**
-- Bentuk komposit menggabungkan beberapa jalur geometris menjadi satu desain khusus.
-**Q2: Bagaimana cara menginstal Aspose.Slides untuk .NET?**
-- Gunakan .NET CLI, Konsol Manajer Paket, atau Manajer Paket NuGet untuk menambahkan paket ke proyek Anda.
-**Q3: Dapatkah saya menggunakan Aspose.Slides dalam proyek komersial?**
-- Ya, tetapi lisensi yang valid diperlukan. Mulailah dengan uji coba gratis jika ingin mencoba kemampuannya.
-**Q4: Apa saja masalah umum saat membuat bentuk komposit?**
-- Pastikan jalur didefinisikan dengan benar dan kompatibel untuk penggabungan; periksa kesalahan perizinan.
-**Q5: Bagaimana saya dapat mengoptimalkan kinerja di aplikasi Aspose.Slides saya?**
-- Gunakan praktik penanganan data yang efisien, selalu perbarui perpustakaan Anda, dan kelola penggunaan memori secara efektif.
+
+**Q1: Apa itu bentuk komposit di Aspose.Slides?**  
+Bentuk komposit menggabungkan beberapa jalur geometris menjadi satu desain khusus.
+
+**Q2: Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
+Gunakan .NET CLI, Konsol Manajer Paket, atau Manajer Paket NuGet untuk menambahkan paket ke proyek Anda.
+
+**Q3: Dapatkah saya menggunakan Aspose.Slides dalam proyek komersial?**  
+Ya, tetapi lisensi yang valid diperlukan. Mulailah dengan uji coba gratis jika ingin mencoba kemampuannya.
+
+**Q4: Apa saja masalah umum saat membuat bentuk komposit?**  
+Pastikan jalur didefinisikan dengan benar dan kompatibel untuk penggabungan; periksa kesalahan perizinan.
+
+**Q5: Bagaimana saya dapat mengoptimalkan kinerja di aplikasi Aspose.Slides saya?**  
+Gunakan praktik penanganan data yang efisien, selalu perbarui perpustakaan Anda, dan kelola penggunaan memori secara efektif.
+
 ## Sumber daya
 Untuk informasi lebih lanjut, lihat:
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)

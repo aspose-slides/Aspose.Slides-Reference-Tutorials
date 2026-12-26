@@ -157,20 +157,20 @@ Ek kaynaklara ve mevcut belgelere daha derinlemesine dalmaktan çekinmeyin [Aspo
 
 ## SSS Bölümü
 
-**1. Aspose.Slides Python'a nasıl başlarım?**
-- Pip kullanarak kurulum yapın, deneme amaçlı geçici bir lisans edinin ve buradaki gibi eğitimleri takip edin.
+**1. Aspose.Slides Python'a nasıl başlarım?**  
+Pip kullanarak kurulum yapın, deneme amaçlı geçici bir lisans edinin ve buradaki gibi eğitimleri takip edin.
 
-**2. Grafik veri hücrelerine karmaşık formüller ekleyebilir miyim?**
-- Evet, çok yönlü formül oluşturma için hem standart hem de R1C1 gösterimleri desteklenmektedir.
+**2. Grafik veri hücrelerine karmaşık formüller ekleyebilir miyim?**  
+Evet, çok yönlü formül oluşturma için hem standart hem de R1C1 gösterimleri desteklenmektedir.
 
-**3. Bu formüller hangi tür grafiklerde kullanılabilir?**
-- Aspose.Slides, çubuk, sütun, pasta vb. çeşitli grafik tiplerini destekleyerek geniş uygulama olanakları sağlar.
+**3. Bu formüller hangi tür grafiklerde kullanılabilir?**  
+Aspose.Slides, çubuk, sütun, pasta vb. çeşitli grafik tiplerini destekleyerek geniş uygulama olanakları sağlar.
 
-**4. Slaytlarda formül kullanırken dikkat etmem gereken herhangi bir sınırlama var mı?**
-- Veri aralığı referanslarına dikkat edin ve bunların grafiğin veri kümesi içerisinde olduğundan emin olun.
+**4. Slaytlarda formül kullanırken dikkat etmem gereken herhangi bir sınırlama var mı?**  
+Veri aralığı referanslarına dikkat edin ve bunların grafiğin veri kümesi içerisinde olduğundan emin olun.
 
-**5. Formül hesaplamalarının düzgün görüntülenmemesiyle ilgili sorunları nasıl giderebilirim?**
-- Formül sözdiziminizi ve veri aralıklarınızı iki kez kontrol edin ve gerekli tüm kitaplıkların düzgün bir şekilde yüklendiğinden ve içe aktarıldığından emin olun.
+**5. Formül hesaplamalarının düzgün görüntülenmemesiyle ilgili sorunları nasıl giderebilirim?**  
+Formül sözdiziminizi ve veri aralıklarınızı iki kez kontrol edin ve gerekli tüm kitaplıkların düzgün bir şekilde yüklendiğinden ve içe aktarıldığından emin olun.
 
 ## Kaynaklar
 

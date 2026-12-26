@@ -160,20 +160,21 @@ Teraz wiesz, jak utworzyć prezentację PowerPoint przy użyciu Aspose.Slides dl
 Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie .NET i odkryj rozległe możliwości, jakie oferuje Aspose.Slides!
 
 ## Sekcja FAQ
-**P1: Czy mogę używać Aspose.Slides z innymi językami programowania?**
-- Tak, Aspose.Slides jest dostępny dla języków Java, Python i innych.
 
-**P2: Jak skutecznie prowadzić długie prezentacje?**
-- Warto podzielić slajdy na fragmenty i zastosować metody asynchroniczne, aby lepiej zarządzać zasobami.
+**P1: Czy mogę używać Aspose.Slides z innymi językami programowania?**  
+Tak, Aspose.Slides jest dostępny dla języków Java, Python i innych.
 
-**P3: Czy istnieje możliwość dodania obrazów do prezentacji?**
-- Oczywiście! Użyj `presentation.Slides[0].Shapes.AddPictureFrame()` ze strumieniem pliku graficznego.
+**P2: Jak skutecznie prowadzić długie prezentacje?**  
+Warto podzielić slajdy na fragmenty i zastosować metody asynchroniczne, aby lepiej zarządzać zasobami.
 
-**P4: W jakich formatach mogę zapisywać prezentacje, oprócz PPTX?**
-- Aspose.Slides obsługuje zapisywanie w wielu formatach, takich jak PDF i ODP.
+**P3: Czy istnieje możliwość dodania obrazów do prezentacji?**  
+Oczywiście! Użyj `presentation.Slides[0].Shapes.AddPictureFrame()` ze strumieniem pliku graficznego.
 
-**P5: Jak rozwiązywać typowe problemy ze strumieniami?**
-- Zapewnij właściwą utylizację strumieni, korzystając z `using` instrukcje zapobiegające wyciekom pamięci i naruszeniom dostępu.
+**P4: W jakich formatach mogę zapisywać prezentacje, oprócz PPTX?**  
+Aspose.Slides obsługuje zapisywanie w wielu formatach, takich jak PDF i ODP.
+
+**P5: Jak rozwiązywać typowe problemy ze strumieniami?**  
+Zapewnij właściwą utylizację strumieni, korzystając z `using` instrukcje zapobiegające wyciekom pamięci i naruszeniom dostępu.
 
 ## Zasoby
 Aby uzyskać więcej informacji i wsparcie, przejrzyj poniższe zasoby:

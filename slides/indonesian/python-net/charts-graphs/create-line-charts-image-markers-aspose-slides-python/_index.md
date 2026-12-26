@@ -190,20 +190,20 @@ Kini Anda tahu cara membuat diagram garis dengan penanda gambar menggunakan Aspo
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menginstal Aspose.Slides untuk Python?**
-- Instal menggunakan `pip install aspose.slides`.
+**Q1: Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Instal menggunakan `pip install aspose.slides`.
 
-**Q2: Dapatkah saya menggunakan gambar dengan format apa pun sebagai penanda?**
-- Ya, pastikan jalur gambar benar dan didukung oleh lingkungan Anda.
+**Q2: Dapatkah saya menggunakan gambar dengan format apa pun sebagai penanda?**  
+Ya, pastikan jalur gambar benar dan didukung oleh lingkungan Anda.
 
-**Q3: Bagaimana jika file presentasi saya tidak tersimpan dengan benar?**
-- Periksa izin direktori dan validasi jalur berkas yang digunakan.
+**Q3: Bagaimana jika file presentasi saya tidak tersimpan dengan benar?**  
+Periksa izin direktori dan validasi jalur berkas yang digunakan.
 
-**Q4: Bagaimana cara mendapatkan lisensi untuk Aspose.Slides?**
-- Mengunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) atau minta lisensi sementara di sini: [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
+**Q4: Bagaimana cara mendapatkan lisensi untuk Aspose.Slides?**  
+Mengunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) atau minta lisensi sementara di sini: [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 
-**Q5: Apakah ada batasan jumlah grafik dalam sebuah presentasi?**
-- Kinerja dapat bervariasi berdasarkan sumber daya sistem; optimalkan penggunaan grafik sebagaimana mestinya.
+**Q5: Apakah ada batasan jumlah grafik dalam sebuah presentasi?**  
+Kinerja dapat bervariasi berdasarkan sumber daya sistem; optimalkan penggunaan grafik sebagaimana mestinya.
 
 ## Sumber daya
 

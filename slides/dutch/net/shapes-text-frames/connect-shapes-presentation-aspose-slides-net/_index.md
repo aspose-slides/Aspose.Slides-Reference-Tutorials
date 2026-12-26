@@ -132,20 +132,20 @@ Volgende stappen: overweeg om geavanceerde functies zoals animaties of interacti
 
 ## FAQ-sectie
 
-**V1: Welke soorten vormen kan ik verbinden?**
-- A1: U kunt alle vormen verbinden die door Aspose.Slides worden ondersteund, inclusief aangepaste vormen.
+**Welke soorten vormen kan ik verbinden?**  
+U kunt alle vormen verbinden die door Aspose.Slides worden ondersteund, inclusief aangepaste vormen.
 
-**Vraag 2: Hoe los ik problemen met connectoren op?**
-- A2: Zorg ervoor dat de connectoren correct zijn aangesloten op hun respectievelijke begin- en eindvormen. Gebruik de `Reroute` Methode voor automatische padbepaling.
+**Hoe los ik problemen met connectoren op?**  
+Zorg ervoor dat de connectoren correct zijn aangesloten op hun respectievelijke begin- en eindvormen. Gebruik de `Reroute` Methode voor automatische padbepaling.
 
-**V3: Kan ik het maken van presentaties automatiseren met Aspose.Slides?**
-- A3: Ja, u kunt presentaties programmeren om dia's te genereren op basis van ingevoerde gegevens.
+**Kan ik het maken van presentaties automatiseren met Aspose.Slides?**  
+Ja, u kunt presentaties programmeren om dia's te genereren op basis van ingevoerde gegevens.
 
-**V4: Heeft het toevoegen van veel connectoren gevolgen voor de prestaties?**
-- A4: De prestaties kunnen afnemen bij overmatige vormen of complexe verbindingen; optimaliseer door het ontwerp eenvoudig te houden.
+**Heeft het toevoegen van veel connectoren gevolgen voor de prestaties?**  
+De prestaties kunnen afnemen bij overmatige vormen of complexe verbindingen; optimaliseer door het ontwerp eenvoudig te houden.
 
-**V5: Hoe verkrijg ik een tijdelijke licentie voor volledige toegang?**
-- A5: Ga naar de Aspose-website om een tijdelijke licentie aan te vragen. Deze biedt volledige toegang zonder beperkingen.
+**Hoe verkrijg ik een tijdelijke licentie voor volledige toegang?**  
+Ga naar de Aspose-website om een tijdelijke licentie aan te vragen. Deze biedt volledige toegang zonder beperkingen.
 
 ## Bronnen
 

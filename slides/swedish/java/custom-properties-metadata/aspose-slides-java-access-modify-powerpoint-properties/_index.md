@@ -150,20 +150,21 @@ I den här handledningen utforskade vi hur man kommer åt och ändrar anpassade 
 Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Slides eller integrera dessa funktioner i större applikationer. Varför inte prova att implementera den här lösningen i ditt nästa projekt?
 
 ## FAQ-sektion
-**F1: Vad är anpassade egenskaper i PowerPoint?**
-- A1: Med anpassade egenskaper kan du lagra ytterligare metadata i en presentation, som kan användas för olika automatiserings- och datahanteringsuppgifter.
 
-**F2: Hur installerar jag Aspose.Slides för Java med hjälp av Maven?**
-- A2: Lägg till beroendet till din `pom.xml` som visas i installationsavsnittet i den här handledningen.
+**F1: Vad är anpassade egenskaper i PowerPoint?**  
+Med anpassade egenskaper kan du lagra ytterligare metadata i en presentation, som kan användas för olika automatiserings- och datahanteringsuppgifter.
 
-**F3: Kan jag även ändra inbyggda egenskaper?**
-- A3: Ja, du kan komma åt och ändra inbyggda egenskaper som författare eller titel med liknande metoder.
+**F2: Hur installerar jag Aspose.Slides för Java med hjälp av Maven?**  
+Lägg till beroendet till din `pom.xml` som visas i installationsavsnittet i den här handledningen.
 
-**F4: Vad händer om min presentation inte har några anpassade egenskaper?**
-- A4: Du kan lägga till nya genom att ange värden för icke-existerande egenskapsnamn, vilket skapar dem automatiskt.
+**F3: Kan jag även ändra inbyggda egenskaper?**  
+Ja, du kan komma åt och ändra inbyggda egenskaper som författare eller titel med liknande metoder.
 
-**F5: Finns det begränsningar för antalet anpassade egenskaper jag kan ange?**
-- A5: Även om Aspose.Slides stöder ett betydande antal anpassade egenskaper, se alltid till att du hanterar resurser effektivt för att förhindra prestandaproblem.
+**F4: Vad händer om min presentation inte har några anpassade egenskaper?**  
+Du kan lägga till nya genom att ange värden för icke-existerande egenskapsnamn, vilket skapar dem automatiskt.
+
+**F5: Finns det begränsningar för antalet anpassade egenskaper jag kan ange?**  
+Även om Aspose.Slides stöder ett betydande antal anpassade egenskaper, se alltid till att du hanterar resurser effektivt för att förhindra prestandaproblem.
 
 ## Resurser
 För vidare utforskning och stöd:

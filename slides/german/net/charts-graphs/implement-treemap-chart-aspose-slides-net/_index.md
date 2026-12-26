@@ -136,20 +136,21 @@ Sie haben Ihrer Präsentation nun erfolgreich ein TreeMap-Diagramm mit Aspose.Sl
 Bereit für den nächsten Schritt? Setzen Sie diese Lösung in Ihren Projekten um und überzeugen Sie sich selbst vom Unterschied!
 
 ## FAQ-Bereich
-**F1: Wie stelle ich sicher, dass mein TreeMap-Diagramm optisch ansprechend ist?**
-- Passen Sie Farben und Schriftarten mit den Gestaltungsoptionen von Aspose.Slides an.
 
-**F2: Kann ich einer einzelnen Präsentation mehrere Diagramme hinzufügen?**
-- Ja, Sie können so viele Diagramme wie nötig hinzufügen, indem Sie die Schritte für jede neue Folie oder jeden neuen Abschnitt wiederholen.
+**F1: Wie stelle ich sicher, dass mein TreeMap-Diagramm optisch ansprechend ist?**  
+Passen Sie Farben und Schriftarten mit den Gestaltungsoptionen von Aspose.Slides an.
 
-**F3: Was passiert, wenn meine Daten die Diagrammgrenzen überschreiten?**
-- Erwägen Sie, Daten auf mehrere Diagramme aufzuteilen oder komplexe Datensätze zusammenzufassen.
+**F2: Kann ich einer einzelnen Präsentation mehrere Diagramme hinzufügen?**  
+Ja, Sie können so viele Diagramme wie nötig hinzufügen, indem Sie die Schritte für jede neue Folie oder jeden neuen Abschnitt wiederholen.
 
-**F4: Gibt es Unterstützung für interaktive Funktionen in TreeMap-Diagrammen?**
-- Aspose.Slides konzentriert sich auf die Erstellung von Präsentationen; die Interaktivität ist begrenzt, kann aber mit externen Tools verbessert werden.
+**F3: Was passiert, wenn meine Daten die Diagrammgrenzen überschreiten?**  
+Erwägen Sie, Daten auf mehrere Diagramme aufzuteilen oder komplexe Datensätze zusammenzufassen.
 
-**F5: Wie gehe ich mit Fehlern während der Implementierung um?**
-- Tipps zur Fehlerbehebung finden Sie in der Aspose.Slides-Dokumentation und in den Community-Foren.
+**F4: Gibt es Unterstützung für interaktive Funktionen in TreeMap-Diagrammen?**  
+Aspose.Slides konzentriert sich auf die Erstellung von Präsentationen; die Interaktivität ist begrenzt, kann aber mit externen Tools verbessert werden.
+
+**F5: Wie gehe ich mit Fehlern während der Implementierung um?**  
+Tipps zur Fehlerbehebung finden Sie in der Aspose.Slides-Dokumentation und in den Community-Foren.
 
 ## Ressourcen
 Weitere Informationen und Ressourcen finden Sie unter:

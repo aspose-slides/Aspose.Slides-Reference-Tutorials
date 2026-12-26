@@ -151,20 +151,20 @@ Sonraki adımlar arasında daha karmaşık slayt manipülasyonlarını keşfetme
 
 ## SSS Bölümü
 
-**S1: Etkili metin çerçevesi özelliklerini almanın birincil kullanımı nedir?**
-- A: PowerPoint slaytları içindeki metin biçimlendirmesi üzerinde detaylı kontrol sağlayarak sunumlar arasında tutarlılığı garanti altına alır.
+**S1: Etkili metin çerçevesi özelliklerini almanın birincil kullanımı nedir?**  
+PowerPoint slaytları içindeki metin biçimlendirmesi üzerinde detaylı kontrol sağlayarak sunumlar arasında tutarlılığı garanti altına alır.
 
-**S2: Lisans satın almadan Aspose.Slides'ı hemen kullanabilir miyim?**
-- C: Evet, yeteneklerini değerlendirmek için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
+**S2: Lisans satın almadan Aspose.Slides'ı hemen kullanabilir miyim?**  
+Evet, yeteneklerini değerlendirmek için ücretsiz deneme veya geçici lisansla başlayabilirsiniz.
 
-**S3: Tek bir slaytta birden fazla metin çerçevesini nasıl işlerim?**
-- A: Şekil koleksiyonunda yineleme yapın ve her birine benzer mantığı uygulayın `IAutoShape`.
+**S3: Tek bir slaytta birden fazla metin çerçevesini nasıl işlerim?**  
+Şekil koleksiyonunda yineleme yapın ve her birine benzer mantığı uygulayın `IAutoShape`.
 
-**S4: Aspose.Slides'ı büyük ölçekli uygulamalarda kullanırken nelere dikkat etmeliyim?**
-- A: Bellek yönetimine dikkat edin, verimli veri yapıları kullanın ve mümkün olduğunca toplu işleme olanak sağlayın.
+**S4: Aspose.Slides'ı büyük ölçekli uygulamalarda kullanırken nelere dikkat etmeliyim?**  
+Bellek yönetimine dikkat edin, verimli veri yapıları kullanın ve mümkün olduğunca toplu işleme olanak sağlayın.
 
-**S5: Java'da PowerPoint düzenleme için alternatif kütüphaneler var mı?**
-- C: Evet, ancak Aspose.Slides, özellikle kurumsal düzeydeki çözümler için güçlü olan kapsamlı bir özellik seti sunuyor.
+**S5: Java'da PowerPoint düzenleme için alternatif kütüphaneler var mı?**  
+Evet, ancak Aspose.Slides, özellikle kurumsal düzeydeki çözümler için güçlü olan kapsamlı bir özellik seti sunuyor.
 
 ## Kaynaklar
 

@@ -106,20 +106,21 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Slides for Py
 Bereksperimenlah dengan Aspose.Slides dengan mengintegrasikannya ke dalam proyek Anda dan menjelajahi rangkaian fiturnya yang komprehensif.
 
 ## Bagian FAQ (H2)
-**Q1: Bagaimana cara menginstal Aspose.Slides untuk Python?**
-- Gunakan pip: `pip install aspose.slides`.
 
-**Q2: Bisakah saya menambahkan bentuk lain selain elips?**
-- Ya, Aspose.Slides mendukung berbagai bentuk seperti persegi panjang dan garis.
+**Q1: Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+Gunakan pip: `pip install aspose.slides`.
 
-**Q3: Bagaimana jika lisensi saya tidak berfungsi dengan benar?**
-- Periksa kembali jalur file dalam skrip Anda. Kunjungi [forum dukungan](https://forum.aspose.com/c/slides/11) untuk bantuan.
+**Q2: Bisakah saya menambahkan bentuk lain selain elips?**  
+Ya, Aspose.Slides mendukung berbagai bentuk seperti persegi panjang dan garis.
 
-**Q4: Bagaimana cara menyimpan presentasi dalam format yang berbeda?**
-- Menggunakan `pres.save` dengan tepat `SaveFormat`, seperti PDF atau XPS.
+**Q3: Bagaimana jika lisensi saya tidak berfungsi dengan benar?**  
+Periksa kembali jalur file dalam skrip Anda. Kunjungi [forum dukungan](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
-**Q5: Apakah ada batasan dalam menggunakan uji coba gratis?**
-- Uji coba gratis menyertakan tanda air pada slide. Untuk fungsionalitas penuh, pertimbangkan untuk memperoleh lisensi sementara.
+**Q4: Bagaimana cara menyimpan presentasi dalam format yang berbeda?**  
+Menggunakan `pres.save` dengan tepat `SaveFormat`, seperti PDF atau XPS.
+
+**Q5: Apakah ada batasan dalam menggunakan uji coba gratis?**  
+Uji coba gratis menyertakan tanda air pada slide. Untuk fungsionalitas penuh, pertimbangkan untuk memperoleh lisensi sementara.
 
 ## Sumber daya
 Untuk mempelajari lebih dalam Aspose.Slides untuk Python:

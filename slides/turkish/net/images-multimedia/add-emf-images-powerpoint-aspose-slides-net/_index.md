@@ -116,20 +116,21 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarına EMF gör
 Daha ileri gitmeye hazır mısınız? Aspose.Slides'ın daha gelişmiş özelliklerini keşfedin ve farklı görüntü formatlarını deneyin.
 
 ## SSS Bölümü
-**1. Aspose.Slides'ı ücretsiz kullanabilir miyim?**
-- Ücretsiz deneme sürümüyle başlayabilirsiniz, ancak tüm işlevler için lisans satın almayı düşünebilirsiniz.
 
-**2. Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-- Görselleri sununuza eklemeden önce optimize edin ve kaynakları etkili bir şekilde yönetin.
+**1. Aspose.Slides'ı ücretsiz kullanabilir miyim?**  
+Ücretsiz deneme sürümüyle başlayabilirsiniz, ancak tüm işlevler için lisans satın almayı düşünebilirsiniz.
 
-**3. .emz dosyam düzgün görüntülenmezse ne yapmalıyım?**
-- Dosya yolunu kontrol edin ve bozuk olmadığından emin olun. Ayrıca, Aspose.Slides'ın güncel olduğundan emin olun.
+**2. Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Görselleri sununuza eklemeden önce optimize edin ve kaynakları etkili bir şekilde yönetin.
 
-**4. Aspose.Slides'ı kullanarak başka resim formatları ekleyebilir miyim?**
-- Evet, Aspose.Slides PNG, JPEG, BMP vb. çeşitli resim formatlarını destekler.
+**3. .emz dosyam düzgün görüntülenmezse ne yapmalıyım?**  
+Dosya yolunu kontrol edin ve bozuk olmadığından emin olun. Ayrıca, Aspose.Slides'ın güncel olduğundan emin olun.
 
-**5. Sorunla karşılaşırsam nasıl destek alabilirim?**
-- Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
+**4. Aspose.Slides'ı kullanarak başka resim formatları ekleyebilir miyim?**  
+Evet, Aspose.Slides PNG, JPEG, BMP vb. çeşitli resim formatlarını destekler.
+
+**5. Sorunla karşılaşırsam nasıl destek alabilirim?**  
+Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

@@ -147,20 +147,20 @@ Pronti a provarci? Implementate queste tecniche nel vostro prossimo progetto e g
 
 ## Sezione FAQ
 
-**D1: Qual è il vantaggio principale dell'utilizzo di bordi arrotondati nei grafici?**
-- I bordi arrotondati possono rendere i grafici più accattivanti e professionali.
+**D1: Qual è il vantaggio principale dell'utilizzo di bordi arrotondati nei grafici?**  
+I bordi arrotondati possono rendere i grafici più accattivanti e professionali.
 
-**D2: Ho bisogno di una versione speciale di Aspose.Slides per implementare questa funzionalità?**
-- Assicurati di utilizzare la versione 22.x o successiva, poiché include `HasRoundedCorners` proprietà.
+**D2: Ho bisogno di una versione speciale di Aspose.Slides per implementare questa funzionalità?**  
+Assicurati di utilizzare la versione 22.x o successiva, poiché include `HasRoundedCorners` proprietà.
 
-**D3: Posso applicare bordi arrotondati a tutti i tipi di grafico in PowerPoint?**
-- Questo tutorial riguarda specificamente i grafici a colonne raggruppate; tuttavia, metodi simili possono essere adattati ad altri tipi di grafici.
+**D3: Posso applicare bordi arrotondati a tutti i tipi di grafico in PowerPoint?**  
+Questo tutorial riguarda specificamente i grafici a colonne raggruppate; tuttavia, metodi simili possono essere adattati ad altri tipi di grafici.
 
-**D4: Come posso ottenere una licenza per Aspose.Slides?**
-- Visita il [Pagina di acquisto](https://purchase.aspose.com/buy) per i dettagli sulle licenze o inizia con una prova gratuita per valutarne le funzionalità.
+**D4: Come posso ottenere una licenza per Aspose.Slides?**  
+Visita il [Pagina di acquisto](https://purchase.aspose.com/buy) per i dettagli sulle licenze o inizia con una prova gratuita per valutarne le funzionalità.
 
-**D5: Dove posso trovare altre risorse sull'utilizzo di Aspose.Slides?**
-- Consulta la documentazione ufficiale e i forum di supporto collegati nella sezione Risorse qui sotto.
+**D5: Dove posso trovare altre risorse sull'utilizzo di Aspose.Slides?**  
+Consulta la documentazione ufficiale e i forum di supporto collegati nella sezione Risorse qui sotto.
 
 ## Risorse
 - **Documentazione**: [Riferimento Aspose Slides .NET](https://reference.aspose.com/slides/net/)

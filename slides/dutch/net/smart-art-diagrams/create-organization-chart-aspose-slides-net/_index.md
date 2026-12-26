@@ -105,20 +105,21 @@ Je hebt nu geleerd hoe je een eenvoudig organigram maakt met Aspose.Slides voor 
 Als u dit verder wilt onderzoeken, kunt u overwegen om u te verdiepen in complexere SmartArt-lay-outs en deze te integreren met andere systemen of databases.
 
 ## FAQ-sectie
-**V1: Kan ik de kleuren van mijn organigram aanpassen?**
-- Ja, met Aspose.Slides kunt u de stijlen van knooppunten aanpassen, inclusief kleuren.
 
-**Vraag 2: Hoe kan ik meerdere niveaus toevoegen aan mijn organigram?**
-- U kunt meer knooppunten toevoegen en ouder-kindrelaties programmatisch definiëren.
+**Kan ik de kleuren van mijn organigram aanpassen?**  
+Ja, met Aspose.Slides kunt u de stijlen van knooppunten aanpassen, inclusief kleuren.
 
-**V3: Is het mogelijk om te exporteren naar andere formaten dan PPTX?**
-- Absoluut! Ontdek verschillende `SaveFormat` opties zoals PDF of afbeeldingsformaten.
+**Hoe kan ik meerdere niveaus toevoegen aan mijn organigram?**  
+U kunt meer knooppunten toevoegen en ouder-kindrelaties programmatisch definiëren.
 
-**Vraag 4: Wat als mijn organisatiestructuur regelmatig verandert?**
-- Automatiseer updates door integratie met HR-systemen voor het in realtime ophalen van gegevens.
+**Is het mogelijk om te exporteren naar andere formaten dan PPTX?**  
+Absoluut! Ontdek verschillende `SaveFormat` opties zoals PDF of afbeeldingsformaten.
 
-**V5: Hoe kan ik fouten bij het maken van SmartArt oplossen?**
-- Controleer de Aspose.Slides [documentatie](https://reference.aspose.com/slides/net/) en forums voor tips voor probleemoplossing.
+**Wat als mijn organisatiestructuur regelmatig verandert?**  
+Automatiseer updates door integratie met HR-systemen voor het in realtime ophalen van gegevens.
+
+**Hoe kan ik fouten bij het maken van SmartArt oplossen?**  
+Controleer de Aspose.Slides [documentatie](https://reference.aspose.com/slides/net/) en forums voor tips voor probleemoplossing.
 
 ## Bronnen
 Voor meer gedetailleerde informatie kunt u de volgende bronnen raadplegen:

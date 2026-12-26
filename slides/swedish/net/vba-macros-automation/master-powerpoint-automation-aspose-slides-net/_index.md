@@ -139,20 +139,21 @@ den här handledningen har du lärt dig hur du skapar presentationer med Aspose.
 Försök att implementera dessa funktioner i ditt projekt idag!
 
 ## FAQ-sektion
-**F1: Vilken är den lägsta .NET Framework-versionen som krävs för Aspose.Slides?**
-- A1: Aspose.Slides stöder olika versioner, men det rekommenderas att använda .NET Framework 4.6.1 eller senare för optimal kompatibilitet.
 
-**F2: Kan jag skapa bilder med andra former än rektanglar?**
-- A2: Ja, Aspose.Slides stöder en mängd olika formtyper, inklusive cirklar, linjer och mer komplex grafik.
+**F1: Vilken är den lägsta .NET Framework-versionen som krävs för Aspose.Slides?**  
+Aspose.Slides stöder olika versioner, men det rekommenderas att använda .NET Framework 4.6.1 eller senare för optimal kompatibilitet.
 
-**F3: Hur hanterar jag undantag när jag sparar presentationer?**
-- A3: Använd try-catch-block för att hantera undantag som kan uppstå under sparoperationen.
+**F2: Kan jag skapa bilder med andra former än rektanglar?**  
+Ja, Aspose.Slides stöder en mängd olika formtyper, inklusive cirklar, linjer och mer komplex grafik.
 
-**F4: Finns det ett sätt att batchbearbeta flera PowerPoint-filer med Aspose.Slides?**
-- A4: Ja, du kan iterera över kataloger och tillämpa transformationer eller generera bilder i bulk.
+**F3: Hur hanterar jag undantag när jag sparar presentationer?**  
+Använd try-catch-block för att hantera undantag som kan uppstå under sparoperationen.
 
-**F5: Vad händer om jag behöver lägga till bilder i mina former?**
-- A5: Du kan använda `PictureFrame` klass i Aspose.Slides för att enkelt infoga bilder i dina former.
+**F4: Finns det ett sätt att batchbearbeta flera PowerPoint-filer med Aspose.Slides?**  
+Ja, du kan iterera över kataloger och tillämpa transformationer eller generera bilder i bulk.
+
+**F5: Vad händer om jag behöver lägga till bilder i mina former?**  
+Du kan använda `PictureFrame` klass i Aspose.Slides för att enkelt infoga bilder i dina former.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

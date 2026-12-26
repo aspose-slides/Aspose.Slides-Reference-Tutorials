@@ -145,20 +145,20 @@ Denemeye hazır mısınız? Belgelere göz atın [Aspose Belgeleri](https://refe
 
 ## SSS Bölümü
 
-**S1: Aspose.Slides'ı Linux sistemine nasıl kurarım?**
-- Platformlar arası uyumlu olan .NET Core'u kullanın. Paketi eklemek için yukarıdakine benzer adımları izleyin.
+**S1: Aspose.Slides'ı Linux sistemine nasıl kurarım?**  
+Platformlar arası uyumlu olan .NET Core'u kullanın. Paketi eklemek için yukarıdakine benzer adımları izleyin.
 
-**S2: Aspose.Slides'ı kullanarak diğer şekilleri biçimlendirebilir miyim?**
-- Evet, Aspose.Slides yöntemlerini kullanarak resim çerçevelerinin ötesinde çeşitli şekillere biçimlendirme uygulayabilirsiniz.
+**S2: Aspose.Slides'ı kullanarak diğer şekilleri biçimlendirebilir miyim?**  
+Evet, Aspose.Slides yöntemlerini kullanarak resim çerçevelerinin ötesinde çeşitli şekillere biçimlendirme uygulayabilirsiniz.
 
-**S3: Toplu olarak slayt oluşturmayı otomatikleştirmenin bir yolu var mı?**
-- Kesinlikle. Döngüleri kullanın ve süreci otomatikleştirmek için her slayt için özellikleri programlı olarak tanımlayın.
+**S3: Toplu olarak slayt oluşturmayı otomatikleştirmenin bir yolu var mı?**  
+Kesinlikle. Döngüleri kullanın ve süreci otomatikleştirmek için her slayt için özellikleri programlı olarak tanımlayın.
 
-**S4: Resim dosyam düzgün yüklenmiyorsa ne yapmalıyım?**
-- Görüntü yolunuzun doğru olduğundan ve dosya biçiminin PowerPoint tarafından desteklendiğinden emin olun.
+**S4: Resim dosyam düzgün yüklenmiyorsa ne yapmalıyım?**  
+Görüntü yolunuzun doğru olduğundan ve dosya biçiminin PowerPoint tarafından desteklendiğinden emin olun.
 
-**S5: İçeriğe göre farklı dönüş açılarını dinamik olarak uygulayabilir miyim?**
-- Evet, kodunuzda belirli kriterlere göre dönüş açısını ayarlamak için koşullu mantık ayarlayabilirsiniz.
+**S5: İçeriğe göre farklı dönüş açılarını dinamik olarak uygulayabilir miyim?**  
+Evet, kodunuzda belirli kriterlere göre dönüş açısını ayarlamak için koşullu mantık ayarlayabilirsiniz.
 
 ## Kaynaklar
 Daha fazla bilgi edinmek ve destek almak için:

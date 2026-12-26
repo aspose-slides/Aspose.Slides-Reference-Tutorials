@@ -124,16 +124,22 @@ Pour optimiser votre processus de création de présentation, tenez compte des c
 ## Conclusion
 Vous savez maintenant comment utiliser Aspose.Slides pour Java pour créer et mettre en forme des présentations PowerPoint par programmation. Ce guide couvre tous les aspects, de la configuration de votre environnement à l'enregistrement efficace de votre travail. L'étape suivante consiste à expérimenter ces techniques dans vos projets ou à explorer les fonctionnalités supplémentaires offertes par Aspose.Slides.
 ## Section FAQ
-**Q1 :** Comment ajouter des images à mes diapositives à l’aide d’Aspose.Slides ?
-- **UN:** Utiliser `slide.getShapes().addPictureFrame()` méthode pour insérer des images.
-**Q2 :** Puis-je modifier des présentations existantes avec Aspose.Slides ?
-- **UN:** Oui, chargez une présentation existante en passant le chemin du fichier au constructeur de présentation.
-**Q3 :** Comment appliquer différentes polices et couleurs au texte d’une diapositive ?
-- **UN:** Utiliser `IPortionFormat` pour personnaliser les paramètres de police et les propriétés de couleur.
-**Q4 :** Quels sont les avantages de l’utilisation d’Aspose.Slides par rapport à d’autres bibliothèques ?
-- **UN:** Il offre des fonctionnalités étendues, une compatibilité élevée avec les formats PowerPoint et prend en charge les environnements Java de manière transparente.
-**Q5 :** Existe-t-il des limitations sur les présentations créées avec Aspose.Slides ?
-- **UN:** La principale limitation est que certaines animations complexes peuvent ne pas être entièrement prises en charge dans tous les scénarios.
+
+**Q1: Comment ajouter des images à mes diapositives à l’aide d’Aspose.Slides ?**  
+Utiliser `slide.getShapes().addPictureFrame()` méthode pour insérer des images.
+
+**Q2: Puis-je modifier des présentations existantes avec Aspose.Slides ?**  
+Oui, chargez une présentation existante en passant le chemin du fichier au constructeur de présentation.
+
+**Q3: Comment appliquer différentes polices et couleurs au texte d’une diapositive ?**  
+Utiliser `IPortionFormat` pour personnaliser les paramètres de police et les propriétés de couleur.
+
+**Q4: Quels sont les avantages de l’utilisation d’Aspose.Slides par rapport à d’autres bibliothèques ?**  
+Il offre des fonctionnalités étendues, une compatibilité élevée avec les formats PowerPoint et prend en charge les environnements Java de manière transparente.
+
+**Q5: Existe-t-il des limitations sur les présentations créées avec Aspose.Slides ?**  
+La principale limitation est que certaines animations complexes peuvent ne pas être entièrement prises en charge dans tous les scénarios.
+
 ## Ressources
 Pour plus d'informations et d'assistance :
 - **Documentation:** [Diapositives Aspose pour Java](https://reference.aspose.com/slides/java/)

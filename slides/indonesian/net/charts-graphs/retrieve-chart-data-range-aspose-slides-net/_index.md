@@ -121,20 +121,20 @@ Tutorial ini membahas cara mengambil rentang data bagan menggunakan Aspose.Slide
 
 ## Bagian FAQ
 
-**Pertanyaan 1:** Apa persyaratan sistem untuk menggunakan Aspose.Slides .NET?
-- **A:** Diperlukan lingkungan .NET yang kompatibel dan pengetahuan pemrograman C# dasar.
+**Pertanyaan 1: Apa persyaratan sistem untuk menggunakan Aspose.Slides .NET?**  
+Diperlukan lingkungan .NET yang kompatibel dan pengetahuan pemrograman C# dasar.
 
-**Pertanyaan 2:** Bagaimana cara menangani kumpulan data besar dalam bagan tanpa penurunan kinerja?
-- **A:** Gunakan struktur data yang efisien dan kelola memori dengan membuang objek secara cepat.
+**Pertanyaan 2: Bagaimana cara menangani kumpulan data besar dalam bagan tanpa penurunan kinerja?**  
+Gunakan struktur data yang efisien dan kelola memori dengan membuang objek secara cepat.
 
-**Pertanyaan 3:** Bisakah Aspose.Slides berfungsi dengan presentasi yang berisi beberapa jenis bagan?
-- **A:** Ya, mendukung berbagai jenis grafik. Pastikan Anda menggunakan format grafik yang benar `ChartType` saat menambahkan grafik.
+**Pertanyaan 3: Bisakah Aspose.Slides berfungsi dengan presentasi yang berisi beberapa jenis bagan?**  
+Ya, mendukung berbagai jenis grafik. Pastikan Anda menggunakan format grafik yang benar `ChartType` saat menambahkan grafik.
 
-**Pertanyaan 4:** Bagaimana jika saya menemukan kesalahan saat mengambil rentang data?
-- **A:** Periksa apakah bagan telah terisi dengan benar dan ada pada slide.
+**Pertanyaan 4: Bagaimana jika saya menemukan kesalahan saat mengambil rentang data?**  
+Periksa apakah bagan telah terisi dengan benar dan ada pada slide.
 
-**Pertanyaan 5:** Bagaimana cara memperbarui data grafik secara terprogram?
-- **A:** Gunakan metode Aspose.Slides untuk memanipulasi objek data bagan langsung dalam kode Anda.
+**Pertanyaan 5: Bagaimana cara memperbarui data grafik secara terprogram?**  
+Gunakan metode Aspose.Slides untuk memanipulasi objek data bagan langsung dalam kode Anda.
 
 ## Sumber daya
 

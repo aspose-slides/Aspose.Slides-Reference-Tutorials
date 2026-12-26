@@ -129,20 +129,21 @@ Parabéns! Você aprendeu com sucesso a extrair informações de estilo de texto
 Pronto para experimentar? Implemente a solução no seu próximo projeto e experimente um gerenciamento de apresentações otimizado!
 
 ## Seção de perguntas frequentes
-**P1: Posso extrair o estilo de texto de slides diferentes do primeiro?**
-- Sim, ajuste o índice do slide em `pres.slides[0]` para direcionar para um slide diferente.
 
-**P2: Como lidar com apresentações sem formas em um slide?**
-- Inclua verificações antes de acessar formas para evitar erros caso um slide não tenha nenhuma.
+**Posso extrair o estilo de texto de slides diferentes do primeiro?**  
+Sim, ajuste o índice do slide em `pres.slides[0]` para direcionar para um slide diferente.
 
-**P3: E se meu formato de apresentação não for suportado?**
-- O Aspose.Slides suporta vários formatos; certifique-se de que seu arquivo esteja em conformidade com esses padrões.
+**Como lidar com apresentações sem formas em um slide?**  
+Inclua verificações antes de acessar formas para evitar erros caso um slide não tenha nenhuma.
 
-**T4: A extração de estilo de texto pode ser automatizada para vários arquivos?**
-- Sim, implemente o processamento em lote em um loop para lidar com múltiplas apresentações de forma eficiente.
+**E se meu formato de apresentação não for suportado?**  
+O Aspose.Slides suporta vários formatos; certifique-se de que seu arquivo esteja em conformidade com esses padrões.
 
-**P5: Há alguma limitação quanto ao número de slides ou estilos que posso processar?**
-- Não há limites específicos, mas o desempenho depende dos recursos do sistema e da complexidade da apresentação.
+**A extração de estilo de texto pode ser automatizada para vários arquivos?**  
+Sim, implemente o processamento em lote em um loop para lidar com múltiplas apresentações de forma eficiente.
+
+**Há alguma limitação quanto ao número de slides ou estilos que posso processar?**  
+Não há limites específicos, mas o desempenho depende dos recursos do sistema e da complexidade da apresentação.
 
 ## Recursos
 Para informações mais detalhadas e recursos adicionais:

@@ -139,20 +139,21 @@ Most már megtanultad, hogyan hozhatsz létre és formázhatsz táblázatokat Po
 Készen állsz a következő lépésre? Próbáld ki ezt a megoldást egy valós projektben, és nézd meg, hogyan alakítja át a munkafolyamatodat!
 
 ## GYIK szekció
-**1. Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**
-- Használhatod a Mavent, a Gradle-t, vagy letöltheted közvetlenül a webhelyről. [Aspose weboldal](https://releases.aspose.com/slides/java/).
 
-**2. Formázhatom csak egy cella adott szegélyeit?**
-- Igen, az egyes szegélyeket egyenként testreszabhatja a következő használatával: `getCellFormat().getBorderTop()`, `getBorderBottom()`, stb.
+**1. Hogyan telepíthetem az Aspose.Slides-t Java-hoz?**  
+Használhatod a Mavent, a Gradle-t, vagy letöltheted közvetlenül a webhelyről. [Aspose weboldal](https://releases.aspose.com/slides/java/).
 
-**3. Mi van, ha a táblázat adatai meghaladják a dia méretét?**
-- A jobb olvashatóság érdekében érdemes lehet oszlopszélességet beállítani, vagy az adatokat több diára osztani.
+**2. Formázhatom csak egy cella adott szegélyeit?**  
+Igen, az egyes szegélyeket egyenként testreszabhatja a következő használatával: `getCellFormat().getBorderTop()`, `getBorderBottom()`, stb.
 
-**4. Hogyan tudom megváltoztatni egy cella hátterének színét?**
-- Használat `cell.getFillFormat().setFillType(FillType.Solid)` és állítsa be a kívánt színt a `getSolidFillColor().setColor()`.
+**3. Mi van, ha a táblázat adatai meghaladják a dia méretét?**  
+A jobb olvashatóság érdekében érdemes lehet oszlopszélességet beállítani, vagy az adatokat több diára osztani.
 
-**5. Vannak-e korlátozások az Aspose.Slides Java-ban történő használatára kereskedelmi projektekben?**
-- Győződjön meg róla, hogy rendelkezik a megfelelő licenccel, ha a próbaidőszakon túl vagy kereskedelmi célokra használja.
+**4. Hogyan tudom megváltoztatni egy cella hátterének színét?**  
+Használat `cell.getFillFormat().setFillType(FillType.Solid)` és állítsa be a kívánt színt a `getSolidFillColor().setColor()`.
+
+**5. Vannak-e korlátozások az Aspose.Slides Java-ban történő használatára kereskedelmi projektekben?**  
+Győződjön meg róla, hogy rendelkezik a megfelelő licenccel, ha a próbaidőszakon túl vagy kereskedelmi célokra használja.
 
 ## Erőforrás
 További információkért tekintse meg ezeket a forrásokat:

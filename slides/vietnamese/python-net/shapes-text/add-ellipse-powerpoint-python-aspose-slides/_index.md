@@ -106,20 +106,21 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Slides for 
 Hãy thử nghiệm Aspose.Slides bằng cách tích hợp vào các dự án của bạn và khám phá bộ tính năng toàn diện của nó.
 
 ## Phần Câu hỏi thường gặp (H2)
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho Python?**
-- Sử dụng pip: `pip install aspose.slides`.
 
-**Câu hỏi 2: Tôi có thể thêm các hình dạng khác ngoài hình elip không?**
-- Có, Aspose.Slides hỗ trợ nhiều hình dạng khác nhau như hình chữ nhật và đường thẳng.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Sử dụng pip: `pip install aspose.slides`.
 
-**Câu hỏi 3: Tôi phải làm sao nếu giấy phép của tôi không hoạt động bình thường?**
-- Kiểm tra lại đường dẫn tệp trong tập lệnh của bạn. Truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+**Câu hỏi 2: Tôi có thể thêm các hình dạng khác ngoài hình elip không?**  
+Có, Aspose.Slides hỗ trợ nhiều hình dạng khác nhau như hình chữ nhật và đường thẳng.
 
-**Câu hỏi 4: Làm thế nào để lưu bài thuyết trình sang các định dạng khác nhau?**
-- Sử dụng `pres.save` với sự thích hợp `SaveFormat`, chẳng hạn như PDF hoặc XPS.
+**Câu hỏi 3: Tôi phải làm sao nếu giấy phép của tôi không hoạt động bình thường?**  
+Kiểm tra lại đường dẫn tệp trong tập lệnh của bạn. Truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
-**Câu hỏi 5: Có hạn chế nào khi sử dụng bản dùng thử miễn phí không?**
-- Bản dùng thử miễn phí bao gồm hình mờ trên slide. Để có đầy đủ chức năng, hãy cân nhắc mua giấy phép tạm thời.
+**Câu hỏi 4: Làm thế nào để lưu bài thuyết trình sang các định dạng khác nhau?**  
+Sử dụng `pres.save` với sự thích hợp `SaveFormat`, chẳng hạn như PDF hoặc XPS.
+
+**Câu hỏi 5: Có hạn chế nào khi sử dụng bản dùng thử miễn phí không?**  
+Bản dùng thử miễn phí bao gồm hình mờ trên slide. Để có đầy đủ chức năng, hãy cân nhắc mua giấy phép tạm thời.
 
 ## Tài nguyên
 Để tìm hiểu sâu hơn về Aspose.Slides cho Python:

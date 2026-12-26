@@ -152,20 +152,21 @@ Những hiệu ứng này cũng có thể được tích hợp với các công 
 Bằng cách làm theo hướng dẫn này, bạn đã học được cách cải thiện bài thuyết trình PowerPoint của mình bằng hiệu ứng FadedZoom với Aspose.Slides cho .NET. Các kỹ thuật này có thể biến các slide tĩnh thành các công cụ kể chuyện động, thu hút sự chú ý của khán giả một cách hiệu quả. Để khám phá thêm về các khả năng của Aspose.Slides, hãy cân nhắc tìm hiểu sâu hơn về tài liệu hướng dẫn và thử nghiệm các hiệu ứng hoạt hình khác nhau.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể áp dụng nhiều hình ảnh động cho một hình dạng không?**
-- Có, bạn có thể thêm nhiều hiệu ứng vào chuỗi bằng cách gọi `AddEffect` lặp lại cho các hình ảnh động khác nhau.
 
-**Câu hỏi 2: Làm thế nào để kích hoạt hoạt ảnh tự động thay vì khi nhấp chuột?**
-- Thay đổi `EffectTriggerType.OnClick` đến một loại kích hoạt khác như `AfterPrevious` hoặc `WithPrevious`.
+**Câu hỏi 1: Tôi có thể áp dụng nhiều hình ảnh động cho một hình dạng không?**  
+Có, bạn có thể thêm nhiều hiệu ứng vào chuỗi bằng cách gọi `AddEffect` lặp lại cho các hình ảnh động khác nhau.
 
-**Câu hỏi 3: Điều gì xảy ra nếu tệp thuyết trình của tôi có dung lượng lớn?**
-- Các tệp lớn có thể ảnh hưởng đến hiệu suất; hãy cân nhắc tối ưu hóa nội dung và cách sử dụng hiệu ứng.
+**Câu hỏi 2: Làm thế nào để kích hoạt hoạt ảnh tự động thay vì khi nhấp chuột?**  
+Thay đổi `EffectTriggerType.OnClick` đến một loại kích hoạt khác như `AfterPrevious` hoặc `WithPrevious`.
 
-**Câu hỏi 4: Những hình ảnh động này có tương thích với tất cả các phiên bản PowerPoint không?**
-- Aspose.Slides hướng đến khả năng tương thích trên nhiều phiên bản PowerPoint chính, nhưng hãy luôn kiểm tra trường hợp sử dụng cụ thể của bạn.
+**Câu hỏi 3: Điều gì xảy ra nếu tệp thuyết trình của tôi có dung lượng lớn?**  
+Các tệp lớn có thể ảnh hưởng đến hiệu suất; hãy cân nhắc tối ưu hóa nội dung và cách sử dụng hiệu ứng.
 
-**Câu hỏi 5: Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
-- Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ các thành viên cộng đồng và chuyên gia.
+**Câu hỏi 4: Những hình ảnh động này có tương thích với tất cả các phiên bản PowerPoint không?**  
+Aspose.Slides hướng đến khả năng tương thích trên nhiều phiên bản PowerPoint chính, nhưng hãy luôn kiểm tra trường hợp sử dụng cụ thể của bạn.
+
+**Câu hỏi 5: Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**  
+Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ các thành viên cộng đồng và chuyên gia.
 
 ## Tài nguyên
 Để nâng cao hơn nữa kỹ năng của bạn với Aspose.Slides, hãy khám phá các tài nguyên sau:

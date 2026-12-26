@@ -132,20 +132,20 @@ Następne kroki: Rozważ zapoznanie się z zaawansowanymi funkcjami, takimi jak 
 
 ## Sekcja FAQ
 
-**P1: Jakie rodzaje kształtów mogę łączyć?**
-- A1: Można łączyć dowolne kształty obsługiwane przez Aspose.Slides, w tym kształty niestandardowe.
+**P1: Jakie rodzaje kształtów mogę łączyć?**  
+Można łączyć dowolne kształty obsługiwane przez Aspose.Slides, w tym kształty niestandardowe.
 
-**P2: Jak rozwiązywać problemy ze złączem?**
-- A2: Upewnij się, że łączniki są prawidłowo połączone z ich odpowiednimi kształtami początkowymi i końcowymi. Użyj `Reroute` metoda automatycznego wyznaczania ścieżki.
+**P2: Jak rozwiązywać problemy ze złączem?**  
+Upewnij się, że łączniki są prawidłowo połączone z ich odpowiednimi kształtami początkowymi i końcowymi. Użyj `Reroute` metoda automatycznego wyznaczania ścieżki.
 
-**P3: Czy mogę zautomatyzować tworzenie prezentacji za pomocą Aspose.Slides?**
-- A3: Tak, możesz tworzyć skrypty prezentacji, które będą generować slajdy programowo na podstawie wprowadzonych danych.
+**P3: Czy mogę zautomatyzować tworzenie prezentacji za pomocą Aspose.Slides?**  
+Tak, możesz tworzyć skrypty prezentacji, które będą generować slajdy programowo na podstawie wprowadzonych danych.
 
-**P4: Czy dodanie dużej liczby złączy ma wpływ na wydajność?**
-- A4: Wydajność może się pogorszyć w przypadku zbyt skomplikowanych kształtów lub połączeń; zoptymalizuj ją, stosując prostotę projektów.
+**P4: Czy dodanie dużej liczby złączy ma wpływ na wydajność?**  
+Wydajność może się pogorszyć w przypadku zbyt skomplikowanych kształtów lub połączeń; zoptymalizuj ją, stosując prostotę projektów.
 
-**P5: Jak uzyskać tymczasową licencję zapewniającą pełny dostęp?**
-- A5: Wejdź na stronę Aspose, aby złożyć wniosek o tymczasową licencję zapewniającą pełny dostęp bez ograniczeń.
+**P5: Jak uzyskać tymczasową licencję zapewniającą pełny dostęp?**  
+Wejdź na stronę Aspose, aby złożyć wniosek o tymczasową licencję zapewniającą pełny dostęp bez ograniczeń.
 
 ## Zasoby
 

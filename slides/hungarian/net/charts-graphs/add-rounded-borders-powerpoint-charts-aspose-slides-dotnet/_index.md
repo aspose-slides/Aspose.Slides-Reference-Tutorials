@@ -147,20 +147,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő proje
 
 ## GYIK szekció
 
-**1. kérdés: Mi a lekerekített szegélyek használatának fő előnye a diagramokban?**
-- A lekerekített szegélyek vizuálisan vonzóbbá és professzionálisabbá tehetik a diagramokat.
+**1. kérdés: Mi a lekerekített szegélyek használatának fő előnye a diagramokban?**  
+A lekerekített szegélyek vizuálisan vonzóbbá és professzionálisabbá tehetik a diagramokat.
 
-**2. kérdés: Szükségem van az Aspose.Slides valamilyen speciális verziójára a funkció megvalósításához?**
-- Győződjön meg róla, hogy a 22.x vagy újabb verziót használja, mivel ez tartalmazza a következőket: `HasRoundedCorners` ingatlan.
+**2. kérdés: Szükségem van az Aspose.Slides valamilyen speciális verziójára a funkció megvalósításához?**  
+Győződjön meg róla, hogy a 22.x vagy újabb verziót használja, mivel ez tartalmazza a következőket: `HasRoundedCorners` ingatlan.
 
-**3. kérdés: Lekerekített szegélyeket alkalmazhatok az összes PowerPoint diagramtípusra?**
-- Ez az oktatóanyag kifejezetten a fürtözött oszlopdiagramokkal foglalkozik; azonban hasonló módszerek más diagramtípusokhoz is adaptálhatók.
+**3. kérdés: Lekerekített szegélyeket alkalmazhatok az összes PowerPoint diagramtípusra?**  
+Ez az oktatóanyag kifejezetten a fürtözött oszlopdiagramokkal foglalkozik; azonban hasonló módszerek más diagramtípusokhoz is adaptálhatók.
 
-**4. kérdés: Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-- Látogassa meg a [Vásárlási oldal](https://purchase.aspose.com/buy) a licencelési részletekért, vagy kezdjen egy ingyenes próbaverzióval a funkciók kiértékeléséhez.
+**4. kérdés: Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Látogassa meg a [Vásárlási oldal](https://purchase.aspose.com/buy) a licencelési részletekért, vagy kezdjen egy ingyenes próbaverzióval a funkciók kiértékeléséhez.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Slides használatával kapcsolatban?**
-- Tekintse meg a hivatalos dokumentációt és támogatási fórumokat, amelyekre az alábbi Erőforrások részben mutató hivatkozások vonatkoznak.
+**5. kérdés: Hol találok további forrásokat az Aspose.Slides használatával kapcsolatban?**  
+Tekintse meg a hivatalos dokumentációt és támogatási fórumokat, amelyekre az alábbi Erőforrások részben mutató hivatkozások vonatkoznak.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)

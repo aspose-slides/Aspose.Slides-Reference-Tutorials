@@ -106,16 +106,22 @@ Lorsque vous travaillez avec des présentations complexes dans .NET :
 ## Conclusion
 Dans ce guide, vous avez appris à créer des formes composites personnalisées avec Aspose.Slides pour .NET. En suivant les étapes décrites, vous pouvez enrichir vos présentations avec des designs complexes adaptés à vos besoins. Si ce tutoriel vous a été utile, découvrez les fonctionnalités d'Aspose.Slides en vous plongeant dans ses fonctionnalités. [documentation](https://reference.aspose.com/slides/net/).
 ## Section FAQ
-**Q1 : Qu'est-ce qu'une forme composite dans Aspose.Slides ?**
-- Une forme composite combine plusieurs chemins géométriques dans une conception personnalisée.
-**Q2 : Comment installer Aspose.Slides pour .NET ?**
-- Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou le gestionnaire de packages NuGet pour ajouter le package à votre projet.
-**Q3 : Puis-je utiliser Aspose.Slides dans des projets commerciaux ?**
-- Oui, mais une licence valide est requise. Commencez par un essai gratuit pour explorer ses fonctionnalités.
-**Q4 : Quels sont les problèmes courants lors de la création de formes composites ?**
-- Assurez-vous que les chemins sont correctement définis et compatibles pour la fusion ; vérifiez les erreurs de licence.
-**Q5 : Comment puis-je optimiser les performances de mes applications Aspose.Slides ?**
-- Utilisez des pratiques efficaces de gestion des données, maintenez votre bibliothèque à jour et gérez efficacement l’utilisation de la mémoire.
+
+**Q1: Qu'est-ce qu'une forme composite dans Aspose.Slides ?**  
+Une forme composite combine plusieurs chemins géométriques dans une conception personnalisée.
+
+**Q2: Comment installer Aspose.Slides pour .NET ?**  
+Utilisez l’interface de ligne de commande .NET, la console du gestionnaire de packages ou le gestionnaire de packages NuGet pour ajouter le package à votre projet.
+
+**Q3: Puis-je utiliser Aspose.Slides dans des projets commerciaux ?**  
+Oui, mais une licence valide est requise. Commencez par un essai gratuit pour explorer ses fonctionnalités.
+
+**Q4: Quels sont les problèmes courants lors de la création de formes composites ?**  
+Assurez-vous que les chemins sont correctement définis et compatibles pour la fusion ; vérifiez les erreurs de licence.
+
+**Q5: Comment puis-je optimiser les performances de mes applications Aspose.Slides ?**  
+Utilisez des pratiques efficaces de gestion des données, maintenez votre bibliothèque à jour et gérez efficacement l’utilisation de la mémoire.
+
 ## Ressources
 Pour plus d'informations, reportez-vous à :
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

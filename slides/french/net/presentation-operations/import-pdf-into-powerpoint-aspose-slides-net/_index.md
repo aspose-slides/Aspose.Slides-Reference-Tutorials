@@ -155,20 +155,20 @@ Pour une exploration plus approfondie, vous pouvez expérimenter d'autres foncti
 
 ## Section FAQ
 
-1. **Quelles versions d'Aspose.Slides pour .NET sont compatibles avec mon environnement ?**
-   - La dernière version est recommandée, mais vérifiez les notes de compatibilité dans le [documentation](https://reference.aspose.com/slides/net/).
+**Quelles versions d'Aspose.Slides pour .NET sont compatibles avec mon environnement ?**  
+La dernière version est recommandée, mais vérifiez les notes de compatibilité dans le [documentation](https://reference.aspose.com/slides/net/).
 
-2. **Puis-je personnaliser les diapositives importées à partir d'un PDF ?**
-   - Oui, après l'importation, vous pouvez modifier chaque diapositive selon vos besoins à l'aide des fonctionnalités d'Aspose.Slides.
+**Puis-je personnaliser les diapositives importées à partir d'un PDF ?**  
+Oui, après l'importation, vous pouvez modifier chaque diapositive selon vos besoins à l'aide des fonctionnalités d'Aspose.Slides.
 
-3. **Y a-t-il une limite au nombre de pages que je peux importer à la fois ?**
-   - Bien que non explicitement limitées, les performances peuvent varier en fonction des ressources système et de la complexité du PDF.
+**Y a-t-il une limite au nombre de pages que je peux importer à la fois ?**  
+Bien que non explicitement limitées, les performances peuvent varier en fonction des ressources système et de la complexité du PDF.
 
-4. **Comment résoudre les erreurs lors de la conversion ?**
-   - Consultez les messages d’erreur pour obtenir des indices ; assurez-vous que tous les chemins et dépendances sont correctement configurés.
+**Comment résoudre les erreurs lors de la conversion ?**  
+Consultez les messages d’erreur pour obtenir des indices ; assurez-vous que tous les chemins et dépendances sont correctement configurés.
 
-5. **Aspose.Slides peut-il être utilisé dans un environnement cloud ?**
-   - Oui, il peut être intégré à divers services cloud pour des applications évolutives.
+**Aspose.Slides peut-il être utilisé dans un environnement cloud ?**  
+Oui, il peut être intégré à divers services cloud pour des applications évolutives.
 
 ## Ressources
 - **Documentation**: [Référence de l'API .NET Aspose.Slides](https://reference.aspose.com/slides/net/)

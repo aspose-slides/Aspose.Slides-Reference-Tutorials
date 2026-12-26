@@ -106,16 +106,22 @@ Al trabajar con presentaciones complejas en .NET:
 ## Conclusión
 En esta guía, aprendiste a crear formas personalizadas compuestas con Aspose.Slides para .NET. Siguiendo los pasos descritos, puedes mejorar tus presentaciones con diseños complejos adaptados a tus necesidades. Si este tutorial te resultó útil, explora más a fondo las funciones de Aspose.Slides. [documentación](https://reference.aspose.com/slides/net/).
 ## Sección de preguntas frecuentes
-**P1: ¿Qué es una forma compuesta en Aspose.Slides?**
-- Una forma compuesta combina múltiples rutas geométricas en un diseño personalizado.
-**P2: ¿Cómo instalo Aspose.Slides para .NET?**
-- Utilice la CLI de .NET, la consola del administrador de paquetes o el administrador de paquetes NuGet para agregar el paquete a su proyecto.
-**P3: ¿Puedo utilizar Aspose.Slides en proyectos comerciales?**
-- Sí, pero se requiere una licencia válida. Empieza con una prueba gratuita si quieres explorar sus funciones.
-**P4: ¿Cuáles son los problemas comunes al crear formas compuestas?**
-- Asegúrese de que las rutas estén correctamente definidas y sean compatibles para la fusión; verifique si hay errores de licencia.
-**Q5: ¿Cómo puedo optimizar el rendimiento de mis aplicaciones Aspose.Slides?**
-- Utilice prácticas eficientes de manejo de datos, mantenga su biblioteca actualizada y administre el uso de la memoria de manera efectiva.
+
+**¿Qué es una forma compuesta en Aspose.Slides?**  
+Una forma compuesta combina múltiples rutas geométricas en un diseño personalizado.
+
+**¿Cómo instalo Aspose.Slides para .NET?**  
+Utilice la CLI de .NET, la consola del administrador de paquetes o el administrador de paquetes NuGet para agregar el paquete a su proyecto.
+
+**¿Puedo utilizar Aspose.Slides en proyectos comerciales?**  
+Sí, pero se requiere una licencia válida. Empieza con una prueba gratuita si quieres explorar sus funciones.
+
+**¿Cuáles son los problemas comunes al crear formas compuestas?**  
+Asegúrese de que las rutas estén correctamente definidas y sean compatibles para la fusión; verifique si hay errores de licencia.
+
+**¿Cómo puedo optimizar el rendimiento de mis aplicaciones Aspose.Slides?**  
+Utilice prácticas eficientes de manejo de datos, mantenga su biblioteca actualizada y administre el uso de la memoria de manera efectiva.
+
 ## Recursos
 Para obtener más información, consulte:
 - **Documentación**: [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

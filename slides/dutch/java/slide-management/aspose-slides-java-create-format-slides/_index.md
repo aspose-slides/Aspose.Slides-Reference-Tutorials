@@ -171,20 +171,21 @@ Om de prestaties te optimaliseren bij het gebruik van Aspose.Slides:
 Presentaties maken met Aspose.Slides voor Java is zowel krachtig als flexibel. Door de basisprincipes van het initialiseren van een presentatie, het toevoegen van vormen, het opmaken van tekst en het opslaan van je werk te begrijpen, kun je veel aspecten van het maken van dia's automatiseren. Experimenteer verder door geavanceerde functies in de [Aspose-documentatie](https://reference.aspose.com/slides/java/)Wat ga je nu creëren?
 
 ## FAQ-sectie
-**Vraag 1:** Hoe ga ik aan de slag met Aspose.Slides voor Java?
-- **A:** Begin met het toevoegen van de bibliotheek aan uw project en het verkrijgen van een proeflicentie van de [downloadpagina](https://releases.aspose.com/slides/java/).
 
-**Vraag 2:** Kan ik tekst in dezelfde alinea in verschillende lettertypen opmaken?
-- **A:** Ja, u kunt afzonderlijke opmaakopties toepassen op delen binnen alinea's.
+**Vraag 1: Hoe ga ik aan de slag met Aspose.Slides voor Java?**  
+Begin met het toevoegen van de bibliotheek aan uw project en het verkrijgen van een proeflicentie van de [downloadpagina](https://releases.aspose.com/slides/java/).
 
-**Vraag 3:** Hoe verwerk ik afbeeldingen in Aspose.Slides?
-- **A:** U kunt afbeeldingen toevoegen met behulp van de `addPictureFrame()` methode op de vormcollectie van een dia.
+**Vraag 2: Kan ik tekst in dezelfde alinea in verschillende lettertypen opmaken?**  
+Ja, u kunt afzonderlijke opmaakopties toepassen op delen binnen alinea's.
 
-**Vraag 4:** Is het mogelijk om presentaties tussen verschillende formaten te converteren?
-- **A:** Absoluut! Gebruik de `save()` methode met passende `SaveFormat` opties.
+**Vraag 3: Hoe verwerk ik afbeeldingen in Aspose.Slides?**  
+U kunt afbeeldingen toevoegen met behulp van de `addPictureFrame()` methode op de vormcollectie van een dia.
 
-**Vraag 5:** Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Slides en hoe kan ik deze oplossen?
-- **A:** Zorg ervoor dat uw bibliotheekversie up-to-date is en controleer op ontbrekende afhankelijkheden. Raadpleeg de [Aspose-forums](https://forum.aspose.com/c/slides/11) voor steun van de gemeenschap.
+**Vraag 4: Is het mogelijk om presentaties tussen verschillende formaten te converteren?**  
+Absoluut! Gebruik de `save()` methode met passende `SaveFormat` opties.
+
+**Vraag 5: Wat zijn enkele veelvoorkomende problemen bij het gebruik van Aspose.Slides en hoe kan ik deze oplossen?**  
+Zorg ervoor dat uw bibliotheekversie up-to-date is en controleer op ontbrekende afhankelijkheden. Raadpleeg de [Aspose-forums](https://forum.aspose.com/c/slides/11) voor steun van de gemeenschap.
 
 ## Bronnen
 Voor verdere verkenning en probleemoplossing kunt u de volgende bronnen raadplegen:

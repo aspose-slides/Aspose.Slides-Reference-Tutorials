@@ -139,20 +139,21 @@ pres.save("output.pptx", SaveFormat.Pptx);
 准备好迈出下一步了吗？尝试在实际项目中实施此解决方案，看看它如何改变您的工作流程！
 
 ## 常见问题解答部分
-**1. 如何安装 Aspose.Slides for Java？**
-- 您可以使用 Maven、Gradle，或者直接从 [Aspose 网站](https://releases。aspose.com/slides/java/).
 
-**2. 我可以只格式化单元格的特定边框吗？**
-- 是的，您可以使用以下方式单独定制每个边框 `getCellFormat().getBorderTop()`， `getBorderBottom()`， ETC。
+**1. 如何安装 Aspose.Slides for Java？**  
+您可以使用 Maven、Gradle，或者直接从 [Aspose 网站](https://releases。aspose.com/slides/java/).
 
-**3. 如果我的表格数据超出了幻灯片空间怎么办？**
-- 考虑调整列宽或将数据拆分到多张幻灯片上，以提高可读性。
+**2. 我可以只格式化单元格的特定边框吗？**  
+是的，您可以使用以下方式单独定制每个边框 `getCellFormat().getBorderTop()`， `getBorderBottom()`， ETC。
 
-**4. 如何更改单元格背景的颜色？**
-- 使用 `cell.getFillFormat().setFillType(FillType.Solid)` 并使用 `getSolidFillColor()。setColor()`.
+**3. 如果我的表格数据超出了幻灯片空间怎么办？**  
+考虑调整列宽或将数据拆分到多张幻灯片上，以提高可读性。
 
-**5. 在商业项目中使用 Aspose.Slides for Java 有什么限制吗？**
-- 如果您在试用期之后或出于商业目的使用它，请确保您拥有适当的许可证。
+**4. 如何更改单元格背景的颜色？**  
+使用 `cell.getFillFormat().setFillType(FillType.Solid)` 并使用 `getSolidFillColor()。setColor()`.
+
+**5. 在商业项目中使用 Aspose.Slides for Java 有什么限制吗？**  
+如果您在试用期之后或出于商业目的使用它，请确保您拥有适当的许可证。
 
 ## 资源
 有关详细信息，请参阅以下资源：

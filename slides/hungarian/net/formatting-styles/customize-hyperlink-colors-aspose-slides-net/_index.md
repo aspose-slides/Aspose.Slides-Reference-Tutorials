@@ -164,20 +164,20 @@ Fedezze fel az Aspose.Slides további funkcióit a PowerPoint-diák további tes
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides-t licenc nélkül?**
-- V1: Igen, de a próbaidőszak alatt korlátozott funkcionalitással.
+**1. kérdés: Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de a próbaidőszak alatt korlátozott funkcionalitással.
 
-**2. kérdés: Hogyan frissíthetem egy meglévő hiperhivatkozás színét?**
-- 2. kérdés: Alakzat és rész lekérése, majd beállítás `PortionFormat.FillFormat.SolidFillColor.Color`.
+**2. kérdés: Hogyan frissíthetem egy meglévő hiperhivatkozás színét?**  
+2. kérdés: Alakzat és rész lekérése, majd beállítás `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**3. kérdés: Lehetséges különböző színeket alkalmazni több hiperhivatkozásra egyetlen dián belül?**
-- A3: Természetesen! Egyszerűen ismételje meg a folyamatot minden egyes hivatkozásnál a kívánt színbeállításokkal.
+**3. kérdés: Lehetséges különböző színeket alkalmazni több hiperhivatkozásra egyetlen dián belül?**  
+Természetesen! Egyszerűen ismételje meg a folyamatot minden egyes hivatkozásnál a kívánt színbeállításokkal.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel a hivatkozások színeinek beállításakor?**
-- 4. válasz: Gyakori problémák a helytelen tulajdonságbeállítások vagy a nem megadott adatok. `ColorSource` helyesen.
+**4. kérdés: Milyen gyakori problémák merülnek fel a hivatkozások színeinek beállításakor?**  
+4. válasz: Gyakori problémák a helytelen tulajdonságbeállítások vagy a nem megadott adatok. `ColorSource` helyesen.
 
-**5. kérdés: Hogyan biztosíthatom, hogy a prezentációm hatékony maradjon a teljesítmény szempontjából?**
-- A5: Hatékony memóriakezelési gyakorlatokat alkalmazzon, és optimalizálja az erőforrás-felhasználást az objektumok helyes kezelésével.
+**5. kérdés: Hogyan biztosíthatom, hogy a prezentációm hatékony maradjon a teljesítmény szempontjából?**  
+Hatékony memóriakezelési gyakorlatokat alkalmazzon, és optimalizálja az erőforrás-felhasználást az objektumok helyes kezelésével.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/slides/net/)

@@ -147,20 +147,20 @@ Bereit, es auszuprobieren? Setzen Sie diese Techniken in Ihrem nächsten Projekt
 
 ## FAQ-Bereich
 
-**F1: Was ist der Hauptvorteil der Verwendung abgerundeter Ränder für Diagramme?**
-- Abgerundete Ränder können Diagramme optisch ansprechender und professioneller machen.
+**F1: Was ist der Hauptvorteil der Verwendung abgerundeter Ränder für Diagramme?**  
+Abgerundete Ränder können Diagramme optisch ansprechender und professioneller machen.
 
-**F2: Benötige ich eine spezielle Version von Aspose.Slides, um diese Funktion zu implementieren?**
-- Stellen Sie sicher, dass Sie Version 22.x oder höher verwenden, da diese die `HasRoundedCorners` Eigentum.
+**F2: Benötige ich eine spezielle Version von Aspose.Slides, um diese Funktion zu implementieren?**  
+Stellen Sie sicher, dass Sie Version 22.x oder höher verwenden, da diese die `HasRoundedCorners` Eigentum.
 
-**F3: Kann ich in PowerPoint allen Diagrammtypen abgerundete Rahmen zuweisen?**
-- Dieses Tutorial befasst sich speziell mit gruppierten Säulendiagrammen. Ähnliche Methoden können jedoch auch für andere Diagrammtypen angepasst werden.
+**F3: Kann ich in PowerPoint allen Diagrammtypen abgerundete Rahmen zuweisen?**  
+Dieses Tutorial befasst sich speziell mit gruppierten Säulendiagrammen. Ähnliche Methoden können jedoch auch für andere Diagrammtypen angepasst werden.
 
-**F4: Wie erhalte ich eine Lizenz für Aspose.Slides?**
-- Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) für Lizenzdetails oder beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen.
+**F4: Wie erhalte ich eine Lizenz für Aspose.Slides?**  
+Besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy) für Lizenzdetails oder beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen.
 
-**F5: Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Slides?**
-- Sehen Sie sich die offizielle Dokumentation und die Supportforen an, die im Abschnitt „Ressourcen“ weiter unten verlinkt sind.
+**F5: Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Slides?**  
+Sehen Sie sich die offizielle Dokumentation und die Supportforen an, die im Abschnitt „Ressourcen“ weiter unten verlinkt sind.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose Slides .NET-Referenz](https://reference.aspose.com/slides/net/)

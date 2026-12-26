@@ -115,20 +115,21 @@ Dalam tutorial ini, kami telah mempelajari cara menggunakan Aspose.Slides untuk 
 Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Slides yang lebih canggih atau pengintegrasian fungsi ini ke dalam aplikasi yang lebih besar. Kami mendorong Anda untuk bereksperimen dengan kemampuan pustaka ini!
 
 ## Bagian FAQ
-**Q1: Dapatkah saya membuat gambar mini untuk semua slide dalam presentasi?**
-- Ya, lewati saja `pres.slides` dan terapkan proses yang sama untuk setiap slide.
 
-**Q2: Bagaimana cara menangani presentasi besar tanpa kehabisan memori?**
-- Proses slide satu per satu dan secara eksplisit melepaskan sumber daya saat selesai.
+**Q1: Dapatkah saya membuat gambar mini untuk semua slide dalam presentasi?**  
+Ya, lewati saja `pres.slides` dan terapkan proses yang sama untuk setiap slide.
 
-**Q3: Apakah mungkin untuk menyesuaikan dimensi gambar mini?**
-- Tentu saja! Ubah parameter di `get_image()` untuk mengatur ukuran yang Anda inginkan.
+**Q2: Bagaimana cara menangani presentasi besar tanpa kehabisan memori?**  
+Proses slide satu per satu dan secara eksplisit melepaskan sumber daya saat selesai.
 
-**Q4: Bisakah gambar mini dibuat dari file yang dilindungi kata sandi?**
-- Ya, berikan kata sandi saat memuat presentasi menggunakan `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**Q3: Apakah mungkin untuk menyesuaikan dimensi gambar mini?**  
+Tentu saja! Ubah parameter di `get_image()` untuk mengatur ukuran yang Anda inginkan.
 
-**Q5: Apakah ada batasan format gambar untuk menyimpan thumbnail?**
-- Meskipun JPEG umum digunakan, Anda dapat menjelajahi format lain seperti PNG dengan mengubah parameter metode.
+**Q4: Bisakah gambar mini dibuat dari file yang dilindungi kata sandi?**  
+Ya, berikan kata sandi saat memuat presentasi menggunakan `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**Q5: Apakah ada batasan format gambar untuk menyimpan thumbnail?**  
+Meskipun JPEG umum digunakan, Anda dapat menjelajahi format lain seperti PNG dengan mengubah parameter metode.
 
 ## Sumber daya
 Untuk eksplorasi dan dukungan lebih lanjut:

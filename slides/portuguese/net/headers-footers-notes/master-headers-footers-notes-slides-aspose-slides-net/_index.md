@@ -119,11 +119,12 @@ Ao dominar as configurações de cabeçalho e rodapé usando o Aspose.Slides par
 Explore mais recursos oferecidos pelo Aspose.Slides, como transições de slides ou efeitos de animação, para enriquecer ainda mais suas apresentações.
 
 ## Seção de perguntas frequentes
-**Q1:** Como posso personalizar o texto para diferentes seções da minha apresentação?
-- **A1:** Use o `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`, e métodos semelhantes com parâmetros específicos para cada seção.
 
-**Q2:** Posso usar o Aspose.Slides sem uma licença?
-- **A2:** Sim, mas com limitações. Considere começar com uma avaliação gratuita ou uma licença temporária.
+**Q1: Como posso personalizar o texto para diferentes seções da minha apresentação?**  
+Use o `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`, e métodos semelhantes com parâmetros específicos para cada seção.
+
+**Q2: Posso usar o Aspose.Slides sem uma licença?**  
+Sim, mas com limitações. Considere começar com uma avaliação gratuita ou uma licença temporária.
 
 ## Recursos
 Para leitura adicional e ferramentas:

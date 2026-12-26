@@ -112,16 +112,22 @@ Bij het werken met Aspose.Slides:
 Door deze handleiding te volgen, hebt u geleerd hoe u dia's met notities en opmerkingen kunt weergeven met Aspose.Slides voor Java. Deze functie verbetert uw mogelijkheden om feedback direct op dia's te visualiseren, wat het beoordelingsproces stroomlijnt.
 Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u experimenteren met verschillende lay-outconfiguraties of deze renders integreren in grotere workflows.
 ## FAQ-sectie
-**V1: Wat is Aspose.Slides voor Java?**
-- A1: Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch in Java kunt maken en bewerken.
-**V2: Hoe verander ik de kleur van opmerkingen in mijn diaweergave?**
-- A2: Gebruik `notesOptions.setCommentsAreaColor(Color.RED);` om de gewenste kleur in te stellen.
-**V3: Kan ik alle dia's in één keer weergeven?**
-- A3: Ja, u kunt door elke dia heen lopen en een vergelijkbare renderlogica toepassen als hierboven weergegeven.
-**V4: Wat als mijn commentaarveld te breed is?**
-- A4: Pas de breedte aan met `notesOptions.setCommentsAreaWidth(200);` naar uw gewenste maat.
-**V5: Hoe beheer ik grote presentaties efficiënt?**
-- A5: Zorg ervoor dat u uw hulpbronnen op een verantwoorde manier afvoert `pres.dispose();` en efficiënte gegevensverwerkingspraktijken in Java gebruiken.
+
+**V1: Wat is Aspose.Slides voor Java?**  
+Het is een bibliotheek waarmee u PowerPoint-presentaties programmatisch in Java kunt maken en bewerken.
+
+**V2: Hoe verander ik de kleur van opmerkingen in mijn diaweergave?**  
+Gebruik `notesOptions.setCommentsAreaColor(Color.RED);` om de gewenste kleur in te stellen.
+
+**V3: Kan ik alle dia's in één keer weergeven?**  
+Ja, u kunt door elke dia heen lopen en een vergelijkbare renderlogica toepassen als hierboven weergegeven.
+
+**V4: Wat als mijn commentaarveld te breed is?**  
+Pas de breedte aan met `notesOptions.setCommentsAreaWidth(200);` naar uw gewenste maat.
+
+**V5: Hoe beheer ik grote presentaties efficiënt?**  
+Zorg ervoor dat u uw hulpbronnen op een verantwoorde manier afvoert `pres.dispose();` en efficiënte gegevensverwerkingspraktijken in Java gebruiken.
+
 ## Bronnen
 - **Documentatie:** Ontdek meer op [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
 - **Downloaden:** Download de nieuwste versie van [Aspose.Slides Downloads](https://releases.aspose.com/slides/java/).

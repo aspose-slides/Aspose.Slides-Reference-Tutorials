@@ -112,16 +112,22 @@ public class Main {
 透過遵循本指南，您已經學習如何使用 Aspose.Slides for Java 呈現帶有註釋和評論的幻燈片。此功能增強了您直接在投影片上直觀呈現回饋的能力，從而簡化了審核流程。
 為了進一步探索 Aspose.Slides 的功能，請考慮嘗試不同的佈局配置或將這些渲染整合到更大的工作流程中。
 ## 常見問題部分
-**問題1：什麼是 Aspose.Slides for Java？**
-- A1：它是一個庫，使您能夠使用 Java 以程式設計方式建立和操作 PowerPoint 簡報。
-**問題 2：如何更改投影片渲染中註解的顏色？**
-- A2：使用 `notesOptions.setCommentsAreaColor(Color.RED);` 設定您想要的顏色。
-**Q3：我可以一次渲染所有投影片嗎？**
-- A3：是的，您可以循環遍歷每張投影片並套用如上所示的類似渲染邏輯。
-**Q4：如果我的評論區域太寬怎麼辦？**
-- A4：使用調整寬度 `notesOptions.setCommentsAreaWidth(200);` 調整至您喜歡的尺寸。
-**Q5：如何有效管理大型簡報？**
-- A5：確保你處置資源時 `pres.dispose();` 並使用 Java 中高效率的資料處理實作。
+
+**什麼是 Aspose.Slides for Java？**  
+它是一個庫，使您能夠使用 Java 以程式設計方式建立和操作 PowerPoint 簡報。
+
+**如何更改投影片渲染中註解的顏色？**  
+使用 `notesOptions.setCommentsAreaColor(Color.RED);` 設定您想要的顏色。
+
+**我可以一次渲染所有投影片嗎？**  
+是的，您可以循環遍歷每張投影片並套用如上所示的類似渲染邏輯。
+
+**如果我的評論區域太寬怎麼辦？**  
+使用調整寬度 `notesOptions.setCommentsAreaWidth(200);` 調整至您喜歡的尺寸。
+
+**如何有效管理大型簡報？**  
+確保你處置資源時 `pres.dispose();` 並使用 Java 中高效率的資料處理實作。
+
 ## 資源
 - **文件:** 探索更多 [Aspose.Slides for Java 文檔](https://reference。aspose.com/slides/java/).
 - **下載：** 取得最新版本 [Aspose.Slides下載](https://releases。aspose.com/slides/java/).

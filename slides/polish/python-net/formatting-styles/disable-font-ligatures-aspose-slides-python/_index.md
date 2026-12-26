@@ -136,20 +136,20 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Wdróż to rozwiąz
 
 ## Sekcja FAQ
 
-**P1: Dlaczego wyłączać ligatury czcionek w eksporcie HTML?**
-- **A**:Wyłączenie ligatur zapewnia spójność tekstu, co jest szczególnie ważne w przypadku marki i dostępności.
+**P1: Dlaczego wyłączać ligatury czcionek w eksporcie HTML?**  
+**A**:Wyłączenie ligatur zapewnia spójność tekstu, co jest szczególnie ważne w przypadku marki i dostępności.
 
-**P2: Czy mogę zmienić inne ustawienia eksportu za pomocą Aspose.Slides?**
-- **A**: Tak, `HtmlOptions` oferuje wiele konfiguracji umożliwiających jeszcze większe dostosowanie wyników.
+**P2: Czy mogę zmienić inne ustawienia eksportu za pomocą Aspose.Slides?**  
+**A**: Tak, `HtmlOptions` oferuje wiele konfiguracji umożliwiających jeszcze większe dostosowanie wyników.
 
-**P3: Czy korzystanie z Aspose.Slides jest bezpłatne?**
-- **A**:Dostępna jest wersja próbna, jednak aby korzystać ze wszystkich funkcji, wymagany jest zakup licencji.
+**P3: Czy korzystanie z Aspose.Slides jest bezpłatne?**  
+**A**:Dostępna jest wersja próbna, jednak aby korzystać ze wszystkich funkcji, wymagany jest zakup licencji.
 
-**P4: Co zrobić, jeśli podczas eksportowania wystąpią błędy?**
-- **A**: Sprawdź ścieżki plików i upewnij się, że używasz najnowszej wersji biblioteki. Zapoznaj się z [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+**P4: Co zrobić, jeśli podczas eksportowania wystąpią błędy?**  
+**A**: Sprawdź ścieżki plików i upewnij się, że używasz najnowszej wersji biblioteki. Zapoznaj się z [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
 
-**P5: W jaki sposób mogę zintegrować Aspose.Slides z innymi systemami?**
-- **A**:Za pomocą interfejsu API można zautomatyzować eksportowanie w różnych środowiskach, od aplikacji internetowych po narzędzia komputerowe.
+**P5: W jaki sposób mogę zintegrować Aspose.Slides z innymi systemami?**  
+**A**:Za pomocą interfejsu API można zautomatyzować eksportowanie w różnych środowiskach, od aplikacji internetowych po narzędzia komputerowe.
 
 ## Zasoby
 

@@ -119,11 +119,12 @@ presentation.Save(dataDir + "testresult.pptx");
 探索 Aspose.Slides 提供的更多功能，例如投影片切換或動畫效果，以進一步豐富您的簡報。
 
 ## 常見問題部分
-**問題 1：** 如何自訂簡報不同部分的文字？
-- **答案1：** 使用 `SetHeaderAndChildHeadersText`， `SetFooterAndChildFootersText`以及針對每個部分具有特定參數的類似方法。
 
-**問題2：** 我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？
-- **答案2：** 是的，但有限制。考慮從免費試用或臨時許可開始。
+**問題 1: 如何自訂簡報不同部分的文字？**  
+使用 `SetHeaderAndChildHeadersText`， `SetFooterAndChildFootersText`以及針對每個部分具有特定參數的類似方法。
+
+**問題 2: 我可以在沒有許可證的情況下使用 Aspose.Slides 嗎？**  
+是的，但有限制。考慮從免費試用或臨時許可開始。
 
 ## 資源
 欲了解更多閱讀材料和工具：

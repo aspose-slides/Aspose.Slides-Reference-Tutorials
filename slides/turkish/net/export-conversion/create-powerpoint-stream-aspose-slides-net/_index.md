@@ -160,20 +160,21 @@ Artık Aspose.Slides for .NET kullanarak bir PowerPoint sunumu oluşturmayı, pr
 Başlamaya hazır mısınız? Bu çözümü bir sonraki .NET projenizde uygulamaya çalışın ve Aspose.Slides'ın sunduğu kapsamlı yetenekleri keşfedin!
 
 ## SSS Bölümü
-**S1: Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-- Evet, Aspose.Slides Java, Python ve daha fazlası için kullanılabilir.
 
-**S2: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-- Slaytları parçalar halinde işlemeyi ve kaynakları daha iyi yönetmek için eşzamansız yöntemleri kullanmayı düşünün.
+**S1: Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+Evet, Aspose.Slides Java, Python ve daha fazlası için kullanılabilir.
 
-**S3: Sunuma resim eklemenin bir yolu var mı?**
-- Kesinlikle! Kullan `presentation.Slides[0].Shapes.AddPictureFrame()` resim dosya akışınızla birlikte.
+**S2: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Slaytları parçalar halinde işlemeyi ve kaynakları daha iyi yönetmek için eşzamansız yöntemleri kullanmayı düşünün.
 
-**S4: PPTX dışında sunumları hangi formatlarda kaydedebilirim?**
-- Aspose.Slides, PDF ve ODP gibi birden fazla formatta kaydetmeyi destekler.
+**S3: Sunuma resim eklemenin bir yolu var mı?**  
+Kesinlikle! Kullan `presentation.Slides[0].Shapes.AddPictureFrame()` resim dosya akışınızla birlikte.
 
-**S5: Akışlarla ilgili yaygın sorunları nasıl giderebilirim?**
-- Akışların uygun şekilde bertaraf edilmesini sağlayın `using` Bellek sızıntılarını veya erişim ihlallerini önlemek için ifadeler.
+**S4: PPTX dışında sunumları hangi formatlarda kaydedebilirim?**  
+Aspose.Slides, PDF ve ODP gibi birden fazla formatta kaydetmeyi destekler.
+
+**S5: Akışlarla ilgili yaygın sorunları nasıl giderebilirim?**  
+Akışların uygun şekilde bertaraf edilmesini sağlayın `using` Bellek sızıntılarını veya erişim ihlallerini önlemek için ifadeler.
 
 ## Kaynaklar
 Daha fazla bilgi ve destek için şu kaynakları inceleyin:

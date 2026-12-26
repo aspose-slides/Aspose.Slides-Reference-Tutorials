@@ -160,20 +160,21 @@ Ya aprendió a crear una presentación de PowerPoint con Aspose.Slides para .NET
 ¿Listo para empezar? ¡Intenta implementar esta solución en tu próximo proyecto .NET y explora las amplias capacidades que ofrece Aspose.Slides!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-- Sí, Aspose.Slides está disponible para Java, Python y más.
 
-**P2: ¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**
-- Considere procesar las diapositivas en fragmentos y utilizar métodos asincrónicos para administrar mejor los recursos.
+**P1: ¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+Sí, Aspose.Slides está disponible para Java, Python y más.
 
-**P3: ¿Hay alguna forma de agregar imágenes a la presentación?**
-- ¡Por supuesto! Usar `presentation.Slides[0].Shapes.AddPictureFrame()` con su flujo de archivos de imagen.
+**P2: ¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**  
+Considere procesar las diapositivas en fragmentos y utilizar métodos asincrónicos para administrar mejor los recursos.
 
-**P4: ¿En qué formatos puedo guardar presentaciones, además de PPTX?**
-- Aspose.Slides admite guardar en múltiples formatos, como PDF y ODP.
+**P3: ¿Hay alguna forma de agregar imágenes a la presentación?**  
+¡Por supuesto! Usar `presentation.Slides[0].Shapes.AddPictureFrame()` con su flujo de archivos de imagen.
 
-**P5: ¿Cómo puedo solucionar problemas comunes con las transmisiones?**
-- Asegúrese de la correcta eliminación de los arroyos utilizando `using` declaraciones para evitar fugas de memoria o violaciones de acceso.
+**P4: ¿En qué formatos puedo guardar presentaciones, además de PPTX?**  
+Aspose.Slides admite guardar en múltiples formatos, como PDF y ODP.
+
+**P5: ¿Cómo puedo solucionar problemas comunes con las transmisiones?**  
+Asegúrese de la correcta eliminación de los arroyos utilizando `using` declaraciones para evitar fugas de memoria o violaciones de acceso.
 
 ## Recursos
 Explore estos recursos para obtener más información y apoyo:

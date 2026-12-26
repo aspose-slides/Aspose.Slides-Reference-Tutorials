@@ -139,20 +139,21 @@ Nu har du lärt dig hur du skapar och formaterar tabeller i PowerPoint med Aspos
 Redo att ta nästa steg? Testa att implementera den här lösningen i ett verkligt projekt och se hur den förändrar ditt arbetsflöde!
 
 ## FAQ-sektion
-**1. Hur installerar jag Aspose.Slides för Java?**
-- Du kan använda Maven, Gradle eller ladda ner direkt från [Asposes webbplats](https://releases.aspose.com/slides/java/).
 
-**2. Kan jag bara formatera specifika kantlinjer i en cell?**
-- Ja, du kan anpassa varje kant individuellt med hjälp av `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
+**1. Hur installerar jag Aspose.Slides för Java?**  
+Du kan använda Maven, Gradle eller ladda ner direkt från [Asposes webbplats](https://releases.aspose.com/slides/java/).
 
-**3. Vad händer om mina tabelldata överstiger bildutrymmet?**
-- Överväg att justera kolumnbredder eller dela upp data över flera bilder för bättre läsbarhet.
+**2. Kan jag bara formatera specifika kantlinjer i en cell?**  
+Ja, du kan anpassa varje kant individuellt med hjälp av `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
 
-**4. Hur ändrar jag bakgrundsfärgen i en cell?**
-- Använda `cell.getFillFormat().setFillType(FillType.Solid)` och ställ in önskad färg med `getSolidFillColor().setColor()`.
+**3. Vad händer om mina tabelldata överstiger bildutrymmet?**  
+Överväg att justera kolumnbredder eller dela upp data över flera bilder för bättre läsbarhet.
 
-**5. Finns det några begränsningar för att använda Aspose.Slides för Java i kommersiella projekt?**
-- Se till att du har en lämplig licens om du använder den efter provperioden eller för kommersiella ändamål.
+**4. Hur ändrar jag bakgrundsfärgen i en cell?**  
+Använda `cell.getFillFormat().setFillType(FillType.Solid)` och ställ in önskad färg med `getSolidFillColor().setColor()`.
+
+**5. Finns det några begränsningar för att använda Aspose.Slides för Java i kommersiella projekt?**  
+Se till att du har en lämplig licens om du använder den efter provperioden eller för kommersiella ändamål.
 
 ## Resurser
 För mer information, se dessa resurser:

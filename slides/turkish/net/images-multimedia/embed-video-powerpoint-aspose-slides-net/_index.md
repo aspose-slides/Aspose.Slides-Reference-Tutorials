@@ -152,20 +152,20 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için ek medya türlerini 
 
 ## SSS Bölümü
 
-**S1: Tek bir slayda birden fazla video ekleyebilir miyim?**
-- Evet, herhangi bir slayda birden fazla video karesi eklemek için tekrarlama yapabilirsiniz. `AddVideoFrame` Her video için bir yöntem.
+**S1: Tek bir slayda birden fazla video ekleyebilir miyim?**  
+Evet, herhangi bir slayda birden fazla video karesi eklemek için tekrarlama yapabilirsiniz. `AddVideoFrame` Her video için bir yöntem.
 
-**S2: Videoların yerleştirilmesi için hangi dosya biçimleri destekleniyor?**
-- Aspose.Slides, AVI ve MP4 gibi yaygın video formatlarını destekler. Tam liste için resmi belgeleri kontrol edin.
+**S2: Videoların yerleştirilmesi için hangi dosya biçimleri destekleniyor?**  
+Aspose.Slides, AVI ve MP4 gibi yaygın video formatlarını destekler. Tam liste için resmi belgeleri kontrol edin.
 
-**S3: Sunumlarda uzun video dosyalarını nasıl işlerim?**
-- Uzunluğun sorun olması durumunda videoları gerekli parçalara ayırmayı veya harici medya kaynaklarına bağlantı vermeyi düşünün.
+**S3: Sunumlarda uzun video dosyalarını nasıl işlerim?**  
+Uzunluğun sorun olması durumunda videoları gerekli parçalara ayırmayı veya harici medya kaynaklarına bağlantı vermeyi düşünün.
 
-**S4: Slayt içindeki oynatma kontrollerini özelleştirmek mümkün müdür?**
-- Aspose.Slides temel oynatma ayarlarının yapılandırılmasına izin verirken, gelişmiş kontrol özelleştirmeleri ek programlama mantığı gerektirebilir.
+**S4: Slayt içindeki oynatma kontrollerini özelleştirmek mümkün müdür?**  
+Aspose.Slides temel oynatma ayarlarının yapılandırılmasına izin verirken, gelişmiş kontrol özelleştirmeleri ek programlama mantığı gerektirebilir.
 
-**S5: Bu özelliği bir web uygulamasında kullanabilir miyim?**
-- Evet, Aspose.Slides for .NET, gömülü videolarla sunumları programlı olarak oluşturmak için sunucu tarafındaki uygulamalarda kullanılabilir.
+**S5: Bu özelliği bir web uygulamasında kullanabilir miyim?**  
+Evet, Aspose.Slides for .NET, gömülü videolarla sunumları programlı olarak oluşturmak için sunucu tarafındaki uygulamalarda kullanılabilir.
 
 ## Kaynaklar
 

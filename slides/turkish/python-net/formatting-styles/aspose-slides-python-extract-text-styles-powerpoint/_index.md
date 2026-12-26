@@ -129,20 +129,21 @@ Tebrikler! Aspose.Slides for Python kullanarak PowerPoint slaytlarından metin s
 Denemeye hazır mısınız? Çözümü bir sonraki projenizde uygulayın ve sorunsuz sunum yönetimini deneyimleyin!
 
 ## SSS Bölümü
-**S1: İlk slayt dışındaki slaytlardan metin stili çıkarabilir miyim?**
-- Evet, slayt dizinini ayarlayın `pres.slides[0]` farklı bir slaydı hedeflemek için.
 
-**S2: Slaytta şekil olmayan sunumları nasıl halledebilirim?**
-- Bir slaytta herhangi bir kontrol yoksa hataları önlemek için şekillere erişmeden önce kontrolleri ekleyin.
+**S1: İlk slayt dışındaki slaytlardan metin stili çıkarabilir miyim?**  
+Evet, slayt dizinini ayarlayın `pres.slides[0]` farklı bir slaydı hedeflemek için.
 
-**S3: Sunum formatım desteklenmiyorsa ne olur?**
-- Aspose.Slides çeşitli formatları destekler; dosyanızın bu standartlara uygun olduğundan emin olun.
+**S2: Slaytta şekil olmayan sunumları nasıl halledebilirim?**  
+Bir slaytta herhangi bir kontrol yoksa hataları önlemek için şekillere erişmeden önce kontrolleri ekleyin.
 
-**S4: Birden fazla dosya için metin stili çıkarma işlemi otomatikleştirilebilir mi?**
-- Evet, birden fazla sunumu verimli bir şekilde yönetmek için döngü içinde toplu işlemeyi uygulayın.
+**S3: Sunum formatım desteklenmiyorsa ne olur?**  
+Aspose.Slides çeşitli formatları destekler; dosyanızın bu standartlara uygun olduğundan emin olun.
 
-**S5: İşleyebileceğim slayt veya stil sayısında herhangi bir sınırlama var mı?**
-- Belirli bir sınır yoktur, ancak performans sistem kaynaklarına ve sunumun karmaşıklığına bağlıdır.
+**S4: Birden fazla dosya için metin stili çıkarma işlemi otomatikleştirilebilir mi?**  
+Evet, birden fazla sunumu verimli bir şekilde yönetmek için döngü içinde toplu işlemeyi uygulayın.
+
+**S5: İşleyebileceğim slayt veya stil sayısında herhangi bir sınırlama var mı?**  
+Belirli bir sınır yoktur, ancak performans sistem kaynaklarına ve sunumun karmaşıklığına bağlıdır.
 
 ## Kaynaklar
 Daha detaylı bilgi ve ek kaynaklar için:

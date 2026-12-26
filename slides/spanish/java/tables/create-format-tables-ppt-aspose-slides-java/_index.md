@@ -139,20 +139,21 @@ Ya aprendiste a crear y dar formato a tablas en PowerPoint con Aspose.Slides par
 ¿Listo para dar el siguiente paso? ¡Intenta implementar esta solución en un proyecto real y descubre cómo transforma tu flujo de trabajo!
 
 ## Sección de preguntas frecuentes
-**1. ¿Cómo instalo Aspose.Slides para Java?**
-- Puedes usar Maven, Gradle o descargarlo directamente desde [Sitio web de Aspose](https://releases.aspose.com/slides/java/).
 
-**2. ¿Puedo formatear sólo bordes específicos de una celda?**
-- Sí, puedes personalizar cada borde individualmente usando `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
+**1. ¿Cómo instalo Aspose.Slides para Java?**  
+Puedes usar Maven, Gradle o descargarlo directamente desde [Sitio web de Aspose](https://releases.aspose.com/slides/java/).
 
-**3. ¿Qué pasa si los datos de mi tabla exceden el espacio de la diapositiva?**
-- Considere ajustar el ancho de las columnas o dividir los datos en varias diapositivas para una mejor legibilidad.
+**2. ¿Puedo formatear sólo bordes específicos de una celda?**  
+Sí, puedes personalizar cada borde individualmente usando `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
 
-**4. ¿Cómo cambio el color del fondo de una celda?**
-- Usar `cell.getFillFormat().setFillType(FillType.Solid)` y configure el color deseado con `getSolidFillColor().setColor()`.
+**3. ¿Qué pasa si los datos de mi tabla exceden el espacio de la diapositiva?**  
+Considere ajustar el ancho de las columnas o dividir los datos en varias diapositivas para una mejor legibilidad.
 
-**5. ¿Existen limitaciones para utilizar Aspose.Slides para Java en proyectos comerciales?**
-- Asegúrese de tener una licencia adecuada si lo va a utilizar más allá del período de prueba o para fines comerciales.
+**4. ¿Cómo cambio el color del fondo de una celda?**  
+Usar `cell.getFillFormat().setFillType(FillType.Solid)` y configure el color deseado con `getSolidFillColor().setColor()`.
+
+**5. ¿Existen limitaciones para utilizar Aspose.Slides para Java en proyectos comerciales?**  
+Asegúrese de tener una licencia adecuada si lo va a utilizar más allá del período de prueba o para fines comerciales.
 
 ## Recursos
 Para obtener más información, consulte estos recursos:

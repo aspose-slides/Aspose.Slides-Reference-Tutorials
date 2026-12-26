@@ -119,11 +119,12 @@ Door de instellingen voor kop- en voetteksten onder de knie te krijgen met Aspos
 Ontdek meer functies van Aspose.Slides, zoals dia-overgangen of animatie-effecten, om uw presentaties nog verder te verrijken.
 
 ## FAQ-sectie
-**Vraag 1:** Hoe pas ik de tekst voor verschillende secties van mijn presentatie aan?
-- **A1:** Gebruik de `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`en vergelijkbare methoden met specifieke parameters voor elke sectie.
 
-**Vraag 2:** Kan ik Aspose.Slides gebruiken zonder licentie?
-- **A2:** Ja, maar met beperkingen. Overweeg om te beginnen met een gratis proefperiode of tijdelijke licentie.
+**Vraag 1: Hoe pas ik de tekst voor verschillende secties van mijn presentatie aan?**  
+Gebruik de `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`en vergelijkbare methoden met specifieke parameters voor elke sectie.
+
+**Vraag 2: Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar met beperkingen. Overweeg om te beginnen met een gratis proefperiode of tijdelijke licentie.
 
 ## Bronnen
 Voor meer informatie en hulpmiddelen:

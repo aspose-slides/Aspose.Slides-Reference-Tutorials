@@ -121,20 +121,21 @@ Dalam tutorial ini, kami menjajaki penambahan dan pemformatan tabel dalam slide 
 Langkah selanjutnya dapat mencakup penjelajahan lebih banyak fitur Aspose.Slides, seperti bagan atau animasi khusus, untuk lebih memperkaya presentasi Anda.
 
 ## Bagian FAQ
-**1. Apa itu Aspose.Slides?**
-- Aspose.Slides untuk Python adalah pustaka yang memungkinkan pembuatan dan manipulasi presentasi PowerPoint secara terprogram.
 
-**2. Dapatkah saya menambahkan tabel dengan gaya berbeda dalam satu slide?**
-- Ya, buat beberapa tabel pada slide yang sama, masing-masing dengan pengaturan gayanya.
+**1. Apa itu Aspose.Slides?**  
+Aspose.Slides untuk Python adalah pustaka yang memungkinkan pembuatan dan manipulasi presentasi PowerPoint secara terprogram.
 
-**3. Bagaimana cara menangani presentasi besar secara efisien?**
-- Fokuslah pada pengoptimalan pemuatan data dan pertimbangkan untuk memecah slide yang rumit menjadi komponen yang lebih sederhana.
+**2. Dapatkah saya menambahkan tabel dengan gaya berbeda dalam satu slide?**  
+Ya, buat beberapa tabel pada slide yang sama, masing-masing dengan pengaturan gayanya.
 
-**4. Apa saja kesalahan umum saat menggunakan Aspose.Slides untuk Python?**
-- Masalah umum meliputi spesifikasi jalur yang salah atau pengaturan pustaka yang tidak tepat.
+**3. Bagaimana cara menangani presentasi besar secara efisien?**  
+Fokuslah pada pengoptimalan pemuatan data dan pertimbangkan untuk memecah slide yang rumit menjadi komponen yang lebih sederhana.
 
-**5. Bisakah Aspose.Slides terintegrasi dengan pustaka Python lainnya?**
-- Ya, ia dapat bekerja bersama pustaka pemrosesan data seperti Pandas untuk mengotomatiskan pembuatan tabel dari kumpulan data.
+**4. Apa saja kesalahan umum saat menggunakan Aspose.Slides untuk Python?**  
+Masalah umum meliputi spesifikasi jalur yang salah atau pengaturan pustaka yang tidak tepat.
+
+**5. Bisakah Aspose.Slides terintegrasi dengan pustaka Python lainnya?**  
+Ya, ia dapat bekerja bersama pustaka pemrosesan data seperti Pandas untuk mengotomatiskan pembuatan tabel dari kumpulan data.
 
 ## Sumber daya
 - **Dokumentasi:** [Aspose.Slides untuk Dokumentasi Python](https://reference.aspose.com/slides/python-net/)

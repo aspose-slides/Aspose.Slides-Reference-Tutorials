@@ -139,20 +139,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre prezentációkat az
 Próbáld meg még ma megvalósítani ezeket a funkciókat a projektedben!
 
 ## GYIK szekció
-**1. kérdés: Mi a minimális .NET keretrendszer verzió, amelyre az Aspose.Slides szüksége van?**
-- V1: Az Aspose.Slides számos verziót támogat, de az optimális kompatibilitás érdekében a .NET Framework 4.6.1-es vagy újabb verziójának használata ajánlott.
 
-**2. kérdés: Létrehozhatok diákat téglalapokon kívül más alakzatokkal is?**
-- A2: Igen, az Aspose.Slides számos alakzattípust támogat, beleértve a köröket, vonalakat és az összetettebb grafikákat.
+**1. kérdés: Mi a minimális .NET keretrendszer verzió, amelyre az Aspose.Slides szüksége van?**  
+Az Aspose.Slides számos verziót támogat, de az optimális kompatibilitás érdekében a .NET Framework 4.6.1-es vagy újabb verziójának használata ajánlott.
 
-**3. kérdés: Hogyan kezeljem a kivételeket prezentációk mentésekor?**
-- V3: A mentési művelet során esetlegesen előforduló kivételek kezelésére try-catch blokkokat használjon.
+**2. kérdés: Létrehozhatok diákat téglalapokon kívül más alakzatokkal is?**  
+Igen, az Aspose.Slides számos alakzattípust támogat, beleértve a köröket, vonalakat és az összetettebb grafikákat.
 
-**4. kérdés: Van mód több PowerPoint fájl kötegelt feldolgozására az Aspose.Slides segítségével?**
-- A4: Igen, végigmehet a könyvtárakon, és transzformációkat alkalmazhat, vagy tömegesen hozhat létre diákat.
+**3. kérdés: Hogyan kezeljem a kivételeket prezentációk mentésekor?**  
+A mentési művelet során esetlegesen előforduló kivételek kezelésére try-catch blokkokat használjon.
 
-**5. kérdés: Mi van, ha képeket kell hozzáadnom az alakzataimhoz?**
-- A5: Használhatja a `PictureFrame` osztály az Aspose.Slides-ban, hogy képeket tudj könnyedén beszúrni az alakzatokba.
+**4. kérdés: Van mód több PowerPoint fájl kötegelt feldolgozására az Aspose.Slides segítségével?**  
+Igen, végigmehet a könyvtárakon, és transzformációkat alkalmazhat, vagy tömegesen hozhat létre diákat.
+
+**5. kérdés: Mi van, ha képeket kell hozzáadnom az alakzataimhoz?**  
+Használhatja a `PictureFrame` osztály az Aspose.Slides-ban, hogy képeket tudj könnyedén beszúrni az alakzatokba.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)

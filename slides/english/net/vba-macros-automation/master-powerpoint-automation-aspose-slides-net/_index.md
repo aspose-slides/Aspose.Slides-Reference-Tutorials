@@ -144,20 +144,21 @@ In this tutorial, you've learned how to create presentations using Aspose.Slides
 Try implementing these features in your project today!
 
 ## FAQ Section
-**Q1: What is the minimum .NET framework version required for Aspose.Slides?**
-- A1: Aspose.Slides supports various versions, but it's recommended to use .NET Framework 4.6.1 or higher for optimal compatibility.
 
-**Q2: Can I create slides with other shapes besides rectangles?**
-- A2: Yes, Aspose.Slides supports a variety of shape types including circles, lines, and more complex graphics.
+**Q1: What is the minimum .NET framework version required for Aspose.Slides?**  
+Aspose.Slides supports various versions, but it's recommended to use .NET Framework 4.6.1 or higher for optimal compatibility.
 
-**Q3: How do I handle exceptions when saving presentations?**
-- A3: Use try-catch blocks to manage exceptions that may occur during the save operation.
+**Q2: Can I create slides with other shapes besides rectangles?**  
+Yes, Aspose.Slides supports a variety of shape types including circles, lines, and more complex graphics.
 
-**Q4: Is there a way to batch process multiple PowerPoint files with Aspose.Slides?**
-- A4: Yes, you can iterate over directories and apply transformations or generate slides in bulk.
+**Q3: How do I handle exceptions when saving presentations?**  
+Use try-catch blocks to manage exceptions that may occur during the save operation.
 
-**Q5: What if I need to add images to my shapes?**
-- A5: You can use the `PictureFrame` class in Aspose.Slides to insert images into your shapes easily.
+**Q4: Is there a way to batch process multiple PowerPoint files with Aspose.Slides?**  
+Yes, you can iterate over directories and apply transformations or generate slides in bulk.
+
+**Q5: What if I need to add images to my shapes?**  
+You can use the `PictureFrame` class in Aspose.Slides to insert images into your shapes easily.
 
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

@@ -152,20 +152,21 @@ Aby zapewnić optymalną wydajność:
 Dzięki temu przewodnikowi dowiedziałeś się, jak ulepszyć swoje prezentacje PowerPoint za pomocą efektu FadedZoom z Aspose.Slides dla .NET. Te techniki mogą przekształcić statyczne slajdy w dynamiczne narzędzia do opowiadania historii, skutecznie przyciągając uwagę odbiorców. Aby lepiej poznać możliwości Aspose.Slides, rozważ zagłębienie się w jego dokumentację i eksperymentowanie z różnymi efektami animacji.
 
 ## Sekcja FAQ
-**P1: Czy mogę zastosować wiele animacji do jednego kształtu?**
-- Tak, możesz dodać wiele efektów w sekwencji, wywołując `AddEffect` wielokrotnie dla różnych animacji.
 
-**P2: Jak mogę uruchomić animacje automatycznie, a nie po kliknięciu?**
-- Zmiana `EffectTriggerType.OnClick` do innego typu wyzwalacza, takiego jak `AfterPrevious` Lub `WithPrevious`.
+**P1: Czy mogę zastosować wiele animacji do jednego kształtu?**  
+Tak, możesz dodać wiele efektów w sekwencji, wywołując `AddEffect` wielokrotnie dla różnych animacji.
 
-**P3: Co się stanie, jeśli plik mojej prezentacji będzie duży?**
-- Duże pliki mogą mieć wpływ na wydajność. Należy rozważyć optymalizację wykorzystania treści i efektów.
+**P2: Jak mogę uruchomić animacje automatycznie, a nie po kliknięciu?**  
+Zmiana `EffectTriggerType.OnClick` do innego typu wyzwalacza, takiego jak `AfterPrevious` Lub `WithPrevious`.
 
-**P4: Czy te animacje są kompatybilne ze wszystkimi wersjami programu PowerPoint?**
-- Aspose.Slides stara się zapewnić kompatybilność między głównymi wersjami programu PowerPoint, jednak zawsze należy przetestować konkretny przypadek użycia.
+**P3: Co się stanie, jeśli plik mojej prezentacji będzie duży?**  
+Duże pliki mogą mieć wpływ na wydajność. Należy rozważyć optymalizację wykorzystania treści i efektów.
 
-**P5: Jak mogę uzyskać pomoc, jeśli wystąpią problemy?**
-- Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od członków społeczności i ekspertów.
+**P4: Czy te animacje są kompatybilne ze wszystkimi wersjami programu PowerPoint?**  
+Aspose.Slides stara się zapewnić kompatybilność między głównymi wersjami programu PowerPoint, jednak zawsze należy przetestować konkretny przypadek użycia.
+
+**P5: Jak mogę uzyskać pomoc, jeśli wystąpią problemy?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc od członków społeczności i ekspertów.
 
 ## Zasoby
 Aby jeszcze bardziej rozwinąć swoje umiejętności korzystania z Aspose.Slides, zapoznaj się z poniższymi zasobami:

@@ -171,20 +171,20 @@ Você aprendeu a criar marcadores multinível em uma apresentação usando o Asp
 
 ## Seção de perguntas frequentes
 
-**P1: Qual é o número máximo de níveis de marcadores suportados?**
-- O Aspose.Slides permite vários níveis de aninhamento; no entanto, a clareza visual deve orientar quantos você usa na prática.
+**Qual é o número máximo de níveis de marcadores suportados?**  
+O Aspose.Slides permite vários níveis de aninhamento; no entanto, a clareza visual deve orientar quantos você usa na prática.
 
-**P2: Posso personalizar as cores e os formatos dos marcadores?**
-- Sim, você pode definir a cor e a forma dos marcadores usando várias propriedades disponíveis no Aspose.Slides.
+**Posso personalizar as cores e os formatos dos marcadores?**  
+Sim, você pode definir a cor e a forma dos marcadores usando várias propriedades disponíveis no Aspose.Slides.
 
-**T3: Como lidar com grandes apresentações de forma eficiente?**
-- Use práticas de eficiência de memória, como limpar recursos não utilizados e estruturar seu código para minimizar o uso de recursos.
+**Como lidar com grandes apresentações de forma eficiente?**  
+Use práticas de eficiência de memória, como limpar recursos não utilizados e estruturar seu código para minimizar o uso de recursos.
 
-**T4: É possível integrar o Aspose.Slides com outras bibliotecas Python?**
-- Sim, você pode combiná-lo com bibliotecas como Pandas para geração de slides orientada por dados ou Matplotlib para visualizações.
+**É possível integrar o Aspose.Slides com outras bibliotecas Python?**  
+Sim, você pode combiná-lo com bibliotecas como Pandas para geração de slides orientada por dados ou Matplotlib para visualizações.
 
-**P5: Onde posso encontrar mais exemplos de recursos avançados no Aspose.Slides?**
-- Verifique o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/) e explorar fóruns da comunidade para obter insights de outros usuários.
+**Onde posso encontrar mais exemplos de recursos avançados no Aspose.Slides?**  
+Verifique o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/) e explorar fóruns da comunidade para obter insights de outros usuários.
 
 ## Recursos
 

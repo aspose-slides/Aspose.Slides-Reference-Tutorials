@@ -112,16 +112,22 @@ Bei der Arbeit mit Aspose.Slides:
 In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Java Folien mit Notizen und Kommentaren rendern. Diese Funktion verbessert Ihre Möglichkeiten, Feedback direkt auf Folien zu visualisieren und so den Überprüfungsprozess zu optimieren.
 Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie mit verschiedenen Layoutkonfigurationen experimentieren oder diese Renderings in größere Arbeitsabläufe integrieren.
 ## FAQ-Bereich
-**F1: Was ist Aspose.Slides für Java?**
-- A1: Es handelt sich um eine Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert in Java erstellen und bearbeiten können.
-**F2: Wie ändere ich die Farbe der Kommentare in meinem Folien-Render?**
-- A2: Verwendung `notesOptions.setCommentsAreaColor(Color.RED);` um die gewünschte Farbe einzustellen.
-**F3: Kann ich alle Folien auf einmal rendern?**
-- A3: Ja, Sie können jede Folie durchlaufen und eine ähnliche Rendering-Logik wie oben gezeigt anwenden.
-**F4: Was ist, wenn mein Kommentarbereich zu breit ist?**
-- A4: Passen Sie die Breite an mit `notesOptions.setCommentsAreaWidth(200);` auf Ihre gewünschte Größe.
-**F5: Wie verwalte ich große Präsentationen effizient?**
-- A5: Stellen Sie sicher, dass Sie Ressourcen entsorgen mit `pres.dispose();` und verwenden Sie effiziente Datenhandhabungspraktiken in Java.
+
+**F1: Was ist Aspose.Slides für Java?**  
+Es handelt sich um eine Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert in Java erstellen und bearbeiten können.
+
+**F2: Wie ändere ich die Farbe der Kommentare in meinem Folien-Render?**  
+Verwendung `notesOptions.setCommentsAreaColor(Color.RED);` um die gewünschte Farbe einzustellen.
+
+**F3: Kann ich alle Folien auf einmal rendern?**  
+Ja, Sie können jede Folie durchlaufen und eine ähnliche Rendering-Logik wie oben gezeigt anwenden.
+
+**F4: Was ist, wenn mein Kommentarbereich zu breit ist?**  
+Passen Sie die Breite an mit `notesOptions.setCommentsAreaWidth(200);` auf Ihre gewünschte Größe.
+
+**F5: Wie verwalte ich große Präsentationen effizient?**  
+Stellen Sie sicher, dass Sie Ressourcen entsorgen mit `pres.dispose();` und verwenden Sie effiziente Datenhandhabungspraktiken in Java.
+
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie mehr unter [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/).
 - **Herunterladen:** Holen Sie sich die neueste Version von [Aspose.Slides Downloads](https://releases.aspose.com/slides/java/).

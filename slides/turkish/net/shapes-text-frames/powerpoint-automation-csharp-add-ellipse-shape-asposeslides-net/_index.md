@@ -133,20 +133,20 @@ Bir sonraki adım olarak, Aspose.Slides'ın kapsamlı belgelerini inceleyerek da
 
 ## SSS Bölümü
 
-**1. Dizin oluştururken istisnaları nasıl ele alırım?**
-- Kullanmak `try-catch` Yetkisiz erişim veya yol sorunları gibi olası istisnaları yönetmek için dizin oluşturma kodunuzun etrafındaki engelleri kaldırın.
+**1. Dizin oluştururken istisnaları nasıl ele alırım?**  
+Kullanmak `try-catch` Yetkisiz erişim veya yol sorunları gibi olası istisnaları yönetmek için dizin oluşturma kodunuzun etrafındaki engelleri kaldırın.
 
-**2. Aspose.Slides web uygulamasında anında PowerPoint dosyaları oluşturabilir mi?**
-- Evet, Aspose.Slides'ı ASP.NET uygulamalarıyla entegre ederek, kullanıcı girdilerine göre dinamik dosya üretimine olanak sağlayarak bu mümkündür.
+**2. Aspose.Slides web uygulamasında anında PowerPoint dosyaları oluşturabilir mi?**  
+Evet, Aspose.Slides'ı ASP.NET uygulamalarıyla entegre ederek, kullanıcı girdilerine göre dinamik dosya üretimine olanak sağlayarak bu mümkündür.
 
-**3. Bu yöntemi kullanarak şekil ekleyebileceğim slayt sayısında bir sınırlama var mı?**
-- En büyük sınırlama sistem belleğinizdir; ancak Aspose.Slides kaynakları etkin bir şekilde yönetir, dolayısıyla doğru kodlama uygulamalarıyla büyük sunumlarla başa çıkabilirsiniz.
+**3. Bu yöntemi kullanarak şekil ekleyebileceğim slayt sayısında bir sınırlama var mı?**  
+En büyük sınırlama sistem belleğinizdir; ancak Aspose.Slides kaynakları etkin bir şekilde yönetir, dolayısıyla doğru kodlama uygulamalarıyla büyük sunumlarla başa çıkabilirsiniz.
 
-**4. Eklenen şekillerin görünümünü nasıl özelleştirebilirim?**
-- Şu yöntemleri kullanın: `FillFormat` Ve `LineFormat` Şekil nesnelerinde renkleri, kenarlıkları ve daha fazlasını ayarlamak için.
+**4. Eklenen şekillerin görünümünü nasıl özelleştirebilirim?**  
+Şu yöntemleri kullanın: `FillFormat` Ve `LineFormat` Şekil nesnelerinde renkleri, kenarlıkları ve daha fazlasını ayarlamak için.
 
-**5. Aspose.Slides kullanarak başka hangi şekilleri ekleyebilirim?**
-- Elipslere ek olarak dikdörtgenler, çizgiler, metin kutuları, resimler ve çeşitli önceden tanımlanmış veya özel şekiller ekleyebilirsiniz.
+**5. Aspose.Slides kullanarak başka hangi şekilleri ekleyebilirim?**  
+Elipslere ek olarak dikdörtgenler, çizgiler, metin kutuları, resimler ve çeşitli önceden tanımlanmış veya özel şekiller ekleyebilirsiniz.
 
 ## Kaynaklar
 

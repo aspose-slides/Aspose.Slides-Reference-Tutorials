@@ -114,20 +114,20 @@ Pronti a provarlo? Esplorate le risorse qui sotto o sperimentate con diversi fil
 
 ## Sezione FAQ
 
-**D1: Come posso gestire le presentazioni senza forme 3D?**
-- **UN**: Verificare i tipi di forma prima di accedere alle loro proprietà; non tutte le forme hanno formati 3D.
+**D1: Come posso gestire le presentazioni senza forme 3D?**  
+**UN**: Verificare i tipi di forma prima di accedere alle loro proprietà; non tutte le forme hanno formati 3D.
 
-**D2: Posso modificare le impostazioni della telecamera a livello di programmazione?**
-- **UN**: Sì, puoi impostare nuovi valori utilizzando `set_field` metodi disponibili su `three_d_format` oggetto.
+**D2: Posso modificare le impostazioni della telecamera a livello di programmazione?**  
+**UN**: Sì, puoi impostare nuovi valori utilizzando `set_field` metodi disponibili su `three_d_format` oggetto.
 
-**D3: Aspose.Slides per Python è compatibile con altri linguaggi di programmazione?**
-- **UN**: Sebbene questo tutorial si concentri su Python, Aspose.Slides è disponibile anche per gli ambienti .NET e Java.
+**D3: Aspose.Slides per Python è compatibile con altri linguaggi di programmazione?**  
+**UN**: Sebbene questo tutorial si concentri su Python, Aspose.Slides è disponibile anche per gli ambienti .NET e Java.
 
-**D4: Cosa succede se riscontro un errore di licenza durante la configurazione?**
-- **UN**: assicurati che il file della licenza di prova o temporanea sia correttamente posizionato nella directory di lavoro e caricato nello script.
+**D4: Cosa succede se riscontro un errore di licenza durante la configurazione?**  
+**UN**: assicurati che il file della licenza di prova o temporanea sia correttamente posizionato nella directory di lavoro e caricato nello script.
 
-**D5: Esistono delle limitazioni all'accesso alle proprietà della fotocamera?**
-- **UN**: L'accesso a queste proprietà è semplice, ma assicurati di gestire le eccezioni quando le forme non hanno configurazioni 3D.
+**D5: Esistono delle limitazioni all'accesso alle proprietà della fotocamera?**  
+**UN**: L'accesso a queste proprietà è semplice, ma assicurati di gestire le eccezioni quando le forme non hanno configurazioni 3D.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/slides/python-net/)

@@ -132,20 +132,20 @@ Következő lépések: Érdemes lehet megfontolni az Aspose.Slides speciális fu
 
 ## GYIK szekció
 
-**1. kérdés: Milyen típusú alakzatokat tudok összekapcsolni?**
-- A1: Az Aspose.Slides által támogatott bármilyen alakzatot összekapcsolhat, beleértve az egyéni alakzatokat is.
+**1. kérdés: Milyen típusú alakzatokat tudok összekapcsolni?**  
+Az Aspose.Slides által támogatott bármilyen alakzatot összekapcsolhat, beleértve az egyéni alakzatokat is.
 
-**2. kérdés: Hogyan oldhatom meg a csatlakozókkal kapcsolatos problémákat?**
-- A2: Győződjön meg arról, hogy az összekötők megfelelően vannak csatlakoztatva a megfelelő kezdő- és végalakzatokhoz. Használja a `Reroute` Automatikus útkeresési módszer.
+**2. kérdés: Hogyan oldhatom meg a csatlakozókkal kapcsolatos problémákat?**  
+Győződjön meg arról, hogy az összekötők megfelelően vannak csatlakoztatva a megfelelő kezdő- és végalakzatokhoz. Használja a `Reroute` Automatikus útkeresési módszer.
 
-**3. kérdés: Automatizálhatom a prezentációk létrehozását az Aspose.Slides segítségével?**
-- A3: Igen, programozottan is létrehozhat prezentációkat szkriptekkel a bemeneti adatok alapján.
+**3. kérdés: Automatizálhatom a prezentációk létrehozását az Aspose.Slides segítségével?**  
+Igen, programozottan is létrehozhat prezentációkat szkriptekkel a bemeneti adatok alapján.
 
-**4. kérdés: Van-e teljesítménybeli hatása, ha sok összekötőt adunk hozzá?**
-- A4: A teljesítmény túlzott alakzatok vagy bonyolult csatlakozások esetén romolhat; optimalizáláshoz tartsa egyszerűvé a terveket.
+**4. kérdés: Van-e teljesítménybeli hatása, ha sok összekötőt adunk hozzá?**  
+A teljesítmény túlzott alakzatok vagy bonyolult csatlakozások esetén romolhat; optimalizáláshoz tartsa egyszerűvé a terveket.
 
-**5. kérdés: Hogyan szerezhetek ideiglenes licencet teljes hozzáféréshez?**
-- V5: Látogasson el az Aspose weboldalára, ahol ideiglenes licencet igényelhet, amely korlátozások nélküli teljes hozzáférést biztosít.
+**5. kérdés: Hogyan szerezhetek ideiglenes licencet teljes hozzáféréshez?**  
+Látogasson el az Aspose weboldalára, ahol ideiglenes licencet igényelhet, amely korlátozások nélküli teljes hozzáférést biztosít.
 
 ## Erőforrás
 

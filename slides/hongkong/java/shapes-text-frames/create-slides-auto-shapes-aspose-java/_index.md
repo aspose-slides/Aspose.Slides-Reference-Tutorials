@@ -124,16 +124,22 @@ Aspose.Slides for Java 不僅可以創建簡報；它是一個強大的工具，
 ## 結論
 現在您已經了解如何利用 Aspose.Slides for Java 以程式設計方式建立和格式化 PowerPoint 簡報。本指南涵蓋了從設定環境到有效保存工作內容的所有內容。下一步是在您的專案中試驗這些技術或探索 Aspose.Slides 提供的其他功能。
 ## 常見問題部分
-**問題 1：** 如何使用 Aspose.Slides 將影像新增至投影片中？
-- **一個：** 使用 `slide.getShapes().addPictureFrame()` 插入影像的方法。
-**問題2：** 我可以使用 Aspose.Slides 修改現有的簡報嗎？
-- **一個：** 是的，透過將檔案路徑傳遞給 Presentation 建構函數來載入現有的簡報。
-**問題3：** 如何對投影片中的文字套用不同的字體和顏色？
-- **一個：** 使用 `IPortionFormat` 自訂字體設定和顏色屬性。
-**問題4：** 與其他函式庫相比，使用 Aspose.Slides 有哪些好處？
-- **一個：** 它提供廣泛的功能、與 PowerPoint 格式的高度相容性，並無縫支援 Java 環境。
-**問題5：** 使用 Aspose.Slides 建立的簡報是否有限制？
-- **一個：** 主要的限制是某些複雜的動畫可能無法在所有場景中完全支援。
+
+**問題 1: 如何使用 Aspose.Slides 將影像新增至投影片中？**  
+使用 `slide.getShapes().addPictureFrame()` 插入影像的方法。
+
+**問題 2: 我可以使用 Aspose.Slides 修改現有的簡報嗎？**  
+是的，透過將檔案路徑傳遞給 Presentation 建構函數來載入現有的簡報。
+
+**問題 3: 如何對投影片中的文字套用不同的字體和顏色？**  
+使用 `IPortionFormat` 自訂字體設定和顏色屬性。
+
+**問題 4: 與其他函式庫相比，使用 Aspose.Slides 有哪些好處？**  
+它提供廣泛的功能、與 PowerPoint 格式的高度相容性，並無縫支援 Java 環境。
+
+**問題 5: 使用 Aspose.Slides 建立的簡報是否有限制？**  
+主要的限制是某些複雜的動畫可能無法在所有場景中完全支援。
+
 ## 資源
 如需更多詳細資訊和支援：
 - **文件:** [Java 版 Aspose Slides](https://reference.aspose.com/slides/java/)

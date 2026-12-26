@@ -149,20 +149,20 @@ Most már megtanultad, hogyan kezelheted hatékonyan a könyvtárakat és hogyan
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Slides-t más Java keretrendszerekkel?**
-- Igen, jól integrálható Spring Boot, Maven és Gradle projektekkel.
+**1. kérdés: Használhatom az Aspose.Slides-t más Java keretrendszerekkel?**  
+Igen, jól integrálható Spring Boot, Maven és Gradle projektekkel.
 
-**2. kérdés: Hogyan kezelhetem a nagyméretű prezentációkat memóriahatékony módon?**
-- Az Aspose által biztosított streaming API-k segítségével nagy fájlokat kezelhet anélkül, hogy azokat teljes egészében a memóriába kellene tölteni.
+**2. kérdés: Hogyan kezelhetem a nagyméretű prezentációkat memóriahatékony módon?**  
+Az Aspose által biztosított streaming API-k segítségével nagy fájlokat kezelhet anélkül, hogy azokat teljes egészében a memóriába kellene tölteni.
 
-**3. kérdés: Mennyibe kerül az Aspose.Slides licencelése?**
-- Az árak a használattól függően változnak; látogasson el a [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletekért.
+**3. kérdés: Mennyibe kerül az Aspose.Slides licencelése?**  
+Az árak a használattól függően változnak; látogasson el a [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletekért.
 
-**4. kérdés: A PPTX-en kívül más fájlformátumok is támogatottak?**
-- Igen, az Aspose.Slides több formátumot is támogat, például PDF-et, XPS-t és egyebeket.
+**4. kérdés: A PPTX-en kívül más fájlformátumok is támogatottak?**  
+Igen, az Aspose.Slides több formátumot is támogat, például PDF-et, XPS-t és egyebeket.
 
-**5. kérdés: Hogyan módosíthatok egy meglévő diát egy bemutatóban?**
-- Használd a `getSlides()` módszer a diák eléréséhez és a szükséges módosítások alkalmazásához.
+**5. kérdés: Hogyan módosíthatok egy meglévő diát egy bemutatóban?**  
+Használd a `getSlides()` módszer a diák eléréséhez és a szükséges módosítások alkalmazásához.
 
 ## Erőforrás
 

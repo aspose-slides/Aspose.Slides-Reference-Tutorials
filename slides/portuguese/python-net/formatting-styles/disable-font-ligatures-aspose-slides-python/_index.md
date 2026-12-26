@@ -136,20 +136,20 @@ Pronto para levar suas apresentações para o próximo nível? Implemente esta s
 
 ## Seção de perguntas frequentes
 
-**P1: Por que desabilitar ligaduras de fontes em exportações HTML?**
-- **UM**: Desabilitar ligaduras garante a consistência do texto, especialmente importante para a marca e acessibilidade.
+**Por que desabilitar ligaduras de fontes em exportações HTML?**  
+**UM**: Desabilitar ligaduras garante a consistência do texto, especialmente importante para a marca e acessibilidade.
 
-**P2: Posso alterar outras configurações de exportação usando o Aspose.Slides?**
-- **UM**: Sim, `HtmlOptions` oferece diversas configurações para personalizar ainda mais sua saída.
+**Posso alterar outras configurações de exportação usando o Aspose.Slides?**  
+**UM**: Sim, `HtmlOptions` oferece diversas configurações para personalizar ainda mais sua saída.
 
-**Q3: O Aspose.Slides é gratuito?**
-- **UM**: Uma versão de teste está disponível para testes, mas é necessária a compra de uma licença para obter todos os recursos.
+**O Aspose.Slides é gratuito?**  
+**UM**: Uma versão de teste está disponível para testes, mas é necessária a compra de uma licença para obter todos os recursos.
 
-**T4: O que acontece se eu encontrar erros durante a exportação?**
-- **UM**: Verifique os caminhos dos arquivos e certifique-se de que está usando a versão mais recente da biblioteca. Consulte [Fórum de suporte da Aspose](https://forum.aspose.com/c/slides/11) para assistência.
+**O que acontece se eu encontrar erros durante a exportação?**  
+**UM**: Verifique os caminhos dos arquivos e certifique-se de que está usando a versão mais recente da biblioteca. Consulte [Fórum de suporte da Aspose](https://forum.aspose.com/c/slides/11) para assistência.
 
-**P5: Como posso integrar o Aspose.Slides com outros sistemas?**
-- **UM**Use sua API para automatizar exportações em vários ambientes, de aplicativos da web a utilitários de desktop.
+**Como posso integrar o Aspose.Slides com outros sistemas?**  
+**UM**Use sua API para automatizar exportações em vários ambientes, de aplicativos da web a utilitários de desktop.
 
 ## Recursos
 

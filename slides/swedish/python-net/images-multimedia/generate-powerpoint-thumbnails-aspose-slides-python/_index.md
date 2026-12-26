@@ -115,20 +115,21 @@ I den här handledningen har vi utforskat hur man använder Aspose.Slides för P
 Nästa steg kan innefatta att utforska mer avancerade funktioner i Aspose.Slides eller integrera denna funktionalitet i en större applikation. Vi uppmuntrar dig att experimentera med bibliotekets möjligheter!
 
 ## FAQ-sektion
-**F1: Kan jag generera miniatyrbilder för alla bilder i en presentation?**
-- Ja, loopa igenom `pres.slides` och tillämpa samma process för varje bild.
 
-**F2: Hur hanterar jag stora presentationer utan att minnet tar slut?**
-- Bearbeta bilderna en i taget och frigör explicit resurser när de är klara.
+**F1: Kan jag generera miniatyrbilder för alla bilder i en presentation?**  
+Ja, loopa igenom `pres.slides` och tillämpa samma process för varje bild.
 
-**F3: Är det möjligt att anpassa miniatyrbildernas dimensioner?**
-- Absolut! Ändra parametrarna i `get_image()` för att ställa in önskad storlek.
+**F2: Hur hanterar jag stora presentationer utan att minnet tar slut?**  
+Bearbeta bilderna en i taget och frigör explicit resurser när de är klara.
 
-**F4: Kan miniatyrbilder genereras från lösenordsskyddade filer?**
-- Ja, ange lösenordet när du laddar presentationen med `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**F3: Är det möjligt att anpassa miniatyrbildernas dimensioner?**  
+Absolut! Ändra parametrarna i `get_image()` för att ställa in önskad storlek.
 
-**F5: Finns det några begränsningar för bildformat för att spara miniatyrbilder?**
-- Även om JPEG är vanligt förekommande kan du utforska andra format som PNG genom att ändra metodparametern.
+**F4: Kan miniatyrbilder genereras från lösenordsskyddade filer?**  
+Ja, ange lösenordet när du laddar presentationen med `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**F5: Finns det några begränsningar för bildformat för att spara miniatyrbilder?**  
+Även om JPEG är vanligt förekommande kan du utforska andra format som PNG genom att ändra metodparametern.
 
 ## Resurser
 För vidare utforskning och stöd:

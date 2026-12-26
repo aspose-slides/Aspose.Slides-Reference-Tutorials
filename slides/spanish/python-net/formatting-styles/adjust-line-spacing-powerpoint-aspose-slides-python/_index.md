@@ -168,20 +168,20 @@ Este tutorial te enseñó a ajustar el interlineado en diapositivas de PowerPoin
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo puedo manejar varios párrafos en una diapositiva?**
-- Iterar sobre cada párrafo utilizando un bucle.
+**P1: ¿Cómo puedo manejar varios párrafos en una diapositiva?**  
+Iterar sobre cada párrafo utilizando un bucle.
 
-**P2: ¿Puedo ajustar el interlineado de todas las diapositivas a la vez?**
-- Sí, recorriendo todas las diapositivas para aplicar los cambios de forma universal.
+**P2: ¿Puedo ajustar el interlineado de todas las diapositivas a la vez?**  
+Sí, recorriendo todas las diapositivas para aplicar los cambios de forma universal.
 
-**P3: ¿Qué pasa si mi presentación no tiene formas con marcos de texto?**
-- Implementar el manejo de errores para verificar y gestionar dichos casos.
+**P3: ¿Qué pasa si mi presentación no tiene formas con marcos de texto?**  
+Implementar el manejo de errores para verificar y gestionar dichos casos.
 
-**P4: ¿Cómo puedo revertir los cambios realizados por este script?**
-- Mantenga una copia de seguridad del archivo original o implemente una función de deshacer en su flujo de trabajo.
+**P4: ¿Cómo puedo revertir los cambios realizados por este script?**  
+Mantenga una copia de seguridad del archivo original o implemente una función de deshacer en su flujo de trabajo.
 
-**P5: ¿Aspose.Slides admite otros formatos de presentación?**
-- Sí, admite PPTX, PDF y más.
+**P5: ¿Aspose.Slides admite otros formatos de presentación?**  
+Sí, admite PPTX, PDF y más.
 
 ## Recursos
 

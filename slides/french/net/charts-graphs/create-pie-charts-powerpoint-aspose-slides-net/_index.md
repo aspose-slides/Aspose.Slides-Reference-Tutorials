@@ -134,20 +134,21 @@ Lorsque vous utilisez Aspose.Slides, tenez compte des conseils suivants pour opt
 Vous savez maintenant comment ajouter un graphique à secteurs à vos diapositives PowerPoint et accéder aux feuilles de calcul de données graphiques avec Aspose.Slides .NET. Ces connaissances vous permettent de créer facilement des présentations dynamiques. Poursuivez votre exploration d'Aspose.Slides pour découvrir d'autres fonctionnalités, comme l'ajout de différents types de graphiques, la personnalisation de la présentation des diapositives ou l'intégration d'éléments multimédias.
 
 ## Section FAQ
-**Q1 : Puis-je ajouter plusieurs graphiques à une seule présentation ?**
-- Oui, vous pouvez parcourir les diapositives et ajouter divers graphiques selon vos besoins.
 
-**Q2 : Est-il possible de personnaliser l'apparence des tranches de tarte ?**
-- Absolument ! Aspose.Slides offre de nombreuses options de personnalisation : couleurs, étiquettes, etc.
+**Q1: Puis-je ajouter plusieurs graphiques à une seule présentation ?**  
+Oui, vous pouvez parcourir les diapositives et ajouter divers graphiques selon vos besoins.
 
-**Q3 : Comment gérer efficacement de grands ensembles de données dans les présentations ?**
-- Envisagez de décomposer les données en blocs gérables ou d’utiliser des bases de données externes liées via des API.
+**Q2: Est-il possible de personnaliser l'apparence des tranches de tarte ?**  
+Absolument ! Aspose.Slides offre de nombreuses options de personnalisation : couleurs, étiquettes, etc.
 
-**Q4 : Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Slides ?**
-- Assurez-vous d'utiliser la dernière version pour les corrections de bugs. Vérifiez également la validité de la licence si vous rencontrez des limitations d'évaluation.
+**Q3: Comment gérer efficacement de grands ensembles de données dans les présentations ?**  
+Envisagez de décomposer les données en blocs gérables ou d’utiliser des bases de données externes liées via des API.
 
-**Q5 : Puis-je exporter des diapositives vers différents formats ?**
-- Oui, Aspose.Slides prend en charge l'exportation de présentations dans divers formats tels que PDF, PNG, etc.
+**Q4: Quels sont les problèmes courants rencontrés lors de l’utilisation d’Aspose.Slides ?**  
+Assurez-vous d'utiliser la dernière version pour les corrections de bugs. Vérifiez également la validité de la licence si vous rencontrez des limitations d'évaluation.
+
+**Q5: Puis-je exporter des diapositives vers différents formats ?**  
+Oui, Aspose.Slides prend en charge l'exportation de présentations dans divers formats tels que PDF, PNG, etc.
 
 ## Ressources
 Pour une exploration plus approfondie :

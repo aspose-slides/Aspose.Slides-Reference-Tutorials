@@ -119,11 +119,12 @@ Genom att bemästra inställningar för sidhuvud och sidfot med Aspose.Slides f�
 Utforska fler funktioner som erbjuds av Aspose.Slides, såsom bildövergångar eller animeringseffekter, för att ytterligare berika dina presentationer.
 
 ## FAQ-sektion
-**Fråga 1:** Hur anpassar jag text för olika delar av min presentation?
-- **A1:** Använd `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`och liknande metoder med specifika parametrar för varje sektion.
 
-**Fråga 2:** Kan jag använda Aspose.Slides utan licens?
-- **A2:** Ja, men med begränsningar. Överväg att börja med en gratis provperiod eller en tillfällig licens.
+**Fråga 1: Hur anpassar jag text för olika delar av min presentation?**  
+Använd `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`och liknande metoder med specifika parametrar för varje sektion.
+
+**Fråga 2: Kan jag använda Aspose.Slides utan licens?**  
+Ja, men med begränsningar. Överväg att börja med en gratis provperiod eller en tillfällig licens.
 
 ## Resurser
 För vidare läsning och verktyg:

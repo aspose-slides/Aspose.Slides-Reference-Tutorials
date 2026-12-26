@@ -106,16 +106,22 @@ pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 ## 結論
 在本指南中，您學習如何使用 Aspose.Slides for .NET 建立複合自訂形狀。透過遵循概述的步驟，您可以根據自己的需求自訂複雜的設計來增強您的簡報。如果您發現本教學有幫助，請深入了解 Aspose.Slides 提供的更多功能 [文件](https://reference。aspose.com/slides/net/).
 ## 常見問題部分
-**Q1：Aspose.Slides 中的複合形狀是什麼？**
-- 複合形狀將多個幾何路徑組合成一個自訂設計。
-**問題2：如何安裝 Aspose.Slides for .NET？**
-- 使用 .NET CLI、套件管理器控制台或 NuGet 套件管理器將套件新增至您的專案。
-**問題3：我可以在商業專案中使用Aspose.Slides嗎？**
-- 是的，但需要有效的許可證。如果想了解其功能，請先從免費試用開始。
-**Q4：創建複合形狀時常見問題有哪些？**
-- 確保路徑定義正確且相容合併；檢查許可錯誤。
-**問題5：如何優化我的 Aspose.Slides 應用程式的效能？**
-- 使用高效的資料處理方法，保持庫更新，並有效地管理記憶體使用情況。
+
+**Aspose.Slides 中的複合形狀是什麼？**  
+複合形狀將多個幾何路徑組合成一個自訂設計。
+
+**如何安裝 Aspose.Slides for .NET？**  
+使用 .NET CLI、套件管理器控制台或 NuGet 套件管理器將套件新增至您的專案。
+
+**我可以在商業專案中使用Aspose.Slides嗎？**  
+是的，但需要有效的許可證。如果想了解其功能，請先從免費試用開始。
+
+**創建複合形狀時常見問題有哪些？**  
+確保路徑定義正確且相容合併；檢查許可錯誤。
+
+**如何優化我的 Aspose.Slides 應用程式的效能？**  
+使用高效的資料處理方法，保持庫更新，並有效地管理記憶體使用情況。
+
 ## 資源
 有關詳細信息，請參閱：
 - **文件**： [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

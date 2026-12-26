@@ -171,20 +171,20 @@ Bạn đã học cách tạo các điểm bullet nhiều cấp trong bài thuy�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Số lượng cấp độ đạn tối đa được hỗ trợ là bao nhiêu?**
-- Aspose.Slides cho phép nhiều cấp độ lồng nhau; tuy nhiên, độ rõ nét trực quan sẽ hướng dẫn bạn sử dụng bao nhiêu cấp độ trong thực tế.
+**Câu hỏi 1: Số lượng cấp độ đạn tối đa được hỗ trợ là bao nhiêu?**  
+Aspose.Slides cho phép nhiều cấp độ lồng nhau; tuy nhiên, độ rõ nét trực quan sẽ hướng dẫn bạn sử dụng bao nhiêu cấp độ trong thực tế.
 
-**Câu hỏi 2: Tôi có thể tùy chỉnh màu sắc và hình dạng của dấu đầu dòng không?**
-- Có, bạn có thể thiết lập cả màu sắc và hình dạng cho dấu đầu dòng bằng nhiều thuộc tính có sẵn trong Aspose.Slides.
+**Câu hỏi 2: Tôi có thể tùy chỉnh màu sắc và hình dạng của dấu đầu dòng không?**  
+Có, bạn có thể thiết lập cả màu sắc và hình dạng cho dấu đầu dòng bằng nhiều thuộc tính có sẵn trong Aspose.Slides.
 
-**Câu hỏi 3: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-- Sử dụng các biện pháp tiết kiệm bộ nhớ như xóa các tài nguyên không sử dụng và cấu trúc mã của bạn để giảm thiểu việc sử dụng tài nguyên.
+**Câu hỏi 3: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Sử dụng các biện pháp tiết kiệm bộ nhớ như xóa các tài nguyên không sử dụng và cấu trúc mã của bạn để giảm thiểu việc sử dụng tài nguyên.
 
-**Câu hỏi 4: Có thể tích hợp Aspose.Slides với các thư viện Python khác không?**
-- Có, bạn có thể kết hợp nó với các thư viện như Pandas để tạo slide dựa trên dữ liệu hoặc Matplotlib để trực quan hóa.
+**Câu hỏi 4: Có thể tích hợp Aspose.Slides với các thư viện Python khác không?**  
+Có, bạn có thể kết hợp nó với các thư viện như Pandas để tạo slide dựa trên dữ liệu hoặc Matplotlib để trực quan hóa.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về các tính năng nâng cao trong Aspose.Slides ở đâu?**
-- Kiểm tra [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/) và khám phá các diễn đàn cộng đồng để biết thêm thông tin chi tiết từ những người dùng khác.
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về các tính năng nâng cao trong Aspose.Slides ở đâu?**  
+Kiểm tra [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/) và khám phá các diễn đàn cộng đồng để biết thêm thông tin chi tiết từ những người dùng khác.
 
 ## Tài nguyên
 

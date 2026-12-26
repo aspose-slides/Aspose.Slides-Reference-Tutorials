@@ -136,20 +136,20 @@ Prêt à donner une nouvelle dimension à vos présentations ? Adoptez cette so
 
 ## Section FAQ
 
-**Q1 : Pourquoi désactiver les ligatures de police dans les exportations HTML ?**
-- **UN**:La désactivation des ligatures garantit la cohérence du texte, ce qui est particulièrement important pour l'image de marque et l'accessibilité.
+**Q1: Pourquoi désactiver les ligatures de police dans les exportations HTML ?**  
+**UN**:La désactivation des ligatures garantit la cohérence du texte, ce qui est particulièrement important pour l'image de marque et l'accessibilité.
 
-**Q2 : Puis-je modifier d’autres paramètres d’exportation à l’aide d’Aspose.Slides ?**
-- **UN**: Oui, `HtmlOptions` propose plusieurs configurations pour personnaliser davantage votre sortie.
+**Q2: Puis-je modifier d’autres paramètres d’exportation à l’aide d’Aspose.Slides ?**  
+**UN**: Oui, `HtmlOptions` propose plusieurs configurations pour personnaliser davantage votre sortie.
 
-**Q3 : L'utilisation d'Aspose.Slides est-elle gratuite ?**
-- **UN**:Une version d'essai est disponible pour les tests, mais l'achat d'une licence est requis pour bénéficier de toutes les fonctionnalités.
+**Q3: L'utilisation d'Aspose.Slides est-elle gratuite ?**  
+**UN**:Une version d'essai est disponible pour les tests, mais l'achat d'une licence est requis pour bénéficier de toutes les fonctionnalités.
 
-**Q4 : Que se passe-t-il si je rencontre des erreurs lors de l'exportation ?**
-- **UN**: Vérifiez les chemins d'accès aux fichiers et assurez-vous d'utiliser la dernière version de la bibliothèque. Consultez [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
+**Q4: Que se passe-t-il si je rencontre des erreurs lors de l'exportation ?**  
+**UN**: Vérifiez les chemins d'accès aux fichiers et assurez-vous d'utiliser la dernière version de la bibliothèque. Consultez [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
 
-**Q5 : Comment puis-je intégrer Aspose.Slides avec d'autres systèmes ?**
-- **UN**:Utilisez son API pour automatiser les exportations dans divers environnements, des applications Web aux utilitaires de bureau.
+**Q5: Comment puis-je intégrer Aspose.Slides avec d'autres systèmes ?**  
+**UN**:Utilisez son API pour automatiser les exportations dans divers environnements, des applications Web aux utilitaires de bureau.
 
 ## Ressources
 

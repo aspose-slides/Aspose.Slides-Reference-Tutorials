@@ -145,20 +145,20 @@ Pronti a provarlo? Immergetevi nella documentazione su [Documentazione di Aspose
 
 ## Sezione FAQ
 
-**D1: Come faccio a installare Aspose.Slides su un sistema Linux?**
-- Utilizza .NET Core, che è multipiattaforma. Segui la stessa procedura descritta sopra per aggiungere il pacchetto.
+**D1: Come faccio a installare Aspose.Slides su un sistema Linux?**  
+Utilizza .NET Core, che è multipiattaforma. Segui la stessa procedura descritta sopra per aggiungere il pacchetto.
 
-**D2: Posso formattare altre forme utilizzando Aspose.Slides?**
-- Sì, è possibile applicare la formattazione a varie forme oltre alle cornici delle immagini utilizzando i metodi Aspose.Slides.
+**D2: Posso formattare altre forme utilizzando Aspose.Slides?**  
+Sì, è possibile applicare la formattazione a varie forme oltre alle cornici delle immagini utilizzando i metodi Aspose.Slides.
 
-**D3: Esiste un modo per automatizzare la creazione di diapositive in blocco?**
-- Assolutamente sì. Utilizza cicli e definisci programmaticamente le proprietà per ogni diapositiva per automatizzare il processo.
+**D3: Esiste un modo per automatizzare la creazione di diapositive in blocco?**  
+Assolutamente sì. Utilizza cicli e definisci programmaticamente le proprietà per ogni diapositiva per automatizzare il processo.
 
-**D4: Cosa succede se il mio file immagine non viene caricato correttamente?**
-- Assicurati che il percorso dell'immagine sia corretto e che il formato del file sia supportato da PowerPoint.
+**D4: Cosa succede se il mio file immagine non viene caricato correttamente?**  
+Assicurati che il percorso dell'immagine sia corretto e che il formato del file sia supportato da PowerPoint.
 
-**D5: Posso applicare diversi angoli di rotazione in modo dinamico in base al contenuto?**
-- Sì, puoi impostare una logica condizionale nel tuo codice per regolare l'angolo di rotazione in base a criteri specifici.
+**D5: Posso applicare diversi angoli di rotazione in modo dinamico in base al contenuto?**  
+Sì, puoi impostare una logica condizionale nel tuo codice per regolare l'angolo di rotazione in base a criteri specifici.
 
 ## Risorse
 Per ulteriori informazioni e supporto:

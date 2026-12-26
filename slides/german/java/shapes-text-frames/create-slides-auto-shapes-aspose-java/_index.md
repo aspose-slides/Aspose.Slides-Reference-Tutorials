@@ -124,16 +124,22 @@ Um Ihren Präsentationserstellungsprozess zu optimieren, beachten Sie die folgen
 ## Abschluss
 Sie haben nun gelernt, wie Sie Aspose.Slides für Java nutzen, um PowerPoint-Präsentationen programmgesteuert zu erstellen und zu formatieren. Diese Anleitung behandelt alles von der Einrichtung Ihrer Umgebung bis zum effizienten Speichern Ihrer Arbeit. Im nächsten Schritt können Sie diese Techniken in Ihren Projekten ausprobieren oder die zusätzlichen Funktionen von Aspose.Slides erkunden.
 ## FAQ-Bereich
-**Frage 1:** Wie füge ich mit Aspose.Slides Bilder zu meinen Folien hinzu?
-- **A:** Verwenden `slide.getShapes().addPictureFrame()` Methode zum Einfügen von Bildern.
-**Frage 2:** Kann ich vorhandene Präsentationen mit Aspose.Slides ändern?
-- **A:** Ja, laden Sie eine vorhandene Präsentation, indem Sie den Dateipfad an den Präsentationskonstruktor übergeben.
-**Frage 3:** Wie wende ich dem Text in einer Folie unterschiedliche Schriftarten und Farben an?
-- **A:** Verwenden `IPortionFormat` um Schrifteinstellungen und Farbeigenschaften anzupassen.
-**Frage 4:** Welche Vorteile bietet die Verwendung von Aspose.Slides gegenüber anderen Bibliotheken?
-- **A:** Es bietet umfangreiche Funktionen, hohe Kompatibilität mit PowerPoint-Formaten und unterstützt nahtlos Java-Umgebungen.
-**F5:** Gibt es Einschränkungen für mit Aspose.Slides erstellte Präsentationen?
-- **A:** Die Haupteinschränkung besteht darin, dass bestimmte komplexe Animationen möglicherweise nicht in allen Szenarien vollständig unterstützt werden.
+
+**Wie füge ich mit Aspose.Slides Bilder zu meinen Folien hinzu?**  
+Verwenden `slide.getShapes().addPictureFrame()` Methode zum Einfügen von Bildern.
+
+**Kann ich vorhandene Präsentationen mit Aspose.Slides ändern?**  
+Ja, laden Sie eine vorhandene Präsentation, indem Sie den Dateipfad an den Präsentationskonstruktor übergeben.
+
+**Wie wende ich dem Text in einer Folie unterschiedliche Schriftarten und Farben an?**  
+Verwenden `IPortionFormat` um Schrifteinstellungen und Farbeigenschaften anzupassen.
+
+**Welche Vorteile bietet die Verwendung von Aspose.Slides gegenüber anderen Bibliotheken?**  
+Es bietet umfangreiche Funktionen, hohe Kompatibilität mit PowerPoint-Formaten und unterstützt nahtlos Java-Umgebungen.
+
+**Gibt es Einschränkungen für mit Aspose.Slides erstellte Präsentationen?**  
+Die Haupteinschränkung besteht darin, dass bestimmte komplexe Animationen möglicherweise nicht in allen Szenarien vollständig unterstützt werden.
+
 ## Ressourcen
 Für ausführlichere Informationen und Unterstützung:
 - **Dokumentation:** [Aspose Slides für Java](https://reference.aspose.com/slides/java/)

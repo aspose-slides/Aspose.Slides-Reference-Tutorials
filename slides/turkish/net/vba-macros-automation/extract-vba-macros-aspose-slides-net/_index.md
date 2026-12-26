@@ -145,20 +145,20 @@ Artık Aspose.Slides for .NET kullanarak VBA makrolarını çıkarma ve yönetme
 
 ## SSS Bölümü
 
-**S1: Sunumlardan VBA makrolarını kaydetmeden çıkarabilir miyim?**
-- **A**: Evet, akışları kullanarak sunumlarla doğrudan bellekte çalışabilirsiniz.
+**S1: Sunumlardan VBA makrolarını kaydetmeden çıkarabilir miyim?**  
+**A**: Evet, akışları kullanarak sunumlarla doğrudan bellekte çalışabilirsiniz.
 
-**S2: Sunumumda VBA modülleri yoksa ne olur?**
-- **A**: Kod, şu andan itibaren işlemeyi atlayacaktır: `pres.VbaProject` boş olurdu.
+**S2: Sunumumda VBA modülleri yoksa ne olur?**  
+**A**: Kod, şu andan itibaren işlemeyi atlayacaktır: `pres.VbaProject` boş olurdu.
 
-**S3: Makro içeren şifrelenmiş PowerPoint dosyalarını nasıl işlerim?**
-- **A**Dosyayı çıkarmadan önce Aspose.Slides'ın şifre çözme özelliklerini kullanarak dosyayı açın.
+**S3: Makro içeren şifrelenmiş PowerPoint dosyalarını nasıl işlerim?**  
+**A**Dosyayı çıkarmadan önce Aspose.Slides'ın şifre çözme özelliklerini kullanarak dosyayı açın.
 
-**S4: Tek seferde çıkarabileceğim makro sayısında bir sınırlama var mı?**
-- **A**: Doğal bir sınır yoktur, ancak çok büyük makro koleksiyonlarında performans değişebilir.
+**S4: Tek seferde çıkarabileceğim makro sayısında bir sınırlama var mı?**  
+**A**: Doğal bir sınır yoktur, ancak çok büyük makro koleksiyonlarında performans değişebilir.
 
-**S5: VBA makrolarını çıkarırken yapılan yaygın hatalar nelerdir?**
-- **A**: Yaygın sorunlar arasında yanlış dosya yolları ve eksik Aspose.Slides referansları yer almaktadır.
+**S5: VBA makrolarını çıkarırken yapılan yaygın hatalar nelerdir?**  
+**A**: Yaygın sorunlar arasında yanlış dosya yolları ve eksik Aspose.Slides referansları yer almaktadır.
 
 ## Kaynaklar
 

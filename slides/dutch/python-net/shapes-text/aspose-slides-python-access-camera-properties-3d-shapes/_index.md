@@ -114,20 +114,20 @@ Klaar om het te proberen? Duik in de onderstaande bronnen of experimenteer met v
 
 ## FAQ-sectie
 
-**V1: Hoe kan ik presentaties zonder 3D-vormen verwerken?**
-- **A**Controleer de vormtypen voordat u de eigenschappen ervan opent. Niet alle vormen hebben een 3D-indeling.
+**V1: Hoe kan ik presentaties zonder 3D-vormen verwerken?**  
+**A**Controleer de vormtypen voordat u de eigenschappen ervan opent. Niet alle vormen hebben een 3D-indeling.
 
-**V2: Kan ik de camera-instellingen programmatisch wijzigen?**
-- **A**: Ja, u kunt nieuwe waarden instellen met behulp van de `set_field` methoden beschikbaar op de `three_d_format` voorwerp.
+**V2: Kan ik de camera-instellingen programmatisch wijzigen?**  
+**A**: Ja, u kunt nieuwe waarden instellen met behulp van de `set_field` methoden beschikbaar op de `three_d_format` voorwerp.
 
-**V3: Is Aspose.Slides voor Python compatibel met andere programmeertalen?**
-- **A**: Hoewel deze tutorial zich richt op Python, is Aspose.Slides ook beschikbaar voor .NET- en Java-omgevingen.
+**V3: Is Aspose.Slides voor Python compatibel met andere programmeertalen?**  
+**A**: Hoewel deze tutorial zich richt op Python, is Aspose.Slides ook beschikbaar voor .NET- en Java-omgevingen.
 
-**V4: Wat moet ik doen als er tijdens de installatie een licentiefout optreedt?**
-- **A**: Zorg ervoor dat uw proefversie of tijdelijke licentiebestand correct in de werkmap is geplaatst en in uw script is geladen.
+**V4: Wat moet ik doen als er tijdens de installatie een licentiefout optreedt?**  
+**A**: Zorg ervoor dat uw proefversie of tijdelijke licentiebestand correct in de werkmap is geplaatst en in uw script is geladen.
 
-**V5: Zijn er beperkingen bij het verkrijgen van toegang tot camera-eigenschappen?**
-- **A**:De toegang tot deze eigenschappen is eenvoudig, maar zorg ervoor dat u uitzonderingen verwerkt wanneer vormen geen 3D-configuratie hebben.
+**V5: Zijn er beperkingen bij het verkrijgen van toegang tot camera-eigenschappen?**  
+**A**:De toegang tot deze eigenschappen is eenvoudig, maar zorg ervoor dat u uitzonderingen verwerkt wanneer vormen geen 3D-configuratie hebben.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/python-net/)

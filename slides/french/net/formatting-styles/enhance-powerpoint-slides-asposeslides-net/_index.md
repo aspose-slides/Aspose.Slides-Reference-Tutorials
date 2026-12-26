@@ -145,20 +145,20 @@ Prêt à l'essayer ? Plongez dans la documentation sur [Documentation Aspose](h
 
 ## Section FAQ
 
-**Q1 : Comment installer Aspose.Slides sur un système Linux ?**
-- Utilisez .NET Core, compatible multiplateforme. Suivez les mêmes étapes que ci-dessus pour ajouter le package.
+**Q1: Comment installer Aspose.Slides sur un système Linux ?**  
+Utilisez .NET Core, compatible multiplateforme. Suivez les mêmes étapes que ci-dessus pour ajouter le package.
 
-**Q2 : Puis-je formater d’autres formes à l’aide d’Aspose.Slides ?**
-- Oui, vous pouvez appliquer une mise en forme à diverses formes au-delà des cadres photo à l'aide des méthodes Aspose.Slides.
+**Q2: Puis-je formater d’autres formes à l’aide d’Aspose.Slides ?**  
+Oui, vous pouvez appliquer une mise en forme à diverses formes au-delà des cadres photo à l'aide des méthodes Aspose.Slides.
 
-**Q3 : Existe-t-il un moyen d’automatiser la création de diapositives en masse ?**
-- Absolument. Utilisez des boucles et définissez par programmation les propriétés de chaque diapositive pour automatiser le processus.
+**Q3: Existe-t-il un moyen d’automatiser la création de diapositives en masse ?**  
+Absolument. Utilisez des boucles et définissez par programmation les propriétés de chaque diapositive pour automatiser le processus.
 
-**Q4 : Que faire si mon fichier image ne se charge pas correctement ?**
-- Assurez-vous que le chemin de votre image est correct et que le format de fichier est pris en charge par PowerPoint.
+**Q4: Que faire si mon fichier image ne se charge pas correctement ?**  
+Assurez-vous que le chemin de votre image est correct et que le format de fichier est pris en charge par PowerPoint.
 
-**Q5 : Puis-je appliquer différents angles de rotation de manière dynamique en fonction du contenu ?**
-- Oui, vous pouvez définir une logique conditionnelle dans votre code pour ajuster l'angle de rotation en fonction de critères spécifiques.
+**Q5: Puis-je appliquer différents angles de rotation de manière dynamique en fonction du contenu ?**  
+Oui, vous pouvez définir une logique conditionnelle dans votre code pour ajuster l'angle de rotation en fonction de critères spécifiques.
 
 ## Ressources
 Pour plus d’informations et de soutien :

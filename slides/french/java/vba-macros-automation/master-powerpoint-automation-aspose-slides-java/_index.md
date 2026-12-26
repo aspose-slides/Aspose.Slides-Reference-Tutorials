@@ -213,17 +213,17 @@ Essayez d'appliquer ces techniques dans un projet réel ou explorez des fonction
 
 ## Section FAQ
 
-**Q1 :** Comment gérer les exceptions avec Aspose.Slides ?
-- **UN:** Utilisez des blocs try-catch pour gérer les exceptions d’exécution pendant le traitement de la présentation.
+**Q1: Comment gérer les exceptions avec Aspose.Slides ?**  
+Utilisez des blocs try-catch pour gérer les exceptions d’exécution pendant le traitement de la présentation.
 
-**Q2 :** Puis-je modifier des fichiers PowerPoint sans Microsoft Office installé ?
-- **UN:** Oui, Aspose.Slides fonctionne indépendamment des installations de Microsoft Office.
+**Q2: Puis-je modifier des fichiers PowerPoint sans Microsoft Office installé ?**  
+Oui, Aspose.Slides fonctionne indépendamment des installations de Microsoft Office.
 
-**Q3 :** Quelle est la configuration système requise pour utiliser Aspose.Slides Java ?
-- **UN:** Un JDK compatible et une configuration Maven ou Gradle dans votre environnement de projet sont requis.
+**Q3: Quelle est la configuration système requise pour utiliser Aspose.Slides Java ?**  
+Un JDK compatible et une configuration Maven ou Gradle dans votre environnement de projet sont requis.
 
-**Q4 :** Comment ajouter du texte aux formes dans ma présentation ?
-- **UN:** Utiliser `getTextFrame().setText()` sur l'objet de forme pour modifier son contenu textuel.
+**Q4: Comment ajouter du texte aux formes dans ma présentation ?**  
+Utiliser `getTextFrame().setText()` sur l'objet de forme pour modifier son contenu textuel.
 
-**Q5 :** Est-il possible d'automatiser les transitions de diapositives avec Aspose.Slides Java ?
-- **UN:** Oui, vous pouvez définir et automatiser les transitions de diapositives par programmation à l'aide des fonctionnalités d'Aspose.Slides.
+**Q5: Est-il possible d'automatiser les transitions de diapositives avec Aspose.Slides Java ?**  
+Oui, vous pouvez définir et automatiser les transitions de diapositives par programmation à l'aide des fonctionnalités d'Aspose.Slides.

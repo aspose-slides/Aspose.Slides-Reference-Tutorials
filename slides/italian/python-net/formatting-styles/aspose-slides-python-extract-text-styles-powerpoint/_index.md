@@ -129,20 +129,21 @@ Congratulazioni! Hai imparato con successo come estrarre informazioni sullo stil
 Pronti a provarlo? Implementate la soluzione nel vostro prossimo progetto e sperimentate una gestione semplificata delle presentazioni!
 
 ## Sezione FAQ
-**D1: Posso estrarre lo stile del testo da diapositive diverse dalla prima?**
-- Sì, regola l'indice della diapositiva in `pres.slides[0]` per selezionare una diapositiva diversa.
 
-**D2: Come posso gestire le presentazioni senza forme in una diapositiva?**
-- Includi controlli prima di accedere alle forme per evitare errori se una diapositiva non ne ha.
+**D1: Posso estrarre lo stile del testo da diapositive diverse dalla prima?**  
+Sì, regola l'indice della diapositiva in `pres.slides[0]` per selezionare una diapositiva diversa.
 
-**D3: Cosa succede se il formato della mia presentazione non è supportato?**
-- Aspose.Slides supporta vari formati; assicurati che il tuo file sia conforme a questi standard.
+**D2: Come posso gestire le presentazioni senza forme in una diapositiva?**  
+Includi controlli prima di accedere alle forme per evitare errori se una diapositiva non ne ha.
 
-**D4: È possibile automatizzare l'estrazione dello stile del testo per più file?**
-- Sì, implementa l'elaborazione batch in un ciclo per gestire in modo efficiente più presentazioni.
+**D3: Cosa succede se il formato della mia presentazione non è supportato?**  
+Aspose.Slides supporta vari formati; assicurati che il tuo file sia conforme a questi standard.
 
-**D5: Ci sono limitazioni al numero di diapositive o stili che posso elaborare?**
-- Non ci sono limiti specifici, ma le prestazioni dipendono dalle risorse del sistema e dalla complessità della presentazione.
+**D4: È possibile automatizzare l'estrazione dello stile del testo per più file?**  
+Sì, implementa l'elaborazione batch in un ciclo per gestire in modo efficiente più presentazioni.
+
+**D5: Ci sono limitazioni al numero di diapositive o stili che posso elaborare?**  
+Non ci sono limiti specifici, ma le prestazioni dipendono dalle risorse del sistema e dalla complessità della presentazione.
 
 ## Risorse
 Per informazioni più dettagliate e risorse aggiuntive:

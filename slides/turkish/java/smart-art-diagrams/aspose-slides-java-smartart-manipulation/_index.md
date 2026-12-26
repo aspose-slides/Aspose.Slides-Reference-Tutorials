@@ -178,20 +178,21 @@ try {
 Bu eğitimde, sunumlarınıza SmartArt grafikleri eklemek ve düzenlemek için Aspose.Slides for Java'yı nasıl kullanacağınızı öğrendiniz. Bu adımları izleyerek slaytlarınızın görsel çekiciliğini zahmetsizce artırabilirsiniz. Aspose.Slides özelliklerini daha fazla keşfetmek için kapsamlı belgelerine göz atın veya gelişmiş özelleştirme seçeneklerini deneyin.
 
 ## SSS Bölümü
-**S1: Aspose.Slides'ı lisans olmadan kullanabilir miyim?**
-- A: Evet, ancak bazı sınırlamalarla değerlendirme modunda çalışır. Sınırsız erişim için geçici veya tam lisans edinin.
 
-**S2: SmartArt düzenlerini nasıl daha fazla özelleştirebilirim?**
-- A: SmartArt grafiklerinizi kişiselleştirmek için ek düzen türlerini ve düğüm özelliklerini keşfedin.
+**S1: Aspose.Slides'ı lisans olmadan kullanabilir miyim?**  
+Evet, ancak bazı sınırlamalarla değerlendirme modunda çalışır. Sınırsız erişim için geçici veya tam lisans edinin.
 
-**S3: Sunum dosyam kaydettikten sonra bozulursa ne olur?**
-- A: Kaydetme yolunun geçerli olduğundan ve uygun yazma izinlerine sahip olduğunuzdan emin olun. Büyük dosyaları işliyorsanız Java bellek ayarlarını kontrol edin.
+**S2: SmartArt düzenlerini nasıl daha fazla özelleştirebilirim?**  
+SmartArt grafiklerinizi kişiselleştirmek için ek düzen türlerini ve düğüm özelliklerini keşfedin.
 
-**S4: Aspose.Slides'ı diğer Java kütüphaneleriyle entegre edebilir miyim?**
-- C: Evet, gelişmiş işlevsellik için diğer Java çerçeveleriyle sorunsuz bir şekilde birleştirilebilir.
+**S3: Sunum dosyam kaydettikten sonra bozulursa ne olur?**  
+Kaydetme yolunun geçerli olduğundan ve uygun yazma izinlerine sahip olduğunuzdan emin olun. Büyük dosyaları işliyorsanız Java bellek ayarlarını kontrol edin.
 
-**S5: SmartArt düzenlemesi sırasında oluşan hataları nasıl çözerim?**
-- A: Sorun giderme için istisnaları yönetmek ve hataları günlüğe kaydetmek için try-catch bloklarını kullanın.
+**S4: Aspose.Slides'ı diğer Java kütüphaneleriyle entegre edebilir miyim?**  
+Evet, gelişmiş işlevsellik için diğer Java çerçeveleriyle sorunsuz bir şekilde birleştirilebilir.
+
+**S5: SmartArt düzenlemesi sırasında oluşan hataları nasıl çözerim?**  
+Sorun giderme için istisnaları yönetmek ve hataları günlüğe kaydetmek için try-catch bloklarını kullanın.
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)

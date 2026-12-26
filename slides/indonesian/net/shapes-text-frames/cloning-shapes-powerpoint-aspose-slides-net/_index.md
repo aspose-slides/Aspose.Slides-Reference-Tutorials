@@ -162,20 +162,20 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Slides, pelajari fitur yang leb
 
 ## Bagian FAQ
 
-**Q1: Apa persyaratan versi minimum untuk Aspose.Slides?**
-- A: Pastikan Anda memiliki setidaknya rilis stabil terbaru yang kompatibel dengan kerangka kerja .NET Anda.
+**Q1: Apa persyaratan versi minimum untuk Aspose.Slides?**  
+Pastikan Anda memiliki setidaknya rilis stabil terbaru yang kompatibel dengan kerangka kerja .NET Anda.
 
-**Q2: Dapatkah saya mengkloning bentuk antara presentasi yang berbeda?**
-- A: Ya, Anda dapat membuka presentasi lain dan mentransfer bentuk dengan cara yang sama.
+**Q2: Dapatkah saya mengkloning bentuk antara presentasi yang berbeda?**  
+Ya, Anda dapat membuka presentasi lain dan mentransfer bentuk dengan cara yang sama.
 
-**Q3: Apakah ada cara untuk mengkloning semua bentuk dari satu slide ke slide lain secara massal?**
-- A: Ulangi melalui koleksi bentuk sumber dan gunakan `AddClone` untuk setiap item.
+**Q3: Apakah ada cara untuk mengkloning semua bentuk dari satu slide ke slide lain secara massal?**  
+Ulangi melalui koleksi bentuk sumber dan gunakan `AddClone` untuk setiap item.
 
-**Q4: Bagaimana cara menangani properti bentuk yang kompleks selama kloning?**
-- A: Pastikan Anda memperhitungkan atribut atau efek khusus pada bentuk Anda sebelum mengkloning.
+**Q4: Bagaimana cara menangani properti bentuk yang kompleks selama kloning?**  
+Pastikan Anda memperhitungkan atribut atau efek khusus pada bentuk Anda sebelum mengkloning.
 
-**Q5: Apakah ada biaya lisensi yang perlu dipertimbangkan dengan Aspose.Slides?**
-- A: Meskipun uji coba gratis tersedia, penggunaan komersial mengharuskan pembelian lisensi.
+**Q5: Apakah ada biaya lisensi yang perlu dipertimbangkan dengan Aspose.Slides?**  
+Meskipun uji coba gratis tersedia, penggunaan komersial mengharuskan pembelian lisensi.
 
 ## Sumber daya
 

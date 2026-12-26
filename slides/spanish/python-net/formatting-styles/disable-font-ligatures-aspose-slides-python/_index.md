@@ -136,20 +136,20 @@ Explore otras funciones de Aspose.Slides como transiciones de diapositivas o ani
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Por qué deshabilitar las ligaduras de fuentes en las exportaciones HTML?**
-- **A**:Deshabilitar las ligaduras garantiza la coherencia del texto, lo cual es especialmente importante para la marca y la accesibilidad.
+**¿Por qué deshabilitar las ligaduras de fuentes en las exportaciones HTML?**  
+**A**:Deshabilitar las ligaduras garantiza la coherencia del texto, lo cual es especialmente importante para la marca y la accesibilidad.
 
-**P2: ¿Puedo cambiar otras configuraciones de exportación usando Aspose.Slides?**
-- **A**: Sí, `HtmlOptions` Ofrece múltiples configuraciones para personalizar aún más su salida.
+**¿Puedo cambiar otras configuraciones de exportación usando Aspose.Slides?**  
+**A**: Sí, `HtmlOptions` Ofrece múltiples configuraciones para personalizar aún más su salida.
 
-**P3: ¿Aspose.Slides es de uso gratuito?**
-- **A**Hay una versión de prueba disponible para realizar pruebas, pero se requiere la compra de una licencia para acceder a todas las funciones.
+**¿Aspose.Slides es de uso gratuito?**  
+**A**Hay una versión de prueba disponible para realizar pruebas, pero se requiere la compra de una licencia para acceder a todas las funciones.
 
-**P4: ¿Qué pasa si encuentro errores durante la exportación?**
-- **A**Verifique las rutas de los archivos y asegúrese de usar la última versión de la biblioteca. Consulte [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
+**¿Qué pasa si encuentro errores durante la exportación?**  
+**A**Verifique las rutas de los archivos y asegúrese de usar la última versión de la biblioteca. Consulte [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
 
-**Q5: ¿Cómo puedo integrar Aspose.Slides con otros sistemas?**
-- **A**:Utilice su API para automatizar las exportaciones en diversos entornos, desde aplicaciones web hasta utilidades de escritorio.
+**¿Cómo puedo integrar Aspose.Slides con otros sistemas?**  
+**A**:Utilice su API para automatizar las exportaciones en diversos entornos, desde aplicaciones web hasta utilidades de escritorio.
 
 ## Recursos
 

@@ -171,20 +171,20 @@ Python için Aspose.Slides kullanarak bir sunumda çok seviyeli madde işaretler
 
 ## SSS Bölümü
 
-**S1: Desteklenen maksimum madde işareti seviyesi sayısı nedir?**
-- Aspose.Slides çeşitli iç içe yerleştirme seviyelerine izin verir; ancak görsel netlik, pratikte kaç tane kullanacağınıza rehberlik etmelidir.
+**S1: Desteklenen maksimum madde işareti seviyesi sayısı nedir?**  
+Aspose.Slides çeşitli iç içe yerleştirme seviyelerine izin verir; ancak görsel netlik, pratikte kaç tane kullanacağınıza rehberlik etmelidir.
 
-**S2: Madde işaretlerinin renklerini ve şekillerini özelleştirebilir miyim?**
-- Evet, Aspose.Slides'ta bulunan çeşitli özellikleri kullanarak madde işaretlerinin hem rengini hem de şeklini ayarlayabilirsiniz.
+**S2: Madde işaretlerinin renklerini ve şekillerini özelleştirebilir miyim?**  
+Evet, Aspose.Slides'ta bulunan çeşitli özellikleri kullanarak madde işaretlerinin hem rengini hem de şeklini ayarlayabilirsiniz.
 
-**S3: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-- Kullanılmayan kaynakları temizlemek ve kaynak kullanımını en aza indirecek şekilde kodunuzu yapılandırmak gibi belleği verimli kullanan uygulamaları kullanın.
+**S3: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Kullanılmayan kaynakları temizlemek ve kaynak kullanımını en aza indirecek şekilde kodunuzu yapılandırmak gibi belleği verimli kullanan uygulamaları kullanın.
 
-**S4: Aspose.Slides'ı diğer Python kütüphaneleriyle entegre etmek mümkün mü?**
-- Evet, veri odaklı slayt üretimi için Pandas gibi kütüphanelerle veya görselleştirmeler için Matplotlib gibi kütüphanelerle birleştirebilirsiniz.
+**S4: Aspose.Slides'ı diğer Python kütüphaneleriyle entegre etmek mümkün mü?**  
+Evet, veri odaklı slayt üretimi için Pandas gibi kütüphanelerle veya görselleştirmeler için Matplotlib gibi kütüphanelerle birleştirebilirsiniz.
 
-**S5: Aspose.Slides'ın gelişmiş özelliklerine ilişkin daha fazla örneği nerede bulabilirim?**
-- Kontrol et [Aspose.Slides belgeleri](https://reference.aspose.com/slides/python-net/) ve diğer kullanıcıların görüşlerini öğrenmek için topluluk forumlarını keşfedin.
+**S5: Aspose.Slides'ın gelişmiş özelliklerine ilişkin daha fazla örneği nerede bulabilirim?**  
+Kontrol et [Aspose.Slides belgeleri](https://reference.aspose.com/slides/python-net/) ve diğer kullanıcıların görüşlerini öğrenmek için topluluk forumlarını keşfedin.
 
 ## Kaynaklar
 

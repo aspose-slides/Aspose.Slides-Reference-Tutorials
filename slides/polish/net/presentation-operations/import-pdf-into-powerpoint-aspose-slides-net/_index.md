@@ -155,20 +155,20 @@ Aby uzyskać dalsze informacje, rozważ eksperymentowanie z innymi funkcjami ofe
 
 ## Sekcja FAQ
 
-1. **Które wersje Aspose.Slides dla .NET są zgodne z moim środowiskiem?**
-   - Zalecana jest najnowsza wersja, ale sprawdź uwagi dotyczące zgodności w [dokumentacja](https://reference.aspose.com/slides/net/).
+**Które wersje Aspose.Slides dla .NET są zgodne z moim środowiskiem?**  
+Zalecana jest najnowsza wersja, ale sprawdź uwagi dotyczące zgodności w [dokumentacja](https://reference.aspose.com/slides/net/).
 
-2. **Czy mogę dostosować slajdy zaimportowane z pliku PDF?**
-   - Tak, po zaimportowaniu możesz modyfikować każdy slajd według potrzeb, korzystając z funkcji Aspose.Slides.
+**Czy mogę dostosować slajdy zaimportowane z pliku PDF?**  
+Tak, po zaimportowaniu możesz modyfikować każdy slajd według potrzeb, korzystając z funkcji Aspose.Slides.
 
-3. **Czy liczba stron, które mogę zaimportować jednocześnie, jest ograniczona?**
-   - Chociaż nie ma wyraźnych ograniczeń, wydajność może się różnić w zależności od zasobów systemowych i złożoności pliku PDF.
+**Czy liczba stron, które mogę zaimportować jednocześnie, jest ograniczona?**  
+Chociaż nie ma wyraźnych ograniczeń, wydajność może się różnić w zależności od zasobów systemowych i złożoności pliku PDF.
 
-4. **Jak rozwiązywać problemy występujące podczas konwersji?**
-   - Przejrzyj komunikaty o błędach w poszukiwaniu wskazówek i upewnij się, że wszystkie ścieżki i zależności są poprawnie skonfigurowane.
+**Jak rozwiązywać problemy występujące podczas konwersji?**  
+Przejrzyj komunikaty o błędach w poszukiwaniu wskazówek i upewnij się, że wszystkie ścieżki i zależności są poprawnie skonfigurowane.
 
-5. **Czy Aspose.Slides można używać w środowisku chmurowym?**
-   - Tak, można ją zintegrować z różnymi usługami w chmurze, tworząc skalowalne aplikacje.
+**Czy Aspose.Slides można używać w środowisku chmurowym?**  
+Tak, można ją zintegrować z różnymi usługami w chmurze, tworząc skalowalne aplikacje.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET API Referencyjny](https://reference.aspose.com/slides/net/)

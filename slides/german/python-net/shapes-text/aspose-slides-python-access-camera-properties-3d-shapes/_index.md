@@ -114,20 +114,20 @@ Bereit, es auszuprobieren? Tauchen Sie ein in die unten stehenden Ressourcen ode
 
 ## FAQ-Bereich
 
-**F1: Wie gehe ich mit Präsentationen ohne 3D-Formen um?**
-- **A**: Überprüfen Sie die Formtypen, bevor Sie auf ihre Eigenschaften zugreifen. Nicht alle Formen verfügen über 3D-Formate.
+**F1: Wie gehe ich mit Präsentationen ohne 3D-Formen um?**  
+**A**: Überprüfen Sie die Formtypen, bevor Sie auf ihre Eigenschaften zugreifen. Nicht alle Formen verfügen über 3D-Formate.
 
-**F2: Kann ich die Kameraeinstellungen programmgesteuert ändern?**
-- **A**: Ja, Sie können neue Werte festlegen mit dem `set_field` Methoden verfügbar auf der `three_d_format` Objekt.
+**F2: Kann ich die Kameraeinstellungen programmgesteuert ändern?**  
+**A**: Ja, Sie können neue Werte festlegen mit dem `set_field` Methoden verfügbar auf der `three_d_format` Objekt.
 
-**F3: Ist Aspose.Slides für Python mit anderen Programmiersprachen kompatibel?**
-- **A**: Während sich dieses Tutorial auf Python konzentriert, ist Aspose.Slides auch für .NET- und Java-Umgebungen verfügbar.
+**F3: Ist Aspose.Slides für Python mit anderen Programmiersprachen kompatibel?**  
+**A**: Während sich dieses Tutorial auf Python konzentriert, ist Aspose.Slides auch für .NET- und Java-Umgebungen verfügbar.
 
-**F4: Was passiert, wenn während der Einrichtung ein Lizenzfehler auftritt?**
-- **A**: Stellen Sie sicher, dass Ihre Test- oder temporäre Lizenzdatei korrekt im Arbeitsverzeichnis abgelegt und in Ihr Skript geladen wird.
+**F4: Was passiert, wenn während der Einrichtung ein Lizenzfehler auftritt?**  
+**A**: Stellen Sie sicher, dass Ihre Test- oder temporäre Lizenzdatei korrekt im Arbeitsverzeichnis abgelegt und in Ihr Skript geladen wird.
 
-**F5: Gibt es Einschränkungen beim Zugriff auf Kameraeigenschaften?**
-- **A**: Der Zugriff auf diese Eigenschaften ist unkompliziert, stellen Sie jedoch sicher, dass Sie Ausnahmen behandeln, wenn Formen keine 3D-Konfigurationen haben.
+**F5: Gibt es Einschränkungen beim Zugriff auf Kameraeigenschaften?**  
+**A**: Der Zugriff auf diese Eigenschaften ist unkompliziert, stellen Sie jedoch sicher, dass Sie Ausnahmen behandeln, wenn Formen keine 3D-Konfigurationen haben.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

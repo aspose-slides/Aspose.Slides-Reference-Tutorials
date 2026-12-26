@@ -145,20 +145,20 @@ Agora você domina a extração e o gerenciamento de macros VBA usando o Aspose.
 
 ## Seção de perguntas frequentes
 
-**P1: Posso extrair macros VBA de apresentações sem salvá-las?**
-- **UM**:Sim, você pode trabalhar com apresentações diretamente na memória usando fluxos.
+**Posso extrair macros VBA de apresentações sem salvá-las?**  
+**UM**:Sim, você pode trabalhar com apresentações diretamente na memória usando fluxos.
 
-**P2: E se minha apresentação não tiver nenhum módulo VBA?**
-- **UM**: O código simplesmente pulará o processamento, pois `pres.VbaProject` seria nulo.
+**E se minha apresentação não tiver nenhum módulo VBA?**  
+**UM**: O código simplesmente pulará o processamento, pois `pres.VbaProject` seria nulo.
 
-**T3: Como lidar com arquivos criptografados do PowerPoint contendo macros?**
-- **UM**Use os recursos de descriptografia do Aspose.Slides para desbloquear o arquivo antes da extração.
+**Como lidar com arquivos criptografados do PowerPoint contendo macros?**  
+**UM**Use os recursos de descriptografia do Aspose.Slides para desbloquear o arquivo antes da extração.
 
-**P4: Existe um limite para o número de macros que posso extrair de uma só vez?**
-- **UM**: Não há limite inerente, mas o desempenho pode variar com coleções de macros muito grandes.
+**Existe um limite para o número de macros que posso extrair de uma só vez?**  
+**UM**: Não há limite inerente, mas o desempenho pode variar com coleções de macros muito grandes.
 
-**P5: Quais são alguns erros comuns ao extrair macros VBA?**
-- **UM**: Problemas comuns incluem caminhos de arquivo incorretos e referências Aspose.Slides ausentes.
+**Quais são alguns erros comuns ao extrair macros VBA?**  
+**UM**: Problemas comuns incluem caminhos de arquivo incorretos e referências Aspose.Slides ausentes.
 
 ## Recursos
 

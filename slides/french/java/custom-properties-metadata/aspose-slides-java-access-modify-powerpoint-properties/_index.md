@@ -150,20 +150,21 @@ Dans ce tutoriel, nous avons exploré comment accéder aux propriétés personna
 Les prochaines étapes incluent l'exploration de fonctionnalités plus avancées d'Aspose.Slides ou leur intégration dans des applications plus vastes. Pourquoi ne pas essayer d'implémenter cette solution dans votre prochain projet ?
 
 ## Section FAQ
-**Q1 : Que sont les propriétés personnalisées dans PowerPoint ?**
-- A1 : Les propriétés personnalisées vous permettent de stocker des métadonnées supplémentaires dans une présentation, qui peuvent être utilisées pour diverses tâches d’automatisation et de gestion des données.
 
-**Q2 : Comment installer Aspose.Slides pour Java à l'aide de Maven ?**
-- A2 : Ajoutez la dépendance à votre `pom.xml` comme indiqué dans la section de configuration de ce tutoriel.
+**Q1: Que sont les propriétés personnalisées dans PowerPoint ?**  
+Les propriétés personnalisées vous permettent de stocker des métadonnées supplémentaires dans une présentation, qui peuvent être utilisées pour diverses tâches d’automatisation et de gestion des données.
 
-**Q3 : Puis-je également modifier les propriétés intégrées ?**
-- A3 : Oui, vous pouvez accéder et modifier les propriétés intégrées telles que l’auteur ou le titre en utilisant des méthodes similaires.
+**Q2: Comment installer Aspose.Slides pour Java à l'aide de Maven ?**  
+Ajoutez la dépendance à votre `pom.xml` comme indiqué dans la section de configuration de ce tutoriel.
 
-**Q4 : Que faire si ma présentation n’a pas de propriétés personnalisées ?**
-- A4 : Vous pouvez en ajouter de nouveaux en définissant des valeurs pour des noms de propriétés inexistants, ce qui les créera automatiquement.
+**Q3: Puis-je également modifier les propriétés intégrées ?**  
+Oui, vous pouvez accéder et modifier les propriétés intégrées telles que l’auteur ou le titre en utilisant des méthodes similaires.
 
-**Q5 : Existe-t-il des limites quant au nombre de propriétés personnalisées que je peux définir ?**
-- A5 : Bien qu’Aspose.Slides prenne en charge un nombre important de propriétés personnalisées, assurez-vous toujours de gérer efficacement les ressources pour éviter les problèmes de performances.
+**Q4: Que faire si ma présentation n’a pas de propriétés personnalisées ?**  
+Vous pouvez en ajouter de nouveaux en définissant des valeurs pour des noms de propriétés inexistants, ce qui les créera automatiquement.
+
+**Q5: Existe-t-il des limites quant au nombre de propriétés personnalisées que je peux définir ?**  
+Bien qu’Aspose.Slides prenne en charge un nombre important de propriétés personnalisées, assurez-vous toujours de gérer efficacement les ressources pour éviter les problèmes de performances.
 
 ## Ressources
 Pour une exploration et un soutien plus approfondis :

@@ -155,20 +155,20 @@ Für weitere Informationen können Sie mit anderen Funktionen von Aspose.Slides 
 
 ## FAQ-Bereich
 
-1. **Welche Versionen von Aspose.Slides für .NET sind mit meiner Umgebung kompatibel?**
-   - Die neueste Version wird empfohlen, beachten Sie jedoch die Kompatibilitätshinweise im [Dokumentation](https://reference.aspose.com/slides/net/).
+**Welche Versionen von Aspose.Slides für .NET sind mit meiner Umgebung kompatibel?**  
+Die neueste Version wird empfohlen, beachten Sie jedoch die Kompatibilitätshinweise im [Dokumentation](https://reference.aspose.com/slides/net/).
 
-2. **Kann ich aus einer PDF-Datei importierte Folien anpassen?**
-   - Ja, nach dem Importieren können Sie jede Folie nach Bedarf mithilfe der Aspose.Slides-Funktionen ändern.
+**Kann ich aus einer PDF-Datei importierte Folien anpassen?**  
+Ja, nach dem Importieren können Sie jede Folie nach Bedarf mithilfe der Aspose.Slides-Funktionen ändern.
 
-3. **Gibt es eine Begrenzung für die Anzahl der Seiten, die ich gleichzeitig importieren kann?**
-   - Obwohl nicht ausdrücklich beschränkt, kann die Leistung je nach Systemressourcen und PDF-Komplexität variieren.
+**Gibt es eine Begrenzung für die Anzahl der Seiten, die ich gleichzeitig importieren kann?**  
+Obwohl nicht ausdrücklich beschränkt, kann die Leistung je nach Systemressourcen und PDF-Komplexität variieren.
 
-4. **Wie behebe ich Fehler während der Konvertierung?**
-   - Überprüfen Sie die Fehlermeldungen auf Hinweise und stellen Sie sicher, dass alle Pfade und Abhängigkeiten richtig konfiguriert sind.
+**Wie behebe ich Fehler während der Konvertierung?**  
+Überprüfen Sie die Fehlermeldungen auf Hinweise und stellen Sie sicher, dass alle Pfade und Abhängigkeiten richtig konfiguriert sind.
 
-5. **Kann Aspose.Slides in einer Cloud-Umgebung verwendet werden?**
-   - Ja, es kann für skalierbare Anwendungen in verschiedene Cloud-Dienste integriert werden.
+**Kann Aspose.Slides in einer Cloud-Umgebung verwendet werden?**  
+Ja, es kann für skalierbare Anwendungen in verschiedene Cloud-Dienste integriert werden.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides .NET API-Referenz](https://reference.aspose.com/slides/net/)

@@ -129,20 +129,21 @@ Grattis! Du har framgångsrikt lärt dig att extrahera textinformation från Pow
 Redo att testa det? Implementera lösningen i ditt nästa projekt och upplev effektiviserad presentationshantering!
 
 ## FAQ-sektion
-**F1: Kan jag extrahera textstilar från andra bilder än den första?**
-- Ja, justera bildindexet i `pres.slides[0]` för att rikta in sig på en annan bild.
 
-**F2: Hur hanterar jag presentationer utan former på en bild?**
-- Inkludera kontroller innan du öppnar former för att undvika fel om en bild inte har några.
+**F1: Kan jag extrahera textstilar från andra bilder än den första?**  
+Ja, justera bildindexet i `pres.slides[0]` för att rikta in sig på en annan bild.
 
-**F3: Vad händer om mitt presentationsformat inte stöds?**
-- Aspose.Slides stöder olika format; se till att din fil uppfyller dessa standarder.
+**F2: Hur hanterar jag presentationer utan former på en bild?**  
+Inkludera kontroller innan du öppnar former för att undvika fel om en bild inte har några.
 
-**F4: Kan extrahering av textstilar automatiseras för flera filer?**
-- Ja, implementera batchbearbetning i en loop för att hantera flera presentationer effektivt.
+**F3: Vad händer om mitt presentationsformat inte stöds?**  
+Aspose.Slides stöder olika format; se till att din fil uppfyller dessa standarder.
 
-**F5: Finns det några begränsningar för antalet bilder eller format jag kan bearbeta?**
-- Det finns inga specifika gränser, men prestandan beror på systemresurser och presentationens komplexitet.
+**F4: Kan extrahering av textstilar automatiseras för flera filer?**  
+Ja, implementera batchbearbetning i en loop för att hantera flera presentationer effektivt.
+
+**F5: Finns det några begränsningar för antalet bilder eller format jag kan bearbeta?**  
+Det finns inga specifika gränser, men prestandan beror på systemresurser och presentationens komplexitet.
 
 ## Resurser
 För mer detaljerad information och ytterligare resurser:

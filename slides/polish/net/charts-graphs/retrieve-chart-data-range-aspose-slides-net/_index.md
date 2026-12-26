@@ -121,20 +121,20 @@ W tym samouczku zbadano pobieranie zakresów danych wykresu za pomocą Aspose.Sl
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jakie są wymagania systemowe dla korzystania z Aspose.Slides .NET?
-- **A:** Wymagane jest zgodne środowisko .NET i podstawowa znajomość programowania w języku C#.
+**Pytanie 1: Jakie są wymagania systemowe dla korzystania z Aspose.Slides .NET?**  
+Wymagane jest zgodne środowisko .NET i podstawowa znajomość programowania w języku C#.
 
-**Pytanie 2:** Jak obsługiwać duże zbiory danych na wykresach bez pogorszenia wydajności?
-- **A:** Stosuj wydajne struktury danych i zarządzaj pamięcią, szybko usuwając obiekty.
+**Pytanie 2: Jak obsługiwać duże zbiory danych na wykresach bez pogorszenia wydajności?**  
+Stosuj wydajne struktury danych i zarządzaj pamięcią, szybko usuwając obiekty.
 
-**Pytanie 3:** Czy Aspose.Slides może współpracować z prezentacjami zawierającymi wiele typów wykresów?
-- **A:** Tak, obsługuje różne typy wykresów. Upewnij się, że używasz prawidłowego `ChartType` podczas dodawania wykresów.
+**Pytanie 3: Czy Aspose.Slides może współpracować z prezentacjami zawierającymi wiele typów wykresów?**  
+Tak, obsługuje różne typy wykresów. Upewnij się, że używasz prawidłowego `ChartType` podczas dodawania wykresów.
 
-**Pytanie 4:** Co zrobić, jeśli podczas pobierania zakresów danych wystąpią błędy?
-- **A:** Sprawdź, czy wykres został poprawnie wypełniony i znajduje się na slajdzie.
+**Pytanie 4: Co zrobić, jeśli podczas pobierania zakresów danych wystąpią błędy?**  
+Sprawdź, czy wykres został poprawnie wypełniony i znajduje się na slajdzie.
 
-**Pytanie 5:** Jak programowo aktualizować dane wykresu?
-- **A:** Użyj metod Aspose.Slides, aby manipulować obiektami danych wykresu bezpośrednio w kodzie.
+**Pytanie 5: Jak programowo aktualizować dane wykresu?**  
+Użyj metod Aspose.Slides, aby manipulować obiektami danych wykresu bezpośrednio w kodzie.
 
 ## Zasoby
 

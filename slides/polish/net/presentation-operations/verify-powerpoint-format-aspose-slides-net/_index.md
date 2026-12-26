@@ -140,20 +140,20 @@ Rozważ zapoznanie się z innymi funkcjami Aspose.Slides, takimi jak edycja i ko
 
 ## Sekcja FAQ
 
-**1. Jaka jest główna korzyść weryfikacji formatu prezentacji bez ładowania?**
-- Zmniejsza wykorzystanie zasobów, eliminując potrzebę ładowania całych plików, dzięki czemu proces jest szybszy i bardziej wydajny.
+**1. Jaka jest główna korzyść weryfikacji formatu prezentacji bez ładowania?**  
+Zmniejsza wykorzystanie zasobów, eliminując potrzebę ładowania całych plików, dzięki czemu proces jest szybszy i bardziej wydajny.
 
-**2. Czy mogę sprawdzić inne formaty niż PPTX za pomocą Aspose.Slides?**
-- Tak, Aspose.Slides obsługuje wiele formatów, w tym PPT, PPS, ODP itp.
+**2. Czy mogę sprawdzić inne formaty niż PPTX za pomocą Aspose.Slides?**  
+Tak, Aspose.Slides obsługuje wiele formatów, w tym PPT, PPS, ODP itp.
 
-**3. Jak postępować z nieobsługiwanymi formatami plików?**
-- Jeśli `GetPresentationInfo` zwraca `LoadFormat.Unknown`, plik nie jest w rozpoznawalnym formacie.
+**3. Jak postępować z nieobsługiwanymi formatami plików?**  
+Jeśli `GetPresentationInfo` zwraca `LoadFormat.Unknown`, plik nie jest w rozpoznawalnym formacie.
 
-**4. Czy Aspose.Slides .NET jest kompatybilny ze wszystkimi wersjami .NET Core i Framework?**
-- Tak, obsługiwane są różne wersje, jednak zawsze należy sprawdzić kompatybilność konkretnych funkcji, z których zamierzasz korzystać.
+**4. Czy Aspose.Slides .NET jest kompatybilny ze wszystkimi wersjami .NET Core i Framework?**  
+Tak, obsługiwane są różne wersje, jednak zawsze należy sprawdzić kompatybilność konkretnych funkcji, z których zamierzasz korzystać.
 
-**5. Czy mogę zautomatyzować ten proces w aplikacji internetowej?**
-- Zdecydowanie należy zintegrować kod z logiką po stronie serwera, aby automatycznie weryfikować przesyłane pliki.
+**5. Czy mogę zautomatyzować ten proces w aplikacji internetowej?**  
+Zdecydowanie należy zintegrować kod z logiką po stronie serwera, aby automatycznie weryfikować przesyłane pliki.
 
 ## Zasoby
 - **Dokumentacja**:Aby uzyskać szczegółowe informacje i przewodniki dotyczące interfejsu API, odwiedź stronę [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

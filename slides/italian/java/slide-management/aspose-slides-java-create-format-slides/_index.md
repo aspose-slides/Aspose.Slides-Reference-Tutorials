@@ -171,20 +171,21 @@ Per ottimizzare le prestazioni quando si utilizza Aspose.Slides:
 Creare presentazioni con Aspose.Slides per Java è potente e flessibile. Conoscendo le basi dell'inizializzazione di una presentazione, dell'aggiunta di forme, della formattazione del testo e del salvataggio del lavoro, è possibile automatizzare molti aspetti della creazione di diapositive. Sperimenta ulteriormente esplorando le funzionalità avanzate di [Documentazione di Aspose](https://reference.aspose.com/slides/java/)Cosa creerai in seguito?
 
 ## Sezione FAQ
-**Domanda 1:** Come posso iniziare a usare Aspose.Slides per Java?
-- **UN:** Inizia aggiungendo la libreria al tuo progetto e ottenendo una licenza di prova da [pagina di download](https://releases.aspose.com/slides/java/).
 
-**D2:** Posso formattare il testo con caratteri diversi all'interno dello stesso paragrafo?
-- **UN:** Sì, puoi applicare singole opzioni di formattazione a parti all'interno dei paragrafi.
+**Come posso iniziare a usare Aspose.Slides per Java?**  
+Inizia aggiungendo la libreria al tuo progetto e ottenendo una licenza di prova da [pagina di download](https://releases.aspose.com/slides/java/).
 
-**D3:** Come si gestiscono le immagini in Aspose.Slides?
-- **UN:** Puoi aggiungere immagini utilizzando `addPictureFrame()` metodo sulla raccolta di forme di una diapositiva.
+**Posso formattare il testo con caratteri diversi all'interno dello stesso paragrafo?**  
+Sì, puoi applicare singole opzioni di formattazione a parti all'interno dei paragrafi.
 
-**D4:** È possibile convertire le presentazioni tra formati diversi?
-- **UN:** Assolutamente! Usa il `save()` metodo con appropriato `SaveFormat` opzioni.
+**Come si gestiscono le immagini in Aspose.Slides?**  
+Puoi aggiungere immagini utilizzando `addPictureFrame()` metodo sulla raccolta di forme di una diapositiva.
 
-**D5:** Quali sono alcuni problemi comuni quando si utilizza Aspose.Slides e come posso risolverli?
-- **UN:** Assicurati che la versione della tua libreria sia aggiornata e controlla eventuali dipendenze mancanti. Consulta [Forum di Aspose](https://forum.aspose.com/c/slides/11) per il sostegno della comunità.
+**È possibile convertire le presentazioni tra formati diversi?**  
+Assolutamente! Usa il `save()` metodo con appropriato `SaveFormat` opzioni.
+
+**Quali sono alcuni problemi comuni quando si utilizza Aspose.Slides e come posso risolverli?**  
+Assicurati che la versione della tua libreria sia aggiornata e controlla eventuali dipendenze mancanti. Consulta [Forum di Aspose](https://forum.aspose.com/c/slides/11) per il sostegno della comunità.
 
 ## Risorse
 Per ulteriori approfondimenti e risoluzione dei problemi, fare riferimento a queste risorse:

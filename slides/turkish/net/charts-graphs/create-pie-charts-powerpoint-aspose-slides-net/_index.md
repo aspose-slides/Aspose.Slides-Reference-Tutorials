@@ -134,20 +134,21 @@ Aspose.Slides'ı kullanırken performansı iyileştirmek için aşağıdaki ipu�
 Artık Aspose.Slides .NET kullanarak PowerPoint slaytlarına pasta grafiği eklemeyi ve grafik veri çalışma sayfalarına erişmeyi öğrendiniz. Bu bilgi, dinamik sunumları kolaylıkla oluşturmanızı sağlar. Farklı grafik türleri ekleme, slayt tasarımlarını özelleştirme veya multimedya öğelerini entegre etme gibi daha fazla özelliği keşfetmek için Aspose.Slides'ı keşfetmeye devam edin.
 
 ## SSS Bölümü
-**S1: Tek bir sunuma birden fazla grafik ekleyebilir miyim?**
-- Evet, slaytlar arasında gezinebilir ve ihtiyaç duyduğunuzda çeşitli grafikler ekleyebilirsiniz.
 
-**S2: Pasta dilimlerinin görünümünü özelleştirmek mümkün mü?**
-- Kesinlikle! Aspose.Slides renkler, etiketler ve daha fazlası için kapsamlı özelleştirme seçenekleri sunar.
+**S1: Tek bir sunuma birden fazla grafik ekleyebilir miyim?**  
+Evet, slaytlar arasında gezinebilir ve ihtiyaç duyduğunuzda çeşitli grafikler ekleyebilirsiniz.
 
-**S3: Sunumlarda büyük veri kümelerini nasıl verimli bir şekilde kullanabilirim?**
-- Verileri yönetilebilir parçalara ayırmayı veya API'ler aracılığıyla bağlantılı harici veritabanlarını kullanmayı düşünün.
+**S2: Pasta dilimlerinin görünümünü özelleştirmek mümkün mü?**  
+Kesinlikle! Aspose.Slides renkler, etiketler ve daha fazlası için kapsamlı özelleştirme seçenekleri sunar.
 
-**S4: Aspose.Slides ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**
-- Hata düzeltmeleri için en son sürümü kullandığınızdan emin olun. Ayrıca, değerlendirme sınırlamalarıyla karşılaşırsanız lisans geçerliliğini kontrol edin.
+**S3: Sunumlarda büyük veri kümelerini nasıl verimli bir şekilde kullanabilirim?**  
+Verileri yönetilebilir parçalara ayırmayı veya API'ler aracılığıyla bağlantılı harici veritabanlarını kullanmayı düşünün.
 
-**S5: Slaytları farklı formatlarda dışa aktarabilir miyim?**
-- Evet, Aspose.Slides sunumların PDF, PNG ve daha birçok formatta dışa aktarılmasını destekler.
+**S4: Aspose.Slides ile çalışırken karşılaşılan yaygın sorunlar nelerdir?**  
+Hata düzeltmeleri için en son sürümü kullandığınızdan emin olun. Ayrıca, değerlendirme sınırlamalarıyla karşılaşırsanız lisans geçerliliğini kontrol edin.
+
+**S5: Slaytları farklı formatlarda dışa aktarabilir miyim?**  
+Evet, Aspose.Slides sunumların PDF, PNG ve daha birçok formatta dışa aktarılmasını destekler.
 
 ## Kaynaklar
 Daha detaylı bilgi için:

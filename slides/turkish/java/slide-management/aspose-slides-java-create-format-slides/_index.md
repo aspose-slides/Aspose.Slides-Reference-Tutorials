@@ -171,20 +171,21 @@ Aspose.Slides kullanırken performansı optimize etmek için:
 Java için Aspose.Slides ile sunumlar oluşturmak hem güçlü hem de esnektir. Bir sunumu başlatmanın, şekiller eklemenin, metni biçimlendirmenin ve çalışmanızı kaydetmenin temellerini anlayarak, slayt oluşturmanın birçok yönünü otomatikleştirebilirsiniz. Gelişmiş özellikleri keşfederek daha fazla deneyin [Aspose belgeleri](https://reference.aspose.com/slides/java/). Sırada ne yaratacaksınız?
 
 ## SSS Bölümü
-**S1:** Aspose.Slides for Java'yı kullanmaya nasıl başlarım?
-- **A:** Öncelikle kütüphaneyi projenize ekleyin ve deneme lisansı edinin. [indirme sayfası](https://releases.aspose.com/slides/java/).
 
-**S2:** Aynı paragrafta metni farklı yazı tipleriyle biçimlendirebilir miyim?
-- **A:** Evet, paragrafların içindeki bölümlere ayrı biçimlendirme seçenekleri uygulayabilirsiniz.
+**S1: Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**  
+Öncelikle kütüphaneyi projenize ekleyin ve deneme lisansı edinin. [indirme sayfası](https://releases.aspose.com/slides/java/).
 
-**S3:** Aspose.Slides'ta görselleri nasıl işlerim?
-- **A:** Resimleri şu şekilde ekleyebilirsiniz: `addPictureFrame()` Bir slaydın şekil koleksiyonu üzerindeki yöntem.
+**S2: Aynı paragrafta metni farklı yazı tipleriyle biçimlendirebilir miyim?**  
+Evet, paragrafların içindeki bölümlere ayrı biçimlendirme seçenekleri uygulayabilirsiniz.
 
-**S4:** Sunumları farklı formatlara dönüştürmek mümkün müdür?
-- **A:** Kesinlikle! Şunu kullanın: `save()` uygun yöntemle `SaveFormat` seçenekler.
+**S3: Aspose.Slides'ta görselleri nasıl işlerim?**  
+Resimleri şu şekilde ekleyebilirsiniz: `addPictureFrame()` Bir slaydın şekil koleksiyonu üzerindeki yöntem.
 
-**S5:** Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir ve bunları nasıl çözebilirim?
-- **A:** Kütüphane sürümünüzün güncel olduğundan emin olun ve eksik bağımlılıkları kontrol edin. [Aspose forumları](https://forum.aspose.com/c/slides/11) Toplum desteği için.
+**S4: Sunumları farklı formatlara dönüştürmek mümkün müdür?**  
+Kesinlikle! Şunu kullanın: `save()` uygun yöntemle `SaveFormat` seçenekler.
+
+**S5: Aspose.Slides kullanırken karşılaşılan yaygın sorunlar nelerdir ve bunları nasıl çözebilirim?**  
+Kütüphane sürümünüzün güncel olduğundan emin olun ve eksik bağımlılıkları kontrol edin. [Aspose forumları](https://forum.aspose.com/c/slides/11) Toplum desteği için.
 
 ## Kaynaklar
 Daha fazla araştırma ve sorun giderme için şu kaynaklara bakın:

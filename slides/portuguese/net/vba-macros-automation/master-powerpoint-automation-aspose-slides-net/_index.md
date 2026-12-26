@@ -139,20 +139,21 @@ Neste tutorial, você aprendeu a criar apresentações usando o Aspose.Slides pa
 Experimente implementar esses recursos em seu projeto hoje mesmo!
 
 ## Seção de perguntas frequentes
-**P1: Qual é a versão mínima do .NET Framework necessária para o Aspose.Slides?**
-- R1: O Aspose.Slides suporta várias versões, mas é recomendável usar o .NET Framework 4.6.1 ou superior para compatibilidade ideal.
 
-**P2: Posso criar slides com outras formas além de retângulos?**
-- R2: Sim, o Aspose.Slides suporta uma variedade de tipos de formas, incluindo círculos, linhas e gráficos mais complexos.
+**Qual é a versão mínima do .NET Framework necessária para o Aspose.Slides?**  
+O Aspose.Slides suporta várias versões, mas é recomendável usar o .NET Framework 4.6.1 ou superior para compatibilidade ideal.
 
-**T3: Como lidar com exceções ao salvar apresentações?**
-- A3: Use blocos try-catch para gerenciar exceções que podem ocorrer durante a operação de salvamento.
+**Posso criar slides com outras formas além de retângulos?**  
+Sim, o Aspose.Slides suporta uma variedade de tipos de formas, incluindo círculos, linhas e gráficos mais complexos.
 
-**T4: Existe uma maneira de processar em lote vários arquivos do PowerPoint com o Aspose.Slides?**
-- R4: Sim, você pode iterar sobre diretórios e aplicar transformações ou gerar slides em massa.
+**Como lidar com exceções ao salvar apresentações?**  
+Use blocos try-catch para gerenciar exceções que podem ocorrer durante a operação de salvamento.
 
-**P5: E se eu precisar adicionar imagens às minhas formas?**
-- A5: Você pode usar o `PictureFrame` classe no Aspose.Slides para inserir imagens em suas formas facilmente.
+**Existe uma maneira de processar em lote vários arquivos do PowerPoint com o Aspose.Slides?**  
+Sim, você pode iterar sobre diretórios e aplicar transformações ou gerar slides em massa.
+
+**E se eu precisar adicionar imagens às minhas formas?**  
+Você pode usar o `PictureFrame` classe no Aspose.Slides para inserir imagens em suas formas facilmente.
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

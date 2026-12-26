@@ -152,20 +152,20 @@ Ready to give it a try? Implement these techniques in your next project and watc
 
 ## FAQ Section
 
-**Q1: What is the main benefit of using rounded borders for charts?**
-- Rounded borders can make charts more visually appealing and professional.
+**Q1: What is the main benefit of using rounded borders for charts?**  
+Rounded borders can make charts more visually appealing and professional.
 
-**Q2: Do I need any special version of Aspose.Slides to implement this feature?**
-- Make sure you are using version 22.x or later, as this includes the `HasRoundedCorners` property.
+**Q2: Do I need any special version of Aspose.Slides to implement this feature?**  
+Make sure you are using version 22.x or later, as this includes the `HasRoundedCorners` property.
 
-**Q3: Can I apply rounded borders to all chart types in PowerPoint?**
-- This tutorial specifically addresses clustered column charts; however, similar methods can be adapted for other chart types.
+**Q3: Can I apply rounded borders to all chart types in PowerPoint?**  
+This tutorial specifically addresses clustered column charts; however, similar methods can be adapted for other chart types.
 
-**Q4: How do I obtain a license for Aspose.Slides?**
-- Visit the [Purchase Page](https://purchase.aspose.com/buy) for licensing details or start with a free trial to evaluate the features.
+**Q4: How do I obtain a license for Aspose.Slides?**  
+Visit the [Purchase Page](https://purchase.aspose.com/buy) for licensing details or start with a free trial to evaluate the features.
 
-**Q5: Where can I find more resources on using Aspose.Slides?**
-- Check out the official documentation and support forums linked in the Resources section below.
+**Q5: Where can I find more resources on using Aspose.Slides?**  
+Check out the official documentation and support forums linked in the Resources section below.
 
 ## Resources
 - **Documentation**: [Aspose Slides .NET Reference](https://reference.aspose.com/slides/net/)

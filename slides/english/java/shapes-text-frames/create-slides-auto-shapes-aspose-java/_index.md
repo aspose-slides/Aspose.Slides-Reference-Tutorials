@@ -129,16 +129,22 @@ To optimize your presentation creation process, consider the following tips:
 ## Conclusion
 You've now learned how to leverage Aspose.Slides for Java to create and format PowerPoint presentations programmatically. This guide covered everything from setting up your environment to saving your work efficiently. The next step is to experiment with these techniques in your projects or explore additional features offered by Aspose.Slides.
 ## FAQ Section
-**Q1:** How do I add images to my slides using Aspose.Slides?
-- **A:** Use `slide.getShapes().addPictureFrame()` method to insert images.
-**Q2:** Can I modify existing presentations with Aspose.Slides?
-- **A:** Yes, load an existing presentation by passing the file path to the Presentation constructor.
-**Q3:** How do I apply different fonts and colors to text in a slide?
-- **A:** Use `IPortionFormat` to customize font settings and color properties.
-**Q4:** What are the benefits of using Aspose.Slides over other libraries?
-- **A:** It offers extensive features, high compatibility with PowerPoint formats, and supports Java environments seamlessly.
-**Q5:** Are there limitations on presentations created with Aspose.Slides?
-- **A:** The primary limitation is that certain complex animations might not be fully supported in all scenarios.
+
+**Q1: How do I add images to my slides using Aspose.Slides?**  
+Use `slide.getShapes().addPictureFrame()` method to insert images.
+
+**Q2: Can I modify existing presentations with Aspose.Slides?**  
+Yes, load an existing presentation by passing the file path to the Presentation constructor.
+
+**Q3: How do I apply different fonts and colors to text in a slide?**  
+Use `IPortionFormat` to customize font settings and color properties.
+
+**Q4: What are the benefits of using Aspose.Slides over other libraries?**  
+It offers extensive features, high compatibility with PowerPoint formats, and supports Java environments seamlessly.
+
+**Q5: Are there limitations on presentations created with Aspose.Slides?**  
+The primary limitation is that certain complex animations might not be fully supported in all scenarios.
+
 ## Resources
 For more detailed information and support:
 - **Documentation:** [Aspose Slides for Java](https://reference.aspose.com/slides/java/)

@@ -152,20 +152,21 @@ FadedZoom 效果可以在各種場景中有效使用：
 透過遵循本指南，您將學習如何使用 Aspose.Slides for .NET 的 FadedZoom 效果增強您的 PowerPoint 簡報。這些技術可以將靜態投影片轉變為動態的說故事工具，有效地吸引觀眾的注意。為了進一步探索 Aspose.Slides 的功能，請考慮深入了解其文件並嘗試不同的動畫效果。
 
 ## 常見問題部分
-**問題 1：我可以對單一形狀套用多個動畫嗎？**
-- 是的，您可以透過呼叫在序列中新增多個效果 `AddEffect` 重複執行不同的動畫。
 
-**問題 2：如何自動觸發動畫而不是點擊？**
-- 改變 `EffectTriggerType.OnClick` 另一種觸發器類型，例如 `AfterPrevious` 或者 `WithPrevious`。
+**我可以對單一形狀套用多個動畫嗎？**  
+是的，您可以透過呼叫在序列中新增多個效果 `AddEffect` 重複執行不同的動畫。
 
-**Q3：如果我的簡報文件很大怎麼辦？**
-- 大檔案可能會影響效能；考慮優化內容和效果的使用。
+**如何自動觸發動畫而不是點擊？**  
+改變 `EffectTriggerType.OnClick` 另一種觸發器類型，例如 `AfterPrevious` 或者 `WithPrevious`。
 
-**Q4：這些動畫與所有 PowerPoint 版本相容嗎？**
-- Aspose.Slides 旨在相容於主要的 PowerPoint 版本，但始終要測試您的特定用例。
+**如果我的簡報文件很大怎麼辦？**  
+大檔案可能會影響效能；考慮優化內容和效果的使用。
 
-**Q5：如果我遇到問題，如何獲得支援？**
-- 訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求社區成員和專家的協助。
+**這些動畫與所有 PowerPoint 版本相容嗎？**  
+Aspose.Slides 旨在相容於主要的 PowerPoint 版本，但始終要測試您的特定用例。
+
+**如果我遇到問題，如何獲得支援？**  
+訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求社區成員和專家的協助。
 
 ## 資源
 為了進一步提升您使用 Aspose.Slides 的技能，請探索以下資源：

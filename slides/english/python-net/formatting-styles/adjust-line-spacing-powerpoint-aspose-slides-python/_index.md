@@ -173,20 +173,20 @@ This tutorial equipped you with the skills to adjust line spacing in PowerPoint 
 
 ## FAQ Section
 
-**Q1: How do I handle multiple paragraphs in a slide?**
-- Iterate over each paragraph using a loop.
+**Q1: How do I handle multiple paragraphs in a slide?**  
+Iterate over each paragraph using a loop.
 
-**Q2: Can I adjust line spacing for all slides at once?**
-- Yes, by looping through all slides to apply changes universally.
+**Q2: Can I adjust line spacing for all slides at once?**  
+Yes, by looping through all slides to apply changes universally.
 
-**Q3: What if my presentation has no shapes with text frames?**
-- Implement error handling to check and manage such cases.
+**Q3: What if my presentation has no shapes with text frames?**  
+Implement error handling to check and manage such cases.
 
-**Q4: How can I revert changes made by this script?**
-- Keep a backup of the original file or implement an undo feature in your workflow.
+**Q4: How can I revert changes made by this script?**  
+Keep a backup of the original file or implement an undo feature in your workflow.
 
-**Q5: Does Aspose.Slides support other presentation formats?**
-- Yes, it supports PPTX, PDF, and more.
+**Q5: Does Aspose.Slides support other presentation formats?**  
+Yes, it supports PPTX, PDF, and more.
 
 ## Resources
 

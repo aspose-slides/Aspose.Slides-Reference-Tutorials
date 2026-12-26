@@ -145,20 +145,20 @@ Je beheerst nu het extraheren en beheren van VBA-macro's met Aspose.Slides voor 
 
 ## FAQ-sectie
 
-**V1: Kan ik VBA-macro's uit presentaties halen zonder ze op te slaan?**
-- **A**: Ja, u kunt rechtstreeks in het geheugen met presentaties werken via streams.
+**V1: Kan ik VBA-macro's uit presentaties halen zonder ze op te slaan?**  
+**A**: Ja, u kunt rechtstreeks in het geheugen met presentaties werken via streams.
 
-**V2: Wat als mijn presentatie geen VBA-modules bevat?**
-- **A**: De code zal de verwerking simpelweg overslaan omdat `pres.VbaProject` zou nul zijn.
+**V2: Wat als mijn presentatie geen VBA-modules bevat?**  
+**A**: De code zal de verwerking simpelweg overslaan omdat `pres.VbaProject` zou nul zijn.
 
-**V3: Hoe ga ik om met gecodeerde PowerPoint-bestanden die macro's bevatten?**
-- **A**Gebruik de ontsleutelingsfuncties van Aspose.Slides om het bestand te ontgrendelen voordat u het uitpakt.
+**V3: Hoe ga ik om met gecodeerde PowerPoint-bestanden die macro's bevatten?**  
+**A**Gebruik de ontsleutelingsfuncties van Aspose.Slides om het bestand te ontgrendelen voordat u het uitpakt.
 
-**V4: Zit er een limiet aan het aantal macro's dat ik in één keer kan extraheren?**
-- **A**:Er is geen inherente limiet, maar de prestaties kunnen variëren bij zeer grote macroverzamelingen.
+**V4: Zit er een limiet aan het aantal macro's dat ik in één keer kan extraheren?**  
+**A**:Er is geen inherente limiet, maar de prestaties kunnen variëren bij zeer grote macroverzamelingen.
 
-**V5: Wat zijn enkele veelvoorkomende fouten bij het extraheren van VBA-macro's?**
-- **A**:Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en ontbrekende Aspose.Slides-verwijzingen.
+**V5: Wat zijn enkele veelvoorkomende fouten bij het extraheren van VBA-macro's?**  
+**A**:Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en ontbrekende Aspose.Slides-verwijzingen.
 
 ## Bronnen
 

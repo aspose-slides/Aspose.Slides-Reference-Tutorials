@@ -149,20 +149,20 @@ Bây giờ bạn đã học cách quản lý hiệu quả các thư mục và t�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Slides với các framework Java khác không?**
-- Có, nó tích hợp tốt với các dự án Spring Boot, Maven và Gradle.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Slides với các framework Java khác không?**  
+Có, nó tích hợp tốt với các dự án Spring Boot, Maven và Gradle.
 
-**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn theo cách tiết kiệm bộ nhớ?**
-- Sử dụng API phát trực tuyến do Aspose cung cấp để xử lý các tệp lớn mà không cần tải toàn bộ chúng vào bộ nhớ.
+**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn theo cách tiết kiệm bộ nhớ?**  
+Sử dụng API phát trực tuyến do Aspose cung cấp để xử lý các tệp lớn mà không cần tải toàn bộ chúng vào bộ nhớ.
 
-**Câu hỏi 3: Chi phí cấp phép sử dụng Aspose.Slides là bao nhiêu?**
-- Giá cả thay đổi tùy theo mức sử dụng; hãy truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
+**Câu hỏi 3: Chi phí cấp phép sử dụng Aspose.Slides là bao nhiêu?**  
+Giá cả thay đổi tùy theo mức sử dụng; hãy truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
 
-**Câu hỏi 4: Có hỗ trợ các định dạng tệp khác ngoài PPTX không?**
-- Có, Aspose.Slides hỗ trợ nhiều định dạng như PDF, XPS, v.v.
+**Câu hỏi 4: Có hỗ trợ các định dạng tệp khác ngoài PPTX không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng như PDF, XPS, v.v.
 
-**Câu hỏi 5: Làm thế nào để tôi có thể sửa đổi một slide hiện có trong bài thuyết trình?**
-- Sử dụng `getSlides()` phương pháp truy cập các slide và áp dụng các thay đổi khi cần thiết.
+**Câu hỏi 5: Làm thế nào để tôi có thể sửa đổi một slide hiện có trong bài thuyết trình?**  
+Sử dụng `getSlides()` phương pháp truy cập các slide và áp dụng các thay đổi khi cần thiết.
 
 ## Tài nguyên
 

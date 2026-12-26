@@ -136,20 +136,20 @@ Készen állsz, hogy prezentációidat a következő szintre emeld? Vezesd be ez
 
 ## GYIK szekció
 
-**1. kérdés: Miért kell letiltani a betűtípus-ligatúrákat a HTML-exportokban?**
-- **Egy**A ligatúrák letiltása biztosítja a szöveg egységességét, ami különösen fontos a márkaépítés és az akadálymentesítés szempontjából.
+**1. kérdés: Miért kell letiltani a betűtípus-ligatúrákat a HTML-exportokban?**  
+**Egy**A ligatúrák letiltása biztosítja a szöveg egységességét, ami különösen fontos a márkaépítés és az akadálymentesítés szempontjából.
 
-**2. kérdés: Módosíthatok más exportálási beállításokat az Aspose.Slides segítségével?**
-- **Egy**Igen, `HtmlOptions` több konfigurációs lehetőséget kínál a kimenet további testreszabásához.
+**2. kérdés: Módosíthatok más exportálási beállításokat az Aspose.Slides segítségével?**  
+**Egy**Igen, `HtmlOptions` több konfigurációs lehetőséget kínál a kimenet további testreszabásához.
 
-**3. kérdés: Ingyenesen használható az Aspose.Slides?**
-- **Egy**Próbaverzió elérhető tesztelésre, de a teljes funkciók használatához licenc vásárlása szükséges.
+**3. kérdés: Ingyenesen használható az Aspose.Slides?**  
+**Egy**Próbaverzió elérhető tesztelésre, de a teljes funkciók használatához licenc vásárlása szükséges.
 
-**4. kérdés: Mi van, ha hibákba ütközöm exportálás közben?**
-- **Egy**: Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a legújabb könyvtárverziót használja. Lásd: [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) segítségért.
+**4. kérdés: Mi van, ha hibákba ütközöm exportálás közben?**  
+**Egy**: Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy a legújabb könyvtárverziót használja. Lásd: [Aspose támogatói fóruma](https://forum.aspose.com/c/slides/11) segítségért.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
-- **Egy**Használja az API-ját az exportálás automatizálására különféle környezetekben, a webes alkalmazásoktól az asztali segédprogramokig.
+**5. kérdés: Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
+**Egy**Használja az API-ját az exportálás automatizálására különféle környezetekben, a webes alkalmazásoktól az asztali segédprogramokig.
 
 ## Erőforrás
 

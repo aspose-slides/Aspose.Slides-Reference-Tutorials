@@ -190,20 +190,20 @@ Ahora sabe cómo crear gráficos de líneas con marcadores de imagen usando Aspo
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo instalo Aspose.Slides para Python?**
-- Instalar usando `pip install aspose.slides`.
+**P1: ¿Cómo instalo Aspose.Slides para Python?**  
+Instalar usando `pip install aspose.slides`.
 
-**P2: ¿Puedo utilizar imágenes de cualquier formato como marcadores?**
-- Sí, asegúrese de que las rutas de las imágenes sean correctas y compatibles con su entorno.
+**P2: ¿Puedo utilizar imágenes de cualquier formato como marcadores?**  
+Sí, asegúrese de que las rutas de las imágenes sean correctas y compatibles con su entorno.
 
-**P3: ¿Qué pasa si mi archivo de presentación no se guarda correctamente?**
-- Verifique los permisos del directorio y valide las rutas de archivos utilizadas.
+**P3: ¿Qué pasa si mi archivo de presentación no se guarda correctamente?**  
+Verifique los permisos del directorio y valide las rutas de archivos utilizadas.
 
-**P4: ¿Cómo obtengo una licencia para Aspose.Slides?**
-- Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) o solicite una licencia temporal aquí: [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/).
+**P4: ¿Cómo obtengo una licencia para Aspose.Slides?**  
+Visita [Página de compra de Aspose](https://purchase.aspose.com/buy) o solicite una licencia temporal aquí: [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/).
 
-**P5: ¿Existen limitaciones en la cantidad de gráficos en una presentación?**
-- El rendimiento puede variar según los recursos del sistema; optimice el uso del gráfico según corresponda.
+**P5: ¿Existen limitaciones en la cantidad de gráficos en una presentación?**  
+El rendimiento puede variar según los recursos del sistema; optimice el uso del gráfico según corresponda.
 
 ## Recursos
 

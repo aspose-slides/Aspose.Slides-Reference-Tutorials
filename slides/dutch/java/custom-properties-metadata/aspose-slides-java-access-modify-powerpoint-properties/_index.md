@@ -150,20 +150,21 @@ In deze tutorial hebben we onderzocht hoe je aangepaste eigenschappen in PowerPo
 Volgende stappen zijn onder meer het verkennen van meer geavanceerde functies van Aspose.Slides of het integreren van deze mogelijkheden in grotere applicaties. Waarom probeert u deze oplossing niet eens in uw volgende project?
 
 ## FAQ-sectie
-**V1: Wat zijn aangepaste eigenschappen in PowerPoint?**
-- A1: Met aangepaste eigenschappen kunt u extra metagegevens in een presentatie opslaan. Deze metagegevens kunt u gebruiken voor verschillende automatiserings- en gegevensbeheertaken.
 
-**V2: Hoe installeer ik Aspose.Slides voor Java met behulp van Maven?**
-- A2: Voeg de afhankelijkheid toe aan uw `pom.xml` zoals getoond in het installatiegedeelte van deze tutorial.
+**V1: Wat zijn aangepaste eigenschappen in PowerPoint?**  
+Met aangepaste eigenschappen kunt u extra metagegevens in een presentatie opslaan. Deze metagegevens kunt u gebruiken voor verschillende automatiserings- en gegevensbeheertaken.
 
-**V3: Kan ik ook ingebouwde eigenschappen wijzigen?**
-- A3: Ja, u kunt ingebouwde eigenschappen zoals auteur of titel op vergelijkbare wijze openen en wijzigen.
+**V2: Hoe installeer ik Aspose.Slides voor Java met behulp van Maven?**  
+Voeg de afhankelijkheid toe aan uw `pom.xml` zoals getoond in het installatiegedeelte van deze tutorial.
 
-**V4: Wat als mijn presentatie geen aangepaste eigenschappen heeft?**
-- A4: U kunt nieuwe eigenschapsnamen toevoegen door waarden in te stellen voor niet-bestaande eigenschapsnamen. Deze worden dan automatisch aangemaakt.
+**V3: Kan ik ook ingebouwde eigenschappen wijzigen?**  
+Ja, u kunt ingebouwde eigenschappen zoals auteur of titel op vergelijkbare wijze openen en wijzigen.
 
-**V5: Zijn er beperkingen aan het aantal aangepaste eigenschappen dat ik kan instellen?**
-- A5: Hoewel Aspose.Slides een groot aantal aangepaste eigenschappen ondersteunt, is het belangrijk dat u uw bronnen efficiënt beheert om prestatieproblemen te voorkomen.
+**V4: Wat als mijn presentatie geen aangepaste eigenschappen heeft?**  
+U kunt nieuwe eigenschapsnamen toevoegen door waarden in te stellen voor niet-bestaande eigenschapsnamen. Deze worden dan automatisch aangemaakt.
+
+**V5: Zijn er beperkingen aan het aantal aangepaste eigenschappen dat ik kan instellen?**  
+Hoewel Aspose.Slides een groot aantal aangepaste eigenschappen ondersteunt, is het belangrijk dat u uw bronnen efficiënt beheert om prestatieproblemen te voorkomen.
 
 ## Bronnen
 Voor verdere verkenning en ondersteuning:

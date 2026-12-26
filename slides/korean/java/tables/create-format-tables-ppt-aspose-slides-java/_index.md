@@ -139,20 +139,21 @@ pres.save("output.pptx", SaveFormat.Pptx);
 다음 단계로 나아갈 준비가 되셨나요? 이 솔루션을 실제 프로젝트에 구현하여 워크플로우가 어떻게 바뀌는지 직접 확인해 보세요!
 
 ## FAQ 섹션
-**1. Java용 Aspose.Slides를 어떻게 설치하나요?**
-- Maven, Gradle을 사용하거나 직접 다운로드할 수 있습니다. [Aspose 웹사이트](https://releases.aspose.com/slides/java/).
 
-**2. 셀의 특정 테두리만 서식을 지정할 수 있나요?**
-- 예, 다음을 사용하여 각 테두리를 개별적으로 사용자 정의할 수 있습니다. `getCellFormat().getBorderTop()`, `getBorderBottom()`, 등.
+**1. Java용 Aspose.Slides를 어떻게 설치하나요?**  
+Maven, Gradle을 사용하거나 직접 다운로드할 수 있습니다. [Aspose 웹사이트](https://releases.aspose.com/slides/java/).
 
-**3. 표 데이터가 슬라이드 공간을 초과하면 어떻게 되나요?**
-- 가독성을 높이려면 열 너비를 조정하거나 여러 슬라이드에 걸쳐 데이터를 분할하는 것을 고려하세요.
+**2. 셀의 특정 테두리만 서식을 지정할 수 있나요?**  
+예, 다음을 사용하여 각 테두리를 개별적으로 사용자 정의할 수 있습니다. `getCellFormat().getBorderTop()`, `getBorderBottom()`, 등.
 
-**4. 셀 배경색을 어떻게 바꾸나요?**
-- 사용 `cell.getFillFormat().setFillType(FillType.Solid)` 원하는 색상을 설정하세요 `getSolidFillColor().setColor()`.
+**3. 표 데이터가 슬라이드 공간을 초과하면 어떻게 되나요?**  
+가독성을 높이려면 열 너비를 조정하거나 여러 슬라이드에 걸쳐 데이터를 분할하는 것을 고려하세요.
 
-**5. 상업용 프로젝트에서 Aspose.Slides for Java를 사용하는 데 제한 사항이 있나요?**
-- 평가판 기간을 초과하여 사용하거나 상업적 목적으로 사용할 경우 적절한 라이선스가 있는지 확인하세요.
+**4. 셀 배경색을 어떻게 바꾸나요?**  
+사용 `cell.getFillFormat().setFillType(FillType.Solid)` 원하는 색상을 설정하세요 `getSolidFillColor().setColor()`.
+
+**5. 상업용 프로젝트에서 Aspose.Slides for Java를 사용하는 데 제한 사항이 있나요?**  
+평가판 기간을 초과하여 사용하거나 상업적 목적으로 사용할 경우 적절한 라이선스가 있는지 확인하세요.
 
 ## 자원
 자세한 내용은 다음 자료를 참조하세요.

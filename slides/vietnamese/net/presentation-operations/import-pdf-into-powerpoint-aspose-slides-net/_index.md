@@ -155,20 +155,20 @@ Bây giờ bạn đã thành thạo kỹ thuật nhập tài liệu PDF vào Pow
 
 ## Phần Câu hỏi thường gặp
 
-1. **Phiên bản Aspose.Slides cho .NET nào tương thích với môi trường của tôi?**
-   - Phiên bản mới nhất được khuyến nghị, nhưng hãy kiểm tra ghi chú về khả năng tương thích trong [tài liệu](https://reference.aspose.com/slides/net/).
+**Phiên bản Aspose.Slides cho .NET nào tương thích với môi trường của tôi?**  
+Phiên bản mới nhất được khuyến nghị, nhưng hãy kiểm tra ghi chú về khả năng tương thích trong [tài liệu](https://reference.aspose.com/slides/net/).
 
-2. **Tôi có thể tùy chỉnh các slide được nhập từ tệp PDF không?**
-   - Có, sau khi nhập, bạn có thể chỉnh sửa từng slide theo nhu cầu bằng các tính năng của Aspose.Slides.
+**Tôi có thể tùy chỉnh các slide được nhập từ tệp PDF không?**  
+Có, sau khi nhập, bạn có thể chỉnh sửa từng slide theo nhu cầu bằng các tính năng của Aspose.Slides.
 
-3. **Có giới hạn số trang tôi có thể nhập cùng một lúc không?**
-   - Mặc dù không bị giới hạn rõ ràng, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của PDF.
+**Có giới hạn số trang tôi có thể nhập cùng một lúc không?**  
+Mặc dù không bị giới hạn rõ ràng, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của PDF.
 
-4. **Làm thế nào để khắc phục lỗi trong quá trình chuyển đổi?**
-   - Xem lại thông báo lỗi để tìm manh mối; đảm bảo tất cả đường dẫn và sự phụ thuộc được cấu hình đúng.
+**Làm thế nào để khắc phục lỗi trong quá trình chuyển đổi?**  
+Xem lại thông báo lỗi để tìm manh mối; đảm bảo tất cả đường dẫn và sự phụ thuộc được cấu hình đúng.
 
-5. **Aspose.Slides có thể sử dụng trong môi trường đám mây không?**
-   - Có, nó có thể được tích hợp với nhiều dịch vụ đám mây khác nhau để tạo ra các ứng dụng có khả năng mở rộng.
+**Aspose.Slides có thể sử dụng trong môi trường đám mây không?**  
+Có, nó có thể được tích hợp với nhiều dịch vụ đám mây khác nhau để tạo ra các ứng dụng có khả năng mở rộng.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo API Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

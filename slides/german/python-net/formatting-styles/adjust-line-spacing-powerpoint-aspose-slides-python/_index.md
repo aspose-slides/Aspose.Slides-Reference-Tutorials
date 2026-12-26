@@ -168,20 +168,20 @@ In diesem Tutorial haben Sie gelernt, den Zeilenabstand in PowerPoint-Folien mit
 
 ## FAQ-Bereich
 
-**F1: Wie gehe ich mit mehreren Absätzen in einer Folie um?**
-- Durchlaufen Sie jeden Absatz mithilfe einer Schleife.
+**F1: Wie gehe ich mit mehreren Absätzen in einer Folie um?**  
+Durchlaufen Sie jeden Absatz mithilfe einer Schleife.
 
-**F2: Kann ich den Zeilenabstand für alle Folien gleichzeitig anpassen?**
-- Ja, indem Sie alle Folien durchlaufen, um Änderungen universell anzuwenden.
+**F2: Kann ich den Zeilenabstand für alle Folien gleichzeitig anpassen?**  
+Ja, indem Sie alle Folien durchlaufen, um Änderungen universell anzuwenden.
 
-**F3: Was ist, wenn meine Präsentation keine Formen mit Textrahmen hat?**
-- Implementieren Sie eine Fehlerbehandlung, um solche Fälle zu überprüfen und zu verwalten.
+**F3: Was ist, wenn meine Präsentation keine Formen mit Textrahmen hat?**  
+Implementieren Sie eine Fehlerbehandlung, um solche Fälle zu überprüfen und zu verwalten.
 
-**F4: Wie kann ich die von diesem Skript vorgenommenen Änderungen rückgängig machen?**
-- Bewahren Sie eine Sicherungskopie der Originaldatei auf oder implementieren Sie eine Rückgängig-Funktion in Ihren Arbeitsablauf.
+**F4: Wie kann ich die von diesem Skript vorgenommenen Änderungen rückgängig machen?**  
+Bewahren Sie eine Sicherungskopie der Originaldatei auf oder implementieren Sie eine Rückgängig-Funktion in Ihren Arbeitsablauf.
 
-**F5: Unterstützt Aspose.Slides andere Präsentationsformate?**
-- Ja, es unterstützt PPTX, PDF und mehr.
+**F5: Unterstützt Aspose.Slides andere Präsentationsformate?**  
+Ja, es unterstützt PPTX, PDF und mehr.
 
 ## Ressourcen
 

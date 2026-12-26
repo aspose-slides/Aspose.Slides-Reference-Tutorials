@@ -160,20 +160,21 @@ Bây giờ bạn đã học cách tạo bản trình bày PowerPoint bằng Aspo
 Sẵn sàng bắt đầu chưa? Hãy thử triển khai giải pháp này trong dự án .NET tiếp theo của bạn và khám phá các khả năng mở rộng mà Aspose.Slides cung cấp!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
-- Có, Aspose.Slides có sẵn cho Java, Python và nhiều ngôn ngữ khác.
 
-**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-- Hãy cân nhắc xử lý các slide theo từng phần và sử dụng các phương pháp không đồng bộ để quản lý tài nguyên tốt hơn.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
+Có, Aspose.Slides có sẵn cho Java, Python và nhiều ngôn ngữ khác.
 
-**Câu hỏi 3: Có cách nào để thêm hình ảnh vào bài thuyết trình không?**
-- Chắc chắn rồi! Sử dụng `presentation.Slides[0].Shapes.AddPictureFrame()` với luồng tệp hình ảnh của bạn.
+**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc xử lý các slide theo từng phần và sử dụng các phương pháp không đồng bộ để quản lý tài nguyên tốt hơn.
 
-**Câu hỏi 4: Ngoài PPTX, tôi có thể lưu bài thuyết trình ở định dạng nào?**
-- Aspose.Slides hỗ trợ lưu ở nhiều định dạng như PDF và ODP.
+**Câu hỏi 3: Có cách nào để thêm hình ảnh vào bài thuyết trình không?**  
+Chắc chắn rồi! Sử dụng `presentation.Slides[0].Shapes.AddPictureFrame()` với luồng tệp hình ảnh của bạn.
 
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố thường gặp khi phát trực tuyến?**
-- Đảm bảo xử lý đúng cách các luồng bằng cách sử dụng `using` các câu lệnh để ngăn chặn rò rỉ bộ nhớ hoặc vi phạm quyền truy cập.
+**Câu hỏi 4: Ngoài PPTX, tôi có thể lưu bài thuyết trình ở định dạng nào?**  
+Aspose.Slides hỗ trợ lưu ở nhiều định dạng như PDF và ODP.
+
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố thường gặp khi phát trực tuyến?**  
+Đảm bảo xử lý đúng cách các luồng bằng cách sử dụng `using` các câu lệnh để ngăn chặn rò rỉ bộ nhớ hoặc vi phạm quyền truy cập.
 
 ## Tài nguyên
 Khám phá các nguồn tài nguyên này để biết thêm thông tin và hỗ trợ:

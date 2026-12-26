@@ -143,20 +143,21 @@ Vous avez appris à créer des présentations dynamiques avec Aspose.Slides pour
 Pour explorer davantage les fonctionnalités d'Aspose.Slides, pensez à vous plonger dans sa documentation complète ou à expérimenter des fonctionnalités supplémentaires telles que des animations et des transitions.
 
 ## Section FAQ
-**Q1 : Comment installer Aspose.Slides pour Python ?**
-- **UN**: Utiliser `pip install aspose.slides` dans votre terminal.
 
-**Q2 : Puis-je utiliser cette bibliothèque pour le traitement par lots de présentations ?**
-- **UN**:Oui, vous pouvez automatiser des tâches sur plusieurs fichiers à l’aide de boucles et de fonctions.
+**Q1: Comment installer Aspose.Slides pour Python ?**  
+**UN**: Utiliser `pip install aspose.slides` dans votre terminal.
 
-**Q3 : Quelles sont les principales fonctionnalités d'Aspose.Slides Python ?**
-- **UN**:Arrière-plans de diapositives personnalisables, organisation des sections, cadres de zoom récapitulatifs et bien plus encore.
+**Q2: Puis-je utiliser cette bibliothèque pour le traitement par lots de présentations ?**  
+**UN**:Oui, vous pouvez automatiser des tâches sur plusieurs fichiers à l’aide de boucles et de fonctions.
 
-**Q4 : L'utilisation d'Aspose.Slides est-elle payante ?**
-- **UN**: Vous pouvez l'essayer gratuitement avec une licence temporaire. L'achat est facultatif et dépend de vos besoins.
+**Q3: Quelles sont les principales fonctionnalités d'Aspose.Slides Python ?**  
+**UN**:Arrière-plans de diapositives personnalisables, organisation des sections, cadres de zoom récapitulatifs et bien plus encore.
 
-**Q5 : Comment puis-je demander un permis temporaire ?**
-- **UN**: Visitez le [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
+**Q4: L'utilisation d'Aspose.Slides est-elle payante ?**  
+**UN**: Vous pouvez l'essayer gratuitement avec une licence temporaire. L'achat est facultatif et dépend de vos besoins.
+
+**Q5: Comment puis-je demander un permis temporaire ?**  
+**UN**: Visitez le [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un.
 
 ## Ressources
 - [Documentation Python d'Aspose.Slides](https://reference.aspose.com/slides/python-net/)

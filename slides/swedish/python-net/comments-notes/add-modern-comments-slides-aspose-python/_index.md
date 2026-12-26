@@ -142,20 +142,20 @@ Utforska ytterligare funktioner i Aspose.Slides, som att lägga till multimediae
 
 ## FAQ-sektion
 
-**Fråga 1:** Hur installerar jag Aspose.Slides för Python?
-- **A:** Använda `pip install aspose.slides` i ditt kommandoradsgränssnitt.
+**Hur installerar jag Aspose.Slides för Python?**  
+Använda `pip install aspose.slides` i ditt kommandoradsgränssnitt.
 
-**Fråga 2:** Kan kommentarer läggas till på vilken bild som helst?
-- **A:** Ja, du kan ange målbilden med hjälp av dess index.
+**Kan kommentarer läggas till på vilken bild som helst?**  
+Ja, du kan ange målbilden med hjälp av dess index.
 
-**Fråga 3:** Finns det begränsningar på antalet kommentarer?
-- **A:** Det finns inga hårda gränser, men tänk på prestandakonsekvenser med mycket stora tal.
+**Finns det begränsningar på antalet kommentarer?**  
+Det finns inga hårda gränser, men tänk på prestandakonsekvenser med mycket stora tal.
 
-**F4:** Hur hanterar jag fel när jag lägger till kommentarer?
-- **A:** Säkerställ att alla parametrar är korrekt inställda och kontrollera att bildindexen är giltiga.
+**Hur hanterar jag fel när jag lägger till kommentarer?**  
+Säkerställ att alla parametrar är korrekt inställda och kontrollera att bildindexen är giltiga.
 
-**Fråga 5:** Kan jag ändra kommentarspositioner dynamiskt?
-- **A:** Ja, justera `PointF` parameter för att omplacera kommentarer efter behov.
+**Kan jag ändra kommentarspositioner dynamiskt?**  
+Ja, justera `PointF` parameter för att omplacera kommentarer efter behov.
 
 ## Resurser
 

@@ -213,17 +213,17 @@ Versuchen Sie, diese Techniken in einem echten Projekt anzuwenden, oder erkunden
 
 ## FAQ-Bereich
 
-**Frage 1:** Wie behandle ich Ausnahmen mit Aspose.Slides?
-- **A:** Verwenden Sie Try-Catch-Blöcke, um Laufzeitausnahmen während der Präsentationsverarbeitung zu verwalten.
+**Wie behandle ich Ausnahmen mit Aspose.Slides?**  
+Verwenden Sie Try-Catch-Blöcke, um Laufzeitausnahmen während der Präsentationsverarbeitung zu verwalten.
 
-**Frage 2:** Kann ich PowerPoint-Dateien ändern, ohne Microsoft Office installiert zu haben?
-- **A:** Ja, Aspose.Slides funktioniert unabhängig von Microsoft Office-Installationen.
+**Kann ich PowerPoint-Dateien ändern, ohne Microsoft Office installiert zu haben?**  
+Ja, Aspose.Slides funktioniert unabhängig von Microsoft Office-Installationen.
 
-**Frage 3:** Was sind die Systemanforderungen für die Verwendung von Aspose.Slides Java?
-- **A:** Ein kompatibles JDK und entweder Maven oder Gradle, das in Ihrer Projektumgebung eingerichtet ist, sind erforderlich.
+**Was sind die Systemanforderungen für die Verwendung von Aspose.Slides Java?**  
+Ein kompatibles JDK und entweder Maven oder Gradle, das in Ihrer Projektumgebung eingerichtet ist, sind erforderlich.
 
-**Frage 4:** Wie füge ich den Formen in meiner Präsentation Text hinzu?
-- **A:** Verwenden `getTextFrame().setText()` auf dem Formobjekt, um seinen Textinhalt zu ändern.
+**Wie füge ich den Formen in meiner Präsentation Text hinzu?**  
+Verwenden `getTextFrame().setText()` auf dem Formobjekt, um seinen Textinhalt zu ändern.
 
-**F5:** Ist es möglich, Folienübergänge mit Aspose.Slides Java zu automatisieren?
-- **A:** Ja, Sie können Folienübergänge mithilfe der Aspose.Slides-Funktionen programmgesteuert festlegen und automatisieren.
+**Ist es möglich, Folienübergänge mit Aspose.Slides Java zu automatisieren?**  
+Ja, Sie können Folienübergänge mithilfe der Aspose.Slides-Funktionen programmgesteuert festlegen und automatisieren.

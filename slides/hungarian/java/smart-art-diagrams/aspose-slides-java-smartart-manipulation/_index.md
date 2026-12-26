@@ -178,20 +178,21 @@ try {
 Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Slides Java-alapú változatát SmartArt grafikák hozzáadásához és kezeléséhez a prezentációidban. A következő lépéseket követve könnyedén javíthatod a diák vizuális megjelenését. Az Aspose.Slides funkcióinak további felfedezéséhez tekintsd meg az átfogó dokumentációját, vagy kísérletezz a speciális testreszabási lehetőségekkel.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Slides-t licenc nélkül?**
-- V: Igen, de próbaüzemmódban működik bizonyos korlátozásokkal. Szerezzen be egy ideiglenes vagy teljes licencet a korlátlan hozzáféréshez.
 
-**2. kérdés: Hogyan tudom tovább testreszabni a SmartArt-elrendezéseket?**
-- A: Fedezzen fel további elrendezéstípusokat és csomópont-tulajdonságokat a SmartArt-grafikák testreszabásához.
+**1. kérdés: Használhatom az Aspose.Slides-t licenc nélkül?**  
+Igen, de próbaüzemmódban működik bizonyos korlátozásokkal. Szerezzen be egy ideiglenes vagy teljes licencet a korlátlan hozzáféréshez.
 
-**3. kérdés: Mi van, ha a prezentációs fájlom mentés után megsérül?**
-- A: Győződjön meg arról, hogy a mentési útvonal érvényes, és rendelkezik a megfelelő írási jogosultságokkal. Nagy fájlok kezelése esetén ellenőrizze a Java memóriabeállításait.
+**2. kérdés: Hogyan tudom tovább testreszabni a SmartArt-elrendezéseket?**  
+Fedezzen fel további elrendezéstípusokat és csomópont-tulajdonságokat a SmartArt-grafikák testreszabásához.
 
-**4. kérdés: Integrálhatom az Aspose.Slides-t más Java könyvtárakkal?**
-- V: Igen, zökkenőmentesen kombinálható más Java keretrendszerekkel a fokozott funkcionalitás érdekében.
+**3. kérdés: Mi van, ha a prezentációs fájlom mentés után megsérül?**  
+Győződjön meg arról, hogy a mentési útvonal érvényes, és rendelkezik a megfelelő írási jogosultságokkal. Nagy fájlok kezelése esetén ellenőrizze a Java memóriabeállításait.
 
-**5. kérdés: Hogyan kezeljem a SmartArt-szerkesztés során fellépő hibákat?**
-- A: A try-catch blokkok segítségével kezelheti a kivételeket és naplózhatja a hibákat a hibaelhárításhoz.
+**4. kérdés: Integrálhatom az Aspose.Slides-t más Java könyvtárakkal?**  
+Igen, zökkenőmentesen kombinálható más Java keretrendszerekkel a fokozott funkcionalitás érdekében.
+
+**5. kérdés: Hogyan kezeljem a SmartArt-szerkesztés során fellépő hibákat?**  
+A try-catch blokkok segítségével kezelheti a kivételeket és naplózhatja a hibákat a hibaelhárításhoz.
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)

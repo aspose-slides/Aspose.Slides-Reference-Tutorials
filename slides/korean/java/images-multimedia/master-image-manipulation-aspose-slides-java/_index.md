@@ -184,20 +184,20 @@ presentation.save(outputDir + "/Adding Picture Frame with Relative Scale_out.ppt
 
 ## FAQ 섹션
 
-**질문 1: Java용 Aspose.Slides란 무엇인가요?**
-- **에이**: Java를 사용하여 프로그래밍 방식으로 프레젠테이션을 만들고, 수정하고, 저장할 수 있는 라이브러리입니다.
+**Java용 Aspose.Slides란 무엇인가요?**  
+**에이**: Java를 사용하여 프로그래밍 방식으로 프레젠테이션을 만들고, 수정하고, 저장할 수 있는 라이브러리입니다.
 
-**질문 2: Maven을 사용하여 Aspose.Slides를 설치하려면 어떻게 해야 하나요?**
-- **에이**: 종속성을 추가하세요 `pom.xml` 위에 표시된 대로 파일입니다.
+**Maven을 사용하여 Aspose.Slides를 설치하려면 어떻게 해야 하나요?**  
+**에이**: 종속성을 추가하세요 `pom.xml` 위에 표시된 대로 파일입니다.
 
-**질문 3: Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-- **에이**: 네, Aspose는 .NET, C++ 등 다양한 라이브러리를 제공합니다. [선적 서류 비치](https://reference.aspose.com/) 자세한 내용은.
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+**에이**: 네, Aspose는 .NET, C++ 등 다양한 라이브러리를 제공합니다. [선적 서류 비치](https://reference.aspose.com/) 자세한 내용은.
 
-**Q4: 대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
-- **에이**: 리소스를 효과적으로 관리하고 효율적인 데이터 구조를 사용하여 코드를 최적화하세요.
+**대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
+**에이**: 리소스를 효과적으로 관리하고 효율적인 데이터 구조를 사용하여 코드를 최적화하세요.
 
-**질문 5: Aspose.Slides의 무료 버전이 있나요?**
-- **에이**: 네, 다음으로 시작할 수 있습니다. [무료 체험](https://releases.aspose.com/slides/java/) 기능을 테스트해 보세요.
+**Aspose.Slides의 무료 버전이 있나요?**  
+**에이**: 네, 다음으로 시작할 수 있습니다. [무료 체험](https://releases.aspose.com/slides/java/) 기능을 테스트해 보세요.
 
 ## 자원
 

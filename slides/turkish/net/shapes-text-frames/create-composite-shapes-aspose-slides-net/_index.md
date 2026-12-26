@@ -106,16 +106,22 @@ Ayrıca Aspose.Slides'ı içerik yönetim platformları veya otomatik raporlama 
 ## Çözüm
 Bu kılavuzda, .NET için Aspose.Slides kullanarak bileşik özel şekiller oluşturmayı öğrendiniz. Ana hatları verilen adımları izleyerek, sunumlarınızı ihtiyaçlarınıza göre uyarlanmış karmaşık tasarımlarla geliştirebilirsiniz. Bu öğreticiyi yararlı bulduysanız, Aspose.Slides'ın sunduğu daha fazla şeyi keşfetmek için [belgeleme](https://reference.aspose.com/slides/net/).
 ## SSS Bölümü
-**S1: Aspose.Slides'ta bileşik şekil nedir?**
-- Bileşik şekil, birden fazla geometrik yolu tek bir özel tasarımda birleştirir.
-**S2: Aspose.Slides for .NET'i nasıl yüklerim?**
-- Paketi projenize eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi'ni kullanın.
-**S3: Aspose.Slides'ı ticari projelerde kullanabilir miyim?**
-- Evet, ancak geçerli bir lisans gereklidir. Yeteneklerini keşfetmek istiyorsanız ücretsiz denemeyle başlayın.
-**S4: Bileşik şekiller oluştururken karşılaşılan yaygın sorunlar nelerdir?**
-- Birleştirme için yolların düzgün tanımlandığından ve uyumlu olduğundan emin olun; lisanslama hatalarını kontrol edin.
-**S5: Aspose.Slides uygulamalarımda performansı nasıl optimize edebilirim?**
-- Verimli veri işleme uygulamalarını kullanın, kütüphanenizi güncel tutun ve bellek kullanımını etkili bir şekilde yönetin.
+
+**S1: Aspose.Slides'ta bileşik şekil nedir?**  
+Bileşik şekil, birden fazla geometrik yolu tek bir özel tasarımda birleştirir.
+
+**S2: Aspose.Slides for .NET'i nasıl yüklerim?**  
+Paketi projenize eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi'ni kullanın.
+
+**S3: Aspose.Slides'ı ticari projelerde kullanabilir miyim?**  
+Evet, ancak geçerli bir lisans gereklidir. Yeteneklerini keşfetmek istiyorsanız ücretsiz denemeyle başlayın.
+
+**S4: Bileşik şekiller oluştururken karşılaşılan yaygın sorunlar nelerdir?**  
+Birleştirme için yolların düzgün tanımlandığından ve uyumlu olduğundan emin olun; lisanslama hatalarını kontrol edin.
+
+**S5: Aspose.Slides uygulamalarımda performansı nasıl optimize edebilirim?**  
+Verimli veri işleme uygulamalarını kullanın, kütüphanenizi güncel tutun ve bellek kullanımını etkili bir şekilde yönetin.
+
 ## Kaynaklar
 Daha fazla bilgi için şuraya bakın:
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)

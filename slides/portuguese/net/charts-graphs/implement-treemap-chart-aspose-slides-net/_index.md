@@ -136,20 +136,21 @@ Você adicionou com sucesso um gráfico TreeMap à sua apresentação usando o A
 Pronto para dar o próximo passo? Experimente implementar esta solução em seus projetos e veja a diferença!
 
 ## Seção de perguntas frequentes
-**T1: Como posso garantir que meu gráfico TreeMap seja visualmente atraente?**
-- Personalize cores e fontes usando as opções de estilo do Aspose.Slides.
 
-**P2: Posso adicionar vários gráficos em uma única apresentação?**
-- Sim, você pode adicionar quantos gráficos forem necessários repetindo as etapas para cada novo slide ou seção.
+**Como posso garantir que meu gráfico TreeMap seja visualmente atraente?**  
+Personalize cores e fontes usando as opções de estilo do Aspose.Slides.
 
-**P3: E se meus dados excederem os limites do gráfico?**
-- Considere dividir dados em vários gráficos ou resumir conjuntos de dados complexos.
+**Posso adicionar vários gráficos em uma única apresentação?**  
+Sim, você pode adicionar quantos gráficos forem necessários repetindo as etapas para cada novo slide ou seção.
 
-**Q4: Há suporte para recursos interativos nos gráficos do TreeMap?**
-- O Aspose.Slides se concentra na criação de apresentações; a interatividade é limitada, mas pode ser aprimorada com ferramentas externas.
+**E se meus dados excederem os limites do gráfico?**  
+Considere dividir dados em vários gráficos ou resumir conjuntos de dados complexos.
 
-**Q5: Como lidar com erros durante a implementação?**
-- Consulte a documentação e os fóruns da comunidade do Aspose.Slides para obter dicas de solução de problemas.
+**Há suporte para recursos interativos nos gráficos do TreeMap?**  
+O Aspose.Slides se concentra na criação de apresentações; a interatividade é limitada, mas pode ser aprimorada com ferramentas externas.
+
+**Como lidar com erros durante a implementação?**  
+Consulte a documentação e os fóruns da comunidade do Aspose.Slides para obter dicas de solução de problemas.
 
 ## Recursos
 Para leitura adicional e recursos, explore:

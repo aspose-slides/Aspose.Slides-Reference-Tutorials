@@ -171,20 +171,20 @@ Megtanultad, hogyan hozhatsz létre többszintű felsorolásjeleket egy prezent�
 
 ## GYIK szekció
 
-**1. kérdés: Maximálisan hány felsorolásjelszint támogatott?**
-- Az Aspose.Slides több beágyazási szintet tesz lehetővé; azonban a gyakorlatban a vizuális áttekinthetőségnek kell meghatároznia, hogy hányat használunk.
+**1. kérdés: Maximálisan hány felsorolásjelszint támogatott?**  
+Az Aspose.Slides több beágyazási szintet tesz lehetővé; azonban a gyakorlatban a vizuális áttekinthetőségnek kell meghatároznia, hogy hányat használunk.
 
-**2. kérdés: Testreszabhatom a felsorolásjelek színeit és alakját?**
-- Igen, a felsorolásjelek színét és alakját is beállíthatod az Aspose.Slides-ban elérhető különféle tulajdonságok használatával.
+**2. kérdés: Testreszabhatom a felsorolásjelek színeit és alakját?**  
+Igen, a felsorolásjelek színét és alakját is beállíthatod az Aspose.Slides-ban elérhető különféle tulajdonságok használatával.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-- Használjon memóriahatékony gyakorlatokat, például törölje a fel nem használt erőforrásokat, és strukturálja a kódját az erőforrás-felhasználás minimalizálása érdekében.
+**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Használjon memóriahatékony gyakorlatokat, például törölje a fel nem használt erőforrásokat, és strukturálja a kódját az erőforrás-felhasználás minimalizálása érdekében.
 
-**4. kérdés: Lehetséges az Aspose.Slides integrálása más Python könyvtárakkal?**
-- Igen, kombinálható olyan könyvtárakkal, mint a Pandas az adatvezérelt diák generálásához vagy a Matplotlib a vizualizációkhoz.
+**4. kérdés: Lehetséges az Aspose.Slides integrálása más Python könyvtárakkal?**  
+Igen, kombinálható olyan könyvtárakkal, mint a Pandas az adatvezérelt diák generálásához vagy a Matplotlib a vizualizációkhoz.
 
-**5. kérdés: Hol találok további példákat az Aspose.Slides speciális funkcióira?**
-- Ellenőrizze a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) és böngésszen a közösségi fórumokon, hogy más felhasználóktól megtudja, mire gondol.
+**5. kérdés: Hol találok további példákat az Aspose.Slides speciális funkcióira?**  
+Ellenőrizze a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/) és böngésszen a közösségi fórumokon, hogy más felhasználóktól megtudja, mire gondol.
 
 ## Erőforrás
 

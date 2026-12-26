@@ -213,17 +213,17 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 자동�
 
 ## FAQ 섹션
 
-**질문 1:** Aspose.Slides에서 예외를 어떻게 처리하나요?
-- **에이:** 프레젠테이션 처리 중에 런타임 예외를 관리하려면 try-catch 블록을 사용합니다.
+**질문 1: Aspose.Slides에서 예외를 어떻게 처리하나요?**  
+프레젠테이션 처리 중에 런타임 예외를 관리하려면 try-catch 블록을 사용합니다.
 
-**질문 2:** Microsoft Office가 설치되지 않은 상태에서 PowerPoint 파일을 수정할 수 있나요?
-- **에이:** 네, Aspose.Slides는 Microsoft Office 설치와 독립적으로 작동합니다.
+**질문 2: Microsoft Office가 설치되지 않은 상태에서 PowerPoint 파일을 수정할 수 있나요?**  
+네, Aspose.Slides는 Microsoft Office 설치와 독립적으로 작동합니다.
 
-**질문 3:** Aspose.Slides Java를 사용하기 위한 시스템 요구 사항은 무엇입니까?
-- **에이:** 프로젝트 환경에는 호환되는 JDK와 Maven 또는 Gradle이 설정되어 있어야 합니다.
+**질문 3: Aspose.Slides Java를 사용하기 위한 시스템 요구 사항은 무엇입니까?**  
+프로젝트 환경에는 호환되는 JDK와 Maven 또는 Gradle이 설정되어 있어야 합니다.
 
-**질문 4:** 프레젠테이션의 도형에 텍스트를 추가하려면 어떻게 해야 하나요?
-- **에이:** 사용 `getTextFrame().setText()` 모양 개체의 텍스트 내용을 수정합니다.
+**질문 4: 프레젠테이션의 도형에 텍스트를 추가하려면 어떻게 해야 하나요?**  
+사용 `getTextFrame().setText()` 모양 개체의 텍스트 내용을 수정합니다.
 
-**질문 5:** Aspose.Slides Java를 사용하여 슬라이드 전환을 자동화할 수 있나요?
-- **에이:** 네, Aspose.Slides 기능을 사용하여 슬라이드 전환을 프로그래밍 방식으로 설정하고 자동화할 수 있습니다.
+**질문 5: Aspose.Slides Java를 사용하여 슬라이드 전환을 자동화할 수 있나요?**  
+네, Aspose.Slides 기능을 사용하여 슬라이드 전환을 프로그래밍 방식으로 설정하고 자동화할 수 있습니다.

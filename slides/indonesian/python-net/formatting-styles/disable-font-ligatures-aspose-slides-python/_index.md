@@ -136,20 +136,20 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Terapkan solusi ini hari ini
 
 ## Bagian FAQ
 
-**Q1: Mengapa menonaktifkan ligatur font dalam ekspor HTML?**
-- **A**: Menonaktifkan ligatur memastikan konsistensi teks, terutama penting untuk pencitraan merek dan aksesibilitas.
+**Q1: Mengapa menonaktifkan ligatur font dalam ekspor HTML?**  
+**A**: Menonaktifkan ligatur memastikan konsistensi teks, terutama penting untuk pencitraan merek dan aksesibilitas.
 
-**Q2: Dapatkah saya mengubah pengaturan ekspor lainnya menggunakan Aspose.Slides?**
-- **A**: Ya, `HtmlOptions` menawarkan beberapa konfigurasi untuk menyesuaikan output Anda lebih lanjut.
+**Q2: Dapatkah saya mengubah pengaturan ekspor lainnya menggunakan Aspose.Slides?**  
+**A**: Ya, `HtmlOptions` menawarkan beberapa konfigurasi untuk menyesuaikan output Anda lebih lanjut.
 
-**Q3: Apakah Aspose.Slides gratis untuk digunakan?**
-- **A**: Versi uji coba tersedia untuk pengujian, tetapi pembelian lisensi diperlukan untuk fitur lengkap.
+**Q3: Apakah Aspose.Slides gratis untuk digunakan?**  
+**A**: Versi uji coba tersedia untuk pengujian, tetapi pembelian lisensi diperlukan untuk fitur lengkap.
 
-**Q4: Bagaimana jika saya mengalami kesalahan selama ekspor?**
-- **A**: Periksa jalur file dan pastikan Anda menggunakan versi pustaka terbaru. Lihat [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
+**Q4: Bagaimana jika saya mengalami kesalahan selama ekspor?**  
+**A**: Periksa jalur file dan pastikan Anda menggunakan versi pustaka terbaru. Lihat [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
 
-**Q5: Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan sistem lain?**
-- **A**Gunakan API-nya untuk mengotomatiskan ekspor di berbagai lingkungan, dari aplikasi web hingga utilitas desktop.
+**Q5: Bagaimana saya dapat mengintegrasikan Aspose.Slides dengan sistem lain?**  
+**A**Gunakan API-nya untuk mengotomatiskan ekspor di berbagai lingkungan, dari aplikasi web hingga utilitas desktop.
 
 ## Sumber daya
 

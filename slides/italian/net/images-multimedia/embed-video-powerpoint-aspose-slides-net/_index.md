@@ -152,20 +152,20 @@ Per esplorare ulteriormente le funzionalità di Aspose.Slides, valuta la possibi
 
 ## Sezione FAQ
 
-**D1: Posso aggiungere più video a una singola diapositiva?**
-- Sì, puoi aggiungere più fotogrammi video a qualsiasi diapositiva ripetendo l'operazione `AddVideoFrame` metodo per ogni video.
+**D1: Posso aggiungere più video a una singola diapositiva?**  
+Sì, puoi aggiungere più fotogrammi video a qualsiasi diapositiva ripetendo l'operazione `AddVideoFrame` metodo per ogni video.
 
-**D2: Quali formati di file sono supportati per l'incorporamento di video?**
-- Aspose.Slides supporta formati video comuni come AVI e MP4. Consulta la documentazione ufficiale per un elenco completo.
+**D2: Quali formati di file sono supportati per l'incorporamento di video?**  
+Aspose.Slides supporta formati video comuni come AVI e MP4. Consulta la documentazione ufficiale per un elenco completo.
 
-**D3: Come posso gestire i file video lunghi nelle presentazioni?**
-- Se la lunghezza diventa un problema, valuta la possibilità di tagliare i video alle parti essenziali o di collegarli a fonti multimediali esterne.
+**D3: Come posso gestire i file video lunghi nelle presentazioni?**  
+Se la lunghezza diventa un problema, valuta la possibilità di tagliare i video alle parti essenziali o di collegarli a fonti multimediali esterne.
 
-**D4: È possibile personalizzare i controlli di riproduzione all'interno della diapositiva?**
-- Sebbene Aspose.Slides consenta la configurazione delle impostazioni di riproduzione di base, la personalizzazione avanzata dei controlli potrebbe richiedere una logica di programmazione aggiuntiva.
+**D4: È possibile personalizzare i controlli di riproduzione all'interno della diapositiva?**  
+Sebbene Aspose.Slides consenta la configurazione delle impostazioni di riproduzione di base, la personalizzazione avanzata dei controlli potrebbe richiedere una logica di programmazione aggiuntiva.
 
-**D5: Posso utilizzare questa funzionalità in un'applicazione web?**
-- Sì, Aspose.Slides per .NET può essere utilizzato nelle applicazioni lato server per generare presentazioni con video incorporati a livello di programmazione.
+**D5: Posso utilizzare questa funzionalità in un'applicazione web?**  
+Sì, Aspose.Slides per .NET può essere utilizzato nelle applicazioni lato server per generare presentazioni con video incorporati a livello di programmazione.
 
 ## Risorse
 

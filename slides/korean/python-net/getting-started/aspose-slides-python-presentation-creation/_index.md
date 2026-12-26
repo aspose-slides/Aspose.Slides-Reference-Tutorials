@@ -143,20 +143,21 @@ Python용 Aspose.Slides를 사용하여 역동적인 프레젠테이션을 만�
 Aspose.Slides의 기능을 더 자세히 알아보려면, 광범위한 문서를 살펴보거나 애니메이션과 전환과 같은 추가 기능을 실험해 보세요.
 
 ## FAQ 섹션
-**질문 1: Python에 Aspose.Slides를 어떻게 설치하나요?**
-- **에이**: 사용 `pip install aspose.slides` 터미널에서.
 
-**질문 2: 이 라이브러리를 프레젠테이션 일괄 처리에 사용할 수 있나요?**
-- **에이**: 네, 루프와 함수를 사용하여 여러 파일에 걸쳐 작업을 자동화할 수 있습니다.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+**에이**: 사용 `pip install aspose.slides` 터미널에서.
 
-**Q3: Aspose.Slides Python의 주요 기능은 무엇입니까?**
-- **에이**: 사용자 정의 가능한 슬라이드 배경, 섹션 구성, 요약 확대/축소 프레임 등이 있습니다.
+**이 라이브러리를 프레젠테이션 일괄 처리에 사용할 수 있나요?**  
+**에이**: 네, 루프와 함수를 사용하여 여러 파일에 걸쳐 작업을 자동화할 수 있습니다.
 
-**질문 4: Aspose.Slides를 사용하는 데 비용이 드나요?**
-- **에이**: 임시 라이선스로 무료로 사용해 보실 수 있습니다. 필요에 따라 구매 여부는 선택 사항입니다.
+**Aspose.Slides Python의 주요 기능은 무엇입니까?**  
+**에이**: 사용자 정의 가능한 슬라이드 배경, 섹션 구성, 요약 확대/축소 프레임 등이 있습니다.
 
-**Q5: 임시면허를 신청하려면 어떻게 해야 하나요?**
-- **에이**: 방문하세요 [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
+**Aspose.Slides를 사용하는 데 비용이 드나요?**  
+**에이**: 임시 라이선스로 무료로 사용해 보실 수 있습니다. 필요에 따라 구매 여부는 선택 사항입니다.
+
+**임시면허를 신청하려면 어떻게 해야 하나요?**  
+**에이**: 방문하세요 [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하려면.
 
 ## 자원
 - [Aspose.Slides Python 문서](https://reference.aspose.com/slides/python-net/)

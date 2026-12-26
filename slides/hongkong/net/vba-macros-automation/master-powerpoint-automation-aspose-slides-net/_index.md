@@ -139,20 +139,21 @@ presentation.Save(dataDir + "/SetTextFontProperties_out.pptx", SaveFormat.Pptx);
 今天就嘗試在您的專案中實現這些功能吧！
 
 ## 常見問題部分
-**問題1：Aspose.Slides 所需的最低 .NET 框架版本是多少？**
-- A1：Aspose.Slides 支援多個版本，但建議使用 .NET Framework 4.6.1 或更高版本以獲得最佳相容性。
 
-**問題 2：除了矩形，我還可以建立其他形狀的投影片嗎？**
-- 答案2：是的，Aspose.Slides 支援多種形狀類型，包括圓形、線條和更複雜的圖形。
+**Aspose.Slides 所需的最低 .NET 框架版本是多少？**  
+Aspose.Slides 支援多個版本，但建議使用 .NET Framework 4.6.1 或更高版本以獲得最佳相容性。
 
-**Q3：儲存簡報時出現異常如何處理？**
-- A3：使用try-catch區塊來管理保存作業期間可能發生的異常。
+**除了矩形，我還可以建立其他形狀的投影片嗎？**  
+是的，Aspose.Slides 支援多種形狀類型，包括圓形、線條和更複雜的圖形。
 
-**Q4：有沒有辦法用 Aspose.Slides 批次處理多個 PowerPoint 檔案？**
-- A4：是的，您可以遍歷目錄並套用轉換或大量產生投影片。
+**儲存簡報時出現異常如何處理？**  
+使用try-catch區塊來管理保存作業期間可能發生的異常。
 
-**Q5：如果我需要為形狀添加圖像怎麼辦？**
-- A5：您可以使用 `PictureFrame` Aspose.Slides 中的類別可以輕鬆地將圖像插入形狀中。
+**有沒有辦法用 Aspose.Slides 批次處理多個 PowerPoint 檔案？**  
+是的，您可以遍歷目錄並套用轉換或大量產生投影片。
+
+**如果我需要為形狀添加圖像怎麼辦？**  
+您可以使用 `PictureFrame` Aspose.Slides 中的類別可以輕鬆地將圖像插入形狀中。
 
 ## 資源
 - **文件**： [Aspose.Slides文檔](https://reference.aspose.com/slides/net/)

@@ -151,20 +151,20 @@ Kolejne kroki mogą obejmować eksplorację bardziej złożonych operacji na sla
 
 ## Sekcja FAQ
 
-**P1: Jaki jest główny cel pobierania efektywnych właściwości ramki tekstowej?**
-- A: Umożliwia szczegółową kontrolę formatowania tekstu na slajdach programu PowerPoint, gwarantując spójność różnych prezentacji.
+**P1: Jaki jest główny cel pobierania efektywnych właściwości ramki tekstowej?**  
+Umożliwia szczegółową kontrolę formatowania tekstu na slajdach programu PowerPoint, gwarantując spójność różnych prezentacji.
 
-**P2: Czy mogę używać Aspose.Slides bez natychmiastowego zakupu licencji?**
-- O: Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej, aby ocenić jego możliwości.
+**P2: Czy mogę używać Aspose.Slides bez natychmiastowego zakupu licencji?**  
+Tak, możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej, aby ocenić jego możliwości.
 
-**P3: Jak radzić sobie z wieloma ramkami tekstowymi na jednym slajdzie?**
-- A: Przejrzyj kolekcję kształtów i zastosuj podobną logikę do każdego z nich `IAutoShape`.
+**P3: Jak radzić sobie z wieloma ramkami tekstowymi na jednym slajdzie?**  
+Przejrzyj kolekcję kształtów i zastosuj podobną logikę do każdego z nich `IAutoShape`.
 
-**P4: Na co należy zwrócić uwagę, używając Aspose.Slides w aplikacjach na dużą skalę?**
-- A: Należy zwrócić uwagę na zarządzanie pamięcią, używać wydajnych struktur danych i w miarę możliwości korzystać z przetwarzania wsadowego.
+**P4: Na co należy zwrócić uwagę, używając Aspose.Slides w aplikacjach na dużą skalę?**  
+Należy zwrócić uwagę na zarządzanie pamięcią, używać wydajnych struktur danych i w miarę możliwości korzystać z przetwarzania wsadowego.
 
-**P5: Czy istnieją alternatywne biblioteki do edycji prezentacji PowerPoint w języku Java?**
-- O: Tak, ale Aspose.Slides oferuje kompleksowy zestaw funkcji, który jest szczególnie przydatny w rozwiązaniach klasy korporacyjnej.
+**P5: Czy istnieją alternatywne biblioteki do edycji prezentacji PowerPoint w języku Java?**  
+Tak, ale Aspose.Slides oferuje kompleksowy zestaw funkcji, który jest szczególnie przydatny w rozwiązaniach klasy korporacyjnej.
 
 ## Zasoby
 

@@ -152,20 +152,20 @@ Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u overwegen om e
 
 ## FAQ-sectie
 
-**V1: Kan ik meerdere video's aan één dia toevoegen?**
-- Ja, u kunt meerdere videoframes aan elke dia toevoegen door de `AddVideoFrame` methode voor elke video.
+**V1: Kan ik meerdere video's aan één dia toevoegen?**  
+Ja, u kunt meerdere videoframes aan elke dia toevoegen door de `AddVideoFrame` methode voor elke video.
 
-**V2: Welke bestandsindelingen worden ondersteund voor het insluiten van video's?**
-- Aspose.Slides ondersteunt gangbare videoformaten zoals AVI en MP4. Raadpleeg de officiële documentatie voor een complete lijst.
+**V2: Welke bestandsindelingen worden ondersteund voor het insluiten van video's?**  
+Aspose.Slides ondersteunt gangbare videoformaten zoals AVI en MP4. Raadpleeg de officiële documentatie voor een complete lijst.
 
-**V3: Hoe ga ik om met lange videobestanden in presentaties?**
-- Overweeg om video's in te korten tot de essentiële onderdelen of om te linken naar externe mediabronnen als de lengte een probleem wordt.
+**V3: Hoe ga ik om met lange videobestanden in presentaties?**  
+Overweeg om video's in te korten tot de essentiële onderdelen of om te linken naar externe mediabronnen als de lengte een probleem wordt.
 
-**V4: Is het mogelijk om de afspeelbediening binnen de dia aan te passen?**
-- Met Aspose.Slides kunt u basisinstellingen voor het afspelen configureren, maar voor geavanceerde aanpassingen is mogelijk aanvullende programmeerlogica nodig.
+**V4: Is het mogelijk om de afspeelbediening binnen de dia aan te passen?**  
+Met Aspose.Slides kunt u basisinstellingen voor het afspelen configureren, maar voor geavanceerde aanpassingen is mogelijk aanvullende programmeerlogica nodig.
 
-**V5: Kan ik deze functie gebruiken in een webapplicatie?**
-- Ja, Aspose.Slides voor .NET kan worden gebruikt in server-side applicaties om programmatisch presentaties met ingesloten video's te genereren.
+**V5: Kan ik deze functie gebruiken in een webapplicatie?**  
+Ja, Aspose.Slides voor .NET kan worden gebruikt in server-side applicaties om programmatisch presentaties met ingesloten video's te genereren.
 
 ## Bronnen
 

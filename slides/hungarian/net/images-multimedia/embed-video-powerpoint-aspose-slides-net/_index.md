@@ -152,20 +152,20 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet továb
 
 ## GYIK szekció
 
-**1. kérdés: Hozzáadhatok több videót egyetlen diához?**
-- Igen, több videoképkockát is hozzáadhat bármelyik diához a művelet ismétlésével. `AddVideoFrame` módszer minden videóhoz.
+**1. kérdés: Hozzáadhatok több videót egyetlen diához?**  
+Igen, több videoképkockát is hozzáadhat bármelyik diához a művelet ismétlésével. `AddVideoFrame` módszer minden videóhoz.
 
-**2. kérdés: Milyen fájlformátumok támogatottak a videók beágyazásához?**
-- Az Aspose.Slides támogatja az olyan elterjedt videoformátumokat, mint az AVI és az MP4. A teljes listát a hivatalos dokumentációban találja.
+**2. kérdés: Milyen fájlformátumok támogatottak a videók beágyazásához?**  
+Az Aspose.Slides támogatja az olyan elterjedt videoformátumokat, mint az AVI és az MP4. A teljes listát a hivatalos dokumentációban találja.
 
-**3. kérdés: Hogyan kezeljem a hosszú videofájlokat a prezentációkban?**
-- Ha a videók hossza problémát okoz, érdemes lehet a lényegre törő részeket megvágni, vagy külső médiaforrásokra mutató hivatkozásokat használni.
+**3. kérdés: Hogyan kezeljem a hosszú videofájlokat a prezentációkban?**  
+Ha a videók hossza problémát okoz, érdemes lehet a lényegre törő részeket megvágni, vagy külső médiaforrásokra mutató hivatkozásokat használni.
 
-**4. kérdés: Lehetséges a lejátszási vezérlők testreszabása a dián belül?**
-- Míg az Aspose.Slides lehetővé teszi az alapvető lejátszási beállítások konfigurálását, a vezérlés speciális testreszabásához további programozási logika szükséges lehet.
+**4. kérdés: Lehetséges a lejátszási vezérlők testreszabása a dián belül?**  
+Míg az Aspose.Slides lehetővé teszi az alapvető lejátszási beállítások konfigurálását, a vezérlés speciális testreszabásához további programozási logika szükséges lehet.
 
-**5. kérdés: Használhatom ezt a funkciót egy webes alkalmazásban?**
-- Igen, az Aspose.Slides for .NET használható szerveroldali alkalmazásokban beágyazott videókat tartalmazó prezentációk programozott létrehozására.
+**5. kérdés: Használhatom ezt a funkciót egy webes alkalmazásban?**  
+Igen, az Aspose.Slides for .NET használható szerveroldali alkalmazásokban beágyazott videókat tartalmazó prezentációk programozott létrehozására.
 
 ## Erőforrás
 

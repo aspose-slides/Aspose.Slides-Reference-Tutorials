@@ -115,20 +115,21 @@ W tym samouczku sprawdziliśmy, jak używać Aspose.Slides dla Pythona do genero
 Następne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji Aspose.Slides lub integrację tej funkcjonalności z większą aplikacją. Zachęcamy do eksperymentowania z możliwościami biblioteki!
 
 ## Sekcja FAQ
-**P1: Czy mogę wygenerować miniatury dla wszystkich slajdów w prezentacji?**
-- Tak, przejdź przez pętlę `pres.slides` i zastosuj ten sam proces dla każdego slajdu.
 
-**P2: Jak radzić sobie z dużymi prezentacjami, nie wyczerpując przy tym pamięci?**
-- Przetwarzaj slajdy pojedynczo i wyraźnie zwalniaj zasoby po zakończeniu.
+**P1: Czy mogę wygenerować miniatury dla wszystkich slajdów w prezentacji?**  
+Tak, przejdź przez pętlę `pres.slides` i zastosuj ten sam proces dla każdego slajdu.
 
-**P3: Czy można dostosować wymiary miniatury?**
-- Oczywiście! Zmień parametry w `get_image()` aby ustawić żądany rozmiar.
+**P2: Jak radzić sobie z dużymi prezentacjami, nie wyczerpując przy tym pamięci?**  
+Przetwarzaj slajdy pojedynczo i wyraźnie zwalniaj zasoby po zakończeniu.
 
-**P4: Czy można generować miniatury z plików chronionych hasłem?**
-- Tak, podaj hasło podczas ładowania prezentacji za pomocą `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**P3: Czy można dostosować wymiary miniatury?**  
+Oczywiście! Zmień parametry w `get_image()` aby ustawić żądany rozmiar.
 
-**P5: Czy istnieją jakieś ograniczenia co do formatów obrazów do zapisywania miniatur?**
-- Choć powszechnie używany jest format JPEG, można wypróbować inne formaty, np. PNG, zmieniając parametr metody.
+**P4: Czy można generować miniatury z plików chronionych hasłem?**  
+Tak, podaj hasło podczas ładowania prezentacji za pomocą `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**P5: Czy istnieją jakieś ograniczenia co do formatów obrazów do zapisywania miniatur?**  
+Choć powszechnie używany jest format JPEG, można wypróbować inne formaty, np. PNG, zmieniając parametr metody.
 
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:

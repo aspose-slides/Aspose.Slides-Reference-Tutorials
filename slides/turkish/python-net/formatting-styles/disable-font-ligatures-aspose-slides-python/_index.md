@@ -136,20 +136,20 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümü b
 
 ## SSS Bölümü
 
-**S1: HTML dışa aktarımlarında yazı tipi bağları neden devre dışı bırakılmalı?**
-- **A**: Bağları devre dışı bırakmak, özellikle markalaşma ve erişilebilirlik açısından önemli olan metin tutarlılığını sağlar.
+**S1: HTML dışa aktarımlarında yazı tipi bağları neden devre dışı bırakılmalı?**  
+**A**: Bağları devre dışı bırakmak, özellikle markalaşma ve erişilebilirlik açısından önemli olan metin tutarlılığını sağlar.
 
-**S2: Aspose.Slides'ı kullanarak diğer dışa aktarma ayarlarını değiştirebilir miyim?**
-- **A**: Evet, `HtmlOptions` çıktınızı daha da özelleştirmek için birden fazla yapılandırma sunar.
+**S2: Aspose.Slides'ı kullanarak diğer dışa aktarma ayarlarını değiştirebilir miyim?**  
+**A**: Evet, `HtmlOptions` çıktınızı daha da özelleştirmek için birden fazla yapılandırma sunar.
 
-**S3: Aspose.Slides'ı kullanmak ücretsiz mi?**
-- **A**:Test için deneme sürümü mevcuttur, ancak tüm özellikleri kullanmak için lisans satın alınması gerekir.
+**S3: Aspose.Slides'ı kullanmak ücretsiz mi?**  
+**A**:Test için deneme sürümü mevcuttur, ancak tüm özellikleri kullanmak için lisans satın alınması gerekir.
 
-**S4: İhracat sırasında hatalarla karşılaşırsam ne olur?**
-- **A**: Dosya yollarını kontrol edin ve en son kitaplık sürümünü kullandığınızdan emin olun. Bkz. [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11) yardım için.
+**S4: İhracat sırasında hatalarla karşılaşırsam ne olur?**  
+**A**: Dosya yollarını kontrol edin ve en son kitaplık sürümünü kullandığınızdan emin olun. Bkz. [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11) yardım için.
 
-**S5: Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**
-- **A**:Web uygulamalarından masaüstü yardımcı programlarına kadar çeşitli ortamlarda dışa aktarma işlemlerini otomatikleştirmek için API'sini kullanın.
+**S5: Aspose.Slides'ı diğer sistemlerle nasıl entegre edebilirim?**  
+**A**:Web uygulamalarından masaüstü yardımcı programlarına kadar çeşitli ortamlarda dışa aktarma işlemlerini otomatikleştirmek için API'sini kullanın.
 
 ## Kaynaklar
 

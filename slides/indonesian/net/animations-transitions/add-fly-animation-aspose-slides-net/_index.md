@@ -101,16 +101,22 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang baik tentang cara menamb
 Langkah selanjutnya termasuk bereksperimen dengan efek animasi yang berbeda atau mengintegrasikan teknik ini ke dalam proyek yang lebih besar di mana konten presentasi yang dinamis sangat penting.
 Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini di proyek Anda berikutnya dan lihat bagaimana solusi ini mengubah presentasi Anda!
 ## Bagian FAQ
-**Q1: Dapatkah saya menerapkan beberapa animasi ke satu paragraf?**
-- Ya, Anda dapat menambahkan berbagai efek secara berurutan menggunakan `AddEffect` metode untuk hasil yang lebih dinamis.
-**Q2: Bagaimana cara menangani pengecualian saat memuat presentasi?**
-- Pastikan jalur file sudah benar dan tangani `IOExceptions` dengan baik dengan mencatat atau menampilkan pesan kesalahan.
-**Q3: Apakah mungkin untuk menerapkan animasi tanpa lisensi?**
-- Anda dapat menggunakan Aspose.Slides dalam mode uji coba dengan batasan. Dapatkan lisensi sementara untuk akses penuh selama pengembangan.
-**Q4: Apa praktik terbaik untuk menggunakan animasi secara efektif?**
-- Gunakan animasi dengan hemat dan tepat sasaran, pastikan animasi tersebut meningkatkan dan bukannya mengalihkan perhatian dari konten Anda.
-**Q5: Bagaimana cara memperbarui presentasi ke versi Aspose.Slides yang lebih baru?**
-- Periksa secara teratur [Situs web Aspose](https://releases.aspose.com/slides/net/) untuk pembaruan dan ikuti prosedur pembaruan paket NuGet standar di proyek Anda.
+
+**Q1: Dapatkah saya menerapkan beberapa animasi ke satu paragraf?**  
+Ya, Anda dapat menambahkan berbagai efek secara berurutan menggunakan `AddEffect` metode untuk hasil yang lebih dinamis.
+
+**Q2: Bagaimana cara menangani pengecualian saat memuat presentasi?**  
+Pastikan jalur file sudah benar dan tangani `IOExceptions` dengan baik dengan mencatat atau menampilkan pesan kesalahan.
+
+**Q3: Apakah mungkin untuk menerapkan animasi tanpa lisensi?**  
+Anda dapat menggunakan Aspose.Slides dalam mode uji coba dengan batasan. Dapatkan lisensi sementara untuk akses penuh selama pengembangan.
+
+**Q4: Apa praktik terbaik untuk menggunakan animasi secara efektif?**  
+Gunakan animasi dengan hemat dan tepat sasaran, pastikan animasi tersebut meningkatkan dan bukannya mengalihkan perhatian dari konten Anda.
+
+**Q5: Bagaimana cara memperbarui presentasi ke versi Aspose.Slides yang lebih baru?**  
+Periksa secara teratur [Situs web Aspose](https://releases.aspose.com/slides/net/) untuk pembaruan dan ikuti prosedur pembaruan paket NuGet standar di proyek Anda.
+
 ## Sumber daya
 Untuk mengeksplorasi fitur Aspose.Slides lebih lanjut, pertimbangkan sumber daya berikut:
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

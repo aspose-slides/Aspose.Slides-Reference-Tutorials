@@ -213,17 +213,17 @@ Experimente aplicar essas técnicas em um projeto real ou explore recursos mais 
 
 ## Seção de perguntas frequentes
 
-**Q1:** Como lidar com exceções com Aspose.Slides?
-- **UM:** Use blocos try-catch para gerenciar exceções de tempo de execução durante o processamento da apresentação.
+**Como lidar com exceções com Aspose.Slides?**  
+Use blocos try-catch para gerenciar exceções de tempo de execução durante o processamento da apresentação.
 
-**Q2:** Posso modificar arquivos do PowerPoint sem o Microsoft Office instalado?
-- **UM:** Sim, o Aspose.Slides funciona independentemente das instalações do Microsoft Office.
+**Posso modificar arquivos do PowerPoint sem o Microsoft Office instalado?**  
+Sim, o Aspose.Slides funciona independentemente das instalações do Microsoft Office.
 
-**T3:** Quais são os requisitos de sistema para usar o Aspose.Slides Java?
-- **UM:** É necessário um JDK compatível e um Maven ou Gradle configurados no ambiente do seu projeto.
+**Quais são os requisitos de sistema para usar o Aspose.Slides Java?**  
+É necessário um JDK compatível e um Maven ou Gradle configurados no ambiente do seu projeto.
 
-**T4:** Como adiciono texto às formas na minha apresentação?
-- **UM:** Usar `getTextFrame().setText()` no objeto de forma para modificar seu conteúdo de texto.
+**Como adiciono texto às formas na minha apresentação?**  
+Usar `getTextFrame().setText()` no objeto de forma para modificar seu conteúdo de texto.
 
-**Q5:** É possível automatizar transições de slides com o Aspose.Slides Java?
-- **UM:** Sim, você pode definir e automatizar transições de slides programaticamente usando os recursos do Aspose.Slides.
+**É possível automatizar transições de slides com o Aspose.Slides Java?**  
+Sim, você pode definir e automatizar transições de slides programaticamente usando os recursos do Aspose.Slides.

@@ -133,20 +133,20 @@ Como próximo passo, explore recursos mais avançados do Aspose.Slides consultan
 
 ## Seção de perguntas frequentes
 
-**1. Como lidar com exceções ao criar diretórios?**
-- Usar `try-catch` blocos em torno do código de criação de diretório para gerenciar possíveis exceções, como acesso não autorizado ou problemas de caminho.
+**1. Como lidar com exceções ao criar diretórios?**  
+Usar `try-catch` blocos em torno do código de criação de diretório para gerenciar possíveis exceções, como acesso não autorizado ou problemas de caminho.
 
-**2. O Aspose.Slides pode criar arquivos do PowerPoint dinamicamente em um aplicativo web?**
-- Sim, isso é possível integrando o Aspose.Slides com aplicativos ASP.NET, permitindo a geração dinâmica de arquivos com base nas entradas do usuário.
+**2. O Aspose.Slides pode criar arquivos do PowerPoint dinamicamente em um aplicativo web?**  
+Sim, isso é possível integrando o Aspose.Slides com aplicativos ASP.NET, permitindo a geração dinâmica de arquivos com base nas entradas do usuário.
 
-**3. Existe um limite para o número de slides aos quais posso adicionar formas usando este método?**
-- A principal limitação é a memória do sistema; no entanto, o Aspose.Slides gerencia recursos de forma eficiente, então você deve conseguir lidar com apresentações grandes com práticas de codificação adequadas.
+**3. Existe um limite para o número de slides aos quais posso adicionar formas usando este método?**  
+A principal limitação é a memória do sistema; no entanto, o Aspose.Slides gerencia recursos de forma eficiente, então você deve conseguir lidar com apresentações grandes com práticas de codificação adequadas.
 
-**4. Como posso personalizar a aparência das formas adicionadas?**
-- Use métodos como `FillFormat` e `LineFormat` em objetos de forma para ajustar cores, bordas e muito mais.
+**4. Como posso personalizar a aparência das formas adicionadas?**  
+Use métodos como `FillFormat` e `LineFormat` em objetos de forma para ajustar cores, bordas e muito mais.
 
-**5. Que outras formas posso adicionar usando o Aspose.Slides?**
-- Além de elipses, você pode adicionar retângulos, linhas, caixas de texto, imagens e várias formas predefinidas ou personalizadas.
+**5. Que outras formas posso adicionar usando o Aspose.Slides?**  
+Além de elipses, você pode adicionar retângulos, linhas, caixas de texto, imagens e várias formas predefinidas ou personalizadas.
 
 ## Recursos
 

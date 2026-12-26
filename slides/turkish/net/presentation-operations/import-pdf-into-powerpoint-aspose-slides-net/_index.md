@@ -155,20 +155,20 @@ Daha fazla araştırma için Aspose.Slides tarafından sağlanan diğer özellik
 
 ## SSS Bölümü
 
-1. **Aspose.Slides for .NET'in hangi sürümleri ortamımla uyumludur?**
-   - En son sürüm önerilir, ancak uyumluluk notlarını kontrol edin [belgeleme](https://reference.aspose.com/slides/net/).
+**Aspose.Slides for .NET'in hangi sürümleri ortamımla uyumludur?**  
+En son sürüm önerilir, ancak uyumluluk notlarını kontrol edin [belgeleme](https://reference.aspose.com/slides/net/).
 
-2. **PDF'den içe aktarılan slaytları özelleştirebilir miyim?**
-   - Evet, içe aktardıktan sonra Aspose.Slides özelliklerini kullanarak her slaydı gerektiği gibi değiştirebilirsiniz.
+**PDF'den içe aktarılan slaytları özelleştirebilir miyim?**  
+Evet, içe aktardıktan sonra Aspose.Slides özelliklerini kullanarak her slaydı gerektiği gibi değiştirebilirsiniz.
 
-3. **Aynı anda içe aktarabileceğim sayfa sayısında bir sınırlama var mı?**
-   - Açıkça sınırlandırılmamakla birlikte, performans sistem kaynaklarına ve PDF karmaşıklığına bağlı olarak değişebilir.
+**Aynı anda içe aktarabileceğim sayfa sayısında bir sınırlama var mı?**  
+Açıkça sınırlandırılmamakla birlikte, performans sistem kaynaklarına ve PDF karmaşıklığına bağlı olarak değişebilir.
 
-4. **Dönüştürme sırasında oluşan hataları nasıl giderebilirim?**
-   - İpuçları için hata mesajlarını inceleyin; tüm yolların ve bağımlılıkların doğru şekilde yapılandırıldığından emin olun.
+**Dönüştürme sırasında oluşan hataları nasıl giderebilirim?**  
+İpuçları için hata mesajlarını inceleyin; tüm yolların ve bağımlılıkların doğru şekilde yapılandırıldığından emin olun.
 
-5. **Aspose.Slides bulut ortamında kullanılabilir mi?**
-   - Evet, ölçeklenebilir uygulamalar için çeşitli bulut hizmetleriyle entegre edilebilir.
+**Aspose.Slides bulut ortamında kullanılabilir mi?**  
+Evet, ölçeklenebilir uygulamalar için çeşitli bulut hizmetleriyle entegre edilebilir.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET API Başvurusu](https://reference.aspose.com/slides/net/)

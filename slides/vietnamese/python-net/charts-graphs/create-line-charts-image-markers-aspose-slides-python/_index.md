@@ -190,20 +190,20 @@ Bây giờ bạn đã biết cách tạo biểu đồ đường với các đi�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho Python?**
-- Cài đặt bằng cách sử dụng `pip install aspose.slides`.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+Cài đặt bằng cách sử dụng `pip install aspose.slides`.
 
-**Câu hỏi 2: Tôi có thể sử dụng hình ảnh ở bất kỳ định dạng nào làm điểm đánh dấu không?**
-- Có, hãy đảm bảo đường dẫn hình ảnh chính xác và được môi trường của bạn hỗ trợ.
+**Câu hỏi 2: Tôi có thể sử dụng hình ảnh ở bất kỳ định dạng nào làm điểm đánh dấu không?**  
+Có, hãy đảm bảo đường dẫn hình ảnh chính xác và được môi trường của bạn hỗ trợ.
 
-**Câu hỏi 3: Tôi phải làm sao nếu tệp thuyết trình của tôi không lưu đúng cách?**
-- Kiểm tra quyền thư mục và xác thực đường dẫn tệp được sử dụng.
+**Câu hỏi 3: Tôi phải làm sao nếu tệp thuyết trình của tôi không lưu đúng cách?**  
+Kiểm tra quyền thư mục và xác thực đường dẫn tệp được sử dụng.
 
-**Câu hỏi 4: Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**
-- Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu cấp giấy phép tạm thời tại đây: [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
+**Câu hỏi 4: Làm thế nào để tôi có được giấy phép sử dụng Aspose.Slides?**  
+Thăm nom [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) hoặc yêu cầu cấp giấy phép tạm thời tại đây: [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 
-**Câu hỏi 5: Có giới hạn về số lượng biểu đồ trong một bài thuyết trình không?**
-- Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy tối ưu hóa việc sử dụng biểu đồ cho phù hợp.
+**Câu hỏi 5: Có giới hạn về số lượng biểu đồ trong một bài thuyết trình không?**  
+Hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống; hãy tối ưu hóa việc sử dụng biểu đồ cho phù hợp.
 
 ## Tài nguyên
 

@@ -129,20 +129,21 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie Sie mit Aspose.Slide
 Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihrem nächsten Projekt und erleben Sie optimiertes Präsentationsmanagement!
 
 ## FAQ-Bereich
-**F1: Kann ich den Textstil aus anderen Folien als der ersten extrahieren?**
-- Ja, passen Sie den Folienindex in `pres.slides[0]` um eine andere Folie anzusprechen.
 
-**F2: Wie gehe ich mit Präsentationen um, bei denen sich auf einer Folie keine Formen befinden?**
-- Führen Sie vor dem Zugriff auf Formen Prüfungen durch, um Fehler zu vermeiden, wenn eine Folie keine Formen enthält.
+**F1: Kann ich den Textstil aus anderen Folien als der ersten extrahieren?**  
+Ja, passen Sie den Folienindex in `pres.slides[0]` um eine andere Folie anzusprechen.
 
-**F3: Was ist, wenn mein Präsentationsformat nicht unterstützt wird?**
-- Aspose.Slides unterstützt verschiedene Formate. Stellen Sie sicher, dass Ihre Datei diesen Standards entspricht.
+**F2: Wie gehe ich mit Präsentationen um, bei denen sich auf einer Folie keine Formen befinden?**  
+Führen Sie vor dem Zugriff auf Formen Prüfungen durch, um Fehler zu vermeiden, wenn eine Folie keine Formen enthält.
 
-**F4: Kann die Textstilextraktion für mehrere Dateien automatisiert werden?**
-- Ja, implementieren Sie die Stapelverarbeitung in einer Schleife, um mehrere Präsentationen effizient zu verarbeiten.
+**F3: Was ist, wenn mein Präsentationsformat nicht unterstützt wird?**  
+Aspose.Slides unterstützt verschiedene Formate. Stellen Sie sicher, dass Ihre Datei diesen Standards entspricht.
 
-**F5: Gibt es Beschränkungen hinsichtlich der Anzahl der Folien oder Stile, die ich verarbeiten kann?**
-- Es gibt keine spezifischen Grenzen, aber die Leistung hängt von den Systemressourcen und der Komplexität der Präsentation ab.
+**F4: Kann die Textstilextraktion für mehrere Dateien automatisiert werden?**  
+Ja, implementieren Sie die Stapelverarbeitung in einer Schleife, um mehrere Präsentationen effizient zu verarbeiten.
+
+**F5: Gibt es Beschränkungen hinsichtlich der Anzahl der Folien oder Stile, die ich verarbeiten kann?**  
+Es gibt keine spezifischen Grenzen, aber die Leistung hängt von den Systemressourcen und der Komplexität der Präsentation ab.
 
 ## Ressourcen
 Ausführlichere Informationen und zusätzliche Ressourcen:

@@ -213,17 +213,17 @@ Intente aplicar estas técnicas en un proyecto real o explore funciones más ava
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Cómo manejo las excepciones con Aspose.Slides?
-- **A:** Utilice bloques try-catch para administrar excepciones de tiempo de ejecución durante el procesamiento de la presentación.
+**Pregunta 1: ¿Cómo manejo las excepciones con Aspose.Slides?**  
+Utilice bloques try-catch para administrar excepciones de tiempo de ejecución durante el procesamiento de la presentación.
 
-**Pregunta 2:** ¿Puedo modificar archivos de PowerPoint sin tener instalado Microsoft Office?
-- **A:** Sí, Aspose.Slides funciona independientemente de las instalaciones de Microsoft Office.
+**Pregunta 2: ¿Puedo modificar archivos de PowerPoint sin tener instalado Microsoft Office?**  
+Sí, Aspose.Slides funciona independientemente de las instalaciones de Microsoft Office.
 
-**Pregunta 3:** ¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides Java?
-- **A:** Se requiere un JDK compatible y Maven o Gradle configurado en el entorno de su proyecto.
+**Pregunta 3: ¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides Java?**  
+Se requiere un JDK compatible y Maven o Gradle configurado en el entorno de su proyecto.
 
-**Pregunta 4:** ¿Cómo agrego texto a las formas en mi presentación?
-- **A:** Usar `getTextFrame().setText()` sobre el objeto de forma para modificar su contenido de texto.
+**Pregunta 4: ¿Cómo agrego texto a las formas en mi presentación?**  
+Usar `getTextFrame().setText()` sobre el objeto de forma para modificar su contenido de texto.
 
-**Pregunta 5:** ¿Es posible automatizar las transiciones de diapositivas con Aspose.Slides Java?
-- **A:** Sí, puedes configurar y automatizar transiciones de diapositivas mediante programación utilizando las funciones de Aspose.Slides.
+**Pregunta 5: ¿Es posible automatizar las transiciones de diapositivas con Aspose.Slides Java?**  
+Sí, puedes configurar y automatizar transiciones de diapositivas mediante programación utilizando las funciones de Aspose.Slides.

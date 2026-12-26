@@ -106,16 +106,22 @@ När du arbetar med komplexa presentationer i .NET:
 ## Slutsats
 I den här guiden har du lärt dig hur du skapar sammansatta anpassade former med Aspose.Slides för .NET. Genom att följa de beskrivna stegen kan du förbättra dina presentationer med komplexa designer skräddarsydda efter dina behov. Om du tyckte att den här handledningen var hjälpsam kan du utforska mer av vad Aspose.Slides erbjuder genom att dyka ner i dess [dokumentation](https://reference.aspose.com/slides/net/).
 ## FAQ-sektion
-**F1: Vad är en sammansatt form i Aspose.Slides?**
-- En sammansatt form kombinerar flera geometriska banor i en anpassad design.
-**F2: Hur installerar jag Aspose.Slides för .NET?**
-- Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager för att lägga till paketet i ditt projekt.
-**F3: Kan jag använda Aspose.Slides i kommersiella projekt?**
-- Ja, men en giltig licens krävs. Börja med en gratis provperiod om du utforskar dess möjligheter.
-**F4: Vilka är vanliga problem när man skapar sammansatta former?**
-- Säkerställ att sökvägarna är korrekt definierade och kompatibla för sammanslagning; kontrollera om det finns licensfel.
-**F5: Hur kan jag optimera prestandan i mina Aspose.Slides-applikationer?**
-- Använd effektiva datahanteringsmetoder, håll ditt bibliotek uppdaterat och hantera minnesanvändningen effektivt.
+
+**F1: Vad är en sammansatt form i Aspose.Slides?**  
+En sammansatt form kombinerar flera geometriska banor i en anpassad design.
+
+**F2: Hur installerar jag Aspose.Slides för .NET?**  
+Använd .NET CLI, Package Manager-konsolen eller NuGet Package Manager för att lägga till paketet i ditt projekt.
+
+**F3: Kan jag använda Aspose.Slides i kommersiella projekt?**  
+Ja, men en giltig licens krävs. Börja med en gratis provperiod om du utforskar dess möjligheter.
+
+**F4: Vilka är vanliga problem när man skapar sammansatta former?**  
+Säkerställ att sökvägarna är korrekt definierade och kompatibla för sammanslagning; kontrollera om det finns licensfel.
+
+**F5: Hur kan jag optimera prestandan i mina Aspose.Slides-applikationer?**  
+Använd effektiva datahanteringsmetoder, håll ditt bibliotek uppdaterat och hantera minnesanvändningen effektivt.
+
 ## Resurser
 För mer information, se:
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)

@@ -119,11 +119,12 @@ presentation.Save(dataDir + "testresult.pptx");
 探索 Aspose.Slides 提供的更多功能，例如幻灯片切换或动画效果，以进一步丰富您的演示文稿。
 
 ## 常见问题解答部分
-**问题 1：** 如何自定义演示文稿不同部分的文本？
-- **答案1：** 使用 `SetHeaderAndChildHeadersText`， `SetFooterAndChildFootersText`以及针对每个部分具有特定参数的类似方法。
 
-**问题2：** 我可以在没有许可证的情况下使用 Aspose.Slides 吗？
-- **答案2：** 是的，但有限制。建议先免费试用或申请临时许可证。
+**问题 1: 如何自定义演示文稿不同部分的文本？**  
+使用 `SetHeaderAndChildHeadersText`， `SetFooterAndChildFootersText`以及针对每个部分具有特定参数的类似方法。
+
+**问题 2: 我可以在没有许可证的情况下使用 Aspose.Slides 吗？**  
+是的，但有限制。建议先免费试用或申请临时许可证。
 
 ## 资源
 欲了解更多阅读材料和工具：

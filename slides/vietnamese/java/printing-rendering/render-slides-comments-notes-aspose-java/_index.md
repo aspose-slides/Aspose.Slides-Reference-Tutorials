@@ -112,16 +112,22 @@ Khi làm việc với Aspose.Slides:
 Bằng cách làm theo hướng dẫn này, bạn đã học cách hiển thị slide có ghi chú và bình luận bằng Aspose.Slides for Java. Tính năng này nâng cao khả năng trực quan hóa phản hồi trực tiếp trên slide, hợp lý hóa quy trình đánh giá.
 Để khám phá thêm các khả năng của Aspose.Slides, hãy cân nhắc thử nghiệm các cấu hình bố cục khác nhau hoặc tích hợp các bản kết xuất này vào quy trình làm việc lớn hơn.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Slides for Java là gì?**
-- A1: Đây là thư viện cho phép bạn tạo và thao tác các bài thuyết trình PowerPoint theo chương trình trong Java.
-**Câu hỏi 2: Làm thế nào để thay đổi màu của chú thích trong bản trình bày slide?**
-- A2: Sử dụng `notesOptions.setCommentsAreaColor(Color.RED);` để thiết lập màu sắc mong muốn của bạn.
-**Câu hỏi 3: Tôi có thể hiển thị tất cả các slide cùng một lúc không?**
-- A3: Có, bạn có thể lặp qua từng slide và áp dụng logic hiển thị tương tự như minh họa ở trên.
-**Câu hỏi 4: Tôi phải làm sao nếu phần bình luận của tôi quá rộng?**
-- A4: Điều chỉnh chiều rộng bằng cách sử dụng `notesOptions.setCommentsAreaWidth(200);` theo kích thước bạn ưa thích.
-**Câu hỏi 5: Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**
-- A5: Đảm bảo bạn xử lý các tài nguyên bằng `pres.dispose();` và sử dụng các phương pháp xử lý dữ liệu hiệu quả trong Java.
+
+**Câu hỏi 1: Aspose.Slides for Java là gì?**  
+Đây là thư viện cho phép bạn tạo và thao tác các bài thuyết trình PowerPoint theo chương trình trong Java.
+
+**Câu hỏi 2: Làm thế nào để thay đổi màu của chú thích trong bản trình bày slide?**  
+Sử dụng `notesOptions.setCommentsAreaColor(Color.RED);` để thiết lập màu sắc mong muốn của bạn.
+
+**Câu hỏi 3: Tôi có thể hiển thị tất cả các slide cùng một lúc không?**  
+Có, bạn có thể lặp qua từng slide và áp dụng logic hiển thị tương tự như minh họa ở trên.
+
+**Câu hỏi 4: Tôi phải làm sao nếu phần bình luận của tôi quá rộng?**  
+Điều chỉnh chiều rộng bằng cách sử dụng `notesOptions.setCommentsAreaWidth(200);` theo kích thước bạn ưa thích.
+
+**Câu hỏi 5: Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**  
+Đảm bảo bạn xử lý các tài nguyên bằng `pres.dispose();` và sử dụng các phương pháp xử lý dữ liệu hiệu quả trong Java.
+
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm tại [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
 - **Tải xuống:** Nhận phiên bản mới nhất từ [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/java/).

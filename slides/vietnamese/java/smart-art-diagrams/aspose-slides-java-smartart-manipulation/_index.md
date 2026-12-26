@@ -178,20 +178,21 @@ try {
 Trong hướng dẫn này, bạn đã học cách khai thác Aspose.Slides for Java để thêm và thao tác đồ họa SmartArt trong bài thuyết trình của mình. Bằng cách làm theo các bước này, bạn có thể tăng cường sức hấp dẫn trực quan của các slide một cách dễ dàng. Để khám phá thêm các tính năng của Aspose.Slides, hãy tìm hiểu sâu hơn về tài liệu toàn diện của nó hoặc thử nghiệm các tùy chọn tùy chỉnh nâng cao.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**
-- A: Có, nhưng nó hoạt động ở chế độ đánh giá với một số hạn chế. Hãy xin giấy phép tạm thời hoặc đầy đủ để truy cập không hạn chế.
 
-**Câu hỏi 2: Làm thế nào để tùy chỉnh thêm bố cục SmartArt?**
-- A: Khám phá các kiểu bố cục và thuộc tính nút bổ sung để tùy chỉnh đồ họa SmartArt của bạn.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép không?**  
+Có, nhưng nó hoạt động ở chế độ đánh giá với một số hạn chế. Hãy xin giấy phép tạm thời hoặc đầy đủ để truy cập không hạn chế.
 
-**Câu hỏi 3: Tôi phải làm sao nếu tệp thuyết trình của tôi bị hỏng sau khi lưu?**
-- A: Đảm bảo đường dẫn lưu hợp lệ và bạn có quyền ghi phù hợp. Kiểm tra cài đặt bộ nhớ Java nếu xử lý các tệp lớn.
+**Câu hỏi 2: Làm thế nào để tùy chỉnh thêm bố cục SmartArt?**  
+Khám phá các kiểu bố cục và thuộc tính nút bổ sung để tùy chỉnh đồ họa SmartArt của bạn.
 
-**Câu hỏi 4: Tôi có thể tích hợp Aspose.Slides với các thư viện Java khác không?**
-- A: Có, nó có thể được kết hợp liền mạch với các framework Java khác để tăng cường chức năng.
+**Câu hỏi 3: Tôi phải làm sao nếu tệp thuyết trình của tôi bị hỏng sau khi lưu?**  
+Đảm bảo đường dẫn lưu hợp lệ và bạn có quyền ghi phù hợp. Kiểm tra cài đặt bộ nhớ Java nếu xử lý các tệp lớn.
 
-**Câu hỏi 5: Tôi phải xử lý lỗi trong quá trình thao tác SmartArt như thế nào?**
-- A: Sử dụng khối try-catch để quản lý ngoại lệ và ghi nhật ký lỗi để khắc phục sự cố.
+**Câu hỏi 4: Tôi có thể tích hợp Aspose.Slides với các thư viện Java khác không?**  
+Có, nó có thể được kết hợp liền mạch với các framework Java khác để tăng cường chức năng.
+
+**Câu hỏi 5: Tôi phải xử lý lỗi trong quá trình thao tác SmartArt như thế nào?**  
+Sử dụng khối try-catch để quản lý ngoại lệ và ghi nhật ký lỗi để khắc phục sự cố.
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)

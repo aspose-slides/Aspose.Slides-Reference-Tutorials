@@ -114,20 +114,20 @@ Siap untuk mencobanya? Pelajari sumber daya di bawah ini atau bereksperimenlah d
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani presentasi tanpa bentuk 3D?**
-- **A**: Periksa jenis bentuk sebelum mengakses propertinya; tidak semua bentuk memiliki format 3D.
+**Q1: Bagaimana cara menangani presentasi tanpa bentuk 3D?**  
+**A**: Periksa jenis bentuk sebelum mengakses propertinya; tidak semua bentuk memiliki format 3D.
 
-**Q2: Dapatkah saya mengubah pengaturan kamera secara terprogram?**
-- **A**:Ya, Anda dapat mengatur nilai baru menggunakan `set_field` metode yang tersedia di `three_d_format` obyek.
+**Q2: Dapatkah saya mengubah pengaturan kamera secara terprogram?**  
+**A**:Ya, Anda dapat mengatur nilai baru menggunakan `set_field` metode yang tersedia di `three_d_format` obyek.
 
-**Q3: Apakah Aspose.Slides untuk Python kompatibel dengan bahasa pemrograman lain?**
-- **A**:Meskipun tutorial ini berfokus pada Python, Aspose.Slides juga tersedia untuk lingkungan .NET dan Java.
+**Q3: Apakah Aspose.Slides untuk Python kompatibel dengan bahasa pemrograman lain?**  
+**A**:Meskipun tutorial ini berfokus pada Python, Aspose.Slides juga tersedia untuk lingkungan .NET dan Java.
 
-**Q4: Bagaimana jika saya menemukan kesalahan lisensi selama penyiapan?**
-- **A**Pastikan berkas lisensi percobaan atau sementara Anda ditempatkan dengan benar di direktori kerja dan dimuat ke skrip Anda.
+**Q4: Bagaimana jika saya menemukan kesalahan lisensi selama penyiapan?**  
+**A**Pastikan berkas lisensi percobaan atau sementara Anda ditempatkan dengan benar di direktori kerja dan dimuat ke skrip Anda.
 
-**Q5: Apakah ada batasan dalam mengakses properti kamera?**
-- **A**: Mengakses properti ini mudah, tetapi pastikan Anda menangani pengecualian saat bentuk tidak memiliki konfigurasi 3D.
+**Q5: Apakah ada batasan dalam mengakses properti kamera?**  
+**A**: Mengakses properti ini mudah, tetapi pastikan Anda menangani pengecualian saat bentuk tidak memiliki konfigurasi 3D.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)

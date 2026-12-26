@@ -136,20 +136,21 @@ Sikeresen hozzáadtál egy TreeMap diagramot a prezentációdhoz az Aspose.Slide
 Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektjeiben, és nézze meg a különbséget!
 
 ## GYIK szekció
-**1. kérdés: Hogyan biztosíthatom, hogy a TreeMap diagramom vizuálisan vonzó legyen?**
-- Szabja testre a színeket és betűtípusokat az Aspose.Slides stílusbeállításaival.
 
-**2. kérdés: Hozzáadhatok több diagramot egyetlen bemutatóban?**
-- Igen, annyi diagramot adhatsz hozzá, amennyire szükséged van, ha minden új diához vagy szakaszhoz megismételed a lépéseket.
+**1. kérdés: Hogyan biztosíthatom, hogy a TreeMap diagramom vizuálisan vonzó legyen?**  
+Szabja testre a színeket és betűtípusokat az Aspose.Slides stílusbeállításaival.
 
-**3. kérdés: Mi van, ha az adataim meghaladják a diagram korlátait?**
-- Fontolja meg az adatok több diagramra való felosztását vagy az összetett adathalmazok összegzését.
+**2. kérdés: Hozzáadhatok több diagramot egyetlen bemutatóban?**  
+Igen, annyi diagramot adhatsz hozzá, amennyire szükséged van, ha minden új diához vagy szakaszhoz megismételed a lépéseket.
 
-**4. kérdés: Támogatják-e az interaktív funkciókat a TreeMap diagramok?**
-- Az Aspose.Slides a prezentációk készítésére összpontosít; az interaktivitás korlátozott, de külső eszközökkel javítható.
+**3. kérdés: Mi van, ha az adataim meghaladják a diagram korlátait?**  
+Fontolja meg az adatok több diagramra való felosztását vagy az összetett adathalmazok összegzését.
 
-**5. kérdés: Hogyan kezeljem a hibákat a megvalósítás során?**
-- Hibaelhárítási tippekért tekintse meg az Aspose.Slides dokumentációját és közösségi fórumait.
+**4. kérdés: Támogatják-e az interaktív funkciókat a TreeMap diagramok?**  
+Az Aspose.Slides a prezentációk készítésére összpontosít; az interaktivitás korlátozott, de külső eszközökkel javítható.
+
+**5. kérdés: Hogyan kezeljem a hibákat a megvalósítás során?**  
+Hibaelhárítási tippekért tekintse meg az Aspose.Slides dokumentációját és közösségi fórumait.
 
 ## Erőforrás
 További olvasmányokért és forrásokért tekintse meg a következő webhelyeket:

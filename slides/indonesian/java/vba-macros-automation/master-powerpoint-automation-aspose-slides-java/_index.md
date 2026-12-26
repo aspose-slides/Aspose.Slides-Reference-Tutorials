@@ -213,17 +213,17 @@ Cobalah menerapkan teknik-teknik ini dalam proyek nyata atau jelajahi fitur-fitu
 
 ## Bagian FAQ
 
-**Pertanyaan 1:** Bagaimana cara menangani pengecualian dengan Aspose.Slides?
-- **A:** Gunakan blok try-catch untuk mengelola pengecualian runtime selama pemrosesan presentasi.
+**Pertanyaan 1: Bagaimana cara menangani pengecualian dengan Aspose.Slides?**  
+Gunakan blok try-catch untuk mengelola pengecualian runtime selama pemrosesan presentasi.
 
-**Pertanyaan 2:** Bisakah saya memodifikasi file PowerPoint tanpa menginstal Microsoft Office?
-- **A:** Ya, Aspose.Slides bekerja secara independen dari instalasi Microsoft Office.
+**Pertanyaan 2: Bisakah saya memodifikasi file PowerPoint tanpa menginstal Microsoft Office?**  
+Ya, Aspose.Slides bekerja secara independen dari instalasi Microsoft Office.
 
-**Pertanyaan 3:** Apa persyaratan sistem untuk menggunakan Aspose.Slides Java?
-- **A:** Diperlukan JDK yang kompatibel dan pengaturan Maven atau Gradle di lingkungan proyek Anda.
+**Pertanyaan 3: Apa persyaratan sistem untuk menggunakan Aspose.Slides Java?**  
+Diperlukan JDK yang kompatibel dan pengaturan Maven atau Gradle di lingkungan proyek Anda.
 
-**Pertanyaan 4:** Bagaimana cara menambahkan teks ke bentuk dalam presentasi saya?
-- **A:** Menggunakan `getTextFrame().setText()` pada objek bentuk untuk mengubah konten teksnya.
+**Pertanyaan 4: Bagaimana cara menambahkan teks ke bentuk dalam presentasi saya?**  
+Menggunakan `getTextFrame().setText()` pada objek bentuk untuk mengubah konten teksnya.
 
-**Pertanyaan 5:** Apakah mungkin untuk mengotomatiskan transisi slide dengan Aspose.Slides Java?
-- **A:** Ya, Anda dapat mengatur dan mengotomatiskan transisi slide secara terprogram menggunakan fitur Aspose.Slides.
+**Pertanyaan 5: Apakah mungkin untuk mengotomatiskan transisi slide dengan Aspose.Slides Java?**  
+Ya, Anda dapat mengatur dan mengotomatiskan transisi slide secara terprogram menggunakan fitur Aspose.Slides.

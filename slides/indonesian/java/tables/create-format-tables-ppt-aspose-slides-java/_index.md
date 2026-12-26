@@ -139,20 +139,21 @@ Anda kini telah mempelajari cara membuat dan memformat tabel di PowerPoint mengg
 Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam proyek nyata dan lihat bagaimana solusi ini mengubah alur kerja Anda!
 
 ## Bagian FAQ
-**1. Bagaimana cara menginstal Aspose.Slides untuk Java?**
-- Anda dapat menggunakan Maven, Gradle, atau mengunduh langsung dari [Situs web Aspose](https://releases.aspose.com/slides/java/).
 
-**2. Bisakah saya memformat hanya batas sel tertentu?**
-- Ya, Anda dapat menyesuaikan setiap perbatasan secara individual menggunakan `getCellFormat().getBorderTop()`Bahasa Indonesia: `getBorderBottom()`, dll.
+**1. Bagaimana cara menginstal Aspose.Slides untuk Java?**  
+Anda dapat menggunakan Maven, Gradle, atau mengunduh langsung dari [Situs web Aspose](https://releases.aspose.com/slides/java/).
 
-**3. Bagaimana jika data tabel saya melebihi ruang slide?**
-- Pertimbangkan untuk menyesuaikan lebar kolom atau membagi data ke beberapa slide agar lebih mudah dibaca.
+**2. Bisakah saya memformat hanya batas sel tertentu?**  
+Ya, Anda dapat menyesuaikan setiap perbatasan secara individual menggunakan `getCellFormat().getBorderTop()`Bahasa Indonesia: `getBorderBottom()`, dll.
 
-**4. Bagaimana cara mengubah warna latar belakang sel?**
-- Menggunakan `cell.getFillFormat().setFillType(FillType.Solid)` dan atur warna yang diinginkan dengan `getSolidFillColor().setColor()`.
+**3. Bagaimana jika data tabel saya melebihi ruang slide?**  
+Pertimbangkan untuk menyesuaikan lebar kolom atau membagi data ke beberapa slide agar lebih mudah dibaca.
 
-**5. Apakah ada batasan dalam penggunaan Aspose.Slides untuk Java dalam proyek komersial?**
-- Pastikan Anda memiliki lisensi yang sesuai jika Anda menggunakannya di luar masa uji coba atau untuk tujuan komersial.
+**4. Bagaimana cara mengubah warna latar belakang sel?**  
+Menggunakan `cell.getFillFormat().setFillType(FillType.Solid)` dan atur warna yang diinginkan dengan `getSolidFillColor().setColor()`.
+
+**5. Apakah ada batasan dalam penggunaan Aspose.Slides untuk Java dalam proyek komersial?**  
+Pastikan Anda memiliki lisensi yang sesuai jika Anda menggunakannya di luar masa uji coba atau untuk tujuan komersial.
 
 ## Sumber daya
 Untuk informasi lebih lanjut, rujuk sumber daya berikut:

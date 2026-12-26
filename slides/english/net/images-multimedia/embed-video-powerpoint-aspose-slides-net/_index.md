@@ -157,20 +157,20 @@ To further explore Aspose.Slides capabilities, consider integrating additional m
 
 ## FAQ Section
 
-**Q1: Can I add multiple videos to a single slide?**
-- Yes, you can add multiple video frames to any slide by repeating the `AddVideoFrame` method for each video.
+**Q1: Can I add multiple videos to a single slide?**  
+Yes, you can add multiple video frames to any slide by repeating the `AddVideoFrame` method for each video.
 
-**Q2: What file formats are supported for embedding videos?**
-- Aspose.Slides supports common video formats like AVI and MP4. Check the official documentation for a complete list.
+**Q2: What file formats are supported for embedding videos?**  
+Aspose.Slides supports common video formats like AVI and MP4. Check the official documentation for a complete list.
 
-**Q3: How do I handle long video files in presentations?**
-- Consider trimming videos to essential parts or linking to external media sources if length becomes an issue.
+**Q3: How do I handle long video files in presentations?**  
+Consider trimming videos to essential parts or linking to external media sources if length becomes an issue.
 
-**Q4: Is it possible to customize playback controls within the slide?**
-- While Aspose.Slides allows configuration of basic playback settings, advanced control customization may require additional programming logic.
+**Q4: Is it possible to customize playback controls within the slide?**  
+While Aspose.Slides allows configuration of basic playback settings, advanced control customization may require additional programming logic.
 
-**Q5: Can I use this feature in a web application?**
-- Yes, Aspose.Slides for .NET can be used in server-side applications to generate presentations with embedded videos programmatically.
+**Q5: Can I use this feature in a web application?**  
+Yes, Aspose.Slides for .NET can be used in server-side applications to generate presentations with embedded videos programmatically.
 
 ## Resources
 

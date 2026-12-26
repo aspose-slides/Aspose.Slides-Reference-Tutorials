@@ -162,20 +162,20 @@ Xin chúc mừng! Bạn đã học cách sao chép hình dạng giữa các slid
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Phiên bản tối thiểu yêu cầu cho Aspose.Slides là gì?**
-- A: Đảm bảo rằng bạn có ít nhất một bản phát hành ổn định gần đây tương thích với .NET framework của bạn.
+**Câu hỏi 1: Phiên bản tối thiểu yêu cầu cho Aspose.Slides là gì?**  
+Đảm bảo rằng bạn có ít nhất một bản phát hành ổn định gần đây tương thích với .NET framework của bạn.
 
-**Câu hỏi 2: Tôi có thể sao chép hình dạng giữa các bài thuyết trình khác nhau không?**
-- A: Có, bạn có thể mở một bài thuyết trình khác và chuyển hình dạng theo cách tương tự.
+**Câu hỏi 2: Tôi có thể sao chép hình dạng giữa các bài thuyết trình khác nhau không?**  
+Có, bạn có thể mở một bài thuyết trình khác và chuyển hình dạng theo cách tương tự.
 
-**Câu hỏi 3: Có cách nào để sao chép hàng loạt tất cả hình dạng từ slide này sang slide khác không?**
-- A: Lặp lại bộ sưu tập hình dạng nguồn và sử dụng `AddClone` cho mỗi mục.
+**Câu hỏi 3: Có cách nào để sao chép hàng loạt tất cả hình dạng từ slide này sang slide khác không?**  
+Lặp lại bộ sưu tập hình dạng nguồn và sử dụng `AddClone` cho mỗi mục.
 
-**Câu hỏi 4: Tôi phải xử lý các thuộc tính hình dạng phức tạp trong quá trình sao chép như thế nào?**
-- A: Hãy đảm bảo rằng bạn đã tính đến mọi thuộc tính hoặc hiệu ứng đặc biệt trên hình dạng của mình trước khi sao chép.
+**Câu hỏi 4: Tôi phải xử lý các thuộc tính hình dạng phức tạp trong quá trình sao chép như thế nào?**  
+Hãy đảm bảo rằng bạn đã tính đến mọi thuộc tính hoặc hiệu ứng đặc biệt trên hình dạng của mình trước khi sao chép.
 
-**Câu hỏi 5: Có phải trả phí cấp phép cho Aspose.Slides không?**
-- A: Mặc dù có bản dùng thử miễn phí nhưng nếu sử dụng cho mục đích thương mại, bạn cần phải mua giấy phép.
+**Câu hỏi 5: Có phải trả phí cấp phép cho Aspose.Slides không?**  
+Mặc dù có bản dùng thử miễn phí nhưng nếu sử dụng cho mục đích thương mại, bạn cần phải mua giấy phép.
 
 ## Tài nguyên
 

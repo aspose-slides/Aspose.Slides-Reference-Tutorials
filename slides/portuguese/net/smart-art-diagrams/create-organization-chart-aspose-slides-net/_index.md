@@ -105,20 +105,21 @@ Agora você aprendeu a criar um organograma básico com o Aspose.Slides para .NE
 Para uma exploração mais aprofundada, considere se aprofundar em layouts SmartArt mais complexos e integrá-los a outros sistemas ou bancos de dados.
 
 ## Seção de perguntas frequentes
-**P1: Posso personalizar as cores do meu organograma?**
-- Sim, o Aspose.Slides permite a personalização de estilos de nós, incluindo cores.
 
-**P2: Como posso adicionar vários níveis ao meu organograma?**
-- Você pode adicionar mais nós e definir relacionamentos pai-filho programaticamente.
+**Posso personalizar as cores do meu organograma?**  
+Sim, o Aspose.Slides permite a personalização de estilos de nós, incluindo cores.
 
-**Q3: É possível exportar para outros formatos além do PPTX?**
-- Com certeza! Explore diferentes `SaveFormat` opções como formatos PDF ou de imagem.
+**Como posso adicionar vários níveis ao meu organograma?**  
+Você pode adicionar mais nós e definir relacionamentos pai-filho programaticamente.
 
-**T4: E se a estrutura da minha organização mudar com frequência?**
-- Automatize atualizações integrando-as com sistemas de RH para obtenção de dados em tempo real.
+**É possível exportar para outros formatos além do PPTX?**  
+Com certeza! Explore diferentes `SaveFormat` opções como formatos PDF ou de imagem.
 
-**P5: Como posso solucionar erros na criação do SmartArt?**
-- Verifique o Aspose.Slides [documentação](https://reference.aspose.com/slides/net/) e fóruns para dicas de solução de problemas.
+**E se a estrutura da minha organização mudar com frequência?**  
+Automatize atualizações integrando-as com sistemas de RH para obtenção de dados em tempo real.
+
+**Como posso solucionar erros na criação do SmartArt?**  
+Verifique o Aspose.Slides [documentação](https://reference.aspose.com/slides/net/) e fóruns para dicas de solução de problemas.
 
 ## Recursos
 Para obter informações mais detalhadas, explore estes recursos:

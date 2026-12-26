@@ -115,20 +115,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Sli
 A következő lépések között szerepelhet az Aspose.Slides fejlettebb funkcióinak felfedezése, vagy ennek a funkciónak egy nagyobb alkalmazásba való integrálása. Javasoljuk, hogy kísérletezzen a könyvtár képességeivel!
 
 ## GYIK szekció
-**1. kérdés: Létrehozhatok bélyegképeket egy prezentáció összes diájához?**
-- Igen, hurok `pres.slides` és alkalmazza ugyanazt a folyamatot minden diára.
 
-**2. kérdés: Hogyan kezelhetem a nagyméretű prezentációkat anélkül, hogy elfogyna a memória?**
-- A diákat egyenként dolgozza fel, és a befejezés után explicit módon szabadítsa fel az erőforrásokat.
+**1. kérdés: Létrehozhatok bélyegképeket egy prezentáció összes diájához?**  
+Igen, hurok `pres.slides` és alkalmazza ugyanazt a folyamatot minden diára.
 
-**3. kérdés: Lehetséges a miniatűrök méretének testreszabása?**
-- Feltétlenül! Módosítsa a paramétereket a `get_image()` a kívánt méret beállításához.
+**2. kérdés: Hogyan kezelhetem a nagyméretű prezentációkat anélkül, hogy elfogyna a memória?**  
+A diákat egyenként dolgozza fel, és a befejezés után explicit módon szabadítsa fel az erőforrásokat.
 
-**4. kérdés: Lehet bélyegképeket létrehozni jelszóval védett fájlokból?**
-- Igen, adja meg a jelszót a prezentáció betöltésekor a következő használatával: `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**3. kérdés: Lehetséges a miniatűrök méretének testreszabása?**  
+Feltétlenül! Módosítsa a paramétereket a `get_image()` a kívánt méret beállításához.
 
-**5. kérdés: Vannak-e korlátozások a képformátumokra vonatkozóan a miniatűrök mentésekor?**
-- Bár a JPEG formátumot gyakran használják, más formátumokat, például a PNG-t is felfedezhet a method paraméter módosításával.
+**4. kérdés: Lehet bélyegképeket létrehozni jelszóval védett fájlokból?**  
+Igen, adja meg a jelszót a prezentáció betöltésekor a következő használatával: `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**5. kérdés: Vannak-e korlátozások a képformátumokra vonatkozóan a miniatűrök mentésekor?**  
+Bár a JPEG formátumot gyakran használják, más formátumokat, például a PNG-t is felfedezhet a method paraméter módosításával.
 
 ## Erőforrás
 További információkért és támogatásért:

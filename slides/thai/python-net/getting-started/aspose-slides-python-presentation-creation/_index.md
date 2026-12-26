@@ -155,8 +155,8 @@ pres.save(output_directory + "shapes_add_summary_zoom_frame.pptx", slides.export
 **คำถามที่ 4: มีค่าใช้จ่ายในการใช้ Aspose.Slides หรือไม่**
 - **เอ**:คุณสามารถทดลองใช้งานฟรีด้วยใบอนุญาตชั่วคราว การซื้อเป็นทางเลือกขึ้นอยู่กับความต้องการของคุณ
 
-**คำถามที่ 5: ฉันจะสมัครใบอนุญาตชั่วคราวได้อย่างไร?**
-- **เอ**: เยี่ยมชม [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/) เพื่อขออันหนึ่ง
+**คำถามที่ 1: ฉันจะสมัครใบอนุญาตชั่วคราวได้อย่างไร?**  
+**เอ**: เยี่ยมชม [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/) เพื่อขออันหนึ่ง
 
 ## ทรัพยากร
 - [เอกสาร Python ของ Aspose.Slides](https://reference.aspose.com/slides/python-net/)

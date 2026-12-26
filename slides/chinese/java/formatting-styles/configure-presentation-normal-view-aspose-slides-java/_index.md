@@ -152,20 +152,21 @@ pres.save(dataDir, SaveFormat.Pptx);
 您已掌握了在 Aspose.Slides for Java 演示文稿中配置常规视图状态的方法，从而增强了文档的美观度和用户与文档的交互。为了进一步提升您的技能，您可以探索幻灯片切换或动画控制等其他功能。立即开始尝试根据具体项目需求定制配置。
 
 ## 常见问题解答部分
-**Q1：如何为 Aspose.Slides 设置临时许可证？**
-- 访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 并遵循提供的说明。
 
-**问题2：Aspose.Slides 能有效管理大型演示文稿吗？**
-- 是的，通过按照本指南概述的方式优化资源使用，您可以有效地处理更大的文件。
+**如何为 Aspose.Slides 设置临时许可证？**  
+访问 [临时许可证页面](https://purchase.aspose.com/temporary-license/) 并遵循提供的说明。
 
-**问题 3：如果我的演示应用程序遇到性能瓶颈怎么办？**
-- 确保您使用的是最新版本并遵循 Java 内存管理最佳实践。
+**Aspose.Slides 能有效管理大型演示文稿吗？**  
+是的，通过按照本指南概述的方式优化资源使用，您可以有效地处理更大的文件。
 
-**Q4：如何将 Aspose.Slides 集成到现有项目中？**
-- 按照本指南中的设置步骤，根据您的环境调整路径和配置。
+**如果我的演示应用程序遇到性能瓶颈怎么办？**  
+确保您使用的是最新版本并遵循 Java 内存管理最佳实践。
 
-**问题5：是否有社区支持解决 Aspose.Slides 的问题？**
-- 是的，请访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求 Aspose 员工和用户的帮助。
+**如何将 Aspose.Slides 集成到现有项目中？**  
+按照本指南中的设置步骤，根据您的环境调整路径和配置。
+
+**是否有社区支持解决 Aspose.Slides 的问题？**  
+是的，请访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求 Aspose 员工和用户的帮助。
 
 ## 资源
 - **文档**：综合指南 [Aspose 文档](https://reference。aspose.com/slides/java/).

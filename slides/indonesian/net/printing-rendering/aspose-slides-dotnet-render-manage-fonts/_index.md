@@ -145,20 +145,20 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi lebih banyak fitur y
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menampilkan slide dalam format selain PNG?**
-- Ya, Anda dapat menggunakan berbagai format gambar seperti JPEG atau BMP menggunakan `ImageFormat` kelas.
+**Q1: Dapatkah saya menampilkan slide dalam format selain PNG?**  
+Ya, Anda dapat menggunakan berbagai format gambar seperti JPEG atau BMP menggunakan `ImageFormat` kelas.
 
-**Q2: Bagaimana cara menangani presentasi besar secara efisien?**
-- Optimalkan dengan hanya merender slide yang diperlukan dan mengelola penggunaan memori secara cermat.
+**Q2: Bagaimana cara menangani presentasi besar secara efisien?**  
+Optimalkan dengan hanya merender slide yang diperlukan dan mengelola penggunaan memori secara cermat.
 
-**Q3: Apakah mungkin untuk menyematkan font khusus dalam presentasi saya?**
-- Tentu saja. Aspose.Slides memungkinkan Anda untuk menambahkan font tertanam baru menggunakan `AddEmbeddedFont()` metode.
+**Q3: Apakah mungkin untuk menyematkan font khusus dalam presentasi saya?**  
+Tentu saja. Aspose.Slides memungkinkan Anda untuk menambahkan font tertanam baru menggunakan `AddEmbeddedFont()` metode.
 
-**Q4: Apa yang harus saya lakukan jika font tidak tersedia di sistem saya?**
-- Gunakan fungsi Aspose.Slides untuk menyematkan dan mengelola font dalam presentasi Anda secara langsung.
+**Q4: Apa yang harus saya lakukan jika font tidak tersedia di sistem saya?**  
+Gunakan fungsi Aspose.Slides untuk menyematkan dan mengelola font dalam presentasi Anda secara langsung.
 
-**Q5: Berapa lama lisensi uji coba gratis berlangsung?**
-- Lisensi sementara biasanya menyediakan akses penuh selama 30 hari, memberi Anda banyak waktu untuk mengevaluasi produk.
+**Q5: Berapa lama lisensi uji coba gratis berlangsung?**  
+Lisensi sementara biasanya menyediakan akses penuh selama 30 hari, memberi Anda banyak waktu untuk mengevaluasi produk.
 
 ## Sumber daya
 Jelajahi lebih lanjut tentang Aspose.Slides:

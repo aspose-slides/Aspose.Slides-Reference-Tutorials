@@ -121,20 +121,21 @@ W tym samouczku zbadaliśmy dodawanie i formatowanie tabel w slajdach programu P
 Kolejne kroki mogą obejmować zapoznanie się z innymi funkcjami Aspose.Slides, takimi jak wykresy i niestandardowe animacje, aby jeszcze bardziej wzbogacić swoje prezentacje.
 
 ## Sekcja FAQ
-**1. Czym jest Aspose.Slides?**
-- Aspose.Slides for Python to biblioteka umożliwiająca programowe tworzenie i edytowanie prezentacji PowerPoint.
 
-**2. Czy mogę dodać tabele z różnymi stylami do jednego slajdu?**
-- Tak, możesz tworzyć wiele tabel na tym samym slajdzie, każdą z własnymi ustawieniami stylu.
+**1. Czym jest Aspose.Slides?**  
+Aspose.Slides for Python to biblioteka umożliwiająca programowe tworzenie i edytowanie prezentacji PowerPoint.
 
-**3. Jak skutecznie prowadzić długie prezentacje?**
-- Skoncentruj się na optymalizacji ładowania danych i rozważ podzielenie złożonych slajdów na prostsze komponenty.
+**2. Czy mogę dodać tabele z różnymi stylami do jednego slajdu?**  
+Tak, możesz tworzyć wiele tabel na tym samym slajdzie, każdą z własnymi ustawieniami stylu.
 
-**4. Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides dla języka Python?**
-- Do typowych problemów zaliczają się nieprawidłowe specyfikacje ścieżki lub nieprawidłowa konfiguracja biblioteki.
+**3. Jak skutecznie prowadzić długie prezentacje?**  
+Skoncentruj się na optymalizacji ładowania danych i rozważ podzielenie złożonych slajdów na prostsze komponenty.
 
-**5. Czy Aspose.Slides można zintegrować z innymi bibliotekami Pythona?**
-- Tak, może współpracować z bibliotekami przetwarzania danych, takimi jak Pandas, w celu automatyzacji generowania tabel na podstawie zestawów danych.
+**4. Jakie są najczęstsze błędy podczas korzystania z Aspose.Slides dla języka Python?**  
+Do typowych problemów zaliczają się nieprawidłowe specyfikacje ścieżki lub nieprawidłowa konfiguracja biblioteki.
+
+**5. Czy Aspose.Slides można zintegrować z innymi bibliotekami Pythona?**  
+Tak, może współpracować z bibliotekami przetwarzania danych, takimi jak Pandas, w celu automatyzacji generowania tabel na podstawie zestawów danych.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose.Slides dla dokumentacji języka Python](https://reference.aspose.com/slides/python-net/)

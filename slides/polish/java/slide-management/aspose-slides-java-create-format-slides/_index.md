@@ -171,20 +171,21 @@ Aby zoptymalizować wydajność podczas korzystania z Aspose.Slides:
 Tworzenie prezentacji za pomocą Aspose.Slides for Java jest zarówno wydajne, jak i elastyczne. Rozumiejąc podstawy inicjowania prezentacji, dodawania kształtów, formatowania tekstu i zapisywania swojej pracy, możesz zautomatyzować wiele aspektów tworzenia slajdów. Eksperymentuj dalej, odkrywając zaawansowane funkcje w [Dokumentacja Aspose](https://reference.aspose.com/slides/java/)Co stworzysz następnym razem?
 
 ## Sekcja FAQ
-**Pytanie 1:** Jak rozpocząć pracę z Aspose.Slides dla Java?
-- **A:** Zacznij od dodania biblioteki do swojego projektu i uzyskania licencji próbnej od [strona do pobrania](https://releases.aspose.com/slides/java/).
 
-**Pytanie 2:** Czy mogę formatować tekst w różnych czcionkach w tym samym akapicie?
-- **A:** Tak, możesz stosować indywidualne opcje formatowania do fragmentów akapitów.
+**Pytanie 1: Jak rozpocząć pracę z Aspose.Slides dla Java?**  
+Zacznij od dodania biblioteki do swojego projektu i uzyskania licencji próbnej od [strona do pobrania](https://releases.aspose.com/slides/java/).
 
-**Pytanie 3:** Jak obsługiwać obrazy w Aspose.Slides?
-- **A:** Możesz dodać obrazy za pomocą `addPictureFrame()` metoda na zbiorze kształtów slajdu.
+**Pytanie 2: Czy mogę formatować tekst w różnych czcionkach w tym samym akapicie?**  
+Tak, możesz stosować indywidualne opcje formatowania do fragmentów akapitów.
 
-**Pytanie 4:** Czy można konwertować prezentacje pomiędzy różnymi formatami?
-- **A:** Oczywiście! Użyj `save()` metoda z odpowiednią `SaveFormat` opcje.
+**Pytanie 3: Jak obsługiwać obrazy w Aspose.Slides?**  
+Możesz dodać obrazy za pomocą `addPictureFrame()` metoda na zbiorze kształtów slajdu.
 
-**Pytanie 5:** Jakie są najczęstsze problemy występujące podczas korzystania z Aspose.Slides i jak mogę je rozwiązać?
-- **A:** Upewnij się, że Twoja wersja biblioteki jest aktualna i sprawdź, czy nie brakuje żadnych zależności. Zapoznaj się z [Fora Aspose](https://forum.aspose.com/c/slides/11) o wsparcie społeczności.
+**Pytanie 4: Czy można konwertować prezentacje pomiędzy różnymi formatami?**  
+Oczywiście! Użyj `save()` metoda z odpowiednią `SaveFormat` opcje.
+
+**Pytanie 5: Jakie są najczęstsze problemy występujące podczas korzystania z Aspose.Slides i jak mogę je rozwiązać?**  
+Upewnij się, że Twoja wersja biblioteki jest aktualna i sprawdź, czy nie brakuje żadnych zależności. Zapoznaj się z [Fora Aspose](https://forum.aspose.com/c/slides/11) o wsparcie społeczności.
 
 ## Zasoby
 Aby uzyskać dalsze informacje i wskazówki dotyczące rozwiązywania problemów, zapoznaj się z poniższymi zasobami:

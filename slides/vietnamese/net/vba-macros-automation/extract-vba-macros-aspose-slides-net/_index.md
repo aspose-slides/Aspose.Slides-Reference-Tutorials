@@ -145,20 +145,20 @@ Bây giờ bạn đã thành thạo việc trích xuất và quản lý macro VB
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể trích xuất macro VBA từ bài thuyết trình mà không cần lưu chúng không?**
-- **MỘT**: Có, bạn có thể làm việc với các bài thuyết trình trực tiếp trong bộ nhớ bằng cách sử dụng luồng.
+**Câu hỏi 1: Tôi có thể trích xuất macro VBA từ bài thuyết trình mà không cần lưu chúng không?**  
+**MỘT**: Có, bạn có thể làm việc với các bài thuyết trình trực tiếp trong bộ nhớ bằng cách sử dụng luồng.
 
-**Câu hỏi 2: Nếu bài thuyết trình của tôi không có bất kỳ mô-đun VBA nào thì sao?**
-- **MỘT**: Mã sẽ đơn giản bỏ qua quá trình xử lý vì `pres.VbaProject` sẽ là null.
+**Câu hỏi 2: Nếu bài thuyết trình của tôi không có bất kỳ mô-đun VBA nào thì sao?**  
+**MỘT**: Mã sẽ đơn giản bỏ qua quá trình xử lý vì `pres.VbaProject` sẽ là null.
 
-**Câu hỏi 3: Tôi phải xử lý các tệp PowerPoint được mã hóa có chứa macro như thế nào?**
-- **MỘT**Sử dụng tính năng giải mã của Aspose.Slides để mở khóa tệp trước khi giải nén.
+**Câu hỏi 3: Tôi phải xử lý các tệp PowerPoint được mã hóa có chứa macro như thế nào?**  
+**MỘT**Sử dụng tính năng giải mã của Aspose.Slides để mở khóa tệp trước khi giải nén.
 
-**Câu hỏi 4: Có giới hạn số lượng macro tôi có thể trích xuất cùng một lúc không?**
-- **MỘT**:Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi đối với các bộ sưu tập macro rất lớn.
+**Câu hỏi 4: Có giới hạn số lượng macro tôi có thể trích xuất cùng một lúc không?**  
+**MỘT**:Không có giới hạn cố hữu, nhưng hiệu suất có thể thay đổi đối với các bộ sưu tập macro rất lớn.
 
-**Câu hỏi 5: Một số lỗi thường gặp khi trích xuất macro VBA là gì?**
-- **MỘT**: Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và thiếu tham chiếu Aspose.Slides.
+**Câu hỏi 5: Một số lỗi thường gặp khi trích xuất macro VBA là gì?**  
+**MỘT**: Các vấn đề thường gặp bao gồm đường dẫn tệp không chính xác và thiếu tham chiếu Aspose.Slides.
 
 ## Tài nguyên
 

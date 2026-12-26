@@ -121,20 +121,21 @@ In deze tutorial hebben we het toevoegen en opmaken van tabellen in PowerPoint-d
 Volgende stappen kunnen zijn dat u nog meer Aspose.Slides-functies gaat verkennen, zoals diagrammen of aangepaste animaties, om uw presentaties nog verder te verrijken.
 
 ## FAQ-sectie
-**1. Wat is Aspose.Slides?**
-- Aspose.Slides voor Python is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
 
-**2. Kan ik tabellen met verschillende stijlen in één dia toevoegen?**
-- Ja, u kunt meerdere tabellen op dezelfde dia maken, elk met zijn eigen stijl-instellingen.
+**1. Wat is Aspose.Slides?**  
+Aspose.Slides voor Python is een bibliotheek waarmee u programmatisch PowerPoint-presentaties kunt maken en bewerken.
 
-**3. Hoe kan ik grote presentaties efficiënt afhandelen?**
-- Concentreer u op het optimaliseren van het laden van gegevens en overweeg om complexe dia's op te delen in eenvoudigere onderdelen.
+**2. Kan ik tabellen met verschillende stijlen in één dia toevoegen?**  
+Ja, u kunt meerdere tabellen op dezelfde dia maken, elk met zijn eigen stijl-instellingen.
 
-**4. Wat zijn veelvoorkomende fouten bij het gebruik van Aspose.Slides voor Python?**
-- Veelvoorkomende problemen zijn onder meer onjuiste padspecificaties of een onjuiste bibliotheekinstelling.
+**3. Hoe kan ik grote presentaties efficiënt afhandelen?**  
+Concentreer u op het optimaliseren van het laden van gegevens en overweeg om complexe dia's op te delen in eenvoudigere onderdelen.
 
-**5. Kan Aspose.Slides worden geïntegreerd met andere Python-bibliotheken?**
-- Ja, het kan samenwerken met gegevensverwerkingsbibliotheken zoals Pandas om de generatie van tabellen uit datasets te automatiseren.
+**4. Wat zijn veelvoorkomende fouten bij het gebruik van Aspose.Slides voor Python?**  
+Veelvoorkomende problemen zijn onder meer onjuiste padspecificaties of een onjuiste bibliotheekinstelling.
+
+**5. Kan Aspose.Slides worden geïntegreerd met andere Python-bibliotheken?**  
+Ja, het kan samenwerken met gegevensverwerkingsbibliotheken zoals Pandas om de generatie van tabellen uit datasets te automatiseren.
 
 ## Bronnen
 - **Documentatie:** [Aspose.Slides voor Python-documentatie](https://reference.aspose.com/slides/python-net/)

@@ -155,20 +155,20 @@ För vidare utforskning, överväg att experimentera med andra funktioner som ti
 
 ## FAQ-sektion
 
-1. **Vilka versioner av Aspose.Slides för .NET är kompatibla med min miljö?**
-   - Den senaste versionen rekommenderas, men kontrollera kompatibilitetsinformationen i [dokumentation](https://reference.aspose.com/slides/net/).
+**Vilka versioner av Aspose.Slides för .NET är kompatibla med min miljö?**  
+Den senaste versionen rekommenderas, men kontrollera kompatibilitetsinformationen i [dokumentation](https://reference.aspose.com/slides/net/).
 
-2. **Kan jag anpassa bilder som importerats från en PDF?**
-   - Ja, efter importen kan du ändra varje bild efter behov med hjälp av Aspose.Slides-funktionerna.
+**Kan jag anpassa bilder som importerats från en PDF?**  
+Ja, efter importen kan du ändra varje bild efter behov med hjälp av Aspose.Slides-funktionerna.
 
-3. **Finns det en gräns för hur många sidor jag kan importera samtidigt?**
-   - Även om det inte är uttryckligen begränsat kan prestandan variera beroende på systemresurser och PDF-komplexitet.
+**Finns det en gräns för hur många sidor jag kan importera samtidigt?**  
+Även om det inte är uttryckligen begränsat kan prestandan variera beroende på systemresurser och PDF-komplexitet.
 
-4. **Hur felsöker jag fel under konvertering?**
-   - Granska felmeddelanden för ledtrådar; se till att alla sökvägar och beroenden är korrekt konfigurerade.
+**Hur felsöker jag fel under konvertering?**  
+Granska felmeddelanden för ledtrådar; se till att alla sökvägar och beroenden är korrekt konfigurerade.
 
-5. **Kan Aspose.Slides användas i en molnmiljö?**
-   - Ja, det kan integreras med olika molntjänster för skalbara applikationer.
+**Kan Aspose.Slides användas i en molnmiljö?**  
+Ja, det kan integreras med olika molntjänster för skalbara applikationer.
 
 ## Resurser
 - **Dokumentation**: [Aspose.Slides .NET API-referens](https://reference.aspose.com/slides/net/)

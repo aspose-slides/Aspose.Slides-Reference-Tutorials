@@ -136,20 +136,21 @@ Artık Aspose.Slides .NET kullanarak sununuza bir TreeMap grafiği başarıyla e
 Bir sonraki adımı atmaya hazır mısınız? Bu çözümü projelerinize uygulamaya çalışın ve yarattığı farkı görün!
 
 ## SSS Bölümü
-**S1: TreeMap grafiğimin görsel olarak çekici olduğundan nasıl emin olabilirim?**
-- Aspose.Slides'ın stil seçeneklerini kullanarak renkleri ve yazı tiplerini özelleştirin.
 
-**S2: Tek bir sunuma birden fazla grafik ekleyebilir miyim?**
-- Evet, her yeni slayt veya bölüm için adımları tekrarlayarak ihtiyacınız kadar grafik ekleyebilirsiniz.
+**S1: TreeMap grafiğimin görsel olarak çekici olduğundan nasıl emin olabilirim?**  
+Aspose.Slides'ın stil seçeneklerini kullanarak renkleri ve yazı tiplerini özelleştirin.
 
-**S3: Verilerim grafik sınırlarını aşarsa ne olur?**
-- Verileri birden fazla grafiğe bölmeyi veya karmaşık veri kümelerini özetlemeyi düşünün.
+**S2: Tek bir sunuma birden fazla grafik ekleyebilir miyim?**  
+Evet, her yeni slayt veya bölüm için adımları tekrarlayarak ihtiyacınız kadar grafik ekleyebilirsiniz.
 
-**S4: TreeMap grafiklerinde etkileşimli özellikler için destek var mı?**
-- Aspose.Slides sunum oluşturmaya odaklanmıştır; etkileşim sınırlıdır ancak harici araçlarla geliştirilebilir.
+**S3: Verilerim grafik sınırlarını aşarsa ne olur?**  
+Verileri birden fazla grafiğe bölmeyi veya karmaşık veri kümelerini özetlemeyi düşünün.
 
-**S5: Uygulama sırasında oluşan hataları nasıl çözerim?**
-- Sorun giderme ipuçları için Aspose.Slides belgelerini ve topluluk forumlarını inceleyin.
+**S4: TreeMap grafiklerinde etkileşimli özellikler için destek var mı?**  
+Aspose.Slides sunum oluşturmaya odaklanmıştır; etkileşim sınırlıdır ancak harici araçlarla geliştirilebilir.
+
+**S5: Uygulama sırasında oluşan hataları nasıl çözerim?**  
+Sorun giderme ipuçları için Aspose.Slides belgelerini ve topluluk forumlarını inceleyin.
 
 ## Kaynaklar
 Daha fazla okuma ve kaynak için şunları keşfedin:

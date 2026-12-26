@@ -150,20 +150,21 @@ Dalam tutorial ini, kami mempelajari cara mengakses dan mengubah properti kustom
 Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Slides yang lebih canggih atau mengintegrasikan kemampuan ini ke dalam aplikasi yang lebih besar. Mengapa tidak mencoba menerapkan solusi ini di proyek Anda berikutnya?
 
 ## Bagian FAQ
-**Q1: Apa itu properti kustom di PowerPoint?**
-- A1: Properti kustom memungkinkan Anda menyimpan metadata tambahan dalam presentasi, yang dapat digunakan untuk berbagai tugas otomatisasi dan manajemen data.
 
-**Q2: Bagaimana cara menginstal Aspose.Slides untuk Java menggunakan Maven?**
-- A2: Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan di bagian pengaturan tutorial ini.
+**Q1: Apa itu properti kustom di PowerPoint?**  
+Properti kustom memungkinkan Anda menyimpan metadata tambahan dalam presentasi, yang dapat digunakan untuk berbagai tugas otomatisasi dan manajemen data.
 
-**Q3: Bisakah saya memodifikasi properti bawaan juga?**
-- A3: Ya, Anda dapat mengakses dan mengubah properti bawaan seperti penulis atau judul menggunakan metode serupa.
+**Q2: Bagaimana cara menginstal Aspose.Slides untuk Java menggunakan Maven?**  
+Tambahkan ketergantungan ke `pom.xml` seperti yang ditunjukkan di bagian pengaturan tutorial ini.
 
-**Q4: Bagaimana jika presentasi saya tidak memiliki properti khusus?**
-- A4: Anda dapat menambahkan yang baru dengan menetapkan nilai untuk nama properti yang tidak ada, yang akan membuatnya secara otomatis.
+**Q3: Bisakah saya memodifikasi properti bawaan juga?**  
+Ya, Anda dapat mengakses dan mengubah properti bawaan seperti penulis atau judul menggunakan metode serupa.
 
-**Q5: Apakah ada batasan jumlah properti kustom yang dapat saya atur?**
-- A5: Meskipun Aspose.Slides mendukung sejumlah besar properti kustom, selalu pastikan Anda mengelola sumber daya secara efisien untuk mencegah masalah kinerja.
+**Q4: Bagaimana jika presentasi saya tidak memiliki properti khusus?**  
+Anda dapat menambahkan yang baru dengan menetapkan nilai untuk nama properti yang tidak ada, yang akan membuatnya secara otomatis.
+
+**Q5: Apakah ada batasan jumlah properti kustom yang dapat saya atur?**  
+Meskipun Aspose.Slides mendukung sejumlah besar properti kustom, selalu pastikan Anda mengelola sumber daya secara efisien untuk mencegah masalah kinerja.
 
 ## Sumber daya
 Untuk eksplorasi dan dukungan lebih lanjut:

@@ -119,11 +119,12 @@ Durch die Anpassung der Kopf- und Fußzeileneinstellungen mit Aspose.Slides für
 Entdecken Sie weitere Funktionen von Aspose.Slides, wie Folienübergänge oder Animationseffekte, um Ihre Präsentationen noch weiter zu bereichern.
 
 ## FAQ-Bereich
-**Frage 1:** Wie passe ich Text für verschiedene Abschnitte meiner Präsentation an?
-- **A1:** Verwenden Sie die `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`und ähnliche Methoden mit spezifischen Parametern für jeden Abschnitt.
 
-**Frage 2:** Kann ich Aspose.Slides ohne Lizenz verwenden?
-- **A2:** Ja, allerdings mit Einschränkungen. Beginnen Sie am besten mit einer kostenlosen Testversion oder einer temporären Lizenz.
+**Frage 1: Wie passe ich Text für verschiedene Abschnitte meiner Präsentation an?**  
+Verwenden Sie die `SetHeaderAndChildHeadersText`, `SetFooterAndChildFootersText`und ähnliche Methoden mit spezifischen Parametern für jeden Abschnitt.
+
+**Frage 2: Kann ich Aspose.Slides ohne Lizenz verwenden?**  
+Ja, allerdings mit Einschränkungen. Beginnen Sie am besten mit einer kostenlosen Testversion oder einer temporären Lizenz.
 
 ## Ressourcen
 Weitere Informationen und Tools:

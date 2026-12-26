@@ -136,20 +136,20 @@ Bereit, Ihre Präsentationen auf das nächste Level zu heben? Implementieren Sie
 
 ## FAQ-Bereich
 
-**F1: Warum sollten Schriftligaturen in HTML-Exporten deaktiviert werden?**
-- **A**: Durch das Deaktivieren von Ligaturen wird die Textkonsistenz sichergestellt, was besonders für Branding und Zugänglichkeit wichtig ist.
+**F1: Warum sollten Schriftligaturen in HTML-Exporten deaktiviert werden?**  
+**A**: Durch das Deaktivieren von Ligaturen wird die Textkonsistenz sichergestellt, was besonders für Branding und Zugänglichkeit wichtig ist.
 
-**F2: Kann ich mit Aspose.Slides andere Exporteinstellungen ändern?**
-- **A**: Ja, `HtmlOptions` bietet mehrere Konfigurationen, um Ihre Ausgabe weiter anzupassen.
+**F2: Kann ich mit Aspose.Slides andere Exporteinstellungen ändern?**  
+**A**: Ja, `HtmlOptions` bietet mehrere Konfigurationen, um Ihre Ausgabe weiter anzupassen.
 
-**F3: Ist die Nutzung von Aspose.Slides kostenlos?**
-- **A**: Zum Testen steht eine Testversion zur Verfügung, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
+**F3: Ist die Nutzung von Aspose.Slides kostenlos?**  
+**A**: Zum Testen steht eine Testversion zur Verfügung, für den vollen Funktionsumfang ist jedoch der Kauf einer Lizenz erforderlich.
 
-**F4: Was passiert, wenn beim Export Fehler auftreten?**
-- **A**: Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Sie die neueste Bibliotheksversion verwenden. Siehe [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
+**F4: Was passiert, wenn beim Export Fehler auftreten?**  
+**A**: Überprüfen Sie die Dateipfade und stellen Sie sicher, dass Sie die neueste Bibliotheksversion verwenden. Siehe [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
 
-**F5: Wie kann ich Aspose.Slides in andere Systeme integrieren?**
-- **A**Verwenden Sie die API, um Exporte in verschiedenen Umgebungen zu automatisieren, von Webanwendungen bis hin zu Desktop-Dienstprogrammen.
+**F5: Wie kann ich Aspose.Slides in andere Systeme integrieren?**  
+**A**Verwenden Sie die API, um Exporte in verschiedenen Umgebungen zu automatisieren, von Webanwendungen bis hin zu Desktop-Dienstprogrammen.
 
 ## Ressourcen
 

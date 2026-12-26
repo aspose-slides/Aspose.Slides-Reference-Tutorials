@@ -184,20 +184,20 @@ Yeni becerilerinizi eyleme geçirmeye hazır mısınız? Aspose.Slides'ın tüm 
 
 ## SSS Bölümü
 
-**S1: Java için Aspose.Slides nedir?**
-- **A**:Java kullanarak programlı bir şekilde sunumlar oluşturmanıza, değiştirmenize ve kaydetmenize olanak sağlayan bir kütüphanedir.
+**S1: Java için Aspose.Slides nedir?**  
+**A**:Java kullanarak programlı bir şekilde sunumlar oluşturmanıza, değiştirmenize ve kaydetmenize olanak sağlayan bir kütüphanedir.
 
-**S2: Maven kullanarak Aspose.Slides'ı nasıl yüklerim?**
-- **A**: Bağımlılığınızı ekleyin `pom.xml` dosya yukarıda gösterildiği gibidir.
+**S2: Maven kullanarak Aspose.Slides'ı nasıl yüklerim?**  
+**A**: Bağımlılığınızı ekleyin `pom.xml` dosya yukarıda gösterildiği gibidir.
 
-**S3: Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-- **A**: Evet, Aspose .NET, C++ ve daha fazlası için kütüphaneler sunuyor. Kontrol edin [belgeleme](https://reference.aspose.com/) Ayrıntılar için.
+**S3: Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+**A**: Evet, Aspose .NET, C++ ve daha fazlası için kütüphaneler sunuyor. Kontrol edin [belgeleme](https://reference.aspose.com/) Ayrıntılar için.
 
-**S4: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-- **A**:Kaynakları etkili bir şekilde yöneterek ve verimli veri yapıları kullanarak kodunuzu optimize edin.
+**S4: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+**A**:Kaynakları etkili bir şekilde yöneterek ve verimli veri yapıları kullanarak kodunuzu optimize edin.
 
-**S5: Aspose.Slides'ın ücretsiz bir sürümü var mı?**
-- **A**: Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/slides/java/) Özelliklerini test etmek için.
+**S5: Aspose.Slides'ın ücretsiz bir sürümü var mı?**  
+**A**: Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/slides/java/) Özelliklerini test etmek için.
 
 ## Kaynaklar
 

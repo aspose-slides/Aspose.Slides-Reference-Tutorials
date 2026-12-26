@@ -121,20 +121,21 @@ Dans ce tutoriel, nous avons exploré l'ajout et la mise en forme de tableaux da
 Les prochaines étapes pourraient inclure l’exploration de davantage de fonctionnalités d’Aspose.Slides, telles que des graphiques ou des animations personnalisées, pour enrichir davantage vos présentations.
 
 ## Section FAQ
-**1. Qu'est-ce qu'Aspose.Slides ?**
-- Aspose.Slides pour Python est une bibliothèque permettant la création et la manipulation de présentations PowerPoint par programmation.
 
-**2. Puis-je ajouter des tableaux avec des styles différents dans une diapositive ?**
-- Oui, créez plusieurs tableaux sur la même diapositive, chacun avec ses paramètres de style.
+**1. Qu'est-ce qu'Aspose.Slides ?**  
+Aspose.Slides pour Python est une bibliothèque permettant la création et la manipulation de présentations PowerPoint par programmation.
 
-**3. Comment gérer efficacement les grandes présentations ?**
-- Concentrez-vous sur l’optimisation du chargement des données et envisagez de décomposer les diapositives complexes en composants plus simples.
+**2. Puis-je ajouter des tableaux avec des styles différents dans une diapositive ?**  
+Oui, créez plusieurs tableaux sur la même diapositive, chacun avec ses paramètres de style.
 
-**4. Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Slides pour Python ?**
-- Les problèmes courants incluent des spécifications de chemin incorrectes ou une configuration de bibliothèque incorrecte.
+**3. Comment gérer efficacement les grandes présentations ?**  
+Concentrez-vous sur l’optimisation du chargement des données et envisagez de décomposer les diapositives complexes en composants plus simples.
 
-**5. Aspose.Slides peut-il s'intégrer à d'autres bibliothèques Python ?**
-- Oui, il peut fonctionner avec des bibliothèques de traitement de données comme Pandas pour automatiser la génération de tables à partir d'ensembles de données.
+**4. Quelles sont les erreurs courantes lors de l’utilisation d’Aspose.Slides pour Python ?**  
+Les problèmes courants incluent des spécifications de chemin incorrectes ou une configuration de bibliothèque incorrecte.
+
+**5. Aspose.Slides peut-il s'intégrer à d'autres bibliothèques Python ?**  
+Oui, il peut fonctionner avec des bibliothèques de traitement de données comme Pandas pour automatiser la génération de tables à partir d'ensembles de données.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)

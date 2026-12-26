@@ -171,20 +171,21 @@ pres.save(outputPath, SaveFormat.Pptx);
 使用 Aspose.Slides for Java 创建演示文稿既强大又灵活。通过了解初始化演示文稿、添加形状、格式化文本和保存工作的基础知识，您可以自动化幻灯片创建的诸多方面。您可以探索以下高级功能，进一步体验 [Aspose 文档](https://reference.aspose.com/slides/java/)。您接下来会创作什么？
 
 ## 常见问题解答部分
-**问题 1：** 如何开始使用 Aspose.Slides for Java？
-- **一个：** 首先将库添加到您的项目中，并从 [下载页面](https://releases。aspose.com/slides/java/).
 
-**问题2：** 我可以在同一段落中使用不同的字体来格式化文本吗？
-- **一个：** 是的，您可以将单独的格式选项应用于段落内的部分。
+**问题 1: 如何开始使用 Aspose.Slides for Java？**  
+首先将库添加到您的项目中，并从 [下载页面](https://releases。aspose.com/slides/java/).
 
-**问题3：** 如何在 Aspose.Slides 中处理图像？
-- **一个：** 您可以使用 `addPictureFrame()` 幻灯片形状集合上的方法。
+**问题 2: 我可以在同一段落中使用不同的字体来格式化文本吗？**  
+是的，您可以将单独的格式选项应用于段落内的部分。
 
-**问题4：** 是否可以在不同的格式之间转换演示文稿？
-- **一个：** 当然！使用 `save()` 采用适当的方法 `SaveFormat` 选项。
+**问题 3: 如何在 Aspose.Slides 中处理图像？**  
+您可以使用 `addPictureFrame()` 幻灯片形状集合上的方法。
 
-**问题5：** 使用 Aspose.Slides 时有哪些常见问题？如何解决这些问题？
-- **一个：** 确保您的库版本是最新的，并检查是否有任何缺失的依赖项。请参阅 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求社区支持。
+**问题 4: 是否可以在不同的格式之间转换演示文稿？**  
+当然！使用 `save()` 采用适当的方法 `SaveFormat` 选项。
+
+**问题 5: 使用 Aspose.Slides 时有哪些常见问题？如何解决这些问题？**  
+确保您的库版本是最新的，并检查是否有任何缺失的依赖项。请参阅 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求社区支持。
 
 ## 资源
 如需进一步探索和故障排除，请参阅以下资源：

@@ -164,20 +164,20 @@ Ontdek andere functies van Aspose.Slides om je PowerPoint-dia's verder aan te pa
 
 ## FAQ-sectie
 
-**V1: Kan ik Aspose.Slides gebruiken zonder licentie?**
-- A1: Ja, maar er zijn beperkingen qua functionaliteit tijdens de proefperiode.
+**Kan ik Aspose.Slides gebruiken zonder licentie?**  
+Ja, maar er zijn beperkingen qua functionaliteit tijdens de proefperiode.
 
-**V2: Hoe kan ik de kleur van een bestaande hyperlink bijwerken?**
-- Vraag 2: Haal de vorm en het gedeelte op en pas het vervolgens aan `PortionFormat.FillFormat.SolidFillColor.Color`.
+**Hoe kan ik de kleur van een bestaande hyperlink bijwerken?**  
+Haal de vorm en het gedeelte op en pas het vervolgens aan `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**V3: Is het mogelijk om verschillende kleuren toe te passen op meerdere hyperlinks in één dia?**
-- A3: Absoluut! Herhaal het proces eenvoudig voor elke hyperlink met de gewenste kleurinstellingen.
+**Is het mogelijk om verschillende kleuren toe te passen op meerdere hyperlinks in één dia?**  
+Absoluut! Herhaal het proces eenvoudig voor elke hyperlink met de gewenste kleurinstellingen.
 
-**Vraag 4: Wat zijn veelvoorkomende problemen bij het instellen van hyperlinkkleuren?**
-- A4: Veelvoorkomende problemen zijn onder meer onjuiste eigenschapsinstellingen of het niet specificeren `ColorSource` correct.
+**Wat zijn veelvoorkomende problemen bij het instellen van hyperlinkkleuren?**  
+Veelvoorkomende problemen zijn onder meer onjuiste eigenschapsinstellingen of het niet specificeren `ColorSource` correct.
 
-**V5: Hoe kan ik ervoor zorgen dat mijn presentatie qua prestaties efficiënt blijft?**
-- A5: Gebruik efficiënte geheugenbeheerpraktijken en optimaliseer het gebruik van bronnen door objecten correct te verwerken.
+**Hoe kan ik ervoor zorgen dat mijn presentatie qua prestaties efficiënt blijft?**  
+Gebruik efficiënte geheugenbeheerpraktijken en optimaliseer het gebruik van bronnen door objecten correct te verwerken.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/slides/net/)

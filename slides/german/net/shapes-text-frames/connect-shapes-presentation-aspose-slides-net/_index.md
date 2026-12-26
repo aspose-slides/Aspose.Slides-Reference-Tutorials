@@ -132,20 +132,20 @@ Nächste Schritte: Erwägen Sie die Erkundung erweiterter Funktionen wie Animati
 
 ## FAQ-Bereich
 
-**F1: Welche Arten von Formen kann ich verbinden?**
-- A1: Sie können alle von Aspose.Slides unterstützten Formen verbinden, einschließlich benutzerdefinierter Formen.
+**F1: Welche Arten von Formen kann ich verbinden?**  
+Sie können alle von Aspose.Slides unterstützten Formen verbinden, einschließlich benutzerdefinierter Formen.
 
-**F2: Wie behebe ich Probleme mit dem Connector?**
-- A2: Stellen Sie sicher, dass die Konnektoren korrekt mit ihren jeweiligen Start- und Endformen verknüpft sind. Verwenden Sie die `Reroute` Methode zur automatischen Pfadfindung.
+**F2: Wie behebe ich Probleme mit dem Connector?**  
+Stellen Sie sicher, dass die Konnektoren korrekt mit ihren jeweiligen Start- und Endformen verknüpft sind. Verwenden Sie die `Reroute` Methode zur automatischen Pfadfindung.
 
-**F3: Kann ich die Präsentationserstellung mit Aspose.Slides automatisieren?**
-- A3: Ja, Sie können Präsentationen so skripten, dass Folien programmgesteuert auf der Grundlage von Dateneingaben generiert werden.
+**F3: Kann ich die Präsentationserstellung mit Aspose.Slides automatisieren?**  
+Ja, Sie können Präsentationen so skripten, dass Folien programmgesteuert auf der Grundlage von Dateneingaben generiert werden.
 
-**F4: Gibt es Leistungseinbußen, wenn viele Konnektoren hinzugefügt werden?**
-- A4: Die Leistung kann durch übermäßige Formen oder komplexe Verbindungen beeinträchtigt werden. Optimieren Sie die Leistung, indem Sie das Design einfach halten.
+**F4: Gibt es Leistungseinbußen, wenn viele Konnektoren hinzugefügt werden?**  
+Die Leistung kann durch übermäßige Formen oder komplexe Verbindungen beeinträchtigt werden. Optimieren Sie die Leistung, indem Sie das Design einfach halten.
 
-**F5: Wie erhalte ich eine temporäre Lizenz für den Vollzugriff?**
-- A5: Besuchen Sie die Aspose-Website, um eine temporäre Lizenz zu beantragen, die vollständigen Zugriff ohne Einschränkungen bietet.
+**F5: Wie erhalte ich eine temporäre Lizenz für den Vollzugriff?**  
+Besuchen Sie die Aspose-Website, um eine temporäre Lizenz zu beantragen, die vollständigen Zugriff ohne Einschränkungen bietet.
 
 ## Ressourcen
 

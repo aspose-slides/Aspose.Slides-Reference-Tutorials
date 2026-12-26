@@ -132,20 +132,20 @@ Próximos pasos: considere explorar funciones avanzadas como animaciones o eleme
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Qué tipos de formas puedo conectar?**
-- A1: Puede conectar cualquier forma compatible con Aspose.Slides, incluidas formas personalizadas.
+**¿Qué tipos de formas puedo conectar?**  
+Puede conectar cualquier forma compatible con Aspose.Slides, incluidas formas personalizadas.
 
-**P2: ¿Cómo puedo solucionar los problemas del conector?**
-- A2: Asegúrese de que los conectores estén correctamente conectados a sus respectivas formas de inicio y fin. Utilice el `Reroute` Método para la búsqueda automática de rutas.
+**¿Cómo puedo solucionar los problemas del conector?**  
+Asegúrese de que los conectores estén correctamente conectados a sus respectivas formas de inicio y fin. Utilice el `Reroute` Método para la búsqueda automática de rutas.
 
-**P3: ¿Puedo automatizar la creación de presentaciones con Aspose.Slides?**
-- A3: Sí, puedes crear guiones de presentaciones para generar diapositivas basadas en entradas de datos de manera programada.
+**¿Puedo automatizar la creación de presentaciones con Aspose.Slides?**  
+Sí, puedes crear guiones de presentaciones para generar diapositivas basadas en entradas de datos de manera programada.
 
-**P4: ¿Hay un impacto en el rendimiento al agregar muchos conectores?**
-- A4: El rendimiento puede degradarse con formas excesivas o conexiones complejas; optimice manteniendo diseños simples.
+**¿Hay un impacto en el rendimiento al agregar muchos conectores?**  
+El rendimiento puede degradarse con formas excesivas o conexiones complejas; optimice manteniendo diseños simples.
 
-**Q5: ¿Cómo obtengo una licencia temporal para acceso completo?**
-- A5: Visite el sitio web de Aspose para solicitar una licencia temporal, que proporciona acceso completo sin limitaciones.
+**¿Cómo obtengo una licencia temporal para acceso completo?**  
+Visite el sitio web de Aspose para solicitar una licencia temporal, que proporciona acceso completo sin limitaciones.
 
 ## Recursos
 

@@ -139,20 +139,21 @@ Artık Aspose.Slides for Java kullanarak PowerPoint'te tablo oluşturmayı ve bi
 Bir sonraki adımı atmaya hazır mısınız? Bu çözümü gerçek bir projede uygulamaya çalışın ve iş akışınızı nasıl dönüştürdüğünü görün!
 
 ## SSS Bölümü
-**1. Java için Aspose.Slides'ı nasıl yüklerim?**
-- Maven, Gradle kullanabilir veya doğrudan şu adresten indirebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/slides/java/).
 
-**2. Bir hücrenin sadece belirli kenarlıklarını mı biçimlendirebilirim?**
-- Evet, her kenarlığı ayrı ayrı özelleştirebilirsiniz `getCellFormat().getBorderTop()`, `getBorderBottom()`, vesaire.
+**1. Java için Aspose.Slides'ı nasıl yüklerim?**  
+Maven, Gradle kullanabilir veya doğrudan şu adresten indirebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/slides/java/).
 
-**3. Tablo verilerim slayt alanını aşarsa ne olur?**
-- Daha iyi okunabilirlik için sütun genişliklerini ayarlamayı veya verileri birden fazla slayda bölmeyi düşünün.
+**2. Bir hücrenin sadece belirli kenarlıklarını mı biçimlendirebilirim?**  
+Evet, her kenarlığı ayrı ayrı özelleştirebilirsiniz `getCellFormat().getBorderTop()`, `getBorderBottom()`, vesaire.
 
-**4. Hücrenin arka plan rengini nasıl değiştirebilirim?**
-- Kullanmak `cell.getFillFormat().setFillType(FillType.Solid)` ve istenilen rengi ayarlayın `getSolidFillColor().setColor()`.
+**3. Tablo verilerim slayt alanını aşarsa ne olur?**  
+Daha iyi okunabilirlik için sütun genişliklerini ayarlamayı veya verileri birden fazla slayda bölmeyi düşünün.
 
-**5. Aspose.Slides for Java'yı ticari projelerde kullanmanın herhangi bir sınırlaması var mı?**
-- Deneme süresinden sonra veya ticari amaçlarla kullanmayı düşünüyorsanız uygun bir lisansa sahip olduğunuzdan emin olun.
+**4. Hücrenin arka plan rengini nasıl değiştirebilirim?**  
+Kullanmak `cell.getFillFormat().setFillType(FillType.Solid)` ve istenilen rengi ayarlayın `getSolidFillColor().setColor()`.
+
+**5. Aspose.Slides for Java'yı ticari projelerde kullanmanın herhangi bir sınırlaması var mı?**  
+Deneme süresinden sonra veya ticari amaçlarla kullanmayı düşünüyorsanız uygun bir lisansa sahip olduğunuzdan emin olun.
 
 ## Kaynaklar
 Daha fazla bilgi için şu kaynaklara bakın:

@@ -129,20 +129,21 @@ Xin chúc mừng! Bạn đã học thành công cách trích xuất thông tin k
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp theo của bạn và trải nghiệm quản lý trình bày hợp lý!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể trích xuất kiểu văn bản từ các slide khác ngoài slide đầu tiên không?**
-- Có, điều chỉnh chỉ số slide trong `pres.slides[0]` để nhắm tới một slide khác.
 
-**Câu hỏi 2: Tôi phải xử lý bài thuyết trình không có hình dạng trên slide như thế nào?**
-- Kiểm tra trước khi truy cập hình dạng để tránh lỗi nếu trang chiếu không có hình dạng nào.
+**Câu hỏi 1: Tôi có thể trích xuất kiểu văn bản từ các slide khác ngoài slide đầu tiên không?**  
+Có, điều chỉnh chỉ số slide trong `pres.slides[0]` để nhắm tới một slide khác.
 
-**Câu hỏi 3: Nếu định dạng bài thuyết trình của tôi không được hỗ trợ thì sao?**
-- Aspose.Slides hỗ trợ nhiều định dạng khác nhau; hãy đảm bảo tệp của bạn tuân thủ các tiêu chuẩn này.
+**Câu hỏi 2: Tôi phải xử lý bài thuyết trình không có hình dạng trên slide như thế nào?**  
+Kiểm tra trước khi truy cập hình dạng để tránh lỗi nếu trang chiếu không có hình dạng nào.
 
-**Câu hỏi 4: Có thể tự động trích xuất kiểu văn bản cho nhiều tệp không?**
-- Có, triển khai xử lý hàng loạt trong một vòng lặp để xử lý nhiều bài thuyết trình một cách hiệu quả.
+**Câu hỏi 3: Nếu định dạng bài thuyết trình của tôi không được hỗ trợ thì sao?**  
+Aspose.Slides hỗ trợ nhiều định dạng khác nhau; hãy đảm bảo tệp của bạn tuân thủ các tiêu chuẩn này.
 
-**Câu hỏi 5: Có giới hạn nào về số lượng slide hoặc kiểu mà tôi có thể xử lý không?**
-- Không có giới hạn cụ thể, nhưng hiệu suất phụ thuộc vào tài nguyên hệ thống và độ phức tạp của cách trình bày.
+**Câu hỏi 4: Có thể tự động trích xuất kiểu văn bản cho nhiều tệp không?**  
+Có, triển khai xử lý hàng loạt trong một vòng lặp để xử lý nhiều bài thuyết trình một cách hiệu quả.
+
+**Câu hỏi 5: Có giới hạn nào về số lượng slide hoặc kiểu mà tôi có thể xử lý không?**  
+Không có giới hạn cụ thể, nhưng hiệu suất phụ thuộc vào tài nguyên hệ thống và độ phức tạp của cách trình bày.
 
 ## Tài nguyên
 Để biết thêm thông tin chi tiết và các nguồn tài nguyên bổ sung:

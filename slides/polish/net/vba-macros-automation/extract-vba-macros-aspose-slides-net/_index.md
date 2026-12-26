@@ -145,20 +145,20 @@ Opanowałeś już wyodrębnianie i zarządzanie makrami VBA przy użyciu Aspose.
 
 ## Sekcja FAQ
 
-**P1: Czy mogę wyodrębnić makra VBA z prezentacji bez ich zapisywania?**
-- **A**:Tak, możesz pracować z prezentacjami bezpośrednio w pamięci, wykorzystując strumienie.
+**P1: Czy mogę wyodrębnić makra VBA z prezentacji bez ich zapisywania?**  
+**A**:Tak, możesz pracować z prezentacjami bezpośrednio w pamięci, wykorzystując strumienie.
 
-**P2: Co zrobić, jeśli moja prezentacja nie zawiera żadnych modułów VBA?**
-- **A**:Kod po prostu pominie przetwarzanie, ponieważ `pres.VbaProject` byłoby zerowe.
+**P2: Co zrobić, jeśli moja prezentacja nie zawiera żadnych modułów VBA?**  
+**A**:Kod po prostu pominie przetwarzanie, ponieważ `pres.VbaProject` byłoby zerowe.
 
-**P3: Jak postępować z zaszyfrowanymi plikami programu PowerPoint zawierającymi makra?**
-- **A**Użyj funkcji odszyfrowywania Aspose.Slides, aby odblokować plik przed wyodrębnieniem.
+**P3: Jak postępować z zaszyfrowanymi plikami programu PowerPoint zawierającymi makra?**  
+**A**Użyj funkcji odszyfrowywania Aspose.Slides, aby odblokować plik przed wyodrębnieniem.
 
-**P4: Czy istnieje limit liczby makr, które mogę wyodrębnić za jednym razem?**
-- **A**:Nie ma tu żadnego ograniczenia, ale wydajność może się różnić w przypadku bardzo dużych kolekcji makr.
+**P4: Czy istnieje limit liczby makr, które mogę wyodrębnić za jednym razem?**  
+**A**:Nie ma tu żadnego ograniczenia, ale wydajność może się różnić w przypadku bardzo dużych kolekcji makr.
 
-**P5: Jakie są najczęstsze błędy występujące przy wyodrębnianiu makr VBA?**
-- **A**:Typowe problemy obejmują nieprawidłowe ścieżki plików i brakujące odniesienia Aspose.Slides.
+**P5: Jakie są najczęstsze błędy występujące przy wyodrębnianiu makr VBA?**  
+**A**:Typowe problemy obejmują nieprawidłowe ścieżki plików i brakujące odniesienia Aspose.Slides.
 
 ## Zasoby
 

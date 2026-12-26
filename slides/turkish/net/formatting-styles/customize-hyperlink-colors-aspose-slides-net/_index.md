@@ -164,20 +164,20 @@ PowerPoint slaytlarınızı daha da özelleştirmek ve otomatikleştirmek için 
 
 ## SSS Bölümü
 
-**S1: Aspose.Slides'ı lisans olmadan kullanabilir miyim?**
-- C1: Evet, ancak deneme süresi boyunca işlevsellikte kısıtlamalar var.
+**S1: Aspose.Slides'ı lisans olmadan kullanabilir miyim?**  
+Evet, ancak deneme süresi boyunca işlevsellikte kısıtlamalar var.
 
-**S2: Mevcut bir köprü metninin rengini nasıl güncellerim?**
-- S2: Şekli ve kısmı alın, ardından ayarlayın `PortionFormat.FillFormat.SolidFillColor.Color`.
+**S2: Mevcut bir köprü metninin rengini nasıl güncellerim?**  
+Şekli ve kısmı alın, ardından ayarlayın `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**S3: Bir slayttaki birden fazla köprü metnine farklı renkler uygulamak mümkün müdür?**
-- A3: Kesinlikle! İstediğiniz renk ayarlarıyla her bir köprü metni için işlemi tekrarlamanız yeterlidir.
+**S3: Bir slayttaki birden fazla köprü metnine farklı renkler uygulamak mümkün müdür?**  
+Kesinlikle! İstediğiniz renk ayarlarıyla her bir köprü metni için işlemi tekrarlamanız yeterlidir.
 
-**S4: Köprü renklerini ayarlarken karşılaşılan yaygın sorunlar nelerdir?**
-- A4: Yaygın sorunlar arasında yanlış özellik ayarları veya belirtilmemesi yer alır `ColorSource` Doğru bir şekilde.
+**S4: Köprü renklerini ayarlarken karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış özellik ayarları veya belirtilmemesi yer alır `ColorSource` Doğru bir şekilde.
 
-**S5: Sunumumun performans açısından verimli kalmasını nasıl sağlayabilirim?**
-- C5: Nesneleri doğru şekilde işleyerek verimli bellek yönetimi uygulamalarını kullanın ve kaynak kullanımını optimize edin.
+**S5: Sunumumun performans açısından verimli kalmasını nasıl sağlayabilirim?**  
+Nesneleri doğru şekilde işleyerek verimli bellek yönetimi uygulamalarını kullanın ve kaynak kullanımını optimize edin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/net/)

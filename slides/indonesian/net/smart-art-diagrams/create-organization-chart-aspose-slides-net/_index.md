@@ -105,20 +105,21 @@ Anda kini telah mempelajari cara membuat bagan organisasi dasar dengan Aspose.Sl
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mempelajari tata letak SmartArt yang lebih kompleks dan mengintegrasikannya dengan sistem atau basis data lain.
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menyesuaikan warna bagan organisasi saya?**
-- Ya, Aspose.Slides memungkinkan kustomisasi gaya simpul termasuk warna.
 
-**Q2: Bagaimana saya dapat menambahkan beberapa tingkatan ke bagan organisasi saya?**
-- Anda dapat menambahkan lebih banyak node dan menentukan hubungan induk-anak secara terprogram.
+**Q1: Dapatkah saya menyesuaikan warna bagan organisasi saya?**  
+Ya, Aspose.Slides memungkinkan kustomisasi gaya simpul termasuk warna.
 
-**Q3: Apakah mungkin untuk mengekspor ke format selain PPTX?**
-- Tentu saja! Jelajahi berbagai `SaveFormat` pilihan seperti format PDF atau gambar.
+**Q2: Bagaimana saya dapat menambahkan beberapa tingkatan ke bagan organisasi saya?**  
+Anda dapat menambahkan lebih banyak node dan menentukan hubungan induk-anak secara terprogram.
 
-**Q4: Bagaimana jika struktur organisasi saya sering berubah?**
-- Otomatisasi pembaruan dengan mengintegrasikan dengan sistem SDM untuk pengambilan data secara real-time.
+**Q3: Apakah mungkin untuk mengekspor ke format selain PPTX?**  
+Tentu saja! Jelajahi berbagai `SaveFormat` pilihan seperti format PDF atau gambar.
 
-**Q5: Bagaimana cara memecahkan masalah kesalahan dalam pembuatan SmartArt?**
-- Periksa Aspose.Slides [dokumentasi](https://reference.aspose.com/slides/net/) dan forum untuk kiat pemecahan masalah.
+**Q4: Bagaimana jika struktur organisasi saya sering berubah?**  
+Otomatisasi pembaruan dengan mengintegrasikan dengan sistem SDM untuk pengambilan data secara real-time.
+
+**Q5: Bagaimana cara memecahkan masalah kesalahan dalam pembuatan SmartArt?**  
+Periksa Aspose.Slides [dokumentasi](https://reference.aspose.com/slides/net/) dan forum untuk kiat pemecahan masalah.
 
 ## Sumber daya
 Untuk informasi lebih rinci, jelajahi sumber daya berikut:

@@ -134,20 +134,21 @@ Congratulations! You've successfully learned how to extract text style informati
 Ready to try it out? Implement the solution in your next project and experience streamlined presentation management!
 
 ## FAQ Section
-**Q1: Can I extract text style from slides other than the first one?**
-- Yes, adjust the slide index in `pres.slides[0]` to target a different slide.
 
-**Q2: How do I handle presentations with no shapes on a slide?**
-- Include checks before accessing shapes to avoid errors if a slide has none.
+**Q1: Can I extract text style from slides other than the first one?**  
+Yes, adjust the slide index in `pres.slides[0]` to target a different slide.
 
-**Q3: What if my presentation format is not supported?**
-- Aspose.Slides supports various formats; ensure your file complies with these standards.
+**Q2: How do I handle presentations with no shapes on a slide?**  
+Include checks before accessing shapes to avoid errors if a slide has none.
 
-**Q4: Can text style extraction be automated for multiple files?**
-- Yes, implement batch processing in a loop to handle multiple presentations efficiently.
+**Q3: What if my presentation format is not supported?**  
+Aspose.Slides supports various formats; ensure your file complies with these standards.
 
-**Q5: Are there any limitations on the number of slides or styles I can process?**
-- There are no specific limits, but performance depends on system resources and presentation complexity.
+**Q4: Can text style extraction be automated for multiple files?**  
+Yes, implement batch processing in a loop to handle multiple presentations efficiently.
+
+**Q5: Are there any limitations on the number of slides or styles I can process?**  
+There are no specific limits, but performance depends on system resources and presentation complexity.
 
 ## Resources
 For more detailed information and additional resources:

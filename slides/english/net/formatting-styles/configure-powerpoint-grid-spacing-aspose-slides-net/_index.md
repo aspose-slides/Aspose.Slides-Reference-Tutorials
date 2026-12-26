@@ -140,20 +140,20 @@ Ready to try it out? Implement the solution in your next project and experience 
 
 ## FAQ Section
 
-**Q1:** What is grid spacing in PowerPoint?
-- **A:** Grid spacing refers to the distance between the lines on a slide's layout grid, helping designers align elements consistently.
+**Q1: What is grid spacing in PowerPoint?**  
+Grid spacing refers to the distance between the lines on a slide's layout grid, helping designers align elements consistently.
 
-**Q2:** How does Aspose.Slides handle large presentations?
-- **A:** It efficiently manages resources; however, always monitor memory usage for very large files.
+**Q2: How does Aspose.Slides handle large presentations?**  
+It efficiently manages resources; however, always monitor memory usage for very large files.
 
-**Q3:** Can I set different grid spacings for each slide?
-- **A:** Yes, you can configure settings individually for each slide as needed.
+**Q3: Can I set different grid spacings for each slide?**  
+Yes, you can configure settings individually for each slide as needed.
 
-**Q4:** What formats are supported by Aspose.Slides for saving presentations?
-- **A:** It supports a variety of formats including PPTX, PDF, and more.
+**Q4: What formats are supported by Aspose.Slides for saving presentations?**  
+It supports a variety of formats including PPTX, PDF, and more.
 
-**Q5:** Is there support available if I encounter issues?
-- **A:** Yes, Aspose offers comprehensive documentation and a supportive community forum for troubleshooting.
+**Q5: Is there support available if I encounter issues?**  
+Yes, Aspose offers comprehensive documentation and a supportive community forum for troubleshooting.
 
 ## Resources
 

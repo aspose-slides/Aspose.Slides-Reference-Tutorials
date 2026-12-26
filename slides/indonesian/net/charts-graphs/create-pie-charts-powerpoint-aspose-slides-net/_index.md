@@ -134,20 +134,21 @@ Saat menggunakan Aspose.Slides, pertimbangkan tips berikut untuk mengoptimalkan 
 Anda kini telah mempelajari cara menambahkan diagram pai ke slide PowerPoint dan mengakses lembar kerja data diagram menggunakan Aspose.Slides .NET. Pengetahuan ini memberdayakan Anda untuk membuat presentasi yang dinamis dengan mudah. Terus jelajahi Aspose.Slides untuk menemukan lebih banyak fitur seperti menambahkan berbagai jenis diagram, menyesuaikan desain slide, atau mengintegrasikan elemen multimedia.
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menambahkan beberapa bagan ke satu presentasi?**
-- Ya, Anda dapat mengulangi slide dan menambahkan berbagai bagan sesuai kebutuhan.
 
-**Q2: Apakah mungkin untuk menyesuaikan tampilan irisan pai?**
-- Tentu saja! Aspose.Slides menyediakan opsi penyesuaian yang luas untuk warna, label, dan banyak lagi.
+**Q1: Dapatkah saya menambahkan beberapa bagan ke satu presentasi?**  
+Ya, Anda dapat mengulangi slide dan menambahkan berbagai bagan sesuai kebutuhan.
 
-**Q3: Bagaimana cara menangani kumpulan data besar secara efisien dalam presentasi?**
-- Pertimbangkan untuk memecah data menjadi potongan-potongan yang dapat dikelola atau menggunakan basis data eksternal yang dihubungkan melalui API.
+**Q2: Apakah mungkin untuk menyesuaikan tampilan irisan pai?**  
+Tentu saja! Aspose.Slides menyediakan opsi penyesuaian yang luas untuk warna, label, dan banyak lagi.
 
-**Q4: Apa saja masalah umum saat bekerja dengan Aspose.Slides?**
-- Pastikan Anda menggunakan versi terbaru untuk perbaikan bug. Periksa juga validitas lisensi jika menemukan batasan evaluasi.
+**Q3: Bagaimana cara menangani kumpulan data besar secara efisien dalam presentasi?**  
+Pertimbangkan untuk memecah data menjadi potongan-potongan yang dapat dikelola atau menggunakan basis data eksternal yang dihubungkan melalui API.
 
-**Q5: Dapatkah saya mengekspor slide ke format yang berbeda?**
-- Ya, Aspose.Slides mendukung ekspor presentasi dalam berbagai format seperti PDF, PNG, dan lainnya.
+**Q4: Apa saja masalah umum saat bekerja dengan Aspose.Slides?**  
+Pastikan Anda menggunakan versi terbaru untuk perbaikan bug. Periksa juga validitas lisensi jika menemukan batasan evaluasi.
+
+**Q5: Dapatkah saya mengekspor slide ke format yang berbeda?**  
+Ya, Aspose.Slides mendukung ekspor presentasi dalam berbagai format seperti PDF, PNG, dan lainnya.
 
 ## Sumber daya
 Untuk eksplorasi lebih lanjut:

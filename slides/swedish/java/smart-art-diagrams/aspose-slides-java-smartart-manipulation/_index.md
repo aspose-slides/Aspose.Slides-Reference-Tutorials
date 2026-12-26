@@ -178,20 +178,21 @@ try {
 I den här handledningen har du lärt dig hur du använder Aspose.Slides för Java för att lägga till och manipulera SmartArt-grafik i dina presentationer. Genom att följa dessa steg kan du enkelt förbättra dina bilders visuella attraktionskraft. För att utforska Aspose.Slides funktioner ytterligare, fördjupa dig i dess omfattande dokumentation eller experimentera med avancerade anpassningsalternativ.
 
 ## FAQ-sektion
-**F1: Kan jag använda Aspose.Slides utan licens?**
-- A: Ja, men det fungerar i utvärderingsläge med vissa begränsningar. Skaffa en tillfällig eller fullständig licens för obegränsad åtkomst.
 
-**F2: Hur anpassar jag SmartArt-layouter ytterligare?**
-- A: Utforska ytterligare layouttyper och nodegenskaper för att skräddarsy dina SmartArt-grafiker.
+**F1: Kan jag använda Aspose.Slides utan licens?**  
+Ja, men det fungerar i utvärderingsläge med vissa begränsningar. Skaffa en tillfällig eller fullständig licens för obegränsad åtkomst.
 
-**F3: Vad händer om min presentationsfil blir skadad efter att jag har sparat den?**
-- A: Se till att sökvägen för att spara är giltig och att du har rätt skrivbehörighet. Kontrollera Java-minnesinställningarna om du hanterar stora filer.
+**F2: Hur anpassar jag SmartArt-layouter ytterligare?**  
+Utforska ytterligare layouttyper och nodegenskaper för att skräddarsy dina SmartArt-grafiker.
 
-**F4: Kan jag integrera Aspose.Slides med andra Java-bibliotek?**
-- A: Ja, det kan kombineras sömlöst med andra Java-ramverk för förbättrad funktionalitet.
+**F3: Vad händer om min presentationsfil blir skadad efter att jag har sparat den?**  
+Se till att sökvägen för att spara är giltig och att du har rätt skrivbehörighet. Kontrollera Java-minnesinställningarna om du hanterar stora filer.
 
-**F5: Hur hanterar jag fel vid SmartArt-manipulation?**
-- A: Använd try-catch-block för att hantera undantag och logga fel för felsökning.
+**F4: Kan jag integrera Aspose.Slides med andra Java-bibliotek?**  
+Ja, det kan kombineras sömlöst med andra Java-ramverk för förbättrad funktionalitet.
+
+**F5: Hur hanterar jag fel vid SmartArt-manipulation?**  
+Använd try-catch-block för att hantera undantag och logga fel för felsökning.
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)

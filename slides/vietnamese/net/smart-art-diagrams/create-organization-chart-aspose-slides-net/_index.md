@@ -105,20 +105,21 @@ Bây giờ bạn đã học cách tạo sơ đồ tổ chức cơ bản với As
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu sâu hơn về các bố cục SmartArt phức tạp hơn và tích hợp chúng với các hệ thống hoặc cơ sở dữ liệu khác.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể tùy chỉnh màu sắc của sơ đồ tổ chức không?**
-- Có, Aspose.Slides cho phép tùy chỉnh kiểu nút bao gồm cả màu sắc.
 
-**Câu hỏi 2: Làm thế nào tôi có thể thêm nhiều cấp vào sơ đồ tổ chức của mình?**
-- Bạn có thể thêm nhiều nút hơn và xác định mối quan hệ cha-con theo chương trình.
+**Câu hỏi 1: Tôi có thể tùy chỉnh màu sắc của sơ đồ tổ chức không?**  
+Có, Aspose.Slides cho phép tùy chỉnh kiểu nút bao gồm cả màu sắc.
 
-**Câu hỏi 3: Có thể xuất sang các định dạng khác ngoài PPTX không?**
-- Chắc chắn rồi! Khám phá khác nhau `SaveFormat` các tùy chọn như định dạng PDF hoặc hình ảnh.
+**Câu hỏi 2: Làm thế nào tôi có thể thêm nhiều cấp vào sơ đồ tổ chức của mình?**  
+Bạn có thể thêm nhiều nút hơn và xác định mối quan hệ cha-con theo chương trình.
 
-**Câu hỏi 4: Điều gì xảy ra nếu cơ cấu tổ chức của tôi thay đổi thường xuyên?**
-- Tự động cập nhật bằng cách tích hợp với hệ thống HR để lấy dữ liệu theo thời gian thực.
+**Câu hỏi 3: Có thể xuất sang các định dạng khác ngoài PPTX không?**  
+Chắc chắn rồi! Khám phá khác nhau `SaveFormat` các tùy chọn như định dạng PDF hoặc hình ảnh.
 
-**Câu hỏi 5: Làm thế nào để khắc phục lỗi khi tạo SmartArt?**
-- Kiểm tra Aspose.Slides [tài liệu](https://reference.aspose.com/slides/net/) và diễn đàn chia sẻ mẹo khắc phục sự cố.
+**Câu hỏi 4: Điều gì xảy ra nếu cơ cấu tổ chức của tôi thay đổi thường xuyên?**  
+Tự động cập nhật bằng cách tích hợp với hệ thống HR để lấy dữ liệu theo thời gian thực.
+
+**Câu hỏi 5: Làm thế nào để khắc phục lỗi khi tạo SmartArt?**  
+Kiểm tra Aspose.Slides [tài liệu](https://reference.aspose.com/slides/net/) và diễn đàn chia sẻ mẹo khắc phục sự cố.
 
 ## Tài nguyên
 Để biết thông tin chi tiết hơn, hãy khám phá các nguồn sau:

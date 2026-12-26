@@ -141,20 +141,20 @@ Ready to take your presentations to the next level? Implement this solution toda
 
 ## FAQ Section
 
-**Q1: Why disable font ligatures in HTML exports?**
-- **A**: Disabling ligatures ensures text consistency, especially important for branding and accessibility.
+**Q1: Why disable font ligatures in HTML exports?**  
+**A**: Disabling ligatures ensures text consistency, especially important for branding and accessibility.
 
-**Q2: Can I change other export settings using Aspose.Slides?**
-- **A**: Yes, `HtmlOptions` offers multiple configurations to customize your output further.
+**Q2: Can I change other export settings using Aspose.Slides?**  
+**A**: Yes, `HtmlOptions` offers multiple configurations to customize your output further.
 
-**Q3: Is Aspose.Slides free to use?**
-- **A**: A trial version is available for testing, but a license purchase is required for full features.
+**Q3: Is Aspose.Slides free to use?**  
+**A**: A trial version is available for testing, but a license purchase is required for full features.
 
-**Q4: What if I encounter errors during export?**
-- **A**: Check file paths and ensure you’re using the latest library version. Refer to [Aspose's support forum](https://forum.aspose.com/c/slides/11) for assistance.
+**Q4: What if I encounter errors during export?**  
+**A**: Check file paths and ensure you’re using the latest library version. Refer to [Aspose's support forum](https://forum.aspose.com/c/slides/11) for assistance.
 
-**Q5: How can I integrate Aspose.Slides with other systems?**
-- **A**: Use its API to automate exports in various environments, from web applications to desktop utilities.
+**Q5: How can I integrate Aspose.Slides with other systems?**  
+**A**: Use its API to automate exports in various environments, from web applications to desktop utilities.
 
 ## Resources
 

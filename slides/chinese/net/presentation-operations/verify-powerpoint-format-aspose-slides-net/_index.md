@@ -140,20 +140,20 @@ else
 
 ## 常见问题解答部分
 
-**1. 无需加载即可验证演示格式的主要好处是什么？**
-- 它无需加载整个文件，从而减少了资源使用，使其更快、更高效。
+**1. 无需加载即可验证演示格式的主要好处是什么？**  
+它无需加载整个文件，从而减少了资源使用，使其更快、更高效。
 
-**2. 我可以使用 Aspose.Slides 检查 PPTX 以外的格式吗？**
-- 是的，Aspose.Slides 支持多种格式，包括 PPT、PPS、ODP 等。
+**2. 我可以使用 Aspose.Slides 检查 PPTX 以外的格式吗？**  
+是的，Aspose.Slides 支持多种格式，包括 PPT、PPS、ODP 等。
 
-**3. 如何处理不受支持的文件格式？**
-- 如果 `GetPresentationInfo` 返回 `LoadFormat.Unknown`，该文件不是可识别的格式。
+**3. 如何处理不受支持的文件格式？**  
+如果 `GetPresentationInfo` 返回 `LoadFormat.Unknown`，该文件不是可识别的格式。
 
-**4. Aspose.Slides .NET 是否与所有版本的 .NET Core 和 Framework 兼容？**
-- 是的，它支持各种版本；但是，请务必检查您打算使用的特定功能的兼容性。
+**4. Aspose.Slides .NET 是否与所有版本的 .NET Core 和 Framework 兼容？**  
+是的，它支持各种版本；但是，请务必检查您打算使用的特定功能的兼容性。
 
-**5. 我可以在 Web 应用程序中自动执行此过程吗？**
-- 当然，将代码集成到您的服务器端逻辑中以自动验证上传的文件。
+**5. 我可以在 Web 应用程序中自动执行此过程吗？**  
+当然，将代码集成到您的服务器端逻辑中以自动验证上传的文件。
 
 ## 资源
 - **文档**：有关详细的 API 参考和指南，请访问 [Aspose.Slides .NET文档](https://reference。aspose.com/slides/net/).

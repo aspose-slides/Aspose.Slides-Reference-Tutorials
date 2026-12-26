@@ -143,20 +143,21 @@ Você aprendeu a criar apresentações dinâmicas com o Aspose.Slides para Pytho
 Para explorar mais os recursos do Aspose.Slides, considere consultar sua extensa documentação ou experimentar funcionalidades adicionais, como animações e transições.
 
 ## Seção de perguntas frequentes
-**T1: Como instalo o Aspose.Slides para Python?**
-- **UM**: Usar `pip install aspose.slides` no seu terminal.
 
-**P2: Posso usar esta biblioteca para processamento em lote de apresentações?**
-- **UM**:Sim, você pode automatizar tarefas em vários arquivos usando loops e funções.
+**Como instalo o Aspose.Slides para Python?**  
+**UM**: Usar `pip install aspose.slides` no seu terminal.
 
-**T3: Quais são os principais recursos do Aspose.Slides Python?**
-- **UM**: Planos de fundo de slides personalizáveis, organização de seções, quadros de zoom de resumo e muito mais.
+**Posso usar esta biblioteca para processamento em lote de apresentações?**  
+**UM**:Sim, você pode automatizar tarefas em vários arquivos usando loops e funções.
 
-**Q4: Há algum custo para usar o Aspose.Slides?**
-- **UM**: Você pode experimentar gratuitamente com uma licença temporária. A compra é opcional, dependendo das suas necessidades.
+**Quais são os principais recursos do Aspose.Slides Python?**  
+**UM**: Planos de fundo de slides personalizáveis, organização de seções, quadros de zoom de resumo e muito mais.
 
-**P5: Como posso solicitar uma licença temporária?**
-- **UM**: Visite o [Página de licença temporária do Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
+**Há algum custo para usar o Aspose.Slides?**  
+**UM**: Você pode experimentar gratuitamente com uma licença temporária. A compra é opcional, dependendo das suas necessidades.
+
+**Como posso solicitar uma licença temporária?**  
+**UM**: Visite o [Página de licença temporária do Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um.
 
 ## Recursos
 - [Documentação Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)

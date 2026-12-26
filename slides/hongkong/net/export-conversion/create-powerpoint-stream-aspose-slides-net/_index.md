@@ -160,20 +160,21 @@ namespace PresentationToStreamExample
 準備好開始了嗎？嘗試在您的下一個 .NET 專案中實施此解決方案並探索 Aspose.Slides 提供的廣泛功能！
 
 ## 常見問題部分
-**問題 1：我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
-- 是的，Aspose.Slides 適用於 Java、Python 等。
 
-**問題 2：如何有效率地處理大型簡報？**
-- 考慮分塊處理幻燈片並使用非同步方法來更好地管理資源。
+**我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**  
+是的，Aspose.Slides 適用於 Java、Python 等。
 
-**Q3：有沒有辦法在簡報中加入圖像？**
-- 絕對地！使用 `presentation.Slides[0].Shapes.AddPictureFrame()` 使用您的圖像檔案流。
+**如何有效率地處理大型簡報？**  
+考慮分塊處理幻燈片並使用非同步方法來更好地管理資源。
 
-**問題 4：除了 PPTX 之外，我還可以將簡報儲存為哪些格式？**
-- Aspose.Slides 支援多種格式儲存，例如 PDF 和 ODP。
+**有沒有辦法在簡報中加入圖像？**  
+絕對地！使用 `presentation.Slides[0].Shapes.AddPictureFrame()` 使用您的圖像檔案流。
 
-**問題 5：如何解決流的常見問題？**
-- 確保使用以下方法正確處理流程 `using` 語句來防止記憶體洩漏或存取衝突。
+**除了 PPTX 之外，我還可以將簡報儲存為哪些格式？**  
+Aspose.Slides 支援多種格式儲存，例如 PDF 和 ODP。
+
+**如何解決流的常見問題？**  
+確保使用以下方法正確處理流程 `using` 語句來防止記憶體洩漏或存取衝突。
 
 ## 資源
 探索這些資源以獲取更多資訊和支援：

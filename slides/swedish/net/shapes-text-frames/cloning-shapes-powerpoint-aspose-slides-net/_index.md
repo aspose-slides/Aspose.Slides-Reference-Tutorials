@@ -162,20 +162,20 @@ För att utforska Aspose.Slides möjligheter ytterligare, fördjupa dig i mer av
 
 ## FAQ-sektion
 
-**F1: Vilken är minimiversionskravet för Aspose.Slides?**
-- A: Se till att du har åtminstone en nyligen uppdaterad stabil version som är kompatibel med ditt .NET-ramverk.
+**F1: Vilken är minimiversionskravet för Aspose.Slides?**  
+Se till att du har åtminstone en nyligen uppdaterad stabil version som är kompatibel med ditt .NET-ramverk.
 
-**F2: Kan jag klona former mellan olika presentationer?**
-- A: Ja, du kan öppna en annan presentation och överföra former på liknande sätt.
+**F2: Kan jag klona former mellan olika presentationer?**  
+Ja, du kan öppna en annan presentation och överföra former på liknande sätt.
 
-**F3: Finns det ett sätt att klona alla former från en bild till en annan samtidigt?**
-- A: Loopa igenom källformsamlingen och använd den `AddClone` för varje artikel.
+**F3: Finns det ett sätt att klona alla former från en bild till en annan samtidigt?**  
+Loopa igenom källformsamlingen och använd den `AddClone` för varje artikel.
 
-**F4: Hur hanterar jag komplexa formegenskaper under kloning?**
-- A: Se till att du tar hänsyn till eventuella specialattribut eller effekter på dina former innan du klonar.
+**F4: Hur hanterar jag komplexa formegenskaper under kloning?**  
+Se till att du tar hänsyn till eventuella specialattribut eller effekter på dina former innan du klonar.
 
-**F5: Finns det licensavgifter att ta hänsyn till med Aspose.Slides?**
-- A: Även om en gratis provperiod är tillgänglig kräver kommersiell användning att man köper en licens.
+**F5: Finns det licensavgifter att ta hänsyn till med Aspose.Slides?**  
+Även om en gratis provperiod är tillgänglig kräver kommersiell användning att man köper en licens.
 
 ## Resurser
 

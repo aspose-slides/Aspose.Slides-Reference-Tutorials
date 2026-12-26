@@ -140,20 +140,20 @@ Prendi in considerazione l'esplorazione di altre funzionalità di Aspose.Slides,
 
 ## Sezione FAQ
 
-**1. Qual è il vantaggio principale della verifica del formato di presentazione senza caricamento?**
-- Riduce l'utilizzo delle risorse eliminando la necessità di caricare file interi, rendendo il processo più rapido ed efficiente.
+**1. Qual è il vantaggio principale della verifica del formato di presentazione senza caricamento?**  
+Riduce l'utilizzo delle risorse eliminando la necessità di caricare file interi, rendendo il processo più rapido ed efficiente.
 
-**2. Posso controllare formati diversi da PPTX utilizzando Aspose.Slides?**
-- Sì, Aspose.Slides supporta numerosi formati, tra cui PPT, PPS, ODP, ecc.
+**2. Posso controllare formati diversi da PPTX utilizzando Aspose.Slides?**  
+Sì, Aspose.Slides supporta numerosi formati, tra cui PPT, PPS, ODP, ecc.
 
-**3. Come gestisco i formati di file non supportati?**
-- Se `GetPresentationInfo` resi `LoadFormat.Unknown`, il file non è in un formato riconosciuto.
+**3. Come gestisco i formati di file non supportati?**  
+Se `GetPresentationInfo` resi `LoadFormat.Unknown`, il file non è in un formato riconosciuto.
 
-**4. Aspose.Slides .NET è compatibile con tutte le versioni di .NET Core e Framework?**
-- Sì, supporta diverse versioni; tuttavia, verifica sempre la compatibilità per le funzionalità specifiche che intendi utilizzare.
+**4. Aspose.Slides .NET è compatibile con tutte le versioni di .NET Core e Framework?**  
+Sì, supporta diverse versioni; tuttavia, verifica sempre la compatibilità per le funzionalità specifiche che intendi utilizzare.
 
-**5. Posso automatizzare questo processo in un'applicazione web?**
-- Certamente, integra il codice nella logica lato server per convalidare automaticamente i file caricati.
+**5. Posso automatizzare questo processo in un'applicazione web?**  
+Certamente, integra il codice nella logica lato server per convalidare automaticamente i file caricati.
 
 ## Risorse
 - **Documentazione**: Per riferimenti e guide API dettagliate, visitare [Documentazione di Aspose.Slides .NET](https://reference.aspose.com/slides/net/).

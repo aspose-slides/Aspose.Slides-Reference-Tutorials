@@ -155,20 +155,20 @@ További felfedezéshez érdemes lehet kipróbálni az Aspose.Slides által bizt
 
 ## GYIK szekció
 
-1. **Az Aspose.Slides for .NET mely verziói kompatibilisek a környezetemmel?**
-   - A legújabb verzió ajánlott, de a kompatibilitási megjegyzéseket a ... részben ellenőrizheti. [dokumentáció](https://reference.aspose.com/slides/net/).
+**Az Aspose.Slides for .NET mely verziói kompatibilisek a környezetemmel?**  
+A legújabb verzió ajánlott, de a kompatibilitási megjegyzéseket a ... részben ellenőrizheti. [dokumentáció](https://reference.aspose.com/slides/net/).
 
-2. **Testreszabhatom a PDF-ből importált diákat?**
-   - Igen, az importálás után az Aspose.Slides funkcióival szükség szerint módosíthatja az egyes diákat.
+**Testreszabhatom a PDF-ből importált diákat?**  
+Igen, az importálás után az Aspose.Slides funkcióival szükség szerint módosíthatja az egyes diákat.
 
-3. **Van-e korlátozás arra vonatkozóan, hogy egyszerre hány oldalt importálhatok?**
-   - Bár nincs kifejezetten korlátozva, a teljesítmény a rendszer erőforrásaitól és a PDF összetettségétől függően változhat.
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány oldalt importálhatok?**  
+Bár nincs kifejezetten korlátozva, a teljesítmény a rendszer erőforrásaitól és a PDF összetettségétől függően változhat.
 
-4. **Hogyan javíthatom ki a konvertálás során fellépő hibákat?**
-   - Tekintse át a hibaüzeneteket a jelek után kutatva; győződjön meg arról, hogy az összes elérési út és függőség megfelelően van konfigurálva.
+**Hogyan javíthatom ki a konvertálás során fellépő hibákat?**  
+Tekintse át a hibaüzeneteket a jelek után kutatva; győződjön meg arról, hogy az összes elérési út és függőség megfelelően van konfigurálva.
 
-5. **Használható az Aspose.Slides felhőalapú környezetben?**
-   - Igen, integrálható különféle felhőszolgáltatásokkal a skálázható alkalmazások érdekében.
+**Használható az Aspose.Slides felhőalapú környezetben?**  
+Igen, integrálható különféle felhőszolgáltatásokkal a skálázható alkalmazások érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides .NET API referencia](https://reference.aspose.com/slides/net/)

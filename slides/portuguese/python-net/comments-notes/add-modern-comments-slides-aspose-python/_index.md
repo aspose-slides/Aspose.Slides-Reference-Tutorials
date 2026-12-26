@@ -142,20 +142,20 @@ Explore recursos adicionais do Aspose.Slides, como adicionar elementos multimíd
 
 ## Seção de perguntas frequentes
 
-**Q1:** Como instalo o Aspose.Slides para Python?
-- **UM:** Usar `pip install aspose.slides` na sua interface de linha de comando.
+**Como instalo o Aspose.Slides para Python?**  
+Usar `pip install aspose.slides` na sua interface de linha de comando.
 
-**Q2:** É possível adicionar comentários a qualquer slide?
-- **UM:** Sim, você pode especificar o slide de destino pelo seu índice.
+**É possível adicionar comentários a qualquer slide?**  
+Sim, você pode especificar o slide de destino pelo seu índice.
 
-**T3:** Há limitações quanto ao número de comentários?
-- **UM:** Não há limites rígidos, mas considere as implicações de desempenho com números muito grandes.
+**Há limitações quanto ao número de comentários?**  
+Não há limites rígidos, mas considere as implicações de desempenho com números muito grandes.
 
-**T4:** Como lidar com erros ao adicionar comentários?
-- **UM:** Certifique-se de que todos os parâmetros estejam definidos corretamente e verifique se há índices de slides válidos.
+**Como lidar com erros ao adicionar comentários?**  
+Certifique-se de que todos os parâmetros estejam definidos corretamente e verifique se há índices de slides válidos.
 
-**Q5:** Posso alterar as posições dos comentários dinamicamente?
-- **UM:** Sim, ajuste o `PointF` parâmetro para reposicionar comentários conforme necessário.
+**Posso alterar as posições dos comentários dinamicamente?**  
+Sim, ajuste o `PointF` parâmetro para reposicionar comentários conforme necessário.
 
 ## Recursos
 

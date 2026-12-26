@@ -151,20 +151,20 @@ Os próximos passos podem incluir explorar manipulações de slides mais complex
 
 ## Seção de perguntas frequentes
 
-**P1: Qual é o uso principal da recuperação de propriedades efetivas de quadros de texto?**
-- R: Ele permite controle detalhado sobre a formatação do texto nos slides do PowerPoint, garantindo consistência em todas as apresentações.
+**Qual é o uso principal da recuperação de propriedades efetivas de quadros de texto?**  
+Ele permite controle detalhado sobre a formatação do texto nos slides do PowerPoint, garantindo consistência em todas as apresentações.
 
-**P2: Posso usar o Aspose.Slides sem comprar uma licença imediatamente?**
-- R: Sim, você pode começar com uma avaliação gratuita ou uma licença temporária para avaliar seus recursos.
+**Posso usar o Aspose.Slides sem comprar uma licença imediatamente?**  
+Sim, você pode começar com uma avaliação gratuita ou uma licença temporária para avaliar seus recursos.
 
-**P3: Como lidar com vários quadros de texto em um único slide?**
-- A: Itere pela coleção de formas e aplique lógica semelhante a cada uma `IAutoShape`.
+**Como lidar com vários quadros de texto em um único slide?**  
+Itere pela coleção de formas e aplique lógica semelhante a cada uma `IAutoShape`.
 
-**T4: O que devo considerar ao usar o Aspose.Slides em aplicações de grande escala?**
-- R: Preste atenção ao gerenciamento de memória, use estruturas de dados eficientes e aproveite o processamento em lote sempre que possível.
+**O que devo considerar ao usar o Aspose.Slides em aplicações de grande escala?**  
+Preste atenção ao gerenciamento de memória, use estruturas de dados eficientes e aproveite o processamento em lote sempre que possível.
 
-**P5: Existem bibliotecas alternativas para manipulação do PowerPoint em Java?**
-- R: Sim, mas o Aspose.Slides oferece um conjunto abrangente de recursos que é particularmente poderoso para soluções de nível empresarial.
+**Existem bibliotecas alternativas para manipulação do PowerPoint em Java?**  
+Sim, mas o Aspose.Slides oferece um conjunto abrangente de recursos que é particularmente poderoso para soluções de nível empresarial.
 
 ## Recursos
 

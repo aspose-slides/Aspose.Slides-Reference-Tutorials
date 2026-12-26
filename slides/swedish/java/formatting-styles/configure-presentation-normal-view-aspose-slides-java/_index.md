@@ -152,20 +152,21 @@ När du använder presentationer med Aspose.Slides:
 Du har bemästrat konfigureringen av normal vy i Aspose.Slides för Java-presentationer, vilket förbättrar både estetiken och användarinteraktionen med dokument. För att ytterligare utveckla dina färdigheter kan du utforska ytterligare funktioner som bildövergångar eller animationskontroller. Börja experimentera för att skräddarsy konfigurationer efter specifika projektbehov.
 
 ## FAQ-sektion
-**F1: Hur konfigurerar jag en tillfällig licens för Aspose.Slides?**
-- Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de givna instruktionerna.
 
-**F2: Kan Aspose.Slides hantera stora presentationer effektivt?**
-- Ja, genom att optimera resursanvändningen enligt beskrivningen i den här guiden kan du hantera större filer effektivt.
+**F1: Hur konfigurerar jag en tillfällig licens för Aspose.Slides?**  
+Besök [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/) och följ de givna instruktionerna.
 
-**F3: Vad händer om jag stöter på en prestandaflaskhals med min presentationsapp?**
-- Se till att du använder den senaste versionen och följ bästa praxis för Java-minneshantering.
+**F2: Kan Aspose.Slides hantera stora presentationer effektivt?**  
+Ja, genom att optimera resursanvändningen enligt beskrivningen i den här guiden kan du hantera större filer effektivt.
 
-**F4: Hur integrerar jag Aspose.Slides i ett befintligt projekt?**
-- Följ installationsstegen i den här guiden och anpassa sökvägar och konfigurationer till din miljö.
+**F3: Vad händer om jag stöter på en prestandaflaskhals med min presentationsapp?**  
+Se till att du använder den senaste versionen och följ bästa praxis för Java-minneshantering.
 
-**F5: Finns det stöd i communityn för felsökning av problem med Aspose.Slides?**
-- Ja, besök [Aspose-forum](https://forum.aspose.com/c/slides/11) för hjälp från både Aspose-personal och användare.
+**F4: Hur integrerar jag Aspose.Slides i ett befintligt projekt?**  
+Följ installationsstegen i den här guiden och anpassa sökvägar och konfigurationer till din miljö.
+
+**F5: Finns det stöd i communityn för felsökning av problem med Aspose.Slides?**  
+Ja, besök [Aspose-forum](https://forum.aspose.com/c/slides/11) för hjälp från både Aspose-personal och användare.
 
 ## Resurser
 - **Dokumentation**Omfattande guider på [Aspose-dokumentation](https://reference.aspose.com/slides/java/).

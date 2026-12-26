@@ -167,20 +167,20 @@ To further explore the capabilities of Aspose.Slides, dive into more advanced fe
 
 ## FAQ Section
 
-**Q1: What is the minimum version requirement for Aspose.Slides?**
-- A: Ensure you have at least a recent stable release compatible with your .NET framework.
+**Q1: What is the minimum version requirement for Aspose.Slides?**  
+Ensure you have at least a recent stable release compatible with your .NET framework.
 
-**Q2: Can I clone shapes between different presentations?**
-- A: Yes, you can open another presentation and transfer shapes similarly.
+**Q2: Can I clone shapes between different presentations?**  
+Yes, you can open another presentation and transfer shapes similarly.
 
-**Q3: Is there a way to clone all shapes from one slide to another in bulk?**
-- A: Loop through the source shape collection and use `AddClone` for each item.
+**Q3: Is there a way to clone all shapes from one slide to another in bulk?**  
+Loop through the source shape collection and use `AddClone` for each item.
 
-**Q4: How do I handle complex shape properties during cloning?**
-- A: Ensure that you account for any special attributes or effects on your shapes before cloning.
+**Q4: How do I handle complex shape properties during cloning?**  
+Ensure that you account for any special attributes or effects on your shapes before cloning.
 
-**Q5: Are there licensing fees to consider with Aspose.Slides?**
-- A: While a free trial is available, commercial usage requires purchasing a license.
+**Q5: Are there licensing fees to consider with Aspose.Slides?**  
+While a free trial is available, commercial usage requires purchasing a license.
 
 ## Resources
 

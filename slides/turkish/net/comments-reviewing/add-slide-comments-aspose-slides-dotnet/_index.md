@@ -154,20 +154,20 @@ Bir sonraki adım olarak, sunumları farklı formatlarda dışa aktarmak veya sl
 
 ## SSS Bölümü
 
-**S1: Birden fazla slayda aynı anda yorum ekleyebilir miyim?**
-- Evet, yinelemeyi deneyin `Slides` Her slayt için gerektiğinde yorum ekleme kodunu toplayın ve uygulayın.
+**S1: Birden fazla slayda aynı anda yorum ekleyebilir miyim?**  
+Evet, yinelemeyi deneyin `Slides` Her slayt için gerektiğinde yorum ekleme kodunu toplayın ve uygulayın.
 
-**S2: Bir yorumu nasıl kaldırabilirim?**
-- Kullanın `RemoveAt` yöntem üzerinde `Comments` Belirli yorumları silmek için bir yazarın veya slaydın koleksiyonu.
+**S2: Bir yorumu nasıl kaldırabilirim?**  
+Kullanın `RemoveAt` yöntem üzerinde `Comments` Belirli yorumları silmek için bir yazarın veya slaydın koleksiyonu.
 
-**S3: Aspose.Slides ile yorum eklemede herhangi bir sınırlama var mı?**
-- Önemli bir sınırlama yoktur, ancak çok büyük sunumlarla çalışırken dosya boyutuna ve performansa dikkat edin.
+**S3: Aspose.Slides ile yorum eklemede herhangi bir sınırlama var mı?**  
+Önemli bir sınırlama yoktur, ancak çok büyük sunumlarla çalışırken dosya boyutuna ve performansa dikkat edin.
 
-**S4: Bir yorumun yazı tipini nasıl değiştirebilirim?**
-- Değiştir `PortionFormat` Yorumlar içindeki metnin yazı tipini, boyutunu ve rengini ayarlamak için özellikler.
+**S4: Bir yorumun yazı tipini nasıl değiştirebilirim?**  
+Değiştir `PortionFormat` Yorumlar içindeki metnin yazı tipini, boyutunu ve rengini ayarlamak için özellikler.
 
-**S5: Aspose.Slides, PowerPoint dosyalarının eski sürümleriyle çalışabilir mi?**
-- Evet, Aspose.Slides, PowerPoint'in eski sürümleri de dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
+**S5: Aspose.Slides, PowerPoint dosyalarının eski sürümleriyle çalışabilir mi?**  
+Evet, Aspose.Slides, PowerPoint'in eski sürümleri de dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
 
 ## Kaynaklar
 Aspose.Slides for .NET konusundaki uzmanlığınızı geliştirmek için daha fazla kaynağı keşfedin:

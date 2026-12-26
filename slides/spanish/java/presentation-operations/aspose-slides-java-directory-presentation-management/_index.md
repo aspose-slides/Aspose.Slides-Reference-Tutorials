@@ -149,20 +149,20 @@ Ya aprendiste a administrar directorios eficientemente y a crear presentaciones 
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo usar Aspose.Slides con otros frameworks de Java?**
-- Sí, se integra bien con proyectos Spring Boot, Maven y Gradle.
+**¿Puedo usar Aspose.Slides con otros frameworks de Java?**  
+Sí, se integra bien con proyectos Spring Boot, Maven y Gradle.
 
-**P2: ¿Cómo puedo gestionar presentaciones grandes de forma eficiente en el uso de la memoria?**
-- Utilice las API de transmisión proporcionadas por Aspose para manejar archivos grandes sin cargarlos completamente en la memoria.
+**¿Cómo puedo gestionar presentaciones grandes de forma eficiente en el uso de la memoria?**  
+Utilice las API de transmisión proporcionadas por Aspose para manejar archivos grandes sin cargarlos completamente en la memoria.
 
-**P3: ¿Cuáles son los costos de licencia para utilizar Aspose.Slides?**
-- El precio varía según el uso; visite [Página de compra de Aspose](https://purchase.aspose.com/buy) Para más detalles.
+**¿Cuáles son los costos de licencia para utilizar Aspose.Slides?**  
+El precio varía según el uso; visite [Página de compra de Aspose](https://purchase.aspose.com/buy) Para más detalles.
 
-**P4: ¿Hay soporte para diferentes formatos de archivos además de PPTX?**
-- Sí, Aspose.Slides admite múltiples formatos como PDF, XPS y más.
+**¿Hay soporte para diferentes formatos de archivos además de PPTX?**  
+Sí, Aspose.Slides admite múltiples formatos como PDF, XPS y más.
 
-**Q5: ¿Cómo puedo modificar una diapositiva existente en una presentación?**
-- Utilice el `getSlides()` Método para acceder a las diapositivas y aplicar cambios según sea necesario.
+**¿Cómo puedo modificar una diapositiva existente en una presentación?**  
+Utilice el `getSlides()` Método para acceder a las diapositivas y aplicar cambios según sea necesario.
 
 ## Recursos
 

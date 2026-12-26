@@ -162,20 +162,20 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u dieper in
 
 ## FAQ-sectie
 
-**V1: Wat zijn de minimale versievereisten voor Aspose.Slides?**
-- A: Zorg ervoor dat u minimaal een recente stabiele release hebt die compatibel is met uw .NET Framework.
+**V1: Wat zijn de minimale versievereisten voor Aspose.Slides?**  
+Zorg ervoor dat u minimaal een recente stabiele release hebt die compatibel is met uw .NET Framework.
 
-**V2: Kan ik vormen klonen tussen verschillende presentaties?**
-- A: Ja, u kunt een andere presentatie openen en op dezelfde manier vormen overzetten.
+**V2: Kan ik vormen klonen tussen verschillende presentaties?**  
+Ja, u kunt een andere presentatie openen en op dezelfde manier vormen overzetten.
 
-**V3: Is er een manier om alle vormen van de ene dia naar de andere in bulk te klonen?**
-- A: Loop door de bronvormverzameling en gebruik `AddClone` voor elk item.
+**V3: Is er een manier om alle vormen van de ene dia naar de andere in bulk te klonen?**  
+Loop door de bronvormverzameling en gebruik `AddClone` voor elk item.
 
-**V4: Hoe ga ik om met complexe vormeigenschappen tijdens het klonen?**
-- A: Zorg ervoor dat u rekening houdt met eventuele speciale kenmerken of effecten van uw vormen voordat u ze kloont.
+**V4: Hoe ga ik om met complexe vormeigenschappen tijdens het klonen?**  
+Zorg ervoor dat u rekening houdt met eventuele speciale kenmerken of effecten van uw vormen voordat u ze kloont.
 
-**V5: Zijn er licentiekosten waarmee ik rekening moet houden bij Aspose.Slides?**
-- A: Er is een gratis proefversie beschikbaar, maar voor commercieel gebruik moet u een licentie aanschaffen.
+**V5: Zijn er licentiekosten waarmee ik rekening moet houden bij Aspose.Slides?**  
+Er is een gratis proefversie beschikbaar, maar voor commercieel gebruik moet u een licentie aanschaffen.
 
 ## Bronnen
 

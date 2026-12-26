@@ -136,20 +136,21 @@ Anda kini telah berhasil menambahkan bagan TreeMap ke presentasi Anda menggunaka
 Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam proyek Anda dan lihat perbedaannya!
 
 ## Bagian FAQ
-**Q1: Bagaimana cara memastikan bagan TreeMap saya menarik secara visual?**
-- Sesuaikan warna dan font menggunakan opsi gaya Aspose.Slides.
 
-**Q2: Dapatkah saya menambahkan beberapa bagan dalam satu presentasi?**
-- Ya, Anda dapat menambahkan bagan sebanyak yang diperlukan dengan mengulangi langkah-langkah untuk setiap slide atau bagian baru.
+**Q1: Bagaimana cara memastikan bagan TreeMap saya menarik secara visual?**  
+Sesuaikan warna dan font menggunakan opsi gaya Aspose.Slides.
 
-**Q3: Bagaimana jika data saya melampaui batas grafik?**
-- Pertimbangkan untuk membagi data ke dalam beberapa bagan atau meringkas kumpulan data yang kompleks.
+**Q2: Dapatkah saya menambahkan beberapa bagan dalam satu presentasi?**  
+Ya, Anda dapat menambahkan bagan sebanyak yang diperlukan dengan mengulangi langkah-langkah untuk setiap slide atau bagian baru.
 
-**Q4: Apakah ada dukungan untuk fitur interaktif dalam bagan TreeMap?**
-- Aspose.Slides berfokus pada pembuatan presentasi; interaktivitas terbatas tetapi dapat ditingkatkan dengan alat eksternal.
+**Q3: Bagaimana jika data saya melampaui batas grafik?**  
+Pertimbangkan untuk membagi data ke dalam beberapa bagan atau meringkas kumpulan data yang kompleks.
 
-**Q5: Bagaimana cara menangani kesalahan selama implementasi?**
-- Periksa dokumentasi Aspose.Slides dan forum komunitas untuk kiat pemecahan masalah.
+**Q4: Apakah ada dukungan untuk fitur interaktif dalam bagan TreeMap?**  
+Aspose.Slides berfokus pada pembuatan presentasi; interaktivitas terbatas tetapi dapat ditingkatkan dengan alat eksternal.
+
+**Q5: Bagaimana cara menangani kesalahan selama implementasi?**  
+Periksa dokumentasi Aspose.Slides dan forum komunitas untuk kiat pemecahan masalah.
 
 ## Sumber daya
 Untuk bacaan dan sumber daya lebih lanjut, jelajahi:

@@ -157,20 +157,20 @@ Tauchen Sie tiefer in die zusätzlichen Ressourcen und Dokumentationen ein, die 
 
 ## FAQ-Bereich
 
-**1. Wie beginne ich mit Aspose.Slides Python?**
-- Installieren Sie es mit pip, erwerben Sie eine temporäre Lizenz zur Testnutzung und folgen Sie Tutorials wie diesem.
+**1. Wie beginne ich mit Aspose.Slides Python?**  
+Installieren Sie es mit pip, erwerben Sie eine temporäre Lizenz zur Testnutzung und folgen Sie Tutorials wie diesem.
 
-**2. Kann ich komplexe Formeln in Diagrammdatenzellen festlegen?**
-- Ja, sowohl die Standard- als auch die R1C1-Notation werden für die vielseitige Formelerstellung unterstützt.
+**2. Kann ich komplexe Formeln in Diagrammdatenzellen festlegen?**  
+Ja, sowohl die Standard- als auch die R1C1-Notation werden für die vielseitige Formelerstellung unterstützt.
 
-**3. Welche Diagrammtypen können diese Formeln verwenden?**
-- Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter Balken-, Säulen-, Kreisdiagramme usw., und ermöglicht so umfassende Anwendungsmöglichkeiten.
+**3. Welche Diagrammtypen können diese Formeln verwenden?**  
+Aspose.Slides unterstützt verschiedene Diagrammtypen, darunter Balken-, Säulen-, Kreisdiagramme usw., und ermöglicht so umfassende Anwendungsmöglichkeiten.
 
-**4. Gibt es Einschränkungen, die ich bei der Verwendung von Formeln in Folien beachten sollte?**
-- Achten Sie auf Datenbereichsreferenzen und stellen Sie sicher, dass sie innerhalb des Datensatzes des Diagramms liegen.
+**4. Gibt es Einschränkungen, die ich bei der Verwendung von Formeln in Folien beachten sollte?**  
+Achten Sie auf Datenbereichsreferenzen und stellen Sie sicher, dass sie innerhalb des Datensatzes des Diagramms liegen.
 
-**5. Wie behebe ich Probleme mit Formelberechnungen, die nicht richtig angezeigt werden?**
-- Überprüfen Sie Ihre Formelsyntax und Datenbereiche noch einmal und stellen Sie sicher, dass alle erforderlichen Bibliotheken ordnungsgemäß installiert und importiert wurden.
+**5. Wie behebe ich Probleme mit Formelberechnungen, die nicht richtig angezeigt werden?**  
+Überprüfen Sie Ihre Formelsyntax und Datenbereiche noch einmal und stellen Sie sicher, dass alle erforderlichen Bibliotheken ordnungsgemäß installiert und importiert wurden.
 
 ## Ressourcen
 

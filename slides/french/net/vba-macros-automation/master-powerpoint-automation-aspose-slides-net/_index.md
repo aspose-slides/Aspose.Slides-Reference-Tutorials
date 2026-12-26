@@ -139,20 +139,21 @@ Dans ce tutoriel, vous avez appris à créer des présentations avec Aspose.Slid
 Essayez d’implémenter ces fonctionnalités dans votre projet dès aujourd’hui !
 
 ## Section FAQ
-**Q1 : Quelle est la version minimale de .NET Framework requise pour Aspose.Slides ?**
-- A1 : Aspose.Slides prend en charge différentes versions, mais il est recommandé d'utiliser .NET Framework 4.6.1 ou supérieur pour une compatibilité optimale.
 
-**Q2 : Puis-je créer des diapositives avec d’autres formes que des rectangles ?**
-- A2 : Oui, Aspose.Slides prend en charge une variété de types de formes, notamment des cercles, des lignes et des graphiques plus complexes.
+**Q1: Quelle est la version minimale de .NET Framework requise pour Aspose.Slides ?**  
+Aspose.Slides prend en charge différentes versions, mais il est recommandé d'utiliser .NET Framework 4.6.1 ou supérieur pour une compatibilité optimale.
 
-**Q3 : Comment gérer les exceptions lors de l’enregistrement des présentations ?**
-- A3 : Utilisez des blocs try-catch pour gérer les exceptions qui peuvent se produire pendant l’opération de sauvegarde.
+**Q2: Puis-je créer des diapositives avec d’autres formes que des rectangles ?**  
+Oui, Aspose.Slides prend en charge une variété de types de formes, notamment des cercles, des lignes et des graphiques plus complexes.
 
-**Q4 : Existe-t-il un moyen de traiter par lots plusieurs fichiers PowerPoint avec Aspose.Slides ?**
-- A4 : Oui, vous pouvez parcourir les répertoires et appliquer des transformations ou générer des diapositives en masse.
+**Q3: Comment gérer les exceptions lors de l’enregistrement des présentations ?**  
+Utilisez des blocs try-catch pour gérer les exceptions qui peuvent se produire pendant l’opération de sauvegarde.
 
-**Q5 : Que faire si j'ai besoin d'ajouter des images à mes formes ?**
-- A5 : Vous pouvez utiliser le `PictureFrame` classe dans Aspose.Slides pour insérer facilement des images dans vos formes.
+**Q4: Existe-t-il un moyen de traiter par lots plusieurs fichiers PowerPoint avec Aspose.Slides ?**  
+Oui, vous pouvez parcourir les répertoires et appliquer des transformations ou générer des diapositives en masse.
+
+**Q5: Que faire si j'ai besoin d'ajouter des images à mes formes ?**  
+Vous pouvez utiliser le `PictureFrame` classe dans Aspose.Slides pour insérer facilement des images dans vos formes.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)

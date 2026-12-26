@@ -147,20 +147,20 @@ Klaar om het uit te proberen? Implementeer deze technieken in je volgende projec
 
 ## FAQ-sectie
 
-**Vraag 1: Wat is het grootste voordeel van het gebruik van afgeronde randen voor grafieken?**
-- Afgeronde randen kunnen grafieken visueel aantrekkelijker en professioneler maken.
+**Wat is het grootste voordeel van het gebruik van afgeronde randen voor grafieken?**  
+Afgeronde randen kunnen grafieken visueel aantrekkelijker en professioneler maken.
 
-**V2: Heb ik een speciale versie van Aspose.Slides nodig om deze functie te implementeren?**
-- Zorg ervoor dat u versie 22.x of later gebruikt, aangezien deze de volgende onderdelen bevat: `HasRoundedCorners` eigendom.
+**Heb ik een speciale versie van Aspose.Slides nodig om deze functie te implementeren?**  
+Zorg ervoor dat u versie 22.x of later gebruikt, aangezien deze de volgende onderdelen bevat: `HasRoundedCorners` eigendom.
 
-**V3: Kan ik afgeronde randen toepassen op alle grafiektypen in PowerPoint?**
-- Deze tutorial richt zich specifiek op geclusterde kolomdiagrammen. Vergelijkbare methoden kunnen echter ook worden toegepast op andere soorten diagrammen.
+**Kan ik afgeronde randen toepassen op alle grafiektypen in PowerPoint?**  
+Deze tutorial richt zich specifiek op geclusterde kolomdiagrammen. Vergelijkbare methoden kunnen echter ook worden toegepast op andere soorten diagrammen.
 
-**V4: Hoe verkrijg ik een licentie voor Aspose.Slides?**
-- Bezoek de [Aankooppagina](https://purchase.aspose.com/buy) voor licentiedetails of start een gratis proefperiode om de functies te evalueren.
+**Hoe verkrijg ik een licentie voor Aspose.Slides?**  
+Bezoek de [Aankooppagina](https://purchase.aspose.com/buy) voor licentiedetails of start een gratis proefperiode om de functies te evalueren.
 
-**V5: Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**
-- Bekijk de officiële documentatie en ondersteuningsforums die u in het onderstaande gedeelte Bronnen kunt vinden.
+**Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**  
+Bekijk de officiële documentatie en ondersteuningsforums die u in het onderstaande gedeelte Bronnen kunt vinden.
 
 ## Bronnen
 - **Documentatie**: [Aspose Slides .NET-referentie](https://reference.aspose.com/slides/net/)

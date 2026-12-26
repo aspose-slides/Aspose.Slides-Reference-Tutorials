@@ -151,20 +151,20 @@ Les prochaines étapes pourraient inclure l’exploration de manipulations de di
 
 ## Section FAQ
 
-**Q1 : Quelle est l’utilité principale de la récupération des propriétés efficaces du cadre de texte ?**
-- R : Il permet un contrôle détaillé de la mise en forme du texte dans les diapositives PowerPoint, garantissant ainsi la cohérence entre les présentations.
+**Q1: Quelle est l’utilité principale de la récupération des propriétés efficaces du cadre de texte ?**  
+Il permet un contrôle détaillé de la mise en forme du texte dans les diapositives PowerPoint, garantissant ainsi la cohérence entre les présentations.
 
-**Q2 : Puis-je utiliser Aspose.Slides sans acheter immédiatement une licence ?**
-- R : Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluer ses capacités.
+**Q2: Puis-je utiliser Aspose.Slides sans acheter immédiatement une licence ?**  
+Oui, vous pouvez commencer avec un essai gratuit ou une licence temporaire pour évaluer ses capacités.
 
-**Q3 : Comment gérer plusieurs blocs de texte dans une seule diapositive ?**
-- A : Parcourez la collection de formes et appliquez une logique similaire à chacune `IAutoShape`.
+**Q3: Comment gérer plusieurs blocs de texte dans une seule diapositive ?**  
+Parcourez la collection de formes et appliquez une logique similaire à chacune `IAutoShape`.
 
-**Q4 : Que dois-je prendre en compte lors de l’utilisation d’Aspose.Slides dans des applications à grande échelle ?**
-- A : Faites attention à la gestion de la mémoire, utilisez des structures de données efficaces et exploitez le traitement par lots lorsque cela est possible.
+**Q4: Que dois-je prendre en compte lors de l’utilisation d’Aspose.Slides dans des applications à grande échelle ?**  
+Faites attention à la gestion de la mémoire, utilisez des structures de données efficaces et exploitez le traitement par lots lorsque cela est possible.
 
-**Q5 : Existe-t-il des bibliothèques alternatives pour la manipulation de PowerPoint en Java ?**
-- R : Oui, mais Aspose.Slides offre un ensemble complet de fonctionnalités particulièrement puissantes pour les solutions de niveau entreprise.
+**Q5: Existe-t-il des bibliothèques alternatives pour la manipulation de PowerPoint en Java ?**  
+Oui, mais Aspose.Slides offre un ensemble complet de fonctionnalités particulièrement puissantes pour les solutions de niveau entreprise.
 
 ## Ressources
 

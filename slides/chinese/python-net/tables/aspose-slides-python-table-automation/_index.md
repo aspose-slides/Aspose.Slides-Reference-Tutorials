@@ -121,20 +121,21 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table_border_no_fill_out.pptx", slides.export.S
 下一步可能包括探索更多 Aspose.Slides 功能，例如图表或自定义动画，以进一步丰富您的演示文稿。
 
 ## 常见问题解答部分
-**1.什么是Aspose.Slides？**
-- Aspose.Slides for Python 是一个支持以编程方式创建和操作 PowerPoint 演示文稿的库。
 
-**2. 我可以在一张幻灯片中添加不同样式的表格吗？**
-- 是的，在同一张幻灯片上创建多个表格，每个表格都有其样式设置。
+**1.什么是Aspose.Slides？**  
+Aspose.Slides for Python 是一个支持以编程方式创建和操作 PowerPoint 演示文稿的库。
 
-**3. 如何高效地处理大型演示文稿？**
-- 专注于优化数据加载并考虑将复杂的幻灯片分解为更简单的组件。
+**2. 我可以在一张幻灯片中添加不同样式的表格吗？**  
+是的，在同一张幻灯片上创建多个表格，每个表格都有其样式设置。
 
-**4. 使用 Aspose.Slides for Python 时常见错误有哪些？**
-- 常见问题包括路径指定不正确或库设置不正确。
+**3. 如何高效地处理大型演示文稿？**  
+专注于优化数据加载并考虑将复杂的幻灯片分解为更简单的组件。
 
-**5. Aspose.Slides 可以与其他 Python 库集成吗？**
-- 是的，它可以与 Pandas 等数据处理库一起工作，自动从数据集生成表格。
+**4. 使用 Aspose.Slides for Python 时常见错误有哪些？**  
+常见问题包括路径指定不正确或库设置不正确。
+
+**5. Aspose.Slides 可以与其他 Python 库集成吗？**  
+是的，它可以与 Pandas 等数据处理库一起工作，自动从数据集生成表格。
 
 ## 资源
 - **文档：** [Aspose.Slides for Python文档](https://reference.aspose.com/slides/python-net/)

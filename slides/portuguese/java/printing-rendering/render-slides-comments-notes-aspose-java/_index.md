@@ -112,16 +112,22 @@ Ao trabalhar com Aspose.Slides:
 Seguindo este guia, você aprendeu a renderizar slides com notas e comentários usando o Aspose.Slides para Java. Este recurso aprimora sua capacidade de visualizar feedback diretamente nos slides, agilizando o processo de revisão.
 Para explorar mais os recursos do Aspose.Slides, considere experimentar diferentes configurações de layout ou integrar essas renderizações em fluxos de trabalho maiores.
 ## Seção de perguntas frequentes
-**T1: O que é Aspose.Slides para Java?**
-- R1: É uma biblioteca que permite criar e manipular apresentações do PowerPoint programaticamente em Java.
-**P2: Como altero a cor dos comentários na renderização do meu slide?**
-- A2: Uso `notesOptions.setCommentsAreaColor(Color.RED);` para definir a cor desejada.
-**P3: Posso renderizar todos os slides de uma vez?**
-- R3: Sim, você pode percorrer cada slide e aplicar uma lógica de renderização semelhante à mostrada acima.
-**P4: E se minha área de comentários for muito grande?**
-- A4: Ajuste a largura usando `notesOptions.setCommentsAreaWidth(200);` para o tamanho de sua preferência.
-**P5: Como gerenciar apresentações grandes com eficiência?**
-- A5: Certifique-se de descartar os recursos com `pres.dispose();` e usar práticas eficientes de tratamento de dados em Java.
+
+**O que é Aspose.Slides para Java?**  
+É uma biblioteca que permite criar e manipular apresentações do PowerPoint programaticamente em Java.
+
+**Como altero a cor dos comentários na renderização do meu slide?**  
+Uso `notesOptions.setCommentsAreaColor(Color.RED);` para definir a cor desejada.
+
+**Posso renderizar todos os slides de uma vez?**  
+Sim, você pode percorrer cada slide e aplicar uma lógica de renderização semelhante à mostrada acima.
+
+**E se minha área de comentários for muito grande?**  
+Ajuste a largura usando `notesOptions.setCommentsAreaWidth(200);` para o tamanho de sua preferência.
+
+**Como gerenciar apresentações grandes com eficiência?**  
+Certifique-se de descartar os recursos com `pres.dispose();` e usar práticas eficientes de tratamento de dados em Java.
+
 ## Recursos
 - **Documentação:** Explore mais em [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
 - **Download:** Obtenha a versão mais recente em [Downloads do Aspose.Slides](https://releases.aspose.com/slides/java/).

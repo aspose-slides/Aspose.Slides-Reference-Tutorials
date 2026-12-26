@@ -129,20 +129,21 @@ Gratulacje! Udało Ci się nauczyć, jak wyodrębnić informacje o stylu tekstu 
 Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie i doświadcz usprawnionego zarządzania prezentacjami!
 
 ## Sekcja FAQ
-**P1: Czy mogę wyodrębnić styl tekstu ze slajdów innych niż pierwszy?**
-- Tak, dostosuj indeks slajdu w `pres.slides[0]` aby wybrać inny slajd.
 
-**P2: Jak sobie radzić z prezentacjami, w których na slajdzie nie ma żadnych kształtów?**
-- Przed uzyskaniem dostępu do kształtów należy wprowadzić sprawdzenia, aby uniknąć błędów, jeśli slajd ich nie zawiera.
+**P1: Czy mogę wyodrębnić styl tekstu ze slajdów innych niż pierwszy?**  
+Tak, dostosuj indeks slajdu w `pres.slides[0]` aby wybrać inny slajd.
 
-**P3: Co zrobić, jeśli format mojej prezentacji nie jest obsługiwany?**
-- Aspose.Slides obsługuje różne formaty. Upewnij się, że Twój plik jest zgodny z tymi standardami.
+**P2: Jak sobie radzić z prezentacjami, w których na slajdzie nie ma żadnych kształtów?**  
+Przed uzyskaniem dostępu do kształtów należy wprowadzić sprawdzenia, aby uniknąć błędów, jeśli slajd ich nie zawiera.
 
-**P4: Czy wyodrębnianie stylów tekstu można zautomatyzować dla wielu plików?**
-- Tak, wdróż przetwarzanie wsadowe w pętli, aby sprawnie obsługiwać wiele prezentacji.
+**P3: Co zrobić, jeśli format mojej prezentacji nie jest obsługiwany?**  
+Aspose.Slides obsługuje różne formaty. Upewnij się, że Twój plik jest zgodny z tymi standardami.
 
-**P5: Czy istnieją jakieś ograniczenia co do liczby slajdów lub stylów, które mogę przetwarzać?**
-- Nie ma konkretnych ograniczeń, ale wydajność zależy od zasobów systemowych i złożoności prezentacji.
+**P4: Czy wyodrębnianie stylów tekstu można zautomatyzować dla wielu plików?**  
+Tak, wdróż przetwarzanie wsadowe w pętli, aby sprawnie obsługiwać wiele prezentacji.
+
+**P5: Czy istnieją jakieś ograniczenia co do liczby slajdów lub stylów, które mogę przetwarzać?**  
+Nie ma konkretnych ograniczeń, ale wydajność zależy od zasobów systemowych i złożoności prezentacji.
 
 ## Zasoby
 Więcej szczegółowych informacji i dodatkowe zasoby:

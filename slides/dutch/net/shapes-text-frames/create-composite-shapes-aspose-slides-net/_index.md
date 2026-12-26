@@ -106,16 +106,22 @@ Bij het werken met complexe presentaties in .NET:
 ## Conclusie
 In deze handleiding heb je geleerd hoe je samengestelde, aangepaste vormen kunt maken met Aspose.Slides voor .NET. Door de beschreven stappen te volgen, kun je je presentaties verbeteren met complexe ontwerpen die zijn afgestemd op jouw behoeften. Als je deze tutorial nuttig vond, ontdek dan meer over wat Aspose.Slides te bieden heeft door je erin te verdiepen. [documentatie](https://reference.aspose.com/slides/net/).
 ## FAQ-sectie
-**V1: Wat is een samengestelde vorm in Aspose.Slides?**
-- Een samengestelde vorm combineert meerdere geometrische paden tot één aangepast ontwerp.
-**V2: Hoe installeer ik Aspose.Slides voor .NET?**
-- Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager om het pakket aan uw project toe te voegen.
-**V3: Kan ik Aspose.Slides gebruiken in commerciële projecten?**
-- Ja, maar een geldige licentie is vereist. Begin met een gratis proefperiode als u de mogelijkheden wilt verkennen.
-**Vraag 4: Wat zijn veelvoorkomende problemen bij het maken van samengestelde vormen?**
-- Zorg ervoor dat paden correct zijn gedefinieerd en compatibel zijn voor samenvoeging. Controleer op licentiefouten.
-**V5: Hoe kan ik de prestaties van mijn Aspose.Slides-toepassingen optimaliseren?**
-- Gebruik efficiënte gegevensverwerkingsmethoden, houd uw bibliotheek up-to-date en beheer het geheugengebruik effectief.
+
+**Wat is een samengestelde vorm in Aspose.Slides?**  
+Een samengestelde vorm combineert meerdere geometrische paden tot één aangepast ontwerp.
+
+**Hoe installeer ik Aspose.Slides voor .NET?**  
+Gebruik de .NET CLI, Package Manager Console of NuGet Package Manager om het pakket aan uw project toe te voegen.
+
+**Kan ik Aspose.Slides gebruiken in commerciële projecten?**  
+Ja, maar een geldige licentie is vereist. Begin met een gratis proefperiode als u de mogelijkheden wilt verkennen.
+
+**Wat zijn veelvoorkomende problemen bij het maken van samengestelde vormen?**  
+Zorg ervoor dat paden correct zijn gedefinieerd en compatibel zijn voor samenvoeging. Controleer op licentiefouten.
+
+**Hoe kan ik de prestaties van mijn Aspose.Slides-toepassingen optimaliseren?**  
+Gebruik efficiënte gegevensverwerkingsmethoden, houd uw bibliotheek up-to-date en beheer het geheugengebruik effectief.
+
 ## Bronnen
 Voor meer informatie, zie:
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

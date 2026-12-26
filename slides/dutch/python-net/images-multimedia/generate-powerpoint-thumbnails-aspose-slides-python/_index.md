@@ -115,20 +115,21 @@ In deze tutorial hebben we onderzocht hoe je Aspose.Slides voor Python kunt gebr
 Volgende stappen kunnen zijn het verkennen van meer geavanceerde functies van Aspose.Slides of het integreren van deze functionaliteit in een grotere applicatie. We moedigen u aan om te experimenteren met de mogelijkheden van de bibliotheek!
 
 ## FAQ-sectie
-**V1: Kan ik miniaturen genereren voor alle dia's in een presentatie?**
-- Ja, doorlussen `pres.slides` en pas hetzelfde proces toe op elke dia.
 
-**V2: Hoe kan ik grote presentaties verwerken zonder dat het geheugen vol raakt?**
-- Verwerk dia's één voor één en geef bronnen expliciet vrij wanneer u klaar bent.
+**V1: Kan ik miniaturen genereren voor alle dia's in een presentatie?**  
+Ja, doorlussen `pres.slides` en pas hetzelfde proces toe op elke dia.
 
-**V3: Is het mogelijk om de afmetingen van miniaturen aan te passen?**
-- Absoluut! Wijzig de parameters in `get_image()` om de gewenste maat in te stellen.
+**V2: Hoe kan ik grote presentaties verwerken zonder dat het geheugen vol raakt?**  
+Verwerk dia's één voor één en geef bronnen expliciet vrij wanneer u klaar bent.
 
-**V4: Kunnen er miniaturen worden gegenereerd van bestanden die met een wachtwoord zijn beveiligd?**
-- Ja, geef het wachtwoord op tijdens het laden van de presentatie met behulp van `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**V3: Is het mogelijk om de afmetingen van miniaturen aan te passen?**  
+Absoluut! Wijzig de parameters in `get_image()` om de gewenste maat in te stellen.
 
-**V5: Zijn er beperkingen aan de afbeeldingsformaten voor het opslaan van miniaturen?**
-- Hoewel JPEG veel wordt gebruikt, kunt u ook andere formaten, zoals PNG, verkennen door de methodeparameter te wijzigen.
+**V4: Kunnen er miniaturen worden gegenereerd van bestanden die met een wachtwoord zijn beveiligd?**  
+Ja, geef het wachtwoord op tijdens het laden van de presentatie met behulp van `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**V5: Zijn er beperkingen aan de afbeeldingsformaten voor het opslaan van miniaturen?**  
+Hoewel JPEG veel wordt gebruikt, kunt u ook andere formaten, zoals PNG, verkennen door de methodeparameter te wijzigen.
 
 ## Bronnen
 Voor verdere verkenning en ondersteuning:

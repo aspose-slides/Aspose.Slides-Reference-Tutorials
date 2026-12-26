@@ -132,20 +132,20 @@ Passaggi successivi: valuta la possibilità di esplorare funzionalità avanzate 
 
 ## Sezione FAQ
 
-**D1: Che tipo di forme posso collegare?**
-- R1: Puoi collegare tutte le forme supportate da Aspose.Slides, comprese le forme personalizzate.
+**D1: Che tipo di forme posso collegare?**  
+Puoi collegare tutte le forme supportate da Aspose.Slides, comprese le forme personalizzate.
 
-**D2: Come posso risolvere i problemi relativi ai connettori?**
-- A2: Assicurarsi che i connettori siano correttamente collegati alle rispettive forme di inizio e fine. Utilizzare il `Reroute` metodo per la ricerca automatica del percorso.
+**D2: Come posso risolvere i problemi relativi ai connettori?**  
+Assicurarsi che i connettori siano correttamente collegati alle rispettive forme di inizio e fine. Utilizzare il `Reroute` metodo per la ricerca automatica del percorso.
 
-**D3: Posso automatizzare la creazione di presentazioni con Aspose.Slides?**
-- R3: Sì, è possibile scrivere script per le presentazioni in modo che generino diapositive in base ai dati immessi in modo programmatico.
+**D3: Posso automatizzare la creazione di presentazioni con Aspose.Slides?**  
+Sì, è possibile scrivere script per le presentazioni in modo che generino diapositive in base ai dati immessi in modo programmatico.
 
-**D4: L'aggiunta di molti connettori influisce sulle prestazioni?**
-- A4: Le prestazioni potrebbero peggiorare in caso di forme eccessive o connessioni complesse; ottimizzare mantenendo la semplicità del design.
+**D4: L'aggiunta di molti connettori influisce sulle prestazioni?**  
+Le prestazioni potrebbero peggiorare in caso di forme eccessive o connessioni complesse; ottimizzare mantenendo la semplicità del design.
 
-**D5: Come posso ottenere una licenza temporanea per l'accesso completo?**
-- A5: Visita il sito web di Aspose per richiedere una licenza temporanea, che fornisce accesso completo senza limitazioni.
+**D5: Come posso ottenere una licenza temporanea per l'accesso completo?**  
+Visita il sito web di Aspose per richiedere una licenza temporanea, che fornisce accesso completo senza limitazioni.
 
 ## Risorse
 

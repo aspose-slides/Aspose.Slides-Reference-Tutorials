@@ -154,20 +154,20 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 ## Sezione FAQ
 
-**D1: Posso aggiungere commenti a più diapositive contemporaneamente?**
-- Sì, scorrere attraverso il `Slides` raccolta e applicare il codice di aggiunta dei commenti per ogni diapositiva, secondo necessità.
+**D1: Posso aggiungere commenti a più diapositive contemporaneamente?**  
+Sì, scorrere attraverso il `Slides` raccolta e applicare il codice di aggiunta dei commenti per ogni diapositiva, secondo necessità.
 
-**D2: Come posso rimuovere un commento?**
-- Utilizzare il `RemoveAt` metodo sul `Comments` raccolta di un autore o di una diapositiva per eliminare commenti specifici.
+**D2: Come posso rimuovere un commento?**  
+Utilizzare il `RemoveAt` metodo sul `Comments` raccolta di un autore o di una diapositiva per eliminare commenti specifici.
 
-**D3: Ci sono limitazioni nell'aggiunta di commenti con Aspose.Slides?**
-- Non ci sono limitazioni significative, ma quando si lavora con presentazioni molto grandi è opportuno fare attenzione alle dimensioni del file e alle prestazioni.
+**D3: Ci sono limitazioni nell'aggiunta di commenti con Aspose.Slides?**  
+Non ci sono limitazioni significative, ma quando si lavora con presentazioni molto grandi è opportuno fare attenzione alle dimensioni del file e alle prestazioni.
 
-**D4: Come faccio a cambiare lo stile del carattere di un commento?**
-- Modificare il `PortionFormat` proprietà per regolare lo stile del carattere, la dimensione e il colore del testo nei commenti.
+**D4: Come faccio a cambiare lo stile del carattere di un commento?**  
+Modificare il `PortionFormat` proprietà per regolare lo stile del carattere, la dimensione e il colore del testo nei commenti.
 
-**D5: Aspose.Slides può funzionare con versioni precedenti dei file PowerPoint?**
-- Sì, Aspose.Slides supporta un'ampia gamma di formati di file, comprese le versioni precedenti di PowerPoint.
+**D5: Aspose.Slides può funzionare con versioni precedenti dei file PowerPoint?**  
+Sì, Aspose.Slides supporta un'ampia gamma di formati di file, comprese le versioni precedenti di PowerPoint.
 
 ## Risorse
 Esplora ulteriori risorse per migliorare la tua padronanza di Aspose.Slides per .NET:

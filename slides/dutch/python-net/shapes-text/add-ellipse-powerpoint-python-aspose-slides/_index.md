@@ -106,20 +106,21 @@ In deze tutorial heb je geleerd hoe je Aspose.Slides voor Python effectief kunt 
 Experimenteer met Aspose.Slides door het te integreren in uw projecten en de uitgebreide functieset te verkennen.
 
 ## FAQ-sectie (H2)
-**V1: Hoe installeer ik Aspose.Slides voor Python?**
-- Gebruik pip: `pip install aspose.slides`.
 
-**V2: Kan ik naast ellipsen ook andere vormen toevoegen?**
-- Ja, Aspose.Slides ondersteunt verschillende vormen, zoals rechthoeken en lijnen.
+**V1: Hoe installeer ik Aspose.Slides voor Python?**  
+Gebruik pip: `pip install aspose.slides`.
 
-**V3: Wat als mijn licentie niet goed werkt?**
-- Controleer het bestandspad in uw script nogmaals. Bezoek de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
+**V2: Kan ik naast ellipsen ook andere vormen toevoegen?**  
+Ja, Aspose.Slides ondersteunt verschillende vormen, zoals rechthoeken en lijnen.
 
-**V4: Hoe kan ik presentaties in verschillende formaten opslaan?**
-- Gebruik `pres.save` met passende `SaveFormat`, zoals PDF of XPS.
+**V3: Wat als mijn licentie niet goed werkt?**  
+Controleer het bestandspad in uw script nogmaals. Bezoek de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
 
-**V5: Zijn er beperkingen bij het gebruik van de gratis proefperiode?**
-- De gratis proefversie bevat een watermerk op dia's. Voor volledige functionaliteit kunt u een tijdelijke licentie overwegen.
+**V4: Hoe kan ik presentaties in verschillende formaten opslaan?**  
+Gebruik `pres.save` met passende `SaveFormat`, zoals PDF of XPS.
+
+**V5: Zijn er beperkingen bij het gebruik van de gratis proefperiode?**  
+De gratis proefversie bevat een watermerk op dia's. Voor volledige functionaliteit kunt u een tijdelijke licentie overwegen.
 
 ## Bronnen
 Om dieper in te gaan op Aspose.Slides voor Python:

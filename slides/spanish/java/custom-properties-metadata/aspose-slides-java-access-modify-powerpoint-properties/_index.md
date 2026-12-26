@@ -150,20 +150,21 @@ En este tutorial, exploramos cómo acceder y modificar propiedades personalizada
 Los próximos pasos incluyen explorar funciones más avanzadas de Aspose.Slides o integrar estas capacidades en aplicaciones más grandes. ¿Por qué no intenta implementar esta solución en su próximo proyecto?
 
 ## Sección de preguntas frecuentes
-**P1: ¿Qué son las propiedades personalizadas en PowerPoint?**
-- A1: Las propiedades personalizadas le permiten almacenar metadatos adicionales dentro de una presentación, que pueden usarse para diversas tareas de automatización y administración de datos.
 
-**P2: ¿Cómo instalo Aspose.Slides para Java usando Maven?**
-- A2: Agrega la dependencia a tu `pom.xml` como se muestra en la sección de configuración de este tutorial.
+**P1: ¿Qué son las propiedades personalizadas en PowerPoint?**  
+Las propiedades personalizadas le permiten almacenar metadatos adicionales dentro de una presentación, que pueden usarse para diversas tareas de automatización y administración de datos.
 
-**P3: ¿Puedo modificar también las propiedades integradas?**
-- A3: Sí, puedes acceder y cambiar propiedades integradas como autor o título utilizando métodos similares.
+**P2: ¿Cómo instalo Aspose.Slides para Java usando Maven?**  
+Agrega la dependencia a tu `pom.xml` como se muestra en la sección de configuración de este tutorial.
 
-**P4: ¿Qué pasa si mi presentación no tiene propiedades personalizadas?**
-- A4: Puede agregar nuevos estableciendo valores para nombres de propiedades inexistentes, lo que los creará automáticamente.
+**P3: ¿Puedo modificar también las propiedades integradas?**  
+Sí, puedes acceder y cambiar propiedades integradas como autor o título utilizando métodos similares.
 
-**P5: ¿Existen limitaciones en la cantidad de propiedades personalizadas que puedo configurar?**
-- A5: Si bien Aspose.Slides admite una cantidad significativa de propiedades personalizadas, asegúrese siempre de administrar los recursos de manera eficiente para evitar problemas de rendimiento.
+**P4: ¿Qué pasa si mi presentación no tiene propiedades personalizadas?**  
+Puede agregar nuevos estableciendo valores para nombres de propiedades inexistentes, lo que los creará automáticamente.
+
+**P5: ¿Existen limitaciones en la cantidad de propiedades personalizadas que puedo configurar?**  
+Si bien Aspose.Slides admite una cantidad significativa de propiedades personalizadas, asegúrese siempre de administrar los recursos de manera eficiente para evitar problemas de rendimiento.
 
 ## Recursos
 Para mayor exploración y soporte:

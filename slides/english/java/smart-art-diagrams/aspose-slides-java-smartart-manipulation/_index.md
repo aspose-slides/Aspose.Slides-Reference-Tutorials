@@ -183,20 +183,21 @@ try {
 In this tutorial, you've learned how to harness Aspose.Slides for Java to add and manipulate SmartArt graphics in your presentations. By following these steps, you can enhance the visual appeal of your slides effortlessly. To further explore Aspose.Slides features, delve into its comprehensive documentation or experiment with advanced customization options.
 
 ## FAQ Section
-**Q1: Can I use Aspose.Slides without a license?**
-- A: Yes, but it operates in evaluation mode with some limitations. Obtain a temporary or full license for unrestricted access.
 
-**Q2: How do I customize SmartArt layouts further?**
-- A: Explore additional layout types and node properties to tailor your SmartArt graphics.
+**Q1: Can I use Aspose.Slides without a license?**  
+Yes, but it operates in evaluation mode with some limitations. Obtain a temporary or full license for unrestricted access.
 
-**Q3: What if my presentation file becomes corrupted after saving?**
-- A: Ensure the save path is valid and that you have appropriate write permissions. Check Java memory settings if handling large files.
+**Q2: How do I customize SmartArt layouts further?**  
+Explore additional layout types and node properties to tailor your SmartArt graphics.
 
-**Q4: Can I integrate Aspose.Slides with other Java libraries?**
-- A: Yes, it can be combined seamlessly with other Java frameworks for enhanced functionality.
+**Q3: What if my presentation file becomes corrupted after saving?**  
+Ensure the save path is valid and that you have appropriate write permissions. Check Java memory settings if handling large files.
 
-**Q5: How do I handle errors during SmartArt manipulation?**
-- A: Use try-catch blocks to manage exceptions and log errors for troubleshooting.
+**Q4: Can I integrate Aspose.Slides with other Java libraries?**  
+Yes, it can be combined seamlessly with other Java frameworks for enhanced functionality.
+
+**Q5: How do I handle errors during SmartArt manipulation?**  
+Use try-catch blocks to manage exceptions and log errors for troubleshooting.
 
 ## Resources
 - [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/)

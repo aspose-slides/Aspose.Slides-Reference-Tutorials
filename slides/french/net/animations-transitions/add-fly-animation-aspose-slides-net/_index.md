@@ -101,16 +101,22 @@ Vous devriez maintenant maîtriser l'ajout d'animations « Fly » aux paragrap
 Les prochaines étapes incluent l’expérimentation de différents effets d’animation ou l’intégration de ces techniques dans des projets plus vastes où le contenu de présentation dynamique est crucial.
 Prêt à aller plus loin ? Essayez cette solution dans votre prochain projet et découvrez comment elle transforme vos présentations !
 ## Section FAQ
-**Q1 : Puis-je appliquer plusieurs animations à un seul paragraphe ?**
-- Oui, vous pouvez ajouter divers effets de manière séquentielle à l'aide du `AddEffect` méthode pour des résultats plus dynamiques.
-**Q2 : Comment gérer les exceptions lors du chargement des présentations ?**
-- Assurez-vous que le chemin du fichier est correct et gérez-le `IOExceptions` gracieusement en enregistrant ou en affichant des messages d'erreur.
-**Q3 : Est-il possible d'appliquer des animations sans licence ?**
-- Vous pouvez utiliser Aspose.Slides en version d'essai avec certaines limitations. Obtenez une licence temporaire pour un accès complet pendant le développement.
-**Q4 : Quelles sont les meilleures pratiques pour utiliser efficacement les animations ?**
-- Utilisez les animations avec parcimonie et à bon escient, en veillant à ce qu'elles améliorent plutôt qu'elles ne détournent l'attention de votre contenu.
-**Q5 : Comment mettre à jour les présentations vers des versions plus récentes d'Aspose.Slides ?**
-- Vérifiez régulièrement le [Site Web d'Aspose](https://releases.aspose.com/slides/net/) pour les mises à jour et suivez les procédures de mise à jour des packages NuGet standard dans votre projet.
+
+**Q1: Puis-je appliquer plusieurs animations à un seul paragraphe ?**  
+Oui, vous pouvez ajouter divers effets de manière séquentielle à l'aide du `AddEffect` méthode pour des résultats plus dynamiques.
+
+**Q2: Comment gérer les exceptions lors du chargement des présentations ?**  
+Assurez-vous que le chemin du fichier est correct et gérez-le `IOExceptions` gracieusement en enregistrant ou en affichant des messages d'erreur.
+
+**Q3: Est-il possible d'appliquer des animations sans licence ?**  
+Vous pouvez utiliser Aspose.Slides en version d'essai avec certaines limitations. Obtenez une licence temporaire pour un accès complet pendant le développement.
+
+**Q4: Quelles sont les meilleures pratiques pour utiliser efficacement les animations ?**  
+Utilisez les animations avec parcimonie et à bon escient, en veillant à ce qu'elles améliorent plutôt qu'elles ne détournent l'attention de votre contenu.
+
+**Q5: Comment mettre à jour les présentations vers des versions plus récentes d'Aspose.Slides ?**  
+Vérifiez régulièrement le [Site Web d'Aspose](https://releases.aspose.com/slides/net/) pour les mises à jour et suivez les procédures de mise à jour des packages NuGet standard dans votre projet.
+
 ## Ressources
 Pour explorer davantage les fonctionnalités d'Aspose.Slides, consultez ces ressources :
 - **Documentation**: [Documentation Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

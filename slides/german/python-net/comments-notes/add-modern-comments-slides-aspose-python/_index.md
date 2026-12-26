@@ -142,20 +142,20 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Slides, wie das Hinzufügen von
 
 ## FAQ-Bereich
 
-**Frage 1:** Wie installiere ich Aspose.Slides für Python?
-- **A:** Verwenden `pip install aspose.slides` in Ihrer Befehlszeilenschnittstelle.
+**Wie installiere ich Aspose.Slides für Python?**  
+Verwenden `pip install aspose.slides` in Ihrer Befehlszeilenschnittstelle.
 
-**Frage 2:** Können zu jeder Folie Kommentare hinzugefügt werden?
-- **A:** Ja, Sie können die Zielfolie anhand ihres Index angeben.
+**Können zu jeder Folie Kommentare hinzugefügt werden?**  
+Ja, Sie können die Zielfolie anhand ihres Index angeben.
 
-**Frage 3:** Gibt es eine Begrenzung der Kommentaranzahl?
-- **A:** Es gibt keine festen Grenzwerte, aber bedenken Sie die Auswirkungen auf die Leistung bei sehr großen Zahlen.
+**Gibt es eine Begrenzung der Kommentaranzahl?**  
+Es gibt keine festen Grenzwerte, aber bedenken Sie die Auswirkungen auf die Leistung bei sehr großen Zahlen.
 
-**Frage 4:** Wie gehe ich mit Fehlern beim Hinzufügen von Kommentaren um?
-- **A:** Stellen Sie sicher, dass alle Parameter richtig eingestellt sind, und prüfen Sie, ob gültige Objektträgerindizes vorhanden sind.
+**Wie gehe ich mit Fehlern beim Hinzufügen von Kommentaren um?**  
+Stellen Sie sicher, dass alle Parameter richtig eingestellt sind, und prüfen Sie, ob gültige Objektträgerindizes vorhanden sind.
 
-**F5:** Kann ich Kommentarpositionen dynamisch ändern?
-- **A:** Ja, passen Sie die `PointF` Parameter, um Kommentare nach Bedarf neu zu positionieren.
+**Kann ich Kommentarpositionen dynamisch ändern?**  
+Ja, passen Sie die `PointF` Parameter, um Kommentare nach Bedarf neu zu positionieren.
 
 ## Ressourcen
 

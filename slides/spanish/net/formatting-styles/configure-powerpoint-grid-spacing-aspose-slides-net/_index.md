@@ -135,20 +135,20 @@ En este tutorial, hemos explorado cómo configurar y guardar el espaciado de la 
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Qué es el espaciado de cuadrícula en PowerPoint?
-- **A:** El espaciado de la cuadrícula se refiere a la distancia entre las líneas en la cuadrícula de diseño de una diapositiva, lo que ayuda a los diseñadores a alinear los elementos de manera uniforme.
+**Pregunta 1: ¿Qué es el espaciado de cuadrícula en PowerPoint?**  
+El espaciado de la cuadrícula se refiere a la distancia entre las líneas en la cuadrícula de diseño de una diapositiva, lo que ayuda a los diseñadores a alinear los elementos de manera uniforme.
 
-**Pregunta 2:** ¿Cómo gestiona Aspose.Slides presentaciones grandes?
-- **A:** Administra eficientemente los recursos; sin embargo, siempre monitorea el uso de memoria para archivos muy grandes.
+**Pregunta 2: ¿Cómo gestiona Aspose.Slides presentaciones grandes?**  
+Administra eficientemente los recursos; sin embargo, siempre monitorea el uso de memoria para archivos muy grandes.
 
-**Pregunta 3:** ¿Puedo establecer diferentes espacios en la cuadrícula para cada diapositiva?
-- **A:** Sí, puede configurar los ajustes individualmente para cada diapositiva según sea necesario.
+**Pregunta 3: ¿Puedo establecer diferentes espacios en la cuadrícula para cada diapositiva?**  
+Sí, puede configurar los ajustes individualmente para cada diapositiva según sea necesario.
 
-**Pregunta 4:** ¿Qué formatos admite Aspose.Slides para guardar presentaciones?
-- **A:** Admite una variedad de formatos, incluidos PPTX, PDF y más.
+**Pregunta 4: ¿Qué formatos admite Aspose.Slides para guardar presentaciones?**  
+Admite una variedad de formatos, incluidos PPTX, PDF y más.
 
-**Pregunta 5:** ¿Hay soporte disponible si encuentro problemas?
-- **A:** Sí, Aspose ofrece documentación completa y un foro comunitario de apoyo para la resolución de problemas.
+**Pregunta 5: ¿Hay soporte disponible si encuentro problemas?**  
+Sí, Aspose ofrece documentación completa y un foro comunitario de apoyo para la resolución de problemas.
 
 ## Recursos
 

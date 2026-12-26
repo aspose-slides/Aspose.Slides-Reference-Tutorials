@@ -114,20 +114,20 @@ Gotowy, aby spróbować? Zanurz się w poniższych zasobach lub poeksperymentuj 
 
 ## Sekcja FAQ
 
-**P1: Jak radzić sobie z prezentacjami bez kształtów 3D?**
-- **A**: Przed uzyskaniem dostępu do właściwości kształtu należy sprawdzić jego typ. Nie wszystkie kształty mają format 3D.
+**P1: Jak radzić sobie z prezentacjami bez kształtów 3D?**  
+**A**: Przed uzyskaniem dostępu do właściwości kształtu należy sprawdzić jego typ. Nie wszystkie kształty mają format 3D.
 
-**P2: Czy mogę programowo modyfikować ustawienia kamery?**
-- **A**:Tak, możesz ustawić nowe wartości za pomocą `set_field` metody dostępne na `three_d_format` obiekt.
+**P2: Czy mogę programowo modyfikować ustawienia kamery?**  
+**A**:Tak, możesz ustawić nowe wartości za pomocą `set_field` metody dostępne na `three_d_format` obiekt.
 
-**P3: Czy Aspose.Slides dla języka Python jest kompatybilny z innymi językami programowania?**
-- **A**:Chociaż ten samouczek skupia się na języku Python, Aspose.Slides jest również dostępny w środowiskach .NET i Java.
+**P3: Czy Aspose.Slides dla języka Python jest kompatybilny z innymi językami programowania?**  
+**A**:Chociaż ten samouczek skupia się na języku Python, Aspose.Slides jest również dostępny w środowiskach .NET i Java.
 
-**P4: Co zrobić, jeśli podczas konfiguracji wystąpi błąd licencji?**
-- **A**: Upewnij się, że plik licencji próbnej lub tymczasowej został prawidłowo umieszczony w katalogu roboczym i załadowany do skryptu.
+**P4: Co zrobić, jeśli podczas konfiguracji wystąpi błąd licencji?**  
+**A**: Upewnij się, że plik licencji próbnej lub tymczasowej został prawidłowo umieszczony w katalogu roboczym i załadowany do skryptu.
 
-**P5: Czy istnieją ograniczenia w dostępie do właściwości kamery?**
-- **A**Dostęp do tych właściwości jest prosty, należy jednak pamiętać o obsłudze wyjątków w przypadku, gdy kształty nie mają konfiguracji 3D.
+**P5: Czy istnieją ograniczenia w dostępie do właściwości kamery?**  
+**A**Dostęp do tych właściwości jest prosty, należy jednak pamiętać o obsłudze wyjątków w przypadku, gdy kształty nie mają konfiguracji 3D.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)

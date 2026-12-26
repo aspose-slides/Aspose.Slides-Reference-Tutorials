@@ -143,20 +143,20 @@ Nästa steg? Experimentera med olika ljudinställningar och integrera den här f
 
 ## FAQ-sektion
 
-**Fråga 1:** Hur lägger jag till flera ljudfiler till en enda bild?
-- Samtal `AddAudioFrameEmbedded` för varje ljudfil du vill bädda in och justera deras koordinater därefter.
+**Hur lägger jag till flera ljudfiler till en enda bild?**  
+Samtal `AddAudioFrameEmbedded` för varje ljudfil du vill bädda in och justera deras koordinater därefter.
 
-**Fråga 2:** Kan jag använda olika ljudformat med Aspose.Slides .NET?
-- Ja, Aspose.Slides stöder olika ljudformat. Kontrollera kompatibiliteten genom att kontrollera dokumentationen.
+**Kan jag använda olika ljudformat med Aspose.Slides .NET?**  
+Ja, Aspose.Slides stöder olika ljudformat. Kontrollera kompatibiliteten genom att kontrollera dokumentationen.
 
-**Fråga 3:** Vad händer om min presentation kraschar när jag spelar upp ljud?
-- Kontrollera att systemets inställningar för mediaspelaren är kompatibla och att det finns tillräckligt med resurser tillgängliga.
+**Vad händer om min presentation kraschar när jag spelar upp ljud?**  
+Kontrollera att systemets inställningar för mediaspelaren är kompatibla och att det finns tillräckligt med resurser tillgängliga.
 
-**F4:** Hur uppdaterar jag en befintlig ljudbildruta i en bild?
-- Få åtkomst till den specifika `IAudioFrame` objektet i din bildsamling och justera sedan dess egenskaper efter behov.
+**Hur uppdaterar jag en befintlig ljudbildruta i en bild?**  
+Få åtkomst till den specifika `IAudioFrame` objektet i din bildsamling och justera sedan dess egenskaper efter behov.
 
-**Fråga 5:** Kan Aspose.Slides hantera stora presentationer med många multimediaelement?
-- Ja, men tänk på prestandatips och resurshantering för optimal funktionalitet.
+**Kan Aspose.Slides hantera stora presentationer med många multimediaelement?**  
+Ja, men tänk på prestandatips och resurshantering för optimal funktionalitet.
 
 ## Resurser
 

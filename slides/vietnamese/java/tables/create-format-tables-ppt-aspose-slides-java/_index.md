@@ -139,20 +139,21 @@ Bây giờ bạn đã học cách tạo và định dạng bảng trong PowerPoi
 Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải pháp này trong một dự án thực tế và xem nó biến đổi quy trình làm việc của bạn như thế nào!
 
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để cài đặt Aspose.Slides cho Java?**
-- Bạn có thể sử dụng Maven, Gradle hoặc tải xuống trực tiếp từ [Trang web Aspose](https://releases.aspose.com/slides/java/).
 
-**2. Tôi có thể định dạng chỉ một số đường viền cụ thể của một ô không?**
-- Có, bạn có thể tùy chỉnh từng đường viền riêng lẻ bằng cách sử dụng `getCellFormat().getBorderTop()`, `getBorderBottom()`, vân vân.
+**1. Làm thế nào để cài đặt Aspose.Slides cho Java?**  
+Bạn có thể sử dụng Maven, Gradle hoặc tải xuống trực tiếp từ [Trang web Aspose](https://releases.aspose.com/slides/java/).
 
-**3. Nếu dữ liệu bảng của tôi vượt quá không gian trang chiếu thì sao?**
-- Hãy cân nhắc điều chỉnh độ rộng cột hoặc chia dữ liệu thành nhiều trang chiếu để dễ đọc hơn.
+**2. Tôi có thể định dạng chỉ một số đường viền cụ thể của một ô không?**  
+Có, bạn có thể tùy chỉnh từng đường viền riêng lẻ bằng cách sử dụng `getCellFormat().getBorderTop()`, `getBorderBottom()`, vân vân.
 
-**4. Làm thế nào để thay đổi màu nền của ô?**
-- Sử dụng `cell.getFillFormat().setFillType(FillType.Solid)` và thiết lập màu mong muốn với `getSolidFillColor().setColor()`.
+**3. Nếu dữ liệu bảng của tôi vượt quá không gian trang chiếu thì sao?**  
+Hãy cân nhắc điều chỉnh độ rộng cột hoặc chia dữ liệu thành nhiều trang chiếu để dễ đọc hơn.
 
-**5. Có hạn chế nào khi sử dụng Aspose.Slides cho Java trong các dự án thương mại không?**
-- Hãy đảm bảo bạn có giấy phép phù hợp nếu bạn sử dụng phần mềm sau thời gian dùng thử hoặc cho mục đích thương mại.
+**4. Làm thế nào để thay đổi màu nền của ô?**  
+Sử dụng `cell.getFillFormat().setFillType(FillType.Solid)` và thiết lập màu mong muốn với `getSolidFillColor().setColor()`.
+
+**5. Có hạn chế nào khi sử dụng Aspose.Slides cho Java trong các dự án thương mại không?**  
+Hãy đảm bảo bạn có giấy phép phù hợp nếu bạn sử dụng phần mềm sau thời gian dùng thử hoặc cho mục đích thương mại.
 
 ## Tài nguyên
 Để biết thêm thông tin, hãy tham khảo các nguồn sau:

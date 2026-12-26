@@ -132,20 +132,20 @@ Prochaines étapes : envisagez d’explorer des fonctionnalités avancées tell
 
 ## Section FAQ
 
-**Q1 : Quels types de formes puis-je connecter ?**
-- A1 : Vous pouvez connecter toutes les formes prises en charge par Aspose.Slides, y compris les formes personnalisées.
+**Q1: Quels types de formes puis-je connecter ?**  
+Vous pouvez connecter toutes les formes prises en charge par Aspose.Slides, y compris les formes personnalisées.
 
-**Q2 : Comment résoudre les problèmes de connecteur ?**
-- A2 : Assurez-vous que les connecteurs sont correctement reliés à leurs formes de début et de fin respectives. Utilisez le `Reroute` méthode de recherche automatique de chemin.
+**Q2: Comment résoudre les problèmes de connecteur ?**  
+Assurez-vous que les connecteurs sont correctement reliés à leurs formes de début et de fin respectives. Utilisez le `Reroute` méthode de recherche automatique de chemin.
 
-**Q3 : Puis-je automatiser la création de présentations avec Aspose.Slides ?**
-- A3 : Oui, vous pouvez créer des scripts de présentation pour générer des diapositives en fonction des entrées de données par programmation.
+**Q3: Puis-je automatiser la création de présentations avec Aspose.Slides ?**  
+Oui, vous pouvez créer des scripts de présentation pour générer des diapositives en fonction des entrées de données par programmation.
 
-**Q4 : Y a-t-il un impact sur les performances lors de l'ajout de nombreux connecteurs ?**
-- A4 : Les performances peuvent se dégrader avec des formes excessives ou des connexions complexes ; optimisez en gardant des conceptions simples.
+**Q4: Y a-t-il un impact sur les performances lors de l'ajout de nombreux connecteurs ?**  
+Les performances peuvent se dégrader avec des formes excessives ou des connexions complexes ; optimisez en gardant des conceptions simples.
 
-**Q5 : Comment obtenir une licence temporaire pour un accès complet ?**
-- A5 : Visitez le site Web d’Aspose pour demander une licence temporaire, qui offre un accès complet sans limitations.
+**Q5: Comment obtenir une licence temporaire pour un accès complet ?**  
+Visitez le site Web d’Aspose pour demander une licence temporaire, qui offre un accès complet sans limitations.
 
 ## Ressources
 

@@ -133,20 +133,20 @@ Ontdek vervolgens de meer geavanceerde functies van Aspose.Slides door de uitgeb
 
 ## FAQ-sectie
 
-**1. Hoe ga ik om met uitzonderingen bij het aanmaken van mappen?**
-- Gebruik `try-catch` blokken rondom uw directory-aanmaakcode om mogelijke uitzonderingen, zoals ongeautoriseerde toegang of padproblemen, te beheren.
+**1. Hoe ga ik om met uitzonderingen bij het aanmaken van mappen?**  
+Gebruik `try-catch` blokken rondom uw directory-aanmaakcode om mogelijke uitzonderingen, zoals ongeautoriseerde toegang of padproblemen, te beheren.
 
-**2. Kan Aspose.Slides PowerPoint-bestanden direct in een webapplicatie aanmaken?**
-- Ja, dat is mogelijk door Aspose.Slides te integreren met ASP.NET-toepassingen, waardoor dynamische bestandsgeneratie op basis van gebruikersinvoer mogelijk wordt.
+**2. Kan Aspose.Slides PowerPoint-bestanden direct in een webapplicatie aanmaken?**  
+Ja, dat is mogelijk door Aspose.Slides te integreren met ASP.NET-toepassingen, waardoor dynamische bestandsgeneratie op basis van gebruikersinvoer mogelijk wordt.
 
-**3. Is er een limiet aan het aantal dia's waaraan ik met deze methode vormen kan toevoegen?**
-- De grootste beperking is het systeemgeheugen. Aspose.Slides beheert de bronnen echter efficiënt, dus met de juiste coderingspraktijken kunt u grote presentaties verwerken.
+**3. Is er een limiet aan het aantal dia's waaraan ik met deze methode vormen kan toevoegen?**  
+De grootste beperking is het systeemgeheugen. Aspose.Slides beheert de bronnen echter efficiënt, dus met de juiste coderingspraktijken kunt u grote presentaties verwerken.
 
-**4. Hoe pas ik het uiterlijk van toegevoegde vormen aan?**
-- Gebruik methoden zoals `FillFormat` En `LineFormat` op vormobjecten om kleuren, randen en meer aan te passen.
+**4. Hoe pas ik het uiterlijk van toegevoegde vormen aan?**  
+Gebruik methoden zoals `FillFormat` En `LineFormat` op vormobjecten om kleuren, randen en meer aan te passen.
 
-**5. Welke andere vormen kan ik toevoegen met Aspose.Slides?**
-- Naast ellipsen kunt u ook rechthoeken, lijnen, tekstvakken, afbeeldingen en diverse vooraf gedefinieerde of aangepaste vormen toevoegen.
+**5. Welke andere vormen kan ik toevoegen met Aspose.Slides?**  
+Naast ellipsen kunt u ook rechthoeken, lijnen, tekstvakken, afbeeldingen en diverse vooraf gedefinieerde of aangepaste vormen toevoegen.
 
 ## Bronnen
 

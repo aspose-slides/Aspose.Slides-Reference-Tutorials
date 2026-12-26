@@ -168,20 +168,20 @@ Hướng dẫn này trang bị cho bạn các kỹ năng để điều chỉnh k
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để xử lý nhiều đoạn văn trong một slide?**
-- Lặp lại từng đoạn văn bằng cách sử dụng vòng lặp.
+**Câu hỏi 1: Làm thế nào để xử lý nhiều đoạn văn trong một slide?**  
+Lặp lại từng đoạn văn bằng cách sử dụng vòng lặp.
 
-**Câu hỏi 2: Tôi có thể điều chỉnh khoảng cách dòng cho tất cả các slide cùng một lúc không?**
-- Có, bằng cách lặp qua tất cả các slide để áp dụng thay đổi trên toàn bộ trang chiếu.
+**Câu hỏi 2: Tôi có thể điều chỉnh khoảng cách dòng cho tất cả các slide cùng một lúc không?**  
+Có, bằng cách lặp qua tất cả các slide để áp dụng thay đổi trên toàn bộ trang chiếu.
 
-**Câu hỏi 3: Nếu bài thuyết trình của tôi không có hình dạng có khung văn bản thì sao?**
-- Triển khai xử lý lỗi để kiểm tra và quản lý những trường hợp như vậy.
+**Câu hỏi 3: Nếu bài thuyết trình của tôi không có hình dạng có khung văn bản thì sao?**  
+Triển khai xử lý lỗi để kiểm tra và quản lý những trường hợp như vậy.
 
-**Câu hỏi 4: Làm thế nào tôi có thể hoàn nguyên những thay đổi đã thực hiện bởi tập lệnh này?**
-- Giữ bản sao lưu của tệp gốc hoặc triển khai tính năng hoàn tác trong quy trình làm việc của bạn.
+**Câu hỏi 4: Làm thế nào tôi có thể hoàn nguyên những thay đổi đã thực hiện bởi tập lệnh này?**  
+Giữ bản sao lưu của tệp gốc hoặc triển khai tính năng hoàn tác trong quy trình làm việc của bạn.
 
-**Câu hỏi 5: Aspose.Slides có hỗ trợ các định dạng trình bày khác không?**
-- Có, nó hỗ trợ PPTX, PDF và nhiều định dạng khác.
+**Câu hỏi 5: Aspose.Slides có hỗ trợ các định dạng trình bày khác không?**  
+Có, nó hỗ trợ PPTX, PDF và nhiều định dạng khác.
 
 ## Tài nguyên
 

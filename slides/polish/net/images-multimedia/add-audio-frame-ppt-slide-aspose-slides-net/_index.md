@@ -143,20 +143,20 @@ Następne kroki? Eksperymentuj z różnymi ustawieniami audio i integruj tę fun
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jak dodać wiele plików audio do jednego slajdu?
-- Dzwonić `AddAudioFrameEmbedded` dla każdego pliku audio, który chcesz osadzić, odpowiednio dostosowując jego współrzędne.
+**Pytanie 1: Jak dodać wiele plików audio do jednego slajdu?**  
+Dzwonić `AddAudioFrameEmbedded` dla każdego pliku audio, który chcesz osadzić, odpowiednio dostosowując jego współrzędne.
 
-**Pytanie 2:** Czy mogę używać różnych formatów audio w Aspose.Slides .NET?
-- Tak, Aspose.Slides obsługuje różne formaty audio. Zapewnij zgodność, sprawdzając dokumentację.
+**Pytanie 2: Czy mogę używać różnych formatów audio w Aspose.Slides .NET?**  
+Tak, Aspose.Slides obsługuje różne formaty audio. Zapewnij zgodność, sprawdzając dokumentację.
 
-**Pytanie 3:** Co zrobić, jeśli prezentacja ulegnie awarii podczas odtwarzania dźwięku?
-- Sprawdź, czy ustawienia odtwarzacza multimedialnego w Twoim systemie są zgodne i czy dostępne są wystarczające zasoby.
+**Pytanie 3: Co zrobić, jeśli prezentacja ulegnie awarii podczas odtwarzania dźwięku?**  
+Sprawdź, czy ustawienia odtwarzacza multimedialnego w Twoim systemie są zgodne i czy dostępne są wystarczające zasoby.
 
-**Pytanie 4:** Jak zaktualizować istniejącą klatkę audio na slajdzie?
-- Uzyskaj dostęp do konkretnego `IAudioFrame` obiekt w kolekcji slajdów, a następnie dostosuj jego właściwości według potrzeb.
+**Pytanie 4: Jak zaktualizować istniejącą klatkę audio na slajdzie?**  
+Uzyskaj dostęp do konkretnego `IAudioFrame` obiekt w kolekcji slajdów, a następnie dostosuj jego właściwości według potrzeb.
 
-**Pytanie 5:** Czy Aspose.Slides poradzi sobie z dużymi prezentacjami z wieloma elementami multimedialnymi?
-- Tak, ale aby uzyskać optymalną funkcjonalność, należy wziąć pod uwagę wskazówki dotyczące wydajności i zarządzania zasobami.
+**Pytanie 5: Czy Aspose.Slides poradzi sobie z dużymi prezentacjami z wieloma elementami multimedialnymi?**  
+Tak, ale aby uzyskać optymalną funkcjonalność, należy wziąć pod uwagę wskazówki dotyczące wydajności i zarządzania zasobami.
 
 ## Zasoby
 

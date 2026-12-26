@@ -133,20 +133,20 @@ Come passaggio successivo, esplora le funzionalità più avanzate di Aspose.Slid
 
 ## Sezione FAQ
 
-**1. Come gestisco le eccezioni durante la creazione delle directory?**
-- Utilizzo `try-catch` blocchi attorno al codice di creazione della directory per gestire potenziali eccezioni, come accessi non autorizzati o problemi di percorso.
+**1. Come gestisco le eccezioni durante la creazione delle directory?**  
+Utilizzo `try-catch` blocchi attorno al codice di creazione della directory per gestire potenziali eccezioni, come accessi non autorizzati o problemi di percorso.
 
-**2. Aspose.Slides può creare file PowerPoint al volo in un'applicazione web?**
-- Sì, è possibile integrando Aspose.Slides con le applicazioni ASP.NET, consentendo la generazione dinamica di file in base agli input dell'utente.
+**2. Aspose.Slides può creare file PowerPoint al volo in un'applicazione web?**  
+Sì, è possibile integrando Aspose.Slides con le applicazioni ASP.NET, consentendo la generazione dinamica di file in base agli input dell'utente.
 
-**3. Esiste un limite al numero di diapositive a cui posso aggiungere forme utilizzando questo metodo?**
-- Il limite principale è la memoria di sistema; tuttavia, Aspose.Slides gestisce le risorse in modo efficiente, quindi dovresti riuscire a gestire presentazioni di grandi dimensioni con le opportune pratiche di codifica.
+**3. Esiste un limite al numero di diapositive a cui posso aggiungere forme utilizzando questo metodo?**  
+Il limite principale è la memoria di sistema; tuttavia, Aspose.Slides gestisce le risorse in modo efficiente, quindi dovresti riuscire a gestire presentazioni di grandi dimensioni con le opportune pratiche di codifica.
 
-**4. Come posso personalizzare l'aspetto delle forme aggiunte?**
-- Utilizzare metodi come `FillFormat` E `LineFormat` sugli oggetti forma per regolare colori, bordi e altro ancora.
+**4. Come posso personalizzare l'aspetto delle forme aggiunte?**  
+Utilizzare metodi come `FillFormat` E `LineFormat` sugli oggetti forma per regolare colori, bordi e altro ancora.
 
-**5. Quali altre forme posso aggiungere utilizzando Aspose.Slides?**
-- Oltre alle ellissi, puoi aggiungere rettangoli, linee, caselle di testo, immagini e varie forme predefinite o personalizzate.
+**5. Quali altre forme posso aggiungere utilizzando Aspose.Slides?**  
+Oltre alle ellissi, puoi aggiungere rettangoli, linee, caselle di testo, immagini e varie forme predefinite o personalizzate.
 
 ## Risorse
 

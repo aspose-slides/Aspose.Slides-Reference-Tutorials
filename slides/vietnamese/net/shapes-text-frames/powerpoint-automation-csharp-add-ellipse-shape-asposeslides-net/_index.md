@@ -133,20 +133,20 @@ Bước tiếp theo, hãy khám phá các tính năng nâng cao hơn của Aspos
 
 ## Phần Câu hỏi thường gặp
 
-**1. Tôi phải xử lý ngoại lệ như thế nào khi tạo thư mục?**
-- Sử dụng `try-catch` chặn mã tạo thư mục của bạn để quản lý các trường hợp ngoại lệ tiềm ẩn như truy cập trái phép hoặc sự cố đường dẫn.
+**1. Tôi phải xử lý ngoại lệ như thế nào khi tạo thư mục?**  
+Sử dụng `try-catch` chặn mã tạo thư mục của bạn để quản lý các trường hợp ngoại lệ tiềm ẩn như truy cập trái phép hoặc sự cố đường dẫn.
 
-**2. Aspose.Slides có thể tạo tệp PowerPoint ngay trên ứng dụng web không?**
-- Có, điều này có thể thực hiện được bằng cách tích hợp Aspose.Slides với các ứng dụng ASP.NET, cho phép tạo tệp động dựa trên thông tin đầu vào của người dùng.
+**2. Aspose.Slides có thể tạo tệp PowerPoint ngay trên ứng dụng web không?**  
+Có, điều này có thể thực hiện được bằng cách tích hợp Aspose.Slides với các ứng dụng ASP.NET, cho phép tạo tệp động dựa trên thông tin đầu vào của người dùng.
 
-**3. Có giới hạn số lượng slide mà tôi có thể thêm hình dạng bằng phương pháp này không?**
-- Hạn chế chính là bộ nhớ hệ thống của bạn; tuy nhiên, Aspose.Slides quản lý tài nguyên hiệu quả, do đó bạn có thể xử lý các bài thuyết trình lớn với các phương pháp mã hóa phù hợp.
+**3. Có giới hạn số lượng slide mà tôi có thể thêm hình dạng bằng phương pháp này không?**  
+Hạn chế chính là bộ nhớ hệ thống của bạn; tuy nhiên, Aspose.Slides quản lý tài nguyên hiệu quả, do đó bạn có thể xử lý các bài thuyết trình lớn với các phương pháp mã hóa phù hợp.
 
-**4. Làm thế nào để tùy chỉnh giao diện của hình dạng được thêm vào?**
-- Sử dụng các phương pháp như `FillFormat` Và `LineFormat` trên các đối tượng hình dạng để điều chỉnh màu sắc, đường viền và nhiều thứ khác.
+**4. Làm thế nào để tùy chỉnh giao diện của hình dạng được thêm vào?**  
+Sử dụng các phương pháp như `FillFormat` Và `LineFormat` trên các đối tượng hình dạng để điều chỉnh màu sắc, đường viền và nhiều thứ khác.
 
-**5. Tôi có thể thêm những hình dạng nào khác bằng Aspose.Slides?**
-- Ngoài hình elip, bạn có thể thêm hình chữ nhật, đường thẳng, hộp văn bản, hình ảnh và nhiều hình dạng tùy chỉnh hoặc được xác định trước.
+**5. Tôi có thể thêm những hình dạng nào khác bằng Aspose.Slides?**  
+Ngoài hình elip, bạn có thể thêm hình chữ nhật, đường thẳng, hộp văn bản, hình ảnh và nhiều hình dạng tùy chỉnh hoặc được xác định trước.
 
 ## Tài nguyên
 

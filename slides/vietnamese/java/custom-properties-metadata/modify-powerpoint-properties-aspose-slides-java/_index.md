@@ -172,20 +172,20 @@ Hãy thực hiện bước tiếp theo bằng cách thử những kỹ thuật n
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sửa đổi thuộc tính của tệp PPT được tạo trong PowerPoint 2010 không?**
-- **MỘT**: Có, Aspose.Slides hỗ trợ nhiều định dạng tệp từ nhiều phiên bản PowerPoint khác nhau.
+**Câu hỏi 1: Tôi có thể sửa đổi thuộc tính của tệp PPT được tạo trong PowerPoint 2010 không?**  
+**MỘT**: Có, Aspose.Slides hỗ trợ nhiều định dạng tệp từ nhiều phiên bản PowerPoint khác nhau.
 
-**Câu hỏi 2: Nếu bài thuyết trình của tôi được bảo vệ bằng mật khẩu thì sao?**
-- **MỘT**:Bạn sẽ cần mở khóa bản trình bày bằng chức năng tích hợp của Aspose.Slides để xử lý bảo vệ bằng mật khẩu.
+**Câu hỏi 2: Nếu bài thuyết trình của tôi được bảo vệ bằng mật khẩu thì sao?**  
+**MỘT**:Bạn sẽ cần mở khóa bản trình bày bằng chức năng tích hợp của Aspose.Slides để xử lý bảo vệ bằng mật khẩu.
 
-**Câu hỏi 3: Làm thế nào tôi có thể cập nhật siêu dữ liệu mà không cần mở bản trình bày?**
-- **MỘT**:Trong khi một số thuộc tính yêu cầu tải, những thuộc tính khác có thể được cập nhật trực tiếp từ luồng tệp bằng các phương thức Aspose cụ thể.
+**Câu hỏi 3: Làm thế nào tôi có thể cập nhật siêu dữ liệu mà không cần mở bản trình bày?**  
+**MỘT**:Trong khi một số thuộc tính yêu cầu tải, những thuộc tính khác có thể được cập nhật trực tiếp từ luồng tệp bằng các phương thức Aspose cụ thể.
 
-**Câu hỏi 4: Có giới hạn số lượng bất động sản tôi có thể thay đổi cùng một lúc không?**
-- **MỘT**: Không có giới hạn thực tế; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước của bản trình bày.
+**Câu hỏi 4: Có giới hạn số lượng bất động sản tôi có thể thay đổi cùng một lúc không?**  
+**MỘT**: Không có giới hạn thực tế; tuy nhiên, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và kích thước của bản trình bày.
 
-**Câu hỏi 5: Aspose.Slides có thể hoạt động với các bài thuyết trình được lưu trữ trên đám mây không?**
-- **MỘT**: Có, bạn có thể tích hợp Aspose.Slides với các dịch vụ đám mây bằng API của họ để quản lý bài thuyết trình trực tiếp từ đám mây.
+**Câu hỏi 5: Aspose.Slides có thể hoạt động với các bài thuyết trình được lưu trữ trên đám mây không?**  
+**MỘT**: Có, bạn có thể tích hợp Aspose.Slides với các dịch vụ đám mây bằng API của họ để quản lý bài thuyết trình trực tiếp từ đám mây.
 
 ## Tài nguyên
 

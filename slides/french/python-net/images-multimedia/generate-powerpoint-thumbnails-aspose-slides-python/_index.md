@@ -115,20 +115,21 @@ Dans ce tutoriel, nous avons découvert comment utiliser Aspose.Slides pour Pyth
 Les prochaines étapes pourraient inclure l'exploration de fonctionnalités plus avancées d'Aspose.Slides ou leur intégration dans une application plus vaste. Nous vous encourageons à expérimenter les fonctionnalités de la bibliothèque !
 
 ## Section FAQ
-**Q1 : Puis-je générer des miniatures pour toutes les diapositives d’une présentation ?**
-- Oui, boucle à travers `pres.slides` et appliquez le même processus pour chaque diapositive.
 
-**Q2 : Comment gérer des présentations volumineuses sans manquer de mémoire ?**
-- Traitez les diapositives une par une et libérez explicitement les ressources une fois terminé.
+**Q1: Puis-je générer des miniatures pour toutes les diapositives d’une présentation ?**  
+Oui, boucle à travers `pres.slides` et appliquez le même processus pour chaque diapositive.
 
-**Q3 : Est-il possible de personnaliser les dimensions des vignettes ?**
-- Absolument ! Modifiez les paramètres dans `get_image()` pour définir la taille souhaitée.
+**Q2: Comment gérer des présentations volumineuses sans manquer de mémoire ?**  
+Traitez les diapositives une par une et libérez explicitement les ressources une fois terminé.
 
-**Q4 : Les miniatures peuvent-elles être générées à partir de fichiers protégés par mot de passe ?**
-- Oui, fournissez le mot de passe lors du chargement de la présentation en utilisant `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**Q3: Est-il possible de personnaliser les dimensions des vignettes ?**  
+Absolument ! Modifiez les paramètres dans `get_image()` pour définir la taille souhaitée.
 
-**Q5 : Existe-t-il des limitations concernant les formats d’image pour l’enregistrement des miniatures ?**
-- Bien que JPEG soit couramment utilisé, vous pouvez explorer d'autres formats comme PNG en modifiant le paramètre de méthode.
+**Q4: Les miniatures peuvent-elles être générées à partir de fichiers protégés par mot de passe ?**  
+Oui, fournissez le mot de passe lors du chargement de la présentation en utilisant `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**Q5: Existe-t-il des limitations concernant les formats d’image pour l’enregistrement des miniatures ?**  
+Bien que JPEG soit couramment utilisé, vous pouvez explorer d'autres formats comme PNG en modifiant le paramètre de méthode.
 
 ## Ressources
 Pour une exploration et un soutien plus approfondis :

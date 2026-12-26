@@ -114,20 +114,20 @@ Redo att prova det? Utforska resurserna nedan eller experimentera med olika pres
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag presentationer utan 3D-former?**
-- **En**Kontrollera formtyper innan du använder deras egenskaper; alla former har inte 3D-format.
+**F1: Hur hanterar jag presentationer utan 3D-former?**  
+**En**Kontrollera formtyper innan du använder deras egenskaper; alla former har inte 3D-format.
 
-**F2: Kan jag ändra kamerainställningar programmatiskt?**
-- **En**Ja, du kan ställa in nya värden med hjälp av `set_field` metoder som finns tillgängliga på `three_d_format` objekt.
+**F2: Kan jag ändra kamerainställningar programmatiskt?**  
+**En**Ja, du kan ställa in nya värden med hjälp av `set_field` metoder som finns tillgängliga på `three_d_format` objekt.
 
-**F3: Är Aspose.Slides för Python kompatibelt med andra programmeringsspråk?**
-- **En**Även om den här handledningen fokuserar på Python, är Aspose.Slides även tillgänglig för .NET- och Java-miljöer.
+**F3: Är Aspose.Slides för Python kompatibelt med andra programmeringsspråk?**  
+**En**Även om den här handledningen fokuserar på Python, är Aspose.Slides även tillgänglig för .NET- och Java-miljöer.
 
-**F4: Vad händer om jag stöter på ett licensfel under installationen?**
-- **En**Se till att din testversion eller tillfälliga licensfil är korrekt placerad i arbetskatalogen och laddad i ditt skript.
+**F4: Vad händer om jag stöter på ett licensfel under installationen?**  
+**En**Se till att din testversion eller tillfälliga licensfil är korrekt placerad i arbetskatalogen och laddad i ditt skript.
 
-**F5: Finns det begränsningar för åtkomst till kameraegenskaper?**
-- **En**Det är enkelt att komma åt dessa egenskaper, men se till att du hanterar undantag när former inte har 3D-konfigurationer.
+**F5: Finns det begränsningar för åtkomst till kameraegenskaper?**  
+**En**Det är enkelt att komma åt dessa egenskaper, men se till att du hanterar undantag när former inte har 3D-konfigurationer.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/slides/python-net/)

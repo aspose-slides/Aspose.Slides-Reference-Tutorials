@@ -145,20 +145,20 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng khác
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể hiển thị slide ở định dạng khác ngoài PNG không?**
-- Có, bạn có thể sử dụng nhiều định dạng hình ảnh khác nhau như JPEG hoặc BMP bằng cách sử dụng `ImageFormat` lớp học.
+**Câu hỏi 1: Tôi có thể hiển thị slide ở định dạng khác ngoài PNG không?**  
+Có, bạn có thể sử dụng nhiều định dạng hình ảnh khác nhau như JPEG hoặc BMP bằng cách sử dụng `ImageFormat` lớp học.
 
-**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
-- Tối ưu hóa bằng cách chỉ hiển thị các slide cần thiết và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
+**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Tối ưu hóa bằng cách chỉ hiển thị các slide cần thiết và quản lý việc sử dụng bộ nhớ một cách cẩn thận.
 
-**Câu hỏi 3: Tôi có thể nhúng phông chữ tùy chỉnh vào bài thuyết trình của mình không?**
-- Hoàn toàn. Aspose.Slides cho phép bạn thêm phông chữ nhúng mới bằng cách sử dụng `AddEmbeddedFont()` phương pháp.
+**Câu hỏi 3: Tôi có thể nhúng phông chữ tùy chỉnh vào bài thuyết trình của mình không?**  
+Hoàn toàn. Aspose.Slides cho phép bạn thêm phông chữ nhúng mới bằng cách sử dụng `AddEmbeddedFont()` phương pháp.
 
-**Câu hỏi 4: Tôi phải làm gì nếu hệ thống của tôi không có phông chữ?**
-- Sử dụng chức năng của Aspose.Slides để nhúng và quản lý phông chữ trực tiếp trong bài thuyết trình của bạn.
+**Câu hỏi 4: Tôi phải làm gì nếu hệ thống của tôi không có phông chữ?**  
+Sử dụng chức năng của Aspose.Slides để nhúng và quản lý phông chữ trực tiếp trong bài thuyết trình của bạn.
 
-**Câu hỏi 5: Giấy phép dùng thử miễn phí có thời hạn bao lâu?**
-- Giấy phép tạm thời thường cung cấp quyền truy cập đầy đủ trong 30 ngày, cho bạn đủ thời gian để đánh giá sản phẩm.
+**Câu hỏi 5: Giấy phép dùng thử miễn phí có thời hạn bao lâu?**  
+Giấy phép tạm thời thường cung cấp quyền truy cập đầy đủ trong 30 ngày, cho bạn đủ thời gian để đánh giá sản phẩm.
 
 ## Tài nguyên
 Khám phá thêm về Aspose.Slides:

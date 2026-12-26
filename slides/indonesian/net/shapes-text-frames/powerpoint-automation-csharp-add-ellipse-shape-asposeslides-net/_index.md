@@ -133,20 +133,20 @@ Sebagai langkah berikutnya, jelajahi fitur Aspose.Slides yang lebih canggih deng
 
 ## Bagian FAQ
 
-**1. Bagaimana cara menangani pengecualian saat membuat direktori?**
-- Menggunakan `try-catch` blok di sekitar kode pembuatan direktori Anda untuk mengelola potensi pengecualian seperti akses tidak sah atau masalah jalur.
+**1. Bagaimana cara menangani pengecualian saat membuat direktori?**  
+Menggunakan `try-catch` blok di sekitar kode pembuatan direktori Anda untuk mengelola potensi pengecualian seperti akses tidak sah atau masalah jalur.
 
-**2. Bisakah Aspose.Slides membuat file PowerPoint dengan cepat di aplikasi web?**
-- Ya, hal itu dimungkinkan dengan mengintegrasikan Aspose.Slides dengan aplikasi ASP.NET, yang memungkinkan pembuatan file dinamis berdasarkan masukan pengguna.
+**2. Bisakah Aspose.Slides membuat file PowerPoint dengan cepat di aplikasi web?**  
+Ya, hal itu dimungkinkan dengan mengintegrasikan Aspose.Slides dengan aplikasi ASP.NET, yang memungkinkan pembuatan file dinamis berdasarkan masukan pengguna.
 
-**3. Apakah ada batasan jumlah slide yang dapat saya tambahkan bentuk menggunakan metode ini?**
-- Keterbatasan utamanya adalah memori sistem Anda; namun, Aspose.Slides mengelola sumber daya secara efisien, jadi Anda seharusnya dapat menangani presentasi besar dengan praktik pengkodean yang tepat.
+**3. Apakah ada batasan jumlah slide yang dapat saya tambahkan bentuk menggunakan metode ini?**  
+Keterbatasan utamanya adalah memori sistem Anda; namun, Aspose.Slides mengelola sumber daya secara efisien, jadi Anda seharusnya dapat menangani presentasi besar dengan praktik pengkodean yang tepat.
 
-**4. Bagaimana cara menyesuaikan tampilan bentuk yang ditambahkan?**
-- Gunakan metode seperti `FillFormat` Dan `LineFormat` pada objek bentuk untuk menyesuaikan warna, batas, dan banyak lagi.
+**4. Bagaimana cara menyesuaikan tampilan bentuk yang ditambahkan?**  
+Gunakan metode seperti `FillFormat` Dan `LineFormat` pada objek bentuk untuk menyesuaikan warna, batas, dan banyak lagi.
 
-**5. Bentuk apa lagi yang dapat saya tambahkan menggunakan Aspose.Slides?**
-- Selain elips, Anda dapat menambahkan persegi panjang, garis, kotak teks, gambar, dan berbagai bentuk yang telah ditentukan sebelumnya atau khusus.
+**5. Bentuk apa lagi yang dapat saya tambahkan menggunakan Aspose.Slides?**  
+Selain elips, Anda dapat menambahkan persegi panjang, garis, kotak teks, gambar, dan berbagai bentuk yang telah ditentukan sebelumnya atau khusus.
 
 ## Sumber daya
 

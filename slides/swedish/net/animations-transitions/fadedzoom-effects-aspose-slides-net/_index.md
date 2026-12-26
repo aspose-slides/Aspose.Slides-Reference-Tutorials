@@ -152,20 +152,21 @@ För att säkerställa optimal prestanda:
 Genom att följa den här guiden har du lärt dig hur du förbättrar dina PowerPoint-presentationer med hjälp av FadedZoom-effekten med Aspose.Slides för .NET. Dessa tekniker kan omvandla statiska bilder till dynamiska berättarverktyg och effektivt fånga publikens uppmärksamhet. För att utforska Aspose.Slides funktioner ytterligare, överväg att fördjupa dig i dess dokumentation och experimentera med olika animationseffekter.
 
 ## FAQ-sektion
-**F1: Kan jag använda flera animationer på en enda form?**
-- Ja, du kan lägga till flera effekter i sekvensen genom att anropa `AddEffect` upprepade gånger för olika animationer.
 
-**F2: Hur utlöser jag animationer automatiskt istället för vid klick?**
-- Ändra `EffectTriggerType.OnClick` till en annan triggertyp som `AfterPrevious` eller `WithPrevious`.
+**F1: Kan jag använda flera animationer på en enda form?**  
+Ja, du kan lägga till flera effekter i sekvensen genom att anropa `AddEffect` upprepade gånger för olika animationer.
 
-**F3: Vad händer om min presentationsfil är stor?**
-- Stora filer kan påverka prestandan; överväg att optimera användningen av innehåll och effekter.
+**F2: Hur utlöser jag animationer automatiskt istället för vid klick?**  
+Ändra `EffectTriggerType.OnClick` till en annan triggertyp som `AfterPrevious` eller `WithPrevious`.
 
-**F4: Är dessa animationer kompatibla med alla PowerPoint-versioner?**
-- Aspose.Slides strävar efter kompatibilitet mellan större PowerPoint-versioner, men testa alltid ditt specifika användningsfall.
+**F3: Vad händer om min presentationsfil är stor?**  
+Stora filer kan påverka prestandan; överväg att optimera användningen av innehåll och effekter.
 
-**F5: Hur kan jag få support om jag stöter på problem?**
-- Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp från samhällsmedlemmar och experter.
+**F4: Är dessa animationer kompatibla med alla PowerPoint-versioner?**  
+Aspose.Slides strävar efter kompatibilitet mellan större PowerPoint-versioner, men testa alltid ditt specifika användningsfall.
+
+**F5: Hur kan jag få support om jag stöter på problem?**  
+Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp från samhällsmedlemmar och experter.
 
 ## Resurser
 För att ytterligare förbättra dina färdigheter med Aspose.Slides, utforska dessa resurser:

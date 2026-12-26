@@ -171,20 +171,20 @@ Anda telah mempelajari cara membuat poin-poin bertingkat dalam presentasi menggu
 
 ## Bagian FAQ
 
-**Q1: Berapa jumlah maksimum level peluru yang didukung?**
-- Aspose.Slides memperbolehkan beberapa level bersarang; namun, kejelasan visual seharusnya menjadi panduan berapa banyak yang Anda gunakan dalam praktik.
+**Q1: Berapa jumlah maksimum level peluru yang didukung?**  
+Aspose.Slides memperbolehkan beberapa level bersarang; namun, kejelasan visual seharusnya menjadi panduan berapa banyak yang Anda gunakan dalam praktik.
 
-**Q2: Dapatkah saya menyesuaikan warna dan bentuk peluru?**
-- Ya, Anda dapat mengatur warna dan bentuk poin menggunakan berbagai properti yang tersedia di Aspose.Slides.
+**Q2: Dapatkah saya menyesuaikan warna dan bentuk peluru?**  
+Ya, Anda dapat mengatur warna dan bentuk poin menggunakan berbagai properti yang tersedia di Aspose.Slides.
 
-**Q3: Bagaimana cara menangani presentasi besar secara efisien?**
-- Gunakan praktik yang menghemat memori seperti membersihkan sumber daya yang tidak digunakan dan menyusun kode untuk meminimalkan penggunaan sumber daya.
+**Q3: Bagaimana cara menangani presentasi besar secara efisien?**  
+Gunakan praktik yang menghemat memori seperti membersihkan sumber daya yang tidak digunakan dan menyusun kode untuk meminimalkan penggunaan sumber daya.
 
-**Q4: Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan pustaka Python lainnya?**
-- Ya, Anda dapat menggabungkannya dengan pustaka seperti Pandas untuk pembuatan slide berbasis data atau Matplotlib untuk visualisasi.
+**Q4: Apakah mungkin untuk mengintegrasikan Aspose.Slides dengan pustaka Python lainnya?**  
+Ya, Anda dapat menggabungkannya dengan pustaka seperti Pandas untuk pembuatan slide berbasis data atau Matplotlib untuk visualisasi.
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh fitur lanjutan di Aspose.Slides?**
-- Periksa [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) dan menjelajahi forum komunitas untuk mendapatkan wawasan dari pengguna lain.
+**Q5: Di mana saya dapat menemukan lebih banyak contoh fitur lanjutan di Aspose.Slides?**  
+Periksa [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/) dan menjelajahi forum komunitas untuk mendapatkan wawasan dari pengguna lain.
 
 ## Sumber daya
 

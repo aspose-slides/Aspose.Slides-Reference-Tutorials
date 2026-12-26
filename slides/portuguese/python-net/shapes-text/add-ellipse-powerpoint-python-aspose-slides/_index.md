@@ -106,20 +106,21 @@ Neste tutorial, você aprendeu a usar o Aspose.Slides para Python de forma efica
 Experimente o Aspose.Slides integrando-o aos seus projetos e explorando seu abrangente conjunto de recursos.
 
 ## Seção de perguntas frequentes (H2)
-**T1: Como instalo o Aspose.Slides para Python?**
-- Usar pip: `pip install aspose.slides`.
 
-**P2: Posso adicionar outras formas além de elipses?**
-- Sim, o Aspose.Slides suporta várias formas, como retângulos e linhas.
+**Como instalo o Aspose.Slides para Python?**  
+Usar pip: `pip install aspose.slides`.
 
-**P3: E se minha licença não estiver funcionando corretamente?**
-- Verifique novamente o caminho do arquivo em seu script. Visite o [fórum de suporte](https://forum.aspose.com/c/slides/11) para assistência.
+**Posso adicionar outras formas além de elipses?**  
+Sim, o Aspose.Slides suporta várias formas, como retângulos e linhas.
 
-**T4: Como posso salvar apresentações em formatos diferentes?**
-- Usar `pres.save` com apropriado `SaveFormat`, como PDF ou XPS.
+**E se minha licença não estiver funcionando corretamente?**  
+Verifique novamente o caminho do arquivo em seu script. Visite o [fórum de suporte](https://forum.aspose.com/c/slides/11) para assistência.
 
-**P5: Há alguma limitação ao usar o teste gratuito?**
-- teste gratuito inclui marca d'água nos slides. Para funcionalidade completa, considere adquirir uma licença temporária.
+**Como posso salvar apresentações em formatos diferentes?**  
+Usar `pres.save` com apropriado `SaveFormat`, como PDF ou XPS.
+
+**Há alguma limitação ao usar o teste gratuito?**  
+teste gratuito inclui marca d'água nos slides. Para funcionalidade completa, considere adquirir uma licença temporária.
 
 ## Recursos
 Para se aprofundar no Aspose.Slides para Python:

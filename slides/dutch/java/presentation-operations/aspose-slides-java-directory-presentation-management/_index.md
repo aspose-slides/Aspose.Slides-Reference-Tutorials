@@ -149,20 +149,20 @@ Je hebt nu geleerd hoe je efficiënt mappen kunt beheren en dynamische presentat
 
 ## FAQ-sectie
 
-**V1: Kan ik Aspose.Slides gebruiken met andere Java-frameworks?**
-- Ja, het integreert goed met Spring Boot-, Maven- en Gradle-projecten.
+**V1: Kan ik Aspose.Slides gebruiken met andere Java-frameworks?**  
+Ja, het integreert goed met Spring Boot-, Maven- en Gradle-projecten.
 
-**V2: Hoe kan ik grote presentaties op een geheugenefficiënte manier verwerken?**
-- Gebruik de streaming-API's van Aspose om grote bestanden te verwerken zonder dat ze volledig in het geheugen worden geladen.
+**V2: Hoe kan ik grote presentaties op een geheugenefficiënte manier verwerken?**  
+Gebruik de streaming-API's van Aspose om grote bestanden te verwerken zonder dat ze volledig in het geheugen worden geladen.
 
-**V3: Wat zijn de licentiekosten voor het gebruik van Aspose.Slides?**
-- Prijzen variëren afhankelijk van het gebruik; bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor meer informatie.
+**V3: Wat zijn de licentiekosten voor het gebruik van Aspose.Slides?**  
+Prijzen variëren afhankelijk van het gebruik; bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor meer informatie.
 
-**V4: Wordt er ondersteuning geboden voor andere bestandsformaten dan PPTX?**
-- Ja, Aspose.Slides ondersteunt meerdere formaten, zoals PDF, XPS en meer.
+**V4: Wordt er ondersteuning geboden voor andere bestandsformaten dan PPTX?**  
+Ja, Aspose.Slides ondersteunt meerdere formaten, zoals PDF, XPS en meer.
 
-**V5: Hoe kan ik een bestaande dia in een presentatie wijzigen?**
-- Gebruik de `getSlides()` methode om toegang te krijgen tot dia's en indien nodig wijzigingen aan te brengen.
+**V5: Hoe kan ik een bestaande dia in een presentatie wijzigen?**  
+Gebruik de `getSlides()` methode om toegang te krijgen tot dia's en indien nodig wijzigingen aan te brengen.
 
 ## Bronnen
 

@@ -150,20 +150,21 @@ W tym samouczku przyjrzeliśmy się, jak uzyskać dostęp do niestandardowych w�
 Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Slides lub integrację tych możliwości z większymi aplikacjami. Dlaczego nie spróbować wdrożyć tego rozwiązania w swoim kolejnym projekcie?
 
 ## Sekcja FAQ
-**P1: Czym są właściwości niestandardowe w programie PowerPoint?**
-- A1: Właściwości niestandardowe umożliwiają przechowywanie dodatkowych metadanych w prezentacji, które można wykorzystać do różnych zadań automatyzacji i zarządzania danymi.
 
-**P2: Jak zainstalować Aspose.Slides dla Java za pomocą Maven?**
-- A2: Dodaj zależność do swojego `pom.xml` jak pokazano w sekcji konfiguracji tego samouczka.
+**P1: Czym są właściwości niestandardowe w programie PowerPoint?**  
+Właściwości niestandardowe umożliwiają przechowywanie dodatkowych metadanych w prezentacji, które można wykorzystać do różnych zadań automatyzacji i zarządzania danymi.
 
-**P3: Czy mogę modyfikować również właściwości wbudowane?**
-- A3: Tak, możesz uzyskać dostęp i zmienić wbudowane właściwości, takie jak autor lub tytuł, przy użyciu podobnych metod.
+**P2: Jak zainstalować Aspose.Slides dla Java za pomocą Maven?**  
+Dodaj zależność do swojego `pom.xml` jak pokazano w sekcji konfiguracji tego samouczka.
 
-**P4: Co zrobić, jeśli moja prezentacja nie ma żadnych niestandardowych właściwości?**
-- A4: Możesz dodać nowe, ustawiając wartości dla nazw nieistniejących właściwości, co spowoduje ich automatyczne utworzenie.
+**P3: Czy mogę modyfikować również właściwości wbudowane?**  
+Tak, możesz uzyskać dostęp i zmienić wbudowane właściwości, takie jak autor lub tytuł, przy użyciu podobnych metod.
 
-**P5: Czy istnieją ograniczenia co do liczby niestandardowych właściwości, które mogę ustawić?**
-- A5: Chociaż Aspose.Slides obsługuje znaczną liczbę niestandardowych właściwości, należy zawsze pamiętać o efektywnym zarządzaniu zasobami, aby zapobiec problemom z wydajnością.
+**P4: Co zrobić, jeśli moja prezentacja nie ma żadnych niestandardowych właściwości?**  
+Możesz dodać nowe, ustawiając wartości dla nazw nieistniejących właściwości, co spowoduje ich automatyczne utworzenie.
+
+**P5: Czy istnieją ograniczenia co do liczby niestandardowych właściwości, które mogę ustawić?**  
+Chociaż Aspose.Slides obsługuje znaczną liczbę niestandardowych właściwości, należy zawsze pamiętać o efektywnym zarządzaniu zasobami, aby zapobiec problemom z wydajnością.
 
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:

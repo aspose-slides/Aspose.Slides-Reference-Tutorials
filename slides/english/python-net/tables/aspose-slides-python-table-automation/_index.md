@@ -126,20 +126,21 @@ In this tutorial, we explored adding and formatting tables in PowerPoint slides 
 Next steps could include exploring more Aspose.Slides features, such as charts or custom animations, to further enrich your presentations.
 
 ## FAQ Section
-**1. What is Aspose.Slides?**
-- Aspose.Slides for Python is a library enabling PowerPoint presentation creation and manipulation programmatically.
 
-**2. Can I add tables with different styles in one slide?**
-- Yes, create multiple tables on the same slide, each with its style settings.
+**1. What is Aspose.Slides?**  
+Aspose.Slides for Python is a library enabling PowerPoint presentation creation and manipulation programmatically.
 
-**3. How do I handle large presentations efficiently?**
-- Focus on optimizing data loading and consider breaking down complex slides into simpler components.
+**2. Can I add tables with different styles in one slide?**  
+Yes, create multiple tables on the same slide, each with its style settings.
 
-**4. What are common errors when using Aspose.Slides for Python?**
-- Common issues include incorrect path specifications or improper library setup.
+**3. How do I handle large presentations efficiently?**  
+Focus on optimizing data loading and consider breaking down complex slides into simpler components.
 
-**5. Can Aspose.Slides integrate with other Python libraries?**
-- Yes, it can work alongside data processing libraries like Pandas to automate table generation from datasets.
+**4. What are common errors when using Aspose.Slides for Python?**  
+Common issues include incorrect path specifications or improper library setup.
+
+**5. Can Aspose.Slides integrate with other Python libraries?**  
+Yes, it can work alongside data processing libraries like Pandas to automate table generation from datasets.
 
 ## Resources
 - **Documentation:** [Aspose.Slides for Python Documentation](https://reference.aspose.com/slides/python-net/)

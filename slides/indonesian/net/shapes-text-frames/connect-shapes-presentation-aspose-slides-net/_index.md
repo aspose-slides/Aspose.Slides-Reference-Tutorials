@@ -132,20 +132,20 @@ Langkah Berikutnya: Pertimbangkan untuk menjelajahi fitur-fitur lanjutan seperti
 
 ## Bagian FAQ
 
-**Q1: Jenis bentuk apa yang dapat saya hubungkan?**
-- A1: Anda dapat menghubungkan bentuk apa pun yang didukung oleh Aspose.Slides, termasuk bentuk kustom.
+**Q1: Jenis bentuk apa yang dapat saya hubungkan?**  
+Anda dapat menghubungkan bentuk apa pun yang didukung oleh Aspose.Slides, termasuk bentuk kustom.
 
-**Q2: Bagaimana cara memecahkan masalah konektor?**
-- A2: Pastikan konektor terhubung dengan benar ke bentuk awal dan akhir masing-masing. Gunakan `Reroute` metode untuk pencarian jalur otomatis.
+**Q2: Bagaimana cara memecahkan masalah konektor?**  
+Pastikan konektor terhubung dengan benar ke bentuk awal dan akhir masing-masing. Gunakan `Reroute` metode untuk pencarian jalur otomatis.
 
-**Q3: Dapatkah saya mengotomatiskan pembuatan presentasi dengan Aspose.Slides?**
-- A3: Ya, Anda dapat membuat skrip presentasi untuk menghasilkan slide berdasarkan masukan data secara terprogram.
+**Q3: Dapatkah saya mengotomatiskan pembuatan presentasi dengan Aspose.Slides?**  
+Ya, Anda dapat membuat skrip presentasi untuk menghasilkan slide berdasarkan masukan data secara terprogram.
 
-**Q4: Apakah ada dampak kinerja saat menambahkan banyak konektor?**
-- A4: Kinerja dapat menurun jika bentuknya berlebihan atau sambungannya rumit; optimalkan dengan menjaga desain tetap sederhana.
+**Q4: Apakah ada dampak kinerja saat menambahkan banyak konektor?**  
+Kinerja dapat menurun jika bentuknya berlebihan atau sambungannya rumit; optimalkan dengan menjaga desain tetap sederhana.
 
-**Q5: Bagaimana cara memperoleh lisensi sementara untuk akses penuh?**
-- A5: Kunjungi situs web Aspose untuk mengajukan lisensi sementara, yang menyediakan akses lengkap tanpa batasan.
+**Q5: Bagaimana cara memperoleh lisensi sementara untuk akses penuh?**  
+Kunjungi situs web Aspose untuk mengajukan lisensi sementara, yang menyediakan akses lengkap tanpa batasan.
 
 ## Sumber daya
 

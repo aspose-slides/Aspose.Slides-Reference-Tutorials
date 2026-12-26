@@ -143,20 +143,21 @@ Anda telah mempelajari cara membuat presentasi dinamis dengan Aspose.Slides untu
 Untuk mengeksplorasi fitur Aspose.Slides lebih lanjut, pertimbangkan untuk mempelajari dokumentasinya yang luas atau bereksperimen dengan fungsionalitas tambahan seperti animasi dan transisi.
 
 ## Bagian FAQ
-**Q1: Bagaimana cara menginstal Aspose.Slides untuk Python?**
-- **A**: Menggunakan `pip install aspose.slides` di terminal Anda.
 
-**Q2: Dapatkah saya menggunakan pustaka ini untuk memproses presentasi secara batch?**
-- **A**: Ya, Anda dapat mengotomatiskan tugas di beberapa file menggunakan loop dan fungsi.
+**Q1: Bagaimana cara menginstal Aspose.Slides untuk Python?**  
+**A**: Menggunakan `pip install aspose.slides` di terminal Anda.
 
-**Q3: Apa saja fitur utama Aspose.Slides Python?**
-- **A**: Latar belakang slide yang dapat disesuaikan, pengaturan bagian, bingkai zoom ringkasan, dan banyak lagi.
+**Q2: Dapatkah saya menggunakan pustaka ini untuk memproses presentasi secara batch?**  
+**A**: Ya, Anda dapat mengotomatiskan tugas di beberapa file menggunakan loop dan fungsi.
 
-**Q4: Apakah ada biaya untuk menggunakan Aspose.Slides?**
-- **A**: Anda dapat mencobanya secara gratis dengan lisensi sementara. Pembelian bersifat opsional berdasarkan kebutuhan Anda.
+**Q3: Apa saja fitur utama Aspose.Slides Python?**  
+**A**: Latar belakang slide yang dapat disesuaikan, pengaturan bagian, bingkai zoom ringkasan, dan banyak lagi.
 
-**Q5: Bagaimana cara mengajukan permohonan lisensi sementara?**
-- **A**:Kunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
+**Q4: Apakah ada biaya untuk menggunakan Aspose.Slides?**  
+**A**: Anda dapat mencobanya secara gratis dengan lisensi sementara. Pembelian bersifat opsional berdasarkan kebutuhan Anda.
+
+**Q5: Bagaimana cara mengajukan permohonan lisensi sementara?**  
+**A**:Kunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu.
 
 ## Sumber daya
 - [Dokumentasi Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

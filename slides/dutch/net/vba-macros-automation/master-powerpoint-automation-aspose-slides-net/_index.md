@@ -139,20 +139,21 @@ In deze tutorial heb je geleerd hoe je presentaties maakt met Aspose.Slides voor
 Probeer deze functies vandaag nog in uw project te implementeren!
 
 ## FAQ-sectie
-**V1: Wat is de minimale versie van het .NET Framework die vereist is voor Aspose.Slides?**
-- A1: Aspose.Slides ondersteunt verschillende versies, maar voor optimale compatibiliteit wordt aanbevolen om .NET Framework 4.6.1 of hoger te gebruiken.
 
-**V2: Kan ik dia's maken met andere vormen dan rechthoeken?**
-- A2: Ja, Aspose.Slides ondersteunt verschillende vormtypen, waaronder cirkels, lijnen en complexere afbeeldingen.
+**V1: Wat is de minimale versie van het .NET Framework die vereist is voor Aspose.Slides?**  
+Aspose.Slides ondersteunt verschillende versies, maar voor optimale compatibiliteit wordt aanbevolen om .NET Framework 4.6.1 of hoger te gebruiken.
 
-**V3: Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**
-- A3: Gebruik try-catch-blokken om uitzonderingen te beheren die kunnen optreden tijdens de opslagbewerking.
+**V2: Kan ik dia's maken met andere vormen dan rechthoeken?**  
+Ja, Aspose.Slides ondersteunt verschillende vormtypen, waaronder cirkels, lijnen en complexere afbeeldingen.
 
-**V4: Is er een manier om meerdere PowerPoint-bestanden batchgewijs te verwerken met Aspose.Slides?**
-- A4: Ja, u kunt over mappen itereren en transformaties toepassen of dia's in bulk genereren.
+**V3: Hoe ga ik om met uitzonderingen bij het opslaan van presentaties?**  
+Gebruik try-catch-blokken om uitzonderingen te beheren die kunnen optreden tijdens de opslagbewerking.
 
-**V5: Wat als ik afbeeldingen aan mijn vormen wil toevoegen?**
-- A5: Je kunt de `PictureFrame` klasse in Aspose.Slides om eenvoudig afbeeldingen in uw vormen in te voegen.
+**V4: Is er een manier om meerdere PowerPoint-bestanden batchgewijs te verwerken met Aspose.Slides?**  
+Ja, u kunt over mappen itereren en transformaties toepassen of dia's in bulk genereren.
+
+**V5: Wat als ik afbeeldingen aan mijn vormen wil toevoegen?**  
+Je kunt de `PictureFrame` klasse in Aspose.Slides om eenvoudig afbeeldingen in uw vormen in te voegen.
 
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)

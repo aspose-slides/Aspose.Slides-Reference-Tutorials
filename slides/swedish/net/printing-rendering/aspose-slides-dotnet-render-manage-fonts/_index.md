@@ -145,20 +145,20 @@ Som nästa steg, överväg att utforska fler funktioner som erbjuds av Aspose.Sl
 
 ## FAQ-sektion
 
-**F1: Kan jag rendera bilder i andra format än PNG?**
-- Ja, du kan använda olika bildformat som JPEG eller BMP med hjälp av `ImageFormat` klass.
+**F1: Kan jag rendera bilder i andra format än PNG?**  
+Ja, du kan använda olika bildformat som JPEG eller BMP med hjälp av `ImageFormat` klass.
 
-**F2: Hur hanterar jag stora presentationer effektivt?**
-- Optimera genom att endast rendera nödvändiga bilder och noggrant hantera minnesanvändningen.
+**F2: Hur hanterar jag stora presentationer effektivt?**  
+Optimera genom att endast rendera nödvändiga bilder och noggrant hantera minnesanvändningen.
 
-**F3: Är det möjligt att bädda in anpassade teckensnitt i min presentation?**
-- Absolut. Aspose.Slides låter dig lägga till nya inbäddade teckensnitt med hjälp av `AddEmbeddedFont()` metod.
+**F3: Är det möjligt att bädda in anpassade teckensnitt i min presentation?**  
+Absolut. Aspose.Slides låter dig lägga till nya inbäddade teckensnitt med hjälp av `AddEmbeddedFont()` metod.
 
-**F4: Vad ska jag göra om ett teckensnitt inte är tillgängligt på mitt system?**
-- Använd Aspose.Slides funktionalitet för att bädda in och hantera teckensnitt direkt i dina presentationer.
+**F4: Vad ska jag göra om ett teckensnitt inte är tillgängligt på mitt system?**  
+Använd Aspose.Slides funktionalitet för att bädda in och hantera teckensnitt direkt i dina presentationer.
 
-**F5: Hur länge gäller den kostnadsfria provlicensen?**
-- Den tillfälliga licensen ger vanligtvis fullständig åtkomst i 30 dagar, vilket ger dig gott om tid att utvärdera produkten.
+**F5: Hur länge gäller den kostnadsfria provlicensen?**  
+Den tillfälliga licensen ger vanligtvis fullständig åtkomst i 30 dagar, vilket ger dig gott om tid att utvärdera produkten.
 
 ## Resurser
 Utforska mer om Aspose.Slides:

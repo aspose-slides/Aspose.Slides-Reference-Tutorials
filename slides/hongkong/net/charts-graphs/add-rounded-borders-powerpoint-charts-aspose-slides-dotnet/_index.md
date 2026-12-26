@@ -147,20 +147,20 @@ using (Presentation presentation = new Presentation())
 
 ## 常見問題部分
 
-**問題 1：圖表使用圓角邊框的主要好處是什麼？**
-- 圓形邊框可以使圖表更具視覺吸引力和專業性。
+**圖表使用圓角邊框的主要好處是什麼？**  
+圓形邊框可以使圖表更具視覺吸引力和專業性。
 
-**問題 2：我需要任何特殊版本的 Aspose.Slides 來實現此功能嗎？**
-- 確保您使用的是 22.x 或更高版本，因為這包括 `HasRoundedCorners` 財產。
+**我需要任何特殊版本的 Aspose.Slides 來實現此功能嗎？**  
+確保您使用的是 22.x 或更高版本，因為這包括 `HasRoundedCorners` 財產。
 
-**問題 3：我可以將圓角邊框套用到 PowerPoint 中的所有圖表類型嗎？**
-- 本教學專門討論簇狀長條圖；但是，類似的方法也可以適用於其他圖表類型。
+**我可以將圓角邊框套用到 PowerPoint 中的所有圖表類型嗎？**  
+本教學專門討論簇狀長條圖；但是，類似的方法也可以適用於其他圖表類型。
 
-**Q4：如何取得 Aspose.Slides 的授權？**
-- 訪問 [購買頁面](https://purchase.aspose.com/buy) 了解許可詳細資訊或開始免費試用以評估功能。
+**如何取得 Aspose.Slides 的授權？**  
+訪問 [購買頁面](https://purchase.aspose.com/buy) 了解許可詳細資訊或開始免費試用以評估功能。
 
-**Q5：在哪裡可以找到更多有關使用 Aspose.Slides 的資源？**
-- 請參閱下面資源部分中連結的官方文件和支援論壇。
+**在哪裡可以找到更多有關使用 Aspose.Slides 的資源？**  
+請參閱下面資源部分中連結的官方文件和支援論壇。
 
 ## 資源
 - **文件**： [Aspose Slides .NET 參考](https://reference.aspose.com/slides/net/)

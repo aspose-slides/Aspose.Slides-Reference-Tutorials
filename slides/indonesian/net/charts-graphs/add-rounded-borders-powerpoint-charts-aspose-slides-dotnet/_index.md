@@ -147,20 +147,20 @@ Siap untuk mencobanya? Terapkan teknik ini pada proyek Anda berikutnya dan lihat
 
 ## Bagian FAQ
 
-**Q1: Apa manfaat utama penggunaan batas bulat untuk grafik?**
-- Batas yang membulat dapat membuat grafik lebih menarik secara visual dan profesional.
+**Q1: Apa manfaat utama penggunaan batas bulat untuk grafik?**  
+Batas yang membulat dapat membuat grafik lebih menarik secara visual dan profesional.
 
-**Q2: Apakah saya memerlukan versi khusus Aspose.Slides untuk mengimplementasikan fitur ini?**
-- Pastikan Anda menggunakan versi 22.x atau yang lebih baru, karena ini termasuk `HasRoundedCorners` milik.
+**Q2: Apakah saya memerlukan versi khusus Aspose.Slides untuk mengimplementasikan fitur ini?**  
+Pastikan Anda menggunakan versi 22.x atau yang lebih baru, karena ini termasuk `HasRoundedCorners` milik.
 
-**Q3: Dapatkah saya menerapkan batas bulat ke semua jenis bagan di PowerPoint?**
-- Tutorial ini secara khusus membahas bagan kolom berkelompok; namun, metode serupa dapat diadaptasi untuk jenis bagan lainnya.
+**Q3: Dapatkah saya menerapkan batas bulat ke semua jenis bagan di PowerPoint?**  
+Tutorial ini secara khusus membahas bagan kolom berkelompok; namun, metode serupa dapat diadaptasi untuk jenis bagan lainnya.
 
-**Q4: Bagaimana cara mendapatkan lisensi untuk Aspose.Slides?**
-- Kunjungi [Halaman Pembelian](https://purchase.aspose.com/buy) untuk rincian lisensi atau mulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
+**Q4: Bagaimana cara mendapatkan lisensi untuk Aspose.Slides?**  
+Kunjungi [Halaman Pembelian](https://purchase.aspose.com/buy) untuk rincian lisensi atau mulai dengan uji coba gratis untuk mengevaluasi fitur-fiturnya.
 
-**Q5: Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**
-- Lihat dokumentasi resmi dan forum dukungan yang tertaut di bagian Sumber Daya di bawah.
+**Q5: Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**  
+Lihat dokumentasi resmi dan forum dukungan yang tertaut di bagian Sumber Daya di bawah.
 
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)

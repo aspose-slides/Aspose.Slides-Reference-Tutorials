@@ -136,20 +136,20 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tại sao phải tắt chữ ghép trong tệp xuất HTML?**
-- **MỘT**: Việc vô hiệu hóa chữ ghép đảm bảo tính nhất quán của văn bản, đặc biệt quan trọng đối với thương hiệu và khả năng truy cập.
+**Câu hỏi 1: Tại sao phải tắt chữ ghép trong tệp xuất HTML?**  
+**MỘT**: Việc vô hiệu hóa chữ ghép đảm bảo tính nhất quán của văn bản, đặc biệt quan trọng đối với thương hiệu và khả năng truy cập.
 
-**Câu hỏi 2: Tôi có thể thay đổi các cài đặt xuất khác bằng Aspose.Slides không?**
-- **MỘT**: Đúng, `HtmlOptions` cung cấp nhiều cấu hình để tùy chỉnh đầu ra của bạn hơn nữa.
+**Câu hỏi 2: Tôi có thể thay đổi các cài đặt xuất khác bằng Aspose.Slides không?**  
+**MỘT**: Đúng, `HtmlOptions` cung cấp nhiều cấu hình để tùy chỉnh đầu ra của bạn hơn nữa.
 
-**Câu hỏi 3: Aspose.Slides có miễn phí sử dụng không?**
-- **MỘT**: Có phiên bản dùng thử để kiểm tra, nhưng cần phải mua giấy phép để có đầy đủ tính năng.
+**Câu hỏi 3: Aspose.Slides có miễn phí sử dụng không?**  
+**MỘT**: Có phiên bản dùng thử để kiểm tra, nhưng cần phải mua giấy phép để có đầy đủ tính năng.
 
-**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi trong quá trình xuất?**
-- **MỘT**: Kiểm tra đường dẫn tệp và đảm bảo bạn đang sử dụng phiên bản thư viện mới nhất. Tham khảo [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
+**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi trong quá trình xuất?**  
+**MỘT**: Kiểm tra đường dẫn tệp và đảm bảo bạn đang sử dụng phiên bản thư viện mới nhất. Tham khảo [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 
-**Câu hỏi 5: Làm thế nào tôi có thể tích hợp Aspose.Slides với các hệ thống khác?**
-- **MỘT**:Sử dụng API để tự động xuất dữ liệu trong nhiều môi trường khác nhau, từ ứng dụng web đến tiện ích máy tính để bàn.
+**Câu hỏi 5: Làm thế nào tôi có thể tích hợp Aspose.Slides với các hệ thống khác?**  
+**MỘT**:Sử dụng API để tự động xuất dữ liệu trong nhiều môi trường khác nhau, từ ứng dụng web đến tiện ích máy tính để bàn.
 
 ## Tài nguyên
 

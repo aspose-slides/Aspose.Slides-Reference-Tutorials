@@ -143,20 +143,20 @@ Sonraki adımlar? Farklı ses ayarlarıyla denemeler yapın ve bu işlevselliği
 
 ## SSS Bölümü
 
-**S1:** Tek bir slayda birden fazla ses dosyası nasıl eklerim?
-- Arama `AddAudioFrameEmbedded` Gömmek istediğiniz her ses dosyası için koordinatlarını buna göre ayarlayın.
+**S1: Tek bir slayda birden fazla ses dosyası nasıl eklerim?**  
+Arama `AddAudioFrameEmbedded` Gömmek istediğiniz her ses dosyası için koordinatlarını buna göre ayarlayın.
 
-**S2:** Aspose.Slides .NET ile farklı ses formatlarını kullanabilir miyim?
-- Evet, Aspose.Slides çeşitli ses formatlarını destekler. Belgeleri kontrol ederek uyumluluğundan emin olun.
+**S2: Aspose.Slides .NET ile farklı ses formatlarını kullanabilir miyim?**  
+Evet, Aspose.Slides çeşitli ses formatlarını destekler. Belgeleri kontrol ederek uyumluluğundan emin olun.
 
-**S3:** Sunumum ses oynatılırken çökerse ne olur?
-- Sisteminizin medya oynatıcısı ayarlarının uyumlu olduğundan ve yeterli kaynakların mevcut olduğundan emin olun.
+**S3: Sunumum ses oynatılırken çökerse ne olur?**  
+Sisteminizin medya oynatıcısı ayarlarının uyumlu olduğundan ve yeterli kaynakların mevcut olduğundan emin olun.
 
-**S4:** Bir slayttaki mevcut ses çerçevesini nasıl güncellerim?
-- Belirli erişim `IAudioFrame` Slayt koleksiyonunuzdaki nesneyi seçin ve ardından özelliklerini gerektiği gibi ayarlayın.
+**S4: Bir slayttaki mevcut ses çerçevesini nasıl güncellerim?**  
+Belirli erişim `IAudioFrame` Slayt koleksiyonunuzdaki nesneyi seçin ve ardından özelliklerini gerektiği gibi ayarlayın.
 
-**S5:** Aspose.Slides çok sayıda multimedya öğesi içeren büyük sunumları yönetebilir mi?
-- Evet, ancak optimum işlevsellik için performans ipuçlarını ve kaynak yönetimini göz önünde bulundurun.
+**S5: Aspose.Slides çok sayıda multimedya öğesi içeren büyük sunumları yönetebilir mi?**  
+Evet, ancak optimum işlevsellik için performans ipuçlarını ve kaynak yönetimini göz önünde bulundurun.
 
 ## Kaynaklar
 

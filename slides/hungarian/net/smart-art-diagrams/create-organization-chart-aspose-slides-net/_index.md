@@ -105,20 +105,21 @@ Most már megtanultad, hogyan hozhatsz létre alapvető szervezeti diagramot az 
 További kutatás céljából érdemes lehet összetettebb SmartArt-elrendezéseket is megvizsgálni, és azokat más rendszerekkel vagy adatbázisokkal integrálni.
 
 ## GYIK szekció
-**1. kérdés: Testreszabhatom a szervezeti diagramom színeit?**
-- Igen, az Aspose.Slides lehetővé teszi a csomópontok stílusának, beleértve a színeket is, testreszabását.
 
-**2. kérdés: Hogyan adhatok hozzá több szintet a szervezeti diagramomhoz?**
-- Programozottan hozzáadhat további csomópontokat és meghatározhat szülő-gyermek kapcsolatokat.
+**1. kérdés: Testreszabhatom a szervezeti diagramom színeit?**  
+Igen, az Aspose.Slides lehetővé teszi a csomópontok stílusának, beleértve a színeket is, testreszabását.
 
-**3. kérdés: Lehetséges a PPTX-től eltérő formátumba exportálni?**
-- Feltétlenül! Fedezz fel különböző `SaveFormat` olyan opciók, mint a PDF vagy a képformátumok.
+**2. kérdés: Hogyan adhatok hozzá több szintet a szervezeti diagramomhoz?**  
+Programozottan hozzáadhat további csomópontokat és meghatározhat szülő-gyermek kapcsolatokat.
 
-**4. kérdés: Mi van, ha a szervezeti felépítésem gyakran változik?**
-- Automatizálja a frissítéseket a HR-rendszerekkel való integrációval a valós idejű adatlekérés érdekében.
+**3. kérdés: Lehetséges a PPTX-től eltérő formátumba exportálni?**  
+Feltétlenül! Fedezz fel különböző `SaveFormat` olyan opciók, mint a PDF vagy a képformátumok.
 
-**5. kérdés: Hogyan oldhatom meg a SmartArt-készítés során fellépő hibákat?**
-- Ellenőrizd az Aspose.Slides-t [dokumentáció](https://reference.aspose.com/slides/net/) és fórumok a hibaelhárítási tippekért.
+**4. kérdés: Mi van, ha a szervezeti felépítésem gyakran változik?**  
+Automatizálja a frissítéseket a HR-rendszerekkel való integrációval a valós idejű adatlekérés érdekében.
+
+**5. kérdés: Hogyan oldhatom meg a SmartArt-készítés során fellépő hibákat?**  
+Ellenőrizd az Aspose.Slides-t [dokumentáció](https://reference.aspose.com/slides/net/) és fórumok a hibaelhárítási tippekért.
 
 ## Erőforrás
 Részletesebb információkért tekintse meg ezeket a forrásokat:

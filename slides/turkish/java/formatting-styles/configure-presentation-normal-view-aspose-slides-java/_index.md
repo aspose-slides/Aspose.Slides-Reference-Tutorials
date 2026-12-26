@@ -152,20 +152,21 @@ Aspose.Slides ile sunumları kullanırken:
 Java sunumları için Aspose.Slides'da Normal Görünüm Durumunu yapılandırmada ustalaştınız, hem estetiği hem de belgelerle kullanıcı etkileşimini geliştirdiniz. Becerilerinizi daha da geliştirmek için slayt geçişleri veya animasyon kontrolleri gibi ek özellikleri keşfedin. Yapılandırmaları belirli proje ihtiyaçlarına göre uyarlamak için denemeler yapmaya başlayın.
 
 ## SSS Bölümü
-**S1: Aspose.Slides için geçici lisansı nasıl ayarlarım?**
-- Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
 
-**S2: Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**
-- Evet, bu kılavuzda özetlendiği gibi kaynak kullanımını optimize ederek daha büyük dosyaları etkili bir şekilde yönetebilirsiniz.
+**S1: Aspose.Slides için geçici lisansı nasıl ayarlarım?**  
+Ziyaret edin [Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/) ve verilen talimatları izleyin.
 
-**S3: Sunum uygulamamda performans darboğazı yaşarsam ne olur?**
-- En son sürümü kullandığınızdan ve Java bellek yönetimi konusunda en iyi uygulamaları takip ettiğinizden emin olun.
+**S2: Aspose.Slides büyük sunumları verimli bir şekilde yönetebilir mi?**  
+Evet, bu kılavuzda özetlendiği gibi kaynak kullanımını optimize ederek daha büyük dosyaları etkili bir şekilde yönetebilirsiniz.
 
-**S4: Aspose.Slides'ı mevcut bir projeye nasıl entegre edebilirim?**
-- Bu kılavuzdaki kurulum adımlarını izleyerek yolları ve yapılandırmaları ortamınıza uyarlayın.
+**S3: Sunum uygulamamda performans darboğazı yaşarsam ne olur?**  
+En son sürümü kullandığınızdan ve Java bellek yönetimi konusunda en iyi uygulamaları takip ettiğinizden emin olun.
 
-**S5: Aspose.Slides ile ilgili sorunların giderilmesine yönelik topluluk desteği var mı?**
-- Evet, ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/slides/11) Hem Aspose personelinden hem de kullanıcılardan yardım için.
+**S4: Aspose.Slides'ı mevcut bir projeye nasıl entegre edebilirim?**  
+Bu kılavuzdaki kurulum adımlarını izleyerek yolları ve yapılandırmaları ortamınıza uyarlayın.
+
+**S5: Aspose.Slides ile ilgili sorunların giderilmesine yönelik topluluk desteği var mı?**  
+Evet, ziyaret edin [Aspose Forumları](https://forum.aspose.com/c/slides/11) Hem Aspose personelinden hem de kullanıcılardan yardım için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehberler [Aspose Belgeleri](https://reference.aspose.com/slides/java/).

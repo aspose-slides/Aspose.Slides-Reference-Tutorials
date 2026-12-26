@@ -140,20 +140,20 @@ Erwägen Sie, andere Funktionen von Aspose.Slides zu erkunden, z. B. das Bearbei
 
 ## FAQ-Bereich
 
-**1. Was ist der Hauptvorteil der Überprüfung des Präsentationsformats ohne Laden?**
-- Es reduziert den Ressourcenverbrauch, da keine ganzen Dateien mehr geladen werden müssen, und arbeitet dadurch schneller und effizienter.
+**1. Was ist der Hauptvorteil der Überprüfung des Präsentationsformats ohne Laden?**  
+Es reduziert den Ressourcenverbrauch, da keine ganzen Dateien mehr geladen werden müssen, und arbeitet dadurch schneller und effizienter.
 
-**2. Kann ich mit Aspose.Slides andere Formate als PPTX überprüfen?**
-- Ja, Aspose.Slides unterstützt mehrere Formate, darunter PPT, PPS, ODP usw.
+**2. Kann ich mit Aspose.Slides andere Formate als PPTX überprüfen?**  
+Ja, Aspose.Slides unterstützt mehrere Formate, darunter PPT, PPS, ODP usw.
 
-**3. Wie gehe ich mit nicht unterstützten Dateiformaten um?**
-- Wenn `GetPresentationInfo` Rücksendungen `LoadFormat.Unknown`, die Datei liegt in einem nicht erkannten Format vor.
+**3. Wie gehe ich mit nicht unterstützten Dateiformaten um?**  
+Wenn `GetPresentationInfo` Rücksendungen `LoadFormat.Unknown`, die Datei liegt in einem nicht erkannten Format vor.
 
-**4. Ist Aspose.Slides .NET mit allen Versionen von .NET Core und Framework kompatibel?**
-- Ja, es werden verschiedene Versionen unterstützt. Überprüfen Sie jedoch immer die Kompatibilität mit den spezifischen Funktionen, die Sie verwenden möchten.
+**4. Ist Aspose.Slides .NET mit allen Versionen von .NET Core und Framework kompatibel?**  
+Ja, es werden verschiedene Versionen unterstützt. Überprüfen Sie jedoch immer die Kompatibilität mit den spezifischen Funktionen, die Sie verwenden möchten.
 
-**5. Kann ich diesen Prozess in einer Webanwendung automatisieren?**
-- Integrieren Sie den Code unbedingt in Ihre serverseitige Logik, um hochgeladene Dateien automatisch zu validieren.
+**5. Kann ich diesen Prozess in einer Webanwendung automatisieren?**  
+Integrieren Sie den Code unbedingt in Ihre serverseitige Logik, um hochgeladene Dateien automatisch zu validieren.
 
 ## Ressourcen
 - **Dokumentation**: Ausführliche API-Referenzen und Anleitungen finden Sie unter [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/).

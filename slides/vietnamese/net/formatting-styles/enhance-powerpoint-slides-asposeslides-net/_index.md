@@ -145,20 +145,20 @@ Sẵn sàng để thử nó? Hãy xem tài liệu tại [Tài liệu Aspose](htt
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides trên hệ thống Linux?**
-- Sử dụng .NET Core, tương thích đa nền tảng. Thực hiện các bước tương tự như trên để thêm gói.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides trên hệ thống Linux?**  
+Sử dụng .NET Core, tương thích đa nền tảng. Thực hiện các bước tương tự như trên để thêm gói.
 
-**Câu hỏi 2: Tôi có thể định dạng các hình dạng khác bằng Aspose.Slides không?**
-- Có, bạn có thể áp dụng định dạng cho nhiều hình dạng khác nhau ngoài khung ảnh bằng phương pháp Aspose.Slides.
+**Câu hỏi 2: Tôi có thể định dạng các hình dạng khác bằng Aspose.Slides không?**  
+Có, bạn có thể áp dụng định dạng cho nhiều hình dạng khác nhau ngoài khung ảnh bằng phương pháp Aspose.Slides.
 
-**Câu hỏi 3: Có cách nào để tự động tạo slide hàng loạt không?**
-- Hoàn toàn có thể. Sử dụng vòng lặp và lập trình xác định thuộc tính cho từng slide để tự động hóa quy trình.
+**Câu hỏi 3: Có cách nào để tự động tạo slide hàng loạt không?**  
+Hoàn toàn có thể. Sử dụng vòng lặp và lập trình xác định thuộc tính cho từng slide để tự động hóa quy trình.
 
-**Câu hỏi 4: Tôi phải làm sao nếu tệp hình ảnh của tôi không tải đúng cách?**
-- Đảm bảo đường dẫn hình ảnh của bạn chính xác và định dạng tệp được PowerPoint hỗ trợ.
+**Câu hỏi 4: Tôi phải làm sao nếu tệp hình ảnh của tôi không tải đúng cách?**  
+Đảm bảo đường dẫn hình ảnh của bạn chính xác và định dạng tệp được PowerPoint hỗ trợ.
 
-**Câu hỏi 5: Tôi có thể áp dụng các góc xoay khác nhau một cách linh hoạt dựa trên nội dung không?**
-- Có, bạn có thể thiết lập logic có điều kiện trong mã của mình để điều chỉnh góc xoay theo các tiêu chí cụ thể.
+**Câu hỏi 5: Tôi có thể áp dụng các góc xoay khác nhau một cách linh hoạt dựa trên nội dung không?**  
+Có, bạn có thể thiết lập logic có điều kiện trong mã của mình để điều chỉnh góc xoay theo các tiêu chí cụ thể.
 
 ## Tài nguyên
 Để tìm hiểu thêm và được hỗ trợ:

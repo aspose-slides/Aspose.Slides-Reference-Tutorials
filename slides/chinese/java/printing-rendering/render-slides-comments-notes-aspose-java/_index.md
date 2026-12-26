@@ -112,16 +112,22 @@ public class Main {
 通过本指南，您学习了如何使用 Aspose.Slides for Java 渲染带有注释和评论的幻灯片。此功能增强了您直接在幻灯片上可视化反馈的能力，从而简化了审阅流程。
 为了进一步探索 Aspose.Slides 的功能，请考虑尝试不同的布局配置或将这些渲染集成到更大的工作流程中。
 ## 常见问题解答部分
-**问题1：什么是 Aspose.Slides for Java？**
-- A1：它是一个库，使您能够使用 Java 以编程方式创建和操作 PowerPoint 演示文稿。
-**问题 2：如何更改幻灯片渲染中注释的颜色？**
-- A2：使用 `notesOptions.setCommentsAreaColor(Color.RED);` 设置您想要的颜色。
-**Q3：我可以一次渲染所有幻灯片吗？**
-- A3：是的，您可以循环遍历每张幻灯片并应用如上所示的类似渲染逻辑。
-**Q4：如果我的评论区域太宽怎么办？**
-- A4：使用调整宽度 `notesOptions.setCommentsAreaWidth(200);` 调整至您喜欢的尺寸。
-**Q5：如何有效地管理大型演示文稿？**
-- A5：确保你处置资源时 `pres.dispose();` 并使用 Java 中高效的数据处理实践。
+
+**什么是 Aspose.Slides for Java？**  
+它是一个库，使您能够使用 Java 以编程方式创建和操作 PowerPoint 演示文稿。
+
+**如何更改幻灯片渲染中注释的颜色？**  
+使用 `notesOptions.setCommentsAreaColor(Color.RED);` 设置您想要的颜色。
+
+**我可以一次渲染所有幻灯片吗？**  
+是的，您可以循环遍历每张幻灯片并应用如上所示的类似渲染逻辑。
+
+**如果我的评论区域太宽怎么办？**  
+使用调整宽度 `notesOptions.setCommentsAreaWidth(200);` 调整至您喜欢的尺寸。
+
+**如何有效地管理大型演示文稿？**  
+确保你处置资源时 `pres.dispose();` 并使用 Java 中高效的数据处理实践。
+
 ## 资源
 - **文档：** 探索更多 [Aspose.Slides for Java 文档](https://reference。aspose.com/slides/java/).
 - **下载：** 获取最新版本 [Aspose.Slides下载](https://releases。aspose.com/slides/java/).

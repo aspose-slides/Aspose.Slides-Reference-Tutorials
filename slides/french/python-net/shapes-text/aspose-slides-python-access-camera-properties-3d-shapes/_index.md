@@ -114,20 +114,20 @@ Prêt à l'essayer ? Explorez les ressources ci-dessous ou testez différents f
 
 ## Section FAQ
 
-**Q1 : Comment gérer les présentations sans formes 3D ?**
-- **UN**: Vérifiez les types de formes avant d’accéder à leurs propriétés ; toutes les formes n’ont pas de formats 3D.
+**Q1: Comment gérer les présentations sans formes 3D ?**  
+**UN**: Vérifiez les types de formes avant d’accéder à leurs propriétés ; toutes les formes n’ont pas de formats 3D.
 
-**Q2 : Puis-je modifier les paramètres de l’appareil photo par programmation ?**
-- **UN**:Oui, vous pouvez définir de nouvelles valeurs à l'aide du `set_field` méthodes disponibles sur le `three_d_format` objet.
+**Q2: Puis-je modifier les paramètres de l’appareil photo par programmation ?**  
+**UN**:Oui, vous pouvez définir de nouvelles valeurs à l'aide du `set_field` méthodes disponibles sur le `three_d_format` objet.
 
-**Q3 : Aspose.Slides pour Python est-il compatible avec d’autres langages de programmation ?**
-- **UN**:Bien que ce didacticiel se concentre sur Python, Aspose.Slides est également disponible pour les environnements .NET et Java.
+**Q3: Aspose.Slides pour Python est-il compatible avec d’autres langages de programmation ?**  
+**UN**:Bien que ce didacticiel se concentre sur Python, Aspose.Slides est également disponible pour les environnements .NET et Java.
 
-**Q4 : Que faire si je rencontre une erreur de licence lors de l'installation ?**
-- **UN**: Assurez-vous que votre fichier de licence d'essai ou temporaire est correctement placé dans le répertoire de travail et chargé dans votre script.
+**Q4: Que faire si je rencontre une erreur de licence lors de l'installation ?**  
+**UN**: Assurez-vous que votre fichier de licence d'essai ou temporaire est correctement placé dans le répertoire de travail et chargé dans votre script.
 
-**Q5 : Existe-t-il des limitations à l’accès aux propriétés de la caméra ?**
-- **UN**:L'accès à ces propriétés est simple, mais assurez-vous de gérer les exceptions lorsque les formes n'ont pas de configurations 3D.
+**Q5: Existe-t-il des limitations à l’accès aux propriétés de la caméra ?**  
+**UN**:L'accès à ces propriétés est simple, mais assurez-vous de gérer les exceptions lorsque les formes n'ont pas de configurations 3D.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)

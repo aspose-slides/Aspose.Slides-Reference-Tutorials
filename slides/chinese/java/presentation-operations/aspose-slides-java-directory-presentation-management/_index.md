@@ -149,20 +149,20 @@ Aspose.Slides for Java 可用于各种实际场景：
 
 ## 常见问题解答部分
 
-**问题1：我可以将 Aspose.Slides 与其他 Java 框架一起使用吗？**
-- 是的，它与 Spring Boot、Maven 和 Gradle 项目很好地集成。
+**我可以将 Aspose.Slides 与其他 Java 框架一起使用吗？**  
+是的，它与 Spring Boot、Maven 和 Gradle 项目很好地集成。
 
-**问题 2：如何以节省内存的方式处理大型演示文稿？**
-- 使用 Aspose 提供的流式 API 来处理大文件，而无需将它们完全加载到内存中。
+**如何以节省内存的方式处理大型演示文稿？**  
+使用 Aspose 提供的流式 API 来处理大文件，而无需将它们完全加载到内存中。
 
-**问题3：使用 Aspose.Slides 的许可费用是多少？**
-- 价格根据使用情况而有所不同；访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解详情。
+**使用 Aspose.Slides 的许可费用是多少？**  
+价格根据使用情况而有所不同；访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解详情。
 
-**Q4：除了 PPTX 之外，还支持其他文件格式吗？**
-- 是的，Aspose.Slides 支持多种格式，如 PDF、XPS 等。
+**除了 PPTX 之外，还支持其他文件格式吗？**  
+是的，Aspose.Slides 支持多种格式，如 PDF、XPS 等。
 
-**Q5：如何修改演示文稿中的现有幻灯片？**
-- 使用 `getSlides()` 方法来访问幻灯片并根据需要应用更改。
+**如何修改演示文稿中的现有幻灯片？**  
+使用 `getSlides()` 方法来访问幻灯片并根据需要应用更改。
 
 ## 资源
 

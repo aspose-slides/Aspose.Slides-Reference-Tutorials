@@ -143,20 +143,20 @@ Volgende stappen? Experimenteer met verschillende audio-instellingen en integree
 
 ## FAQ-sectie
 
-**Vraag 1:** Hoe voeg ik meerdere audiobestanden toe aan één dia?
-- Telefoongesprek `AddAudioFrameEmbedded` voor elk audiobestand dat u wilt insluiten en pas de coördinaten dienovereenkomstig aan.
+**Vraag 1: Hoe voeg ik meerdere audiobestanden toe aan één dia?**  
+Telefoongesprek `AddAudioFrameEmbedded` voor elk audiobestand dat u wilt insluiten en pas de coördinaten dienovereenkomstig aan.
 
-**Vraag 2:** Kan ik verschillende audioformaten gebruiken met Aspose.Slides .NET?
-- Ja, Aspose.Slides ondersteunt verschillende audioformaten. Controleer de compatibiliteit door de documentatie te raadplegen.
+**Vraag 2: Kan ik verschillende audioformaten gebruiken met Aspose.Slides .NET?**  
+Ja, Aspose.Slides ondersteunt verschillende audioformaten. Controleer de compatibiliteit door de documentatie te raadplegen.
 
-**Vraag 3:** Wat moet ik doen als mijn presentatie vastloopt tijdens het afspelen van audio?
-- Controleer of de mediaspelerinstellingen van uw systeem compatibel zijn en zorg dat er voldoende bronnen beschikbaar zijn.
+**Vraag 3: Wat moet ik doen als mijn presentatie vastloopt tijdens het afspelen van audio?**  
+Controleer of de mediaspelerinstellingen van uw systeem compatibel zijn en zorg dat er voldoende bronnen beschikbaar zijn.
 
-**Vraag 4:** Hoe werk ik een bestaand audioframe in een dia bij?
-- Toegang tot de specifieke `IAudioFrame` object in uw diaverzameling en pas vervolgens de eigenschappen ervan indien nodig aan.
+**Vraag 4: Hoe werk ik een bestaand audioframe in een dia bij?**  
+Toegang tot de specifieke `IAudioFrame` object in uw diaverzameling en pas vervolgens de eigenschappen ervan indien nodig aan.
 
-**Vraag 5:** Kan Aspose.Slides grote presentaties met veel multimedia-elementen verwerken?
-- Ja, maar houd rekening met prestatietips en resourcebeheer voor optimale functionaliteit.
+**Vraag 5: Kan Aspose.Slides grote presentaties met veel multimedia-elementen verwerken?**  
+Ja, maar houd rekening met prestatietips en resourcebeheer voor optimale functionaliteit.
 
 ## Bronnen
 

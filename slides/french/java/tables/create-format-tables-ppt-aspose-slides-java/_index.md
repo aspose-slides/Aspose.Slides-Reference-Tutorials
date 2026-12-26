@@ -139,20 +139,21 @@ Vous savez maintenant comment créer et mettre en forme des tableaux dans PowerP
 Prêt à passer à l'étape suivante ? Essayez cette solution dans un projet réel et découvrez comment elle transforme votre flux de travail !
 
 ## Section FAQ
-**1. Comment installer Aspose.Slides pour Java ?**
-- Vous pouvez utiliser Maven, Gradle ou télécharger directement depuis le [Site Web d'Aspose](https://releases.aspose.com/slides/java/).
 
-**2. Puis-je formater uniquement les bordures spécifiques d'une cellule ?**
-- Oui, vous pouvez personnaliser chaque bordure individuellement en utilisant `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
+**1. Comment installer Aspose.Slides pour Java ?**  
+Vous pouvez utiliser Maven, Gradle ou télécharger directement depuis le [Site Web d'Aspose](https://releases.aspose.com/slides/java/).
 
-**3. Que se passe-t-il si les données de mon tableau dépassent l’espace de la diapositive ?**
-- Envisagez d’ajuster la largeur des colonnes ou de répartir les données sur plusieurs diapositives pour une meilleure lisibilité.
+**2. Puis-je formater uniquement les bordures spécifiques d'une cellule ?**  
+Oui, vous pouvez personnaliser chaque bordure individuellement en utilisant `getCellFormat().getBorderTop()`, `getBorderBottom()`, etc.
 
-**4. Comment changer la couleur de l'arrière-plan d'une cellule ?**
-- Utiliser `cell.getFillFormat().setFillType(FillType.Solid)` et définissez la couleur souhaitée avec `getSolidFillColor().setColor()`.
+**3. Que se passe-t-il si les données de mon tableau dépassent l’espace de la diapositive ?**  
+Envisagez d’ajuster la largeur des colonnes ou de répartir les données sur plusieurs diapositives pour une meilleure lisibilité.
 
-**5. Existe-t-il des limitations à l’utilisation d’Aspose.Slides pour Java dans des projets commerciaux ?**
-- Assurez-vous de disposer d'une licence appropriée si vous l'utilisez au-delà de la période d'essai ou à des fins commerciales.
+**4. Comment changer la couleur de l'arrière-plan d'une cellule ?**  
+Utiliser `cell.getFillFormat().setFillType(FillType.Solid)` et définissez la couleur souhaitée avec `getSolidFillColor().setColor()`.
+
+**5. Existe-t-il des limitations à l’utilisation d’Aspose.Slides pour Java dans des projets commerciaux ?**  
+Assurez-vous de disposer d'une licence appropriée si vous l'utilisez au-delà de la période d'essai ou à des fins commerciales.
 
 ## Ressources
 Pour plus d'informations, reportez-vous à ces ressources :

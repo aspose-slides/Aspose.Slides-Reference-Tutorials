@@ -136,20 +136,21 @@ Du har nu lagt till ett TreeMap-diagram i din presentation med Aspose.Slides .NE
 Redo att ta nästa steg? Testa att implementera den här lösningen i dina projekt och se vilken skillnad det gör!
 
 ## FAQ-sektion
-**F1: Hur säkerställer jag att mitt TreeMap-diagram är visuellt tilltalande?**
-- Anpassa färger och teckensnitt med hjälp av Aspose.Slides stylingalternativ.
 
-**F2: Kan jag lägga till flera diagram i en och samma presentation?**
-- Ja, du kan lägga till så många diagram som behövs genom att upprepa stegen för varje ny bild eller avsnitt.
+**F1: Hur säkerställer jag att mitt TreeMap-diagram är visuellt tilltalande?**  
+Anpassa färger och teckensnitt med hjälp av Aspose.Slides stylingalternativ.
 
-**F3: Vad händer om mina data överskrider diagramgränserna?**
-- Överväg att dela upp data över flera diagram eller sammanfatta komplexa datamängder.
+**F2: Kan jag lägga till flera diagram i en och samma presentation?**  
+Ja, du kan lägga till så många diagram som behövs genom att upprepa stegen för varje ny bild eller avsnitt.
 
-**F4: Finns det stöd för interaktiva funktioner i TreeMap-diagram?**
-- Aspose.Slides fokuserar på att skapa presentationer; interaktiviteten är begränsad men kan förbättras med externa verktyg.
+**F3: Vad händer om mina data överskrider diagramgränserna?**  
+Överväg att dela upp data över flera diagram eller sammanfatta komplexa datamängder.
 
-**F5: Hur hanterar jag fel under implementeringen?**
-- Kontrollera Aspose.Slides-dokumentationen och communityforumen för felsökningstips.
+**F4: Finns det stöd för interaktiva funktioner i TreeMap-diagram?**  
+Aspose.Slides fokuserar på att skapa presentationer; interaktiviteten är begränsad men kan förbättras med externa verktyg.
+
+**F5: Hur hanterar jag fel under implementeringen?**  
+Kontrollera Aspose.Slides-dokumentationen och communityforumen för felsökningstips.
 
 ## Resurser
 För ytterligare läsning och resurser, utforska:

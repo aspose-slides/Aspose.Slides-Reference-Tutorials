@@ -115,20 +115,21 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng cao hơn của Aspose.Slides hoặc tích hợp chức năng này vào một ứng dụng lớn hơn. Chúng tôi khuyến khích bạn thử nghiệm các khả năng của thư viện!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể tạo hình thu nhỏ cho tất cả các slide trong bài thuyết trình không?**
-- Vâng, lặp lại `pres.slides` và áp dụng quy trình tương tự cho từng slide.
 
-**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn mà không bị hết bộ nhớ?**
-- Xử lý từng slide một và giải phóng tài nguyên rõ ràng khi hoàn tất.
+**Câu hỏi 1: Tôi có thể tạo hình thu nhỏ cho tất cả các slide trong bài thuyết trình không?**  
+Vâng, lặp lại `pres.slides` và áp dụng quy trình tương tự cho từng slide.
 
-**Câu hỏi 3: Có thể tùy chỉnh kích thước hình thu nhỏ không?**
-- Chắc chắn rồi! Sửa đổi các thông số trong `get_image()` để thiết lập kích thước mong muốn của bạn.
+**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn mà không bị hết bộ nhớ?**  
+Xử lý từng slide một và giải phóng tài nguyên rõ ràng khi hoàn tất.
 
-**Câu hỏi 4: Có thể tạo hình thu nhỏ từ các tệp được bảo vệ bằng mật khẩu không?**
-- Có, cung cấp mật khẩu trong khi tải bài thuyết trình bằng cách sử dụng `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**Câu hỏi 3: Có thể tùy chỉnh kích thước hình thu nhỏ không?**  
+Chắc chắn rồi! Sửa đổi các thông số trong `get_image()` để thiết lập kích thước mong muốn của bạn.
 
-**Câu hỏi 5: Có giới hạn nào về định dạng hình ảnh khi lưu hình thu nhỏ không?**
-- Mặc dù JPEG thường được sử dụng, bạn có thể khám phá các định dạng khác như PNG bằng cách thay đổi tham số phương thức.
+**Câu hỏi 4: Có thể tạo hình thu nhỏ từ các tệp được bảo vệ bằng mật khẩu không?**  
+Có, cung cấp mật khẩu trong khi tải bài thuyết trình bằng cách sử dụng `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**Câu hỏi 5: Có giới hạn nào về định dạng hình ảnh khi lưu hình thu nhỏ không?**  
+Mặc dù JPEG thường được sử dụng, bạn có thể khám phá các định dạng khác như PNG bằng cách thay đổi tham số phương thức.
 
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:

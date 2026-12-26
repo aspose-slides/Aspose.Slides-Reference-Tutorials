@@ -132,20 +132,20 @@ Nästa steg: Överväg att utforska avancerade funktioner som animationer eller 
 
 ## FAQ-sektion
 
-**F1: Vilka typer av former kan jag koppla ihop?**
-- A1: Du kan koppla ihop alla former som stöds av Aspose.Slides, inklusive anpassade former.
+**F1: Vilka typer av former kan jag koppla ihop?**  
+Du kan koppla ihop alla former som stöds av Aspose.Slides, inklusive anpassade former.
 
-**F2: Hur felsöker jag problem med kontakter?**
-- A2: Se till att kontakterna är korrekt kopplade till sina respektive start- och slutformer. Använd `Reroute` metod för automatisk vägsökning.
+**F2: Hur felsöker jag problem med kontakter?**  
+Se till att kontakterna är korrekt kopplade till sina respektive start- och slutformer. Använd `Reroute` metod för automatisk vägsökning.
 
-**F3: Kan jag automatisera skapandet av presentationer med Aspose.Slides?**
-- A3: Ja, du kan skapa skript för presentationer för att generera bilder baserat på datainmatning via ett program.
+**F3: Kan jag automatisera skapandet av presentationer med Aspose.Slides?**  
+Ja, du kan skapa skript för presentationer för att generera bilder baserat på datainmatning via ett program.
 
-**F4: Påverkar det prestandan när man lägger till många kontakter?**
-- A4: Prestandan kan försämras med överdrivna former eller komplexa anslutningar; optimera genom att hålla designen enkel.
+**F4: Påverkar det prestandan när man lägger till många kontakter?**  
+Prestandan kan försämras med överdrivna former eller komplexa anslutningar; optimera genom att hålla designen enkel.
 
-**F5: Hur får jag en tillfällig licens för fullständig åtkomst?**
-- A5: Besök Asposes webbplats för att ansöka om en tillfällig licens, som ger fullständig åtkomst utan begränsningar.
+**F5: Hur får jag en tillfällig licens för fullständig åtkomst?**  
+Besök Asposes webbplats för att ansöka om en tillfällig licens, som ger fullständig åtkomst utan begränsningar.
 
 ## Resurser
 

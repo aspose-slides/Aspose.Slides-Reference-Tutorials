@@ -172,20 +172,20 @@ Bir sonraki adımı atmak için bu teknikleri kendi projelerinizde deneyin!
 
 ## SSS Bölümü
 
-**S1: PowerPoint 2010'da oluşturulan PPT dosyalarının özelliklerini değiştirebilir miyim?**
-- **A**: Evet, Aspose.Slides PowerPoint'in farklı sürümlerinden geniş yelpazede dosya formatlarını destekler.
+**S1: PowerPoint 2010'da oluşturulan PPT dosyalarının özelliklerini değiştirebilir miyim?**  
+**A**: Evet, Aspose.Slides PowerPoint'in farklı sürümlerinden geniş yelpazede dosya formatlarını destekler.
 
-**S2: Sunumum şifreyle korunuyorsa ne olur?**
-- **A**:Sunumun kilidini açmak için Aspose.Slides'ın yerleşik parola koruma işlevini kullanmanız gerekir.
+**S2: Sunumum şifreyle korunuyorsa ne olur?**  
+**A**:Sunumun kilidini açmak için Aspose.Slides'ın yerleşik parola koruma işlevini kullanmanız gerekir.
 
-**S3: Sunumu açmadan meta verileri nasıl güncelleyebilirim?**
-- **A**:Bazı özellikler yükleme gerektirirken, diğerleri belirli Aspose yöntemleriyle doğrudan dosya akışlarından güncellenebilir.
+**S3: Sunumu açmadan meta verileri nasıl güncelleyebilirim?**  
+**A**:Bazı özellikler yükleme gerektirirken, diğerleri belirli Aspose yöntemleriyle doğrudan dosya akışlarından güncellenebilir.
 
-**S4: Aynı anda değiştirebileceğim mülk sayısında bir sınırlama var mı?**
-- **A**: Pratikte bir sınır yoktur; ancak performans sistem kaynaklarına ve sunumun boyutuna göre değişiklik gösterebilir.
+**S4: Aynı anda değiştirebileceğim mülk sayısında bir sınırlama var mı?**  
+**A**: Pratikte bir sınır yoktur; ancak performans sistem kaynaklarına ve sunumun boyutuna göre değişiklik gösterebilir.
 
-**S5: Aspose.Slides bulut depolamada saklanan sunumlarla çalışabilir mi?**
-- **A**: Evet, sunumlarınızı doğrudan buluttan yönetmek için Aspose.Slides'ı API'lerini kullanarak bulut hizmetleriyle entegre edebilirsiniz.
+**S5: Aspose.Slides bulut depolamada saklanan sunumlarla çalışabilir mi?**  
+**A**: Evet, sunumlarınızı doğrudan buluttan yönetmek için Aspose.Slides'ı API'lerini kullanarak bulut hizmetleriyle entegre edebilirsiniz.
 
 ## Kaynaklar
 

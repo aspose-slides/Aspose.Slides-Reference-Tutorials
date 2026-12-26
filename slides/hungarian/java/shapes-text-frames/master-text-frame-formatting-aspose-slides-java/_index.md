@@ -151,20 +151,20 @@ A következő lépések magukban foglalhatják a bonyolultabb diamanipulációk 
 
 ## GYIK szekció
 
-**1. kérdés: Mi a hatékony szövegkeret-tulajdonságok lekérésének elsődleges felhasználási módja?**
-- A: Részletesen szabályozható a szöveg formázása a PowerPoint diákon belül, biztosítva a prezentációk közötti egységességet.
+**1. kérdés: Mi a hatékony szövegkeret-tulajdonságok lekérésének elsődleges felhasználási módja?**  
+Részletesen szabályozható a szöveg formázása a PowerPoint diákon belül, biztosítva a prezentációk közötti egységességet.
 
-**2. kérdés: Használhatom az Aspose.Slides-t anélkül, hogy azonnal licencet vásárolnék?**
-- V: Igen, ingyenes próbaverzióval vagy ideiglenes licenccel kezdheti a funkcióinak kiértékelését.
+**2. kérdés: Használhatom az Aspose.Slides-t anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, ingyenes próbaverzióval vagy ideiglenes licenccel kezdheti a funkcióinak kiértékelését.
 
-**3. kérdés: Hogyan kezelhetek több szövegkeretet egyetlen dián belül?**
-- A: Iterálja át az alakzatok gyűjteményét, és alkalmazzon hasonló logikát mindegyikre `IAutoShape`.
+**3. kérdés: Hogyan kezelhetek több szövegkeretet egyetlen dián belül?**  
+Iterálja át az alakzatok gyűjteményét, és alkalmazzon hasonló logikát mindegyikre `IAutoShape`.
 
-**4. kérdés: Mire kell figyelnem az Aspose.Slides nagyméretű alkalmazásokban történő használatakor?**
-- A: Fordítson figyelmet a memóriakezelésre, használjon hatékony adatszerkezeteket, és ahol lehetséges, használja ki a kötegelt feldolgozást.
+**4. kérdés: Mire kell figyelnem az Aspose.Slides nagyméretű alkalmazásokban történő használatakor?**  
+Fordítson figyelmet a memóriakezelésre, használjon hatékony adatszerkezeteket, és ahol lehetséges, használja ki a kötegelt feldolgozást.
 
-**5. kérdés: Vannak alternatív könyvtárak a PowerPoint-manipulációhoz Java-ban?**
-- V: Igen, de az Aspose.Slides átfogó funkciókészletet kínál, amely különösen hatékony a vállalati szintű megoldások számára.
+**5. kérdés: Vannak alternatív könyvtárak a PowerPoint-manipulációhoz Java-ban?**  
+Igen, de az Aspose.Slides átfogó funkciókészletet kínál, amely különösen hatékony a vállalati szintű megoldások számára.
 
 ## Erőforrás
 

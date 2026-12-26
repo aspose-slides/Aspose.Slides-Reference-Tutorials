@@ -152,20 +152,21 @@ Ao usar apresentações com Aspose.Slides:
 Você dominou a configuração do Estado de Exibição Normal no Aspose.Slides para apresentações em Java, aprimorando tanto a estética quanto a interação do usuário com os documentos. Para desenvolver ainda mais suas habilidades, explore recursos adicionais, como transições de slides ou controles de animação. Comece a experimentar para adaptar as configurações às necessidades específicas do projeto.
 
 ## Seção de perguntas frequentes
-**P1: Como configuro uma licença temporária para o Aspose.Slides?**
-- Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
 
-**T2: O Aspose.Slides pode gerenciar apresentações grandes com eficiência?**
-- Sim, ao otimizar o uso de recursos conforme descrito neste guia, você pode lidar com arquivos maiores de forma eficaz.
+**Como configuro uma licença temporária para o Aspose.Slides?**  
+Visite o [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/) e siga as instruções fornecidas.
 
-**P3: E se eu encontrar um gargalo de desempenho no meu aplicativo de apresentação?**
-- Certifique-se de estar usando a versão mais recente e siga as práticas recomendadas de gerenciamento de memória do Java.
+**O Aspose.Slides pode gerenciar apresentações grandes com eficiência?**  
+Sim, ao otimizar o uso de recursos conforme descrito neste guia, você pode lidar com arquivos maiores de forma eficaz.
 
-**T4: Como integro o Aspose.Slides a um projeto existente?**
-- Siga as etapas de configuração neste guia, adaptando caminhos e configurações ao seu ambiente.
+**E se eu encontrar um gargalo de desempenho no meu aplicativo de apresentação?**  
+Certifique-se de estar usando a versão mais recente e siga as práticas recomendadas de gerenciamento de memória do Java.
 
-**P5: Existe suporte da comunidade para solução de problemas com o Aspose.Slides?**
-- Sim, visite o [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para obter assistência da equipe e dos usuários do Aspose.
+**Como integro o Aspose.Slides a um projeto existente?**  
+Siga as etapas de configuração neste guia, adaptando caminhos e configurações ao seu ambiente.
+
+**Existe suporte da comunidade para solução de problemas com o Aspose.Slides?**  
+Sim, visite o [Fóruns Aspose](https://forum.aspose.com/c/slides/11) para obter assistência da equipe e dos usuários do Aspose.
 
 ## Recursos
 - **Documentação**: Guias completos em [Documentação Aspose](https://reference.aspose.com/slides/java/).

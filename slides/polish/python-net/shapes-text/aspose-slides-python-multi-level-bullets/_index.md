@@ -171,20 +171,20 @@ Nauczyłeś się, jak tworzyć wielopoziomowe punkty wypunktowania w prezentacji
 
 ## Sekcja FAQ
 
-**P1: Jaka jest maksymalna liczba obsługiwanych poziomów wypunktowania?**
-- Aspose.Slides umożliwia kilka poziomów zagnieżdżania, jednak wybór liczby tych poziomów w praktyce powinien być podyktowany przejrzystością wizualną.
+**P1: Jaka jest maksymalna liczba obsługiwanych poziomów wypunktowania?**  
+Aspose.Slides umożliwia kilka poziomów zagnieżdżania, jednak wybór liczby tych poziomów w praktyce powinien być podyktowany przejrzystością wizualną.
 
-**P2: Czy mogę dostosować kolory i kształty punktów?**
-- Tak, możesz ustawić kolor i kształt punktów, korzystając z różnych właściwości dostępnych w Aspose.Slides.
+**P2: Czy mogę dostosować kolory i kształty punktów?**  
+Tak, możesz ustawić kolor i kształt punktów, korzystając z różnych właściwości dostępnych w Aspose.Slides.
 
-**P3: Jak skutecznie prowadzić długie prezentacje?**
-- Stosuj praktyki oszczędzania pamięci, takie jak czyszczenie nieużywanych zasobów i strukturyzacja kodu w celu zminimalizowania wykorzystania zasobów.
+**P3: Jak skutecznie prowadzić długie prezentacje?**  
+Stosuj praktyki oszczędzania pamięci, takie jak czyszczenie nieużywanych zasobów i strukturyzacja kodu w celu zminimalizowania wykorzystania zasobów.
 
-**P4: Czy można zintegrować Aspose.Slides z innymi bibliotekami Pythona?**
-- Tak, można połączyć go z bibliotekami takimi jak Pandas do generowania slajdów na podstawie danych lub Matplotlib do wizualizacji.
+**P4: Czy można zintegrować Aspose.Slides z innymi bibliotekami Pythona?**  
+Tak, można połączyć go z bibliotekami takimi jak Pandas do generowania slajdów na podstawie danych lub Matplotlib do wizualizacji.
 
-**P5: Gdzie mogę znaleźć więcej przykładów zaawansowanych funkcji w Aspose.Slides?**
-- Sprawdź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/) i przeglądaj fora społecznościowe, aby poznać opinie innych użytkowników.
+**P5: Gdzie mogę znaleźć więcej przykładów zaawansowanych funkcji w Aspose.Slides?**  
+Sprawdź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/) i przeglądaj fora społecznościowe, aby poznać opinie innych użytkowników.
 
 ## Zasoby
 

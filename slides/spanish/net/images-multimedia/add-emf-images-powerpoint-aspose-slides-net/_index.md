@@ -116,20 +116,21 @@ En este tutorial, aprendiste a agregar imágenes EMF a presentaciones de PowerPo
 ¿Listo para ir más allá? Explora las funciones más avanzadas de Aspose.Slides y experimenta con diferentes formatos de imagen.
 
 ## Sección de preguntas frecuentes
-**1. ¿Puedo usar Aspose.Slides gratis?**
-- Puede comenzar con una prueba gratuita, pero considere comprar una licencia para obtener la funcionalidad completa.
 
-**2. ¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
-- Optimice las imágenes antes de agregarlas a su presentación y administre los recursos de manera eficaz.
+**1. ¿Puedo usar Aspose.Slides gratis?**  
+Puede comenzar con una prueba gratuita, pero considere comprar una licencia para obtener la funcionalidad completa.
 
-**3. ¿Qué pasa si mi archivo .emz no se muestra correctamente?**
-- Verifique la ruta del archivo y asegúrese de que no esté dañado. Además, verifique que Aspose.Slides esté actualizado.
+**2. ¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
+Optimice las imágenes antes de agregarlas a su presentación y administre los recursos de manera eficaz.
 
-**4. ¿Puedo agregar otros formatos de imagen usando Aspose.Slides?**
-- Sí, Aspose.Slides admite varios formatos de imagen, incluidos PNG, JPEG, BMP, etc.
+**3. ¿Qué pasa si mi archivo .emz no se muestra correctamente?**  
+Verifique la ruta del archivo y asegúrese de que no esté dañado. Además, verifique que Aspose.Slides esté actualizado.
 
-**5. ¿Cómo puedo obtener ayuda si encuentro problemas?**
-- Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
+**4. ¿Puedo agregar otros formatos de imagen usando Aspose.Slides?**  
+Sí, Aspose.Slides admite varios formatos de imagen, incluidos PNG, JPEG, BMP, etc.
+
+**5. ¿Cómo puedo obtener ayuda si encuentro problemas?**  
+Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
 
 ## Recursos
 - **Documentación:** [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)

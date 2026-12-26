@@ -154,20 +154,20 @@ Következő lépésként érdemes lehet az Aspose.Slides egyéb funkcióit is fe
 
 ## GYIK szekció
 
-**1. kérdés: Hozzáadhatok megjegyzéseket egyszerre több diához?**
-- Igen, ismételje meg a `Slides` gyűjteményt, és szükség szerint alkalmazza a megjegyzés hozzáadási kódot minden diához.
+**1. kérdés: Hozzáadhatok megjegyzéseket egyszerre több diához?**  
+Igen, ismételje meg a `Slides` gyűjteményt, és szükség szerint alkalmazza a megjegyzés hozzáadási kódot minden diához.
 
-**2. kérdés: Hogyan távolíthatok el egy hozzászólást?**
-- Használd a `RemoveAt` módszer a `Comments` egy szerző vagy dia gyűjteménye adott megjegyzések törléséhez.
+**2. kérdés: Hogyan távolíthatok el egy hozzászólást?**  
+Használd a `RemoveAt` módszer a `Comments` egy szerző vagy dia gyűjteménye adott megjegyzések törléséhez.
 
-**3. kérdés: Vannak-e korlátozások a megjegyzések hozzáadásában az Aspose.Slides segítségével?**
-- Nincsenek jelentős korlátozások, de nagyon nagy prezentációk szerkesztése során ügyeljen a fájlméretre és a teljesítményre.
+**3. kérdés: Vannak-e korlátozások a megjegyzések hozzáadásában az Aspose.Slides segítségével?**  
+Nincsenek jelentős korlátozások, de nagyon nagy prezentációk szerkesztése során ügyeljen a fájlméretre és a teljesítményre.
 
-**4. kérdés: Hogyan módosíthatom egy megjegyzés betűtípusát?**
-- Módosítsa a `PortionFormat` tulajdonságok a megjegyzésekben található szöveg betűstílusának, méretének és színének beállításához.
+**4. kérdés: Hogyan módosíthatom egy megjegyzés betűtípusát?**  
+Módosítsa a `PortionFormat` tulajdonságok a megjegyzésekben található szöveg betűstílusának, méretének és színének beállításához.
 
-**5. kérdés: Működik az Aspose.Slides a PowerPoint fájlok régebbi verzióival?**
-- Igen, az Aspose.Slides számos fájlformátumot támogat, beleértve a PowerPoint régebbi verzióit is.
+**5. kérdés: Működik az Aspose.Slides a PowerPoint fájlok régebbi verzióival?**  
+Igen, az Aspose.Slides számos fájlformátumot támogat, beleértve a PowerPoint régebbi verzióit is.
 
 ## Erőforrás
 Fedezzen fel további forrásokat az Aspose.Slides for .NET ismeretének fejlesztéséhez:

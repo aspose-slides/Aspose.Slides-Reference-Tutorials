@@ -155,20 +155,21 @@ In this tutorial, we explored how to access and modify custom properties in Powe
 Next steps include exploring more advanced features of Aspose.Slides or integrating these capabilities into larger applications. Why not try implementing this solution in your next project?
 
 ## FAQ Section
-**Q1: What are custom properties in PowerPoint?**
-- A1: Custom properties allow you to store additional metadata within a presentation, which can be used for various automation and data management tasks.
 
-**Q2: How do I install Aspose.Slides for Java using Maven?**
-- A2: Add the dependency to your `pom.xml` as shown in the setup section of this tutorial.
+**Q1: What are custom properties in PowerPoint?**  
+Custom properties allow you to store additional metadata within a presentation, which can be used for various automation and data management tasks.
 
-**Q3: Can I modify built-in properties as well?**
-- A3: Yes, you can access and change built-in properties like author or title using similar methods.
+**Q2: How do I install Aspose.Slides for Java using Maven?**  
+Add the dependency to your `pom.xml` as shown in the setup section of this tutorial.
 
-**Q4: What if my presentation doesn't have any custom properties?**
-- A4: You can add new ones by setting values for non-existent property names, which will create them automatically.
+**Q3: Can I modify built-in properties as well?**  
+Yes, you can access and change built-in properties like author or title using similar methods.
 
-**Q5: Are there limitations on the number of custom properties I can set?**
-- A5: While Aspose.Slides supports a significant number of custom properties, always ensure that you manage resources efficiently to prevent performance issues.
+**Q4: What if my presentation doesn't have any custom properties?**  
+You can add new ones by setting values for non-existent property names, which will create them automatically.
+
+**Q5: Are there limitations on the number of custom properties I can set?**  
+While Aspose.Slides supports a significant number of custom properties, always ensure that you manage resources efficiently to prevent performance issues.
 
 ## Resources
 For further exploration and support:

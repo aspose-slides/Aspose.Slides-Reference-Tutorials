@@ -190,20 +190,20 @@ def initialize_presentation():
 
 ## FAQ 섹션
 
-**질문 1: Python에 Aspose.Slides를 어떻게 설치하나요?**
-- 를 사용하여 설치 `pip install aspose.slides`.
+**Python에 Aspose.Slides를 어떻게 설치하나요?**  
+를 사용하여 설치 `pip install aspose.slides`.
 
-**Q2: 어떤 형식의 이미지든 마커로 사용할 수 있나요?**
-- 네, 이미지 경로가 올바르고 사용자 환경에서 지원되는지 확인하세요.
+**어떤 형식의 이미지든 마커로 사용할 수 있나요?**  
+네, 이미지 경로가 올바르고 사용자 환경에서 지원되는지 확인하세요.
 
-**질문 3: 프레젠테이션 파일이 제대로 저장되지 않으면 어떻게 해야 하나요?**
-- 디렉토리 권한을 확인하고 사용된 파일 경로를 검증합니다.
+**프레젠테이션 파일이 제대로 저장되지 않으면 어떻게 해야 하나요?**  
+디렉토리 권한을 확인하고 사용된 파일 경로를 검증합니다.
 
-**질문 4: Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**
-- 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 또는 여기에서 임시 면허를 요청하세요: [임시 면허 요청](https://purchase.aspose.com/temporary-license/).
+**Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**  
+방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 또는 여기에서 임시 면허를 요청하세요: [임시 면허 요청](https://purchase.aspose.com/temporary-license/).
 
-**Q5: 프레젠테이션에 포함할 수 있는 차트 수에 제한이 있나요?**
-- 성능은 시스템 리소스에 따라 달라질 수 있습니다. 이에 따라 차트 사용을 최적화하세요.
+**프레젠테이션에 포함할 수 있는 차트 수에 제한이 있나요?**  
+성능은 시스템 리소스에 따라 달라질 수 있습니다. 이에 따라 차트 사용을 최적화하세요.
 
 ## 자원
 

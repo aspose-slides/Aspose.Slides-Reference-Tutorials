@@ -121,20 +121,20 @@ Den här handledningen utforskade hur man hämtar diagramdataintervall med hjäl
 
 ## FAQ-sektion
 
-**Fråga 1:** Vilka systemkrav finns för att använda Aspose.Slides .NET?
-- **A:** En kompatibel .NET-miljö och grundläggande C#-programmeringskunskaper krävs.
+**Vilka systemkrav finns för att använda Aspose.Slides .NET?**  
+En kompatibel .NET-miljö och grundläggande C#-programmeringskunskaper krävs.
 
-**Fråga 2:** Hur hanterar jag stora datamängder i diagram utan att prestandan försämras?
-- **A:** Använd effektiva datastrukturer och hantera minne genom att snabbt kassera objekt.
+**Hur hanterar jag stora datamängder i diagram utan att prestandan försämras?**  
+Använd effektiva datastrukturer och hantera minne genom att snabbt kassera objekt.
 
-**Fråga 3:** Kan Aspose.Slides fungera med presentationer som innehåller flera diagramtyper?
-- **A:** Ja, den stöder olika diagramtyper. Se till att du använder rätt `ChartType` när man lägger till diagram.
+**Kan Aspose.Slides fungera med presentationer som innehåller flera diagramtyper?**  
+Ja, den stöder olika diagramtyper. Se till att du använder rätt `ChartType` när man lägger till diagram.
 
-**F4:** Vad händer om jag stöter på fel när jag hämtar dataintervall?
-- **A:** Kontrollera att diagrammet har fyllts i korrekt och finns på bilden.
+**Vad händer om jag stöter på fel när jag hämtar dataintervall?**  
+Kontrollera att diagrammet har fyllts i korrekt och finns på bilden.
 
-**Fråga 5:** Hur uppdaterar jag diagramdata programmatiskt?
-- **A:** Använd Aspose.Slides-metoder för att manipulera diagramdataobjekt direkt i din kod.
+**Hur uppdaterar jag diagramdata programmatiskt?**  
+Använd Aspose.Slides-metoder för att manipulera diagramdataobjekt direkt i din kod.
 
 ## Resurser
 

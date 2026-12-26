@@ -119,11 +119,12 @@ Dengan menguasai pengaturan header dan footer menggunakan Aspose.Slides for .NET
 Jelajahi lebih banyak fitur yang ditawarkan oleh Aspose.Slides, seperti transisi slide atau efek animasi, untuk lebih memperkaya presentasi Anda.
 
 ## Bagian FAQ
-**Pertanyaan 1:** Bagaimana cara menyesuaikan teks untuk berbagai bagian presentasi saya?
-- **Sebuah nomor 1:** Gunakan `SetHeaderAndChildHeadersText`Bahasa Indonesia: `SetFooterAndChildFootersText`, dan metode serupa dengan parameter spesifik untuk setiap bagian.
 
-**Pertanyaan 2:** Bisakah saya menggunakan Aspose.Slides tanpa lisensi?
-- **Sebuah nomor 2:** Ya, tetapi ada batasannya. Pertimbangkan untuk memulai dengan uji coba gratis atau lisensi sementara.
+**Pertanyaan 1: Bagaimana cara menyesuaikan teks untuk berbagai bagian presentasi saya?**  
+**Sebuah nomor 1:** Gunakan `SetHeaderAndChildHeadersText`Bahasa Indonesia: `SetFooterAndChildFootersText`, dan metode serupa dengan parameter spesifik untuk setiap bagian.
+
+**Pertanyaan 2: Bisakah saya menggunakan Aspose.Slides tanpa lisensi?**  
+**Sebuah nomor 2:** Ya, tetapi ada batasannya. Pertimbangkan untuk memulai dengan uji coba gratis atau lisensi sementara.
 
 ## Sumber daya
 Untuk bacaan dan alat lebih lanjut:

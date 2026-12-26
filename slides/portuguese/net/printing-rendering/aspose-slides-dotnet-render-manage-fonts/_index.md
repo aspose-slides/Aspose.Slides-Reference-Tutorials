@@ -145,20 +145,20 @@ Como próximo passo, considere explorar mais recursos oferecidos pelo Aspose.Sli
 
 ## Seção de perguntas frequentes
 
-**P1: Posso renderizar slides em formatos diferentes de PNG?**
-- Sim, você pode usar vários formatos de imagem como JPEG ou BMP usando o `ImageFormat` aula.
+**P1: Posso renderizar slides em formatos diferentes de PNG?**  
+Sim, você pode usar vários formatos de imagem como JPEG ou BMP usando o `ImageFormat` aula.
 
-**P2: Como lidar com apresentações grandes de forma eficiente?**
-- Otimize renderizando apenas os slides necessários e gerenciando o uso de memória diligentemente.
+**P2: Como lidar com apresentações grandes de forma eficiente?**  
+Otimize renderizando apenas os slides necessários e gerenciando o uso de memória diligentemente.
 
-**P3: É possível incorporar fontes personalizadas na minha apresentação?**
-- Com certeza. O Aspose.Slides permite que você adicione novas fontes incorporadas usando o `AddEmbeddedFont()` método.
+**P3: É possível incorporar fontes personalizadas na minha apresentação?**  
+Com certeza. O Aspose.Slides permite que você adicione novas fontes incorporadas usando o `AddEmbeddedFont()` método.
 
-**P4: O que devo fazer se uma fonte não estiver disponível no meu sistema?**
-- Use a funcionalidade do Aspose.Slides para incorporar e gerenciar fontes diretamente em suas apresentações.
+**P4: O que devo fazer se uma fonte não estiver disponível no meu sistema?**  
+Use a funcionalidade do Aspose.Slides para incorporar e gerenciar fontes diretamente em suas apresentações.
 
-**P5: Quanto tempo dura a licença de teste gratuita?**
-- A licença temporária normalmente fornece acesso total por 30 dias, permitindo tempo suficiente para avaliar o produto.
+**P5: Quanto tempo dura a licença de teste gratuita?**  
+A licença temporária normalmente fornece acesso total por 30 dias, permitindo tempo suficiente para avaliar o produto.
 
 ## Recursos
 Saiba mais sobre o Aspose.Slides:

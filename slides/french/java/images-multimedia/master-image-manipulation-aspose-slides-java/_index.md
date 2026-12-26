@@ -184,20 +184,20 @@ Prêt à mettre vos nouvelles compétences en pratique ? Explorez Aspose.Slides
 
 ## Section FAQ
 
-**Q1 : Qu'est-ce qu'Aspose.Slides pour Java ?**
-- **UN**:C'est une bibliothèque qui vous permet de créer, modifier et enregistrer des présentations par programmation à l'aide de Java.
+**Q1: Qu'est-ce qu'Aspose.Slides pour Java ?**  
+**UN**:C'est une bibliothèque qui vous permet de créer, modifier et enregistrer des présentations par programmation à l'aide de Java.
 
-**Q2 : Comment installer Aspose.Slides à l'aide de Maven ?**
-- **UN**: Ajoutez la dépendance dans votre `pom.xml` fichier comme indiqué ci-dessus.
+**Q2: Comment installer Aspose.Slides à l'aide de Maven ?**  
+**UN**: Ajoutez la dépendance dans votre `pom.xml` fichier comme indiqué ci-dessus.
 
-**Q3 : Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-- **UN**:Oui, Aspose propose des bibliothèques pour .NET, C++ et bien plus encore. Consultez leur [documentation](https://reference.aspose.com/) pour plus de détails.
+**Q3: Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+**UN**:Oui, Aspose propose des bibliothèques pour .NET, C++ et bien plus encore. Consultez leur [documentation](https://reference.aspose.com/) pour plus de détails.
 
-**Q4 : Comment gérer efficacement les présentations volumineuses ?**
-- **UN**:Optimisez votre code en gérant efficacement les ressources et en utilisant des structures de données efficaces.
+**Q4: Comment gérer efficacement les présentations volumineuses ?**  
+**UN**:Optimisez votre code en gérant efficacement les ressources et en utilisant des structures de données efficaces.
 
-**Q5 : Existe-t-il une version gratuite d'Aspose.Slides ?**
-- **UN**:Oui, vous pouvez commencer avec un [essai gratuit](https://releases.aspose.com/slides/java/) pour tester ses fonctionnalités.
+**Q5: Existe-t-il une version gratuite d'Aspose.Slides ?**  
+**UN**:Oui, vous pouvez commencer avec un [essai gratuit](https://releases.aspose.com/slides/java/) pour tester ses fonctionnalités.
 
 ## Ressources
 

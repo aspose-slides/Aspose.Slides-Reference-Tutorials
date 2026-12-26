@@ -152,20 +152,21 @@ Saat menggunakan presentasi dengan Aspose.Slides:
 Anda telah menguasai konfigurasi Normal View State di Aspose.Slides untuk presentasi Java, yang meningkatkan estetika dan interaksi pengguna dengan dokumen. Untuk lebih mengembangkan keterampilan Anda, jelajahi fitur tambahan seperti transisi slide atau kontrol animasi. Mulailah bereksperimen untuk menyesuaikan konfigurasi dengan kebutuhan proyek tertentu.
 
 ## Bagian FAQ
-**Q1: Bagaimana cara mengatur lisensi sementara untuk Aspose.Slides?**
-- Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
 
-**Q2: Dapatkah Aspose.Slides mengelola presentasi besar secara efisien?**
-- Ya, dengan mengoptimalkan penggunaan sumber daya seperti yang diuraikan dalam panduan ini, Anda dapat menangani file yang lebih besar secara efektif.
+**Q1: Bagaimana cara mengatur lisensi sementara untuk Aspose.Slides?**  
+Kunjungi [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/) dan ikuti petunjuk yang diberikan.
 
-**Q3: Bagaimana jika saya menemui hambatan kinerja pada aplikasi presentasi saya?**
-- Pastikan Anda menggunakan versi terbaru dan mengikuti praktik terbaik manajemen memori Java.
+**Q2: Dapatkah Aspose.Slides mengelola presentasi besar secara efisien?**  
+Ya, dengan mengoptimalkan penggunaan sumber daya seperti yang diuraikan dalam panduan ini, Anda dapat menangani file yang lebih besar secara efektif.
 
-**Q4: Bagaimana cara mengintegrasikan Aspose.Slides ke proyek yang sudah ada?**
-- Ikuti langkah-langkah pengaturan dalam panduan ini, sesuaikan jalur dan konfigurasi dengan lingkungan Anda.
+**Q3: Bagaimana jika saya menemui hambatan kinerja pada aplikasi presentasi saya?**  
+Pastikan Anda menggunakan versi terbaru dan mengikuti praktik terbaik manajemen memori Java.
 
-**Q5: Apakah ada dukungan komunitas untuk memecahkan masalah dengan Aspose.Slides?**
-- Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari staf dan pengguna Aspose.
+**Q4: Bagaimana cara mengintegrasikan Aspose.Slides ke proyek yang sudah ada?**  
+Ikuti langkah-langkah pengaturan dalam panduan ini, sesuaikan jalur dan konfigurasi dengan lingkungan Anda.
+
+**Q5: Apakah ada dukungan komunitas untuk memecahkan masalah dengan Aspose.Slides?**  
+Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan dari staf dan pengguna Aspose.
 
 ## Sumber daya
 - **Dokumentasi**: Panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/).

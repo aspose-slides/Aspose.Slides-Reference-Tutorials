@@ -162,20 +162,20 @@ Feel free to dive deeper into additional resources and documentation available o
 
 ## FAQ Section
 
-**1. How do I get started with Aspose.Slides Python?**
-- Install using pip, obtain a temporary license for trial use, and follow tutorials like this one.
+**1. How do I get started with Aspose.Slides Python?**  
+Install using pip, obtain a temporary license for trial use, and follow tutorials like this one.
 
-**2. Can I set complex formulas in chart data cells?**
-- Yes, both standard and R1C1 notations are supported for versatile formula creation.
+**2. Can I set complex formulas in chart data cells?**  
+Yes, both standard and R1C1 notations are supported for versatile formula creation.
 
-**3. What types of charts can utilize these formulas?**
-- Aspose.Slides supports various chart types including bar, column, pie, etc., allowing broad application possibilities.
+**3. What types of charts can utilize these formulas?**  
+Aspose.Slides supports various chart types including bar, column, pie, etc., allowing broad application possibilities.
 
-**4. Are there any limitations I should be aware of when using formulas in slides?**
-- Be mindful of data range references and ensure they are within the chart's dataset.
+**4. Are there any limitations I should be aware of when using formulas in slides?**  
+Be mindful of data range references and ensure they are within the chart's dataset.
 
-**5. How do I troubleshoot issues with formula calculations not displaying correctly?**
-- Double-check your formula syntax, data ranges, and ensure all necessary libraries are installed and imported properly.
+**5. How do I troubleshoot issues with formula calculations not displaying correctly?**  
+Double-check your formula syntax, data ranges, and ensure all necessary libraries are installed and imported properly.
 
 ## Resources
 

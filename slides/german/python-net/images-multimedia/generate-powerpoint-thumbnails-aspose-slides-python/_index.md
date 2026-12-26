@@ -115,20 +115,21 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Slides für Python Mini
 Nächste Schritte könnten die Erkundung erweiterter Funktionen von Aspose.Slides oder die Integration dieser Funktionalität in eine größere Anwendung sein. Wir ermutigen Sie, mit den Möglichkeiten der Bibliothek zu experimentieren!
 
 ## FAQ-Bereich
-**F1: Kann ich für alle Folien einer Präsentation Miniaturansichten erstellen?**
-- Ja, Durchschleifen `pres.slides` und wenden Sie für jede Folie denselben Vorgang an.
 
-**F2: Wie kann ich große Präsentationen verarbeiten, ohne dass mir der Speicher ausgeht?**
-- Bearbeiten Sie die Folien einzeln und geben Sie die Ressourcen explizit frei, wenn Sie fertig sind.
+**F1: Kann ich für alle Folien einer Präsentation Miniaturansichten erstellen?**  
+Ja, Durchschleifen `pres.slides` und wenden Sie für jede Folie denselben Vorgang an.
 
-**F3: Ist es möglich, die Abmessungen der Miniaturansichten anzupassen?**
-- Absolut! Ändern Sie die Parameter in `get_image()` um die gewünschte Größe einzustellen.
+**F2: Wie kann ich große Präsentationen verarbeiten, ohne dass mir der Speicher ausgeht?**  
+Bearbeiten Sie die Folien einzeln und geben Sie die Ressourcen explizit frei, wenn Sie fertig sind.
 
-**F4: Können Miniaturansichten aus passwortgeschützten Dateien generiert werden?**
-- Ja, geben Sie das Passwort beim Laden der Präsentation ein mit `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**F3: Ist es möglich, die Abmessungen der Miniaturansichten anzupassen?**  
+Absolut! Ändern Sie die Parameter in `get_image()` um die gewünschte Größe einzustellen.
 
-**F5: Gibt es Einschränkungen hinsichtlich der Bildformate zum Speichern von Miniaturansichten?**
-- Während JPEG häufig verwendet wird, können Sie andere Formate wie PNG erkunden, indem Sie den Methodenparameter ändern.
+**F4: Können Miniaturansichten aus passwortgeschützten Dateien generiert werden?**  
+Ja, geben Sie das Passwort beim Laden der Präsentation ein mit `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**F5: Gibt es Einschränkungen hinsichtlich der Bildformate zum Speichern von Miniaturansichten?**  
+Während JPEG häufig verwendet wird, können Sie andere Formate wie PNG erkunden, indem Sie den Methodenparameter ändern.
 
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung:

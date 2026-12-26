@@ -213,17 +213,17 @@ Bu teknikleri gerçek bir projede uygulamayı deneyin veya danışarak daha geli
 
 ## SSS Bölümü
 
-**S1:** Aspose.Slides ile istisnaları nasıl idare ederim?
-- **A:** Sunum işleme sırasında çalışma zamanı istisnalarını yönetmek için try-catch bloklarını kullanın.
+**S1: Aspose.Slides ile istisnaları nasıl idare ederim?**  
+Sunum işleme sırasında çalışma zamanı istisnalarını yönetmek için try-catch bloklarını kullanın.
 
-**S2:** Microsoft Office yüklü olmadan PowerPoint dosyalarını değiştirebilir miyim?
-- **A:** Evet, Aspose.Slides Microsoft Office kurulumlarından bağımsız olarak çalışır.
+**S2: Microsoft Office yüklü olmadan PowerPoint dosyalarını değiştirebilir miyim?**  
+Evet, Aspose.Slides Microsoft Office kurulumlarından bağımsız olarak çalışır.
 
-**S3:** Aspose.Slides Java'yı kullanmak için sistem gereksinimleri nelerdir?
-- **A:** Proje ortamınızda uyumlu bir JDK ve Maven veya Gradle kurulumunun olması gerekmektedir.
+**S3: Aspose.Slides Java'yı kullanmak için sistem gereksinimleri nelerdir?**  
+Proje ortamınızda uyumlu bir JDK ve Maven veya Gradle kurulumunun olması gerekmektedir.
 
-**S4:** Sunumdaki şekillere nasıl metin eklerim?
-- **A:** Kullanmak `getTextFrame().setText()` şekil nesnesinin metin içeriğini değiştirmek için.
+**S4: Sunumdaki şekillere nasıl metin eklerim?**  
+Kullanmak `getTextFrame().setText()` şekil nesnesinin metin içeriğini değiştirmek için.
 
-**S5:** Aspose.Slides Java ile slayt geçişlerini otomatikleştirmek mümkün müdür?
-- **A:** Evet, Aspose.Slides özelliklerini kullanarak slayt geçişlerini programlı olarak ayarlayabilir ve otomatikleştirebilirsiniz.
+**S5: Aspose.Slides Java ile slayt geçişlerini otomatikleştirmek mümkün müdür?**  
+Evet, Aspose.Slides özelliklerini kullanarak slayt geçişlerini programlı olarak ayarlayabilir ve otomatikleştirebilirsiniz.

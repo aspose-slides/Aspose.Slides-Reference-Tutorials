@@ -152,20 +152,21 @@ Khi sử dụng bài thuyết trình với Aspose.Slides:
 Bạn đã thành thạo cấu hình Normal View State trong Aspose.Slides for Java, nâng cao cả tính thẩm mỹ và tương tác của người dùng với tài liệu. Để phát triển thêm kỹ năng của mình, hãy khám phá các tính năng bổ sung như chuyển tiếp slide hoặc điều khiển hoạt ảnh. Bắt đầu thử nghiệm để điều chỉnh cấu hình theo nhu cầu cụ thể của dự án.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Slides?**
-- Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
 
-**Câu hỏi 2: Aspose.Slides có thể quản lý các bài thuyết trình lớn một cách hiệu quả không?**
-- Có, bằng cách tối ưu hóa việc sử dụng tài nguyên như được nêu trong hướng dẫn này, bạn có thể xử lý các tệp lớn một cách hiệu quả.
+**Câu hỏi 1: Làm thế nào để thiết lập giấy phép tạm thời cho Aspose.Slides?**  
+Ghé thăm [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) và làm theo hướng dẫn được cung cấp.
 
-**Câu hỏi 3: Tôi phải làm sao nếu ứng dụng thuyết trình của tôi gặp phải tình trạng tắc nghẽn hiệu suất?**
-- Đảm bảo bạn đang sử dụng phiên bản mới nhất và tuân thủ các biện pháp quản lý bộ nhớ Java tốt nhất.
+**Câu hỏi 2: Aspose.Slides có thể quản lý các bài thuyết trình lớn một cách hiệu quả không?**  
+Có, bằng cách tối ưu hóa việc sử dụng tài nguyên như được nêu trong hướng dẫn này, bạn có thể xử lý các tệp lớn một cách hiệu quả.
 
-**Câu hỏi 4: Làm thế nào để tích hợp Aspose.Slides vào một dự án hiện có?**
-- Thực hiện theo các bước thiết lập trong hướng dẫn này, điều chỉnh đường dẫn và cấu hình cho phù hợp với môi trường của bạn.
+**Câu hỏi 3: Tôi phải làm sao nếu ứng dụng thuyết trình của tôi gặp phải tình trạng tắc nghẽn hiệu suất?**  
+Đảm bảo bạn đang sử dụng phiên bản mới nhất và tuân thủ các biện pháp quản lý bộ nhớ Java tốt nhất.
 
-**Câu hỏi 5: Có cộng đồng nào hỗ trợ để khắc phục sự cố với Aspose.Slides không?**
-- Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ cả nhân viên Aspose và người dùng.
+**Câu hỏi 4: Làm thế nào để tích hợp Aspose.Slides vào một dự án hiện có?**  
+Thực hiện theo các bước thiết lập trong hướng dẫn này, điều chỉnh đường dẫn và cấu hình cho phù hợp với môi trường của bạn.
+
+**Câu hỏi 5: Có cộng đồng nào hỗ trợ để khắc phục sự cố với Aspose.Slides không?**  
+Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ từ cả nhân viên Aspose và người dùng.
 
 ## Tài nguyên
 - **Tài liệu**: Hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/).

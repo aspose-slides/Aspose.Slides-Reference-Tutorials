@@ -133,20 +133,20 @@ Som nästa steg, utforska mer avancerade funktioner i Aspose.Slides genom att f�
 
 ## FAQ-sektion
 
-**1. Hur hanterar jag undantag när jag skapar kataloger?**
-- Använda `try-catch` block runt din kod för att skapa kataloger för att hantera potentiella undantag som obehörig åtkomst eller sökvägsproblem.
+**1. Hur hanterar jag undantag när jag skapar kataloger?**  
+Använda `try-catch` block runt din kod för att skapa kataloger för att hantera potentiella undantag som obehörig åtkomst eller sökvägsproblem.
 
-**2. Kan Aspose.Slides skapa PowerPoint-filer direkt i en webbapplikation?**
-- Ja, det är möjligt genom att integrera Aspose.Slides med ASP.NET-applikationer, vilket möjliggör dynamisk filgenerering baserat på användarinmatningar.
+**2. Kan Aspose.Slides skapa PowerPoint-filer direkt i en webbapplikation?**  
+Ja, det är möjligt genom att integrera Aspose.Slides med ASP.NET-applikationer, vilket möjliggör dynamisk filgenerering baserat på användarinmatningar.
 
-**3. Finns det en gräns för hur många bilder jag kan lägga till former på med den här metoden?**
-- Den största begränsningen är ditt systemminne; Aspose.Slides hanterar dock resurser effektivt, så du bör kunna hantera stora presentationer med korrekt kodning.
+**3. Finns det en gräns för hur många bilder jag kan lägga till former på med den här metoden?**  
+Den största begränsningen är ditt systemminne; Aspose.Slides hanterar dock resurser effektivt, så du bör kunna hantera stora presentationer med korrekt kodning.
 
-**4. Hur anpassar jag utseendet på tillagda former?**
-- Använd metoder som `FillFormat` och `LineFormat` på formobjekt för att justera färger, kantlinjer med mera.
+**4. Hur anpassar jag utseendet på tillagda former?**  
+Använd metoder som `FillFormat` och `LineFormat` på formobjekt för att justera färger, kantlinjer med mera.
 
-**5. Vilka andra former kan jag lägga till med Aspose.Slides?**
-- Förutom ellipser kan du lägga till rektanglar, linjer, textrutor, bilder och olika fördefinierade eller anpassade former.
+**5. Vilka andra former kan jag lägga till med Aspose.Slides?**  
+Förutom ellipser kan du lägga till rektanglar, linjer, textrutor, bilder och olika fördefinierade eller anpassade former.
 
 ## Resurser
 

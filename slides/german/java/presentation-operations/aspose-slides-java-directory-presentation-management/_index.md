@@ -149,20 +149,20 @@ Sie haben nun gelernt, wie Sie Verzeichnisse effizient verwalten und dynamische 
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.Slides mit anderen Java-Frameworks verwenden?**
-- Ja, es lässt sich gut in Spring Boot-, Maven- und Gradle-Projekte integrieren.
+**F1: Kann ich Aspose.Slides mit anderen Java-Frameworks verwenden?**  
+Ja, es lässt sich gut in Spring Boot-, Maven- und Gradle-Projekte integrieren.
 
-**F2: Wie verarbeite ich große Präsentationen speichereffizient?**
-- Verwenden Sie die von Aspose bereitgestellten Streaming-APIs, um große Dateien zu verarbeiten, ohne sie vollständig in den Speicher zu laden.
+**F2: Wie verarbeite ich große Präsentationen speichereffizient?**  
+Verwenden Sie die von Aspose bereitgestellten Streaming-APIs, um große Dateien zu verarbeiten, ohne sie vollständig in den Speicher zu laden.
 
-**F3: Wie hoch sind die Lizenzkosten für die Verwendung von Aspose.Slides?**
-- Die Preise variieren je nach Nutzung. Besuchen Sie [Asposes Kaufseite](https://purchase.aspose.com/buy) für Details.
+**F3: Wie hoch sind die Lizenzkosten für die Verwendung von Aspose.Slides?**  
+Die Preise variieren je nach Nutzung. Besuchen Sie [Asposes Kaufseite](https://purchase.aspose.com/buy) für Details.
 
-**F4: Werden neben PPTX auch andere Dateiformate unterstützt?**
-- Ja, Aspose.Slides unterstützt mehrere Formate wie PDF, XPS und mehr.
+**F4: Werden neben PPTX auch andere Dateiformate unterstützt?**  
+Ja, Aspose.Slides unterstützt mehrere Formate wie PDF, XPS und mehr.
 
-**F5: Wie kann ich eine vorhandene Folie in einer Präsentation ändern?**
-- Verwenden Sie die `getSlides()` Methode, um auf Folien zuzugreifen und nach Bedarf Änderungen vorzunehmen.
+**F5: Wie kann ich eine vorhandene Folie in einer Präsentation ändern?**  
+Verwenden Sie die `getSlides()` Methode, um auf Folien zuzugreifen und nach Bedarf Änderungen vorzunehmen.
 
 ## Ressourcen
 

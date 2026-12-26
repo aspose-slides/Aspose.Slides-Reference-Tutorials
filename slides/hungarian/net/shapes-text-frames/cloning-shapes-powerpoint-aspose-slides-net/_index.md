@@ -162,20 +162,20 @@ Az Aspose.Slides képességeinek további felfedezéséhez merülj el a fejlette
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Slides minimális verziókövetelménye?**
-- A: Győződjön meg róla, hogy legalább egy újabb, stabil kiadással rendelkezik, amely kompatibilis a .NET keretrendszerével.
+**1. kérdés: Mi az Aspose.Slides minimális verziókövetelménye?**  
+Győződjön meg róla, hogy legalább egy újabb, stabil kiadással rendelkezik, amely kompatibilis a .NET keretrendszerével.
 
-**2. kérdés: Klónozhatok alakzatokat különböző prezentációk között?**
-- V: Igen, megnyithat egy másik bemutatót, és hasonlóképpen átvihet alakzatokat.
+**2. kérdés: Klónozhatok alakzatokat különböző prezentációk között?**  
+Igen, megnyithat egy másik bemutatót, és hasonlóképpen átvihet alakzatokat.
 
-**3. kérdés: Van mód arra, hogy az összes alakzatot tömegesen klónozzam egyik diáról a másikra?**
-- A: Végigmegyünk a forrásalakzat-gyűjteményen, és felhasználjuk `AddClone` minden egyes elemhez.
+**3. kérdés: Van mód arra, hogy az összes alakzatot tömegesen klónozzam egyik diáról a másikra?**  
+Végigmegyünk a forrásalakzat-gyűjteményen, és felhasználjuk `AddClone` minden egyes elemhez.
 
-**4. kérdés: Hogyan kezelhetem az összetett alakzatok tulajdonságait klónozás közben?**
-- A: Klónozás előtt győződjön meg róla, hogy figyelembe veszi az alakzatok esetleges speciális attribútumait vagy hatásait.
+**4. kérdés: Hogyan kezelhetem az összetett alakzatok tulajdonságait klónozás közben?**  
+Klónozás előtt győződjön meg róla, hogy figyelembe veszi az alakzatok esetleges speciális attribútumait vagy hatásait.
 
-**5. kérdés: Vannak-e licencdíjak, amelyeket figyelembe kell venni az Aspose.Slides esetében?**
-- V: Bár ingyenes próbaverzió áll rendelkezésre, a kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
+**5. kérdés: Vannak-e licencdíjak, amelyeket figyelembe kell venni az Aspose.Slides esetében?**  
+Bár ingyenes próbaverzió áll rendelkezésre, a kereskedelmi célú felhasználáshoz licenc vásárlása szükséges.
 
 ## Erőforrás
 

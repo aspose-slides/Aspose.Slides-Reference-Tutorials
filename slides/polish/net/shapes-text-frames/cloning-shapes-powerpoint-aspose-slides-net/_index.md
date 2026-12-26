@@ -162,20 +162,20 @@ Aby jeszcze lepiej poznać możliwości pakietu Aspose.Slides, zapoznaj się z b
 
 ## Sekcja FAQ
 
-**P1: Jaka jest minimalna wymagana wersja Aspose.Slides?**
-- A: Upewnij się, że masz przynajmniej najnowszą stabilną wersję zgodną z platformą .NET Framework.
+**P1: Jaka jest minimalna wymagana wersja Aspose.Slides?**  
+Upewnij się, że masz przynajmniej najnowszą stabilną wersję zgodną z platformą .NET Framework.
 
-**P2: Czy mogę klonować kształty pomiędzy różnymi prezentacjami?**
-- O: Tak, możesz otworzyć inną prezentację i przenieść kształty w podobny sposób.
+**P2: Czy mogę klonować kształty pomiędzy różnymi prezentacjami?**  
+Tak, możesz otworzyć inną prezentację i przenieść kształty w podobny sposób.
 
-**P3: Czy istnieje możliwość zbiorczego klonowania wszystkich kształtów z jednego slajdu do drugiego?**
-- A: Przejdź przez zbiór kształtów źródłowych i użyj `AddClone` dla każdego elementu.
+**P3: Czy istnieje możliwość zbiorczego klonowania wszystkich kształtów z jednego slajdu do drugiego?**  
+Przejdź przez zbiór kształtów źródłowych i użyj `AddClone` dla każdego elementu.
 
-**P4: Jak radzić sobie ze złożonymi właściwościami kształtów podczas klonowania?**
-- A: Przed klonowaniem upewnij się, że uwzględniłeś wszystkie specjalne atrybuty i efekty kształtów.
+**P4: Jak radzić sobie ze złożonymi właściwościami kształtów podczas klonowania?**  
+Przed klonowaniem upewnij się, że uwzględniłeś wszystkie specjalne atrybuty i efekty kształtów.
 
-**P5: Czy korzystając z Aspose.Slides trzeba brać pod uwagę opłaty licencyjne?**
-- A: Dostępna jest bezpłatna wersja próbna, jednak do użytku komercyjnego wymagany jest zakup licencji.
+**P5: Czy korzystając z Aspose.Slides trzeba brać pod uwagę opłaty licencyjne?**  
+Dostępna jest bezpłatna wersja próbna, jednak do użytku komercyjnego wymagany jest zakup licencji.
 
 ## Zasoby
 

@@ -111,16 +111,22 @@ When working with complex presentations in .NET:
 ## Conclusion
 In this guide, you've learned how to create composite custom shapes using Aspose.Slides for .NET. By following the outlined steps, you can enhance your presentations with complex designs tailored to your needs. If you found this tutorial helpful, explore more of what Aspose.Slides offers by diving into its [documentation](https://reference.aspose.com/slides/net/).
 ## FAQ Section
-**Q1: What is a composite shape in Aspose.Slides?**
-- A composite shape combines multiple geometric paths into one custom design.
-**Q2: How do I install Aspose.Slides for .NET?**
-- Use the .NET CLI, Package Manager Console, or NuGet Package Manager to add the package to your project.
-**Q3: Can I use Aspose.Slides in commercial projects?**
-- Yes, but a valid license is required. Start with a free trial if exploring its capabilities.
-**Q4: What are common issues when creating composite shapes?**
-- Ensure paths are properly defined and compatible for merging; check for licensing errors.
-**Q5: How can I optimize performance in my Aspose.Slides applications?**
-- Use efficient data handling practices, keep your library updated, and manage memory usage effectively.
+
+**Q1: What is a composite shape in Aspose.Slides?**  
+A composite shape combines multiple geometric paths into one custom design.
+
+**Q2: How do I install Aspose.Slides for .NET?**  
+Use the .NET CLI, Package Manager Console, or NuGet Package Manager to add the package to your project.
+
+**Q3: Can I use Aspose.Slides in commercial projects?**  
+Yes, but a valid license is required. Start with a free trial if exploring its capabilities.
+
+**Q4: What are common issues when creating composite shapes?**  
+Ensure paths are properly defined and compatible for merging; check for licensing errors.
+
+**Q5: How can I optimize performance in my Aspose.Slides applications?**  
+Use efficient data handling practices, keep your library updated, and manage memory usage effectively.
+
 ## Resources
 For more information, refer to:
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)

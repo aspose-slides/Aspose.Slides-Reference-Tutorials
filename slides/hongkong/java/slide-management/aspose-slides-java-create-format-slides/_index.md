@@ -171,20 +171,21 @@ pres.save(outputPath, SaveFormat.Pptx);
 使用 Aspose.Slides for Java 建立簡報既強大又靈活。透過了解初始化簡報、新增形狀、格式化文字和儲存工作的基礎知識，您可以自動執行投影片建立的許多方面。透過探索進階功能進行進一步實驗 [Aspose 文檔](https://reference.aspose.com/slides/java/)。您接下來要創作什麼？
 
 ## 常見問題部分
-**問題 1：** 如何開始使用 Aspose.Slides for Java？
-- **一個：** 首先將庫添加到您的項目中，並從 [下載頁面](https://releases。aspose.com/slides/java/).
 
-**問題2：** 我可以在同一段落中使用不同的字體來格式化文字嗎？
-- **一個：** 是的，您可以將單獨的格式選項套用至段落內的部分。
+**問題 1: 如何開始使用 Aspose.Slides for Java？**  
+首先將庫添加到您的項目中，並從 [下載頁面](https://releases。aspose.com/slides/java/).
 
-**問題3：** 如何在 Aspose.Slides 中處理影像？
-- **一個：** 您可以使用 `addPictureFrame()` 投影片形狀集合上的方法。
+**問題 2: 我可以在同一段落中使用不同的字體來格式化文字嗎？**  
+是的，您可以將單獨的格式選項套用至段落內的部分。
 
-**問題4：** 是否可以在不同的格式之間轉換簡報？
-- **一個：** 絕對地！使用 `save()` 採用適當的方法 `SaveFormat` 選項。
+**問題 3: 如何在 Aspose.Slides 中處理影像？**  
+您可以使用 `addPictureFrame()` 投影片形狀集合上的方法。
 
-**問題5：** 使用 Aspose.Slides 時有哪些常見問題？如何解決這些問題？
-- **一個：** 確保您的庫版本是最新的，並檢查是否有任何缺少的依賴項。諮詢 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區支持。
+**問題 4: 是否可以在不同的格式之間轉換簡報？**  
+絕對地！使用 `save()` 採用適當的方法 `SaveFormat` 選項。
+
+**問題 5: 使用 Aspose.Slides 時有哪些常見問題？如何解決這些問題？**  
+確保您的庫版本是最新的，並檢查是否有任何缺少的依賴項。諮詢 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區支持。
 
 ## 資源
 如需進一步探索和故障排除，請參閱以下資源：

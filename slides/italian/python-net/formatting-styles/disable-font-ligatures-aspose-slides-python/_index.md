@@ -136,20 +136,20 @@ Pronti a portare le vostre presentazioni a un livello superiore? Implementate qu
 
 ## Sezione FAQ
 
-**D1: Perché disattivare le legature dei caratteri nelle esportazioni HTML?**
-- **UN**:Disattivare le legature garantisce la coerenza del testo, aspetto particolarmente importante per il branding e l'accessibilità.
+**D1: Perché disattivare le legature dei caratteri nelle esportazioni HTML?**  
+**UN**:Disattivare le legature garantisce la coerenza del testo, aspetto particolarmente importante per il branding e l'accessibilità.
 
-**D2: Posso modificare altre impostazioni di esportazione utilizzando Aspose.Slides?**
-- **UN**: SÌ, `HtmlOptions` offre molteplici configurazioni per personalizzare ulteriormente l'output.
+**D2: Posso modificare altre impostazioni di esportazione utilizzando Aspose.Slides?**  
+**UN**: SÌ, `HtmlOptions` offre molteplici configurazioni per personalizzare ulteriormente l'output.
 
-**D3: Aspose.Slides è gratuito?**
-- **UN**: È disponibile una versione di prova per effettuare dei test, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza.
+**D3: Aspose.Slides è gratuito?**  
+**UN**: È disponibile una versione di prova per effettuare dei test, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza.
 
-**D4: Cosa succede se riscontro degli errori durante l'esportazione?**
-- **UN**: Controlla i percorsi dei file e assicurati di utilizzare la versione più recente della libreria. Fai riferimento a [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
+**D4: Cosa succede se riscontro degli errori durante l'esportazione?**  
+**UN**: Controlla i percorsi dei file e assicurati di utilizzare la versione più recente della libreria. Fai riferimento a [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
 
-**D5: Come posso integrare Aspose.Slides con altri sistemi?**
-- **UN**Utilizza la sua API per automatizzare le esportazioni in vari ambienti, dalle applicazioni web alle utilità desktop.
+**D5: Come posso integrare Aspose.Slides con altri sistemi?**  
+**UN**Utilizza la sua API per automatizzare le esportazioni in vari ambienti, dalle applicazioni web alle utilità desktop.
 
 ## Risorse
 

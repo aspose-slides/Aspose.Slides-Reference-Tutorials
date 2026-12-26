@@ -152,20 +152,20 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk menginte
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menambahkan beberapa video ke satu slide?**
-- Ya, Anda dapat menambahkan beberapa bingkai video ke slide mana pun dengan mengulangi `AddVideoFrame` metode untuk setiap video.
+**Q1: Dapatkah saya menambahkan beberapa video ke satu slide?**  
+Ya, Anda dapat menambahkan beberapa bingkai video ke slide mana pun dengan mengulangi `AddVideoFrame` metode untuk setiap video.
 
-**Q2: Format file apa yang didukung untuk menyematkan video?**
-- Aspose.Slides mendukung format video umum seperti AVI dan MP4. Periksa dokumentasi resmi untuk daftar lengkapnya.
+**Q2: Format file apa yang didukung untuk menyematkan video?**  
+Aspose.Slides mendukung format video umum seperti AVI dan MP4. Periksa dokumentasi resmi untuk daftar lengkapnya.
 
-**Q3: Bagaimana cara menangani berkas video panjang dalam presentasi?**
-- Pertimbangkan untuk memangkas video ke bagian yang penting saja atau menautkan ke sumber media eksternal jika panjangnya menjadi masalah.
+**Q3: Bagaimana cara menangani berkas video panjang dalam presentasi?**  
+Pertimbangkan untuk memangkas video ke bagian yang penting saja atau menautkan ke sumber media eksternal jika panjangnya menjadi masalah.
 
-**Q4: Apakah mungkin untuk menyesuaikan kontrol pemutaran dalam slide?**
-- Sementara Aspose.Slides memungkinkan konfigurasi pengaturan pemutaran dasar, penyesuaian kontrol lanjutan mungkin memerlukan logika pemrograman tambahan.
+**Q4: Apakah mungkin untuk menyesuaikan kontrol pemutaran dalam slide?**  
+Sementara Aspose.Slides memungkinkan konfigurasi pengaturan pemutaran dasar, penyesuaian kontrol lanjutan mungkin memerlukan logika pemrograman tambahan.
 
-**Q5: Dapatkah saya menggunakan fitur ini di aplikasi web?**
-- Ya, Aspose.Slides untuk .NET dapat digunakan dalam aplikasi sisi server untuk membuat presentasi dengan video tertanam secara terprogram.
+**Q5: Dapatkah saya menggunakan fitur ini di aplikasi web?**  
+Ya, Aspose.Slides untuk .NET dapat digunakan dalam aplikasi sisi server untuk membuat presentasi dengan video tertanam secara terprogram.
 
 ## Sumber daya
 

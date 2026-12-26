@@ -152,20 +152,20 @@ Para explorar mais os recursos do Aspose.Slides, considere integrar tipos de mí
 
 ## Seção de perguntas frequentes
 
-**P1: Posso adicionar vários vídeos a um único slide?**
-- Sim, você pode adicionar vários quadros de vídeo a qualquer slide repetindo o `AddVideoFrame` método para cada vídeo.
+**P1: Posso adicionar vários vídeos a um único slide?**  
+Sim, você pode adicionar vários quadros de vídeo a qualquer slide repetindo o `AddVideoFrame` método para cada vídeo.
 
-**P2: Quais formatos de arquivo são suportados para incorporação de vídeos?**
-- O Aspose.Slides suporta formatos de vídeo comuns, como AVI e MP4. Consulte a documentação oficial para obter uma lista completa.
+**P2: Quais formatos de arquivo são suportados para incorporação de vídeos?**  
+O Aspose.Slides suporta formatos de vídeo comuns, como AVI e MP4. Consulte a documentação oficial para obter uma lista completa.
 
-**P3: Como lidar com arquivos de vídeo longos em apresentações?**
-- Considere cortar os vídeos para partes essenciais ou vinculá-los a fontes de mídia externas se a duração se tornar um problema.
+**P3: Como lidar com arquivos de vídeo longos em apresentações?**  
+Considere cortar os vídeos para partes essenciais ou vinculá-los a fontes de mídia externas se a duração se tornar um problema.
 
-**P4: É possível personalizar os controles de reprodução dentro do slide?**
-- Embora o Aspose.Slides permita a configuração de configurações básicas de reprodução, a personalização avançada do controle pode exigir lógica de programação adicional.
+**P4: É possível personalizar os controles de reprodução dentro do slide?**  
+Embora o Aspose.Slides permita a configuração de configurações básicas de reprodução, a personalização avançada do controle pode exigir lógica de programação adicional.
 
-**P5: Posso usar esse recurso em um aplicativo web?**
-- Sim, o Aspose.Slides para .NET pode ser usado em aplicativos do lado do servidor para gerar apresentações com vídeos incorporados programaticamente.
+**P5: Posso usar esse recurso em um aplicativo web?**  
+Sim, o Aspose.Slides para .NET pode ser usado em aplicativos do lado do servidor para gerar apresentações com vídeos incorporados programaticamente.
 
 ## Recursos
 

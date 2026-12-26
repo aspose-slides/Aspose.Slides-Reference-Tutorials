@@ -160,20 +160,21 @@ namespace PresentationToStreamExample
 准备好开始了吗？尝试在您的下一个.NET项目中实施此解决方案，并探索Aspose.Slides提供的丰富功能！
 
 ## 常见问题解答部分
-**问题 1：我可以将 Aspose.Slides 与其他编程语言一起使用吗？**
-- 是的，Aspose.Slides 适用于 Java、Python 等。
 
-**问题 2：如何高效地处理大型演示文稿？**
-- 考虑分块处理幻灯片并使用异步方法来更好地管理资源。
+**我可以将 Aspose.Slides 与其他编程语言一起使用吗？**  
+是的，Aspose.Slides 适用于 Java、Python 等。
 
-**Q3：有没有办法在演示文稿中添加图像？**
-- 当然！使用 `presentation.Slides[0].Shapes.AddPictureFrame()` 使用您的图像文件流。
+**如何高效地处理大型演示文稿？**  
+考虑分块处理幻灯片并使用异步方法来更好地管理资源。
 
-**问题 4：除了 PPTX 之外，我还可以将演示文稿保存为哪些格式？**
-- Aspose.Slides 支持多种格式保存，例如 PDF 和 ODP。
+**有没有办法在演示文稿中添加图像？**  
+当然！使用 `presentation.Slides[0].Shapes.AddPictureFrame()` 使用您的图像文件流。
 
-**问题 5：如何解决流的常见问题？**
-- 确保使用以下方法正确处理流 `using` 语句来防止内存泄漏或访问冲突。
+**除了 PPTX 之外，我还可以将演示文稿保存为哪些格式？**  
+Aspose.Slides 支持多种格式保存，例如 PDF 和 ODP。
+
+**如何解决流的常见问题？**  
+确保使用以下方法正确处理流 `using` 语句来防止内存泄漏或访问冲突。
 
 ## 资源
 探索这些资源以获取更多信息和支持：

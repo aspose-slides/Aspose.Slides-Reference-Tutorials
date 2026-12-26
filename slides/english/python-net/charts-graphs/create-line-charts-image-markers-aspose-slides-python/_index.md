@@ -195,20 +195,20 @@ You now know how to create line charts with image markers using Aspose.Slides fo
 
 ## FAQ Section
 
-**Q1: How do I install Aspose.Slides for Python?**
-- Install using `pip install aspose.slides`.
+**Q1: How do I install Aspose.Slides for Python?**  
+Install using `pip install aspose.slides`.
 
-**Q2: Can I use images of any format as markers?**
-- Yes, ensure the image paths are correct and supported by your environment.
+**Q2: Can I use images of any format as markers?**  
+Yes, ensure the image paths are correct and supported by your environment.
 
-**Q3: What if my presentation file doesn’t save properly?**
-- Check directory permissions and validate file paths used.
+**Q3: What if my presentation file doesn’t save properly?**  
+Check directory permissions and validate file paths used.
 
-**Q4: How do I obtain a license for Aspose.Slides?**
-- Visit [Aspose's Purchase Page](https://purchase.aspose.com/buy) or request a temporary license here: [Temporary License Request](https://purchase.aspose.com/temporary-license/).
+**Q4: How do I obtain a license for Aspose.Slides?**  
+Visit [Aspose's Purchase Page](https://purchase.aspose.com/buy) or request a temporary license here: [Temporary License Request](https://purchase.aspose.com/temporary-license/).
 
-**Q5: Are there limitations on the number of charts in a presentation?**
-- Performance may vary based on system resources; optimize chart usage accordingly.
+**Q5: Are there limitations on the number of charts in a presentation?**  
+Performance may vary based on system resources; optimize chart usage accordingly.
 
 ## Resources
 

@@ -190,20 +190,20 @@ Most már tudja, hogyan hozhat létre vonaldiagramokat képjelölőkkel az Aspos
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**
-- Telepítés a következővel: `pip install aspose.slides`.
+**1. kérdés: Hogyan telepíthetem az Aspose.Slides Pythonhoz készült verzióját?**  
+Telepítés a következővel: `pip install aspose.slides`.
 
-**2. kérdés: Bármilyen formátumú képet használhatok jelölőként?**
-- Igen, győződjön meg arról, hogy a képelérési utak helyesek és a környezet támogatja őket.
+**2. kérdés: Bármilyen formátumú képet használhatok jelölőként?**  
+Igen, győződjön meg arról, hogy a képelérési utak helyesek és a környezet támogatja őket.
 
-**3. kérdés: Mi a teendő, ha a prezentációs fájlom nem mentődik el megfelelően?**
-- Ellenőrizze a könyvtárengedélyeket és érvényesítse a használt fájlelérési utakat.
+**3. kérdés: Mi a teendő, ha a prezentációs fájlom nem mentődik el megfelelően?**  
+Ellenőrizze a könyvtárengedélyeket és érvényesítse a használt fájlelérési utakat.
 
-**4. kérdés: Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
-- Látogatás [Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy igényeljen ideiglenes engedélyt itt: [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/).
+**4. kérdés: Hogyan szerezhetek licencet az Aspose.Slides-hoz?**  
+Látogatás [Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy igényeljen ideiglenes engedélyt itt: [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/).
 
-**5. kérdés: Vannak-e korlátozások a diagramok számára vonatkozóan egy prezentációban?**
-- A teljesítmény a rendszer erőforrásaitól függően változhat; ennek megfelelően optimalizálja a diagramhasználatot.
+**5. kérdés: Vannak-e korlátozások a diagramok számára vonatkozóan egy prezentációban?**  
+A teljesítmény a rendszer erőforrásaitól függően változhat; ennek megfelelően optimalizálja a diagramhasználatot.
 
 ## Erőforrás
 

@@ -143,20 +143,21 @@ Bạn đã học cách tạo các bài thuyết trình động với Aspose.Slid
 Để khám phá thêm các tính năng của Aspose.Slides, hãy cân nhắc tìm hiểu tài liệu hướng dẫn mở rộng hoặc thử nghiệm các chức năng bổ sung như hoạt ảnh và chuyển tiếp.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho Python?**
-- **MỘT**: Sử dụng `pip install aspose.slides` trong thiết bị đầu cuối của bạn.
 
-**Câu hỏi 2: Tôi có thể sử dụng thư viện này để xử lý hàng loạt bài thuyết trình không?**
-- **MỘT**: Có, bạn có thể tự động hóa các tác vụ trên nhiều tệp bằng cách sử dụng vòng lặp và hàm.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho Python?**  
+**MỘT**: Sử dụng `pip install aspose.slides` trong thiết bị đầu cuối của bạn.
 
-**Câu hỏi 3: Các tính năng chính của Aspose.Slides Python là gì?**
-- **MỘT**: Nền trang chiếu có thể tùy chỉnh, sắp xếp phần, khung thu phóng tóm tắt và nhiều tính năng khác.
+**Câu hỏi 2: Tôi có thể sử dụng thư viện này để xử lý hàng loạt bài thuyết trình không?**  
+**MỘT**: Có, bạn có thể tự động hóa các tác vụ trên nhiều tệp bằng cách sử dụng vòng lặp và hàm.
 
-**Câu hỏi 4: Sử dụng Aspose.Slides có mất phí không?**
-- **MỘT**: Bạn có thể dùng thử miễn phí với giấy phép tạm thời. Việc mua là tùy chọn dựa trên nhu cầu của bạn.
+**Câu hỏi 3: Các tính năng chính của Aspose.Slides Python là gì?**  
+**MỘT**: Nền trang chiếu có thể tùy chỉnh, sắp xếp phần, khung thu phóng tóm tắt và nhiều tính năng khác.
 
-**Câu hỏi 5: Tôi phải làm thế nào để xin cấp giấy phép tạm thời?**
-- **MỘT**: Ghé thăm [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
+**Câu hỏi 4: Sử dụng Aspose.Slides có mất phí không?**  
+**MỘT**: Bạn có thể dùng thử miễn phí với giấy phép tạm thời. Việc mua là tùy chọn dựa trên nhu cầu của bạn.
+
+**Câu hỏi 5: Tôi phải làm thế nào để xin cấp giấy phép tạm thời?**  
+**MỘT**: Ghé thăm [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một.
 
 ## Tài nguyên
 - [Tài liệu Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)

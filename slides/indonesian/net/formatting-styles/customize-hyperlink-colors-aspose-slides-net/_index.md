@@ -164,20 +164,20 @@ Jelajahi fitur-fitur Aspose.Slides lainnya untuk menyesuaikan dan mengotomatiska
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menggunakan Aspose.Slides tanpa lisensi?**
-- A1: Ya, tetapi dengan batasan fungsionalitas selama masa uji coba.
+**Q1: Dapatkah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi dengan batasan fungsionalitas selama masa uji coba.
 
-**Q2: Bagaimana cara memperbarui warna hyperlink yang ada?**
-- Q2: Ambil bentuk dan porsinya, lalu sesuaikan `PortionFormat.FillFormat.SolidFillColor.Color`.
+**Q2: Bagaimana cara memperbarui warna hyperlink yang ada?**  
+Ambil bentuk dan porsinya, lalu sesuaikan `PortionFormat.FillFormat.SolidFillColor.Color`.
 
-**Q3: Apakah mungkin untuk menerapkan warna berbeda ke beberapa hyperlink dalam satu slide?**
-- A3: Tentu saja! Ulangi saja proses untuk setiap hyperlink dengan pengaturan warna yang Anda inginkan.
+**Q3: Apakah mungkin untuk menerapkan warna berbeda ke beberapa hyperlink dalam satu slide?**  
+Tentu saja! Ulangi saja proses untuk setiap hyperlink dengan pengaturan warna yang Anda inginkan.
 
-**Q4: Apa saja masalah umum saat mengatur warna hyperlink?**
-- A4: Masalah umum termasuk pengaturan properti yang salah atau tidak menentukan `ColorSource` benar.
+**Q4: Apa saja masalah umum saat mengatur warna hyperlink?**  
+Masalah umum termasuk pengaturan properti yang salah atau tidak menentukan `ColorSource` benar.
 
-**Q5: Bagaimana saya dapat memastikan presentasi saya tetap efisien dalam hal kinerja?**
-- A5: Gunakan praktik manajemen memori yang efisien dan optimalkan penggunaan sumber daya dengan menangani objek dengan benar.
+**Q5: Bagaimana saya dapat memastikan presentasi saya tetap efisien dalam hal kinerja?**  
+Gunakan praktik manajemen memori yang efisien dan optimalkan penggunaan sumber daya dengan menangani objek dengan benar.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/net/)

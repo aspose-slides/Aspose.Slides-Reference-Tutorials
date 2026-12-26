@@ -139,20 +139,21 @@ Je hebt nu geleerd hoe je tabellen in PowerPoint kunt maken en opmaken met Aspos
 Klaar voor de volgende stap? Probeer deze oplossing eens in een echt project en zie hoe het je workflow transformeert!
 
 ## FAQ-sectie
-**1. Hoe installeer ik Aspose.Slides voor Java?**
-- U kunt Maven, Gradle gebruiken of rechtstreeks downloaden van de [Aspose-website](https://releases.aspose.com/slides/java/).
 
-**2. Kan ik alleen specifieke celranden opmaken?**
-- Ja, u kunt elke rand individueel aanpassen met `getCellFormat().getBorderTop()`, `getBorderBottom()`, enz.
+**1. Hoe installeer ik Aspose.Slides voor Java?**  
+U kunt Maven, Gradle gebruiken of rechtstreeks downloaden van de [Aspose-website](https://releases.aspose.com/slides/java/).
 
-**3. Wat als mijn tabelgegevens de diaruimte overschrijden?**
-- Overweeg de kolombreedte aan te passen of gegevens over meerdere dia's te verdelen voor een betere leesbaarheid.
+**2. Kan ik alleen specifieke celranden opmaken?**  
+Ja, u kunt elke rand individueel aanpassen met `getCellFormat().getBorderTop()`, `getBorderBottom()`, enz.
 
-**4. Hoe verander ik de kleur van de achtergrond van een cel?**
-- Gebruik `cell.getFillFormat().setFillType(FillType.Solid)` en stel de gewenste kleur in met `getSolidFillColor().setColor()`.
+**3. Wat als mijn tabelgegevens de diaruimte overschrijden?**  
+Overweeg de kolombreedte aan te passen of gegevens over meerdere dia's te verdelen voor een betere leesbaarheid.
 
-**5. Zijn er beperkingen aan het gebruik van Aspose.Slides voor Java in commerciële projecten?**
-- Zorg ervoor dat u over de juiste licentie beschikt als u de app na de proefperiode wilt gebruiken of voor commerciële doeleinden.
+**4. Hoe verander ik de kleur van de achtergrond van een cel?**  
+Gebruik `cell.getFillFormat().setFillType(FillType.Solid)` en stel de gewenste kleur in met `getSolidFillColor().setColor()`.
+
+**5. Zijn er beperkingen aan het gebruik van Aspose.Slides voor Java in commerciële projecten?**  
+Zorg ervoor dat u over de juiste licentie beschikt als u de app na de proefperiode wilt gebruiken of voor commerciële doeleinden.
 
 ## Bronnen
 Voor meer informatie kunt u de volgende bronnen raadplegen:

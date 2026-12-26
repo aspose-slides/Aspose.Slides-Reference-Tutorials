@@ -121,20 +121,20 @@ Questo tutorial ha esplorato il recupero di intervalli di dati di grafici utiliz
 
 ## Sezione FAQ
 
-**Domanda 1:** Quali sono i requisiti di sistema per utilizzare Aspose.Slides .NET?
-- **UN:** Sono richiesti un ambiente .NET compatibile e conoscenze di base della programmazione C#.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Slides .NET?**  
+Sono richiesti un ambiente .NET compatibile e conoscenze di base della programmazione C#.
 
-**D2:** Come posso gestire grandi set di dati nei grafici senza compromettere le prestazioni?
-- **UN:** Utilizzare strutture dati efficienti e gestire la memoria eliminando rapidamente gli oggetti.
+**Come posso gestire grandi set di dati nei grafici senza compromettere le prestazioni?**  
+Utilizzare strutture dati efficienti e gestire la memoria eliminando rapidamente gli oggetti.
 
-**D3:** Aspose.Slides può funzionare con presentazioni contenenti più tipi di grafici?
-- **UN:** Sì, supporta vari tipi di grafici. Assicurati di utilizzare il formato corretto `ChartType` quando si aggiungono grafici.
+**Aspose.Slides può funzionare con presentazioni contenenti più tipi di grafici?**  
+Sì, supporta vari tipi di grafici. Assicurati di utilizzare il formato corretto `ChartType` quando si aggiungono grafici.
 
-**D4:** Cosa succede se riscontro errori durante il recupero degli intervalli di dati?
-- **UN:** Verificare che il grafico sia stato compilato correttamente e sia presente nella diapositiva.
+**Cosa succede se riscontro errori durante il recupero degli intervalli di dati?**  
+Verificare che il grafico sia stato compilato correttamente e sia presente nella diapositiva.
 
-**D5:** Come posso aggiornare i dati del grafico a livello di programmazione?
-- **UN:** Utilizza i metodi Aspose.Slides per manipolare gli oggetti dati del grafico direttamente all'interno del codice.
+**Come posso aggiornare i dati del grafico a livello di programmazione?**  
+Utilizza i metodi Aspose.Slides per manipolare gli oggetti dati del grafico direttamente all'interno del codice.
 
 ## Risorse
 

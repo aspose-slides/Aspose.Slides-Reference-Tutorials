@@ -190,20 +190,20 @@ Teraz wiesz, jak tworzyć wykresy liniowe z markerami obrazów za pomocą Aspose
 
 ## Sekcja FAQ
 
-**P1: Jak zainstalować Aspose.Slides dla języka Python?**
-- Zainstaluj za pomocą `pip install aspose.slides`.
+**P1: Jak zainstalować Aspose.Slides dla języka Python?**  
+Zainstaluj za pomocą `pip install aspose.slides`.
 
-**P2: Czy mogę używać obrazów w dowolnym formacie jako znaczników?**
-- Tak, sprawdź, czy ścieżki do obrazów są poprawne i obsługiwane przez Twoje środowisko.
+**P2: Czy mogę używać obrazów w dowolnym formacie jako znaczników?**  
+Tak, sprawdź, czy ścieżki do obrazów są poprawne i obsługiwane przez Twoje środowisko.
 
-**P3: Co zrobić, jeśli plik mojej prezentacji nie zostanie zapisany prawidłowo?**
-- Sprawdź uprawnienia do katalogów i zweryfikuj używane ścieżki plików.
+**P3: Co zrobić, jeśli plik mojej prezentacji nie zostanie zapisany prawidłowo?**  
+Sprawdź uprawnienia do katalogów i zweryfikuj używane ścieżki plików.
 
-**P4: Jak uzyskać licencję na Aspose.Slides?**
-- Odwiedzać [Strona zakupów Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję tutaj: [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/).
+**P4: Jak uzyskać licencję na Aspose.Slides?**  
+Odwiedzać [Strona zakupów Aspose](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję tutaj: [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/).
 
-**P5: Czy istnieją ograniczenia co do liczby wykresów w prezentacji?**
-- Wydajność może się różnić w zależności od zasobów systemowych. Należy odpowiednio zoptymalizować wykorzystanie wykresów.
+**P5: Czy istnieją ograniczenia co do liczby wykresów w prezentacji?**  
+Wydajność może się różnić w zależności od zasobów systemowych. Należy odpowiednio zoptymalizować wykorzystanie wykresów.
 
 ## Zasoby
 

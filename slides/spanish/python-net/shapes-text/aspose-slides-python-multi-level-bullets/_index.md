@@ -171,20 +171,20 @@ Has aprendido a crear viñetas de varios niveles en una presentación con Aspose
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuál es el número máximo de niveles de viñetas admitidos?**
-- Aspose.Slides permite varios niveles de anidamiento; sin embargo, la claridad visual debe guiar la cantidad que utilice en la práctica.
+**P1: ¿Cuál es el número máximo de niveles de viñetas admitidos?**  
+Aspose.Slides permite varios niveles de anidamiento; sin embargo, la claridad visual debe guiar la cantidad que utilice en la práctica.
 
-**P2: ¿Puedo personalizar los colores y las formas de las viñetas?**
-- Sí, puedes configurar tanto el color como la forma de las viñetas usando varias propiedades disponibles en Aspose.Slides.
+**P2: ¿Puedo personalizar los colores y las formas de las viñetas?**  
+Sí, puedes configurar tanto el color como la forma de las viñetas usando varias propiedades disponibles en Aspose.Slides.
 
-**P3: ¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**
-- Utilice prácticas que hagan un uso eficiente de la memoria, como borrar recursos no utilizados y estructurar su código para minimizar el uso de recursos.
+**P3: ¿Cómo puedo gestionar presentaciones grandes de manera eficiente?**  
+Utilice prácticas que hagan un uso eficiente de la memoria, como borrar recursos no utilizados y estructurar su código para minimizar el uso de recursos.
 
-**P4: ¿Es posible integrar Aspose.Slides con otras bibliotecas de Python?**
-- Sí, puedes combinarlo con bibliotecas como Pandas para la generación de diapositivas basadas en datos o Matplotlib para visualizaciones.
+**P4: ¿Es posible integrar Aspose.Slides con otras bibliotecas de Python?**  
+Sí, puedes combinarlo con bibliotecas como Pandas para la generación de diapositivas basadas en datos o Matplotlib para visualizaciones.
 
-**P5: ¿Dónde puedo encontrar más ejemplos de funciones avanzadas en Aspose.Slides?**
-- Comprueba el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/) y explorar los foros de la comunidad para obtener opiniones de otros usuarios.
+**P5: ¿Dónde puedo encontrar más ejemplos de funciones avanzadas en Aspose.Slides?**  
+Comprueba el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/) y explorar los foros de la comunidad para obtener opiniones de otros usuarios.
 
 ## Recursos
 

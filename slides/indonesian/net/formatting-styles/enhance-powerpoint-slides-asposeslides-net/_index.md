@@ -145,20 +145,20 @@ Siap untuk mencobanya? Baca dokumentasinya di [Dokumentasi Aspose](https://refer
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menginstal Aspose.Slides pada sistem Linux?**
-- Gunakan .NET Core, yang kompatibel dengan berbagai platform. Ikuti langkah-langkah serupa seperti di atas untuk menambahkan paket.
+**Q1: Bagaimana cara menginstal Aspose.Slides pada sistem Linux?**  
+Gunakan .NET Core, yang kompatibel dengan berbagai platform. Ikuti langkah-langkah serupa seperti di atas untuk menambahkan paket.
 
-**Q2: Dapatkah saya memformat bentuk lain menggunakan Aspose.Slides?**
-- Ya, Anda dapat menerapkan pemformatan ke berbagai bentuk di luar bingkai gambar menggunakan metode Aspose.Slides.
+**Q2: Dapatkah saya memformat bentuk lain menggunakan Aspose.Slides?**  
+Ya, Anda dapat menerapkan pemformatan ke berbagai bentuk di luar bingkai gambar menggunakan metode Aspose.Slides.
 
-**Q3: Apakah ada cara untuk mengotomatiskan pembuatan slide secara massal?**
-- Tentu saja. Gunakan loop dan tentukan properti secara terprogram untuk setiap slide guna mengotomatiskan proses.
+**Q3: Apakah ada cara untuk mengotomatiskan pembuatan slide secara massal?**  
+Tentu saja. Gunakan loop dan tentukan properti secara terprogram untuk setiap slide guna mengotomatiskan proses.
 
-**Q4: Bagaimana jika berkas gambar saya tidak dimuat dengan benar?**
-- Pastikan jalur gambar Anda benar dan format file didukung oleh PowerPoint.
+**Q4: Bagaimana jika berkas gambar saya tidak dimuat dengan benar?**  
+Pastikan jalur gambar Anda benar dan format file didukung oleh PowerPoint.
 
-**Q5: Dapatkah saya menerapkan sudut rotasi yang berbeda secara dinamis berdasarkan konten?**
-- Ya, Anda dapat mengatur logika kondisional dalam kode Anda untuk menyesuaikan sudut rotasi menurut kriteria tertentu.
+**Q5: Dapatkah saya menerapkan sudut rotasi yang berbeda secara dinamis berdasarkan konten?**  
+Ya, Anda dapat mengatur logika kondisional dalam kode Anda untuk menyesuaikan sudut rotasi menurut kriteria tertentu.
 
 ## Sumber daya
 Untuk pembelajaran dan dukungan lebih lanjut:

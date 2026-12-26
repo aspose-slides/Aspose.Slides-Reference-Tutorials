@@ -154,20 +154,20 @@ Como próximos passos, considere explorar outros recursos do Aspose.Slides, como
 
 ## Seção de perguntas frequentes
 
-**P1: Posso adicionar comentários a vários slides de uma só vez?**
-- Sim, itere através do `Slides` coleção e aplique o código de adição de comentário para cada slide, conforme necessário.
+**Posso adicionar comentários a vários slides de uma só vez?**  
+Sim, itere através do `Slides` coleção e aplique o código de adição de comentário para cada slide, conforme necessário.
 
-**P2: Como faço para remover um comentário?**
-- Use o `RemoveAt` método sobre o `Comments` coleção de um autor ou slide para excluir comentários específicos.
+**Como faço para remover um comentário?**  
+Use o `RemoveAt` método sobre o `Comments` coleção de um autor ou slide para excluir comentários específicos.
 
-**P3: Há alguma limitação na adição de comentários com o Aspose.Slides?**
-- Não há limitações significativas, mas tenha cuidado com o tamanho do arquivo e o desempenho ao trabalhar com apresentações muito grandes.
+**Há alguma limitação na adição de comentários com o Aspose.Slides?**  
+Não há limitações significativas, mas tenha cuidado com o tamanho do arquivo e o desempenho ao trabalhar com apresentações muito grandes.
 
-**T4: Como altero o estilo da fonte de um comentário?**
-- Modificar o `PortionFormat` propriedades para ajustar o estilo da fonte, o tamanho e a cor do texto nos comentários.
+**Como altero o estilo da fonte de um comentário?**  
+Modificar o `PortionFormat` propriedades para ajustar o estilo da fonte, o tamanho e a cor do texto nos comentários.
 
-**P5: O Aspose.Slides funciona com versões mais antigas de arquivos do PowerPoint?**
-- Sim, o Aspose.Slides suporta uma ampla variedade de formatos de arquivo, incluindo versões mais antigas do PowerPoint.
+**O Aspose.Slides funciona com versões mais antigas de arquivos do PowerPoint?**  
+Sim, o Aspose.Slides suporta uma ampla variedade de formatos de arquivo, incluindo versões mais antigas do PowerPoint.
 
 ## Recursos
 Explore mais recursos para aprimorar seu domínio do Aspose.Slides para .NET:

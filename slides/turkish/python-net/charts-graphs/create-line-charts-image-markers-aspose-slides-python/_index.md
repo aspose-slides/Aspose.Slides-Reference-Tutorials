@@ -190,20 +190,20 @@ Artık Python için Aspose.Slides kullanarak resim işaretleyicileriyle çizgi g
 
 ## SSS Bölümü
 
-**S1: Python için Aspose.Slides'ı nasıl yüklerim?**
-- Kullanarak kurulum `pip install aspose.slides`.
+**S1: Python için Aspose.Slides'ı nasıl yüklerim?**  
+Kullanarak kurulum `pip install aspose.slides`.
 
-**S2: Herhangi bir formattaki görseli işaretleyici olarak kullanabilir miyim?**
-- Evet, görüntü yollarının doğru olduğundan ve ortamınız tarafından desteklendiğinden emin olun.
+**S2: Herhangi bir formattaki görseli işaretleyici olarak kullanabilir miyim?**  
+Evet, görüntü yollarının doğru olduğundan ve ortamınız tarafından desteklendiğinden emin olun.
 
-**S3: Sunum dosyam düzgün bir şekilde kaydedilmezse ne olur?**
-- Dizin izinlerini kontrol edin ve kullanılan dosya yollarını doğrulayın.
+**S3: Sunum dosyam düzgün bir şekilde kaydedilmezse ne olur?**  
+Dizin izinlerini kontrol edin ve kullanılan dosya yollarını doğrulayın.
 
-**S4: Aspose.Slides için lisansı nasıl alabilirim?**
-- Ziyaret etmek [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy) veya buradan geçici lisans talebinde bulunabilirsiniz: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/).
+**S4: Aspose.Slides için lisansı nasıl alabilirim?**  
+Ziyaret etmek [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy) veya buradan geçici lisans talebinde bulunabilirsiniz: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/).
 
-**S5: Bir sunumdaki grafik sayısında bir sınırlama var mı?**
-- Performans sistem kaynaklarına bağlı olarak değişiklik gösterebilir; grafik kullanımını buna göre optimize edin.
+**S5: Bir sunumdaki grafik sayısında bir sınırlama var mı?**  
+Performans sistem kaynaklarına bağlı olarak değişiklik gösterebilir; grafik kullanımını buna göre optimize edin.
 
 ## Kaynaklar
 

@@ -112,16 +112,22 @@ Aspose.Slides를 사용할 때:
 이 가이드를 따라 Aspose.Slides for Java를 사용하여 메모와 댓글이 포함된 슬라이드를 렌더링하는 방법을 알아보았습니다. 이 기능을 사용하면 슬라이드에서 직접 피드백을 시각화하여 검토 프로세스를 간소화할 수 있습니다.
 Aspose.Slides의 기능을 더욱 자세히 알아보려면 다양한 레이아웃 구성을 실험하거나 이러한 렌더링을 더 큰 워크플로에 통합하는 것을 고려하세요.
 ## FAQ 섹션
-**질문 1: Java용 Aspose.Slides란 무엇인가요?**
-- A1: Java로 프로그래밍 방식으로 PowerPoint 프레젠테이션을 만들고 조작할 수 있는 라이브러리입니다.
-**질문 2: 슬라이드 렌더링에서 주석 색상을 어떻게 변경합니까?**
-- A2: 사용 `notesOptions.setCommentsAreaColor(Color.RED);` 원하는 색상을 설정하세요.
-**질문 3: 모든 슬라이드를 한 번에 렌더링할 수 있나요?**
-- A3: 네, 위에 표시된 것과 같은 렌더링 로직을 각 슬라이드를 반복하여 적용할 수 있습니다.
-**질문 4: 내 댓글 영역이 너무 넓으면 어떻게 되나요?**
-- A4: 너비를 조정하세요 `notesOptions.setCommentsAreaWidth(200);` 원하시는 사이즈로.
-**Q5: 대규모 프레젠테이션을 효율적으로 관리하려면 어떻게 해야 하나요?**
-- A5: 자원을 폐기해야 합니다. `pres.dispose();` Java에서 효율적인 데이터 처리 방식을 사용합니다.
+
+**Java용 Aspose.Slides란 무엇인가요?**  
+Java로 프로그래밍 방식으로 PowerPoint 프레젠테이션을 만들고 조작할 수 있는 라이브러리입니다.
+
+**슬라이드 렌더링에서 주석 색상을 어떻게 변경합니까?**  
+사용 `notesOptions.setCommentsAreaColor(Color.RED);` 원하는 색상을 설정하세요.
+
+**모든 슬라이드를 한 번에 렌더링할 수 있나요?**  
+네, 위에 표시된 것과 같은 렌더링 로직을 각 슬라이드를 반복하여 적용할 수 있습니다.
+
+**내 댓글 영역이 너무 넓으면 어떻게 되나요?**  
+너비를 조정하세요 `notesOptions.setCommentsAreaWidth(200);` 원하시는 사이즈로.
+
+**대규모 프레젠테이션을 효율적으로 관리하려면 어떻게 해야 하나요?**  
+자원을 폐기해야 합니다. `pres.dispose();` Java에서 효율적인 데이터 처리 방식을 사용합니다.
+
 ## 자원
 - **선적 서류 비치:** 더 자세히 알아보세요 [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/).
 - **다운로드:** 최신 버전을 받으세요 [Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/).

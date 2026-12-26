@@ -157,20 +157,20 @@ Duik gerust dieper in de aanvullende bronnen en documentatie die beschikbaar zij
 
 ## FAQ-sectie
 
-**1. Hoe ga ik aan de slag met Aspose.Slides Python?**
-- Installeer het via pip, schaf een tijdelijke licentie aan voor proefgebruik en volg tutorials zoals deze.
+**1. Hoe ga ik aan de slag met Aspose.Slides Python?**  
+Installeer het via pip, schaf een tijdelijke licentie aan voor proefgebruik en volg tutorials zoals deze.
 
-**2. Kan ik complexe formules instellen in cellen met grafiekgegevens?**
-- Ja, zowel standaard- als R1C1-notaties worden ondersteund voor veelzijdige formulecreatie.
+**2. Kan ik complexe formules instellen in cellen met grafiekgegevens?**  
+Ja, zowel standaard- als R1C1-notaties worden ondersteund voor veelzijdige formulecreatie.
 
-**3. Welke soorten grafieken kunnen deze formules gebruiken?**
-- Aspose.Slides ondersteunt verschillende grafiektypen, waaronder staaf-, kolom-, cirkeldiagrammen, enz., waardoor de toepassingsmogelijkheden breed zijn.
+**3. Welke soorten grafieken kunnen deze formules gebruiken?**  
+Aspose.Slides ondersteunt verschillende grafiektypen, waaronder staaf-, kolom-, cirkeldiagrammen, enz., waardoor de toepassingsmogelijkheden breed zijn.
 
-**4. Zijn er beperkingen waar ik rekening mee moet houden bij het gebruik van formules in dia's?**
-- Houd rekening met gegevensbereikverwijzingen en zorg ervoor dat deze binnen de dataset van de grafiek vallen.
+**4. Zijn er beperkingen waar ik rekening mee moet houden bij het gebruik van formules in dia's?**  
+Houd rekening met gegevensbereikverwijzingen en zorg ervoor dat deze binnen de dataset van de grafiek vallen.
 
-**5. Hoe los ik problemen op met formuleberekeningen die niet correct worden weergegeven?**
-- Controleer de syntaxis van uw formules, de gegevensbereiken en zorg dat alle benodigde bibliotheken correct zijn geïnstalleerd en geïmporteerd.
+**5. Hoe los ik problemen op met formuleberekeningen die niet correct worden weergegeven?**  
+Controleer de syntaxis van uw formules, de gegevensbereiken en zorg dat alle benodigde bibliotheken correct zijn geïnstalleerd en geïmporteerd.
 
 ## Bronnen
 

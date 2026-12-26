@@ -213,17 +213,17 @@ Aspose.Slides 可用于各种场景：
 
 ## 常见问题解答部分
 
-**问题 1：** 如何使用 Aspose.Slides 处理异常？
-- **一个：** 使用 try-catch 块来管理演示处理期间的运行时异常。
+**问题 1: 如何使用 Aspose.Slides 处理异常？**  
+使用 try-catch 块来管理演示处理期间的运行时异常。
 
-**问题2：** 我可以在没有安装 Microsoft Office 的情况下修改 PowerPoint 文件吗？
-- **一个：** 是的，Aspose.Slides 独立于 Microsoft Office 安装运行。
+**问题 2: 我可以在没有安装 Microsoft Office 的情况下修改 PowerPoint 文件吗？**  
+是的，Aspose.Slides 独立于 Microsoft Office 安装运行。
 
-**问题3：** 使用 Aspose.Slides Java 的系统要求是什么？
-- **一个：** 需要在您的项目环境中设置兼容的 JDK 和 Maven 或 Gradle。
+**问题 3: 使用 Aspose.Slides Java 的系统要求是什么？**  
+需要在您的项目环境中设置兼容的 JDK 和 Maven 或 Gradle。
 
-**问题4：** 如何向演示文稿中的形状添加文本？
-- **一个：** 使用 `getTextFrame().setText()` 在形状对象上修改其文本内容。
+**问题 4: 如何向演示文稿中的形状添加文本？**  
+使用 `getTextFrame().setText()` 在形状对象上修改其文本内容。
 
-**问题5：** 是否可以使用 Aspose.Slides Java 自动实现幻灯片切换？
-- **一个：** 是的，您可以使用 Aspose.Slides 功能以编程方式设置和自动化幻灯片切换。
+**问题 5: 是否可以使用 Aspose.Slides Java 自动实现幻灯片切换？**  
+是的，您可以使用 Aspose.Slides 功能以编程方式设置和自动化幻灯片切换。

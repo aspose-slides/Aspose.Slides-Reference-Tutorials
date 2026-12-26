@@ -157,20 +157,20 @@ Zachęcamy do zapoznania się z dodatkowymi zasobami i dokumentacją dostępną 
 
 ## Sekcja FAQ
 
-**1. Jak rozpocząć pracę z Aspose.Slides Python?**
-- Zainstaluj za pomocą pip, uzyskaj tymczasową licencję na okres próbny i postępuj zgodnie z instrukcjami, takimi jak ten.
+**1. Jak rozpocząć pracę z Aspose.Slides Python?**  
+Zainstaluj za pomocą pip, uzyskaj tymczasową licencję na okres próbny i postępuj zgodnie z instrukcjami, takimi jak ten.
 
-**2. Czy mogę ustawiać złożone formuły w komórkach danych wykresu?**
-- Tak, obsługiwane są zarówno notacje standardowe, jak i R1C1, co pozwala na tworzenie wszechstronnych formuł.
+**2. Czy mogę ustawiać złożone formuły w komórkach danych wykresu?**  
+Tak, obsługiwane są zarówno notacje standardowe, jak i R1C1, co pozwala na tworzenie wszechstronnych formuł.
 
-**3. Jakie typy wykresów mogą wykorzystywać te formuły?**
-- Aspose.Slides obsługuje różne typy wykresów, w tym słupkowe, kolumnowe, kołowe itp., co zapewnia szerokie możliwości zastosowań.
+**3. Jakie typy wykresów mogą wykorzystywać te formuły?**  
+Aspose.Slides obsługuje różne typy wykresów, w tym słupkowe, kolumnowe, kołowe itp., co zapewnia szerokie możliwości zastosowań.
 
-**4. Czy istnieją jakieś ograniczenia, o których powinienem wiedzieć, używając formuł na slajdach?**
-- Należy pamiętać o odniesieniach do zakresów danych i upewnić się, że mieszczą się one w zestawie danych wykresu.
+**4. Czy istnieją jakieś ograniczenia, o których powinienem wiedzieć, używając formuł na slajdach?**  
+Należy pamiętać o odniesieniach do zakresów danych i upewnić się, że mieszczą się one w zestawie danych wykresu.
 
-**5. Jak rozwiązywać problemy z nieprawidłowym wyświetlaniem obliczeń formuł?**
-- Sprawdź dokładnie składnię formuły i zakresy danych oraz upewnij się, że wszystkie niezbędne biblioteki zostały prawidłowo zainstalowane i zaimportowane.
+**5. Jak rozwiązywać problemy z nieprawidłowym wyświetlaniem obliczeń formuł?**  
+Sprawdź dokładnie składnię formuły i zakresy danych oraz upewnij się, że wszystkie niezbędne biblioteki zostały prawidłowo zainstalowane i zaimportowane.
 
 ## Zasoby
 

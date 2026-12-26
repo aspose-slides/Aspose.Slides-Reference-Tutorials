@@ -135,20 +135,20 @@ Pronto para experimentar? Implemente a solução no seu próximo projeto e exper
 
 ## Seção de perguntas frequentes
 
-**Q1:** O que é espaçamento de grade no PowerPoint?
-- **UM:** espaçamento da grade se refere à distância entre as linhas na grade de layout de um slide, ajudando os designers a alinhar os elementos de forma consistente.
+**O que é espaçamento de grade no PowerPoint?**  
+espaçamento da grade se refere à distância entre as linhas na grade de layout de um slide, ajudando os designers a alinhar os elementos de forma consistente.
 
-**Q2:** Como o Aspose.Slides lida com apresentações grandes?
-- **UM:** Ele gerencia recursos de forma eficiente; no entanto, sempre monitore o uso de memória para arquivos muito grandes.
+**Como o Aspose.Slides lida com apresentações grandes?**  
+Ele gerencia recursos de forma eficiente; no entanto, sempre monitore o uso de memória para arquivos muito grandes.
 
-**T3:** Posso definir espaçamentos de grade diferentes para cada slide?
-- **UM:** Sim, você pode configurar as configurações individualmente para cada slide, conforme necessário.
+**Posso definir espaçamentos de grade diferentes para cada slide?**  
+Sim, você pode configurar as configurações individualmente para cada slide, conforme necessário.
 
-**T4:** Quais formatos são suportados pelo Aspose.Slides para salvar apresentações?
-- **UM:** Ele suporta uma variedade de formatos, incluindo PPTX, PDF e muito mais.
+**Quais formatos são suportados pelo Aspose.Slides para salvar apresentações?**  
+Ele suporta uma variedade de formatos, incluindo PPTX, PDF e muito mais.
 
-**Q5:** Há suporte disponível caso eu encontre problemas?
-- **UM:** Sim, o Aspose oferece documentação abrangente e um fórum comunitário de suporte para solução de problemas.
+**Há suporte disponível caso eu encontre problemas?**  
+Sim, o Aspose oferece documentação abrangente e um fórum comunitário de suporte para solução de problemas.
 
 ## Recursos
 

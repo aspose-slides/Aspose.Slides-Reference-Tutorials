@@ -157,20 +157,20 @@ N'hésitez pas à approfondir vos recherches dans les ressources et la documenta
 
 ## Section FAQ
 
-**1. Comment démarrer avec Aspose.Slides Python ?**
-- Installez-le à l'aide de pip, obtenez une licence temporaire pour une utilisation d'essai et suivez des tutoriels comme celui-ci.
+**1. Comment démarrer avec Aspose.Slides Python ?**  
+Installez-le à l'aide de pip, obtenez une licence temporaire pour une utilisation d'essai et suivez des tutoriels comme celui-ci.
 
-**2. Puis-je définir des formules complexes dans les cellules de données d'un graphique ?**
-- Oui, les notations standard et R1C1 sont prises en charge pour une création de formules polyvalente.
+**2. Puis-je définir des formules complexes dans les cellules de données d'un graphique ?**  
+Oui, les notations standard et R1C1 sont prises en charge pour une création de formules polyvalente.
 
-**3. Quels types de graphiques peuvent utiliser ces formules ?**
-- Aspose.Slides prend en charge différents types de graphiques, notamment à barres, à colonnes, à secteurs, etc., permettant de larges possibilités d'application.
+**3. Quels types de graphiques peuvent utiliser ces formules ?**  
+Aspose.Slides prend en charge différents types de graphiques, notamment à barres, à colonnes, à secteurs, etc., permettant de larges possibilités d'application.
 
-**4. Existe-t-il des limitations dont je dois être conscient lorsque j'utilise des formules dans des diapositives ?**
-- Soyez attentif aux références de plage de données et assurez-vous qu'elles se trouvent dans l'ensemble de données du graphique.
+**4. Existe-t-il des limitations dont je dois être conscient lorsque j'utilise des formules dans des diapositives ?**  
+Soyez attentif aux références de plage de données et assurez-vous qu'elles se trouvent dans l'ensemble de données du graphique.
 
-**5. Comment résoudre les problèmes de calculs de formules qui ne s'affichent pas correctement ?**
-- Vérifiez la syntaxe de votre formule, les plages de données et assurez-vous que toutes les bibliothèques nécessaires sont installées et importées correctement.
+**5. Comment résoudre les problèmes de calculs de formules qui ne s'affichent pas correctement ?**  
+Vérifiez la syntaxe de votre formule, les plages de données et assurez-vous que toutes les bibliothèques nécessaires sont installées et importées correctement.
 
 ## Ressources
 

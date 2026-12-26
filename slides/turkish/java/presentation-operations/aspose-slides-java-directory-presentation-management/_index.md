@@ -149,20 +149,20 @@ Artık dizinleri verimli bir şekilde yönetmeyi ve Aspose.Slides for Java kulla
 
 ## SSS Bölümü
 
-**S1: Aspose.Slides'ı diğer Java çerçeveleriyle birlikte kullanabilir miyim?**
-- Evet, Spring Boot, Maven ve Gradle projeleriyle iyi bir şekilde entegre olur.
+**S1: Aspose.Slides'ı diğer Java çerçeveleriyle birlikte kullanabilir miyim?**  
+Evet, Spring Boot, Maven ve Gradle projeleriyle iyi bir şekilde entegre olur.
 
-**S2: Büyük sunumları hafızayı verimli kullanacak şekilde nasıl yönetebilirim?**
-- Büyük dosyaları tamamen belleğe yüklemeden işlemek için Aspose tarafından sağlanan akış API'lerini kullanın.
+**S2: Büyük sunumları hafızayı verimli kullanacak şekilde nasıl yönetebilirim?**  
+Büyük dosyaları tamamen belleğe yüklemeden işlemek için Aspose tarafından sağlanan akış API'lerini kullanın.
 
-**S3: Aspose.Slides'ı kullanmanın lisans maliyetleri nelerdir?**
-- Fiyatlandırma kullanıma göre değişir; ziyaret edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
+**S3: Aspose.Slides'ı kullanmanın lisans maliyetleri nelerdir?**  
+Fiyatlandırma kullanıma göre değişir; ziyaret edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
 
-**S4: PPTX dışında farklı dosya formatları için destek var mı?**
-- Evet, Aspose.Slides PDF, XPS ve daha fazlası gibi birden fazla formatı destekler.
+**S4: PPTX dışında farklı dosya formatları için destek var mı?**  
+Evet, Aspose.Slides PDF, XPS ve daha fazlası gibi birden fazla formatı destekler.
 
-**S5: Bir sunumdaki mevcut bir slaydı nasıl değiştirebilirim?**
-- Kullanın `getSlides()` Slaytlara erişmek ve gerektiğinde değişiklikleri uygulamak için bir yöntem.
+**S5: Bir sunumdaki mevcut bir slaydı nasıl değiştirebilirim?**  
+Kullanın `getSlides()` Slaytlara erişmek ve gerektiğinde değişiklikleri uygulamak için bir yöntem.
 
 ## Kaynaklar
 

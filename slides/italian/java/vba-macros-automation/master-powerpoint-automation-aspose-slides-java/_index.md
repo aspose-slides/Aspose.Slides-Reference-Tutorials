@@ -213,17 +213,17 @@ Prova ad applicare queste tecniche in un progetto reale o esplora funzionalità 
 
 ## Sezione FAQ
 
-**Domanda 1:** Come gestisco le eccezioni con Aspose.Slides?
-- **UN:** Utilizzare blocchi try-catch per gestire le eccezioni in fase di esecuzione durante l'elaborazione della presentazione.
+**Come gestisco le eccezioni con Aspose.Slides?**  
+Utilizzare blocchi try-catch per gestire le eccezioni in fase di esecuzione durante l'elaborazione della presentazione.
 
-**D2:** Posso modificare i file di PowerPoint senza avere installato Microsoft Office?
-- **UN:** Sì, Aspose.Slides funziona indipendentemente dalle installazioni di Microsoft Office.
+**Posso modificare i file di PowerPoint senza avere installato Microsoft Office?**  
+Sì, Aspose.Slides funziona indipendentemente dalle installazioni di Microsoft Office.
 
-**D3:** Quali sono i requisiti di sistema per utilizzare Aspose.Slides Java?
-- **UN:** Sono richiesti un JDK compatibile e la configurazione di Maven o Gradle nell'ambiente del progetto.
+**Quali sono i requisiti di sistema per utilizzare Aspose.Slides Java?**  
+Sono richiesti un JDK compatibile e la configurazione di Maven o Gradle nell'ambiente del progetto.
 
-**D4:** Come faccio ad aggiungere testo alle forme nella mia presentazione?
-- **UN:** Utilizzo `getTextFrame().setText()` sull'oggetto forma per modificarne il contenuto testuale.
+**Come faccio ad aggiungere testo alle forme nella mia presentazione?**  
+Utilizzo `getTextFrame().setText()` sull'oggetto forma per modificarne il contenuto testuale.
 
-**D5:** È possibile automatizzare le transizioni delle diapositive con Aspose.Slides Java?
-- **UN:** Sì, è possibile impostare e automatizzare le transizioni delle diapositive a livello di programmazione utilizzando le funzionalità di Aspose.Slides.
+**È possibile automatizzare le transizioni delle diapositive con Aspose.Slides Java?**  
+Sì, è possibile impostare e automatizzare le transizioni delle diapositive a livello di programmazione utilizzando le funzionalità di Aspose.Slides.

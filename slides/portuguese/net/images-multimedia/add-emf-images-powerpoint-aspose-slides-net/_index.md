@@ -116,20 +116,21 @@ Neste tutorial, você aprendeu a adicionar imagens EMF a apresentações do Powe
 Pronto para ir mais longe? Explore os recursos mais avançados do Aspose.Slides e experimente diferentes formatos de imagem.
 
 ## Seção de perguntas frequentes
-**1. Posso usar o Aspose.Slides gratuitamente?**
-- Você pode começar com uma avaliação gratuita, mas considere comprar uma licença para obter a funcionalidade completa.
 
-**2. Como lidar com apresentações grandes de forma eficiente?**
-- Otimize as imagens antes de adicioná-las à sua apresentação e gerencie os recursos de forma eficaz.
+**1. Posso usar o Aspose.Slides gratuitamente?**  
+Você pode começar com uma avaliação gratuita, mas considere comprar uma licença para obter a funcionalidade completa.
 
-**3. E se meu arquivo .emz não for exibido corretamente?**
-- Verifique o caminho do arquivo e certifique-se de que não esteja corrompido. Além disso, verifique se o Aspose.Slides está atualizado.
+**2. Como lidar com apresentações grandes de forma eficiente?**  
+Otimize as imagens antes de adicioná-las à sua apresentação e gerencie os recursos de forma eficaz.
 
-**4. Posso adicionar outros formatos de imagem usando o Aspose.Slides?**
-- Sim, o Aspose.Slides suporta vários formatos de imagem, incluindo PNG, JPEG, BMP, etc.
+**3. E se meu arquivo .emz não for exibido corretamente?**  
+Verifique o caminho do arquivo e certifique-se de que não esteja corrompido. Além disso, verifique se o Aspose.Slides está atualizado.
 
-**5. Como obtenho suporte se tiver problemas?**
-- Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência.
+**4. Posso adicionar outros formatos de imagem usando o Aspose.Slides?**  
+Sim, o Aspose.Slides suporta vários formatos de imagem, incluindo PNG, JPEG, BMP, etc.
+
+**5. Como obtenho suporte se tiver problemas?**  
+Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência.
 
 ## Recursos
 - **Documentação:** [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)

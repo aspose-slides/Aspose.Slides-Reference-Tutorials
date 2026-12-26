@@ -121,20 +121,21 @@ Ebben az oktatóanyagban a PowerPoint diákban található táblázatok hozzáad
 A következő lépések közé tartozhat az Aspose.Slides további funkcióinak felfedezése, például diagramok vagy egyéni animációk, amelyekkel tovább gazdagíthatod a prezentációidat.
 
 ## GYIK szekció
-**1. Mi az Aspose.Slides?**
-- Az Aspose.Slides for Python egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott létrehozását és kezelését.
 
-**2. Hozzáadhatok különböző stílusú táblázatokat egyetlen dián belül?**
-- Igen, több táblázat létrehozása ugyanazon a dián, mindegyiket a saját stílusbeállításaival.
+**1. Mi az Aspose.Slides?**  
+Az Aspose.Slides for Python egy olyan könyvtár, amely lehetővé teszi a PowerPoint-bemutatók programozott létrehozását és kezelését.
 
-**3. Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
-- Koncentrálj az adatbetöltés optimalizálására, és fontold meg az összetett diák egyszerűbb összetevőkre bontását.
+**2. Hozzáadhatok különböző stílusú táblázatokat egyetlen dián belül?**  
+Igen, több táblázat létrehozása ugyanazon a dián, mindegyiket a saját stílusbeállításaival.
 
-**4. Milyen gyakori hibák fordulnak elő az Aspose.Slides Pythonban való használatakor?**
-- Gyakori problémák közé tartoznak a helytelen elérési út meghatározások vagy a nem megfelelő könyvtárbeállítás.
+**3. Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
+Koncentrálj az adatbetöltés optimalizálására, és fontold meg az összetett diák egyszerűbb összetevőkre bontását.
 
-**5. Integrálható-e az Aspose.Slides más Python könyvtárakkal?**
-- Igen, képes együttműködni az olyan adatfeldolgozó könyvtárakkal, mint a Panda, hogy automatizálja a táblázatok generálását az adathalmazokból.
+**4. Milyen gyakori hibák fordulnak elő az Aspose.Slides Pythonban való használatakor?**  
+Gyakori problémák közé tartoznak a helytelen elérési út meghatározások vagy a nem megfelelő könyvtárbeállítás.
+
+**5. Integrálható-e az Aspose.Slides más Python könyvtárakkal?**  
+Igen, képes együttműködni az olyan adatfeldolgozó könyvtárakkal, mint a Panda, hogy automatizálja a táblázatok generálását az adathalmazokból.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Pythonhoz Dokumentáció](https://reference.aspose.com/slides/python-net/)

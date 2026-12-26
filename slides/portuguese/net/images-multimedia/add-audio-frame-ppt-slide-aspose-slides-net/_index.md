@@ -143,20 +143,20 @@ Próximos passos? Experimente diferentes configurações de áudio e integre ess
 
 ## Seção de perguntas frequentes
 
-**Q1:** Como adiciono vários arquivos de áudio a um único slide?
-- Chamar `AddAudioFrameEmbedded` para cada arquivo de áudio que você deseja incorporar, ajustando suas coordenadas adequadamente.
+**Como adiciono vários arquivos de áudio a um único slide?**  
+Chamar `AddAudioFrameEmbedded` para cada arquivo de áudio que você deseja incorporar, ajustando suas coordenadas adequadamente.
 
-**Q2:** Posso usar diferentes formatos de áudio com o Aspose.Slides .NET?
-- Sim, o Aspose.Slides suporta vários formatos de áudio. Verifique a compatibilidade consultando a documentação.
+**Posso usar diferentes formatos de áudio com o Aspose.Slides .NET?**  
+Sim, o Aspose.Slides suporta vários formatos de áudio. Verifique a compatibilidade consultando a documentação.
 
-**T3:** E se minha apresentação travar ao reproduzir áudio?
-- Verifique se as configurações do media player do seu sistema são compatíveis e garanta que haja recursos suficientes disponíveis.
+**E se minha apresentação travar ao reproduzir áudio?**  
+Verifique se as configurações do media player do seu sistema são compatíveis e garanta que haja recursos suficientes disponíveis.
 
-**T4:** Como atualizo um quadro de áudio existente em um slide?
-- Acesse o específico `IAudioFrame` objeto dentro da sua coleção de slides e ajuste suas propriedades conforme necessário.
+**Como atualizo um quadro de áudio existente em um slide?**  
+Acesse o específico `IAudioFrame` objeto dentro da sua coleção de slides e ajuste suas propriedades conforme necessário.
 
-**Q5:** O Aspose.Slides pode lidar com apresentações grandes com muitos elementos multimídia?
-- Sim, mas considere dicas de desempenho e gerenciamento de recursos para uma funcionalidade ideal.
+**O Aspose.Slides pode lidar com apresentações grandes com muitos elementos multimídia?**  
+Sim, mas considere dicas de desempenho e gerenciamento de recursos para uma funcionalidade ideal.
 
 ## Recursos
 

@@ -101,16 +101,22 @@ Bây giờ, bạn hẳn đã hiểu rõ cách thêm hoạt ảnh 'Fly' vào đo�
 Các bước tiếp theo bao gồm thử nghiệm các hiệu ứng hoạt hình khác nhau hoặc tích hợp các kỹ thuật này vào các dự án lớn hơn, trong đó nội dung trình bày động là rất quan trọng.
 Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn và xem nó biến đổi bài thuyết trình của bạn như thế nào!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể áp dụng nhiều hình ảnh động cho một đoạn văn không?**
-- Có, bạn có thể thêm nhiều hiệu ứng khác nhau theo trình tự bằng cách sử dụng `AddEffect` phương pháp cho kết quả năng động hơn.
-**Câu hỏi 2: Tôi phải xử lý các trường hợp ngoại lệ khi tải bài thuyết trình như thế nào?**
-- Đảm bảo đường dẫn tệp là chính xác và xử lý `IOExceptions` một cách nhẹ nhàng bằng cách ghi lại hoặc hiển thị thông báo lỗi.
-**Câu hỏi 3: Có thể áp dụng hình ảnh động mà không cần giấy phép không?**
-- Bạn có thể sử dụng Aspose.Slides ở chế độ dùng thử có giới hạn. Nhận giấy phép tạm thời để truy cập đầy đủ trong quá trình phát triển.
-**Câu hỏi 4: Những phương pháp tốt nhất để sử dụng hoạt ảnh hiệu quả là gì?**
-- Sử dụng hình ảnh động một cách tiết kiệm và có mục đích, đảm bảo chúng làm nổi bật chứ không làm mất đi nội dung của bạn.
-**Câu hỏi 5: Làm thế nào để cập nhật bài thuyết trình lên phiên bản Aspose.Slides mới hơn?**
-- Kiểm tra thường xuyên [Trang web Aspose](https://releases.aspose.com/slides/net/) để cập nhật và tuân theo các quy trình cập nhật gói NuGet chuẩn trong dự án của bạn.
+
+**Câu hỏi 1: Tôi có thể áp dụng nhiều hình ảnh động cho một đoạn văn không?**  
+Có, bạn có thể thêm nhiều hiệu ứng khác nhau theo trình tự bằng cách sử dụng `AddEffect` phương pháp cho kết quả năng động hơn.
+
+**Câu hỏi 2: Tôi phải xử lý các trường hợp ngoại lệ khi tải bài thuyết trình như thế nào?**  
+Đảm bảo đường dẫn tệp là chính xác và xử lý `IOExceptions` một cách nhẹ nhàng bằng cách ghi lại hoặc hiển thị thông báo lỗi.
+
+**Câu hỏi 3: Có thể áp dụng hình ảnh động mà không cần giấy phép không?**  
+Bạn có thể sử dụng Aspose.Slides ở chế độ dùng thử có giới hạn. Nhận giấy phép tạm thời để truy cập đầy đủ trong quá trình phát triển.
+
+**Câu hỏi 4: Những phương pháp tốt nhất để sử dụng hoạt ảnh hiệu quả là gì?**  
+Sử dụng hình ảnh động một cách tiết kiệm và có mục đích, đảm bảo chúng làm nổi bật chứ không làm mất đi nội dung của bạn.
+
+**Câu hỏi 5: Làm thế nào để cập nhật bài thuyết trình lên phiên bản Aspose.Slides mới hơn?**  
+Kiểm tra thường xuyên [Trang web Aspose](https://releases.aspose.com/slides/net/) để cập nhật và tuân theo các quy trình cập nhật gói NuGet chuẩn trong dự án của bạn.
+
 ## Tài nguyên
 Để khám phá thêm các tính năng của Aspose.Slides, hãy cân nhắc các tài nguyên sau:
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)

@@ -115,20 +115,21 @@ En este tutorial, exploramos cómo usar Aspose.Slides para Python para generar m
 Los próximos pasos podrían incluir explorar funciones más avanzadas de Aspose.Slides o integrar esta funcionalidad en una aplicación más grande. ¡Le animamos a experimentar con las capacidades de la biblioteca!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo generar miniaturas para todas las diapositivas de una presentación?**
-- Sí, pasar por el bucle `pres.slides` y aplicar el mismo proceso para cada diapositiva.
 
-**P2: ¿Cómo puedo manejar presentaciones grandes sin quedarme sin memoria?**
-- Procese las diapositivas una a la vez y libere recursos explícitamente cuando haya terminado.
+**P1: ¿Puedo generar miniaturas para todas las diapositivas de una presentación?**  
+Sí, pasar por el bucle `pres.slides` y aplicar el mismo proceso para cada diapositiva.
 
-**P3: ¿Es posible personalizar las dimensiones de las miniaturas?**
-- ¡Por supuesto! Modifique los parámetros en `get_image()` para establecer el tamaño deseado.
+**P2: ¿Cómo puedo manejar presentaciones grandes sin quedarme sin memoria?**  
+Procese las diapositivas una a la vez y libere recursos explícitamente cuando haya terminado.
 
-**P4: ¿Se pueden generar miniaturas a partir de archivos protegidos con contraseña?**
-- Sí, proporcione la contraseña al cargar la presentación usando `slides.Presentation(filePath, slides.LoadOptions(password))`.
+**P3: ¿Es posible personalizar las dimensiones de las miniaturas?**  
+¡Por supuesto! Modifique los parámetros en `get_image()` para establecer el tamaño deseado.
 
-**P5: ¿Existen limitaciones en los formatos de imagen para guardar miniaturas?**
-- Si bien el formato JPEG se usa comúnmente, puedes explorar otros formatos como PNG cambiando el parámetro del método.
+**P4: ¿Se pueden generar miniaturas a partir de archivos protegidos con contraseña?**  
+Sí, proporcione la contraseña al cargar la presentación usando `slides.Presentation(filePath, slides.LoadOptions(password))`.
+
+**P5: ¿Existen limitaciones en los formatos de imagen para guardar miniaturas?**  
+Si bien el formato JPEG se usa comúnmente, puedes explorar otros formatos como PNG cambiando el parámetro del método.
 
 ## Recursos
 Para mayor exploración y soporte:

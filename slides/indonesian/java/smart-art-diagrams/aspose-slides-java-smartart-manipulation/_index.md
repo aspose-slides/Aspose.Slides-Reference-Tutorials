@@ -178,20 +178,21 @@ try {
 Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Slides untuk Java guna menambahkan dan memanipulasi grafik SmartArt dalam presentasi Anda. Dengan mengikuti langkah-langkah ini, Anda dapat meningkatkan daya tarik visual slide Anda dengan mudah. Untuk lebih mengeksplorasi fitur-fitur Aspose.Slides, pelajari dokumentasinya yang lengkap atau bereksperimenlah dengan opsi penyesuaian tingkat lanjut.
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menggunakan Aspose.Slides tanpa lisensi?**
-- A: Ya, tetapi beroperasi dalam mode evaluasi dengan beberapa batasan. Dapatkan lisensi sementara atau penuh untuk akses tanpa batas.
 
-**Q2: Bagaimana cara menyesuaikan tata letak SmartArt lebih lanjut?**
-- A: Jelajahi jenis tata letak tambahan dan properti simpul untuk menyesuaikan grafik SmartArt Anda.
+**Q1: Dapatkah saya menggunakan Aspose.Slides tanpa lisensi?**  
+Ya, tetapi beroperasi dalam mode evaluasi dengan beberapa batasan. Dapatkan lisensi sementara atau penuh untuk akses tanpa batas.
 
-**Q3: Bagaimana jika file presentasi saya rusak setelah disimpan?**
-- J: Pastikan jalur penyimpanan valid dan Anda memiliki izin menulis yang sesuai. Periksa pengaturan memori Java jika menangani file besar.
+**Q2: Bagaimana cara menyesuaikan tata letak SmartArt lebih lanjut?**  
+Jelajahi jenis tata letak tambahan dan properti simpul untuk menyesuaikan grafik SmartArt Anda.
 
-**Q4: Dapatkah saya mengintegrasikan Aspose.Slides dengan pustaka Java lainnya?**
-- A: Ya, dapat dikombinasikan secara mulus dengan kerangka kerja Java lain untuk meningkatkan fungsionalitas.
+**Q3: Bagaimana jika file presentasi saya rusak setelah disimpan?**  
+Pastikan jalur penyimpanan valid dan Anda memiliki izin menulis yang sesuai. Periksa pengaturan memori Java jika menangani file besar.
 
-**Q5: Bagaimana cara menangani kesalahan selama manipulasi SmartArt?**
-- A: Gunakan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan untuk pemecahan masalah.
+**Q4: Dapatkah saya mengintegrasikan Aspose.Slides dengan pustaka Java lainnya?**  
+Ya, dapat dikombinasikan secara mulus dengan kerangka kerja Java lain untuk meningkatkan fungsionalitas.
+
+**Q5: Bagaimana cara menangani kesalahan selama manipulasi SmartArt?**  
+Gunakan blok try-catch untuk mengelola pengecualian dan mencatat kesalahan untuk pemecahan masalah.
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)

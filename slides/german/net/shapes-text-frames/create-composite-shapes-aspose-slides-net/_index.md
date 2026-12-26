@@ -106,16 +106,22 @@ Beim Arbeiten mit komplexen Präsentationen in .NET:
 ## Abschluss
 In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für .NET zusammengesetzte benutzerdefinierte Formen erstellen. Indem Sie die beschriebenen Schritte befolgen, können Sie Ihre Präsentationen mit komplexen, auf Ihre Bedürfnisse zugeschnittenen Designs verbessern. Wenn Sie dieses Tutorial hilfreich fanden, entdecken Sie mehr über die Möglichkeiten von Aspose.Slides, indem Sie in die [Dokumentation](https://reference.aspose.com/slides/net/).
 ## FAQ-Bereich
-**F1: Was ist eine zusammengesetzte Form in Aspose.Slides?**
-- Eine zusammengesetzte Form kombiniert mehrere geometrische Pfade zu einem benutzerdefinierten Design.
-**F2: Wie installiere ich Aspose.Slides für .NET?**
-- Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder den NuGet-Paket-Manager, um das Paket zu Ihrem Projekt hinzuzufügen.
-**F3: Kann ich Aspose.Slides in kommerziellen Projekten verwenden?**
-- Ja, allerdings ist eine gültige Lizenz erforderlich. Um die Funktionen kennenzulernen, starten Sie mit einer kostenlosen Testversion.
-**F4: Welche Probleme treten häufig beim Erstellen zusammengesetzter Formen auf?**
-- Stellen Sie sicher, dass die Pfade ordnungsgemäß definiert und für die Zusammenführung kompatibel sind. Überprüfen Sie, ob Lizenzierungsfehler vorliegen.
-**F5: Wie kann ich die Leistung meiner Aspose.Slides-Anwendungen optimieren?**
-- Nutzen Sie effiziente Datenhandhabungspraktiken, halten Sie Ihre Bibliothek auf dem neuesten Stand und verwalten Sie die Speichernutzung effektiv.
+
+**F1: Was ist eine zusammengesetzte Form in Aspose.Slides?**  
+Eine zusammengesetzte Form kombiniert mehrere geometrische Pfade zu einem benutzerdefinierten Design.
+
+**F2: Wie installiere ich Aspose.Slides für .NET?**  
+Verwenden Sie die .NET-CLI, die Paket-Manager-Konsole oder den NuGet-Paket-Manager, um das Paket zu Ihrem Projekt hinzuzufügen.
+
+**F3: Kann ich Aspose.Slides in kommerziellen Projekten verwenden?**  
+Ja, allerdings ist eine gültige Lizenz erforderlich. Um die Funktionen kennenzulernen, starten Sie mit einer kostenlosen Testversion.
+
+**F4: Welche Probleme treten häufig beim Erstellen zusammengesetzter Formen auf?**  
+Stellen Sie sicher, dass die Pfade ordnungsgemäß definiert und für die Zusammenführung kompatibel sind. Überprüfen Sie, ob Lizenzierungsfehler vorliegen.
+
+**F5: Wie kann ich die Leistung meiner Aspose.Slides-Anwendungen optimieren?**  
+Nutzen Sie effiziente Datenhandhabungspraktiken, halten Sie Ihre Bibliothek auf dem neuesten Stand und verwalten Sie die Speichernutzung effektiv.
+
 ## Ressourcen
 Weitere Informationen finden Sie unter:
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)

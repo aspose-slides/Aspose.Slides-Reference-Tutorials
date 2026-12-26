@@ -142,20 +142,20 @@ Poznaj dodatkowe funkcje Aspose.Slides, takie jak dodawanie elementów multimedi
 
 ## Sekcja FAQ
 
-**Pytanie 1:** Jak zainstalować Aspose.Slides dla języka Python?
-- **A:** Używać `pip install aspose.slides` w interfejsie wiersza poleceń.
+**Pytanie 1: Jak zainstalować Aspose.Slides dla języka Python?**  
+Używać `pip install aspose.slides` w interfejsie wiersza poleceń.
 
-**Pytanie 2:** Czy do dowolnego slajdu można dodać komentarze?
-- **A:** Tak, możesz określić slajd docelowy według jego indeksu.
+**Pytanie 2: Czy do dowolnego slajdu można dodać komentarze?**  
+Tak, możesz określić slajd docelowy według jego indeksu.
 
-**Pytanie 3:** Czy są jakieś ograniczenia co do liczby komentarzy?
-- **A:** Nie ma sztywnych ograniczeń, ale należy wziąć pod uwagę wpływ na wydajność przy bardzo dużych liczbach.
+**Pytanie 3: Czy są jakieś ograniczenia co do liczby komentarzy?**  
+Nie ma sztywnych ograniczeń, ale należy wziąć pod uwagę wpływ na wydajność przy bardzo dużych liczbach.
 
-**Pytanie 4:** Jak radzić sobie z błędami podczas dodawania komentarzy?
-- **A:** Sprawdź, czy wszystkie parametry są ustawione poprawnie i poprawność indeksów slajdów.
+**Pytanie 4: Jak radzić sobie z błędami podczas dodawania komentarzy?**  
+Sprawdź, czy wszystkie parametry są ustawione poprawnie i poprawność indeksów slajdów.
 
-**Pytanie 5:** Czy mogę dynamicznie zmieniać pozycje komentarzy?
-- **A:** Tak, dostosuj `PointF` parametr umożliwiający zmianę położenia komentarzy w razie potrzeby.
+**Pytanie 5: Czy mogę dynamicznie zmieniać pozycje komentarzy?**  
+Tak, dostosuj `PointF` parametr umożliwiający zmianę położenia komentarzy w razie potrzeby.
 
 ## Zasoby
 

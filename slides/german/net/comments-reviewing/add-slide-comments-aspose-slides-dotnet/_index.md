@@ -154,20 +154,20 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Slides zu erkun
 
 ## FAQ-Bereich
 
-**F1: Kann ich mehreren Folien gleichzeitig Kommentare hinzufügen?**
-- Ja, iterieren Sie durch die `Slides` Sammlung und wenden Sie den Kommentar-Hinzufügungscode nach Bedarf für jede Folie an.
+**F1: Kann ich mehreren Folien gleichzeitig Kommentare hinzufügen?**  
+Ja, iterieren Sie durch die `Slides` Sammlung und wenden Sie den Kommentar-Hinzufügungscode nach Bedarf für jede Folie an.
 
-**F2: Wie entferne ich einen Kommentar?**
-- Verwenden Sie die `RemoveAt` Methode auf der `Comments` Sammlung eines Autors oder einer Folie, um bestimmte Kommentare zu löschen.
+**F2: Wie entferne ich einen Kommentar?**  
+Verwenden Sie die `RemoveAt` Methode auf der `Comments` Sammlung eines Autors oder einer Folie, um bestimmte Kommentare zu löschen.
 
-**F3: Gibt es Einschränkungen beim Hinzufügen von Kommentaren mit Aspose.Slides?**
-- Es gibt keine wesentlichen Einschränkungen, achten Sie jedoch bei der Arbeit mit sehr großen Präsentationen auf die Dateigröße und Leistung.
+**F3: Gibt es Einschränkungen beim Hinzufügen von Kommentaren mit Aspose.Slides?**  
+Es gibt keine wesentlichen Einschränkungen, achten Sie jedoch bei der Arbeit mit sehr großen Präsentationen auf die Dateigröße und Leistung.
 
-**F4: Wie ändere ich den Schriftstil eines Kommentars?**
-- Ändern Sie die `PortionFormat` Eigenschaften zum Anpassen von Schriftart, Größe und Farbe des Textes in Kommentaren.
+**F4: Wie ändere ich den Schriftstil eines Kommentars?**  
+Ändern Sie die `PortionFormat` Eigenschaften zum Anpassen von Schriftart, Größe und Farbe des Textes in Kommentaren.
 
-**F5: Kann Aspose.Slides mit älteren Versionen von PowerPoint-Dateien arbeiten?**
-- Ja, Aspose.Slides unterstützt eine Vielzahl von Dateiformaten, einschließlich älterer Versionen von PowerPoint.
+**F5: Kann Aspose.Slides mit älteren Versionen von PowerPoint-Dateien arbeiten?**  
+Ja, Aspose.Slides unterstützt eine Vielzahl von Dateiformaten, einschließlich älterer Versionen von PowerPoint.
 
 ## Ressourcen
 Entdecken Sie weitere Ressourcen, um Ihre Kenntnisse von Aspose.Slides für .NET zu verbessern:

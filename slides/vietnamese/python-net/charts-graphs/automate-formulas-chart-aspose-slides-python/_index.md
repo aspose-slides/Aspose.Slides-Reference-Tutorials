@@ -157,20 +157,20 @@ Hãy thoải mái tìm hiểu sâu hơn về các nguồn tài nguyên và tài 
 
 ## Phần Câu hỏi thường gặp
 
-**1. Làm thế nào để bắt đầu sử dụng Aspose.Slides Python?**
-- Cài đặt bằng pip, lấy giấy phép tạm thời để dùng thử và làm theo hướng dẫn như thế này.
+**1. Làm thế nào để bắt đầu sử dụng Aspose.Slides Python?**  
+Cài đặt bằng pip, lấy giấy phép tạm thời để dùng thử và làm theo hướng dẫn như thế này.
 
-**2. Tôi có thể đặt công thức phức tạp trong ô dữ liệu biểu đồ không?**
-- Có, cả ký hiệu chuẩn và ký hiệu R1C1 đều được hỗ trợ để tạo công thức đa năng.
+**2. Tôi có thể đặt công thức phức tạp trong ô dữ liệu biểu đồ không?**  
+Có, cả ký hiệu chuẩn và ký hiệu R1C1 đều được hỗ trợ để tạo công thức đa năng.
 
-**3. Những loại biểu đồ nào có thể sử dụng các công thức này?**
-- Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau, bao gồm biểu đồ thanh, biểu đồ cột, biểu đồ tròn, v.v., cho phép ứng dụng rộng rãi.
+**3. Những loại biểu đồ nào có thể sử dụng các công thức này?**  
+Aspose.Slides hỗ trợ nhiều loại biểu đồ khác nhau, bao gồm biểu đồ thanh, biểu đồ cột, biểu đồ tròn, v.v., cho phép ứng dụng rộng rãi.
 
-**4. Có bất kỳ hạn chế nào tôi cần lưu ý khi sử dụng công thức trong slide không?**
-- Hãy chú ý đến các tham chiếu phạm vi dữ liệu và đảm bảo chúng nằm trong tập dữ liệu của biểu đồ.
+**4. Có bất kỳ hạn chế nào tôi cần lưu ý khi sử dụng công thức trong slide không?**  
+Hãy chú ý đến các tham chiếu phạm vi dữ liệu và đảm bảo chúng nằm trong tập dữ liệu của biểu đồ.
 
-**5. Làm thế nào để khắc phục sự cố liên quan đến công thức tính toán không hiển thị chính xác?**
-- Kiểm tra lại cú pháp công thức, phạm vi dữ liệu và đảm bảo tất cả các thư viện cần thiết đều được cài đặt và nhập đúng cách.
+**5. Làm thế nào để khắc phục sự cố liên quan đến công thức tính toán không hiển thị chính xác?**  
+Kiểm tra lại cú pháp công thức, phạm vi dữ liệu và đảm bảo tất cả các thư viện cần thiết đều được cài đặt và nhập đúng cách.
 
 ## Tài nguyên
 

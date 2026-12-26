@@ -140,20 +140,20 @@ Megvizsgáltuk, hogyan lehet hatékonyan ellenőrizni a prezentációs formátum
 
 ## GYIK szekció
 
-**1. Mi a prezentációs formátum betöltés nélküli ellenőrzésének fő előnye?**
-- Csökkenti az erőforrás-felhasználást azáltal, hogy kiküszöböli a teljes fájlok betöltésének szükségességét, így gyorsabbá és hatékonyabbá teszi a munkát.
+**1. Mi a prezentációs formátum betöltés nélküli ellenőrzésének fő előnye?**  
+Csökkenti az erőforrás-felhasználást azáltal, hogy kiküszöböli a teljes fájlok betöltésének szükségességét, így gyorsabbá és hatékonyabbá teszi a munkát.
 
-**2. Ellenőrizhetek a PPTX-től eltérő formátumokat az Aspose.Slides segítségével?**
-- Igen, az Aspose.Slides több formátumot is támogat, beleértve a PPT-t, PPS-t, ODP-t stb.
+**2. Ellenőrizhetek a PPTX-től eltérő formátumokat az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides több formátumot is támogat, beleértve a PPT-t, PPS-t, ODP-t stb.
 
-**3. Hogyan kezeljem a nem támogatott fájlformátumokat?**
-- Ha `GetPresentationInfo` hozamok `LoadFormat.Unknown`, a fájl formátuma nem ismert.
+**3. Hogyan kezeljem a nem támogatott fájlformátumokat?**  
+Ha `GetPresentationInfo` hozamok `LoadFormat.Unknown`, a fájl formátuma nem ismert.
 
-**4. Az Aspose.Slides .NET kompatibilis a .NET Core és Framework összes verziójával?**
-- Igen, számos verziót támogat; azonban mindig ellenőrizze a kompatibilitást az Ön által használni kívánt funkciók esetében.
+**4. Az Aspose.Slides .NET kompatibilis a .NET Core és Framework összes verziójával?**  
+Igen, számos verziót támogat; azonban mindig ellenőrizze a kompatibilitást az Ön által használni kívánt funkciók esetében.
 
-**5. Automatizálhatom ezt a folyamatot egy webes alkalmazásban?**
-- Természetesen integráld a kódot a szerveroldali logikádba a feltöltött fájlok automatikus érvényesítéséhez.
+**5. Automatizálhatom ezt a folyamatot egy webes alkalmazásban?**  
+Természetesen integráld a kódot a szerveroldali logikádba a feltöltött fájlok automatikus érvényesítéséhez.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákért és útmutatókért látogasson el a következő oldalra: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/).

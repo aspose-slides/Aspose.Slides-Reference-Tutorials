@@ -116,20 +116,21 @@ tym samouczku dowiedziałeś się, jak dodawać obrazy EMF do prezentacji PowerP
 Gotowy na dalsze działania? Poznaj bardziej zaawansowane funkcje Aspose.Slides i eksperymentuj z różnymi formatami obrazów.
 
 ## Sekcja FAQ
-**1. Czy mogę używać Aspose.Slides za darmo?**
-- Możesz zacząć od bezpłatnego okresu próbnego, ale rozważ zakup licencji, aby uzyskać pełną funkcjonalność.
 
-**2. Jak skutecznie prowadzić długie prezentacje?**
-- Zoptymalizuj obrazy przed dodaniem ich do prezentacji i efektywnie zarządzaj zasobami.
+**1. Czy mogę używać Aspose.Slides za darmo?**  
+Możesz zacząć od bezpłatnego okresu próbnego, ale rozważ zakup licencji, aby uzyskać pełną funkcjonalność.
 
-**3. Co zrobić, jeśli mój plik .emz nie wyświetla się prawidłowo?**
-- Sprawdź ścieżkę pliku i upewnij się, że nie jest uszkodzona. Sprawdź również, czy Aspose.Slides jest aktualny.
+**2. Jak skutecznie prowadzić długie prezentacje?**  
+Zoptymalizuj obrazy przed dodaniem ich do prezentacji i efektywnie zarządzaj zasobami.
 
-**4. Czy mogę dodać inne formaty obrazów za pomocą Aspose.Slides?**
-- Tak, Aspose.Slides obsługuje różne formaty obrazów, w tym PNG, JPEG, BMP itp.
+**3. Co zrobić, jeśli mój plik .emz nie wyświetla się prawidłowo?**  
+Sprawdź ścieżkę pliku i upewnij się, że nie jest uszkodzona. Sprawdź również, czy Aspose.Slides jest aktualny.
 
-**5. Gdzie mogę uzyskać pomoc w przypadku wystąpienia problemów?**
-- Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
+**4. Czy mogę dodać inne formaty obrazów za pomocą Aspose.Slides?**  
+Tak, Aspose.Slides obsługuje różne formaty obrazów, w tym PNG, JPEG, BMP itp.
+
+**5. Gdzie mogę uzyskać pomoc w przypadku wystąpienia problemów?**  
+Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)

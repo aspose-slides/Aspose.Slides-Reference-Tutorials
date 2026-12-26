@@ -121,20 +121,20 @@ Este tutorial exploró la recuperación de rangos de datos de gráficos con Aspo
 
 ## Sección de preguntas frecuentes
 
-**Pregunta 1:** ¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides .NET?
-- **A:** Se requiere un entorno .NET compatible y conocimientos básicos de programación en C#.
+**Pregunta 1: ¿Cuáles son los requisitos del sistema para utilizar Aspose.Slides .NET?**  
+Se requiere un entorno .NET compatible y conocimientos básicos de programación en C#.
 
-**Pregunta 2:** ¿Cómo puedo manejar grandes conjuntos de datos en gráficos sin degradar el rendimiento?
-- **A:** Utilice estructuras de datos eficientes y administre la memoria eliminando objetos rápidamente.
+**Pregunta 2: ¿Cómo puedo manejar grandes conjuntos de datos en gráficos sin degradar el rendimiento?**  
+Utilice estructuras de datos eficientes y administre la memoria eliminando objetos rápidamente.
 
-**Pregunta 3:** ¿Puede Aspose.Slides funcionar con presentaciones que contengan múltiples tipos de gráficos?
-- **A:** Sí, admite varios tipos de gráficos. Asegúrate de usar el correcto. `ChartType` Al agregar gráficos.
+**Pregunta 3: ¿Puede Aspose.Slides funcionar con presentaciones que contengan múltiples tipos de gráficos?**  
+Sí, admite varios tipos de gráficos. Asegúrate de usar el correcto. `ChartType` Al agregar gráficos.
 
-**Pregunta 4:** ¿Qué pasa si encuentro errores al recuperar rangos de datos?
-- **A:** Verifique que el gráfico se haya completado correctamente y exista en la diapositiva.
+**Pregunta 4: ¿Qué pasa si encuentro errores al recuperar rangos de datos?**  
+Verifique que el gráfico se haya completado correctamente y exista en la diapositiva.
 
-**Pregunta 5:** ¿Cómo actualizo los datos del gráfico mediante programación?
-- **A:** Utilice los métodos Aspose.Slides para manipular objetos de datos de gráficos directamente dentro de su código.
+**Pregunta 5: ¿Cómo actualizo los datos del gráfico mediante programación?**  
+Utilice los métodos Aspose.Slides para manipular objetos de datos de gráficos directamente dentro de su código.
 
 ## Recursos
 

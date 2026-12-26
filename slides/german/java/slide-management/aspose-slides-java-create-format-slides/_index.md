@@ -171,20 +171,21 @@ So optimieren Sie die Leistung bei der Verwendung von Aspose.Slides:
 Das Erstellen von Präsentationen mit Aspose.Slides für Java ist leistungsstark und flexibel. Wenn Sie die Grundlagen der Initialisierung einer Präsentation, des Hinzufügens von Formen, der Textformatierung und des Speicherns Ihrer Arbeit verstehen, können Sie viele Aspekte der Folienerstellung automatisieren. Experimentieren Sie weiter, indem Sie erweiterte Funktionen in der [Aspose-Dokumentation](https://reference.aspose.com/slides/java/). Was werden Sie als Nächstes erstellen?
 
 ## FAQ-Bereich
-**Frage 1:** Wie beginne ich mit Aspose.Slides für Java?
-- **A:** Beginnen Sie damit, die Bibliothek zu Ihrem Projekt hinzuzufügen und eine Testlizenz von der [Download-Seite](https://releases.aspose.com/slides/java/).
 
-**Frage 2:** Kann ich Text innerhalb desselben Absatzes in verschiedenen Schriftarten formatieren?
-- **A:** Ja, Sie können einzelne Abschnitte innerhalb von Absätzen individuell formatieren.
+**Wie beginne ich mit Aspose.Slides für Java?**  
+Beginnen Sie damit, die Bibliothek zu Ihrem Projekt hinzuzufügen und eine Testlizenz von der [Download-Seite](https://releases.aspose.com/slides/java/).
 
-**Frage 3:** Wie gehe ich mit Bildern in Aspose.Slides um?
-- **A:** Sie können Bilder hinzufügen mit dem `addPictureFrame()` Methode für die Formsammlung einer Folie.
+**Kann ich Text innerhalb desselben Absatzes in verschiedenen Schriftarten formatieren?**  
+Ja, Sie können einzelne Abschnitte innerhalb von Absätzen individuell formatieren.
 
-**Frage 4:** Ist es möglich, Präsentationen zwischen verschiedenen Formaten zu konvertieren?
-- **A:** Absolut! Nutzen Sie die `save()` Methode mit entsprechenden `SaveFormat` Optionen.
+**Wie gehe ich mit Bildern in Aspose.Slides um?**  
+Sie können Bilder hinzufügen mit dem `addPictureFrame()` Methode für die Formsammlung einer Folie.
 
-**F5:** Welche häufigen Probleme treten bei der Verwendung von Aspose.Slides auf und wie kann ich sie lösen?
-- **A:** Stellen Sie sicher, dass Ihre Bibliotheksversion aktuell ist, und prüfen Sie, ob Abhängigkeiten fehlen. Weitere Informationen finden Sie im [Aspose-Foren](https://forum.aspose.com/c/slides/11) für die Unterstützung der Gemeinschaft.
+**Ist es möglich, Präsentationen zwischen verschiedenen Formaten zu konvertieren?**  
+Absolut! Nutzen Sie die `save()` Methode mit entsprechenden `SaveFormat` Optionen.
+
+**Welche häufigen Probleme treten bei der Verwendung von Aspose.Slides auf und wie kann ich sie lösen?**  
+Stellen Sie sicher, dass Ihre Bibliotheksversion aktuell ist, und prüfen Sie, ob Abhängigkeiten fehlen. Weitere Informationen finden Sie im [Aspose-Foren](https://forum.aspose.com/c/slides/11) für die Unterstützung der Gemeinschaft.
 
 ## Ressourcen
 Weitere Informationen und Hinweise zur Fehlerbehebung finden Sie in den folgenden Ressourcen:

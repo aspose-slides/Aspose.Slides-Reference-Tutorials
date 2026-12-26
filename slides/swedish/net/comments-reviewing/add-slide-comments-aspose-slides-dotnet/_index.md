@@ -154,20 +154,20 @@ Som nästa steg kan du överväga att utforska andra funktioner i Aspose.Slides,
 
 ## FAQ-sektion
 
-**F1: Kan jag lägga till kommentarer till flera bilder samtidigt?**
-- Ja, iterera igenom `Slides` samlingen och använd koden för kommentartillägg för varje bild efter behov.
+**F1: Kan jag lägga till kommentarer till flera bilder samtidigt?**  
+Ja, iterera igenom `Slides` samlingen och använd koden för kommentartillägg för varje bild efter behov.
 
-**F2: Hur tar jag bort en kommentar?**
-- Använd `RemoveAt` metod på `Comments` samling av en författare eller bild för att ta bort specifika kommentarer.
+**F2: Hur tar jag bort en kommentar?**  
+Använd `RemoveAt` metod på `Comments` samling av en författare eller bild för att ta bort specifika kommentarer.
 
-**F3: Finns det några begränsningar för att lägga till kommentarer med Aspose.Slides?**
-- Det finns inga betydande begränsningar, men var uppmärksam på filstorlek och prestanda när du arbetar med mycket stora presentationer.
+**F3: Finns det några begränsningar för att lägga till kommentarer med Aspose.Slides?**  
+Det finns inga betydande begränsningar, men var uppmärksam på filstorlek och prestanda när du arbetar med mycket stora presentationer.
 
-**F4: Hur ändrar jag teckensnittet på en kommentar?**
-- Ändra `PortionFormat` egenskaper för att justera teckensnitt, storlek och färg på text i kommentarer.
+**F4: Hur ändrar jag teckensnittet på en kommentar?**  
+Ändra `PortionFormat` egenskaper för att justera teckensnitt, storlek och färg på text i kommentarer.
 
-**F5: Kan Aspose.Slides fungera med äldre versioner av PowerPoint-filer?**
-- Ja, Aspose.Slides stöder en mängd olika filformat, inklusive äldre versioner av PowerPoint.
+**F5: Kan Aspose.Slides fungera med äldre versioner av PowerPoint-filer?**  
+Ja, Aspose.Slides stöder en mängd olika filformat, inklusive äldre versioner av PowerPoint.
 
 ## Resurser
 Utforska ytterligare resurser för att förbättra dina kunskaper i Aspose.Slides för .NET:

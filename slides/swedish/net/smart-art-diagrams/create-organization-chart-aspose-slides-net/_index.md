@@ -105,20 +105,21 @@ Du har nu lärt dig hur man skapar ett enkelt organisationsschema med Aspose.Sli
 För vidare utforskning kan du överväga att fördjupa dig i mer komplexa SmartArt-layouter och integrera dem med andra system eller databaser.
 
 ## FAQ-sektion
-**F1: Kan jag anpassa färgerna i mitt organisationsschema?**
-- Ja, Aspose.Slides tillåter anpassning av nodstilar inklusive färger.
 
-**F2: Hur kan jag lägga till flera nivåer i mitt organisationsschema?**
-- Du kan lägga till fler noder och definiera relationer mellan förälder och barn programmatiskt.
+**F1: Kan jag anpassa färgerna i mitt organisationsschema?**  
+Ja, Aspose.Slides tillåter anpassning av nodstilar inklusive färger.
 
-**F3: Är det möjligt att exportera till andra format än PPTX?**
-- Absolut! Utforska olika `SaveFormat` alternativ som PDF- eller bildformat.
+**F2: Hur kan jag lägga till flera nivåer i mitt organisationsschema?**  
+Du kan lägga till fler noder och definiera relationer mellan förälder och barn programmatiskt.
 
-**F4: Vad händer om min organisationsstruktur ändras ofta?**
-- Automatisera uppdateringar genom att integrera med HR-system för datahämtning i realtid.
+**F3: Är det möjligt att exportera till andra format än PPTX?**  
+Absolut! Utforska olika `SaveFormat` alternativ som PDF- eller bildformat.
 
-**F5: Hur kan jag felsöka fel vid skapandet av SmartArt-bilder?**
-- Kontrollera Aspose.Slides [dokumentation](https://reference.aspose.com/slides/net/) och forum för felsökningstips.
+**F4: Vad händer om min organisationsstruktur ändras ofta?**  
+Automatisera uppdateringar genom att integrera med HR-system för datahämtning i realtid.
+
+**F5: Hur kan jag felsöka fel vid skapandet av SmartArt-bilder?**  
+Kontrollera Aspose.Slides [dokumentation](https://reference.aspose.com/slides/net/) och forum för felsökningstips.
 
 ## Resurser
 För mer detaljerad information, utforska dessa resurser:

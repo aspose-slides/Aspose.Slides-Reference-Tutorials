@@ -168,20 +168,20 @@ Deze tutorial heeft je de vaardigheden bijgebracht om de regelafstand in PowerPo
 
 ## FAQ-sectie
 
-**V1: Hoe ga ik om met meerdere alinea's in een dia?**
-- Herhaal elke alinea met behulp van een lus.
+**V1: Hoe ga ik om met meerdere alinea's in een dia?**  
+Herhaal elke alinea met behulp van een lus.
 
-**V2: Kan ik de regelafstand voor alle dia's tegelijk aanpassen?**
-- Ja, dit kunt u doen door alle dia's te doorlopen en zo de wijzigingen universeel toe te passen.
+**V2: Kan ik de regelafstand voor alle dia's tegelijk aanpassen?**  
+Ja, dit kunt u doen door alle dia's te doorlopen en zo de wijzigingen universeel toe te passen.
 
-**V3: Wat als mijn presentatie geen vormen met tekstkaders heeft?**
-- Implementeer foutbehandeling om dergelijke gevallen te controleren en beheren.
+**V3: Wat als mijn presentatie geen vormen met tekstkaders heeft?**  
+Implementeer foutbehandeling om dergelijke gevallen te controleren en beheren.
 
-**V4: Hoe kan ik de wijzigingen die door dit script zijn aangebracht, ongedaan maken?**
-- Bewaar een back-up van het originele bestand of implementeer een functie voor ongedaan maken in uw workflow.
+**V4: Hoe kan ik de wijzigingen die door dit script zijn aangebracht, ongedaan maken?**  
+Bewaar een back-up van het originele bestand of implementeer een functie voor ongedaan maken in uw workflow.
 
-**V5: Ondersteunt Aspose.Slides andere presentatieformaten?**
-- Ja, PPTX, PDF en meer worden ondersteund.
+**V5: Ondersteunt Aspose.Slides andere presentatieformaten?**  
+Ja, PPTX, PDF en meer worden ondersteund.
 
 ## Bronnen
 
