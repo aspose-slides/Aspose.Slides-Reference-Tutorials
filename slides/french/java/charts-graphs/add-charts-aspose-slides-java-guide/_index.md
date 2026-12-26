@@ -105,7 +105,6 @@ Chargez la présentation cible, créez une nouvelle forme de graphique sur la di
 
 ### Étape 1 : Ajouter le aspose slides maven dependency
 **Maven :**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -114,18 +113,14 @@ Chargez la présentation cible, créez une nouvelle forme de graphique sur la di
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle :**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Ces extraits récupèrent l’API complète d’Aspose.Slides—y compris la prise en charge des graphiques—directement depuis Maven Central.
 
 ### Étape 2 : Charger la présentation et insérer un graphique à bulles
 **Implémentation :**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -138,11 +133,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Étape 3 : Configurer les séries de données du graphique et les étiquettes
 **Implémentation :**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -160,11 +153,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Étape 4 : Enregistrer la présentation modifiée
 **Implémentation :**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -186,7 +177,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Comment configurer les étiquettes de données à l’aide de références de cellules ?
 Les étiquettes de données peuvent être liées à des valeurs de cellules externes, reproduisant la fonction Excel « Link to Cell ». Cette approche élimine les valeurs codées en dur et permet une **génération dynamique de graphiques** où le contenu des étiquettes se met à jour automatiquement dès que les données sous‑jacentes changent. En liant chaque étiquette à une cellule de classeur spécifique, vous garantissez que toute modification des données sources se reflète instantanément dans la présentation, réduisant ainsi les efforts de maintenance et le risque d’informations obsolètes.

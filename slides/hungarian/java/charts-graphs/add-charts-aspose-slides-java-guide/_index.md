@@ -104,7 +104,6 @@ Töltsük be a célprezentációt, hozzunk létre egy új diagram alakzatot a k�
 
 ### 1. lépés: Az aspose slides maven dependency hozzáadása
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Töltsük be a célprezentációt, hozzunk létre egy új diagram alakzatot a k�
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Ezek a kódrészletek a teljes Aspose.Slides API‑t – beleértve a diagramtámogatást – közvetlenül a Maven Central‑ról töltik le.
 
 ### 2. lépés: A prezentáció betöltése és Buborékdiagram beszúrása
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### 3. lépés: A diagram adat sorozatainak és címkéinek konfigurálása
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### 4. lépés: A módosított prezentáció mentése
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Hogyan konfiguráljuk az adatcímkéket cellahivatkozásokkal?
 Az adatcímkék külső cellaértékekhez köthetők, hasonlóan az Excel „Link to Cell” funkciójához. Ez a megközelítés megszünteti a keménykódolt értékeket, és lehetővé teszi a **dinamikus diagramgenerálást**, ahol a címke tartalma automatikusan frissül a mögöttes adatok változásakor. Minden címkét egy adott munkafüzet cellához kapcsolva biztosítható, hogy a forrásadat módosítása azonnal tükröződjön a prezentációban, csökkentve a karbantartási erőfeszítést és a elavult információk kockázatát.

@@ -104,7 +104,6 @@ Carregue a apresentação alvo, crie uma nova forma de gráfico no slide desejad
 
 ### Etapa 1: adicionar a dependência maven aspose slides
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Carregue a apresentação alvo, crie uma nova forma de gráfico no slide desejad
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Esses trechos trazem a API completa do Aspose.Slides — incluindo suporte a gráficos — diretamente do Maven Central.
 
 ### Etapa 2: carregar a apresentação e inserir um gráfico de bolhas
 **Implementação:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Etapa 3: configurar a série de dados e rótulos do gráfico
 **Implementação:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Etapa 4: salvar a apresentação modificada
 **Implementação:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Como configurar rótulos de dados usando referências de células?
 Os rótulos de dados podem ser vinculados a valores de células externas, espelhando o recurso “Link to Cell” do Excel. Essa abordagem elimina valores codificados e permite **geração dinâmica de gráficos** onde o conteúdo dos rótulos é atualizado automaticamente conforme os dados subjacentes mudam. Ao vincular cada rótulo a uma célula específica da planilha, você garante que qualquer modificação nos dados de origem seja refletida instantaneamente na apresentação, reduzindo esforço de manutenção e minimizando o risco de informações desatualizadas.

@@ -102,7 +102,6 @@ Aspose.Slides 能在标准服务器硬件上在不到一秒的时间内处理数
 
 ### 步骤 1：添加 aspose slides maven 依赖
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -111,18 +110,14 @@ Aspose.Slides 能在标准服务器硬件上在不到一秒的时间内处理数
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 这些代码片段直接从 Maven Central 拉取完整的 Aspose.Slides API——包括图表支持。
 
 ### 步骤 2：加载演示文稿并插入气泡图表
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -135,11 +130,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### 步骤 3：配置图表的数据系列和标签
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -157,11 +150,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### 步骤 4：保存修改后的演示文稿
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -183,7 +174,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## 如何使用单元格引用配置数据标签？
 数据标签可以绑定到外部单元格值，类似 Excel 的 “链接到单元格” 功能。此方法消除了硬编码值，并实现 **动态图表生成**，即标签内容会随底层数据的变化自动更新。通过将每个标签链接到特定的工作簿单元格，您可以确保源数据的任何修改都会即时反映在演示文稿中，从而降低维护工作量并最大程度避免信息过时的风险。

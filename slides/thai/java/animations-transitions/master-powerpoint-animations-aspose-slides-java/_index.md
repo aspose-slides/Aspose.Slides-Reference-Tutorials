@@ -120,8 +120,6 @@ weight: 1
 เพิ่ม dependency ต่อไปนี้ในไฟล์ `pom.xml` ของคุณ:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -129,16 +127,12 @@ weight: 1
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### การติดตั้ง Gradle
 เพิ่มบรรทัดนี้ในไฟล์ `build.gradle` ของคุณ:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### ดาวน์โหลดโดยตรง
@@ -155,8 +149,6 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 คลาส `Presentation` เป็นอ็อบเจ็กต์ระดับบนของ Aspose.Slides ที่แทนไฟล์ PowerPoint ในหน่วยความจำ เริ่มต้นสภาพแวดล้อมของคุณดังนี้:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -171,7 +163,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## วิธีเคลื่อนไหว PPTX ใน Java – การโหลดและแก้ไขการเคลื่อนไหวของงานนำเสนอ
 
@@ -182,47 +173,35 @@ public class SetupAspose {
 การโหลดงานนำเสนอเป็นการดำเนินการในบรรทัดเดียว ใช้คอนสตรัคเตอร์ `Presentation` พร้อมเส้นทางไฟล์, และไลบรารีจะวิเคราะห์ PPTX เป็นโมเดลอ็อบเจ็กต์พร้อมการจัดการ.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### ขั้นตอนที่ 2: เข้าถึงลำดับการเคลื่อนไหว
 `ISequence` แสดงถึงคอลเลกชันที่เรียงลำดับของเอฟเฟกต์การเคลื่อนไหวบนสไลด์ ทุกสไลด์มีคอลเลกชัน `IAutoShape`; แต่ละรูปทรงอาจมี `IAnimationEffect`. เมธอด `getTimeline().getMainSequence()` จะคืนลำดับที่คุณต้องแก้ไข.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### ขั้นตอนที่ 3: แก้ไขคุณสมบัติ rewind
 `IEffect` แสดงถึงเอฟเฟกต์การเคลื่อนไหวเดียวที่ใช้กับรูปทรงบนสไลด์ การเรียก `setRewind(true)` บอก PowerPoint ให้เล่นการเคลื่อนไหวย้อนกลับเมื่อสไลด์ถูกเยี่ยมชมอีกครั้ง ซึ่งมีประโยชน์สำหรับเอฟเฟกต์ “รีเซ็ต”.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### ขั้นตอนที่ 4: บันทึกการเปลี่ยนแปลงของคุณ
 `SaveFormat.Pptx` ระบุว่าการนำเสนอควรบันทึกในรูปแบบไฟล์ PPTX การบันทึกจะรักษาการแก้ไขทั้งหมดรวมถึงการตั้งค่าเวลาการเคลื่อนไหวใหม่ที่กำหนด
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## การอ่านและแสดงคุณสมบัติของเอฟเฟกต์การเคลื่อนไหว
@@ -232,28 +211,19 @@ presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveF
 
 ### ขั้นตอนที่ 1: โหลดงานนำเสนอที่แก้ไขแล้ว
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### ขั้นตอนที่ 2: เข้าถึงลำดับการเคลื่อนไหว
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### ขั้นตอนที่ 3: อ่านคุณสมบัติ rewind
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## การประยุกต์ใช้งานจริง

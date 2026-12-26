@@ -119,8 +119,6 @@ weight: 1
 أضف الاعتماد التالي إلى ملف `pom.xml` الخاص بك:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -128,16 +126,12 @@ weight: 1
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### تثبيت Gradle
 أضف هذا السطر إلى ملف `build.gradle` الخاص بك:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### تنزيل مباشر
@@ -153,8 +147,6 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 فئة `Presentation` هي الكائن الأعلى مستوى في Aspose.Slides الذي يمثل ملف PowerPoint في الذاكرة. قم بتهيئة بيئتك كما يلي:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -169,7 +161,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## كيفية تحريك PPTX في Java – تحميل وتعديل رسومات العرض المتحركة
 لتحريك PPTX في Java تقوم بتحميل العرض، استرجاع مخطط الزمن للرسوم المتحركة لكل شريحة، تعديل خصائص التأثير مثل التوقيت أو الإعادة، ثم حفظ الملف. توفر Aspose.Slides API سلس يجعل هذه الخطوات مباشرة وقابلة للتحكم بالكامل في الكود.
@@ -181,47 +172,35 @@ public class SetupAspose {
 تحميل عرض تقديمي هو عملية سطر واحد. استخدم مُنشئ `Presentation` مع مسار الملف، وستقوم المكتبة بتحليل PPTX إلى نموذج كائن جاهز للتعديل.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### الخطوة 2: الوصول إلى تسلسل الرسوم المتحركة
 `ISequence` تمثل مجموعة مرتبة من تأثيرات الرسوم المتحركة على شريحة. كل شريحة تحتوي على مجموعة `IAutoShape`؛ كل شكل يمكن أن يحتوي على `IAnimationEffect`. طريقة `getTimeline().getMainSequence()` تُعيد التسلسل الذي تحتاج إلى تحريره.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### الخطوة 3: تعديل خاصية الإعادة
 `IEffect` تمثل تأثير رسوم متحركة واحد يُطبق على شكل في شريحة. استدعاء `setRewind(true)` يُخبر PowerPoint بتشغيل الرسوم المتحركة بالعكس عندما يتم إعادة زيارة الشريحة. هذا مفيد لتأثيرات “إعادة الضبط”.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### الخطوة 4: حفظ التغييرات
 `SaveFormat.Pptx` يحدد أن العرض يجب حفظه بصيغة ملف PPTX. الحفظ يحافظ على جميع التعديلات، بما في ذلك توقيت الرسوم المتحركة الذي تم تكوينه حديثاً.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## قراءة وعرض خصائص تأثير الرسوم المتحركة
@@ -231,28 +210,19 @@ presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveF
 
 ### الخطوة 1: تحميل العرض المعدل
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### الخطوة 2: الوصول إلى تسلسل الرسوم المتحركة
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### الخطوة 3: قراءة خاصية الإعادة
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## تطبيقات عملية

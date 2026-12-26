@@ -122,8 +122,6 @@ Başlamadan önce şunların kurulu olduğundan emin olun:
 `pom.xml` dosyanıza aşağıdaki bağımlılığı ekleyin:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -131,16 +129,12 @@ Başlamadan önce şunların kurulu olduğundan emin olun:
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Gradle kurulumu
 `build.gradle` dosyanıza şu satırı ekleyin:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Doğrudan indirme
@@ -157,8 +151,6 @@ Aspose.Slides’i tam olarak kullanmak için şunları yapabilirsiniz:
 `Presentation` sınıfı, Aspose.Slides’in bellek içindeki PowerPoint dosyasını temsil eden üst‑seviye nesnesidir. Ortamınızı aşağıdaki gibi başlatın:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -173,7 +165,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## PPTX'i Java'da Animasyonlu Hale Getirme – Sunum Animasyonlarını Yükleme ve Değiştirme
 Java’da bir PPTX'i animasyonlu hâle getirmek için sunumu yüklersiniz, her slaydın animasyon zaman çizelgesini alırsınız, zamanlama ya da geri sarma gibi efekt özelliklerini değiştirirsiniz ve ardından dosyayı kaydedersiniz. Aspose.Slides, bu adımları kod içinde tamamen kontrol edilebilir ve akıcı bir API ile sunar.
@@ -185,47 +176,35 @@ PowerPoint dosyasını nasıl yükleyeceğinizi, geri sarma özelliğini nasıl 
 Sunum yükleme tek satırlık bir işlemdir. Dosya yolunu `Presentation` yapıcısına verin; kütüphane PPTX'i nesne modeline dönüştürür.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Adım 2: Animasyon sırasına erişin
 `ISequence`, bir slayttaki animasyon efektlerinin sıralı koleksiyonunu temsil eder. Her slayt bir `IAutoShape` koleksiyonuna sahiptir; her şekil bir `IAnimationEffect` içerebilir. `getTimeline().getMainSequence()` metodu düzenlemeniz gereken sıralamayı döndürür.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Adım 3: Geri sarma özelliğini değiştirin
 `IEffect`, bir slayttaki şekle uygulanan tek bir animasyon efektini temsil eder. `setRewind(true)` çağrısı, slayt tekrar ziyaret edildiğinde animasyonun ters yönde oynatılmasını sağlar. Bu, “reset” efektleri için faydalıdır.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Geri sarmayı etkinleştir
-```
 ```
 
 ### Adım 4: Değişikliklerinizi kaydedin
 `SaveFormat.Pptx`, sunumun PPTX dosya formatında kaydedilmesi gerektiğini belirtir. Kaydetme, yeni yapılandırılmış animasyon zamanlaması dahil tüm değişiklikleri korur.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Animasyon Etkisi Özelliklerini Okuma ve Görüntüleme
@@ -235,28 +214,19 @@ Bir sunumu değiştirdikten sonra, değişikliklerin doğru uygulanıp uygulanma
 
 ### Adım 1: Değiştirilmiş sunumu yükleyin
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Adım 2: Animasyon sırasına erişin
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Adım 3: Geri sarma özelliğini okuyun
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Geri sarmanın etkin olup olmadığını kontrol et
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Pratik uygulamalar

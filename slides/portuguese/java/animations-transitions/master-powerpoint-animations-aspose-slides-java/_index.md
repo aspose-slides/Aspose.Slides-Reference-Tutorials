@@ -120,8 +120,6 @@ Antes de começar, certifique‑se de que você tem:
 Adicione a seguinte dependência ao seu arquivo `pom.xml`:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -129,16 +127,12 @@ Adicione a seguinte dependência ao seu arquivo `pom.xml`:
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Instalação via Gradle
 Adicione esta linha ao seu arquivo `build.gradle`:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Download direto
@@ -155,8 +149,6 @@ Para utilizar plenamente o Aspose.Slides, você pode:
 A classe `Presentation` é o objeto de nível superior do Aspose.Slides que representa um arquivo PowerPoint na memória. Inicialize seu ambiente da seguinte forma:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -171,7 +163,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Como animar PPTX em Java – carregando e modificando animações de apresentação
 
@@ -184,47 +175,35 @@ Aprenda como carregar um arquivo PowerPoint, modificar efeitos de animação com
 Carregar uma apresentação é uma operação de uma única linha. Use o construtor `Presentation` com o caminho do arquivo, e a biblioteca analisa o PPTX em um modelo de objeto pronto para manipulação.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Etapa 2: acessar a sequência de animação
 `ISequence` representa a coleção ordenada de efeitos de animação em um slide. Cada slide contém uma coleção `IAutoShape`; cada forma pode ter um `IAnimationEffect`. O método `getTimeline().getMainSequence()` retorna a sequência que você precisa editar.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Etapa 3: modificar a propriedade de retrocesso
 `IEffect` representa um único efeito de animação aplicado a uma forma em um slide. A chamada `setRewind(true)` indica ao PowerPoint para reproduzir a animação ao contrário quando o slide for revisitado. Isso é útil para efeitos de “reset”.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### Etapa 4: salvar suas alterações
 `SaveFormat.Pptx` especifica que a apresentação deve ser salva no formato de arquivo PPTX. Salvar preserva todas as modificações, incluindo o tempo de animação recém configurado.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Lendo e exibindo propriedades de efeitos de animação
@@ -234,28 +213,19 @@ Depois de modificar uma apresentação, você pode querer verificar se as altera
 
 ### Etapa 1: carregar a apresentação modificada
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Etapa 2: acessar a sequência de animação
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Etapa 3: ler a propriedade de retrocesso
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Aplicações práticas

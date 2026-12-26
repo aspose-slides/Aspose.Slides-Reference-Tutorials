@@ -104,7 +104,6 @@ Load the target presentation, create a new chart shape on the desired slide, and
 
 ### Bước 1: Thêm aspose slides maven dependency
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Load the target presentation, create a new chart shape on the desired slide, and
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 These snippets pull the full Aspose.Slides API—including chart support—directly from Maven Central.
 
 ### Bước 2: Tải bài thuyết trình và chèn Biểu đồ Bubble
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Bước 3: Cấu hình chuỗi dữ liệu và nhãn của biểu đồ
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Bước 4: Lưu bài thuyết trình đã chỉnh sửa
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Cách cấu hình nhãn dữ liệu bằng tham chiếu ô?
 Data labels can be bound to external cell values, mirroring Excel’s “Link to Cell” feature. This approach eliminates hard‑coded values and enables **dynamic chart generation** where label content updates automatically as the underlying data changes. By linking each label to a specific workbook cell, you ensure that any modification to the source data is instantly reflected in the presentation, reducing maintenance effort and minimizing the risk of outdated information.

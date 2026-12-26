@@ -120,8 +120,6 @@ Zorg ervoor dat je het volgende hebt voordat je begint:
 Voeg de volgende afhankelijkheid toe aan je `pom.xml`‑bestand:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -129,16 +127,12 @@ Voeg de volgende afhankelijkheid toe aan je `pom.xml`‑bestand:
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Gradle‑installatie
 Voeg deze regel toe aan je `build.gradle`‑bestand:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Directe download
@@ -155,8 +149,6 @@ Om Aspose.Slides volledig te benutten, kun je:
 De `Presentation`‑klasse is het top‑level object van Aspose.Slides dat een PowerPoint‑bestand in het geheugen vertegenwoordigt. Initialiseert je omgeving als volgt:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -171,7 +163,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Hoe PPTX in Java animeren – presentaties laden en animaties wijzigen
 Om een PPTX in Java te animeren laad je de presentatie, haal je de animatietijdlijn van elke dia op, wijzig je effecteigenschappen zoals timing of terugspoelen, en sla je vervolgens het bestand op. Aspose.Slides biedt een vloeiende API die deze stappen eenvoudig en volledig programmeerbaar maakt.
@@ -183,47 +174,35 @@ Leer hoe je een PowerPoint‑bestand laadt, animatie‑effecten wijzigt zoals he
 Het laden van een presentatie is een één‑regelige bewerking. Gebruik de `Presentation`‑constructor met het bestandspad, en de bibliotheek parseert de PPTX naar een objectmodel klaar voor manipulatie.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Stap 2: toegang tot animatiesequentie
 `ISequence` vertegenwoordigt de geordende collectie van animatie‑effecten op een dia. Elke dia bevat een `IAutoShape`‑collectie; elke vorm kan een `IAnimationEffect` hebben. De methode `getTimeline().getMainSequence()` retourneert de sequentie die je moet bewerken.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Stap 3: wijzig de terugspoel‑eigenschap
 `IEffect` vertegenwoordigt een enkel animatie‑effect toegepast op een vorm op een dia. De aanroep `setRewind(true)` vertelt PowerPoint om de animatie omgekeerd af te spelen wanneer de dia opnieuw wordt bezocht. Dit is nuttig voor “reset”‑effecten.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### Stap 4: sla je wijzigingen op
 `SaveFormat.Pptx` geeft aan dat de presentatie moet worden opgeslagen in het PPTX‑bestandsformaat. Opslaan behoudt alle wijzigingen, inclusief de nieuw geconfigureerde animatietiming.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Animatie‑effecteigenschappen lezen en weergeven
@@ -233,28 +212,19 @@ Nadat je een presentatie hebt gewijzigd, wil je misschien verifiëren dat de wij
 
 ### Stap 1: laad de gewijzigde presentatie
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Stap 2: toegang tot animatiesequentie
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Stap 3: lees de terugspoel‑eigenschap
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Praktische toepassingen

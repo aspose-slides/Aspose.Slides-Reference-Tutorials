@@ -104,7 +104,6 @@ Läs in mål‑presentationen, skapa ett nytt diagramobjekt på den önskade bil
 
 ### Steg 1: Lägg till aspose slides maven dependency
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Läs in mål‑presentationen, skapa ett nytt diagramobjekt på den önskade bil
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Dessa kodsnuttar hämtar hela Aspose.Slides‑API‑et — inklusive diagramstöd — direkt från Maven Central.
 
 ### Steg 2: Läs in presentationen och infoga ett bubbeldiagram
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Steg 3: Konfigurera diagrammets dataserier och etiketter
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Steg 4: Spara den modifierade presentationen
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Hur konfigurerar man dataetiketter med cellreferenser?
 Dataetiketter kan bindas till externa cellvärden, vilket motsvarar Excels “Link to Cell”-funktion. Detta tillvägagångssätt eliminerar hårdkodade värden och möjliggör **dynamisk diagramgenerering** där etikettinnehållet uppdateras automatiskt när underliggande data förändras. Genom att länka varje etikett till en specifik arbetsboks‑cell säkerställer du att alla ändringar i källdata omedelbart reflekteras i presentationen, vilket minskar underhållsarbete och risken för föråldrad information.

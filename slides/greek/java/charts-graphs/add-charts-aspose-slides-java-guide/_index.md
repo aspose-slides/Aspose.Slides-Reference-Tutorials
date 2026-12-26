@@ -105,7 +105,6 @@ weight: 1
 
 ### Βήμα 1: Προσθήκη του aspose slides maven dependency
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -114,18 +113,14 @@ weight: 1
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Αυτά τα αποσπάσματα αντλούν ολόκληρο το API του Aspose.Slides—συμπεριλαμβανομένης της υποστήριξης διαγραμμάτων—απευθείας από το Maven Central.
 
 ### Βήμα 2: Φόρτωση της παρουσίασης και εισαγωγή Bubble Chart
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -138,11 +133,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Βήμα 3: Διαμόρφωση της σειράς δεδομένων και των ετικετών του διαγράμματος
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -160,11 +153,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Βήμα 4: Αποθήκευση της τροποποιημένης παρουσίασης
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -186,7 +177,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Πώς να διαμορφώσετε ετικέτες δεδομένων χρησιμοποιώντας αναφορές κελιών;
 Οι ετικέτες δεδομένων μπορούν να συνδεθούν με εξωτερικές τιμές κελιών, μιμούμενες τη λειτουργία “Link to Cell” του Excel. Αυτή η προσέγγιση εξαλείφει τις σκληρά κωδικοποιημένες τιμές και επιτρέπει **δυναμική δημιουργία διαγραμμάτων** όπου το περιεχόμενο των ετικετών ενημερώνεται αυτόματα καθώς τα υποκείμενα δεδομένα αλλάζουν. Συνδέοντας κάθε ετικέτα με ένα συγκεκριμένο κελί του βιβλίου εργασίας, διασφαλίζετε ότι οποιαδήποτε τροποποίηση των πηγών δεδομένων αντικατοπτρίζεται αμέσως στην παρουσίαση, μειώνοντας το κόστος συντήρησης και τον κίνδυνο παλαιών πληροφοριών.

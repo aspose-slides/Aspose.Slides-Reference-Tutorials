@@ -122,8 +122,6 @@ Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel:
 Add hozzá a következő függőséget a `pom.xml` fájlodhoz:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -131,16 +129,12 @@ Add hozzá a következő függőséget a `pom.xml` fájlodhoz:
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Gradle telepítés
 Add hozzá ezt a sort a `build.gradle` fájlodhoz:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Közvetlen letöltés
@@ -157,8 +151,6 @@ Az Aspose.Slides teljes kihasználásához a következő lehetőségek állnak r
 A `Presentation` osztály az Aspose.Slides legfelső szintű objektuma, amely egy PowerPoint fájlt reprezentál a memóriában. Inicializáld a környezetet a következőképpen:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -173,7 +165,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Hogyan animáljunk PPTX-et Java-ban – prezentáció animációk betöltése és módosítása
 
@@ -184,47 +175,35 @@ Tanuld meg, hogyan tölts be egy PowerPoint fájlt, módosíts animációs hatá
 A prezentáció betöltése egy egyetlen soros művelet. Használd a `Presentation` konstruktort a fájl útvonallal, és a könyvtár beolvassa a PPTX-et egy manipulálható objektummodelbe.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### 2. lépés: animációs sorozat elérése
 `ISequence` a dia animációs hatásainak rendezett gyűjteménye. Minden dia egy `IAutoShape` gyűjteményt tartalmaz; minden alakzat rendelkezhet `IAnimationEffect`‑tel. A `getTimeline().getMainSequence()` metódus visszaadja a szerkeszteni kívánt sorozatot.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### 3. lépés: visszatekerés tulajdonság módosítása
 `IEffect` egyetlen animációs hatást képvisel, amely egy alakzatra van alkalmazva egy dián. A `setRewind(true)` hívás azt mondja a PowerPointnak, hogy fordított irányban játssza le az animációt, amikor a diát újra megnyitják. Ez hasznos a „reset” hatásokhoz.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### 4. lépés: módosítások mentése
 `SaveFormat.Pptx` azt jelzi, hogy a prezentációt PPTX formátumban kell menteni. A mentés megőrzi az összes módosítást, beleértve az újonnan beállított animációs időzítést.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Animációs hatás tulajdonságainak olvasása és megjelenítése
@@ -234,28 +213,19 @@ Miután módosítottad a prezentációt, ellenőrizni szeretnéd, hogy a változ
 
 ### 1. lépés: a módosított prezentáció betöltése
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### 2. lépés: animációs sorozat elérése
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### 3. lépés: a visszatekerés tulajdonság olvasása
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Gyakorlati alkalmazások

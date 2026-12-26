@@ -102,7 +102,6 @@ Aspose.Slides は、標準サーバーハードウェア上で数千枚のスラ
 
 ### 手順 1: aspose slides maven dependency を追加する
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -111,18 +110,14 @@ Aspose.Slides は、標準サーバーハードウェア上で数千枚のスラ
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 これらのスニペットは、Maven Central からチャートサポートを含む完全な Aspose.Slides API を取得します。
 
 ### 手順 2: プレゼンテーションを読み込みバブルチャートを挿入する
 **実装例:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -135,11 +130,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### 手順 3: チャートのデータ系列とラベルを設定する
 **実装例:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -157,11 +150,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### 手順 4: 変更したプレゼンテーションを保存する
 **実装例:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -183,7 +174,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## セル参照を使用したデータラベルの設定方法
 データラベルを外部セルの値にバインドでき、Excel の「セルへのリンク」機能と同様に動作します。この方法によりハードコーディングされた値が排除され、**動的チャート生成** が可能になります。各ラベルを特定のワークブックセルにリンクすることで、元データが変更されるたびにプレゼンテーション内のラベルが即座に更新され、保守コストが削減され、**古い情報** のリスクが最小化されます。

@@ -120,8 +120,6 @@ PowerPoint 애니메이션을 맞춤 설정하면 프로그래밍 방식으로 �
 `pom.xml` 파일에 다음 의존성을 추가하세요:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -129,16 +127,12 @@ PowerPoint 애니메이션을 맞춤 설정하면 프로그래밍 방식으로 �
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Gradle 설치
 `build.gradle` 파일에 다음 라인을 추가하세요:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### 직접 다운로드
@@ -155,8 +149,6 @@ Aspose.Slides를 완전히 활용하려면 다음을 할 수 있습니다:
 `Presentation` 클래스는 메모리 내에서 PowerPoint 파일을 나타내는 Aspose.Slides의 최상위 객체입니다. 환경을 다음과 같이 초기화하세요:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -171,7 +163,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Java에서 PPTX 애니메이션 적용 방법 – 프레젠테이션 애니메이션 로드 및 수정
 
@@ -184,47 +175,35 @@ PowerPoint 파일을 로드하고, 리와인드 속성을 활성화하는 등 �
 프레젠테이션 로드는 한 줄 코드로 수행됩니다. 파일 경로와 함께 `Presentation` 생성자를 사용하면 라이브러리가 PPTX를 조작 가능한 객체 모델로 파싱합니다.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### 단계 2: 애니메이션 시퀀스 접근
 `ISequence`는 슬라이드의 애니메이션 효과가 순서대로 모여 있는 컬렉션을 나타냅니다. 각 슬라이드에는 `IAutoShape` 컬렉션이 있으며, 각 도형은 `IAnimationEffect`를 가질 수 있습니다. `getTimeline().getMainSequence()` 메서드는 편집이 필요한 시퀀스를 반환합니다.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### 단계 3: 리와인드 속성 수정
 `IEffect`는 슬라이드의 도형에 적용된 단일 애니메이션 효과를 나타냅니다. `setRewind(true)` 호출은 슬라이드가 다시 방문될 때 애니메이션을 역방향으로 재생하도록 PowerPoint에 지시합니다. 이는 “리셋” 효과에 유용합니다.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### 단계 4: 변경 사항 저장
 `SaveFormat.Pptx`는 프레젠테이션을 PPTX 파일 형식으로 저장하도록 지정합니다. 저장 시 새로 구성된 애니메이션 타이밍을 포함한 모든 수정 사항이 보존됩니다.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## 애니메이션 효과 속성 읽기 및 표시
@@ -234,28 +213,19 @@ presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveF
 
 ### 단계 1: 수정된 프레젠테이션 로드
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### 단계 2: 애니메이션 시퀀스 접근
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### 단계 3: 리와인드 속성 읽기
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## 실용적인 적용 사례

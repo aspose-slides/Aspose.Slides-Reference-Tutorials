@@ -121,8 +121,6 @@ Tùy chỉnh các hoạt ảnh PowerPoint cho phép bạn lập trình áp dụn
 Thêm phụ thuộc sau vào tệp `pom.xml` của bạn:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -130,16 +128,12 @@ Thêm phụ thuộc sau vào tệp `pom.xml` của bạn:
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Cài đặt Gradle
 Thêm dòng này vào tệp `build.gradle` của bạn:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Tải trực tiếp
@@ -156,8 +150,6 @@ Tải JAR trực tiếp từ [Aspose.Slides for Java releases](https://releases.
 Class `Presentation` là đối tượng cấp cao nhất của Aspose.Slides đại diện cho tệp PowerPoint trong bộ nhớ. Khởi tạo môi trường của bạn như sau:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -172,7 +164,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Cách tạo hoạt ảnh PPTX trong Java – tải và sửa đổi các hoạt ảnh của bản trình bày
 
@@ -185,47 +176,35 @@ Tìm hiểu cách tải tệp PowerPoint, sửa đổi các hiệu ứng hoạt 
 Tải một bản trình bày là một thao tác một dòng. Sử dụng hàm khởi tạo `Presentation` với đường dẫn tệp, và thư viện sẽ phân tích PPTX thành mô hình đối tượng sẵn sàng để thao tác.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Bước 2: truy cập chuỗi hoạt ảnh
 `ISequence` đại diện cho tập hợp có thứ tự của các hiệu ứng hoạt ảnh trên một slide. Mỗi slide chứa một tập hợp `IAutoShape`; mỗi hình dạng có thể có một `IAnimationEffect`. Phương thức `getTimeline().getMainSequence()` trả về chuỗi bạn cần chỉnh sửa.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Bước 3: sửa đổi thuộc tính tua lại
 `IEffect` đại diện cho một hiệu ứng hoạt ảnh duy nhất được áp dụng cho một hình dạng trên slide. Lệnh `setRewind(true)` cho PowerPoint biết phát hoạt ảnh ngược lại khi slide được quay lại. Điều này hữu ích cho các hiệu ứng “đặt lại”.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### Bước 4: lưu các thay đổi của bạn
 `SaveFormat.Pptx` chỉ định rằng bản trình bày sẽ được lưu ở định dạng tệp PPTX. Việc lưu giữ lại mọi sửa đổi, bao gồm thời gian hoạt ảnh mới được cấu hình.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Đọc và hiển thị các thuộc tính hiệu ứng hoạt ảnh
@@ -235,28 +214,19 @@ Sau khi bạn sửa đổi một bản trình bày, bạn có thể muốn xác 
 
 ### Bước 1: tải bản trình bày đã sửa đổi
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Bước 2: truy cập chuỗi hoạt ảnh
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Bước 3: đọc thuộc tính tua lại
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Ứng dụng thực tiễn

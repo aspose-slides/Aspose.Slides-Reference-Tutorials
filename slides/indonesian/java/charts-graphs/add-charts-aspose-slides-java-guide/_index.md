@@ -104,7 +104,6 @@ Muat presentasi target, buat bentuk diagram baru pada slide yang diinginkan, dan
 
 ### Langkah 1: Tambahkan aspose slides maven dependency
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Muat presentasi target, buat bentuk diagram baru pada slide yang diinginkan, dan
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Potongan kode ini mengambil API lengkap Aspose.Slides—termasuk dukungan diagram—langsung dari Maven Central.
 
 ### Langkah 2: Muat presentasi dan sisipkan Bubble Chart
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Langkah 3: Konfigurasikan seri data dan label diagram
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Langkah 4: Simpan presentasi yang dimodifikasi
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Cara mengonfigurasi label data menggunakan referensi sel?
 Label data dapat diikat ke nilai sel eksternal, meniru fitur “Link to Cell” pada Excel. Pendekatan ini menghilangkan nilai yang dikodekan secara tetap dan memungkinkan **pembuatan diagram dinamis** di mana konten label diperbarui secara otomatis saat data dasar berubah. Dengan menautkan setiap label ke sel workbook tertentu, Anda memastikan setiap perubahan pada data sumber langsung tercermin dalam presentasi, mengurangi upaya pemeliharaan dan meminimalkan risiko informasi usang.

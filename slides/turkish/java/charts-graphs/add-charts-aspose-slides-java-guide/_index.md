@@ -104,7 +104,6 @@ Hedef sunumu yükleyin, istenen slayta yeni bir grafik şekli oluşturun ve graf
 
 ### Adım 1: aspose slides maven dependency ekleyin
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Hedef sunumu yükleyin, istenen slayta yeni bir grafik şekli oluşturun ve graf
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Bu snippet'ler tam Aspose.Slides API'sini — grafik desteği dahil — doğrudan Maven Central'dan çeker.
 
 ### Adım 2: Sunumu yükleyin ve Bubble Chart ekleyin
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Adım 3: Grafiğin veri serilerini ve etiketlerini yapılandırın
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Adım 4: Değiştirilen sunumu kaydedin
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Hücre referansları kullanarak veri etiketleri nasıl yapılandırılır?
 Veri etiketleri, Excel'in “Hücreye Bağla” özelliğini taklit ederek dış hücre değerlerine bağlanabilir. Bu yaklaşım sabit değerleri ortadan kaldırır ve **dinamik grafik oluşturma** sağlar; etiket içeriği, temel veri değiştiğinde otomatik olarak güncellenir. Her etiketi belirli bir çalışma kitabı hücresine bağlayarak, kaynak verideki herhangi bir değişikliğin sunumda anında yansıtılmasını sağlarsınız; bu da bakım çabasını azaltır ve eski bilgiler riskini en aza indirir.

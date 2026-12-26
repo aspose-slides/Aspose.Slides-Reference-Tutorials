@@ -104,7 +104,6 @@ Aspose.Slides मानक सर्वर हार्डवेयर पर �
 
 ### चरण 1: aspose slides maven dependency जोड़ें
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Aspose.Slides मानक सर्वर हार्डवेयर पर �
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 These snippets pull the full Aspose.Slides API—including chart support—directly from Maven Central.
 
 ### चरण 2: प्रस्तुति लोड करें और बबल चार्ट सम्मिलित करें
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### चरण 3: चार्ट की डेटा सीरीज़ और लेबल कॉन्फ़िगर करें
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### चरण 4: संशोधित प्रस्तुति सहेजें
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## सेल रेफ़रेंसेज़ का उपयोग करके डेटा लेबल कैसे कॉन्फ़िगर करें?
 डेटा लेबल को बाहरी सेल मानों से बाइंड किया जा सकता है, जो Excel की “Link to Cell” सुविधा को प्रतिबिंबित करता है। यह तरीका हार्ड‑कोडेड मानों को समाप्त करता है और **डायनेमिक चार्ट जेनरेशन** को सक्षम बनाता है जहाँ लेबल सामग्री मूल डेटा में बदलाव के साथ स्वचालित रूप से अपडेट होती है। प्रत्येक लेबल को एक विशिष्ट वर्कबुक सेल से लिंक करके, आप सुनिश्चित करते हैं कि स्रोत डेटा में कोई भी परिवर्तन तुरंत प्रस्तुति में परिलक्षित हो, जिससे रखरखाव प्रयास कम होता है और पुरानी जानकारी के जोखिम को न्यूनतम किया जाता है।

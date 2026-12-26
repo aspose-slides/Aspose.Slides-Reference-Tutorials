@@ -104,7 +104,6 @@ Laden Sie die Zielpräsentation, erstellen Sie ein neues Diagramm‑Shape auf de
 
 ### Schritt 1: Den aspose slides maven dependency hinzufügen
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Laden Sie die Zielpräsentation, erstellen Sie ein neues Diagramm‑Shape auf de
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Diese Snippets ziehen die komplette Aspose.Slides‑API – einschließlich Diagrammunterstützung – direkt von Maven Central.
 
 ### Schritt 2: Die Präsentation laden und ein Blasendiagramm einfügen
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Schritt 3: Die Datenserie und Beschriftungen des Diagramms konfigurieren
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Schritt 4: Die geänderte Präsentation speichern
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Wie konfiguriert man Datenbeschriftungen mittels Zellreferenzen?
 Datenbeschriftungen können an externe Zellwerte gebunden werden, analog zur Excel‑Funktion „Link to Cell“. Dieser Ansatz eliminiert hartkodierte Werte und ermöglicht **dynamische Diagrammerstellung**, bei der der Beschriftungsinhalt automatisch aktualisiert wird, sobald sich die zugrunde liegenden Daten ändern. Durch das Verknüpfen jeder Beschriftung mit einer bestimmten Arbeitsmappenzelle stellen Sie sicher, dass jede Änderung der Quelldaten sofort in der Präsentation sichtbar wird, was den Wartungsaufwand reduziert und das Risiko veralteter Informationen minimiert.

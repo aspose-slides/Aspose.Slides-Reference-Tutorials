@@ -104,7 +104,6 @@ Laad de doelpresentatie, maak een nieuw diagramobject op de gewenste dia en spec
 
 ### Stap 1: Voeg de aspose slides maven dependency toe
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Laad de doelpresentatie, maak een nieuw diagramobject op de gewenste dia en spec
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Deze fragmenten halen de volledige Aspose.Slides‑API — inclusief diagramondersteuning — rechtstreeks van Maven Central.
 
 ### Stap 2: Laad de presentatie en voeg een Bubbel‑Diagram toe
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Stap 3: Configureer de gegevensreeks en labels van het diagram
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Stap 4: Sla de gewijzigde presentatie op
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Hoe configureer je gegevenslabels met celverwijzingen?
 Gegevenslabels kunnen worden gekoppeld aan externe celwaarden, waardoor de Excel‑functie “Link to Cell” wordt nagebootst. Deze aanpak elimineert hard‑gecodeerde waarden en maakt **dynamische diagramgeneratie** mogelijk waarbij de labelinhoud automatisch wordt bijgewerkt zodra de onderliggende gegevens veranderen. Door elk label te koppelen aan een specifieke werkboekcel, zorg je ervoor dat elke wijziging in de brondata direct wordt weerspiegeld in de presentatie, waardoor onderhoudsinspanning wordt verminderd en het risico op verouderde informatie wordt geminimaliseerd.

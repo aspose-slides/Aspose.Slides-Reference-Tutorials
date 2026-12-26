@@ -105,7 +105,6 @@ Load the target presentation, create a new chart shape on the desired slide, and
 
 ### Passo 1: Aggiungi la dipendenza aspose slides maven
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -114,18 +113,14 @@ Load the target presentation, create a new chart shape on the desired slide, and
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 These snippets pull the full Aspose.Slides API—including chart support—directly from Maven Central.
 
 ### Passo 2: Carica la presentazione e inserisci un Bubble Chart
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -138,11 +133,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Passo 3: Configura la serie di dati e le etichette del grafico
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -160,11 +153,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Passo 4: Salva la presentazione modificata
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -186,7 +177,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Come configurare le etichette dei dati usando riferimenti a celle?
 Data labels can be bound to external cell values, mirroring Excel’s “Link to Cell” feature. This approach eliminates hard‑coded values and enables **dynamic chart generation** where label content updates automatically as the underlying data changes. By linking each label to a specific workbook cell, you ensure that any modification to the source data is instantly reflected in the presentation, reducing maintenance effort and minimizing the risk of outdated information.

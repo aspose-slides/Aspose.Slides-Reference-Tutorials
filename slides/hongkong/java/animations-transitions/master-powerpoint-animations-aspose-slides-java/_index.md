@@ -117,8 +117,6 @@ weight: 1
 將以下相依性加入你的 `pom.xml` 檔案：
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -126,16 +124,12 @@ weight: 1
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Gradle 安裝
 將此行加入你的 `build.gradle` 檔案：
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### 直接下載
@@ -153,8 +147,6 @@ Download the JAR directly from [Aspose.Slides documentation](https://releases.as
 `Presentation` 類別是 Aspose.Slides 的最高層級物件，代表記憶體中的 PowerPoint 檔案。請依照以下方式初始化環境：
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -169,7 +161,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## 如何在 Java 中為 PPTX 加入動畫 – 載入與修改簡報動畫
 在 Java 中為 PPTX 加入動畫的步驟是載入簡報、取得每張投影片的動畫時間軸、修改如時序或倒帶等效果屬性，最後儲存檔案。Aspose.Slides 提供流暢的 API，使這些步驟在程式碼中簡單且完全可控。
@@ -181,47 +172,35 @@ public class SetupAspose {
 載入簡報只需一行程式碼。使用帶檔案路徑的 `Presentation` 建構子，程式庫會將 PPTX 解析成可供操作的物件模型。
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### 步驟 2：存取動畫序列
 `ISequence` 代表投影片上動畫效果的有序集合。每張投影片都有 `IAutoShape` 集合；每個圖形可以擁有 `IAnimationEffect`。`getTimeline().getMainSequence()` 方法回傳需要編輯的序列。
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### 步驟 3：修改倒帶屬性
 `IEffect` 代表套用於投影片上圖形的單一動畫效果。呼叫 `setRewind(true)` 會告訴 PowerPoint 在重新檢視投影片時以相反方向播放動畫，這對「重設」效果很有用。
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### 步驟 4：儲存變更
 `SaveFormat.Pptx` 指定簡報應以 PPTX 檔案格式儲存。儲存會保留所有修改，包括新設定的動畫時序。
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## 讀取與顯示動畫效果屬性
@@ -231,28 +210,19 @@ presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveF
 
 ### 步驟 1：載入已修改的簡報
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### 步驟 2：存取動畫序列
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### 步驟 3：讀取倒帶屬性
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## 實務應用

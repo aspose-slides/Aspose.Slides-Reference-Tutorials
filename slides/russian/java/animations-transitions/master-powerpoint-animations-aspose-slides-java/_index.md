@@ -121,8 +121,6 @@ weight: 1
 Добавьте следующую зависимость в ваш файл `pom.xml`:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -130,16 +128,12 @@ weight: 1
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Установка через Gradle
 Добавьте эту строку в ваш файл `build.gradle`:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Прямая загрузка
@@ -156,8 +150,6 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 Класс `Presentation` — это объект верхнего уровня Aspose.Slides, представляющий файл PowerPoint в памяти. Инициализируйте окружение следующим образом:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -172,7 +164,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Как анимировать PPTX в Java — загрузка и изменение анимаций презентации
 Чтобы анимировать PPTX в Java, вы загружаете презентацию, получаете временную шкалу анимаций каждого слайда, изменяете свойства эффектов, такие как тайминг или перемотка, а затем сохраняете файл. Aspose.Slides предоставляет удобный API, который делает эти шаги простыми и полностью управляемыми в коде.
@@ -184,47 +175,35 @@ public class SetupAspose {
 Загрузка презентации — это однострочная операция. Используйте конструктор `Presentation` с путем к файлу, и библиотека разбирает PPTX в объектную модель, готовую к манипуляциям.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Шаг 2: доступ к последовательности анимаций
 `ISequence` представляет упорядоченную коллекцию анимационных эффектов на слайде. Каждый слайд содержит коллекцию `IAutoShape`; каждая фигура может иметь `IAnimationEffect`. Метод `getTimeline().getMainSequence()` возвращает последовательность, которую нужно отредактировать.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Шаг 3: изменение свойства перемотки
 `IEffect` представляет один анимационный эффект, примененный к фигуре на слайде. Вызов `setRewind(true)` сообщает PowerPoint воспроизводить анимацию в обратном порядке при повторном просмотре слайда. Это полезно для эффектов «сброса».
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### Шаг 4: сохраните изменения
 `SaveFormat.Pptx` указывает, что презентация должна быть сохранена в формате PPTX. Сохранение сохраняет все изменения, включая недавно настроенный тайминг анимаций.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Чтение и отображение свойств анимационных эффектов
@@ -234,28 +213,19 @@ presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveF
 
 ### Шаг 1: загрузите изменённую презентацию
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Шаг 2: доступ к последовательности анимаций
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Шаг 3: чтение свойства перемотки
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Практические применения

@@ -104,7 +104,6 @@ Załaduj docelową prezentację, utwórz nowy kształt wykresu na wybranym slajd
 
 ### Krok 1: Dodaj aspose slides maven dependency
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Załaduj docelową prezentację, utwórz nowy kształt wykresu na wybranym slajd
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Te fragmenty pobierają pełne API Aspose.Slides — w tym obsługę wykresów — bezpośrednio z Maven Central.
 
 ### Krok 2: Załaduj prezentację i wstaw wykres bąbelkowy
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Krok 3: Skonfiguruj serię danych wykresu i etykiety
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Krok 4: Zapisz zmodyfikowaną prezentację
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## Jak skonfigurować etykiety danych przy użyciu odwołań do komórek?
 Etykiety danych mogą być powiązane z zewnętrznymi wartościami komórek, odzwierciedlając funkcję Excel „Link to Cell”. Takie podejście eliminuje sztywno zakodowane wartości i umożliwia **dynamiczne generowanie wykresów**, gdzie zawartość etykiet aktualizuje się automatycznie wraz ze zmianą danych źródłowych. Łącząc każdą etykietę z konkretną komórką skoroszytu, zapewniasz, że każda modyfikacja danych źródłowych jest natychmiast odzwierciedlana w prezentacji, co zmniejsza nakład pracy konserwacyjnej i minimalizuje ryzyko przestarzałych informacji.

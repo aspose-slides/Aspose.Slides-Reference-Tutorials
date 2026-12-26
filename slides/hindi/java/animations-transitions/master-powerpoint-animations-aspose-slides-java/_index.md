@@ -121,8 +121,6 @@ PowerPoint एनीमेशन को कस्टमाइज़ करने
 अपने `pom.xml` फ़ाइल में निम्नलिखित डिपेंडेंसी जोड़ें:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -130,16 +128,12 @@ PowerPoint एनीमेशन को कस्टमाइज़ करने
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Gradle इंस्टॉलेशन
 अपने `build.gradle` फ़ाइल में यह लाइन जोड़ें:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### सीधे डाउनलोड
@@ -156,8 +150,6 @@ Aspose.Slides को पूरी तरह उपयोग करने के 
 `Presentation` क्लास Aspose.Slides का टॉप‑लेवल ऑब्जेक्ट है जो मेमोरी में PowerPoint फ़ाइल को दर्शाता है। अपने वातावरण को इस प्रकार इनिशियलाइज़ करें:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -172,7 +164,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Java में PPTX को एनीमेट कैसे करें – प्रस्तुति एनीमेशन को लोड और संशोधित करना
 
@@ -185,47 +176,35 @@ Java में PPTX को एनीमेट करने के लिए आ�
 प्रेजेंटेशन को लोड करना एक सिंगल‑लाइन ऑपरेशन है। फ़ाइल पाथ के साथ `Presentation` कंस्ट्रक्टर का उपयोग करें, और लाइब्रेरी PPTX को एक ऑब्जेक्ट मॉडल में पार्स करती है जो मैनिपुलेशन के लिए तैयार है।
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### चरण 2: एनीमेशन सीक्वेंस तक पहुँचें
 `ISequence` स्लाइड पर एनीमेशन इफ़ेक्ट्स के क्रमबद्ध संग्रह को दर्शाता है। प्रत्येक स्लाइड में एक `IAutoShape` संग्रह होता है; प्रत्येक शेप में एक `IAnimationEffect` हो सकता है। `getTimeline().getMainSequence()` मेथड वह सीक्वेंस लौटाता है जिसे आपको एडिट करना है।
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### चरण 3: रीवाइंड प्रॉपर्टी को संशोधित करें
 `IEffect` स्लाइड पर किसी शेप पर लागू एकल एनीमेशन इफ़ेक्ट को दर्शाता है। `setRewind(true)` कॉल PowerPoint को बताता है कि जब स्लाइड फिर से देखी जाए तो एनीमेशन को रिवर्स में चलाया जाए। यह “रीसेट” इफ़ेक्ट्स के लिए उपयोगी है।
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### चरण 4: अपने बदलावों को सेव करें
 `SaveFormat.Pptx` निर्दिष्ट करता है कि प्रस्तुति को PPTX फ़ाइल फ़ॉर्मेट में सेव किया जाए। सेव करने से सभी संशोधन संरक्षित रहते हैं, जिसमें नया कॉन्फ़िगर किया गया एनीमेशन टाइमिंग भी शामिल है।
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## एनीमेशन इफ़ेक्ट प्रॉपर्टीज़ को पढ़ना और प्रदर्शित करना
@@ -235,28 +214,19 @@ presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveF
 
 ### चरण 1: संशोधित प्रस्तुति लोड करें
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### चरण 2: एनीमेशन सीक्वेंस तक पहुँचें
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### चरण 3: रीवाइंड प्रॉपर्टी पढ़ें
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## व्यावहारिक अनुप्रयोग

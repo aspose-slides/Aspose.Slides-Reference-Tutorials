@@ -102,7 +102,6 @@ Aspose.Slides 能在標準伺服器硬體上於一秒內處理上千張投影片
 
 ### 步驟 1：加入 aspose slides maven dependency
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -111,18 +110,14 @@ Aspose.Slides 能在標準伺服器硬體上於一秒內處理上千張投影片
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 這些程式碼片段直接從 Maven Central 取得完整的 Aspose.Slides API（含圖表支援）。
 
 ### 步驟 2：載入簡報並插入氣泡圖
 **實作：**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -135,11 +130,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### 步驟 3：設定圖表的資料系列與標籤
 **實作：**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -157,11 +150,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### 步驟 4：儲存已修改的簡報
 **實作：**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -183,7 +174,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## 如何使用儲存格參照設定資料標籤？
 資料標籤可以綁定至外部儲存格值，類似 Excel 的「連結至儲存格」功能。此方式可避免硬編碼值，並實現 **動態圖表產生**——當底層資料變更時，標籤內容會自動更新。透過將每個標籤連結至特定工作簿儲存格，可確保來源資料的任何變動即時反映於簡報，減少維護工作並降低資訊過時的風險。

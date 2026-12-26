@@ -104,7 +104,6 @@ Aspose.Slides สามารถประมวลผลชุดสไลด์
 
 ### ขั้นตอนที่ 1: เพิ่ม aspose slides maven dependency
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Aspose.Slides สามารถประมวลผลชุดสไลด์
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 สแนปชอตเหล่านี้ดึง Aspose.Slides API เต็มรูปแบบ—รวมถึงการสนับสนุนแผนภูมิ—โดยตรงจาก Maven Central.
 
 ### ขั้นตอนที่ 2: โหลดงานนำเสนอและแทรก Bubble Chart
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### ขั้นตอนที่ 3: กำหนดค่าชุดข้อมูลและป้ายของแผนภูมิ
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### ขั้นตอนที่ 4: บันทึกงานนำเสนอที่แก้ไขแล้ว
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## วิธีกำหนดค่าป้ายข้อมูลโดยใช้การอ้างอิงเซลล์?
 ป้ายข้อมูลสามารถผูกกับค่าของเซลล์ภายนอกได้ คล้ายกับฟีเจอร์ “Link to Cell” ของ Excel วิธีนี้ช่วยกำจัดค่าที่เขียนตายตัวและเปิดใช้งาน **dynamic chart generation** ที่เนื้อหาป้ายอัปเดตโดยอัตโนมัติเมื่อข้อมูลพื้นฐานเปลี่ยนแปลง โดยการเชื่อมโยงแต่ละป้ายกับเซลล์ใน workbook เฉพาะ คุณจะมั่นใจว่าการแก้ไขข้อมูลต้นทางจะแสดงผลทันทีในงานนำเสนอ ลดความพยายามในการบำรุงรักษาและลดความเสี่ยงของข้อมูลล้าสมัย

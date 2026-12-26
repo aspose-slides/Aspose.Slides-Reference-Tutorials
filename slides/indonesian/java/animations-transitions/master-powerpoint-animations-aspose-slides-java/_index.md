@@ -121,8 +121,6 @@ Sebelum Anda memulai, pastikan Anda memiliki:
 Tambahkan dependensi berikut ke file `pom.xml` Anda:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -130,16 +128,12 @@ Tambahkan dependensi berikut ke file `pom.xml` Anda:
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Instalasi Gradle
 Tambahkan baris ini ke file `build.gradle` Anda:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Unduhan Langsung
@@ -156,8 +150,6 @@ Untuk memanfaatkan Aspose.Slides secara penuh, Anda dapat:
 Kelas `Presentation` adalah objek tingkat‑atas Aspose.Slides yang mewakili file PowerPoint dalam memori. Inisialisasi lingkungan Anda sebagai berikut:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -172,7 +164,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Cara menganimasi PPTX di Java – memuat dan memodifikasi animasi presentasi
 Untuk menganimasi PPTX di Java Anda memuat presentasi, mengambil timeline animasi setiap slide, memodifikasi properti efek seperti timing atau rewind, dan kemudian menyimpan file. Aspose.Slides menyediakan API yang fluida sehingga langkah‑langkah ini menjadi sederhana dan sepenuhnya dapat dikendalikan dalam kode.
@@ -184,47 +175,35 @@ Pelajari cara memuat file PowerPoint, memodifikasi efek animasi seperti mengakti
 Memuat presentasi adalah operasi satu baris. Gunakan konstruktor `Presentation` dengan jalur file, dan perpustakaan akan mengurai PPTX menjadi model objek yang siap untuk dimanipulasi.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Langkah 2: akses urutan animasi
 `ISequence` mewakili koleksi terurut efek animasi pada sebuah slide. Setiap slide berisi koleksi `IAutoShape`; setiap shape dapat memiliki `IAnimationEffect`. Metode `getTimeline().getMainSequence()` mengembalikan urutan yang perlu Anda edit.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Langkah 3: modifikasi properti rewind
 `IEffect` mewakili satu efek animasi yang diterapkan pada shape di slide. Pemanggilan `setRewind(true)` memberi tahu PowerPoint untuk memutar animasi secara terbalik ketika slide dikunjungi kembali. Ini berguna untuk efek “reset”.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### Langkah 4: simpan perubahan Anda
 `SaveFormat.Pptx` menentukan bahwa presentasi harus disimpan dalam format file PPTX. Penyimpanan mempertahankan semua modifikasi, termasuk timing animasi yang baru dikonfigurasi.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Membaca dan menampilkan properti efek animasi
@@ -234,28 +213,19 @@ Setelah Anda memodifikasi presentasi, Anda mungkin ingin memverifikasi bahwa per
 
 ### Langkah 1: muat presentasi yang dimodifikasi
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Langkah 2: akses urutan animasi
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Langkah 3: baca properti rewind
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Aplikasi Praktis

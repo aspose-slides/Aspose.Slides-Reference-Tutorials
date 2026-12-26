@@ -119,8 +119,6 @@ Přizpůsobení animací PowerPointu vám umožní programově vynutit jednotný
 Přidejte následující závislost do souboru `pom.xml`:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -128,16 +126,12 @@ Přidejte následující závislost do souboru `pom.xml`:
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Instalace pomocí Gradle
 Přidejte tento řádek do souboru `build.gradle`:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Přímé stažení
@@ -154,8 +148,6 @@ Pro plné využití Aspose.Slides můžete:
 `Presentation` třída je nejvyšší objekt Aspose.Slides, který představuje soubor PowerPoint v paměti. Inicializujte své prostředí následovně:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -170,7 +162,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Jak animovat PPTX v Javě – načítání a úprava animací prezentace
 Pro animaci PPTX v Javě načtete prezentaci, získáte časovou osu animací každého snímku, upravíte vlastnosti efektu, jako je časování nebo přehrání zpět, a poté soubor uložíte. Aspose.Slides poskytuje plynulé API, které činí tyto kroky jednoduchými a plně ovladatelnými v kódu.
@@ -182,47 +173,35 @@ Naučte se, jak načíst soubor PowerPoint, upravit animační efekty, jako je p
 Načtení prezentace je jednorázová operace. Použijte konstruktor `Presentation` s cestou k souboru a knihovna rozparsuje PPTX do objektového modelu připraveného k manipulaci.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Krok 2: přístup k sekvenci animací
 `ISequence` představuje uspořádanou kolekci animačních efektů na snímku. Každý snímek obsahuje kolekci `IAutoShape`; každý tvar může mít `IAnimationEffect`. Metoda `getTimeline().getMainSequence()` vrací sekvenci, kterou potřebujete upravit.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Krok 3: upravit vlastnost přehrání zpět
 `IEffect` představuje jediný animační efekt aplikovaný na tvar na snímku. Volání `setRewind(true)` říká PowerPointu, aby přehrál animaci opačným směrem, když je snímek znovu navštíven. To je užitečné pro efekty „reset“.
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### Krok 4: uložte své změny
 `SaveFormat.Pptx` určuje, že prezentace má být uložena ve formátu PPTX. Uložení zachová všechny úpravy, včetně nově nastaveného časování animací.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Čtení a zobrazování vlastností animačních efektů
@@ -232,28 +211,19 @@ Po úpravě prezentace možná budete chtít ověřit, že změny byly apliková
 
 ### Krok 1: načtěte upravenou prezentaci
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Krok 2: přístup k sekvenci animací
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Krok 3: přečíst vlastnost přehrání zpět
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Praktické aplikace

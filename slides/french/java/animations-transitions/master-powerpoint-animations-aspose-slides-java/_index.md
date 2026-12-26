@@ -122,8 +122,6 @@ Avant de commencer, assurez‑vous d'avoir :
 Ajoutez la dépendance suivante à votre fichier `pom.xml` :
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -131,16 +129,12 @@ Ajoutez la dépendance suivante à votre fichier `pom.xml` :
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Installation Gradle
 Ajoutez cette ligne à votre fichier `build.gradle` :
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Téléchargement direct
@@ -157,8 +151,6 @@ Pour exploiter pleinement Aspose.Slides, vous pouvez :
 La classe `Presentation` est l'objet de haut niveau d'Aspose.Slides qui représente un fichier PowerPoint en mémoire. Initialisez votre environnement comme suit :
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -173,7 +165,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Comment animer un PPTX en Java – charger et modifier les animations de présentation
 
@@ -186,47 +177,35 @@ Apprenez à charger un fichier PowerPoint, à modifier les effets d'animation co
 Charger une présentation est une opération en une seule ligne. Utilisez le constructeur `Presentation` avec le chemin du fichier, et la bibliothèque analyse le PPTX en un modèle d'objet prêt à être manipulé.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Étape 2 : accéder à la séquence d'animation
 `ISequence` représente la collection ordonnée des effets d'animation sur une diapositive. Chaque diapositive contient une collection `IAutoShape` ; chaque forme peut avoir un `IAnimationEffect`. La méthode `getTimeline().getMainSequence()` renvoie la séquence que vous devez modifier.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Étape 3 : modifier la propriété de rembobinage
 `IEffect` représente un effet d'animation unique appliqué à une forme sur une diapositive. L'appel `setRewind(true)` indique à PowerPoint de lire l'animation en sens inverse lorsque la diapositive est revisitée. Ceci est utile pour les effets de « réinitialisation ».
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### Étape 4 : enregistrer vos modifications
 `SaveFormat.Pptx` indique que la présentation doit être enregistrée au format de fichier PPTX. L'enregistrement préserve toutes les modifications, y compris le timing d'animation nouvellement configuré.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Lecture et affichage des propriétés des effets d'animation
@@ -236,28 +215,19 @@ Après avoir modifié une présentation, vous pouvez vouloir vérifier que les m
 
 ### Étape 1 : charger la présentation modifiée
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Étape 2 : accéder à la séquence d'animation
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Étape 3 : lire la propriété de rembobinage
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Applications pratiques

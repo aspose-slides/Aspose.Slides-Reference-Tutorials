@@ -122,8 +122,6 @@ weight: 1
 Προσθέστε την ακόλουθη εξάρτηση στο αρχείο `pom.xml` σας:
 
 ```xml
-<!-- Maven dependency placeholder -->
-```xml
 <dependency>
     <groupId>com.aspose</groupId>
     <artifactId>aspose-slides</artifactId>
@@ -131,16 +129,12 @@ weight: 1
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```
 
 ### Εγκατάσταση Gradle
 Προσθέστε αυτή τη γραμμή στο αρχείο `build.gradle` σας:
 
-```groovy
-// Gradle dependency placeholder
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
-```
 ```
 
 ### Άμεση λήψη
@@ -157,8 +151,6 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 Η κλάση `Presentation` είναι το κορυφαίο αντικείμενο του Aspose.Slides που αντιπροσωπεύει ένα αρχείο PowerPoint στη μνήμη. Αρχικοποιήστε το περιβάλλον σας ως εξής:
 
 ```java
-// Initialization placeholder
-```java
 import com.aspose.slides.Presentation;
 
 public class SetupAspose {
@@ -173,7 +165,6 @@ public class SetupAspose {
     }
 }
 ```
-```
 
 ## Πώς να δημιουργήσετε κινούμενα PPTX σε Java – φόρτωση και τροποποίηση των κινούμενων γραφικών παρουσίασης
 
@@ -184,47 +175,35 @@ public class SetupAspose {
 Η φόρτωση μιας παρουσίασης είναι μια εντολή μίας γραμμής. Χρησιμοποιήστε τον κατασκευαστή `Presentation` με τη διαδρομή του αρχείου, και η βιβλιοθήκη αναλύει το PPTX σε ένα μοντέλο αντικειμένων έτοιμο για επεξεργασία.
 
 ```java
-// Load presentation placeholder
-```java
 import com.aspose.slides.Presentation;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Presentation presentation = new Presentation(dataDir + "/AnimationRewind.pptx");
-```
 ```
 
 ### Βήμα 2: πρόσβαση στη σειρά κινούμενων γραφικών
 `ISequence` αντιπροσωπεύει τη διατεταγμένη συλλογή των εφέ κίνησης σε μια διαφάνεια. Κάθε διαφάνεια περιέχει μια συλλογή `IAutoShape`; κάθε σχήμα μπορεί να έχει ένα `IAnimationEffect`. Η μέθοδος `getTimeline().getMainSequence()` επιστρέφει τη σειρά που χρειάζεται να επεξεργαστείτε.
 
 ```java
-// Access animation sequence placeholder
-```java
 import com.aspose.slides.ISequence;
 ISequence effectsSequence = presentation.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Βήμα 3: τροποποίηση της ιδιότητας επαναφοράς
 `IEffect` αντιπροσωπεύει ένα μοναδικό εφέ κίνησης που εφαρμόζεται σε ένα σχήμα σε μια διαφάνεια. Η κλήση `setRewind(true)` λέει στο PowerPoint να αναπαράγει το εφέ αντίστροφα όταν η διαφάνεια επισκεφθεί ξανά. Αυτό είναι χρήσιμο για εφέ «επαναφοράς».
 
 ```java
-// Modify rewind property placeholder
-```java
 import com.aspose.slides.IEffect;
 IEffect effect = effectsSequence.get_Item(0);
 effect.getTiming().setRewind(true); // Enable rewind
-```
 ```
 
 ### Βήμα 4: αποθήκευση των αλλαγών σας
 `SaveFormat.Pptx` καθορίζει ότι η παρουσίαση πρέπει να αποθηκευτεί σε μορφή αρχείου PPTX. Η αποθήκευση διατηρεί όλες τις τροποποιήσεις, συμπεριλαμβανομένου του νέου ρυθμισμένου χρονοδιαγράμματος κίνησης.
 
 ```java
-// Save presentation placeholder
-```java
 String outPath = "YOUR_OUTPUT_DIRECTORY";
 presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveFormat.Pptx);
-```
 ```
 
 ## Ανάγνωση και εμφάνιση ιδιοτήτων εφέ κίνησης
@@ -234,28 +213,19 @@ presentation.save(outPath + "/AnimationRewind-out.pptx", com.aspose.slides.SaveF
 
 ### Βήμα 1: φόρτωση της τροποποιημένης παρουσίασης
 ```java
-// Load modified presentation placeholder
-```java
 Presentation pres = new Presentation(outPath + "/AnimationRewind-out.pptx");
-```
 ```
 
 ### Βήμα 2: πρόσβαση στη σειρά κινούμενων γραφικών
 ```java
-// Access animation sequence placeholder
-```java
 ISequence effectsSequence = pres.getSlides().get_Item(0).getTimeline().getMainSequence();
-```
 ```
 
 ### Βήμα 3: ανάγνωση της ιδιότητας επαναφοράς
 ```java
-// Read rewind property placeholder
-```java
 IEffect effect = effectsSequence.get_Item(0);
 boolean rewindEnabled = effect.getTiming().getRewind(); // Check if rewind is enabled
 System.out.println("Rewind Enabled: " + rewindEnabled);
-```
 ```
 
 ## Πρακτικές εφαρμογές

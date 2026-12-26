@@ -104,7 +104,6 @@ Cargue la presentación objetivo, cree una nueva forma de gráfico en la diaposi
 
 ### Paso 1: Añadir la aspose slides maven dependency
 **Maven:**  
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -113,18 +112,14 @@ Cargue la presentación objetivo, cree una nueva forma de gráfico en la diaposi
     <classifier>jdk16</classifier>
 </dependency>
 ```
-```  
 **Gradle:**  
-```text
 ```gradle
 implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', classifier: 'jdk16'
 ```
-```  
 Estos fragmentos extraen la API completa de Aspose.Slides —incluido el soporte de gráficos— directamente de Maven Central.
 
 ### Paso 2: Cargar la presentación e insertar un Gráfico de Burbuja
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.Presentation;
 
@@ -137,11 +132,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Paso 3: Configurar la serie de datos y etiquetas del gráfico
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChart;
 import com.aspose.slides.ISlide;
@@ -159,11 +152,9 @@ try {
     if (pres != null) pres.dispose();
 }
 ```
-```  
 
 ### Paso 4: Guardar la presentación modificada
 **Implementation:**  
-```text
 ```java
 import com.aspose.slides.IChartDataWorkbook;
 import com.aspose.slides.IChartSeriesCollection;
@@ -185,7 +176,6 @@ series.get_Item(0).getLabels()
 series.get_Item(0).getLabels()
     .get_Item(2).setValueFromCell(wb.getCell(0, "A12", lbl2));
 ```
-```  
 
 ## ¿Cómo configurar etiquetas de datos usando referencias a celdas?
 Las etiquetas de datos pueden enlazarse a valores de celdas externas, replicando la función “Vincular a celda” de Excel. Este enfoque elimina valores codificados y permite **generación dinámica de gráficos** donde el contenido de la etiqueta se actualiza automáticamente al cambiar los datos subyacentes. Al enlazar cada etiqueta a una celda específica del libro de trabajo, garantiza que cualquier modificación de los datos de origen se refleje instantáneamente en la presentación, reduciendo el esfuerzo de mantenimiento y minimizando el riesgo de información desactualizada.
